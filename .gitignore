@@ -39,3 +39,17 @@ Thumbs.db
 !voice_profiles/*/approved_voice_reference.wav
 !voice_profiles/*/README.md
 !voice_profiles/*/PROFILE.json
+
+# User policy (2026-12-13): generated scene images, derived frames and rendered media are NOT committed to Git.
+# Only character anchor/reference images (characters/anchors/) are committed, for reference.
+projects/*/chapters/*/scenes/
+projects/*/quality/joins/
+projects/*/outputs/
+
+# Workspace tooling and external reference stills stay out of Git.
+.venv/
+projects/*/source_archive/reference/
+
+# Character anchor/reference images are the only generated images committed (user policy 2026-12-13).
+!projects/*/characters/anchors/
+!projects/*/characters/anchors/*.png

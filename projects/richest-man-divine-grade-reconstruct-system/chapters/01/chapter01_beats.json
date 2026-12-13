@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "manhua_id": "richest-man-divine-grade-reconstruct-system",
+  "chapter_id": "ch01",
+  "part_id": "part-1",
+  "language": "hi",
+  "narration_file": "chapters/01/Chapter_01_Hindi_Narration.txt",
+  "style_tail": "modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+  "character_core": "young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt, dark navy jeans, plain white sneakers without logos",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch01_s01",
+      "image_file": "chapters/01/scenes/ch01_s01.png",
+      "audio_file": "chapters/01/audio/ch01_b01.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default",
+      "props": [
+        "medicine strips",
+        "pill bottles"
+      ],
+      "camera_and_geography": "small modest bedroom, morning warm light from window on camera-left; medium shot; he sits on the edge of the bed facing camera-right",
+      "narration": "सुबह की शुरुआत ही एक भयानक सिरदर्द के साथ हुई। श्याऊई अपने बिस्तर पर बैठा था — आंखें भारी, नाक बंद, और हाथ में ढेर सारी सर्दी और सूजन की गोलियां। आज के टाइम में मेडिकल साइंस इतना एडवांस हो गया है, लेकिन एक मामूली सी सर्दी-जुकाम की परफेक्ट दवा आज भी किसी के पास नहीं है। श्याऊई बस यही सोच रहा था कि तभी कुछ अजीब हुआ।",
+      "image_prompt": "A young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt, dark navy jeans, plain white sneakers without logos — sitting on the edge of his bed in a small modest bedroom, holding a big pile of medicine strips and pill bottles in both hands, exhausted sick expression with heavy eyes, dim warm morning sunlight through a window on the left, study books and a backpack on the floor, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s01.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.35
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s01b.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.33
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s01c.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.2,
+          "motion": "push_in",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch01_s02",
+      "image_file": "chapters/01/scenes/ch01_s02.png",
+      "audio_file": "chapters/01/audio/ch01_b02.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default",
+      "props": [
+        "dissolving glowing particles"
+      ],
+      "camera_and_geography": "same bedroom; close-up on his open empty palm in the foreground, face partly visible behind it; blue glow replaces morning light",
+      "narration": "उसके हाथ से सारी दवाइयां गायब हो गईं — बस एक पल में, जैसे हवा ने निगल ली हों। श्याऊई ने अपने खाली हाथ को देखा, और इससे पहले कि वो कुछ समझ पाता, उसके दिमाग के अंदर एक ठंडी, रोबोटिक आवाज़ गूंजी।",
+      "image_prompt": "Close-up of the open empty palm of a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt — glowing blue-white particles dissolving upward into the air from his palm where pills just vanished, his shocked wide-eyed face softly visible behind the palm, mysterious blue glow lighting the dark bedroom, floating light motes, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s02.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.55
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s02.png",
+          "fx": 0.38,
+          "fy": 0.55,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch01_s03",
+      "image_file": "chapters/01/scenes/ch01_s03.png",
+      "audio_file": "chapters/01/audio/ch01_b03.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default",
+      "props": [
+        "floating holographic system panel (blue geometric UI, no readable text)"
+      ],
+      "camera_and_geography": "same bedroom; standing, facing a large floating translucent blue holographic panel; 3/4 medium shot, panel glow on his face",
+      "narration": "मालिक की इच्छा डिटेक्ट हो गई है। डीकंपोज़िशन रिकंस्ट्रक्शन सिस्टम एक्टिवेट किया जा रहा है। श्याऊई की आंखों के सामने एक चमकती हुई होलोग्राफिक स्क्रीन खुल गई। सिस्टम ने उन नॉर्मल गोलियों को रिसाइकल किया, उनके मॉलिक्यूल्स को तोड़ा, और कुछ ही सेकंड्स में दो सुपर इफेक्टिव कैप्सूल्स बना दिए।",
+      "image_prompt": "A young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt, dark navy jeans — standing in a small bedroom facing a large floating translucent blue holographic display panel with glowing geometric sci-fi interface rings and hexagon shapes (no readable text), jaw dropped, eyes wide with awe, blue holographic light illuminating his face and the room, small glowing particles reforming into two capsule shapes inside the hologram, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s03.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s03.png",
+          "fx": 0.62,
+          "fy": 0.42,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch01_s04",
+      "image_file": "chapters/01/scenes/ch01_s04.png",
+      "audio_file": "chapters/01/audio/ch01_b04.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default",
+      "props": [
+        "two glowing translucent capsules"
+      ],
+      "camera_and_geography": "same bedroom; macro shot of his open palm holding two glowing capsules, amazed face softly blurred in background",
+      "narration": "श्याऊई को लगा कि उसे हॉलुसिनेशन हो रहा है — शायद बुखार ज़्यादा है। लेकिन जब उसने अपनी हथेली देखी, तो दोनों कैप्सूल्स सच में वहां थे — चमकते हुए, असली। उसकी टेबलेट्स कैप्सूल्स में बदल चुकी थीं। ऑनलाइन नॉवेल्स में उसने सिस्टम्स के बारे में बहुत पढ़ा था, लेकिन कभी सपने में भी नहीं सोचा था कि असल ज़िंदगी में किसी को सच में कोई सिस्टम मिल सकता है।",
+      "image_prompt": "Macro close-up of an open palm holding exactly two glowing translucent medicine capsules with soft blue-white luminous glow and tiny floating light particles, the amazed face of a young Chinese man about 19 years old (original character, consistent design): short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie over plain white t-shirt — softly blurred in the background looking at his palm, dim bedroom with blue glow, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s04.png",
+          "fx": 0.5,
+          "fy": 0.55,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s04b.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch01_s05",
+      "image_file": "chapters/01/scenes/ch01_s05.png",
+      "audio_file": "chapters/01/audio/ch01_b05.mp3",
+      "characters": [
+        "mom"
+      ],
+      "outfit_state": "mom: floral blouse under house apron, hair in low bun, house slippers",
+      "props": [
+        "raised slipper",
+        "apartment window"
+      ],
+      "camera_and_geography": "apartment exterior, low-angle from the street looking up at the window; mom leans out shouting downward; morning light",
+      "narration": "तभी ऊपर से मॉम की आवाज़ गूंजी — श्याऊई! कितना टाइम पास करेगा? आज कॉलेज एंट्रेंस से पहले तेरा आखिरी प्रैक्टिस एग्जाम है! जल्दी दवा खा और स्कूल निकल! मॉम खिड़की से झांकते हुए चिल्लाईं — तू किसी टॉप यूनिवर्सिटी में भले ना जाए, लेकिन इतने मार्क्स तो ले आ कि किसी नॉर्मल कॉलेज में दाखिला मिल जाए! उनका जूता हवा में उड़ने ही वाला था। श्याऊई ने ज़्यादा नहीं सोचा — सेफ्टी के लिए दोनों गोलियां एक साथ नहीं खाईं। एक कैप्सूल मुंह में डाला, दूसरा बैग में रखा, जैकेट पहनी और घर से निकल भागा।",
+      "image_prompt": "Low-angle street view looking up at an apartment window where a middle-aged Chinese woman (mother) with hair in a simple low bun, wearing a floral blouse under a house apron, leans out shouting downward with an exaggerated comic angry expression, one arm raised brandishing a house slipper as if about to throw it, warm morning light on the building facade, neighborhood street below, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s05.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.36
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s05b.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.32
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s05c.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.05,
+          "motion": "pull_out",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch01_s06",
+      "image_file": "chapters/01/scenes/ch01_s06.png",
+      "audio_file": "chapters/01/audio/ch01_b06.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default (gray hoodie 'जैकेट' zipped partly, flying behind)",
+      "props": [
+        "bicycle"
+      ],
+      "camera_and_geography": "neighborhood street, morning sun; dynamic side view of him riding the bicycle fast; subtle speed lines; he faces camera-right",
+      "narration": "साइकिल पर बैठते ही कमाल हो गया। सिरदर्द गायब, जुकाम गायब — और शरीर में इतनी एनर्जी दौड़ने लगी जैसे वो कोई सुपरहीरो बन गया हो। ये सब उस एक कैप्सूल का कमाल था। श्याऊई खुशी से पागल हो रहा था। उसने एक्साइटमेंट में सिस्टम को आवाज़ लगाई — सिस्टम, जल्दी अपने बारे में बता!",
+      "image_prompt": "A young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn over a plain white t-shirt, dark navy jeans, plain white sneakers without logos — riding a bicycle fast on a neighborhood street, gray hoodie jacket flying behind him, energetic thrilled grin full of energy, bright morning sunlight, dynamic side view with subtle speed lines, small shops and trees along the street, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s06.png",
+          "fx": 0.45,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s06.png",
+          "fx": 0.62,
+          "fy": 0.35,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch01_s07",
+      "image_file": "chapters/01/scenes/ch01_s07.png",
+      "audio_file": "chapters/01/audio/ch01_b07.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default",
+      "props": [
+        "bicycle (standing, holding handlebar)",
+        "floating holographic panel with molecule diagrams (no readable text)"
+      ],
+      "camera_and_geography": "same street, stopped; he stands beside the bicycle looking at a floating blue holographic panel; morning light plus blue hologram glow",
+      "narration": "और सिस्टम ने जो बताया, उसने श्याऊई की दुनिया ही बदल दी। ये सिस्टम किसी भी चीज़ को तोड़कर कुछ भी नया बना सकता था। चीज़ें रैंडमली भी बन सकती थीं, और अगर श्याऊई अपनी पसंद की चीज़ बनवाना चाहे तो वो भी हो सकता था। अगर मॉलिक्यूल्स कम पड़ जाएं, तो सिस्टम खुद नए मॉलिक्यूल्स ऐड कर देगा। लेकिन अभी ये सिर्फ लेवल वन पर था — यानी दिन में सिर्फ एक चीज़ रिकंस्ट्रक्ट हो सकती थी।",
+      "image_prompt": "A young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt, dark navy jeans, plain white sneakers without logos — standing beside his bicycle on a neighborhood street holding the handlebar, looking curiously and excitedly at a floating translucent blue holographic panel showing glowing geometric diagrams of molecules breaking apart and rebuilding into new shapes (pure light shapes, no readable text), morning sunlight mixed with blue hologram glow, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s07.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.55
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s07b.png",
+          "fx": 0.55,
+          "fy": 0.5,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch01_s08",
+      "image_file": "chapters/01/scenes/ch01_s08.png",
+      "audio_file": "chapters/01/audio/ch01_b08.mp3",
+      "characters": [
+        "shaoyi"
+      ],
+      "outfit_state": "default",
+      "props": [
+        "glossy black generic luxury sports car (no brand logos)",
+        "modern glass skyscraper skyline"
+      ],
+      "camera_and_geography": "dream/imagination space: golden spotlights, sparkling glow; wide cinematic shot, him standing proudly beside the car",
+      "narration": "श्याऊई के दिमाग की बत्ती जल उठी। अगर वो कोई पुरानी, कबाड़ हो चुकी लग्जरी कार खरीदे — उसे तोड़े और रिकंस्ट्रक्ट करे — तो सामने होगी एकदम नई, चमचमाती लग्जरी कार! एग्जाम्स खत्म होते ही वो यही करने वाला था। कल्पना कीजिए — लाखों की कार लेकर कॉलेज पहुंचना, और लड़कियों का हाथ हिलाकर स्वागत! श्याऊई हंस पड़ा। लेकिन इस सपने को पूरा करने से पहले उसे एग्जाम्स से निपटना था — और इस सिस्टम की असली ताकत का अंदाज़ा अभी किसी को नहीं था। कहानी अभी बाकी है।",
+      "image_prompt": "Dreamlike imagination scene: a glossy black futuristic luxury sports car with generic unbranded design gleaming under golden spotlights, a modern glass skyscraper city skyline glowing behind it, a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt, dark navy jeans, plain white sneakers without logos — standing proudly beside the car with a confident happy grin, sparkling dreamlike glow and light rays around, aspirational cinematic mood, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s08.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.38
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s08.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.3
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s08b.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch01_s09",
+      "image_file": "chapters/01/scenes/ch01_s09.png",
+      "audio_file": "chapters/01/audio/ch01_b09.mp3",
+      "characters": [
+        "shaoyi",
+        "jihan",
+        "teacher",
+        "friend"
+      ],
+      "outfit_state": "shaoyi default; jihan uniform-glasses; teacher formal",
+      "props": [
+        "exam paper bundle"
+      ],
+      "camera_and_geography": "bright classroom morning, wide interior; teacher at front, jihan coughing first-row corner, shaoyi energetic at right back row",
+      "narration": "क्लास में घुसते ही मेरे बेस्ट फ्रेंड ली हुई कुन ने पूछा — भाई, कल तो तुझे भयंकर सर्दी थी, आज तू इतना चार्ज्ड अप कैसे लग रहा है? इससे पहले कि मैं कुछ बोलता, हमारी खड़ूस क्लास टीचर पेपर्स का मोटा बंडल लेकर आ गईं। सब रेडी हो जाओ, ये तुम्हारा लास्ट हाई स्कूल एग्जाम है! तभी फर्स्ट रो के कोने से तेज खांसने की आवाज़ आई। वो थी हमारी क्लास टॉपर श्याओ जिहान — बड़े चश्मे और ढीली यूनिफॉर्म में अपना चेहरा छुपाए रखती थी। बचपन में ही अनाथ हो गई थी, और क्लास वाले उसे बदसूरत लड़की बुलाते थे।",
+      "image_prompt": "Wide interior shot of a bright classroom during morning: a strict middle-aged Chinese female teacher with hair in a tight bun and small glasses standing at the front holding a thick bundle of exam papers, rows of desks with teenage students in loose navy school uniforms, in the first row corner a shy thin teenage girl with long straight dark hair and oversized round glasses coughing into her hand, in the right back row a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt sitting upright full of energy unlike the others, warm morning light through big windows, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s09.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s09.png",
+          "fx": 0.35,
+          "fy": 0.55,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch01_s10",
+      "image_file": "chapters/01/scenes/ch01_s10.png",
+      "audio_file": "chapters/01/audio/ch01_b10.mp3",
+      "characters": [
+        "shaoyi",
+        "jihan"
+      ],
+      "outfit_state": "shaoyi default; jihan uniform-glasses",
+      "props": [
+        "small medicine packet"
+      ],
+      "camera_and_geography": "classroom first row; he stands beside her desk offering the packet; students blurred behind",
+      "narration": "टीचर ने तरस खाकर कहा — श्याओ श्याओ, तुम मेडिकल रूम चली जाओ, इस सर्दी से तुम्हारे मार्क्स खराब हो जाएंगे। तभी मैं पीछे की बेंच से खड़ा हुआ और दमदार आवाज़ में बोला — मैम, मेरे पास सर्दी की एक ऐसी सुपर दवा है जिससे खांसी तुरंत रुक जाएगी! पूरी क्लास की नज़रें एक साथ मुझ पर टिक गईं। पर मुझे किसी की परवाह नहीं थी। मैं चौड़ी मुस्कान के साथ पहली बेंच की तरफ चल दिया — हाथ में वो जादुई दवा का पैकेट। दिमाग में आइडिया घूम रहा था: सुबह एक कैप्सूल खाया था, एक बचा है — अगर ये दवा दूसरों पर भी चल गई, तो भाई करोड़पति तय!",
+      "image_prompt": "Classroom first row close two-shot: a shy teenage Chinese girl (original character, consistent design): long straight dark hair, oversized round glasses, loose navy school uniform sitting at a desk coughing behind her hand, looking up startled, while a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt stands beside her desk offering a small medicine packet with a warm confident smile, blurred students watching in the background, warm morning classroom light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s09.png",
+          "fx": 0.72,
+          "fy": 0.5,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.42
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s10.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.05,
+          "motion": "pull_out",
+          "weight": 0.58
+        }
+      ]
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch01_s11",
+      "image_file": "chapters/01/scenes/ch01_s11.png",
+      "audio_file": "chapters/01/audio/ch01_b11.mp3",
+      "characters": [
+        "shaoyi",
+        "jihan"
+      ],
+      "outfit_state": "jihan uniform-revealed (glasses off on desk); shaoyi default",
+      "props": [
+        "glasses on desk",
+        "thick notebook",
+        "blank exam paper"
+      ],
+      "camera_and_geography": "classroom desk moment; her hair aside revealing the delicate face, blushing; his stunned face; notebook being placed",
+      "narration": "पूरी क्लास की घूरती आंखों के बीच मैंने जिहान को पैकेट बढ़ाया — ये लो, ये दवा बहुत कमाल की है, मैंने भी सुबह यही खाई थी। जिहान एक पल के लिए सुन्न पड़ गई। शर्माते हुए उसने सिर थोड़ा ऊपर उठाया और मुझ जैसे लंबे लड़के को देखकर उसका चेहरा एकदम लाल हो गया। उसने धीरे से थैंक यू कहा — और जैसे ही सिर हिलाया, उसके लंबे बाल साइड में हट गए। खांसी की वजह से उसका चश्मा डेस्क पर रखा था — और बस एक पल के लिए उसका असली चेहरा मेरे सामने आ गया। दूध जैसी गोरी स्किन, कमल के फूल जैसा नाजुक चेहरा! मेरी आंखें फटी की फटी रह गईं — क्या यही वो बदसूरत लड़की है? क्या क्लास के सारे लड़के अंधे हो गए हैं?",
+      "image_prompt": "Classroom desk moment: a shy beautiful teenage Chinese girl with long straight dark hair swept aside revealing a delicate lotus-like face with milk-white skin, blushing deeply tomato-red, her big round glasses resting on the desk, one hand placing a thick closed notebook on the desk of a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt who sits at the desk with a stunned surprised expression looking up at her, a blank exam paper on the desk, warm classroom light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s10.png",
+          "fx": 0.42,
+          "fy": 0.45,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.42
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s11.png",
+          "fx": 0.42,
+          "fy": 0.4,
+          "zoom0": 1.35,
+          "motion": "push_in",
+          "weight": 0.58
+        }
+      ]
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch01_s12",
+      "image_file": "chapters/01/scenes/ch01_s11.png",
+      "audio_file": "chapters/01/audio/ch01_b12.mp3",
+      "characters": [
+        "shaoyi",
+        "jihan"
+      ],
+      "outfit_state": "jihan uniform-revealed; shaoyi default",
+      "props": [
+        "blank exam paper",
+        "pen"
+      ],
+      "camera_and_geography": "exam desk crops: blank paper close-up then him at desk in classroom",
+      "narration": "टीचर बोलीं — शाऊई, अपनी सीट पर जाकर एग्जाम की तैयारी करो। मैंने पैकेट धीरे से उसकी डेस्क पर रखा। रास्ते में बेस्ट फ्रेंड ली हुई कुन ने थम्स अप दिखाया — भाई तू तो महान है! पर मेरा ध्यान तो जिहान के चेहरे पर अटका था। अगर वो अच्छे कपड़े पहन ले तो बड़ी-बड़ी हीरोइनों को फेल कर दे। फिर एग्जाम शुरू हुआ — और दस मिनट में मेरी हवा निकल गई। इंग्लिश का पेपर देखकर दिमाग घूम गया। सिस्टम दिन में एक बार ही चलता है, और एग्जाम इतने सारे! पूरे दो घंटे सोचता रहा — पेपर कोरा का कोरा, बस नाम लिखा था। घंटी बजी और मेरा खाली पेपर जमा हो गया।",
+      "image_prompt": "(virtual-cut beat; uses ch01_s11 crops of the blank exam paper on the desk and ch01_s09 crops of him at his classroom desk)",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s11.png",
+          "fx": 0.5,
+          "fy": 0.72,
+          "zoom0": 1.35,
+          "motion": "push_in",
+          "weight": 0.45
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s09.png",
+          "fx": 0.72,
+          "fy": 0.48,
+          "zoom0": 1.3,
+          "motion": "pull_out",
+          "weight": 0.55
+        }
+      ]
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch01_s13",
+      "image_file": "chapters/01/scenes/ch01_s11.png",
+      "audio_file": "chapters/01/audio/ch01_b13.mp3",
+      "characters": [
+        "shaoyi",
+        "jihan"
+      ],
+      "outfit_state": "jihan uniform-revealed; shaoyi default",
+      "props": [
+        "thick notebook",
+        "blank exam paper"
+      ],
+      "camera_and_geography": "notebook gift moment; wide then notebook/hands close then his face",
+      "narration": "मैं माथा पकड़कर बैठा था कि सामने कोई खड़ा हो गया — श्याओ जिहान! बड़े चश्मे वापस पहने, वही पुराना भेष। वो हिचकिचाते हुए बोली — दवा के लिए थैंक यू... मैंने देखा तुम्हारा पेपर खाली रह गया, ये लो, तुम्हारे काम आएगा। चेहरा टमाटर जैसा लाल! उसने हड़बड़ाकर एक मोटी नोटबुक मेरी डेस्क पर रखी और बिना जवाब सुने वहां से भाग गई। वो उसकी इंग्लिश की नोटबुक थी — क्या ये प्यार की पहली निशानी है? मैंने नोटबुक संभालकर बैग में रखी और ठान लिया — अब मुझे भी टॉप कॉलेज जाना है, जिहान के साथ! तभी दोस्त बोला — चल ब्रांड गोल्ड पी लेते हैं — और बस, मेरे दिमाग की बत्ती जल उठी... इस आइडिया ने सब कुछ बदल दिया। आगे की कहानी अगले एपिसोड में!",
+      "image_prompt": "(virtual-cut beat; uses ch01_s11 crops: wide gift moment, notebook and hands close-up, his face)",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/ch01_s11.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.32
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s11.png",
+          "fx": 0.45,
+          "fy": 0.66,
+          "zoom0": 1.35,
+          "motion": "push_in",
+          "weight": 0.34
+        },
+        {
+          "image_file": "chapters/01/scenes/ch01_s11.png",
+          "fx": 0.66,
+          "fy": 0.42,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.34
+        }
+      ]
+    }
+  ],
+  "sub_shot_policy": "Per user feedback 2026-12-13: no single image dwells >15s; each beat splits into 2-3 sub-shots (distinct angles or virtual cuts with different crop focus and Ken Burns direction, ~8% zoom). Build speed 1.0x (time is not reduced)."
+}

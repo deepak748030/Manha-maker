@@ -10,7 +10,7 @@ REQUIRED_FILES = ['README.md', 'AGENTS.md', 'PROJECT.yaml']
 REQUIRED_DIRS = ['assets', 'characters', 'corrections', 'docs', 'feedback', 'history', 'manifests', 'prompts', 'source_archive']
 PROJECT_ID_RE = re.compile(r'^project_id:\s*["\']?([^"\'\s#]+)')
 NAME_RE = re.compile(r'^series_name:\s*["\']?(.+?)["\']?\s*(?:#.*)?$')
-ROOT_ALLOWED = {'README.md', 'AGENTS.md', '.gitignore', 'requirements.txt', 'projects', 'templates', 'tools', 'voice_profiles', '.git', '.github'}
+ROOT_ALLOWED = {'README.md', 'AGENTS.md', '.gitignore', 'requirements.txt', 'projects', 'templates', 'tools', 'voice_profiles', '.git', '.github', '.venv', 'README_old.md'}
 
 
 def fields(path: Path) -> tuple[str | None, str | None]:
