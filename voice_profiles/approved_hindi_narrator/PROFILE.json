@@ -1,0 +1,20 @@
+{
+  "profile_id": "approved-hindi-narrator-2026-12-10",
+  "display_name": "User-approved Hindi narration voice",
+  "language": "hi-IN",
+  "voice_id_session": "voice-13",
+  "voice_id_portable": false,
+  "user_approved": true,
+  "approval_scope": "Use the same voice across chapters and, where the language/tool supports it, across all manhua projects.",
+  "approval_evidence": "User selected the fresh Hindi narration audition and explicitly approved the 17.56-second confirmation sample.",
+  "approved_reference_sample": {
+    "file": "approved_voice_reference.wav",
+    "duration_seconds": 17.56,
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "bytes": 842958,
+    "sha256": "347f935b8d8507532922f951eba8f0e400c9a7db69eb1b0192a6a65a592a0dde"
+  },
+  "portability_note": "The voice_id is session-specific. In a future session, play this user-approved reference and re-audition for a close match. Ask before substituting if the exact voice is unavailable.",
+  "not_approved": ["voice-12 (auto-assigned after a skipped choice; never used)"]
+}

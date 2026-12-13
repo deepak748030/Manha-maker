@@ -1,0 +1,53 @@
+{
+  "folder_hierarchy": {
+    "manhua": {
+      "id": "1IGriN_xVxxpw0nLUV-8RMDcxJw0iZi2Q",
+      "url": "https://drive.google.com/drive/folders/1IGriN_xVxxpw0nLUV-8RMDcxJw0iZi2Q",
+      "children": {
+        "part 51-55": {
+          "id": "1nloIRfmsq9pkxanR_tUeK3R2tS5NJgsJ",
+          "url": "https://drive.google.com/drive/folders/1nloIRfmsq9pkxanR_tUeK3R2tS5NJgsJ",
+          "files": [
+            {
+              "name": "Chapters_51-55_Hindi_Full_1080p_1.15x_UserCorrections_v2.mp4",
+              "id": "114sgmzBVCZiAurwYNr4nseTUne-GBwBR",
+              "mime_type": "video/mp4",
+              "bytes": 271294657,
+              "url": "https://drive.google.com/file/d/114sgmzBVCZiAurwYNr4nseTUne-GBwBR/view?usp=drivesdk",
+              "sha256_local_source": "4fbeaee51545af4a25474f68f92002d109d9f653d66a037fde9a39ff72190cb1"
+            },
+            {
+              "name": "YouTube_Thumbnail_51-55.jpg",
+              "id": "1y-_g_3h3joZ3RRGK4N76chSjafQ6bhLe",
+              "mime_type": "image/jpeg",
+              "bytes": 787122,
+              "url": "https://drive.google.com/file/d/1y-_g_3h3joZ3RRGK4N76chSjafQ6bhLe/view?usp=drivesdk"
+            },
+            {
+              "name": "YouTube_Title_Description_Tags_51-55.txt",
+              "id": "1SXxy9oxXuXDhLFcKskb0v1cjFQj4mUyJ",
+              "mime_type": "text/plain",
+              "bytes": 2098,
+              "url": "https://drive.google.com/file/d/1SXxy9oxXuXDhLFcKskb0v1cjFQj4mUyJ/view?usp=drivesdk"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "previous_video_45_50": {
+    "url": "https://youtu.be/uhzM38DsknQ?si=ZfWhOwefWUE4n8w0",
+    "user_confirmed_range": "45-50"
+  },
+  "style_reference_thumbnail": {
+    "name": "YouTube_Thumbnail_45-50.jpg",
+    "id": "1x0ECQFFco2CXfPUcqTArJhVgOd_JCZgK",
+    "url": "https://drive.google.com/file/d/1x0ECQFFco2CXfPUcqTArJhVgOd_JCZgK/view?usp=drivesdk"
+  },
+  "notes": [
+    "The 51-55 corrected master was uploaded only after the user explicitly requested it.",
+    "No previous 45-50 master or its metadata was replaced.",
+    "No YouTube Studio title/description edit or publish was performed; the metadata text is prepared for copy/paste.",
+    "The master SHA-256 is for the preserved local source file. The Drive listing was verified for filename and size; the remote file was not downloaded again for independent byte-for-byte SHA-256 comparison."
+  ]
+}

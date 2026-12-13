@@ -1,0 +1,26 @@
+{
+  "video": "/home/user/output/sterling_part2/full_51_55/Chapters_51-55_Hindi_Full_1080p_1.15x.mp4",
+  "sample_count": 160,
+  "chapters": [
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "fps": 25,
+  "speed": 1.15,
+  "scene_sample_method": "one frame at the scheduled midpoint of every scene after 1.15x timeline mapping",
+  "scene_review_sheets": [
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_01.jpg",
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_02.jpg",
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_03.jpg",
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_04.jpg",
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_05.jpg",
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_06.jpg",
+    "/home/user/output/sterling_part2/full_51_55/combined_scene_review_07.jpg"
+  ],
+  "join_sample_count": 18,
+  "join_review_sheet": "/home/user/output/sterling_part2/full_51_55/combined_chapter_joins_review.jpg",
+  "unique_extracted_frame_count": 178
+}

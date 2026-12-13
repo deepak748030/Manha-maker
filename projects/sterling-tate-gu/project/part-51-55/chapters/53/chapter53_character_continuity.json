@@ -1,0 +1,20 @@
+{
+  "chapter": 53,
+  "purpose": "Lock character appearance and wardrobe across the fresh Chapter 53 illustrations.",
+  "shawn": {
+    "age_presentation": "adult young man",
+    "hair_and_face": "tousled black hair; retain the same facial features and athletic build as fresh scene_003.png",
+    "wardrobe_by_location": {
+      "chapter_53_hotel_scenes_001_037": "For hotel-morning scenes, preserve the approved bare torso, dark navy/charcoal floral knee-length sleep shorts, and dark house slippers shown in fresh scene_003.png.",
+      "chapter_53_gu_family_home_scenes_038_045": "Fully clothed in the established charcoal hoodie and dark long trousers, with suitable footwear. Do not show a bare torso, underwear, or an unclothed appearance in the family home."
+    },
+    "do_not_vary": ["do not carry hotel sleepwear into the Gu family home", "keep each location's wardrobe stable across consecutive scenes", "follow any explicit user-approved clothing correction"],
+    "transition_rule": "The hotel outfit ends when the story moves to the Gu family home in scene_038; Shawn changes to the established charcoal hoodie and dark trousers for scenes_038–045 and subsequent home scenes."
+  },
+  "gu_qingwan": {
+    "hair_and_face": "dark hair in an elegant low bun; same mature, poised appearance as fresh scene_003.png",
+    "locked_wardrobe": "cream blazer over a muted sage-green blouse with understated jewelry"
+  },
+  "approved_continuity_reference": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_003.png",
+  "reference_policy": "Use existing images only as appearance/continuity references. Every final scene image must be newly generated."
+}

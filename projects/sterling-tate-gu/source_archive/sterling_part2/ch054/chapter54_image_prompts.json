@@ -1,0 +1,122 @@
+{
+  "chapter": 54,
+  "style": "Wide 16:9 semi-realistic Japanese manhwa/webtoon illustration matching the established light, clean Chapter 45–46 look: crisp fine linework, expressive faces, gentle warm cinematic lighting, polished contemporary Chinese setting, muted cream/wood palette, detailed but uncluttered composition. Full-bleed image, no border, no text, no captions, no speech bubbles, no logos, no watermark. Keep the supplied character references consistent; use them for appearance only, not their background. Approved mobility-aid continuity: whenever Gu Tianwei uses a wheelchair, use the same compact black/charcoal powered electric wheelchair with a visible joystick on the same armrest, black seat/back, enclosed solid rear motor-wheel housings, small front casters and footrests. Never use a manual chair with large spoked rear wheels or hand rims.",
+  "scenes": [
+    {
+      "scene": "001",
+      "storybeat": "Pingsheng visits the recovered Gu Tianwei",
+      "image_prompt": "Wide establishing shot in the elegant Gu family villa living room: Gu Pingsheng, a mature man in a dark three-piece suit, has just entered and looks with concern at his father Gu Tianwei, an older salt-and-pepper-haired man with glasses in a beige knit sweater, who stands carefully beside a wheelchair using a cane. Cream walls, tall windows, polished wood, no fireplace. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png.Keep the same black/charcoal powered electric wheelchair parked beside Gu Tianwei; it must match the approved chair reference, with a joystick, enclosed solid rear motor wheels, small front casters and footrests, not a spoked manual chair."
+    },
+    {
+      "scene": "002",
+      "storybeat": "Pingsheng asks who the healer was",
+      "image_prompt": "Medium two-shot: Gu Pingsheng leans forward with sincere curiosity, asking his seated father about the remarkable young healer; Gu Tianwei listens with a pleased, relaxed expression, cane beside his chair. Same Gu villa living room, warm daylight. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png."
+    },
+    {
+      "scene": "003",
+      "storybeat": "Tianwei proudly credits Qingwan",
+      "image_prompt": "Gu Tianwei smiles proudly and gestures toward a framed family photograph on a side table, indicating his daughter found the healer; Gu Pingsheng watches, surprised. Keep both men in the same elegant living room, beige sweater and dark suit consistent. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png, gu_qingwan_anchor.png."
+    },
+    {
+      "scene": "004",
+      "storybeat": "Pingsheng is puzzled by Qingwan’s connections",
+      "image_prompt": "Close-medium reaction of Gu Pingsheng in his dark suit, eyebrows raised in genuine surprise as he asks how quiet, reserved Qingwan could know such a skilled healer; father is softly visible in the background. Same warm cream villa interior. References: gu_pingsheng_anchor.png, gu_tianwei_anchor.png, gu_qingwan_anchor.png."
+    },
+    {
+      "scene": "005",
+      "storybeat": "Tianwei recounts the meeting with Sean",
+      "image_prompt": "Warm recollection scene: Gu Tianwei practices standing with one hand against a wall while young Sean in a charcoal hoodie calmly supports him at the elbow; Qingwan watches hopefully from the doorway. Use a soft warm memory tone but keep it one coherent realistic scene, not a collage. References: gu_tianwei_anchor.png, sean_hoodie_anchor.png, gu_qingwan_anchor.png, /home/user/output/sterling_part2/ch053/borderless_1280x720/scene_093.png."
+    },
+    {
+      "scene": "006",
+      "storybeat": "Pingsheng hears Sean was mistreated",
+      "image_prompt": "Gu Pingsheng's expression turns grave and angry as he hears that a young healer was driven away; one hand tightens into a restrained fist, Gu Tianwei looks disappointed beside him. Same positions and outfits, warm villa interior. References: gu_pingsheng_anchor.png, gu_tianwei_anchor.png."
+    },
+    {
+      "scene": "007",
+      "storybeat": "Pingsheng condemns Tang Shuyu and recalls refusing marriage",
+      "image_prompt": "Medium close-up of Gu Pingsheng speaking firmly, shoulders squared and face stern, while his father listens; the topic is an arrogant woman from the Tang family, but do not depict her in this frame. Same Gu villa room, subdued warm palette. References: gu_pingsheng_anchor.png, gu_tianwei_anchor.png."
+    },
+    {
+      "scene": "008",
+      "storybeat": "Tianwei protests as Pingsheng recalls the old proposal",
+      "image_prompt": "Two-shot: Gu Tianwei frowns and raises one hand in protest, while Gu Pingsheng calmly reminds him of the old marriage proposal; the father looks caught off guard. Preserve their established faces, outfits and positions. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png."
+    },
+    {
+      "scene": "009",
+      "storybeat": "Pingsheng says Qingwan prevented the match",
+      "image_prompt": "Gu Pingsheng explains emphatically, pointing gently toward the family portrait of Qingwan; Gu Tianwei looks sheepish and avoids eye contact. No actual flashback or text. Same elegant living room, consistent warm lighting. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png, gu_qingwan_anchor.png."
+    },
+    {
+      "scene": "010",
+      "storybeat": "Tianwei gets riled up and reaches for his chair",
+      "image_prompt": "Comedic action beat: Gu Tianwei, offended and grumbling, grips his cane and turns toward his wheelchair as if to get up and scold his son; Gu Pingsheng looks alert but not frightened. Family members glance over from the room. Safe, lighthearted, no striking or injury. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png.Gu Tianwei turns toward his one consistent black/charcoal powered electric wheelchair and grips the armrest/joystick as he gets riled up; keep the joystick, enclosed motor wheels and small front casters visible. Do not depict a manual spoked wheelchair."
+    },
+    {
+      "scene": "011",
+      "storybeat": "Father and son trade playful challenges",
+      "image_prompt": "Gu Pingsheng holds both palms up in a pleading gesture, trying to calm his father; Gu Tianwei points his cane theatrically and challenges him to come closer. A humorous family moment, no physical contact or harm. Same villa interior. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png.Gu Tianwei remains seated in the exact same black/charcoal powered electric wheelchair as scenes 001 and 010; preserve the joystick and solid enclosed drive wheels, no manual hand rims."
+    },
+    {
+      "scene": "012",
+      "storybeat": "The electric wheelchair starts after Pingsheng",
+      "image_prompt": "Dynamic wide shot in the villa hall: Gu Tianwei rides his electric wheelchair forward with determined comic energy while Gu Pingsheng in a dark suit turns and starts running away; relatives react in surprise. Clear safe spacing, no collision. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png.Gu Tianwei rides the exact same compact black/charcoal powered electric wheelchair from scenes 001, 010 and 011; visibly include the armrest joystick, enclosed solid rear motor wheels, small front casters and footrests; no manual spoked wheels."
+    },
+    {
+      "scene": "013",
+      "storybeat": "Pingsheng dodges as the chair follows",
+      "image_prompt": "Wide lively pursuit through the spacious cream-and-wood hall: Gu Pingsheng darts around a sofa while Gu Tianwei steers the electric wheelchair after him; family members watch, amused and startled. No crash, no injury, preserve room continuity. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png.Continue with the exact same powered wheelchair model, black/charcoal body, joystick on the same armrest, enclosed rear drive wheels and small front casters; no change to a manual wheelchair or wheel layout."
+    },
+    {
+      "scene": "014",
+      "storybeat": "Family steps in and Pingsheng apologizes",
+      "image_prompt": "Several adult relatives gently pause the wheelchair and mediate; Gu Pingsheng stands with a respectful apologetic bow while Gu Tianwei still looks grumpy but is calming down. Warm humorous family tone, no one is struck. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png.Relatives gently pause Gu Tianwei in the same exact powered electric wheelchair; preserve the black/charcoal frame, joystick, enclosed solid motor wheels and footrests; no manual spoked chair."
+    },
+    {
+      "scene": "015",
+      "storybeat": "Pingsheng asks where Qingwan went",
+      "image_prompt": "Gu Pingsheng asks a question with a cautious, conciliatory expression; Gu Tianwei gestures toward the front entrance, explaining that Qingwan went to give a reward to his newly claimed younger brother. Same living room, stable positions and outfits. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png, gu_qingwan_anchor.png."
+    },
+    {
+      "scene": "016",
+      "storybeat": "Tianwei says Sean is his brother",
+      "image_prompt": "Gu Tianwei matter-of-factly points to himself with a proud smile as he declares Sean his brother; Gu Pingsheng looks completely baffled, one eyebrow raised. Family members exchange confused glances. Same villa interior. References: gu_tianwei_anchor.png, gu_pingsheng_anchor.png, sean_hoodie_anchor.png."
+    },
+    {
+      "scene": "017",
+      "storybeat": "Qingwan arrives with Sean",
+      "image_prompt": "The villa doorway opens and Gu Qingwan enters beside Sean; she wears the same cream blazer and muted teal blouse with a neat low bun, Sean is a young black-haired man in a charcoal hoodie and dark trousers. Gu Pingsheng turns toward them in surprise. References: gu_qingwan_anchor.png, sean_hoodie_anchor.png, gu_pingsheng_anchor.png."
+    },
+    {
+      "scene": "018",
+      "storybeat": "Tianwei greets Sean as his brother",
+      "image_prompt": "Gu Tianwei swiftly rolls his electric wheelchair toward Sean and warmly clasps Sean's hand, delighted; Sean looks politely surprised, Qingwan stands close by, Pingsheng and relatives stare. Keep Sean in charcoal hoodie and Gu Tianwei in beige sweater. References: gu_tianwei_anchor.png, sean_hoodie_anchor.png, gu_qingwan_anchor.png.Gu Tianwei rolls in his exact same black/charcoal powered electric wheelchair used in scenes 001 and 010–014; keep the joystick/control, enclosed motorized rear wheels, small front casters, seat, armrests and footrests identical; no manual wheels."
+    },
+    {
+      "scene": "019",
+      "storybeat": "Family realizes the expert is very young",
+      "image_prompt": "Reaction-focused group shot: the Gu family look astonished at the young black-haired Sean in a hoodie, who stands calmly beside Qingwan; Gu Tianwei beams with pride. The imagined elderly master is not shown. Same mansion living room. References: sean_hoodie_anchor.png, gu_qingwan_anchor.png, gu_tianwei_anchor.png."
+    },
+    {
+      "scene": "020",
+      "storybeat": "Pingsheng respectfully calls Sean senior",
+      "image_prompt": "Gu Pingsheng extends a respectful handshake toward Sean and bows slightly, grateful; Sean, a youthful man in a charcoal hoodie, looks modest. Gu Tianwei and Qingwan watch. Keep expressions natural, no text or title. References: gu_pingsheng_anchor.png, sean_hoodie_anchor.png, gu_tianwei_anchor.png, gu_qingwan_anchor.png."
+    },
+    {
+      "scene": "021",
+      "storybeat": "Sean gently corrects the formality",
+      "image_prompt": "Sean gently withdraws his hand with a friendly, slightly embarrassed smile and an open palm, explaining that he simply helped; Pingsheng looks uncertain but respectful. Close-medium composition in the same villa. References: sean_hoodie_anchor.png, gu_pingsheng_anchor.png."
+    },
+    {
+      "scene": "022",
+      "storybeat": "Sean points out the generational confusion",
+      "image_prompt": "Warm comedic closing group shot: Sean gestures lightly between Gu Tianwei, Qingwan and Pingsheng while explaining the mixed-up family titles; Tianwei looks stubbornly proud, Qingwan smiles, Pingsheng is bewildered, relatives chuckle. Same character designs and living room. References: sean_hoodie_anchor.png, gu_tianwei_anchor.png, gu_pingsheng_anchor.png, gu_qingwan_anchor.png."
+    }
+  ],
+  "continuity_references": [
+    "/home/user/uploads/Screenshot_20261213_175249.jpg",
+    "/home/user/uploads/Screenshot_20261213_175240.jpg",
+    "/home/user/output/sterling_part2/ch054/refs/gu_tianwei_anchor.png",
+    "/home/user/output/sterling_part2/ch054/refs/gu_pingsheng_anchor.png"
+  ]
+}

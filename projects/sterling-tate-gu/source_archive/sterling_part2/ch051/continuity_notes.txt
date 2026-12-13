@@ -1,0 +1,25 @@
+Chapter 51 continuity and assembly notes
+
+Voiceover draft is 5:09.22; 78 four-second visual slots produce 5:12, leaving approximately 2.8 seconds for natural end padding. Six long sections were joined with a short crossfade. Automated silencedetect at -38 dB found no silence >=0.8 s; listening and join QA still required.
+
+Scene files 001–024 are assets, not yet a locked chronological edit. Their numbering does not by itself establish narration timestamps; place each by its spoken event, particularly the phone and Gu-house visit, so the image doesn't precede the narration.
+
+Master living room anchor scene_001: Henry awake, seated in brown armchair left with cane; Grant standing center, Tiffany behind Grant, other suited man standing by brown sofa at right; cream walls and fireplace. Keep placement, costumes and furniture consistent until an explicit transition shows movement.
+
+scene_002.png was rejected because the right character changed apparent position independently. Use scene_002_fixed.png crop of anchor, subject to edit review. scene_008.png had an empty background armchair, implying Henry vanished; use scene_008_fixed.png screen-only insert subject to review. scene_013 is an exterior location cut; scene_014 is Gu's house and depicts a different elderly man, not Henry. Explicitly time return to Tate living room.
+
+scene_015–024: visual contact-sheet review finds consistent basic positions and furniture; check each at full resolution and match action to narration. Many images are very similar and need varied, narratively relevant close-ups without changing positions. Further assets and final video remain incomplete.
+
+The saved long prose script is an earlier version and differs from the actual audio because several speech sections had to be rephrased; transcribe/update final script from actual narrated text before using it as exact subtitles.
+
+25–34 contact review: reject 025 and 030 for review/replacement because Tiffany appears on the opposite side of Grant relative to the established wide shot. Check 034 at full size: phone ownership/hand is ambiguous. 026, 028, 031 are isolated close-ups; verify against character reference and camera geography. These assets still need audio timing and listening review; do not present as final video.
+
+35–44 contact-sheet review: 039 and 040 place Sean in visibly different rooms. Reject 039 pending replacement; 040 and 042 use similar bedroom context but need full-size consistency review. 036 phone handoff is visually unclear; reject pending replacement or insert a close-up to make the transfer explicit. Keep Henry in his seated position for the call. Generated scene numbers are asset IDs and not fixed four-second chronology.
+
+45–54 review: Sean bedroom 040/045–049 is consistent in outfit, window, bed, desk and phone placement. 052 incorrectly places the fireplace directly behind Henry rather than to his right; reject for continuity. Check 054 against wider shot before selection. 050, 051, 053 hold the established room layout. Image generation reached turn cap; scene sequence and complete edit still unfinished.
+
+User requested removal of all inconsistent white/black borders and consistent styling. For all 66 existing asset variants a separate borderless_1280x720 version was created with identical 2% edge inset and 1280x720 aspect normalization. An automated edge check did not find predominantly white or black borders on those outputs; final manual review still required. Keep originals for safe revisions and use only checked borderless versions in final.
+55–64 contact review: 064 changes fireplace/wall decor with an added mirror; reject pending repair. Other images require final full-size/sequence check. 059 is a phone insert, not a change of Henry's location. More assets, exact timeline and final video remain unfinished.
+
+65–74 review: 069 and 071 move Tiffany to Grant's opposite side, reject. 073 close-up places fireplace behind Tiffany, inconsistent with locked wide shot; reject pending repair. 067 introduces an extra object on fireplace; hold for close inspection. Borderless versions made and automated edge check passed.
+Approximate audio montage boundaries from source audio durations before edge trimming/crossfades (final boundaries require waveform/listening check): 00:00 opening dispute, 00:49 phone-video reactions, 01:40 family visits Gu and reports back, 02:35 Tiffany apologizes and Henry discusses family business, 03:28 Tiffany reflects, 04:00 phone call through end 05:09. Image asset IDs are NOT the montage order. In particular shots 039–054 belong predominantly near the final phone call, not their numbered timestamps.

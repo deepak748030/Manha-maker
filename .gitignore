@@ -1,0 +1,41 @@
+# Private conversation upload archive is isolated per manhua and contains sensitive UI/source references.
+/projects/*/private_archive/
+
+# Rebuild outputs and raw production media: keep outside ordinary Git history.
+**/__pycache__/
+*.py[cod]
+*.mp4
+*.mp3
+*.wav
+*.flac
+*.aac
+/raw_media/
+**/frames/
+**/audio/
+**/audio_segments/
+**/regen_user_feedback/
+**/borderless_1280x720/
+
+# Local machine/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+
+# Explicitly allow only a short, user-approved narrator reference sample (never auto-assigned voice output).
+!projects/
+!projects/*/
+!projects/*/audio/
+!projects/*/audio/voice_profile/
+!projects/*/audio/voice_profile/approved_voice_reference.wav
+!templates/manhua_project/audio/
+!templates/manhua_project/audio/voice_profile/
+!templates/manhua_project/audio/voice_profile/README.md
+!voice_profiles/
+!voice_profiles/*/
+!voice_profiles/*/approved_voice_reference.wav
+!voice_profiles/*/README.md
+!voice_profiles/*/PROFILE.json

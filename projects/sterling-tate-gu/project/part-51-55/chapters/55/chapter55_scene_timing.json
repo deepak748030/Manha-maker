@@ -1,0 +1,215 @@
+{
+  "chapter": 55,
+  "timing_basis": "actual duration of each voice-10 narration segment as reported by bundled FFmpeg",
+  "total_duration_seconds": 301.44,
+  "beats": [
+    {
+      "scene": "001",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_001.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_001.png",
+      "duration_seconds": 8.52,
+      "start_seconds": 0.0,
+      "end_seconds": 8.52
+    },
+    {
+      "scene": "002",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_002.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_002.png",
+      "duration_seconds": 13.24,
+      "start_seconds": 8.52,
+      "end_seconds": 21.76
+    },
+    {
+      "scene": "003",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_003.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_003.png",
+      "duration_seconds": 10.92,
+      "start_seconds": 21.76,
+      "end_seconds": 32.68
+    },
+    {
+      "scene": "004",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_004.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_004.png",
+      "duration_seconds": 11.24,
+      "start_seconds": 32.68,
+      "end_seconds": 43.92
+    },
+    {
+      "scene": "005",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_005.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_005.png",
+      "duration_seconds": 9.2,
+      "start_seconds": 43.92,
+      "end_seconds": 53.12
+    },
+    {
+      "scene": "006",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_006.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_006.png",
+      "duration_seconds": 9.2,
+      "start_seconds": 53.12,
+      "end_seconds": 62.32
+    },
+    {
+      "scene": "007",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_007.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_007.png",
+      "duration_seconds": 11.32,
+      "start_seconds": 62.32,
+      "end_seconds": 73.64
+    },
+    {
+      "scene": "008",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_008.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_008.png",
+      "duration_seconds": 11.08,
+      "start_seconds": 73.64,
+      "end_seconds": 84.72
+    },
+    {
+      "scene": "009",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_009.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_009.png",
+      "duration_seconds": 12.68,
+      "start_seconds": 84.72,
+      "end_seconds": 97.4
+    },
+    {
+      "scene": "010",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_010.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_010.png",
+      "duration_seconds": 10.04,
+      "start_seconds": 97.4,
+      "end_seconds": 107.44
+    },
+    {
+      "scene": "011",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_011.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_011.png",
+      "duration_seconds": 10.32,
+      "start_seconds": 107.44,
+      "end_seconds": 117.76
+    },
+    {
+      "scene": "012",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_012.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_012.png",
+      "duration_seconds": 11.4,
+      "start_seconds": 117.76,
+      "end_seconds": 129.16
+    },
+    {
+      "scene": "013",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_013.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_013.png",
+      "duration_seconds": 13.16,
+      "start_seconds": 129.16,
+      "end_seconds": 142.32
+    },
+    {
+      "scene": "014",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_014.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_014.png",
+      "duration_seconds": 14.92,
+      "start_seconds": 142.32,
+      "end_seconds": 157.24
+    },
+    {
+      "scene": "015",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_015.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_015.png",
+      "duration_seconds": 12.32,
+      "start_seconds": 157.24,
+      "end_seconds": 169.56
+    },
+    {
+      "scene": "016",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_016.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_016.png",
+      "duration_seconds": 10.92,
+      "start_seconds": 169.56,
+      "end_seconds": 180.48
+    },
+    {
+      "scene": "017",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_017.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_017.png",
+      "duration_seconds": 14.52,
+      "start_seconds": 180.48,
+      "end_seconds": 195.0
+    },
+    {
+      "scene": "018",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_018.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_018.png",
+      "duration_seconds": 10.92,
+      "start_seconds": 195.0,
+      "end_seconds": 205.92
+    },
+    {
+      "scene": "019",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_019.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_019.png",
+      "duration_seconds": 9.52,
+      "start_seconds": 205.92,
+      "end_seconds": 215.44
+    },
+    {
+      "scene": "020",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_020.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_020.png",
+      "duration_seconds": 11.92,
+      "start_seconds": 215.44,
+      "end_seconds": 227.36
+    },
+    {
+      "scene": "021",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_021.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_021.png",
+      "duration_seconds": 15.96,
+      "start_seconds": 227.36,
+      "end_seconds": 243.32
+    },
+    {
+      "scene": "022",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_022.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_022.png",
+      "duration_seconds": 10.72,
+      "start_seconds": 243.32,
+      "end_seconds": 254.04
+    },
+    {
+      "scene": "023",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_023.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_023.png",
+      "duration_seconds": 10.88,
+      "start_seconds": 254.04,
+      "end_seconds": 264.92
+    },
+    {
+      "scene": "024",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_024.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_024.png",
+      "duration_seconds": 12.36,
+      "start_seconds": 264.92,
+      "end_seconds": 277.28
+    },
+    {
+      "scene": "025",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_025.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_025.png",
+      "duration_seconds": 11.0,
+      "start_seconds": 277.28,
+      "end_seconds": 288.28
+    },
+    {
+      "scene": "026",
+      "audio_file": "/home/user/output/sterling_part2/ch055/audio_segments/scene_026.mp3",
+      "image_file": "/home/user/output/sterling_part2/ch055/frames/scene_026.png",
+      "duration_seconds": 13.16,
+      "start_seconds": 288.28,
+      "end_seconds": 301.44
+    }
+  ]
+}
