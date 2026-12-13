@@ -21,3 +21,11 @@
 - **QA result:** full decode PASS; 1920×1080 25 fps H.264 High + AAC 48 kHz stereo; video 396.76 s / audio 396.76 s; **A/V duration delta 0.00 s** (target ≤ 0.04 s). Human listen-through not performed by agent.
 - **GitHub media policy (user instruction):** images and videos are NOT committed to GitHub; only each character's reference/anchor images are committed (`characters/anchors/`). Scene PNGs, shot clips, audio, rendered mp4 and join frames stay in the workspace only (root .gitignore rules added). Checksums recorded in `manifests/chapter01_asset_manifest.json`.
 - **Note:** jihan's standalone anchors not generated this turn (10-image cap reached); scene images serve as appearance reference until her anchor batch.
+
+## 2026-12-13 — Drive delivery: chunked upload of Chapter 1 master
+
+- User asked for delivery on Google Drive in a folder named after the manga, uploaded in chunks.
+- Folder created: "Richest Man: Divine-Grade Reconstruct System" (Drive id 1OMtdOaiRmcRbhrRVC1Dy2mbre0ehHfBv).
+- Resumable/chunk-stream upload is not possible from this sandbox (egress to Google upload hosts is blocked; a resumable session was initiated but could not be streamed to). Chunked delivery was therefore done as two playable parts uploaded separately (each under the 100 MB per-upload cap).
+- Split point = exact shot/beat boundary at 192.96 s (b08|b09): part 1 = beats 1–8 (0:00–3:13), part 2 = beats 9–13 (3:13–6:37). A quick stream-copy split measured 0.12 s A/V delta on part 1 and was rejected; the delivered parts were rebuilt frame-exactly from the shot clips + per-beat audio segments (A/V delta 0.00 s on both, full decode PASS).
+- Uploaded: chapter01_hindi_v1_chunk1of2.mp4 (52,429,060 B, id 1sy09o3NjkJF0-BBG3f8DERzitYFLDlF7) and chapter01_hindi_v1_chunk2of2.mp4 (57,338,149 B, id 1gELpUAfMji-bXf-0BoW4n6TKzIeLB7Bo). Local full master remains the source of truth (sha in quality/chapter01_QA.json).
