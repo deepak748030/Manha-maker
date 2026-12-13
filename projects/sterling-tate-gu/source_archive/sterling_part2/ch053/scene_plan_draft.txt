@@ -1,0 +1,21 @@
+Chapter 53 visual plan — working draft
+
+Narration: 429.02 seconds. Target 108 unique 16:9 stills at an average 3.972 seconds each, full-bleed 1280x720. Keep the same illustrated/anime look as recent chapters. No borders, captions, legible phone/card text, logos, or watermarks. Every final scene must use a unique image.
+
+Continuity locks
+- Sean: adult Chinese young man, matching the face/hair reference at /home/user/output/sterling_part2/characters/Sean_Sterling/sean_room_window_clean.png. In the hotel sequence he wears simple dark floral sleep shorts and flip-flops; where the source says he is shirtless, depict this neutrally and non-suggestively. Hotel-room compositions should follow the beige room established in scenes 001–009.
+- Gu Qingwan: use scene_008_door_meeting.png as her face/outfit anchor. Elegant mature Chinese woman, low dark bun, cream blazer, muted teal blouse, understated jewelry; warm and composed.
+- Gu Tianwei: salt-and-pepper hair, glasses, clean-shaven, beige sweater and tan trousers. Gu Pingsheng: adult son, dark business suit. Reference: /home/user/output/sterling_part2/ch051/borderless_1280x720/scene_085.png.
+- Gu family residence should feel warm and orderly, with a simple wall suitable for Gu Tianwei to brace against while practicing standing.
+
+Sequence blocks
+001–009 — Sean reads Su Xinrou's odd messages, tosses the phone aside, sleeps, wakes to a knock, and opens the hotel door to Gu Qingwan. These nine selected, standardized frames are already in borderless_1280x720/; use scene_003_phone_toss_fixed.png as the source for final slot 003.
+010–020 — Gu Qingwan explains how she learned Sean's room; Sean jokes about giving a false address; they discuss the treatment payment and the forgotten bank card; she hands it over and teases him about forgetting it.
+021–034 — Sean tosses the card onto the bed, the two share an awkward pause, he offers water, she enters and accepts; casual conversation shifts from formal titles to nicknames.
+035–047 — “Gu Auntie” joke, name suggestions, Gu Qingwan's self-deprecating age remark, Sean's playful praise; her reaction and thoughts about his personality and the Tang family.
+048–062 — Sean notices his just-awakened appearance; Gu Qingwan asks about fitness; he explains poverty, donated tuition, work and food hardship; her response and regret at asking about his family.
+063–074 — Sean says he is an orphan; Gu Qingwan reflects on his hidden hardship and imagines his parents' pride; she invites him to live with the Gu family.
+075–090 — She explains the hotel's poor conditions, family support and strict household; Sean hesitates because he values freedom and has an unfinished task; the repeated acupuncture appointments make the move practical; he agrees to stay temporarily.
+091–108 — Arrival at the Gu residence; Gu Tianwei practices standing with the wall; relatives gather, Gu Pingsheng returns from abroad, recalls his father's lifelong disability and the accident in which he was saved; father and son exchange their blunt, affectionate lines.
+
+Generation status: all 108 scenes produced, standardized, and accepted as unique 1280x720 frames. Corrections to 013, 015, 017, 019, 029, 030, 041, 047, 054, and 078–080 pass. Scene 003 uses its fixed phone-toss version. Scenes 091–108 cover arrival at the Gu residence, Gu Tianwei practicing standing, relatives gathering, Gu Pingsheng's return, the memory of his father's sacrifice, and the blunt father-son exchange. Timing map: 108 equal slots totaling 429.02 seconds. Final render: Chapter_53_Review_Draft_V1.mp4. Full QA passed: 30 fps, 1280x720, 12,871 frames, embedded mono AAC narration, and all 216 sampled image-boundary checks passed. Use scene_008_door_meeting.png as Gu Qingwan's anchor and scene_085.png from Chapter 51 as the family-home reference.

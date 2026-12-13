@@ -1,0 +1,25 @@
+{
+  "chapter": 54,
+  "result": "PASS",
+  "video": "/home/user/output/sterling_part2/ch054/Chapter_54_Hindi_Final_UserCorrections.mp4",
+  "video_bytes": 16143789,
+  "target_duration_seconds": 267.24,
+  "container_duration_seconds": 267.25,
+  "video_frame_count": 6681,
+  "video_fps": 25,
+  "video_duration_seconds": 267.24,
+  "decoded_audio_duration_seconds": 267.221333,
+  "scene_count": 22,
+  "video_stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 285 kb/s, 25 fps, 25 tbr, 12800 tbn (default)",
+  "audio_stream": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s, start 0.024708 (default)",
+  "full_decode": "PASS",
+  "changed_scenes": [
+    "001",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "018"
+  ]
+}

@@ -1,0 +1,8 @@
+Chapter 53 Review Draft V1 — render QA
+Video file: /home/user/output/sterling_part2/ch053/Chapter_53_Review_Draft_V1.mp4
+Video: 1280x720, 30.000 fps, 12871 frames, 429.033333 seconds
+Audio source: 429.020s, 24000 Hz, 1 channel(s)
+Muxed decoded audio: 429.020s
+Image boundaries: 108 scenes, 216 start/end frame comparisons passed; MAE median 1.663, max 1.884
+Still QA: 108/108 images at 1280x720, all SHA-256 unique.
+Result: PASS

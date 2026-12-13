@@ -1,0 +1,11 @@
+Fresh Chapters 51–53 production — 54/55 beat workflow
+
+Scope: New 16:9 image and new voice-10 narration clip per story/narration beat; variable image holds match each clip runtime. Earlier frames and voiceovers are not used in the new videos.
+Beat counts: Chapter 51: 37; Chapter 52: 30; Chapter 53: 45.
+
+Chapter 51: COMPLETE — 37/37 fresh illustrations and 37/37 new voice clips. Final video: ch051/rebuild_54style/Chapter_51_Hindi_Rebuild.mp4. QA passed; 1280x720 H.264/AAC, 389.64 sec, full decode. Scene 017 uses the user-approved softened narration.
+
+Chapter 52: COMPLETE — 30/30 fresh illustrations and 30/30 new narration clips. Final video: ch052/rebuild_54style/Chapter_52_Hindi_Rebuild.mp4. Variable image holds match measured narration durations; 300.44 seconds, 1280x720 H.264/AAC, 30 beats; full-decode QA passed. Timing map: ch052/rebuild_54style/chapter52_scene_timing.json; QA: ch052/rebuild_54style/chapter52_QA_report.json.
+Chapter 53: COMPLETE — 45/45 fresh illustrations and 45/45 new narration clips. Final video: ch053/rebuild_54style/Chapter_53_Hindi_Rebuild.mp4. Variable image holds match measured narration durations; 447.72 seconds, 1280x720 H.264/AAC, 45 beats; full-decode QA passed. Timing map: ch053/rebuild_54style/chapter53_scene_timing.json; QA: ch053/rebuild_54style/chapter53_QA_report.json. Shawn's wardrobe is consistent across the chapter: bare torso, dark navy/charcoal floral sleep shorts and dark house slippers. Scenes 006, 010 and 013–020 were re-rendered for wardrobe continuity; the initially blocked scene 014 image succeeded on the user-approved retry. Continuity file: ch053/rebuild_54style/chapter53_character_continuity.json.
+
+The final Chapter 53 batch (scenes 041–045: images and narration) succeeded completely; the assembled 45-scene video passed full-decode QA.

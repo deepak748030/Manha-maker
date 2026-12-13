@@ -1,0 +1,36 @@
+{
+  "project": "Sterling/Tate/Gu Hindi manhwa recap",
+  "core_51_55": {
+    "Sean_Sterling": [
+      "anchors/source_refs/ch054/refs/sean_hoodie_anchor.png",
+      "anchors/core_characters/Sean_Sterling/sean_room_window_clean.png",
+      "anchors/core_characters/Sean_Sterling/sean_bed_clean.png"
+    ],
+    "Gu_Tianwei": [
+      "anchors/source_refs/ch054/refs/gu_tianwei_anchor.png",
+      "anchors/source_refs/visual_qc_refs/gu_tianwei_appearance_reference_crop.jpg"
+    ],
+    "Gu_Tianwei_powered_wheelchair": [
+      "anchors/source_refs/visual_qc_refs/electric_wheelchair_reference_crop.jpg"
+    ],
+    "Gu_Qingwan": [
+      "anchors/source_refs/ch054/refs/gu_qingwan_anchor.png"
+    ],
+    "Gu_Pingsheng": [
+      "anchors/source_refs/ch054/refs/gu_pingsheng_anchor.png"
+    ],
+    "Tate_family": [
+      "anchors/source_refs/ch051/rebuild_54style/refs/henry_tate_anchor.png",
+      "anchors/source_refs/ch051/rebuild_54style/refs/grant_tate_anchor.png",
+      "anchors/source_refs/ch051/rebuild_54style/refs/tiffany_tate_anchor.png",
+      "anchors/source_refs/ch051/rebuild_54style/refs/younger_brother_anchor.png"
+    ]
+  },
+  "additional_series_anchors": "anchors/core_characters/",
+  "rules": [
+    "Use character anchors for appearance, not as exact background copies.",
+    "Keep Gu Tianwei's chair powered electric; do not use manual/spoked chair references as the chair design.",
+    "In Gu-family-home scenes, Shawn is fully dressed in the charcoal hoodie and dark trousers.",
+    "Read CHARACTER_BIBLE.md and FEEDBACK_REGISTER.md before generating a frame."
+  ]
+}

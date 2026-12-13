@@ -1,0 +1,38 @@
+{
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "frame_total": 30253,
+  "duration_sec": 1008.4369166666668,
+  "scene_count": 254,
+  "audio_stats": [
+    {
+      "chapter": "51",
+      "source": "/home/user/output/sterling_part2/ch051/Chapter_51_Long_Voiceover_Draft.mp3",
+      "source_duration_sec": 309.2169166666667,
+      "trimmed_duration_sec": 309.2169166666667,
+      "head_trim_sec": 0.0,
+      "tail_trim_sec": 0.0,
+      "threshold_dbfs": -45.0
+    },
+    {
+      "chapter": "52",
+      "source": "/home/user/output/sterling_part2/ch052/Chapter_52_Hindi_Voiceover_Draft.mp3",
+      "source_duration_sec": 271.38,
+      "trimmed_duration_sec": 270.73,
+      "head_trim_sec": 0.31,
+      "tail_trim_sec": 0.34,
+      "threshold_dbfs": -45.0
+    },
+    {
+      "chapter": "53",
+      "source": "/home/user/output/sterling_part2/ch053/Chapter_53_Hindi_Voiceover_Draft.mp3",
+      "source_duration_sec": 429.02,
+      "trimmed_duration_sec": 428.49,
+      "head_trim_sec": 0.24,
+      "tail_trim_sec": 0.29,
+      "threshold_dbfs": -45.0
+    }
+  ],
+  "unique_image_hashes": 254
+}

@@ -1,0 +1,67 @@
+{
+  "chapter": 53,
+  "batch": "001-010",
+  "style": "Fresh wide 16:9 full-bleed semi-realistic Japanese manhwa/webtoon illustrations matching the clean warm Chapters 54–55 look: crisp fine linework, expressive natural faces, gentle cinematic lighting, polished hotel interiors in muted cream, wood and sage tones. Legacy Chapter 53 frames are appearance/continuity references only; create new compositions and never reuse a frame. No text, captions, speech bubbles, logos, borders or watermark.",
+  "scenes": [
+    {
+      "scene": "001",
+      "storybeat": "Shawn rereads Su Xinru's strange messages, wonders why she sent them, then sets his phone aside and goes to sleep",
+      "image_prompt": "Wide 16:9 full-bleed semi-realistic Japanese manhwa/webtoon illustration in a quiet hotel room at night. Shawn, a young adult with tousled black hair and an athletic build, is shirtless in dark floral sleep shorts, sitting on the bed as he reads a smartphone with a puzzled expression and begins to set it face-down on the bedside table. The phone screen shows only soft abstract light with no readable message or UI. His posture is relaxing as if he assumes the sender has returned home and he can sleep. Tasteful, nonsexual framing, warm lamp light, clean linework, no text or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_001_phone_messages.png"]
+    },
+    {
+      "scene": "002",
+      "storybeat": "Shawn is glad he did not return and avoids seeing the sender's false, affected face",
+      "image_prompt": "Wide 16:9 semi-realistic Japanese manhwa/webtoon illustration, same hotel bed and nighttime lighting. Shawn has turned onto his side beneath a light sheet, eyes closed and phone left face-down on the bedside table; a faint trace of relief and skepticism remains in his relaxed expression as he settles to sleep. Keep the scene quiet and grounded, no imagined person, flashback, thought bubble, readable phone screen, text or watermark. Tasteful nonsexual framing and consistent Shawn appearance.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_001_phone_messages.png"]
+    },
+    {
+      "scene": "003",
+      "storybeat": "The next morning Shawn opens his hotel door to a polished mature woman and is surprised to see Miss Gu",
+      "image_prompt": "Wide 16:9 full-bleed semi-realistic Japanese manhwa/webtoon illustration in a bright hotel corridor the next morning. Shawn, tousled black-haired and still shirtless in modest dark floral sleep shorts, opens his room door with a startled expression. Gu Qingwan stands outside: a poised mature East Asian woman with dark hair in a neat low bun, wearing an elegant cream blazer over a muted sage-green blouse and simple jewelry. She smiles politely while Shawn looks surprised to see her. Keep all framing tasteful and nonsexual, no legible room-number text, no captions or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_008_door_meeting.png"]
+    },
+    {
+      "scene": "004",
+      "storybeat": "Shawn asks how Miss Gu knew which hotel he was staying at",
+      "image_prompt": "Wide 16:9 semi-realistic Japanese manhwa/webtoon two-shot at the open hotel-room doorway. Shawn, in the same modest sleep shorts, looks curious and slightly astonished as he asks how she found him; Gu Qingwan, in a cream blazer and sage blouse with dark hair in a low bun, answers with a calm knowing smile. Warm morning light, crisp expressive faces, no readable signs or phone screen, no text, captions or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    },
+    {
+      "scene": "005",
+      "storybeat": "Gu Qingwan explains her grandfather told her where Shawn was and jokes that money can find a hotel room; Shawn jokes about a fake address",
+      "image_prompt": "Wide 16:9 full-bleed semi-realistic Japanese manhwa/webtoon illustration at the hotel doorway. Gu Qingwan smiles lightly as she explains how she located Shawn; Shawn responds with a teasing, amused expression, as if joking that he would have given a faraway false address. One coherent conversational moment, no split panels. Keep their outfits and faces consistent with the references. Any phone is plain with a blank screen; no readable text, captions or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    },
+    {
+      "scene": "006",
+      "storybeat": "Gu Qingwan says her father only wants to help; Shawn waves the offer away and says the family already paid him",
+      "image_prompt": "Wide 16:9 semi-realistic Japanese manhwa/webtoon illustration just inside the hotel-room doorway. Gu Qingwan speaks gently and earnestly, while Shawn gives a relaxed dismissive wave and a friendly half-smile, making clear he does not need anything more. Their exchange is warm and respectful, not tense. Maintain Gu's cream blazer and sage blouse and Shawn's simple sleepwear; crisp clean linework, no text or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    },
+    {
+      "scene": "007",
+      "storybeat": "Gu Qingwan asks about the payment and the forgotten bank card is brought up",
+      "image_prompt": "Wide 16:9 full-bleed semi-realistic Japanese manhwa/webtoon illustration in the same hotel room. Gu Qingwan playfully asks where the treatment payment is; Shawn laughs and opens one hand toward her, with a plain unmarked bank card resting visibly in his palm as they discuss the forgotten payment. The card has no logo, numbers or readable writing. Friendly expressions, consistent character designs, warm morning light, no text or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    },
+    {
+      "scene": "008",
+      "storybeat": "Gu Qingwan says Shawn left without taking the fee and her grandfather scolded her for neglecting their guest",
+      "image_prompt": "Wide 16:9 semi-realistic Japanese manhwa/webtoon illustration in the same hotel room. Gu Qingwan, poised in her cream blazer and sage blouse, explains with a slightly apologetic, amused smile that Shawn left without the payment and her grandfather scolded her. Shawn listens with a light grin; the plain bank card is visible between them, unmarked. Natural conversational staging, no readable text, captions or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    },
+    {
+      "scene": "009",
+      "storybeat": "Shawn promises to explain at the next checkup, glances at the card, and tosses it onto the bed",
+      "image_prompt": "Wide 16:9 full-bleed semi-realistic Japanese manhwa/webtoon illustration in the same hotel room. Shawn smiles and lightly flicks a plain unmarked bank card toward the bed behind him after only glancing at it, promising to explain things at the next checkup. Gu Qingwan watches with a fond smile. Capture one playful, harmless moment, not a collage; the card has no markings or readable text, no captions or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    },
+    {
+      "scene": "010",
+      "storybeat": "The room falls quiet and Shawn and Gu Qingwan look at each other",
+      "image_prompt": "Wide 16:9 semi-realistic Japanese manhwa/webtoon illustration in the hotel room just after a lively exchange. Shawn and Gu Qingwan pause and look at one another in an unexpected quiet, their expressions warm but slightly awkward. The plain bank card rests on the bed in the background. Soft morning light, intimate but fully respectful framing, consistent outfits and faces, no text, captions, logos or watermark.",
+      "continuity_references": ["/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_009_sean_surprised.png", "/home/user/output/sterling_part2/ch053/borderless_1280x720/scene_010_gu_explains_anchor.png"]
+    }
+  ]
+}

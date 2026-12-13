@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "manhua_id": "{{slug}}",
+  "chapter_id": "",
+  "scene_id": "scene_000",
+  "previous_scene_id": null,
+  "source_reference": "",
+  "characters": [
+    {
+      "character_id": "",
+      "approved_face_anchor": "",
+      "identity_traits": "",
+      "outfit_state": "",
+      "outfit_change_source_or_approval": "",
+      "screen_position": "",
+      "seat_or_standing_position": "",
+      "facing_direction": "",
+      "relative_left_right_reference": "vehicle | character | camera"
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "",
+      "vehicle_orientation": "",
+      "driver_character_id": "",
+      "steering_wheel_side": "left | right | not_applicable",
+      "road_driving_side": "left | right | not_applicable",
+      "passengers_by_seat": [],
+      "continuity_notes": ""
+    }
+  ],
+  "props": [],
+  "camera_and_geography": {
+    "camera_angle": "",
+    "screen_direction": "",
+    "location": "",
+    "room_or_vehicle_layout": ""
+  },
+  "story_supported_changes_from_previous_scene": [],
+  "unknowns_to_confirm_with_user": []
+}

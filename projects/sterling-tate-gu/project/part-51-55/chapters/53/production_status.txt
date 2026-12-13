@@ -1,0 +1,19 @@
+Chapter 53 production status — in progress
+
+Approval: User replied “Ok banana start karo” to the Chapter 53 planning proposal on 2026-12-10. Production is underway. Chapter 52 V2 remains uploaded and must not be re-uploaded.
+
+Source: Complete Chapter 53, “顾倾婉的邀约” (“Gu Qingwan's Invitation”), retrieved from ShuhaiGe pages 1 and 2. Fanq lists the source chapter as 2,517 Chinese characters.
+
+Hindi script: /home/user/output/sterling_part2/ch053/Chapter_53_Hindi_Script_Draft.txt. Current draft count: 5,798 Unicode characters including spaces and paragraph breaks (4,609 excluding all whitespace), 1,167 words. First two paragraphs were aligned to the successful TTS wording after the initial first-chunk attempt was declined.
+
+Narration: Generated with the previously approved voice-10. Six chunks are under /home/user/output/sterling_part2/ch053/audio/ (01a, 01b, and 02–05). Five 0.10-second crossfades; no added silence. Composite draft: /home/user/output/sterling_part2/ch053/Chapter_53_Hindi_Voiceover_Draft.mp3. Duration 429.02 seconds (7:09.02), mono 24 kHz. This actual runtime is longer than the initial character-rate estimate.
+
+Visual production: 108 distinct stills at 1280x720 cover the 429.02-second narration on 108 equal 3.972407-second slots. All 108 selected frames pass resolution checks and have unique SHA-256 hashes. Scene 003 uses scene_003_phone_toss_fixed.png; do not select the original scene_003_phone_toss.png. Corrections to 013, 015, 017, 019, 029, 030, 041, 047, 054, and 078–080 pass. Scene 080 remains in the hotel; Sean agrees at 090, arrives at the Gu residence at 091, sees Gu Tianwei practicing standing at 092–093, and the family reunion starts at 094. Final visual review sheet: continuity_review_098_108_final.jpg. Full timing map: /home/user/output/sterling_part2/ch053/chapter53_scene_map.csv; all 108 rows are marked ready. Render: /home/user/output/sterling_part2/ch053/Chapter_53_Review_Draft_V1.mp4 — H.264, 1280x720, 30 fps, 12,871 frames (429.033 seconds), with the 429.020-second narration embedded as mono AAC at 24 kHz. QA report: /home/user/output/sterling_part2/ch053/Chapter_53_Render_QA.txt; 216/216 scene-boundary start/end frame comparisons passed (median MAE 1.663, max 1.884). The full video render and technical QA are complete. Uploaded Chapter 53 review draft V1 to the Chapter 52 workflow folder in Drive: file ID 13qir4lzd_TNZXsAgadldwX_SUtydI8cr, https://drive.google.com/file/d/13qir4lzd_TNZXsAgadldwX_SUtydI8cr/view?usp=drivesdk. Chapter 52 V2 was not re-uploaded; its scene 67 issue remains separate.
+
+Continuity references:
+- Sean face/hair: /home/user/output/sterling_part2/characters/Sean_Sterling/sean_room_window_clean.png. For the hotel sequence, keep his casual dark floral shorts and flip-flops; bare torso is handled neutrally/non-suggestively. The first batch locks the beige hotel room and Sean's sleepwear look.
+- Gu Qingwan anchor: /home/user/output/sterling_part2/ch053/borderless_1280x720/scene_008_door_meeting.png. Keep cream blazer, muted teal blouse, dark hair in a low bun, mature and composed look.
+- Gu Tianwei and Gu Pingsheng continuity anchor: /home/user/output/sterling_part2/ch051/borderless_1280x720/scene_085.png. Gu Tianwei is clean-shaven with salt-and-pepper hair, glasses, beige sweater, tan trousers; Gu Pingsheng is the younger suited man.
+- Hotel room layout anchor: /home/user/output/sterling_part2/ch052/borderless_1280x720/scene_065_phone_tabletop_final.png.
+
+Separate open item: Chapter 52 scene 67 remains unresolved. The current selection was not changed; user has not yet specified what remains wrong. Ask before revising it.

@@ -1,0 +1,364 @@
+{
+  "status": "completed_locally_full_decode_and_visual_qa_passed_not_uploaded_to_drive",
+  "reference_images": {
+    "electric_wheelchair_design": "/home/user/uploads/Screenshot_20261213_175249.jpg",
+    "gu_tianwei_appearance_only": "/home/user/uploads/Screenshot_20261213_175240.jpg"
+  },
+  "corrections": [
+    {
+      "chapter": 51,
+      "scenes": [
+        "010"
+      ],
+      "issue": "From the camera angle, the audience sees the phone back but the generated image exposed the display; the device orientation was physically inconsistent.",
+      "fix": "Keep the screen facing the family members and show the rear casing and camera module to the viewer. The family may look at the hidden display, but no screen content should be visible from behind.",
+      "source_reference": "/home/user/uploads/Screenshot_20261213_180219.jpg",
+      "production_frames": [
+        "/home/user/output/sterling_part2/ch051/rebuild_54style/frames/scene_010.png"
+      ],
+      "candidate_frames": {
+        "010": "/home/user/output/sterling_part2/ch051/rebuild_54style/regen_user_feedback/chapter51_scene_010_phone_orientation_v2.png"
+      },
+      "candidate_review": "Visual review passed: one smartphone, rear camera visible toward viewer, display hidden and facing the family; 16:9 landscape.",
+      "placement_candidates": {
+        "010": "/home/user/output/sterling_part2/ch051/rebuild_54style/regen_user_feedback/chapter51_scene_010_phone_orientation_v2.png"
+      },
+      "placement_note": "Selected 1376x768 generated frame, matching this project’s existing scene canvas; the chapter assembler scales all scenes to 1280x720.",
+      "placement_status": "placed_in_scene_slot_and_included_in_QA_passed_master"
+    },
+    {
+      "chapter": 54,
+      "scenes": [
+        "001",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014",
+        "018"
+      ],
+      "issue": "Gu Tianwei's wheelchair changes between manual/spoked and powered designs across scenes.",
+      "fix": "Regenerate every chair-visible shot with one identical black/charcoal powered electric wheelchair, matching the first uploaded reference for chair design. Use the second uploaded reference only for Gu Tianwei's face, glasses, beige knit sweater and tan trousers; do not copy its manual wheelchair.",
+      "production_frames": [
+        "/home/user/output/sterling_part2/ch054/frames/scene_001.png",
+        "/home/user/output/sterling_part2/ch054/frames/scene_010.png",
+        "/home/user/output/sterling_part2/ch054/frames/scene_011.png",
+        "/home/user/output/sterling_part2/ch054/frames/scene_012.png",
+        "/home/user/output/sterling_part2/ch054/frames/scene_013.png",
+        "/home/user/output/sterling_part2/ch054/frames/scene_014.png",
+        "/home/user/output/sterling_part2/ch054/frames/scene_018.png"
+      ],
+      "candidate_frames": {
+        "001": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_001_candidate_v2.png",
+        "010": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_010_candidate_v3.png",
+        "011": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_011_candidate_v2.png",
+        "012": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_012_candidate_v2.png",
+        "013": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_013_candidate_v2.png",
+        "014": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_014_candidate_v3.png",
+        "018": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_018_candidate_v2.png"
+      },
+      "candidate_review": "Visual review passed for powered-chair cues, scene roles, and landscape framing. These are staging candidates and have not yet replaced production frames.",
+      "superseded_candidates": [
+        {
+          "path": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_010_candidate_v2.png",
+          "reason": "Portrait aspect ratio; not suitable for the 16:9 video slot."
+        },
+        {
+          "path": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_014_candidate_v2.png",
+          "reason": "Character roles were reversed: Pingsheng was seated while Tianwei bowed."
+        }
+      ],
+      "placement_candidates": {
+        "001": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_001_candidate_v2.png",
+        "010": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_010_candidate_v3.png",
+        "011": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_011_candidate_v2.png",
+        "012": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_012_candidate_v2.png",
+        "013": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_013_candidate_v2.png",
+        "014": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_014_candidate_v3.png",
+        "018": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_018_candidate_v2.png"
+      },
+      "placement_note": "Selected 1376x768 generated frame, matching this project’s existing scene canvas; the chapter assembler scales all scenes to 1280x720.",
+      "placement_status": "placed_in_scene_slot_and_included_in_QA_passed_master"
+    },
+    {
+      "chapter": 53,
+      "scenes": [
+        "038",
+        "039",
+        "040",
+        "041",
+        "043",
+        "044",
+        "045"
+      ],
+      "issue": "Shawn is shown shirtless in the Gu family home after leaving the hotel.",
+      "fix": "Regenerate the home scenes with Shawn fully clothed in his established charcoal hoodie and dark long trousers, with suitable footwear. Preserve his hotel sleepwear only in the hotel scenes before the home arrival.",
+      "production_frames": [
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_038.png",
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_039.png",
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_040.png",
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_041.png",
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_043.png",
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_044.png",
+        "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_045.png"
+      ],
+      "candidate_frames": {
+        "038": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_038_candidate.png",
+        "039": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_039_candidate.png",
+        "040": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_040_candidate.png",
+        "041": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_041_candidate.png",
+        "043": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_043_candidate.png",
+        "044": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_044_candidate.png",
+        "045": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_045_candidate.png"
+      },
+      "candidate_review": "Visual review passed for Shawn fully clothed in a charcoal hoodie and dark trousers in Gu-home scenes. Scene 042 remains excluded as a sepia flashback with no Shawn.",
+      "placement_candidates": {
+        "038": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_038_candidate.png",
+        "039": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_039_candidate.png",
+        "040": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_040_candidate.png",
+        "041": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_041_candidate.png",
+        "043": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_043_candidate.png",
+        "044": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_044_candidate.png",
+        "045": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_045_candidate.png"
+      },
+      "placement_note": "Selected 1376x768 generated frame, matching this project’s existing scene canvas; the chapter assembler scales all scenes to 1280x720.",
+      "placement_status": "placed_in_scene_slot_and_included_in_QA_passed_master"
+    }
+  ],
+  "phone_orientation_reference": "/home/user/uploads/Screenshot_20261213_180219.jpg",
+  "source_frame_backups": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement",
+  "placement_log": [
+    {
+      "chapter": 51,
+      "scene": "010",
+      "production_frame": "/home/user/output/sterling_part2/ch051/rebuild_54style/frames/scene_010.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch051_scene_010_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch051/rebuild_54style/regen_user_feedback/chapter51_scene_010_phone_orientation_v2.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch051/rebuild_54style/regen_user_feedback/chapter51_scene_010_phone_orientation_v2.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "001",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_001.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_001_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_001_candidate_v2.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_001_candidate_v2.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "010",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_010.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_010_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_010_candidate_v3.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_010_candidate_v3.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "011",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_011.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_011_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_011_candidate_v2.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_011_candidate_v2.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "012",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_012.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_012_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_012_candidate_v2.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_012_candidate_v2.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "013",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_013.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_013_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_013_candidate_v2.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_013_candidate_v2.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "014",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_014.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_014_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_014_candidate_v3.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_014_candidate_v3.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 54,
+      "scene": "018",
+      "production_frame": "/home/user/output/sterling_part2/ch054/frames/scene_018.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch054_scene_018_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_018_candidate_v2.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch054/regen_user_feedback/chapter54_scene_018_candidate_v2.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "038",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_038.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_038_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_038_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_038_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "039",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_039.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_039_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_039_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_039_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "040",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_040.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_040_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_040_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_040_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "041",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_041.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_041_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_041_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_041_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "043",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_043.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_043_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_043_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_043_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "044",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_044.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_044_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_044_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_044_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    },
+    {
+      "chapter": 53,
+      "scene": "045",
+      "production_frame": "/home/user/output/sterling_part2/ch053/rebuild_54style/frames/scene_045.png",
+      "backup": "/home/user/output/sterling_part2/user_feedback_backups/source_frames_before_placement/ch053_scene_045_original.png",
+      "raw_generated_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_045_candidate.png",
+      "placed_candidate": "/home/user/output/sterling_part2/ch053/rebuild_54style/regen_user_feedback/chapter53_scene_045_candidate.png",
+      "dimensions": [
+        1376,
+        768
+      ]
+    }
+  ],
+  "motion_request": {
+    "requested": "Add subtle left/right/up/down movement and gentle zoom across the complete Chapters 51–55 video, including unchanged scenes.",
+    "treatment": "Smooth low-amplitude Ken Burns pan/zoom; no jitter, abrupt jumps, distortion, or borders; preserve full-bleed framing and narration speed/timing.",
+    "status": "Applied to the complete Chapters 51–55 master and checked in sampled frames."
+  },
+  "final_master": {
+    "path": "/home/user/output/sterling_part2/full_51_55/Chapters_51-55_Hindi_Full_1080p_1.15x_UserCorrections_v2.mp4",
+    "bytes": 271294657,
+    "resolution": "1920x1080",
+    "fps": 25,
+    "playback_speed": "1.15x",
+    "duration_seconds": 1483.92,
+    "video_duration_seconds": 1483.88,
+    "audio_duration_seconds": 1483.92,
+    "motion": "Subtle continuous Ken Burns pan/zoom across all chapters: gentle left-right and up-down drift, about 4% zoom, smooth/no shake.",
+    "drive_upload": "Not uploaded; the previously uploaded Drive master is unchanged."
+  },
+  "final_qa_report": "/home/user/output/sterling_part2/full_51_55/Chapters_51-55_Hindi_Full_1080p_1.15x_UserCorrections_v2_QA.json",
+  "final_qa_summary": {
+    "result": "PASS",
+    "full_decode": "PASS",
+    "chapters": [
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "scene_midpoints_extracted": 160,
+    "chapter_join_and_endpoint_samples_extracted": 18,
+    "motion_checked": "Yes; frame changes confirmed within a single still-image hold, with no black edge corners.",
+    "audio_video_delta_seconds": 0.04,
+    "one_frame_tolerance_seconds": 0.04,
+    "full_program_listen_through": "Not performed; full decode and duration/sync checks passed."
+  },
+  "chapter_rebuilds": {
+    "51": {
+      "video": "/home/user/output/sterling_part2/ch051/rebuild_54style/Chapter_51_Hindi_Rebuild_UserCorrections.mp4",
+      "qa": "/home/user/output/sterling_part2/ch051/rebuild_54style/chapter51_QA_report_user_feedback.json",
+      "result": "PASS"
+    },
+    "53": {
+      "video": "/home/user/output/sterling_part2/ch053/rebuild_54style/Chapter_53_Hindi_Rebuild_UserCorrections.mp4",
+      "qa": "/home/user/output/sterling_part2/ch053/rebuild_54style/chapter53_QA_report_user_feedback.json",
+      "result": "PASS"
+    },
+    "54": {
+      "video": "/home/user/output/sterling_part2/ch054/Chapter_54_Hindi_Final_UserCorrections.mp4",
+      "qa": "/home/user/output/sterling_part2/ch054/chapter54_QA_report_user_feedback.json",
+      "result": "PASS"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Pre-compilation visual audit for the 51–55 compilation",
+  "identity_anchor": "/home/user/output/sterling_part2/ch054/refs/sean_hoodie_anchor.png",
+  "canonical_shawn_look": "East Asian young adult man with tousled black hair, light-to-medium skin, dark charcoal hoodie and dark trousers, matching the already established Chapter 54–55 character anchor. The shirtless floral-shorts look in Chapter 53 is intentional for the hotel morning sequence; the hoodie look is used after he changes.",
+  "findings": [
+    "Chapter 51 scenes 035–036 had inconsistent Shawn face/skin/hair rendering.",
+    "Chapter 52 scene 005 showed Shawn in a suit during the market departure, and scenes 026–029 rendered a different darker-skinned Shawn; scenes 003–004, 007–008 and 030 establish the intended East Asian hoodie appearance.",
+    "Chapter 53 scene 039 changed Gu Qingwan's outfit without a story time jump; it should match her cream blazer and sage blouse in scenes 038 and 040."
+  ],
+  "replacement_scenes": [
+    {"chapter": 51, "scene": "035", "reason": "Shawn identity match"},
+    {"chapter": 51, "scene": "036", "reason": "Shawn identity match"},
+    {"chapter": 52, "scene": "005", "reason": "Shawn clothing and identity match"},
+    {"chapter": 52, "scene": "026", "reason": "Shawn identity match"},
+    {"chapter": 52, "scene": "027", "reason": "Shawn identity match"},
+    {"chapter": 52, "scene": "028", "reason": "Shawn identity match"},
+    {"chapter": 52, "scene": "029", "reason": "Shawn identity match"},
+    {"chapter": 53, "scene": "039", "reason": "Gu Qingwan outfit continuity"}
+  ],
+  "reference_policy": "Use existing images only as visual continuity references; save newly generated replacement images in the chapter frame folders."
+}

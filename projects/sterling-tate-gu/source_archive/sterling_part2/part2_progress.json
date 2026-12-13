@@ -1,0 +1,18 @@
+{
+  "ch45_status": "COMPLETE (37/37 scenes, 7m 23s full Hindi MP4)",
+  "ch45_full_video": "/home/user/output/sterling_part2/ch045/Chapter_45_FULL_Complete_Hindi.mp4",
+  "voice_id": "voice-10",
+  "optional_polish_queue": [
+    {
+      "file": "ch45/images/ch45_s33.png",
+      "reason": "Show sunlit outdoor garden driveway outside open front doors instead of staircase behind guests"
+    }
+  ],
+  "ch46_completed_audio": [
+    "ch46_s01.mp3",
+    "ch46_s02.mp3",
+    "ch46_s03.mp3"
+  ],
+  "ch46_next_image_scene": 1,
+  "ch46_next_audio_scene": 4
+}

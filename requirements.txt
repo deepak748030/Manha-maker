@@ -1,0 +1,9 @@
+# Minimal Python dependencies for the preserved FFmpeg build/QA scripts.
+imageio-ffmpeg>=0.5.1
+Pillow>=10.0.0
+requests>=2.31.0
+
+# System notes:
+# - Python 3.10+ recommended.
+# - The final-master build scripts call imageio_ffmpeg.get_ffmpeg_exe(); no system ffmpeg path is required for those scripts.
+# - requests is used only by optional resumable-upload helpers; do not store Drive session URIs or credentials in this repository.
