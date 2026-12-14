@@ -1,0 +1,31 @@
+# Decision Log — richest-man-divine-grade-reconstruct-system
+
+## 2026-12-13 — Project start (Arena session, branch arena/7e036415-manha-maker)
+
+- **Title (user-confirmed):** series_name = "Richest Man: Divine-Grade Reconstruct System" (verified official source-novel title, WebNovel: https://m.webnovel.com/book/richest-man-divine-grade-reconstruct-system_23523223406340705). Chinese alternate: 全球首富：神级再造系统. Slug `richest-man-divine-grade-reconstruct-system` derived from the official title. Recap/marketing title from the video was NOT used (forbidden by repo rules). Source URL recorded in PROJECT.yaml.
+- **Scope (user-confirmed):** Chapter 1 episode only, target ~5–6 minutes, one batch (platform cap: 10 image outputs + 10 audio clips per turn). Reference video (story source): https://youtu.be/HwN8_QNihns (Ch. 1–70 Hindi recap, 8:00:11).
+- **Narration:** original Hindi retelling written from Chapter 1 story facts (cold morning → system activation → two capsules → mom's scolding → bicycle energy → level-1 explanation → junk-luxury-car idea → dream hook). Not copied from any existing script.
+- **Voice:** fresh-session re-audition held against the shared approved reference `voice_profiles/approved_hindi_narrator/approved_voice_reference.wav`; user selected session voice `voice-00`. Session ID is not portable; profile of record remains `approved-hindi-narrator-2026-12-10`.
+- **Character registry:** `characters/CHARACTER_BIBLE.md` created BEFORE scene generation. Protagonist `shaoyi` (श्याऊई) locked to anchors `shaoyi_full_body.png` + `shaoyi_face_closeup.png` (generated this session, agent-inspected for identity consistency). Minor character `mom` defined for s05 only; dad/friend are off-screen mentions in Ch. 1.
+- **Build target:** 1920×1080, 25 fps, H.264 + AAC stereo 48 kHz, subtle Ken Burns (~4% zoom), 1.15× on picture+audio per the verified production recipe.
+- **QA:** post-render full decode + A/V sync measurement required before delivery (≤1 frame @ 25 fps = 0.04 s target).
+
+## 2026-12-13 — User feedback: image pacing + GitHub media policy (revision v2.1)
+
+- **Observed issue (user):** one static image held for up to ~32 s while voiceover played — boring for viewers. User instruction: narration time must NOT be reduced; increase the number of images/visuals instead ("image badha do").
+- **Fix applied:**
+  1. Script expanded with Chapter-1 classroom material (beats b09–b13: friend/teacher intro, class topper श्याओ जिहान's cough, the medicine offer, the hidden-face reveal, the blank exam paper, the English-notebook gift + "Brand Gold" cliffhanger). Total narration 5,389 Unicode chars / 1,142 words.
+  2. Episode split into **36 sub-shots** (13 beats × 2–4 cuts): distinct generated angles (s01b/s01c/s04b/s05b/s05c/s07b/s08b + classroom s09/s10/s11) plus virtual cuts (distinct crop focus + Ken Burns direction per shot). **Max single-image dwell: 14.32 s** (was 32 s).
+  3. Build speed kept at **1.0×** — time is not reduced (user requirement).
+  4. Two short clips (shot 11, shot 31) diagnosed (input frame shortfall) and re-rendered with input margin; final master pinned to 9,919 frames.
+- **QA result:** full decode PASS; 1920×1080 25 fps H.264 High + AAC 48 kHz stereo; video 396.76 s / audio 396.76 s; **A/V duration delta 0.00 s** (target ≤ 0.04 s). Human listen-through not performed by agent.
+- **GitHub media policy (user instruction):** images and videos are NOT committed to GitHub; only each character's reference/anchor images are committed (`characters/anchors/`). Scene PNGs, shot clips, audio, rendered mp4 and join frames stay in the workspace only (root .gitignore rules added). Checksums recorded in `manifests/chapter01_asset_manifest.json`.
+- **Note:** jihan's standalone anchors not generated this turn (10-image cap reached); scene images serve as appearance reference until her anchor batch.
+
+## 2026-12-13 — Drive delivery: chunked upload of Chapter 1 master
+
+- User asked for delivery on Google Drive in a folder named after the manga, uploaded in chunks.
+- Folder created: "Richest Man: Divine-Grade Reconstruct System" (Drive id 1OMtdOaiRmcRbhrRVC1Dy2mbre0ehHfBv).
+- Resumable/chunk-stream upload is not possible from this sandbox (egress to Google upload hosts is blocked; a resumable session was initiated but could not be streamed to). Chunked delivery was therefore done as two playable parts uploaded separately (each under the 100 MB per-upload cap).
+- Split point = exact shot/beat boundary at 192.96 s (b08|b09): part 1 = beats 1–8 (0:00–3:13), part 2 = beats 9–13 (3:13–6:37). A quick stream-copy split measured 0.12 s A/V delta on part 1 and was rejected; the delivered parts were rebuilt frame-exactly from the shot clips + per-beat audio segments (A/V delta 0.00 s on both, full decode PASS).
+- Uploaded: chapter01_hindi_v1_chunk1of2.mp4 (52,429,060 B, id 1sy09o3NjkJF0-BBG3f8DERzitYFLDlF7) and chapter01_hindi_v1_chunk2of2.mp4 (57,338,149 B, id 1gELpUAfMji-bXf-0BoW4n6TKzIeLB7Bo). Local full master remains the source of truth (sha in quality/chapter01_QA.json).
