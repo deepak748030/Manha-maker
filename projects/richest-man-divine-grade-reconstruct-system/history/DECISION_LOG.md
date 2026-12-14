@@ -29,3 +29,12 @@
 - Resumable/chunk-stream upload is not possible from this sandbox (egress to Google upload hosts is blocked; a resumable session was initiated but could not be streamed to). Chunked delivery was therefore done as two playable parts uploaded separately (each under the 100 MB per-upload cap).
 - Split point = exact shot/beat boundary at 192.96 s (b08|b09): part 1 = beats 1–8 (0:00–3:13), part 2 = beats 9–13 (3:13–6:37). A quick stream-copy split measured 0.12 s A/V delta on part 1 and was rejected; the delivered parts were rebuilt frame-exactly from the shot clips + per-beat audio segments (A/V delta 0.00 s on both, full decode PASS).
 - Uploaded: chapter01_hindi_v1_chunk1of2.mp4 (52,429,060 B, id 1sy09o3NjkJF0-BBG3f8DERzitYFLDlF7) and chapter01_hindi_v1_chunk2of2.mp4 (57,338,149 B, id 1gELpUAfMji-bXf-0BoW4n6TKzIeLB7Bo). Local full master remains the source of truth (sha in quality/chapter01_QA.json).
+
+## 2026-12-14 — Full Chapter 1 rebuild (render 2) after workspace media loss
+
+- Cause: sandbox snapshot retention dropped the large local media (scene PNGs, narration MP3s, master/chunks); committed source of truth (beats JSON, narration txt, character bible, timing/QA records) survived.
+- Rebuilt everything from the records: 18 scene images (same locked character core/style) and 13 narration clips (same narrator voice) regenerated.
+- New TTS timings differ slightly from the first render (measured total 408.84 s vs 396.76 s; b13 is 56.4 s vs 48.8 s). The build's --max-dwell gate caught b13 shot 1 at 15.23 s; fixed by splitting it into two virtual cuts (policy: no image dwells > 15 s).
+- Built with tools/build_episode_video.py: 37 sub-shots, max dwell 14.99 s, 10,221 frames @ 25 fps, A/V duration delta 0.00 s. tools/verify_av_sync.py: PASS (full decode clean).
+- Master: outputs/final/chapter01_hindi_v1.mp4 (116,797,820 bytes, sha256 bd4d67a2079763d6bc6463709dbe08a44507a886c58472ffc69668ee7e8270d1). Runtime 6:48.84.
+- Delivered on Drive as two verified chunks (chapter01_hindi_v1_r2_chunk1of2.mp4 60,048,283 B id 13ftZxlO-qXXQjyu5EV6pNksR5f8R6Nau; chapter01_hindi_v1_r2_chunk2of2.mp4 56,753,569 B id 17Jfhjz7S3dqqYUc_3dgytainE05CQGaV) in folder 1OMtdOaiRmcRbhrRVC1Dy2mbre0ehHfBv. The r2 pair supersedes the earlier chunk pair kept in the same folder (nothing deleted).
