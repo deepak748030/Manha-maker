@@ -37,6 +37,7 @@
 - Pin video to audio: total frames = round(audio_seconds × fps) with cumulative per-shot rounding; give each clip +0.5 s input-time margin before `-frames:v`. A one-frame input shortfall is enough to break A/V sync.
 - Commit only character anchor/reference images to Git. Generated scene images, audio, rendered video and QA frames stay out of the repository; keep size + SHA-256 manifests in the project so any external copy can be verified (user policy, 2026-12-13).
 - Deliver masters over the upload cap as verified playable chunks cut at shot starts (`tools/split_episode_for_delivery.py`), never as byte-split files. Verify every chunk (full decode, A/V delta, duration) before handoff.
+- When the user requires ONE single file on Drive (no compress/re-encode/split) for a master over 100 MB, use the resumable-upload runbook: `tools/RESUMABLE_UPLOAD_RUNBOOK.md` + `tools/resumable_upload_chunks.py`. Hard prerequisite: sandbox egress to `www.googleapis.com` (probe first). If the method is not usable in the current environment, stop and say so — never silently fall back to compress/split and never claim an upload that did not finish (`X-Goog-Upload-Status: final` plus a Drive-side size check are both required).
 
 ## Feedback and history
 - Keep project-specific feedback in that project's `feedback/` and `corrections/`; do not merge another manhua's character/story feedback into it.
