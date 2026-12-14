@@ -901,3 +901,16 @@ Folder `1clWQ7KWTey0xUlmR4PE2vqmazsVuiSim` now holds 11 MP4 parts + `King_Eye_Ch
 - **SANDBOX RESET:** the workspace was re-provisioned from the base commit `03a7745` (branch history and all git-ignored artifacts gone). Lost: all 5 final MP4 masters + `_video.mp4` + `_narration.wav`, all `scenes/*.png` (333 images) and `scenes/shot_*.mp4` (536 clips), all `chapters/*/audio/beat_*.mp3` (390), `quality/joins/`.
   Survived (committed `c30373c`): narration texts, all 5 `beats.json` (beat + sub-shot + image_file manifest), `QC_LEDGER.md`, QA/timing JSONs, `CHARACTER_BIBLE.md`, anchors + style refs, `voice_profiles/approved_hindi_narrator/` (PROFILE.json + reference wav).
   Rebuild needs: regenerate 333 scene images (image cap 10/turn) + 390 narration beats (speech cap 10/turn, voice-00) then `build_episode_video.py` per chapter.
+
+### 2026-12-14 (final check) — media search: NOT FOUND anywhere; rebuild restarted
+
+Searched exhaustively for the rendered media (final MP4s, beat mp3s, scene PNGs):
+- Google Drive (incl. trashed): only `King_Eye_Ch01-05_QA_Summary.md` remains in folder `1clWQ7KWTey0xUlmR4PE2vqmazsVuiSim`. All 5 compressed copies and all 11 lossless parts were permanently deleted earlier on user instruction.
+- Whole sandbox filesystem (`find / -xdev` for >20 MB files and all `.mp4/.mp3/.wav`): zero media. Only the git pack (46 MB) and `/tmp/arena-workspace/coding.patch` (27.7 MB) exceed 20 MB.
+- Arena workspace snapshot (`/tmp/arena-workspace/coding.patch`, `coding.diff`, `coding-numstat.txt`): contains 86 files — the git-tracked text files + 28 anchor/style-ref images. It mirrors `git diff` (tracked files only); the gitignored media (`projects/*/outputs/`, `chapters/*/scenes/`, `chapters/*/audio/` per the 2026-12-13 git policy) is NOT in it.
+- Git objects: single pack, anchors only. `/root`: nothing. `/var/backups`, `/var/tmp`, `/mnt`, `/media`, `/code`: empty.
+
+Conclusion: the 5 x 1080p masters, 390 beats, 333 images are irrecoverably gone (sandbox reset). Rebuild is the only path.
+
+Rebuild status: ch01 narration beats 01-20 regenerated (voice-00) at `chapters/01/audio/`. Next: ch01 beats 21-30 ... Remaining work: 370 beats (speech cap 10/turn) + 333 images (image cap 10/turn), then `build_episode_video.py` per chapter (produces 1080p 25 fps CRF 19 masters).
+Upload caveat (unchanged): no >100 MB single-file path from this sandbox exists (egress blocked, connector cap 100 MB, GH token lacks `workflows` permission to add a relay workflow file).
