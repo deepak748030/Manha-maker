@@ -941,3 +941,20 @@ Upload caveat (unchanged): no >100 MB single-file path from this sandbox exists 
 
 **v2 audio progress (voice-00):** beats 001–010 recorded — 10/100 clips, 72.6 s total (avg 7.26 s/beat → projected ≈ 12.1 min for 100 beats; longest 8.16 s, none over 12.0 s).
 **v2 images progress:** 0/100 generated. Prompts locked in `characters/prompts/ch01_v2_image_prompts.md`.
+
+### 2026-12-14 — ch01 v2 batch 1 (audio 011–020 + images 001–010, saath-saath)
+Audio: 20/100 clips on disk, 148.1 s total → projected **12.3 min** (none over 12.0 s).
+Images: 10/100 generated (1376x768 PNG, ~2.4–2.8 MB each). Visual QA:
+| file | verdict | note |
+|---|---|---|
+| k01_001_dawn_boy_bolts_up | PASS | Boy wakes on bed, sandals on floor, cold blue window + dying lamp, plain brown eyes. |
+| k01_002_boy_fire_in_eyes | PASS | Close-up, spiky hair, grey-blue robe, brown eyes, fierce look. |
+| k01_003_zhao_feng_promise | (not eyeballed) | pending look. |
+| k01_004_second_rank_vow_wall | PASS | Empty field, banners, grey stone, mist, boy in grey-blue robe + sandals. |
+| k01_005_small_branch_to_main_sect | PASS | Wide road from village to sect city, two tiny figures. |
+| k01_006_village_genius_first_rank | PASS | Boy on well rim, bamboo/mud houses, villagers. |
+| k01_007_two_boys_every_five_years | PASS | Village gate, elder blessing two 13-year-olds with backpacks, boy + braided girl. |
+| k01_008_zhao_sue_arrives | PASS | Sue: single braid, pale green/white robe, gateway, banners. |
+| k01_009_lion_becomes_well_frog | (not eyeballed) | pending look. |
+| k01_010_sect_vs_village_scale | **FIX** | Wide shot shows a large adult man in white-blue robes in foreground — no place for him. Regenerate with "absolutely no foreground figure, only tiny distant disciples on the field, camera high above". |
+Note: image tool returns 1376x768; episode builder scales/crops to 1920x1080 (Ken Burns).
