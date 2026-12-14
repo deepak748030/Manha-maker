@@ -1,0 +1,1272 @@
+{
+ "chapter": 2,
+ "fps": 25,
+ "beats": [
+  {
+   "beat_id": "01",
+   "narration": "अगली सुबह सारा जाओ सेक्ट एक ही नाम गुनगुना रहा था — जाओ फेंग, और उसकी वो एक चाल।",
+   "audio_file": "chapters/02/audio/beat_01.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_01_morning_gossip_field.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "02",
+   "narration": "मैदान पर खड़े शिष्यों ने जो देखा था, वो रात भर छात्रावासों में दोहराया गया।",
+   "audio_file": "chapters/02/audio/beat_02.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_02_dorm_whispers_night.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "03",
+   "narration": "कोई कहता — दूसरी रैंक का चरम? और वो एक ही मुक्के में गिरा?",
+   "audio_file": "chapters/02/audio/beat_03.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_01_morning_gossip_field.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "04",
+   "narration": "कोई कहता — ज़रूर किस्मत थी। एक चाल, एक मुक्का — बात तो बन गई।",
+   "audio_file": "chapters/02/audio/beat_04.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_01_morning_gossip_field.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_26_crowd_holds_breath.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "05",
+   "narration": "मगर जो लोग मैदान में खड़े थे, वो जानते थे — जाओ कुन खुद दौड़कर आया था, और खुद गिरा था।",
+   "audio_file": "chapters/02/audio/beat_05.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_03_zhao_kun_beaten_aftermath.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "06",
+   "narration": "जाओ फेंग सुबह जल्दी उठा। शरीर में दर्द था, मगर पहली बार दर्द अच्छा लग रहा था।",
+   "audio_file": "chapters/02/audio/beat_06.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_04_zhao_feng_wakes_dawn.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_03_zhao_kun_beaten_aftermath.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "07",
+   "narration": "उसने आँगन के पानी के मटके में अपना चेहरा देखा, और फिर अपनी बाईं आँख को देखा।",
+   "audio_file": "chapters/02/audio/beat_07.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_05_water_reflection.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "08",
+   "narration": "पानी में एक पल को लगा जैसे आँख के भीतर कुछ हिला — हल्की हरी झलक, और फिर शांत।",
+   "audio_file": "chapters/02/audio/beat_08.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_05_water_reflection.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "09",
+   "narration": "उसने पलकें झपकीं और सोचा — शायद थकान है। मगर अंदर से कोई आवाज़ आई, जैसे मंद हँसी।",
+   "audio_file": "chapters/02/audio/beat_09.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_60_dark_marble_stirs.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "10",
+   "narration": "कोच चेन मैदान के किनारे खड़े थे, और उनकी नज़र सीधी जाओ फेंग पर थी।",
+   "audio_file": "chapters/02/audio/beat_10.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_06_coach_chen_brief.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "11",
+   "narration": "उन्होंने धीरे से कहा — दूसरी रैंक की पुष्टि हो गई। अब तू नियमों के दायरे में आ गया है।",
+   "audio_file": "chapters/02/audio/beat_11.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_11_rank_confirmed.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "12",
+   "narration": "जाओ फेंग ने सिर झुकाया। मगर कोच चेन ने आगे जो कहा, वो उसने सुना नहीं — वो अपनी आँख सुन रहा था।",
+   "audio_file": "chapters/02/audio/beat_12.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_12_listening_to_the_eye.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "13",
+   "narration": "उस आँख ने उसे पहली बार कुछ दिखाया — कोच चेन के कंधे पर पुरानी चोट का निशान, जो कपड़े से ढका था।",
+   "audio_file": "chapters/02/audio/beat_13.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_07_see_the_old_wound.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_13_scar_beneath_cloth.png",
+     "fx": 0.5,
+     "fy": 0.45,
+     "zoom0": 1.02,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "14",
+   "narration": "जाओ फेंग ने आँख बंद कर ली। ये ताक़त थी, मगर ये मुफ़्त नहीं थी — हर इस्तेमाल के बाद सिर भारी हो जाता था।",
+   "audio_file": "chapters/02/audio/beat_14.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_08_headache_after_use.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_14_eyes_shut_heavy.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "15",
+   "narration": "दोपहर को मैदान पर एक नया शोर उठा, और ये शोर हँसी जैसा नहीं था।",
+   "audio_file": "chapters/02/audio/beat_15.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_15_afternoon_commotion.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_09_zhao_yijian_arrives.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.02,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "16",
+   "narration": "एक लंबा लड़का आया था, सफ़ेद-नीली पोशाक, चमड़े की कमरबंद, और चलने में वो तलवार की तरह सीधा था।",
+   "audio_file": "chapters/02/audio/beat_16.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_16_white_blue_robe_detail.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "17",
+   "narration": "शिष्य एक-एक कदम पीछे हट गए। किसी ने धीरे से कहा — जाओ यीजियान।",
+   "audio_file": "chapters/02/audio/beat_17.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_17_crowd_parts_in_fear.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "18",
+   "narration": "ये जाओ सेक्ट की मुख्य शाखा का सबसे तेज़ हाथ था, और जाओ कुन का चचेरा भाई था।",
+   "audio_file": "chapters/02/audio/beat_18.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_18_yijian_portrait_elite.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "19",
+   "narration": "जाओ यीजियान रुका, और उसने घूमकर एक-एक चेहरा देखा, जैसे कोई चीज़ ढूँढ रहा हो।",
+   "audio_file": "chapters/02/audio/beat_19.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_19_yijian_scanning_faces.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "20",
+   "narration": "फिर उसने जाओ फेंग को देखा और कहा — तो ये वो लड़का है जिसने मेरे भाई को एक चाल में गिराया।",
+   "audio_file": "chapters/02/audio/beat_20.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_20_one_move_brother.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_10_zhao_yijian_faces_feng.png",
+     "fx": 0.5,
+     "fy": 0.45,
+     "zoom0": 1.02,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "21",
+   "narration": "जाओ फेंग चुप रहा। उसने सिर्फ़ अपनी बाईं आँख से यीजियान के कंधों को देखा।",
+   "audio_file": "chapters/02/audio/beat_21.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_21_eye_reads_rival.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "22",
+   "narration": "आँख ने जो दिखाया, वो सबसे अलग था — यीजियान की चाल में कोई गलती नहीं थी, सिर्फ़ एक पुरानी जकड़न।",
+   "audio_file": "chapters/02/audio/beat_22.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_22_shoulder_flaw_overlay.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "23",
+   "narration": "उसका दायाँ कंधा हर बार थोड़ा ऊपर उठता था, जैसे शरीर उसे याद दिला रहा हो कि वो पहले घायल था।",
+   "audio_file": "chapters/02/audio/beat_23.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_22_shoulder_flaw_overlay.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_12_listening_to_the_eye.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "24",
+   "narration": "जाओ यीजियान ने आवाज़ ऊँची की — एक चाल का मज़ाक मेरे खानदान पर है। ये मैं नहीं भूलूँगा।",
+   "audio_file": "chapters/02/audio/beat_24.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_23_yijian_shouts.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "25",
+   "narration": "दस दिन बाद शिष्यों का मुक़ाबला है। वहाँ हम दोनों एक साथ खड़े होंगे।",
+   "audio_file": "chapters/02/audio/beat_25.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_24_ten_days_ultimatum.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "26",
+   "narration": "और वहाँ मैं तुझे बताऊँगा कि तेरी वो चाल किस्मत थी या ताक़त।",
+   "audio_file": "chapters/02/audio/beat_26.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_24_ten_days_ultimatum.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_23_yijian_shouts.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "27",
+   "narration": "जाओ फेंग ने धीरे से सिर हिलाया — ठीक है। उसके हाथ अपने आप मुट्ठी में बंध गए।",
+   "audio_file": "chapters/02/audio/beat_27.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_25_feng_fist_clench.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "28",
+   "narration": "भीड़ में खड़े लोगों ने साँस रोक ली। दस दिन — ये मुक़ाबला किसी चीज़ का फ़ैसला करने वाला था।",
+   "audio_file": "chapters/02/audio/beat_28.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_26_crowd_holds_breath.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "29",
+   "narration": "जाओ यीजियान मुड़कर चला गया, और उसके जाने के बाद मैदान में सन्नाटा रह गया।",
+   "audio_file": "chapters/02/audio/beat_29.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_17_crowd_parts_in_fear.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "30",
+   "narration": "जाओ फेंग के पास एक ही रास्ता था — बैठकर इंतज़ार नहीं, बल्कि उन दस दिनों में बदल जाना।",
+   "audio_file": "chapters/02/audio/beat_30.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_27_room_self_scan.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "31",
+   "narration": "रात को वो अपने कमरे में बैठा, और उसने अपनी आँख से अपने ही शरीर को देखा।",
+   "audio_file": "chapters/02/audio/beat_31.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_27_room_self_scan.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "32",
+   "narration": "आँख ने वो दिखाया जो कोई शीशा नहीं दिखा सकता — मुद्रा की कमियाँ, कंधे की जकड़न, पैर का झुकाव।",
+   "audio_file": "chapters/02/audio/beat_32.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_28_flaw_lines_body.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "33",
+   "narration": "उसने वो कमियाँ गिनीं — सत्रह। सत्रह छोटी-छोटी गलतियाँ, जो उसने सालों से दोहराई थीं।",
+   "audio_file": "chapters/02/audio/beat_33.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_28_flaw_lines_body.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_27_room_self_scan.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "34",
+   "narration": "और उस रात उसने पहली बार सोचा — ये आँख सिर्फ़ देखने के लिए नहीं है। ये दिखाने के लिए है।",
+   "audio_file": "chapters/02/audio/beat_34.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_27_room_self_scan.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_60_dark_marble_stirs.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "35",
+   "narration": "तीसरे दिन सेक्ट ने दूसरी रैंक वालों के लिए मार्शल आर्ट्स लाइब्रेरी के दरवाज़े खोल दिए।",
+   "audio_file": "chapters/02/audio/beat_35.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_29_library_exterior.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "36",
+   "narration": "नियम सख़्त था — एक शिष्य, एक किताब। जो चुना, वो ज़िंदगी भर अपना।",
+   "audio_file": "chapters/02/audio/beat_36.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_30_library_stairs_guards.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "37",
+   "narration": "लाइब्रेरी की सीढ़ियाँ लंबी थीं, और हर सीढ़ी पर एक खड़ा रक्षक था।",
+   "audio_file": "chapters/02/audio/beat_37.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_30_library_stairs_guards.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_33_kun_boys_block_stair.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "38",
+   "narration": "भीतर हवा में धूल और उम्र की गंध थी। दीवारों पर लकड़ी की अलमारियाँ छत तक जाती थीं।",
+   "audio_file": "chapters/02/audio/beat_38.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_31_golden_upper_floor.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_30_library_stairs_guards.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "39",
+   "narration": "ऊपर की मंज़िलें सुनहरी थीं — हाई रैंक वाली किताबें, चमड़े की जिल्द, सोने के अक्षर।",
+   "audio_file": "chapters/02/audio/beat_39.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_31_golden_upper_floor.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "40",
+   "narration": "और ज़मीन के नीचे एक तहखाना था, जहाँ सिर्फ़ पुरानी, फटी, भूले हुए किताबें रखी थीं।",
+   "audio_file": "chapters/02/audio/beat_40.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_32_cellar_stair_down.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "41",
+   "narration": "जाओ कुन के लड़के पहले से खड़े थे, और उन्होंने जाओ फेंग को देखकर रास्ता नहीं दिया।",
+   "audio_file": "chapters/02/audio/beat_41.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_33_kun_boys_block_stair.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "42",
+   "narration": "एक ने कहा — छोटी शाखा वाले नीचे ही जाते हैं। ऊपर की हवा उन्हें लगती नहीं।",
+   "audio_file": "chapters/02/audio/beat_42.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_33_kun_boys_block_stair.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_37_laughing_at_the_trash.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "43",
+   "narration": "जाओ फेंग ने कोई जवाब नहीं दिया। उसने सीधे नीचे की सीढ़ी पकड़ी और उतर गया।",
+   "audio_file": "chapters/02/audio/beat_43.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_32_cellar_stair_down.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_34_cellar_lamp_shelves.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "44",
+   "narration": "तहखाने में एक ही दीया जल रहा था, और हज़ार पन्ने साँस लेते लग रहे थे।",
+   "audio_file": "chapters/02/audio/beat_44.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_34_cellar_lamp_shelves.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "45",
+   "narration": "उसने अपनी बाईं आँख खोली, और कमरे की दुनिया बदल गई — हर किताब से एक हल्की रेखा निकल रही थी।",
+   "audio_file": "chapters/02/audio/beat_45.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_35_reading_the_shelves.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "46",
+   "narration": "कुछ रेखाएँ टूटी हुई थीं, कुछ मुरझाई हुई, और एक कोने में एक पतली किताब थी जिसकी रेखा सीधी चमक रही थी।",
+   "audio_file": "chapters/02/audio/beat_46.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_35_reading_the_shelves.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_36_lowest_shelf_thin_book.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "47",
+   "narration": "उसने उसे उठाया — कोई नाम नहीं, कोई मोहर नहीं, बस पन्ने जो हवा से हल्के थे।",
+   "audio_file": "chapters/02/audio/beat_47.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_36_lowest_shelf_thin_book.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "48",
+   "narration": "किताब का नाम था — एयर क्रॉसिंग ब्रीदिंग टेक्नीक। कोर रैंक। सबसे नीची श्रेणी।",
+   "audio_file": "chapters/02/audio/beat_48.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_36_lowest_shelf_thin_book.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_39_turning_pages.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "49",
+   "narration": "ऊपर खड़े लड़के हँसे — ये कचरा है। कोई इसे बीस साल से नहीं उठाता।",
+   "audio_file": "chapters/02/audio/beat_49.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_37_laughing_at_the_trash.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "50",
+   "narration": "जाओ फेंग ने किताब अपनी छाती से लगाई और कहा — मुझे यही चाहिए।",
+   "audio_file": "chapters/02/audio/beat_50.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_38_book_to_chest.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "51",
+   "narration": "बाहर आकर उसने पन्ने पलटे। स्याही फीकी थी, मगर आँख के सामने अक्षर गहरे हो गए।",
+   "audio_file": "chapters/02/audio/beat_51.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_39_turning_pages.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "52",
+   "narration": "और तब उसने देखा — किताब के हाशिये पर कोई और ही लिखावट थी, जो किसी बड़े हाथ ने सालों पहले लिखी थी।",
+   "audio_file": "chapters/02/audio/beat_52.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_40_margin_handwriting.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "53",
+   "narration": "ये लिखावट किसी ऐसे इंसान की थी जिसने इस कचरे को कभी कचरा नहीं समझा।",
+   "audio_file": "chapters/02/audio/beat_53.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_40_margin_handwriting.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "54",
+   "narration": "हाशिये में लिखा था — साँस जितनी धीमी, शरीर उतना तेज़। ये कोर नहीं, ये सिर्फ़ शुरुआत है।",
+   "audio_file": "chapters/02/audio/beat_54.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_40_margin_handwriting.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_41_five_layers.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "55",
+   "narration": "और नीचे, बहुत छोटे अक्षरों में — जो इसे पाँच परतों तक पढ़ेगा, उसके फेफड़े लोहे के होंगे।",
+   "audio_file": "chapters/02/audio/beat_55.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_41_five_layers.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_55_nine_days_gone.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.02,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "56",
+   "narration": "मगर कोई भी शिष्य पाँचवीं परत तक नहीं पढ़ पाया था, क्योंकि उस परत की स्याही गायब थी।",
+   "audio_file": "chapters/02/audio/beat_56.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_41_five_layers.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_42_invisible_ink_revealed.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "57",
+   "narration": "जाओ फेंग ने अपनी आँख से देखा, और गायब स्याही उसके सामने उभर आई — पन्ने पर हल्की हरी लकीरों में।",
+   "audio_file": "chapters/02/audio/beat_57.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_42_invisible_ink_revealed.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "58",
+   "narration": "उसने वो पंक्तियाँ पढ़ीं, और उसकी साँस अपने आप धीमी हो गई।",
+   "audio_file": "chapters/02/audio/beat_58.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_42_invisible_ink_revealed.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_43_first_breath_courtyard.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "59",
+   "narration": "उस रात उसने आँगन में बैठकर अभ्यास शुरू किया। पहली बार उसने मुक्का नहीं मारा — उसने सिर्फ़ साँस ली।",
+   "audio_file": "chapters/02/audio/beat_59.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_43_first_breath_courtyard.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "60",
+   "narration": "एक घंटा बीता, और उसकी साँस ऐसी हो गई जैसे कोई नदी धीरे-धीरे बह रही हो।",
+   "audio_file": "chapters/02/audio/beat_60.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_44_three_hours_pass.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "61",
+   "narration": "दूसरे घंटे में उसके भीतर गर्मी जागी, और वो गर्मी उसकी हड्डियों में जमने लगी।",
+   "audio_file": "chapters/02/audio/beat_61.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_54_heat_in_the_bones.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "62",
+   "narration": "तीसरे घंटे में उसने मुक्का मारा, और पास की दीवार पर धूल उड़ी — जबकि उसने दीवार को छुआ भी नहीं था।",
+   "audio_file": "chapters/02/audio/beat_62.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_45_wall_dust_punch.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "63",
+   "narration": "उसने अपना हाथ देखा। दस दिन पहले ये हाथ इतना तेज़ नहीं था।",
+   "audio_file": "chapters/02/audio/beat_63.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_46_hand_i_earned.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "64",
+   "narration": "और उसने मन ही मन कहा — तूने मुझे ये दिया, तो अब मुझे इसे कमाना भी पड़ेगा।",
+   "audio_file": "chapters/02/audio/beat_64.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_46_hand_i_earned.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_60_dark_marble_stirs.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "65",
+   "narration": "नौवें दिन कोच चेन ने उसे अलग बुलाया और कहा — कल मुक़ाबला है। जाओ यीजियान हार नहीं मानेगा।",
+   "audio_file": "chapters/02/audio/beat_65.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_47_coach_night_warning.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.333
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_50_dawn_before_the_duel.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.333
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_49_kun_training_rage.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.02,
+     "motion": "pull_out",
+     "weight": 0.333
+    }
+   ]
+  },
+  {
+   "beat_id": "66",
+   "narration": "जाओ फेंग ने कहा — मैं भी नहीं। और उसने अपनी बाईं आँख से आसमान देखा।",
+   "audio_file": "chapters/02/audio/beat_66.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_50_dawn_before_the_duel.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_56_yijian_alone_at_night.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "67",
+   "narration": "उस आँख ने दिखाया — दूर पहाड़ों के पीछे बादलों का एक जंगल, जहाँ कुछ बहुत बड़ा साँस ले रहा था।",
+   "audio_file": "chapters/02/audio/beat_67.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_48_evening_sky_cloud_forest_tease.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "68",
+   "narration": "मगर वो अगली कहानी है। कल का मुक़ाबला पहले।",
+   "audio_file": "chapters/02/audio/beat_68.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_57_two_watchers_night.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_58_rope_ring_marked.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "69",
+   "narration": "क्योंकि जाओ फेंग ने कसम खाई थी — जो उसे नीचा समझते हैं, वो एक-एक करके अपनी आँखें नीची करेंगे।",
+   "audio_file": "chapters/02/audio/beat_69.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_52_breath_of_iron_oath.png",
+     "fx": 0.5,
+     "fy": 0.5,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_59_feng_steps_into_ring.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "70",
+   "narration": "अगले अध्याय में — जाओ यीजियान, दस दिन की तैयारी, और एक ऐसी साँस जो लोहे को तोड़ेगी।",
+   "audio_file": "chapters/02/audio/beat_70.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/02/scenes/k02_53_chapter_end_face_off_sunrise.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/02/scenes/k02_51_hundred_disciples_gather.png",
+     "fx": 0.5,
+     "fy": 0.44,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1224 @@
+{
+ "chapter": 4,
+ "fps": 25,
+ "beats": [
+  {
+   "beat_id": "01",
+   "narration": "तीसरी रैंक की खबर सेक्ट में आग की तरह फैली, और जाओ फेंग को पहली बार कोई बोझ लगा।",
+   "audio_file": "chapters/04/audio/beat_01.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_01_news_spreads_third_rank.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "02",
+   "narration": "क्योंकि तीसरी रैंक वाले शिष्य बिना अनुमति बाहर नहीं जा सकते थे, और उसे बाहर जाना था।",
+   "audio_file": "chapters/04/audio/beat_02.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_02_gate_rules_paper.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "03",
+   "narration": "उसने कोच चेन के सामने अर्ज़ी रखी — मुझे जंगल जाना है।",
+   "audio_file": "chapters/04/audio/beat_03.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_03_feng_asks_leave.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "04",
+   "narration": "कोच चेन ने कहा — स्काई क्लाउड फॉरेस्ट कोई बगीचा नहीं है। वहाँ से लौटे हुए लोगों की गिनती कम है।",
+   "audio_file": "chapters/04/audio/beat_04.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_04_forest_warning_gesture.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_03_feng_asks_leave.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "05",
+   "narration": "जाओ फेंग ने कहा — मुझे वही चाहिए। और उसने अपनी बाईं आँख झपकाई।",
+   "audio_file": "chapters/04/audio/beat_05.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_03_feng_asks_leave.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "06",
+   "narration": "कोच चेन देर तक चुप रहे, और फिर उन्होंने एक पुरानी मोहर उठाकर काग़ज़ पर लगा दी।",
+   "audio_file": "chapters/04/audio/beat_06.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_05_old_seal_stamped.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "07",
+   "narration": "उन्होंने कहा — दस दिन। दस दिन बाद गिनती करूँगा। अगर तू नहीं दिखा, तो मैं तेरा नाम भूल जाऊँगा।",
+   "audio_file": "chapters/04/audio/beat_07.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_05_old_seal_stamped.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_04_forest_warning_gesture.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "08",
+   "narration": "और उसी दिन शाम को जाओ फेंग ने अपना बोरा बाँधा — दो सूखी रोटियाँ, एक पानी का थैला, और वो पुरानी किताब।",
+   "audio_file": "chapters/04/audio/beat_08.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_06_packing_the_bag.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "09",
+   "narration": "बाहर निकलते वक़्त उसे कोई नहीं मिला। मगर एक खिड़की से किसी ने उसे देखा।",
+   "audio_file": "chapters/04/audio/beat_09.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_07_leaving_at_dusk_empty.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "10",
+   "narration": "जाओ सुए ने परदा हटाया, और उसके चेहरे पर वो भाव था जो वो खुद नहीं समझ पाई।",
+   "audio_file": "chapters/04/audio/beat_10.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_08_window_watcher_sue.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "11",
+   "narration": "सेक्ट से तीन कोस चलने के बाद रास्ता खत्म हो गया, और उसके बाद सिर्फ़ जंगल था।",
+   "audio_file": "chapters/04/audio/beat_11.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_09_road_ends_forest_begins.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "12",
+   "narration": "सेक्ट का पहाड़ पीछे छूट गया, और सामने खड़ी थी उस दुनिया की सबसे पुरानी ज़मीन।",
+   "audio_file": "chapters/04/audio/beat_12.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_11_sect_mountain_behind.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_09_road_ends_forest_begins.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "13",
+   "narration": "स्काई क्लाउड फॉरेस्ट — जहाँ पेड़ इतने ऊँचे थे कि उनकी चोटियाँ बादलों से बात करती थीं।",
+   "audio_file": "chapters/04/audio/beat_13.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_09_road_ends_forest_begins.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_10_forest_canopy_clouds.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "14",
+   "narration": "शुरुआत में सब कुछ सुंदर था। ऊँची घास, लाल फूल, और साफ़ पानी की धारा।",
+   "audio_file": "chapters/04/audio/beat_14.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_12_forest_interior_light_shafts.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_10_forest_canopy_clouds.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "15",
+   "narration": "जाओ फेंग ने पानी पिया, और पहली बार महसूस किया कि ये जगह किसी की है — उसकी नहीं।",
+   "audio_file": "chapters/04/audio/beat_15.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_13_clean_stream_drink.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "16",
+   "narration": "तीसरे घंटे में उसने देखा — पेड़ों पर पंजों के निशान थे, कुछ उसकी छाती से भी बड़े।",
+   "audio_file": "chapters/04/audio/beat_16.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_14_claw_marks_on_trunk.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "17",
+   "narration": "उसने अपनी बाईं आँख खोली, और जंगल ने एक नया चेहरा दिखाया।",
+   "audio_file": "chapters/04/audio/beat_17.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_15_jade_eye_forest_lines.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "18",
+   "narration": "हर पेड़ से एक हल्की रेखा निकल रही थी — जीवन की रेखा। कुछ लाल थीं, कुछ गहरी नीली।",
+   "audio_file": "chapters/04/audio/beat_18.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_15_jade_eye_forest_lines.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_16_ground_lines_converge.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "19",
+   "narration": "और एक जगह पर धरती की रेखाएँ सब मिलकर एक ही दिशा में जा रही थीं, जैसे कोई रास्ता बना रहा हो।",
+   "audio_file": "chapters/04/audio/beat_19.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_16_ground_lines_converge.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "20",
+   "narration": "वो उस दिशा में चला, और पेड़ कम होने लगे। धरती ऊपर उठने लगी।",
+   "audio_file": "chapters/04/audio/beat_20.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_12_forest_interior_light_shafts.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_17_plateau_above_the_cloud_sea.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "21",
+   "narration": "फिर वो जगह आई जहाँ बादल ज़मीन को छू रहे थे, और उसने अपनी ज़िंदगी में ऐसा कुछ नहीं देखा था।",
+   "audio_file": "chapters/04/audio/beat_21.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_17_plateau_above_the_cloud_sea.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "22",
+   "narration": "एक ऊँचा चट्टानी मैदान, जिसके नीचे बादलों का समुद्र लहरा रहा था।",
+   "audio_file": "chapters/04/audio/beat_22.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_17_plateau_above_the_cloud_sea.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "23",
+   "narration": "और उस मैदान के बीच में हड्डियों का ढेर — बड़ी हड्डियाँ, मोटी और साफ़ चटकी हुई।",
+   "audio_file": "chapters/04/audio/beat_23.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_18_bone_pile_on_rock.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "24",
+   "narration": "जाओ फेंग रुक गया। उसने हाथ से चट्टान छुई, और चट्टान गरम थी।",
+   "audio_file": "chapters/04/audio/beat_24.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_18_bone_pile_on_rock.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_19_tiger_reveal_green_head.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "25",
+   "narration": "और फिर उसने आवाज़ सुनी, नहीं — उसने आवाज़ महसूस की, उसकी हड्डियों ने सुनी।",
+   "audio_file": "chapters/04/audio/beat_25.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_19_tiger_reveal_green_head.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "26",
+   "narration": "गरजना। धीमी, दूर से आती हुई, और ज़मीन को कंपाती हुई।",
+   "audio_file": "chapters/04/audio/beat_26.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_19_tiger_reveal_green_head.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "27",
+   "narration": "जाओ फेंग घूमा, और चट्टान के किनारे पर उसे दिखा — हरा सिर, और दो पीली आँखें।",
+   "audio_file": "chapters/04/audio/beat_27.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_19_tiger_reveal_green_head.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "28",
+   "narration": "ये ग्रीन हेडेड टाइगर किंग था। और इस जंगल में वो सबसे ऊपर था।",
+   "audio_file": "chapters/04/audio/beat_28.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_19_tiger_reveal_green_head.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "29",
+   "narration": "शरीर विशाल, मगर हरकत इतनी शांत, जैसे वो जानता हो कि भागने की ज़रूरत नहीं।",
+   "audio_file": "chapters/04/audio/beat_29.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_19_tiger_reveal_green_head.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_21_tiger_still_king_like.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "30",
+   "narration": "जाओ फेंग की साँस रुक गई। उसके पैर उसे छोड़ने लगे, और उसके हाथ ठंडे पड़ गए।",
+   "audio_file": "chapters/04/audio/beat_30.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_20_feng_frozen_watching.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "31",
+   "narration": "मगर उसने भागा नहीं। उसने अपनी बाईं आँख खोली,",
+   "audio_file": "chapters/04/audio/beat_31.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_22_eye_opens_verse_tiger.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "32",
+   "narration": "और उसने वो देखा जो शायद ही किसी इंसान ने देखा हो — एक शेर की कमज़ोरी।",
+   "audio_file": "chapters/04/audio/beat_32.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_24_flaw_marker_on_leg.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "33",
+   "narration": "शेर के शरीर पर एक पुरानी चोट थी, बाईं अगली टांग के ऊपर, और वो चोट अब भी काम कर रही थी।",
+   "audio_file": "chapters/04/audio/beat_33.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_23_old_wound_left_foreleg.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "34",
+   "narration": "हर बार जब वो वज़न उस टांग पर डालता, उसका पूरा शरीर एक इंच झुक जाता था।",
+   "audio_file": "chapters/04/audio/beat_34.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_23_old_wound_left_foreleg.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_24_flaw_marker_on_leg.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "35",
+   "narration": "जाओ फेंग ने वो इंच गिन लिया, और उसने अपना रास्ता बदल दिया।",
+   "audio_file": "chapters/04/audio/beat_35.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_24_flaw_marker_on_leg.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "36",
+   "narration": "शेर झपटा — इतनी तेज़ी से कि हवा चीरती हुई सुनाई दी।",
+   "audio_file": "chapters/04/audio/beat_36.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_25_tiger_lunges.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "37",
+   "narration": "और जाओ फेंग उसके नीचे से निकल गया, ठीक उस तरफ़ से जहाँ टांग उसे धोखा दे रही थी।",
+   "audio_file": "chapters/04/audio/beat_37.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_26_feng_slips_under.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "38",
+   "narration": "शेर चट्टान पर फिसला, और उसके पंजे तीन फुट आगे निकल गए।",
+   "audio_file": "chapters/04/audio/beat_38.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_27_tiger_skids_on_stone.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "39",
+   "narration": "जाओ फेंग ने मौका देखा, और उसने अपनी मुट्ठी उसके कंधे के जोड़ पर मारी।",
+   "audio_file": "chapters/04/audio/beat_39.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_28_fist_to_shoulder_joint.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "40",
+   "narration": "तीसरी रैंक की मुट्ठी, एक विशाल शरीर के सबसे कमज़ोर बिंदु पर।",
+   "audio_file": "chapters/04/audio/beat_40.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_28_fist_to_shoulder_joint.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "41",
+   "narration": "शेर गरजा, इस बार दर्द से, और उसने अपना पूरा शरीर हिलाया।",
+   "audio_file": "chapters/04/audio/beat_41.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_29_tiger_roars_sky.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "42",
+   "narration": "जाओ फेंग दूर उछल गया, धूल में गिरा, और तुरंत उठ खड़ा हुआ।",
+   "audio_file": "chapters/04/audio/beat_42.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_30_feng_lands_ready.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "43",
+   "narration": "अगले तीन दिन वो जंगल में उसके साथ खेला — यानी उससे छिपता फिरा।",
+   "audio_file": "chapters/04/audio/beat_43.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_31_three_days_tracking.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "44",
+   "narration": "उसने सीखा कि शेर कब सोता है, कब पानी पीता है, और कौन सा रास्ता उसे पसंद है।",
+   "audio_file": "chapters/04/audio/beat_44.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_31_three_days_tracking.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_32_tiger_asleep_in_shade.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "45",
+   "narration": "उसने सीखा कि घायल शेर हमला नहीं करता — वो इंतज़ार करता है।",
+   "audio_file": "chapters/04/audio/beat_45.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_32_tiger_asleep_in_shade.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "46",
+   "narration": "चौथी रात को जाओ फेंग ने उसके पानी के कुंड के पास इंतज़ार किया।",
+   "audio_file": "chapters/04/audio/beat_46.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_33_pool_at_dusk.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_34_feng_waits_at_pool.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "47",
+   "narration": "शेर आया, धीरे-धीरे, अपनी बाईं टांग बचाता हुआ, और उसने अपना सिर झुकाया।",
+   "audio_file": "chapters/04/audio/beat_47.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_35_tiger_arrives_limping.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_36_tiger_bows_head_drink.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "48",
+   "narration": "और वही एक पल काफ़ी था।",
+   "audio_file": "chapters/04/audio/beat_48.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_36_tiger_bows_head_drink.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_34_feng_waits_at_pool.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "49",
+   "narration": "जाओ फेंग ने छलाँग लगाई, और उसकी मुट्ठी ठीक उसी जगह पड़ी जहाँ तीन दिन पहले पड़ी थी।",
+   "audio_file": "chapters/04/audio/beat_49.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_37_feng_leaps_from_rock.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_38_opening_on_the_scar.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "50",
+   "narration": "शेर एक बार कराहा, फिर दूसरी बार, और फिर उसके पैर लड़खड़ा गए।",
+   "audio_file": "chapters/04/audio/beat_50.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_38_opening_on_the_scar.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_39_tiger_staggers_on_leg.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "51",
+   "narration": "वो अपनी टांग पर गिरा, और जाओ फेंग उसके ऊपर खड़ा था।",
+   "audio_file": "chapters/04/audio/beat_51.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_39_tiger_staggers_on_leg.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_40_feng_stands_over_tiger.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "52",
+   "narration": "और फिर कुछ ऐसा हुआ जो जाओ फेंग ने कभी नहीं सोचा था।",
+   "audio_file": "chapters/04/audio/beat_52.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_40_feng_stands_over_tiger.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "53",
+   "narration": "शेर ने अपनी पीली आँखें उठाईं और उसने जाओ फेंग को देखा।",
+   "audio_file": "chapters/04/audio/beat_53.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_41_tiger_eyes_open_weary.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "54",
+   "narration": "उसकी आँखों में गुस्सा नहीं था। थकान थी। वो एक बूढ़ा राजा था, और वो जानता था कि उसका वक़्त खत्म है।",
+   "audio_file": "chapters/04/audio/beat_54.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_41_tiger_eyes_open_weary.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "55",
+   "narration": "जाओ फेंग ने अपना हाथ नीचे किया, और उसने उसे मारा नहीं।",
+   "audio_file": "chapters/04/audio/beat_55.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_42_hand_lowered_no_strike.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "56",
+   "narration": "उसने अपनी आँख से देखा — शेर के शरीर में जो चोट थी, वो सिर्फ़ चोट नहीं थी। वो एक ज़हर था।",
+   "audio_file": "chapters/04/audio/beat_56.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_43_seeing_the_poison.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_44_poison_in_the_bone.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "57",
+   "narration": "किसी और शिकारी ने इसे सालों पहले घायल किया था, और वो ज़हर अब भी उसकी हड्डी में रह रहा था।",
+   "audio_file": "chapters/04/audio/beat_57.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_44_poison_in_the_bone.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "58",
+   "narration": "जाओ फेंग ने सोचा — ये शेर मेरी वजह से नहीं हारा। ये पहले से हारा हुआ था।",
+   "audio_file": "chapters/04/audio/beat_58.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_45_thought_not_my_win.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "59",
+   "narration": "और उसने वही किया जो उसने गाँव में सीखा था — उसने ज़ख्म को साफ़ किया, और उसे बाँधा।",
+   "audio_file": "chapters/04/audio/beat_59.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_46_cleaning_the_wound.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_47_bandaging_leg_cloth.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "60",
+   "narration": "शेर चुपचाप लेटा रहा, और उसने अपनी आँखें बंद कर लीं।",
+   "audio_file": "chapters/04/audio/beat_60.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_48_king_sleeps_peacefully.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "61",
+   "narration": "जब सुबह हुई, तो जाओ फेंग ने उसके पास एक छोटी सी मिट्टी की मूर्ति रखी — अपने गाँव के रीति के मुताबिक़।",
+   "audio_file": "chapters/04/audio/beat_61.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_49_morning_clay_figurine.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "62",
+   "narration": "और वो चला गया, बिना पीछे देखे।",
+   "audio_file": "chapters/04/audio/beat_62.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_50_walks_away_no_look_back.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "63",
+   "narration": "वो सेक्ट लौटा नहीं — वो लौटा कुछ लेकर।",
+   "audio_file": "chapters/04/audio/beat_63.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_51_return_to_sect_gate_dusk.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "64",
+   "narration": "उसके बोरे में पहाड़ी जड़ी-बूटियाँ थीं, दो दुर्लभ कंद, और एक पत्थर जो रात में हल्का चमकता था।",
+   "audio_file": "chapters/04/audio/beat_64.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_52_herbs_tubers_glowing_stone.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_53_stone_glows_in_dark.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "65",
+   "narration": "कोच चेन ने उसका बोरा खोला और देर तक देखते रहे, फिर उन्होंने सिर उठाया।",
+   "audio_file": "chapters/04/audio/beat_65.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_54_coach_chen_opens_bag.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 0.5
+    },
+    {
+     "image_file": "chapters/04/scenes/k04_55_coach_chen_looks_up.png",
+     "fx": 0.56,
+     "fy": 0.52,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "beat_id": "66",
+   "narration": "उन्होंने कहा — तूने शेर को मारा? जाओ फेंग ने कहा — नहीं। मैंने उसे जीने दिया।",
+   "audio_file": "chapters/04/audio/beat_66.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_56_feng_answers_quietly.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "67",
+   "narration": "और उस वक़्त कोच चेन की आँखों में कुछ बदला। उन्होंने कहा — तू अब बच्चा नहीं है।",
+   "audio_file": "chapters/04/audio/beat_67.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_57_coach_chen_hard_eyes.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "68",
+   "narration": "उन सामानों को बेचकर जाओ फेंग के हाथ में पहली बार अपनी कमाई आई, और उसने उसका एक भी सिक्का खर्च नहीं किया।",
+   "audio_file": "chapters/04/audio/beat_68.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_58_first_coins_in_palm.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "69",
+   "narration": "उसने वो सारा पैसा एक लकड़ी के संदूक में रखा, और उस संदूक पर उसने अपने पिता का नाम लिखा।",
+   "audio_file": "chapters/04/audio/beat_69.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_59_wooden_chest_worn_name.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "push_in",
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "beat_id": "70",
+   "narration": "अगले अध्याय में — क्वासी मार्शल आर्टिस्ट की ताक़त, जाओ गान से पहला असली मुक़ाबला, और एक नई सीढ़ी।",
+   "audio_file": "chapters/04/audio/beat_70.mp3",
+   "sub_shots": [
+    {
+     "image_file": "chapters/04/scenes/k04_60_teaser_staircase_dawn.png",
+     "fx": 0.44,
+     "fy": 0.46,
+     "zoom0": 1.0,
+     "motion": "pull_out",
+     "weight": 1.0
+    }
+   ]
+  }
+ ]
+}

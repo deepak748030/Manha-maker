@@ -1,0 +1,2613 @@
+{
+  "output_name": "king_eye_ch03",
+  "chapter": "chapters/03",
+  "build_recipe": {
+    "resolution": "1920x1080",
+    "fps": 25,
+    "speed": "1.0x (narration time never reduced)",
+    "kenburns": "per sub-shot ~6% zoom push/pull with crop focus",
+    "audio": "AAC stereo 48 kHz 192k"
+  },
+  "narration_totals": {
+    "chars_with_spaces": 5128,
+    "chars_without_spaces": 4047,
+    "words": 1151
+  },
+  "timing_basis": "measured TTS segment durations (ground truth)",
+  "measured_chars_per_second": 11.329,
+  "source_audio_seconds_total": 452.64,
+  "shot_count": 89,
+  "max_shot_dwell_seconds": 8.84,
+  "beats": [
+    {
+      "beat_id": "01",
+      "chars_with_spaces": 71,
+      "words": 17,
+      "audio_seconds_measured": 6.92,
+      "audio_file": "chapters/03/audio/beat_01.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_01_duel_morning_crowd.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "02",
+      "chars_with_spaces": 88,
+      "words": 17,
+      "audio_seconds_measured": 7.44,
+      "audio_file": "chapters/03/audio/beat_02.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_02_two_fighters_rope_ring.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "03",
+      "chars_with_spaces": 79,
+      "words": 16,
+      "audio_seconds_measured": 7.28,
+      "audio_file": "chapters/03/audio/beat_03.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_03_yijian_wrist_ready.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "04",
+      "chars_with_spaces": 64,
+      "words": 13,
+      "audio_seconds_measured": 5.0,
+      "audio_file": "chapters/03/audio/beat_04.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_04_feng_plants_feet.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "05",
+      "chars_with_spaces": 55,
+      "words": 12,
+      "audio_seconds_measured": 5.32,
+      "audio_file": "chapters/03/audio/beat_05.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_05_referee_hand_raised.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "06",
+      "chars_with_spaces": 65,
+      "words": 12,
+      "audio_seconds_measured": 6.64,
+      "audio_file": "chapters/03/audio/beat_06.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_05_referee_hand_raised.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_02_two_fighters_rope_ring.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "07",
+      "chars_with_spaces": 76,
+      "words": 17,
+      "audio_seconds_measured": 6.44,
+      "audio_file": "chapters/03/audio/beat_07.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_06_yijian_charges.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "08",
+      "chars_with_spaces": 90,
+      "words": 20,
+      "audio_seconds_measured": 7.48,
+      "audio_file": "chapters/03/audio/beat_08.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_07_flaw_shoulder_angle.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "09",
+      "chars_with_spaces": 51,
+      "words": 12,
+      "audio_seconds_measured": 4.56,
+      "audio_file": "chapters/03/audio/beat_09.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_08_one_step_back_eye_open.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "10",
+      "chars_with_spaces": 87,
+      "words": 19,
+      "audio_seconds_measured": 7.8,
+      "audio_file": "chapters/03/audio/beat_10.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_09_world_slows_duel.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "11",
+      "chars_with_spaces": 67,
+      "words": 17,
+      "audio_seconds_measured": 7.04,
+      "audio_file": "chapters/03/audio/beat_11.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_10_elbow_angle_wrong.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "12",
+      "chars_with_spaces": 78,
+      "words": 16,
+      "audio_seconds_measured": 6.4,
+      "audio_file": "chapters/03/audio/beat_12.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_11_holds_back.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "13",
+      "chars_with_spaces": 70,
+      "words": 15,
+      "audio_seconds_measured": 5.16,
+      "audio_file": "chapters/03/audio/beat_13.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_12_fist_grazes_shoulder.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "14",
+      "chars_with_spaces": 72,
+      "words": 17,
+      "audio_seconds_measured": 6.8,
+      "audio_file": "chapters/03/audio/beat_14.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_13_crowd_noise_surge.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "15",
+      "chars_with_spaces": 73,
+      "words": 16,
+      "audio_seconds_measured": 6.2,
+      "audio_file": "chapters/03/audio/beat_15.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_14_small_smile_found_it.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "16",
+      "chars_with_spaces": 62,
+      "words": 14,
+      "audio_seconds_measured": 6.04,
+      "audio_file": "chapters/03/audio/beat_16.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_15_second_pass_faster.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "17",
+      "chars_with_spaces": 74,
+      "words": 17,
+      "audio_seconds_measured": 6.44,
+      "audio_file": "chapters/03/audio/beat_17.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_16_ducks_under_the_arm.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "18",
+      "chars_with_spaces": 73,
+      "words": 16,
+      "audio_seconds_measured": 7.28,
+      "audio_file": "chapters/03/audio/beat_18.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_17_fingertip_on_the_elbow.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "19",
+      "chars_with_spaces": 60,
+      "words": 14,
+      "audio_seconds_measured": 5.0,
+      "audio_file": "chapters/03/audio/beat_19.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_18_yijian_falls_forward.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "20",
+      "chars_with_spaces": 72,
+      "words": 16,
+      "audio_seconds_measured": 7.84,
+      "audio_file": "chapters/03/audio/beat_20.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_19_silence_then_verdict.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "21",
+      "chars_with_spaces": 64,
+      "words": 15,
+      "audio_seconds_measured": 6.88,
+      "audio_file": "chapters/03/audio/beat_21.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_20_crowd_erupts_fear.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "22",
+      "chars_with_spaces": 76,
+      "words": 16,
+      "audio_seconds_measured": 6.28,
+      "audio_file": "chapters/03/audio/beat_22.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_21_yijian_on_knees.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "23",
+      "chars_with_spaces": 76,
+      "words": 17,
+      "audio_seconds_measured": 6.44,
+      "audio_file": "chapters/03/audio/beat_23.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_22_yijian_walks_out.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "24",
+      "chars_with_spaces": 54,
+      "words": 12,
+      "audio_seconds_measured": 5.56,
+      "audio_file": "chapters/03/audio/beat_24.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_23_taunt_luck_again.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "25",
+      "chars_with_spaces": 46,
+      "words": 10,
+      "audio_seconds_measured": 4.32,
+      "audio_file": "chapters/03/audio/beat_25.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_24_feng_turns_looks_back.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "26",
+      "chars_with_spaces": 78,
+      "words": 18,
+      "audio_seconds_measured": 7.08,
+      "audio_file": "chapters/03/audio/beat_26.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_25_feng_answers_calm.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "27",
+      "chars_with_spaces": 79,
+      "words": 19,
+      "audio_seconds_measured": 7.12,
+      "audio_file": "chapters/03/audio/beat_27.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_20_crowd_erupts_fear.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_19_silence_then_verdict.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "28",
+      "chars_with_spaces": 50,
+      "words": 11,
+      "audio_seconds_measured": 4.28,
+      "audio_file": "chapters/03/audio/beat_28.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_26_coach_three_days_later.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "29",
+      "chars_with_spaces": 84,
+      "words": 20,
+      "audio_seconds_measured": 7.76,
+      "audio_file": "chapters/03/audio/beat_29.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_26_coach_three_days_later.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "30",
+      "chars_with_spaces": 77,
+      "words": 16,
+      "audio_seconds_measured": 7.6,
+      "audio_file": "chapters/03/audio/beat_30.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_57_three_months_montage.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "31",
+      "chars_with_spaces": 80,
+      "words": 20,
+      "audio_seconds_measured": 6.64,
+      "audio_file": "chapters/03/audio/beat_31.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_26_coach_three_days_later.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_63_one_step_left_third_rank.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "32",
+      "chars_with_spaces": 78,
+      "words": 18,
+      "audio_seconds_measured": 6.72,
+      "audio_file": "chapters/03/audio/beat_32.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_25_feng_answers_calm.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "33",
+      "chars_with_spaces": 85,
+      "words": 20,
+      "audio_seconds_measured": 5.8,
+      "audio_file": "chapters/03/audio/beat_33.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_64_looks_up_sky_call.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "34",
+      "chars_with_spaces": 55,
+      "words": 13,
+      "audio_seconds_measured": 5.32,
+      "audio_file": "chapters/03/audio/beat_34.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_27_archery_hill_arrival.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "35",
+      "chars_with_spaces": 92,
+      "words": 19,
+      "audio_seconds_measured": 6.88,
+      "audio_file": "chapters/03/audio/beat_35.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_27_archery_hill_arrival.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_30_tired_archers_failing.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "36",
+      "chars_with_spaces": 92,
+      "words": 19,
+      "audio_seconds_measured": 6.84,
+      "audio_file": "chapters/03/audio/beat_36.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_27_archery_hill_arrival.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "37",
+      "chars_with_spaces": 74,
+      "words": 17,
+      "audio_seconds_measured": 7.28,
+      "audio_file": "chapters/03/audio/beat_37.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_30_tired_archers_failing.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "38",
+      "chars_with_spaces": 80,
+      "words": 16,
+      "audio_seconds_measured": 6.44,
+      "audio_file": "chapters/03/audio/beat_38.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_29_straw_targets_distance.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_31_lampball_seventy_paces.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "39",
+      "chars_with_spaces": 79,
+      "words": 16,
+      "audio_seconds_measured": 6.36,
+      "audio_file": "chapters/03/audio/beat_39.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_32_bow_testing_weight.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_28_bow_weighed_in_hand.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "40",
+      "chars_with_spaces": 55,
+      "words": 12,
+      "audio_seconds_measured": 5.72,
+      "audio_file": "chapters/03/audio/beat_40.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_33_breath_then_eye_opens.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "41",
+      "chars_with_spaces": 79,
+      "words": 19,
+      "audio_seconds_measured": 6.8,
+      "audio_file": "chapters/03/audio/beat_41.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_34_target_seen_far.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "42",
+      "chars_with_spaces": 81,
+      "words": 18,
+      "audio_seconds_measured": 7.44,
+      "audio_file": "chapters/03/audio/beat_42.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_35_wind_read_grass.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_36_bow_tilt_adjusted.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "43",
+      "chars_with_spaces": 46,
+      "words": 11,
+      "audio_seconds_measured": 4.2,
+      "audio_file": "chapters/03/audio/beat_43.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_37_arrow_released_string.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "44",
+      "chars_with_spaces": 65,
+      "words": 15,
+      "audio_seconds_measured": 6.04,
+      "audio_file": "chapters/03/audio/beat_44.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_38_arrow_curves_wind.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_39_ball_shatters_arrow.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "45",
+      "chars_with_spaces": 59,
+      "words": 13,
+      "audio_seconds_measured": 4.92,
+      "audio_file": "chapters/03/audio/beat_45.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_40_dust_hangs_after_hit.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "46",
+      "chars_with_spaces": 66,
+      "words": 15,
+      "audio_seconds_measured": 6.32,
+      "audio_file": "chapters/03/audio/beat_46.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_41_archers_turn_stunned.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "47",
+      "chars_with_spaces": 81,
+      "words": 17,
+      "audio_seconds_measured": 6.88,
+      "audio_file": "chapters/03/audio/beat_47.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_49_rapid_fire_arrows.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "48",
+      "chars_with_spaces": 72,
+      "words": 15,
+      "audio_seconds_measured": 9.48,
+      "audio_file": "chapters/03/audio/beat_48.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_50_four_targets_gone.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_42_four_balls_four_arrows.png",
+          "fx": 0.5,
+          "fy": 0.48,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "49",
+      "chars_with_spaces": 57,
+      "words": 14,
+      "audio_seconds_measured": 4.72,
+      "audio_file": "chapters/03/audio/beat_49.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_43_coach_tea_bowl_drops.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "50",
+      "chars_with_spaces": 47,
+      "words": 12,
+      "audio_seconds_measured": 3.6,
+      "audio_file": "chapters/03/audio/beat_50.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_51_crowd_disbelief_close.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "51",
+      "chars_with_spaces": 78,
+      "words": 20,
+      "audio_seconds_measured": 6.84,
+      "audio_file": "chapters/03/audio/beat_51.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_44_whispers_behind_hands.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "52",
+      "chars_with_spaces": 93,
+      "words": 20,
+      "audio_seconds_measured": 8.36,
+      "audio_file": "chapters/03/audio/beat_52.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_52_eye_sees_wind_geometry.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "53",
+      "chars_with_spaces": 86,
+      "words": 17,
+      "audio_seconds_measured": 6.8,
+      "audio_file": "chapters/03/audio/beat_53.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_53_archery_is_math.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_52_eye_sees_wind_geometry.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "54",
+      "chars_with_spaces": 84,
+      "words": 21,
+      "audio_seconds_measured": 7.12,
+      "audio_file": "chapters/03/audio/beat_54.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_54_coach_hand_on_shoulder.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "55",
+      "chars_with_spaces": 111,
+      "words": 24,
+      "audio_seconds_measured": 8.84,
+      "audio_file": "chapters/03/audio/beat_55.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_55_coach_explains_hatred.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "56",
+      "chars_with_spaces": 76,
+      "words": 18,
+      "audio_seconds_measured": 6.0,
+      "audio_file": "chapters/03/audio/beat_56.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_45_bow_hangs_on_wall_night.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_46_feng_stares_at_bow.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "57",
+      "chars_with_spaces": 100,
+      "words": 23,
+      "audio_seconds_measured": 7.48,
+      "audio_file": "chapters/03/audio/beat_57.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_47_village_memory_greenleaf.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_56_night_room_bow_silhouette.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "58",
+      "chars_with_spaces": 84,
+      "words": 21,
+      "audio_seconds_measured": 7.76,
+      "audio_file": "chapters/03/audio/beat_58.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_48_mother_by_the_door.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "59",
+      "chars_with_spaces": 100,
+      "words": 24,
+      "audio_seconds_measured": 8.56,
+      "audio_file": "chapters/03/audio/beat_59.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_47_village_memory_greenleaf.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_48_mother_by_the_door.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "60",
+      "chars_with_spaces": 54,
+      "words": 11,
+      "audio_seconds_measured": 4.28,
+      "audio_file": "chapters/03/audio/beat_60.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_57_three_months_montage.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "61",
+      "chars_with_spaces": 105,
+      "words": 25,
+      "audio_seconds_measured": 8.76,
+      "audio_file": "chapters/03/audio/beat_61.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_58_shoulders_broader.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_59_slow_breath_calm_face.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "62",
+      "chars_with_spaces": 72,
+      "words": 17,
+      "audio_seconds_measured": 6.56,
+      "audio_file": "chapters/03/audio/beat_62.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_59_slow_breath_calm_face.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_60_window_opens_inside.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "63",
+      "chars_with_spaces": 67,
+      "words": 16,
+      "audio_seconds_measured": 5.44,
+      "audio_file": "chapters/03/audio/beat_63.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_60_window_opens_inside.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "64",
+      "chars_with_spaces": 69,
+      "words": 15,
+      "audio_seconds_measured": 5.96,
+      "audio_file": "chapters/03/audio/beat_64.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_61_stone_slab_cracks.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "65",
+      "chars_with_spaces": 62,
+      "words": 13,
+      "audio_seconds_measured": 5.28,
+      "audio_file": "chapters/03/audio/beat_65.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_62_kneeling_breathing_smile.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "66",
+      "chars_with_spaces": 84,
+      "words": 20,
+      "audio_seconds_measured": 7.0,
+      "audio_file": "chapters/03/audio/beat_66.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_62_kneeling_breathing_smile.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_63_one_step_left_third_rank.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "67",
+      "chars_with_spaces": 35,
+      "words": 9,
+      "audio_seconds_measured": 3.48,
+      "audio_file": "chapters/03/audio/beat_67.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_63_one_step_left_third_rank.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "beat_id": "68",
+      "chars_with_spaces": 78,
+      "words": 18,
+      "audio_seconds_measured": 6.92,
+      "audio_file": "chapters/03/audio/beat_68.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_64_looks_up_sky_call.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_65_jade_call_one_eye.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "69",
+      "chars_with_spaces": 55,
+      "words": 12,
+      "audio_seconds_measured": 5.08,
+      "audio_file": "chapters/03/audio/beat_69.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_65_jade_call_one_eye.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_66_cloud_forest_call_panorama.png",
+          "fx": 0.44,
+          "fy": 0.46,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "70",
+      "chars_with_spaces": 101,
+      "words": 21,
+      "audio_seconds_measured": 9.32,
+      "audio_file": "chapters/03/audio/beat_70.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/03/scenes/k03_67_chapter_end_dawn_ridge.png",
+          "fx": 0.56,
+          "fy": 0.52,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/03/scenes/k03_66_cloud_forest_call_panorama.png",
+          "fx": 0.5,
+          "fy": 0.44,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "beat_id": "01",
+      "image_file": "chapters/03/scenes/k03_01_duel_morning_crowd.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 173,
+      "hold_seconds": 6.92,
+      "start_seconds": 0.0,
+      "end_seconds": 6.92,
+      "clip_file": "chapters/03/scenes/shot_01_01.mp4"
+    },
+    {
+      "beat_id": "02",
+      "image_file": "chapters/03/scenes/k03_02_two_fighters_rope_ring.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 186,
+      "hold_seconds": 7.44,
+      "start_seconds": 6.92,
+      "end_seconds": 14.36,
+      "clip_file": "chapters/03/scenes/shot_02_02.mp4"
+    },
+    {
+      "beat_id": "03",
+      "image_file": "chapters/03/scenes/k03_03_yijian_wrist_ready.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 182,
+      "hold_seconds": 7.28,
+      "start_seconds": 14.36,
+      "end_seconds": 21.64,
+      "clip_file": "chapters/03/scenes/shot_03_03.mp4"
+    },
+    {
+      "beat_id": "04",
+      "image_file": "chapters/03/scenes/k03_04_feng_plants_feet.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 125,
+      "hold_seconds": 5.0,
+      "start_seconds": 21.64,
+      "end_seconds": 26.64,
+      "clip_file": "chapters/03/scenes/shot_04_04.mp4"
+    },
+    {
+      "beat_id": "05",
+      "image_file": "chapters/03/scenes/k03_05_referee_hand_raised.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 133,
+      "hold_seconds": 5.32,
+      "start_seconds": 26.64,
+      "end_seconds": 31.96,
+      "clip_file": "chapters/03/scenes/shot_05_05.mp4"
+    },
+    {
+      "beat_id": "06",
+      "image_file": "chapters/03/scenes/k03_05_referee_hand_raised.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 83,
+      "hold_seconds": 3.32,
+      "start_seconds": 31.96,
+      "end_seconds": 35.28,
+      "clip_file": "chapters/03/scenes/shot_06_06.mp4"
+    },
+    {
+      "beat_id": "06",
+      "image_file": "chapters/03/scenes/k03_02_two_fighters_rope_ring.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 83,
+      "hold_seconds": 3.32,
+      "start_seconds": 35.28,
+      "end_seconds": 38.6,
+      "clip_file": "chapters/03/scenes/shot_07_06.mp4"
+    },
+    {
+      "beat_id": "07",
+      "image_file": "chapters/03/scenes/k03_06_yijian_charges.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 161,
+      "hold_seconds": 6.44,
+      "start_seconds": 38.6,
+      "end_seconds": 45.04,
+      "clip_file": "chapters/03/scenes/shot_08_07.mp4"
+    },
+    {
+      "beat_id": "08",
+      "image_file": "chapters/03/scenes/k03_07_flaw_shoulder_angle.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 187,
+      "hold_seconds": 7.48,
+      "start_seconds": 45.04,
+      "end_seconds": 52.52,
+      "clip_file": "chapters/03/scenes/shot_09_08.mp4"
+    },
+    {
+      "beat_id": "09",
+      "image_file": "chapters/03/scenes/k03_08_one_step_back_eye_open.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 114,
+      "hold_seconds": 4.56,
+      "start_seconds": 52.52,
+      "end_seconds": 57.08,
+      "clip_file": "chapters/03/scenes/shot_10_09.mp4"
+    },
+    {
+      "beat_id": "10",
+      "image_file": "chapters/03/scenes/k03_09_world_slows_duel.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 195,
+      "hold_seconds": 7.8,
+      "start_seconds": 57.08,
+      "end_seconds": 64.88,
+      "clip_file": "chapters/03/scenes/shot_11_10.mp4"
+    },
+    {
+      "beat_id": "11",
+      "image_file": "chapters/03/scenes/k03_10_elbow_angle_wrong.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 176,
+      "hold_seconds": 7.04,
+      "start_seconds": 64.88,
+      "end_seconds": 71.92,
+      "clip_file": "chapters/03/scenes/shot_12_11.mp4"
+    },
+    {
+      "beat_id": "12",
+      "image_file": "chapters/03/scenes/k03_11_holds_back.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 160,
+      "hold_seconds": 6.4,
+      "start_seconds": 71.92,
+      "end_seconds": 78.32,
+      "clip_file": "chapters/03/scenes/shot_13_12.mp4"
+    },
+    {
+      "beat_id": "13",
+      "image_file": "chapters/03/scenes/k03_12_fist_grazes_shoulder.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 129,
+      "hold_seconds": 5.16,
+      "start_seconds": 78.32,
+      "end_seconds": 83.48,
+      "clip_file": "chapters/03/scenes/shot_14_13.mp4"
+    },
+    {
+      "beat_id": "14",
+      "image_file": "chapters/03/scenes/k03_13_crowd_noise_surge.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 170,
+      "hold_seconds": 6.8,
+      "start_seconds": 83.48,
+      "end_seconds": 90.28,
+      "clip_file": "chapters/03/scenes/shot_15_14.mp4"
+    },
+    {
+      "beat_id": "15",
+      "image_file": "chapters/03/scenes/k03_14_small_smile_found_it.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 155,
+      "hold_seconds": 6.2,
+      "start_seconds": 90.28,
+      "end_seconds": 96.48,
+      "clip_file": "chapters/03/scenes/shot_16_15.mp4"
+    },
+    {
+      "beat_id": "16",
+      "image_file": "chapters/03/scenes/k03_15_second_pass_faster.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 151,
+      "hold_seconds": 6.04,
+      "start_seconds": 96.48,
+      "end_seconds": 102.52,
+      "clip_file": "chapters/03/scenes/shot_17_16.mp4"
+    },
+    {
+      "beat_id": "17",
+      "image_file": "chapters/03/scenes/k03_16_ducks_under_the_arm.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 161,
+      "hold_seconds": 6.44,
+      "start_seconds": 102.52,
+      "end_seconds": 108.96,
+      "clip_file": "chapters/03/scenes/shot_18_17.mp4"
+    },
+    {
+      "beat_id": "18",
+      "image_file": "chapters/03/scenes/k03_17_fingertip_on_the_elbow.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 182,
+      "hold_seconds": 7.28,
+      "start_seconds": 108.96,
+      "end_seconds": 116.24,
+      "clip_file": "chapters/03/scenes/shot_19_18.mp4"
+    },
+    {
+      "beat_id": "19",
+      "image_file": "chapters/03/scenes/k03_18_yijian_falls_forward.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 125,
+      "hold_seconds": 5.0,
+      "start_seconds": 116.24,
+      "end_seconds": 121.24,
+      "clip_file": "chapters/03/scenes/shot_20_19.mp4"
+    },
+    {
+      "beat_id": "20",
+      "image_file": "chapters/03/scenes/k03_19_silence_then_verdict.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 196,
+      "hold_seconds": 7.84,
+      "start_seconds": 121.24,
+      "end_seconds": 129.08,
+      "clip_file": "chapters/03/scenes/shot_21_20.mp4"
+    },
+    {
+      "beat_id": "21",
+      "image_file": "chapters/03/scenes/k03_20_crowd_erupts_fear.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 172,
+      "hold_seconds": 6.88,
+      "start_seconds": 129.08,
+      "end_seconds": 135.96,
+      "clip_file": "chapters/03/scenes/shot_22_21.mp4"
+    },
+    {
+      "beat_id": "22",
+      "image_file": "chapters/03/scenes/k03_21_yijian_on_knees.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 157,
+      "hold_seconds": 6.28,
+      "start_seconds": 135.96,
+      "end_seconds": 142.24,
+      "clip_file": "chapters/03/scenes/shot_23_22.mp4"
+    },
+    {
+      "beat_id": "23",
+      "image_file": "chapters/03/scenes/k03_22_yijian_walks_out.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 161,
+      "hold_seconds": 6.44,
+      "start_seconds": 142.24,
+      "end_seconds": 148.68,
+      "clip_file": "chapters/03/scenes/shot_24_23.mp4"
+    },
+    {
+      "beat_id": "24",
+      "image_file": "chapters/03/scenes/k03_23_taunt_luck_again.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 139,
+      "hold_seconds": 5.56,
+      "start_seconds": 148.68,
+      "end_seconds": 154.24,
+      "clip_file": "chapters/03/scenes/shot_25_24.mp4"
+    },
+    {
+      "beat_id": "25",
+      "image_file": "chapters/03/scenes/k03_24_feng_turns_looks_back.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 108,
+      "hold_seconds": 4.32,
+      "start_seconds": 154.24,
+      "end_seconds": 158.56,
+      "clip_file": "chapters/03/scenes/shot_26_25.mp4"
+    },
+    {
+      "beat_id": "26",
+      "image_file": "chapters/03/scenes/k03_25_feng_answers_calm.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 177,
+      "hold_seconds": 7.08,
+      "start_seconds": 158.56,
+      "end_seconds": 165.64,
+      "clip_file": "chapters/03/scenes/shot_27_26.mp4"
+    },
+    {
+      "beat_id": "27",
+      "image_file": "chapters/03/scenes/k03_20_crowd_erupts_fear.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 89,
+      "hold_seconds": 3.56,
+      "start_seconds": 165.64,
+      "end_seconds": 169.2,
+      "clip_file": "chapters/03/scenes/shot_28_27.mp4"
+    },
+    {
+      "beat_id": "27",
+      "image_file": "chapters/03/scenes/k03_19_silence_then_verdict.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 89,
+      "hold_seconds": 3.56,
+      "start_seconds": 169.2,
+      "end_seconds": 172.76,
+      "clip_file": "chapters/03/scenes/shot_29_27.mp4"
+    },
+    {
+      "beat_id": "28",
+      "image_file": "chapters/03/scenes/k03_26_coach_three_days_later.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 107,
+      "hold_seconds": 4.28,
+      "start_seconds": 172.76,
+      "end_seconds": 177.04,
+      "clip_file": "chapters/03/scenes/shot_30_28.mp4"
+    },
+    {
+      "beat_id": "29",
+      "image_file": "chapters/03/scenes/k03_26_coach_three_days_later.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 194,
+      "hold_seconds": 7.76,
+      "start_seconds": 177.04,
+      "end_seconds": 184.8,
+      "clip_file": "chapters/03/scenes/shot_31_29.mp4"
+    },
+    {
+      "beat_id": "30",
+      "image_file": "chapters/03/scenes/k03_57_three_months_montage.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 190,
+      "hold_seconds": 7.6,
+      "start_seconds": 184.8,
+      "end_seconds": 192.4,
+      "clip_file": "chapters/03/scenes/shot_32_30.mp4"
+    },
+    {
+      "beat_id": "31",
+      "image_file": "chapters/03/scenes/k03_26_coach_three_days_later.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 83,
+      "hold_seconds": 3.32,
+      "start_seconds": 192.4,
+      "end_seconds": 195.72,
+      "clip_file": "chapters/03/scenes/shot_33_31.mp4"
+    },
+    {
+      "beat_id": "31",
+      "image_file": "chapters/03/scenes/k03_63_one_step_left_third_rank.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 83,
+      "hold_seconds": 3.32,
+      "start_seconds": 195.72,
+      "end_seconds": 199.04,
+      "clip_file": "chapters/03/scenes/shot_34_31.mp4"
+    },
+    {
+      "beat_id": "32",
+      "image_file": "chapters/03/scenes/k03_25_feng_answers_calm.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 168,
+      "hold_seconds": 6.72,
+      "start_seconds": 199.04,
+      "end_seconds": 205.76,
+      "clip_file": "chapters/03/scenes/shot_35_32.mp4"
+    },
+    {
+      "beat_id": "33",
+      "image_file": "chapters/03/scenes/k03_64_looks_up_sky_call.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 145,
+      "hold_seconds": 5.8,
+      "start_seconds": 205.76,
+      "end_seconds": 211.56,
+      "clip_file": "chapters/03/scenes/shot_36_33.mp4"
+    },
+    {
+      "beat_id": "34",
+      "image_file": "chapters/03/scenes/k03_27_archery_hill_arrival.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 133,
+      "hold_seconds": 5.32,
+      "start_seconds": 211.56,
+      "end_seconds": 216.88,
+      "clip_file": "chapters/03/scenes/shot_37_34.mp4"
+    },
+    {
+      "beat_id": "35",
+      "image_file": "chapters/03/scenes/k03_27_archery_hill_arrival.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 86,
+      "hold_seconds": 3.44,
+      "start_seconds": 216.88,
+      "end_seconds": 220.32,
+      "clip_file": "chapters/03/scenes/shot_38_35.mp4"
+    },
+    {
+      "beat_id": "35",
+      "image_file": "chapters/03/scenes/k03_30_tired_archers_failing.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 86,
+      "hold_seconds": 3.44,
+      "start_seconds": 220.32,
+      "end_seconds": 223.76,
+      "clip_file": "chapters/03/scenes/shot_39_35.mp4"
+    },
+    {
+      "beat_id": "36",
+      "image_file": "chapters/03/scenes/k03_27_archery_hill_arrival.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 171,
+      "hold_seconds": 6.84,
+      "start_seconds": 223.76,
+      "end_seconds": 230.6,
+      "clip_file": "chapters/03/scenes/shot_40_36.mp4"
+    },
+    {
+      "beat_id": "37",
+      "image_file": "chapters/03/scenes/k03_30_tired_archers_failing.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 182,
+      "hold_seconds": 7.28,
+      "start_seconds": 230.6,
+      "end_seconds": 237.88,
+      "clip_file": "chapters/03/scenes/shot_41_37.mp4"
+    },
+    {
+      "beat_id": "38",
+      "image_file": "chapters/03/scenes/k03_29_straw_targets_distance.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 81,
+      "hold_seconds": 3.22,
+      "start_seconds": 237.88,
+      "end_seconds": 241.12,
+      "clip_file": "chapters/03/scenes/shot_42_38.mp4"
+    },
+    {
+      "beat_id": "38",
+      "image_file": "chapters/03/scenes/k03_31_lampball_seventy_paces.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 80,
+      "hold_seconds": 3.22,
+      "start_seconds": 241.12,
+      "end_seconds": 244.32,
+      "clip_file": "chapters/03/scenes/shot_43_38.mp4"
+    },
+    {
+      "beat_id": "39",
+      "image_file": "chapters/03/scenes/k03_32_bow_testing_weight.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 80,
+      "hold_seconds": 3.18,
+      "start_seconds": 244.32,
+      "end_seconds": 247.52,
+      "clip_file": "chapters/03/scenes/shot_44_39.mp4"
+    },
+    {
+      "beat_id": "39",
+      "image_file": "chapters/03/scenes/k03_28_bow_weighed_in_hand.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 79,
+      "hold_seconds": 3.18,
+      "start_seconds": 247.52,
+      "end_seconds": 250.68,
+      "clip_file": "chapters/03/scenes/shot_45_39.mp4"
+    },
+    {
+      "beat_id": "40",
+      "image_file": "chapters/03/scenes/k03_33_breath_then_eye_opens.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 143,
+      "hold_seconds": 5.72,
+      "start_seconds": 250.68,
+      "end_seconds": 256.4,
+      "clip_file": "chapters/03/scenes/shot_46_40.mp4"
+    },
+    {
+      "beat_id": "41",
+      "image_file": "chapters/03/scenes/k03_34_target_seen_far.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 170,
+      "hold_seconds": 6.8,
+      "start_seconds": 256.4,
+      "end_seconds": 263.2,
+      "clip_file": "chapters/03/scenes/shot_47_41.mp4"
+    },
+    {
+      "beat_id": "42",
+      "image_file": "chapters/03/scenes/k03_35_wind_read_grass.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 93,
+      "hold_seconds": 3.72,
+      "start_seconds": 263.2,
+      "end_seconds": 266.92,
+      "clip_file": "chapters/03/scenes/shot_48_42.mp4"
+    },
+    {
+      "beat_id": "42",
+      "image_file": "chapters/03/scenes/k03_36_bow_tilt_adjusted.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 93,
+      "hold_seconds": 3.72,
+      "start_seconds": 266.92,
+      "end_seconds": 270.64,
+      "clip_file": "chapters/03/scenes/shot_49_42.mp4"
+    },
+    {
+      "beat_id": "43",
+      "image_file": "chapters/03/scenes/k03_37_arrow_released_string.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 105,
+      "hold_seconds": 4.2,
+      "start_seconds": 270.64,
+      "end_seconds": 274.84,
+      "clip_file": "chapters/03/scenes/shot_50_43.mp4"
+    },
+    {
+      "beat_id": "44",
+      "image_file": "chapters/03/scenes/k03_38_arrow_curves_wind.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 76,
+      "hold_seconds": 3.02,
+      "start_seconds": 274.84,
+      "end_seconds": 277.88,
+      "clip_file": "chapters/03/scenes/shot_51_44.mp4"
+    },
+    {
+      "beat_id": "44",
+      "image_file": "chapters/03/scenes/k03_39_ball_shatters_arrow.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 75,
+      "hold_seconds": 3.02,
+      "start_seconds": 277.88,
+      "end_seconds": 280.88,
+      "clip_file": "chapters/03/scenes/shot_52_44.mp4"
+    },
+    {
+      "beat_id": "45",
+      "image_file": "chapters/03/scenes/k03_40_dust_hangs_after_hit.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 123,
+      "hold_seconds": 4.92,
+      "start_seconds": 280.88,
+      "end_seconds": 285.8,
+      "clip_file": "chapters/03/scenes/shot_53_45.mp4"
+    },
+    {
+      "beat_id": "46",
+      "image_file": "chapters/03/scenes/k03_41_archers_turn_stunned.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 158,
+      "hold_seconds": 6.32,
+      "start_seconds": 285.8,
+      "end_seconds": 292.12,
+      "clip_file": "chapters/03/scenes/shot_54_46.mp4"
+    },
+    {
+      "beat_id": "47",
+      "image_file": "chapters/03/scenes/k03_49_rapid_fire_arrows.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 172,
+      "hold_seconds": 6.88,
+      "start_seconds": 292.12,
+      "end_seconds": 299.0,
+      "clip_file": "chapters/03/scenes/shot_55_47.mp4"
+    },
+    {
+      "beat_id": "48",
+      "image_file": "chapters/03/scenes/k03_50_four_targets_gone.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 119,
+      "hold_seconds": 4.74,
+      "start_seconds": 299.0,
+      "end_seconds": 303.76,
+      "clip_file": "chapters/03/scenes/shot_56_48.mp4"
+    },
+    {
+      "beat_id": "48",
+      "image_file": "chapters/03/scenes/k03_42_four_balls_four_arrows.png",
+      "fx": 0.5,
+      "fy": 0.48,
+      "zoom0": 1.02,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 118,
+      "hold_seconds": 4.74,
+      "start_seconds": 303.76,
+      "end_seconds": 308.48,
+      "clip_file": "chapters/03/scenes/shot_57_48.mp4"
+    },
+    {
+      "beat_id": "49",
+      "image_file": "chapters/03/scenes/k03_43_coach_tea_bowl_drops.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 118,
+      "hold_seconds": 4.72,
+      "start_seconds": 308.48,
+      "end_seconds": 313.2,
+      "clip_file": "chapters/03/scenes/shot_58_49.mp4"
+    },
+    {
+      "beat_id": "50",
+      "image_file": "chapters/03/scenes/k03_51_crowd_disbelief_close.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 90,
+      "hold_seconds": 3.6,
+      "start_seconds": 313.2,
+      "end_seconds": 316.8,
+      "clip_file": "chapters/03/scenes/shot_59_50.mp4"
+    },
+    {
+      "beat_id": "51",
+      "image_file": "chapters/03/scenes/k03_44_whispers_behind_hands.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 171,
+      "hold_seconds": 6.84,
+      "start_seconds": 316.8,
+      "end_seconds": 323.64,
+      "clip_file": "chapters/03/scenes/shot_60_51.mp4"
+    },
+    {
+      "beat_id": "52",
+      "image_file": "chapters/03/scenes/k03_52_eye_sees_wind_geometry.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 209,
+      "hold_seconds": 8.36,
+      "start_seconds": 323.64,
+      "end_seconds": 332.0,
+      "clip_file": "chapters/03/scenes/shot_61_52.mp4"
+    },
+    {
+      "beat_id": "53",
+      "image_file": "chapters/03/scenes/k03_53_archery_is_math.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 85,
+      "hold_seconds": 3.4,
+      "start_seconds": 332.0,
+      "end_seconds": 335.4,
+      "clip_file": "chapters/03/scenes/shot_62_53.mp4"
+    },
+    {
+      "beat_id": "53",
+      "image_file": "chapters/03/scenes/k03_52_eye_sees_wind_geometry.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 85,
+      "hold_seconds": 3.4,
+      "start_seconds": 335.4,
+      "end_seconds": 338.8,
+      "clip_file": "chapters/03/scenes/shot_63_53.mp4"
+    },
+    {
+      "beat_id": "54",
+      "image_file": "chapters/03/scenes/k03_54_coach_hand_on_shoulder.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 178,
+      "hold_seconds": 7.12,
+      "start_seconds": 338.8,
+      "end_seconds": 345.92,
+      "clip_file": "chapters/03/scenes/shot_64_54.mp4"
+    },
+    {
+      "beat_id": "55",
+      "image_file": "chapters/03/scenes/k03_55_coach_explains_hatred.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 221,
+      "hold_seconds": 8.84,
+      "start_seconds": 345.92,
+      "end_seconds": 354.76,
+      "clip_file": "chapters/03/scenes/shot_65_55.mp4"
+    },
+    {
+      "beat_id": "56",
+      "image_file": "chapters/03/scenes/k03_45_bow_hangs_on_wall_night.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 75,
+      "hold_seconds": 3.0,
+      "start_seconds": 354.76,
+      "end_seconds": 357.76,
+      "clip_file": "chapters/03/scenes/shot_66_56.mp4"
+    },
+    {
+      "beat_id": "56",
+      "image_file": "chapters/03/scenes/k03_46_feng_stares_at_bow.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 75,
+      "hold_seconds": 3.0,
+      "start_seconds": 357.76,
+      "end_seconds": 360.76,
+      "clip_file": "chapters/03/scenes/shot_67_56.mp4"
+    },
+    {
+      "beat_id": "57",
+      "image_file": "chapters/03/scenes/k03_47_village_memory_greenleaf.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 94,
+      "hold_seconds": 3.74,
+      "start_seconds": 360.76,
+      "end_seconds": 364.52,
+      "clip_file": "chapters/03/scenes/shot_68_57.mp4"
+    },
+    {
+      "beat_id": "57",
+      "image_file": "chapters/03/scenes/k03_56_night_room_bow_silhouette.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 93,
+      "hold_seconds": 3.74,
+      "start_seconds": 364.52,
+      "end_seconds": 368.24,
+      "clip_file": "chapters/03/scenes/shot_69_57.mp4"
+    },
+    {
+      "beat_id": "58",
+      "image_file": "chapters/03/scenes/k03_48_mother_by_the_door.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 194,
+      "hold_seconds": 7.76,
+      "start_seconds": 368.24,
+      "end_seconds": 376.0,
+      "clip_file": "chapters/03/scenes/shot_70_58.mp4"
+    },
+    {
+      "beat_id": "59",
+      "image_file": "chapters/03/scenes/k03_47_village_memory_greenleaf.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 107,
+      "hold_seconds": 4.28,
+      "start_seconds": 376.0,
+      "end_seconds": 380.28,
+      "clip_file": "chapters/03/scenes/shot_71_59.mp4"
+    },
+    {
+      "beat_id": "59",
+      "image_file": "chapters/03/scenes/k03_48_mother_by_the_door.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 107,
+      "hold_seconds": 4.28,
+      "start_seconds": 380.28,
+      "end_seconds": 384.56,
+      "clip_file": "chapters/03/scenes/shot_72_59.mp4"
+    },
+    {
+      "beat_id": "60",
+      "image_file": "chapters/03/scenes/k03_57_three_months_montage.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 107,
+      "hold_seconds": 4.28,
+      "start_seconds": 384.56,
+      "end_seconds": 388.84,
+      "clip_file": "chapters/03/scenes/shot_73_60.mp4"
+    },
+    {
+      "beat_id": "61",
+      "image_file": "chapters/03/scenes/k03_58_shoulders_broader.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 109,
+      "hold_seconds": 4.38,
+      "start_seconds": 388.84,
+      "end_seconds": 393.2,
+      "clip_file": "chapters/03/scenes/shot_74_61.mp4"
+    },
+    {
+      "beat_id": "61",
+      "image_file": "chapters/03/scenes/k03_59_slow_breath_calm_face.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 110,
+      "hold_seconds": 4.38,
+      "start_seconds": 393.2,
+      "end_seconds": 397.6,
+      "clip_file": "chapters/03/scenes/shot_75_61.mp4"
+    },
+    {
+      "beat_id": "62",
+      "image_file": "chapters/03/scenes/k03_59_slow_breath_calm_face.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 82,
+      "hold_seconds": 3.28,
+      "start_seconds": 397.6,
+      "end_seconds": 400.88,
+      "clip_file": "chapters/03/scenes/shot_76_62.mp4"
+    },
+    {
+      "beat_id": "62",
+      "image_file": "chapters/03/scenes/k03_60_window_opens_inside.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 82,
+      "hold_seconds": 3.28,
+      "start_seconds": 400.88,
+      "end_seconds": 404.16,
+      "clip_file": "chapters/03/scenes/shot_77_62.mp4"
+    },
+    {
+      "beat_id": "63",
+      "image_file": "chapters/03/scenes/k03_60_window_opens_inside.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 136,
+      "hold_seconds": 5.44,
+      "start_seconds": 404.16,
+      "end_seconds": 409.6,
+      "clip_file": "chapters/03/scenes/shot_78_63.mp4"
+    },
+    {
+      "beat_id": "64",
+      "image_file": "chapters/03/scenes/k03_61_stone_slab_cracks.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 149,
+      "hold_seconds": 5.96,
+      "start_seconds": 409.6,
+      "end_seconds": 415.56,
+      "clip_file": "chapters/03/scenes/shot_79_64.mp4"
+    },
+    {
+      "beat_id": "65",
+      "image_file": "chapters/03/scenes/k03_62_kneeling_breathing_smile.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 1.0,
+      "frames": 132,
+      "hold_seconds": 5.28,
+      "start_seconds": 415.56,
+      "end_seconds": 420.84,
+      "clip_file": "chapters/03/scenes/shot_80_65.mp4"
+    },
+    {
+      "beat_id": "66",
+      "image_file": "chapters/03/scenes/k03_62_kneeling_breathing_smile.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 87,
+      "hold_seconds": 3.5,
+      "start_seconds": 420.84,
+      "end_seconds": 424.32,
+      "clip_file": "chapters/03/scenes/shot_81_66.mp4"
+    },
+    {
+      "beat_id": "66",
+      "image_file": "chapters/03/scenes/k03_63_one_step_left_third_rank.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 88,
+      "hold_seconds": 3.5,
+      "start_seconds": 424.32,
+      "end_seconds": 427.84,
+      "clip_file": "chapters/03/scenes/shot_82_66.mp4"
+    },
+    {
+      "beat_id": "67",
+      "image_file": "chapters/03/scenes/k03_63_one_step_left_third_rank.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 1.0,
+      "frames": 87,
+      "hold_seconds": 3.48,
+      "start_seconds": 427.84,
+      "end_seconds": 431.32,
+      "clip_file": "chapters/03/scenes/shot_83_67.mp4"
+    },
+    {
+      "beat_id": "68",
+      "image_file": "chapters/03/scenes/k03_64_looks_up_sky_call.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 86,
+      "hold_seconds": 3.46,
+      "start_seconds": 431.32,
+      "end_seconds": 434.76,
+      "clip_file": "chapters/03/scenes/shot_84_68.mp4"
+    },
+    {
+      "beat_id": "68",
+      "image_file": "chapters/03/scenes/k03_65_jade_call_one_eye.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 87,
+      "hold_seconds": 3.46,
+      "start_seconds": 434.76,
+      "end_seconds": 438.24,
+      "clip_file": "chapters/03/scenes/shot_85_68.mp4"
+    },
+    {
+      "beat_id": "69",
+      "image_file": "chapters/03/scenes/k03_65_jade_call_one_eye.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 63,
+      "hold_seconds": 2.54,
+      "start_seconds": 438.24,
+      "end_seconds": 440.76,
+      "clip_file": "chapters/03/scenes/shot_86_69.mp4"
+    },
+    {
+      "beat_id": "69",
+      "image_file": "chapters/03/scenes/k03_66_cloud_forest_call_panorama.png",
+      "fx": 0.44,
+      "fy": 0.46,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 64,
+      "hold_seconds": 2.54,
+      "start_seconds": 440.76,
+      "end_seconds": 443.32,
+      "clip_file": "chapters/03/scenes/shot_87_69.mp4"
+    },
+    {
+      "beat_id": "70",
+      "image_file": "chapters/03/scenes/k03_67_chapter_end_dawn_ridge.png",
+      "fx": 0.56,
+      "fy": 0.52,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 116,
+      "hold_seconds": 4.66,
+      "start_seconds": 443.32,
+      "end_seconds": 447.96,
+      "clip_file": "chapters/03/scenes/shot_88_70.mp4"
+    },
+    {
+      "beat_id": "70",
+      "image_file": "chapters/03/scenes/k03_66_cloud_forest_call_panorama.png",
+      "fx": 0.5,
+      "fy": 0.44,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 117,
+      "hold_seconds": 4.66,
+      "start_seconds": 447.96,
+      "end_seconds": 452.64,
+      "clip_file": "chapters/03/scenes/shot_89_70.mp4"
+    }
+  ]
+}

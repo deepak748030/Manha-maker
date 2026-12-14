@@ -1,0 +1,40 @@
+project_id: "king-eye"
+series_name: "King Eye"
+primary_language: "Hindi"
+status: "chapter-01-in-production"
+source_url: "https://www.webnovel.com/book/king-eye_9017100806001205"
+source_novel: "神眼 (Shen Yan) — 'King Eye' by Fast Food Restaurant, Qidian, 1585 chapters, completed 2015"
+recap_source: "YouTube 'My Divine Eye Explained in Hindi | New Cultivation Manhua | Weak to Overpowered MC' — Art explainer, 2026-11-25 (https://www.youtube.com/watch?v=6GTotHvoeag)"
+adaptation_note: "Original Hindi narration adaptation of the King Eye novel opening; no Hindi audio of the original exists. Story facts (names, ranks, rules, events) follow the source novel chapters 1-3, not a generic template."
+translation_source: "English translation of the source novel (WebNovel chapter 1-3) + Hindi recap transcript for naming convention (जाओ फेंग / जाओ कुन / जाओ सुए)"
+style_reference: "characters/anchors/style_refs/ — 6 user-supplied frame plates (2026-12-14), re-supplied max 6 at a time"
+style_lock: "Chinese cultivation manhua webtoon, painterly anime realism, glossy hair with strand highlights, luminous gradient eyes, crisp linework over airbrushed shading, warm stone-and-tile architecture, high saturation with soft bloom"
+world_rules: "Martial Path has 9 ranks: 1-3 = Body ranks (Martial Learners), 4-6 = Martial Artists (inner strength), 7-9 = Martial Masters (transformation strength). Martial arts graded core < low < middle < high < peak. The God Eye shows the faults in any technique and its range grows with cultivation."
+target_episode_length: "12 minutes (720 s) for Chapter 1; Chapters 1-15 target 60+ minutes total"
+narration_clip_rule: "Every clip must measure <= 12.0 s; measured voice rate 10.95 chars/s, so beats are 88-100 Hindi characters"
+image_batch_cap: "10 images per turn (platform cap; failed generations do not count)"
+audio_batch_cap: "10 clips per turn (platform cap; failed generations do not count)"
+reference_rule: "At most 6 reference plates supplied per generation batch"
+approved_voice_profile: "approved-hindi-narrator-2026-12-10"
+approved_voice_profile_reference: "../../voice_profiles/approved_hindi_narrator/PROFILE.json"
+approved_voice_sample_reference: "../../voice_profiles/approved_hindi_narrator/approved_voice_reference.wav"
+voice_confirmation_status: "voice-00 auditioned and user-selected in the 2026-12-14 session; re-audition against the approved reference in a new session and ask before substituting"
+notes: "Superseded project: projects/legendary-eye-master was built on a different series (超神瞳术师) by mistake and is retained unmodified as a separate namespace. All King Eye assets stay inside this folder."
+
+# Chapter 1 build state (2026-12-14)
+chapter_01:
+  beats: 110
+  audio_seconds: 728.68
+  scene_images: 84
+  beats_plan: chapters/01/king_eye_ch01_beats.json
+  shots_planned: 134
+  final_video: not built yet (user stopped the first build)
+
+# Video build state (2026-12-14) — chapters 1-5 COMPLETE
+videos:
+  built: [king_eye_ch01, king_eye_ch02, king_eye_ch03, king_eye_ch04, king_eye_ch05]
+  total_seconds: 2545.64
+  total_minutes: 42.43
+  qa: all av_sync_pass true, all delta 0.0 s, all frames == round(audio*25), full decode clean
+  drive_upload: BLOCKED (>100 MB connector cap; sandbox egress to googleapis.com blocked, probe 000)
+  drive_folder_created: "1clWQ7KWTey0xUlmR4PE2vqmazsVuiSim (King Eye - Hindi Video Series)"

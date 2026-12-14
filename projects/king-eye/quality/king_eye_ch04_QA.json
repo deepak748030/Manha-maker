@@ -1,0 +1,22 @@
+{
+  "full_decode_errors": "none",
+  "container_duration_header_s": "00:07:09.76",
+  "video_stream_duration_s": 429.76,
+  "audio_stream_duration_s": 429.76,
+  "av_duration_delta_s": 0.0,
+  "av_sync_pass": true,
+  "frame_count": 10744,
+  "expected_frames": 10744,
+  "fps": 25,
+  "tolerance_target_s": 0.04,
+  "stream_headers": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1805 kb/s, 25 fps, 25 tbr, 12800 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)"
+  ],
+  "human_listen_through": "not performed by tool; beginning/joins/end frames extracted for human check",
+  "outputs": {
+    "video": "outputs/final/king_eye_ch04.mp4",
+    "video_sha256": "dc51682fb34b53dbf72a61fcb79e5e683b90b08a7fb62f1c7645e25d995d5c0d",
+    "video_bytes": 107623410
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "chapter": 1,
+  "series": "The Legendary Eye Master! I Create the Heavens and Earth With My Own Eyes",
+  "narration_language": "Hindi",
+  "clip_rule_seconds": 12.0,
+  "pacing": "2 sub-shots per beat; ~6% Ken Burns per shot; no image dwells near the 15 s cap",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "narration": "सोलह साल पहले आसमान फटा था, और देवता जाग उठे थे।",
+      "audio_file": "chapters/01/audio/beat_01.mp3",
+      "audio_seconds_expected": 5.4,
+      "sub_shots": [
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "narration": "राक्षस और देवता दोनों ने इंसानों को मारने का ऐलान कर दिया।",
+      "audio_file": "chapters/01/audio/beat_02.mp3",
+      "audio_seconds_expected": 4.64,
+      "sub_shots": [
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.68,
+          "fy": 0.42,
+          "zoom0": 1.04,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_040_rain_system_panel.png",
+          "fx": 0.5,
+          "fy": 0.2,
+          "zoom0": 1.14,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "narration": "तब इंसानों में शक्तियाँ जागीं — तलवार, आग, बिजली, आत्मा।",
+      "audio_file": "chapters/01/audio/beat_03.mp3",
+      "audio_seconds_expected": 6.0,
+      "sub_shots": [
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.55
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_053_golden_flame_eye.png",
+          "fx": 0.72,
+          "fy": 0.3,
+          "zoom0": 1.08,
+          "motion": "pull_out",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "narration": "इन्हें वोकेशन कहते हैं। और वोकेशन तय करता है किसकी ज़िंदगी कैसी होगी।",
+      "audio_file": "chapters/01/audio/beat_04.mp3",
+      "audio_seconds_expected": 5.92,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "narration": "आज पूरे शहर का सबसे बड़ा दिन है। अकेडमी में वोकेशन जागने का दिन।",
+      "audio_file": "chapters/01/audio/beat_05.mp3",
+      "audio_seconds_expected": 5.68,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+          "fx": 0.68,
+          "fy": 0.42,
+          "zoom0": 1.04,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.2,
+          "zoom0": 1.14,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "narration": "ये श्याओ नाम का लड़का, अठारह साल, आख़िरी सीट पर बैठा था।",
+      "audio_file": "chapters/01/audio/beat_06.mp3",
+      "audio_seconds_expected": 5.08,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.55
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.72,
+          "fy": 0.3,
+          "zoom0": 1.08,
+          "motion": "pull_out",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b07",
+      "narration": "उसका पूरा परिवार इस एक पल पर दाँव लगा चुका था।",
+      "audio_file": "chapters/01/audio/beat_07.mp3",
+      "audio_seconds_expected": 4.12,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b08",
+      "narration": "उसकी छोटी बहन सीसी ने सुबह उसकी आँखों में देखा था।",
+      "audio_file": "chapters/01/audio/beat_08.mp3",
+      "audio_seconds_expected": 4.52,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+          "fx": 0.68,
+          "fy": 0.42,
+          "zoom0": 1.04,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+          "fx": 0.5,
+          "fy": 0.2,
+          "zoom0": 1.14,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b09",
+      "narration": "\"भैया, आज आपका दिन है।\" उसने मुट्ठी भींची थी।",
+      "audio_file": "chapters/01/audio/beat_09.mp3",
+      "audio_seconds_expected": 4.24,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.55
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+          "fx": 0.72,
+          "fy": 0.3,
+          "zoom0": 1.08,
+          "motion": "pull_out",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b10",
+      "narration": "पर ये श्याओ खुद जानता था — किस्मत उस पर कभी मेहरबान नहीं रही।",
+      "audio_file": "chapters/01/audio/beat_10.mp3",
+      "audio_seconds_expected": 4.92,
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    }
+  ]
+}

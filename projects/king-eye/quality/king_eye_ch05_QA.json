@@ -1,0 +1,22 @@
+{
+  "full_decode_errors": "none",
+  "container_duration_header_s": "00:07:40.72",
+  "video_stream_duration_s": 460.72,
+  "audio_stream_duration_s": 460.72,
+  "av_duration_delta_s": 0.0,
+  "av_sync_pass": true,
+  "frame_count": 11518,
+  "expected_frames": 11518,
+  "fps": 25,
+  "tolerance_target_s": 0.04,
+  "stream_headers": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1834 kb/s, 25 fps, 25 tbr, 12800 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)"
+  ],
+  "human_listen_through": "not performed by tool; beginning/joins/end frames extracted for human check",
+  "outputs": {
+    "video": "outputs/final/king_eye_ch05.mp4",
+    "video_sha256": "a40972f9639179420ce7f3b0e99f004e5b8dac1e2a0fbdd103582405411b311b",
+    "video_bytes": 117021895
+  }
+}

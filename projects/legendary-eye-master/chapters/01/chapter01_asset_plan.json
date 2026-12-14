@@ -1,0 +1,33 @@
+{
+  "chapter": 1,
+  "series": "The Legendary Eye Master! I Create the Heavens and Earth With My Own Eyes",
+  "generated_on": "2026-12-14",
+  "style_lock": "Chinese cultivation manhua webtoon panel style, painterly anime realism: crisp clean linework over soft airbrushed shading, glossy hair with individual strand highlights, luminous eyes with gradient iris and specular highlights, warm-to-cool cinematic lighting, subtle rim light, high colour saturation with soft bloom, shallow depth of field on close-ups, detailed fabric folds and gold embroidery, stone-and-tile architecture backgrounds, no text, no speech bubbles, no page numbers, no watermarks, 16:9 widescreen panel",
+  "reference_plates": [
+    "characters/anchors/style_refs/ref_01_warrior_face_goldlight.jpg",
+    "characters/anchors/style_refs/ref_02_antagonist_crowd_day.jpg",
+    "characters/anchors/style_refs/ref_03_training_post_goldenhour.jpg",
+    "characters/anchors/style_refs/ref_04_rain_face_closeup.jpg",
+    "characters/anchors/style_refs/ref_05_eye_glow_duel.jpg",
+    "characters/anchors/style_refs/ref_06_hero_pose_dusk.jpg"
+  ],
+  "reference_rule": "Supply at most 6 of these plates on every generation call, never more; rotate which 6 best match the requested shot.",
+  "base_images": [
+    {"id": "S01", "file": "characters/anchors/core/Ye_Xiao_anchor_full.png", "use": "MC full-body identity anchor", "refs": ["ref_03", "ref_06"]},
+    {"id": "S02", "file": "characters/anchors/core/Ye_Xiao_anchor_face.png", "use": "MC face anchor with activated green eye", "refs": ["ref_01", "ref_04"]},
+    {"id": "S03", "file": "chapters/01/scenes/scene_010_awakening_platform.png", "use": "Beats 17-19, 25-27 awakening platform", "refs": ["ref_06", "ref_01"]},
+    {"id": "S04", "file": "chapters/01/scenes/scene_012_hall_mockery.png", "use": "Beats 13-16, 29-31 hall mockery", "refs": ["ref_02", "ref_06"]},
+    {"id": "S05", "file": "chapters/01/scenes/scene_008_mc_last_seat.png", "use": "Beats 06-12, 22-24 MC isolated in hall", "refs": ["ref_03", "ref_02"]},
+    {"id": "S06", "file": "chapters/01/scenes/scene_040_rain_system_panel.png", "use": "Beats 37-48 rain + first system panel", "refs": ["ref_04", "ref_05"]},
+    {"id": "S07", "file": "chapters/01/scenes/scene_053_golden_flame_eye.png", "use": "Beats 51-57 fusion + golden flame", "refs": ["ref_05", "ref_01"]},
+    {"id": "S08", "file": "chapters/01/scenes/scene_009_sister_dawn.png", "use": "Beats 08-09, 65-66 sister beats", "refs": ["ref_06", "ref_03"]},
+    {"id": "S09", "file": "chapters/01/scenes/scene_028_elder_shrine.png", "use": "Beats 17, 27, 58 clan authority", "refs": ["ref_06", "ref_02"]},
+    {"id": "S10", "file": "chapters/01/scenes/scene_033_training_post_frustration.png", "use": "Beats 32-36 frustration", "refs": ["ref_03", "ref_01"]}
+  ],
+  "planned_next_batches": [
+    {"batch": 2, "content": "S11-S20: courtyard crowd walk, Ye Kun duel stance, courtyard dusk standoff, beast horde run, MC rain back view, first narration title plate, brother-sister walk, academy gate, clan elder hall, beast close-up"},
+    {"batch": 3, "content": "S21-S30: secondary angles and virtual-cut variants for acts 4-6, plus chapter-end title plate"}
+  ],
+  "forbidden": ["text or lettering in art", "page borders", "watermarks", "modern objects", "outfit changes without story reason", "non-green MC eyes"],
+  "sync_rule": "One base image may cover 3-5 narration beats only through distinct crops and Ken Burns directions; no single rendered shot longer than the measured clip (<= 12 s)."
+}

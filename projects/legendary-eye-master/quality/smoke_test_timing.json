@@ -1,0 +1,555 @@
+{
+  "output_name": "smoke_test",
+  "chapter": "chapters/01",
+  "build_recipe": {
+    "resolution": "1920x1080",
+    "fps": 25,
+    "speed": "1.0x (narration time never reduced)",
+    "kenburns": "per sub-shot ~6% zoom push/pull with crop focus",
+    "audio": "AAC stereo 48 kHz 192k"
+  },
+  "narration_totals": {
+    "chars_with_spaces": 553,
+    "chars_without_spaces": 446,
+    "words": 117
+  },
+  "timing_basis": "measured TTS segment durations (ground truth)",
+  "measured_chars_per_second": 10.946,
+  "source_audio_seconds_total": 50.52,
+  "shot_count": 20,
+  "max_shot_dwell_seconds": 3.55,
+  "beats": [
+    {
+      "beat_id": "b01",
+      "chars_with_spaces": 48,
+      "words": 11,
+      "audio_seconds_measured": 5.4,
+      "audio_file": "chapters/01/audio/beat_01.mp3",
+      "sub_shots": [
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "chars_with_spaces": 58,
+      "words": 12,
+      "audio_seconds_measured": 4.64,
+      "audio_file": "chapters/01/audio/beat_02.mp3",
+      "sub_shots": [
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.68,
+          "fy": 0.42,
+          "zoom0": 1.04,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_040_rain_system_panel.png",
+          "fx": 0.5,
+          "fy": 0.2,
+          "zoom0": 1.14,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "chars_with_spaces": 56,
+      "words": 10,
+      "audio_seconds_measured": 6.0,
+      "audio_file": "chapters/01/audio/beat_03.mp3",
+      "sub_shots": [
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.55
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_053_golden_flame_eye.png",
+          "fx": 0.72,
+          "fy": 0.3,
+          "zoom0": 1.08,
+          "motion": "pull_out",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "chars_with_spaces": 69,
+      "words": 13,
+      "audio_seconds_measured": 5.92,
+      "audio_file": "chapters/01/audio/beat_04.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "chars_with_spaces": 64,
+      "words": 14,
+      "audio_seconds_measured": 5.68,
+      "audio_file": "chapters/01/audio/beat_05.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+          "fx": 0.68,
+          "fy": 0.42,
+          "zoom0": 1.04,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.2,
+          "zoom0": 1.14,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "chars_with_spaces": 56,
+      "words": 12,
+      "audio_seconds_measured": 5.08,
+      "audio_file": "chapters/01/audio/beat_06.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.55
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+          "fx": 0.72,
+          "fy": 0.3,
+          "zoom0": 1.08,
+          "motion": "pull_out",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b07",
+      "chars_with_spaces": 46,
+      "words": 11,
+      "audio_seconds_measured": 4.12,
+      "audio_file": "chapters/01/audio/beat_07.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b08",
+      "chars_with_spaces": 50,
+      "words": 11,
+      "audio_seconds_measured": 4.52,
+      "audio_file": "chapters/01/audio/beat_08.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+          "fx": 0.68,
+          "fy": 0.42,
+          "zoom0": 1.04,
+          "motion": "pull_out",
+          "weight": 0.5
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+          "fx": 0.5,
+          "fy": 0.2,
+          "zoom0": 1.14,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b09",
+      "chars_with_spaces": 45,
+      "words": 9,
+      "audio_seconds_measured": 4.24,
+      "audio_file": "chapters/01/audio/beat_09.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.55
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+          "fx": 0.72,
+          "fy": 0.3,
+          "zoom0": 1.08,
+          "motion": "pull_out",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b10",
+      "chars_with_spaces": 61,
+      "words": 14,
+      "audio_seconds_measured": 4.92,
+      "audio_file": "chapters/01/audio/beat_10.mp3",
+      "sub_shots": [
+        {
+          "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.02,
+          "motion": "pull_out",
+          "weight": 0.4
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "beat_id": "b01",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+      "fx": 0.5,
+      "fy": 0.28,
+      "zoom0": 1.1,
+      "motion": "push_in",
+      "weight": 0.6,
+      "frames": 81,
+      "hold_seconds": 3.24,
+      "start_seconds": 0.0,
+      "end_seconds": 3.24,
+      "clip_file": "chapters/01/scenes/shot_01_b01.mp4"
+    },
+    {
+      "beat_id": "b01",
+      "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+      "fx": 0.32,
+      "fy": 0.62,
+      "zoom0": 1.02,
+      "motion": "pull_out",
+      "weight": 0.4,
+      "frames": 54,
+      "hold_seconds": 2.16,
+      "start_seconds": 3.24,
+      "end_seconds": 5.4,
+      "clip_file": "chapters/01/scenes/shot_02_b01.mp4"
+    },
+    {
+      "beat_id": "b02",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+      "fx": 0.68,
+      "fy": 0.42,
+      "zoom0": 1.04,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 58,
+      "hold_seconds": 2.32,
+      "start_seconds": 5.4,
+      "end_seconds": 7.72,
+      "clip_file": "chapters/01/scenes/shot_03_b02.mp4"
+    },
+    {
+      "beat_id": "b02",
+      "image_file": "chapters/01/scenes/scene_040_rain_system_panel.png",
+      "fx": 0.5,
+      "fy": 0.2,
+      "zoom0": 1.14,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 58,
+      "hold_seconds": 2.32,
+      "start_seconds": 7.72,
+      "end_seconds": 10.04,
+      "clip_file": "chapters/01/scenes/shot_04_b02.mp4"
+    },
+    {
+      "beat_id": "b03",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.55,
+      "frames": 83,
+      "hold_seconds": 3.3000000000000003,
+      "start_seconds": 10.04,
+      "end_seconds": 13.36,
+      "clip_file": "chapters/01/scenes/shot_05_b03.mp4"
+    },
+    {
+      "beat_id": "b03",
+      "image_file": "chapters/01/scenes/scene_053_golden_flame_eye.png",
+      "fx": 0.72,
+      "fy": 0.3,
+      "zoom0": 1.08,
+      "motion": "pull_out",
+      "weight": 0.45,
+      "frames": 67,
+      "hold_seconds": 2.7,
+      "start_seconds": 13.36,
+      "end_seconds": 16.04,
+      "clip_file": "chapters/01/scenes/shot_06_b03.mp4"
+    },
+    {
+      "beat_id": "b04",
+      "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+      "fx": 0.5,
+      "fy": 0.28,
+      "zoom0": 1.1,
+      "motion": "push_in",
+      "weight": 0.6,
+      "frames": 89,
+      "hold_seconds": 3.552,
+      "start_seconds": 16.04,
+      "end_seconds": 19.6,
+      "clip_file": "chapters/01/scenes/shot_07_b04.mp4"
+    },
+    {
+      "beat_id": "b04",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+      "fx": 0.32,
+      "fy": 0.62,
+      "zoom0": 1.02,
+      "motion": "pull_out",
+      "weight": 0.4,
+      "frames": 59,
+      "hold_seconds": 2.368,
+      "start_seconds": 19.6,
+      "end_seconds": 21.96,
+      "clip_file": "chapters/01/scenes/shot_08_b04.mp4"
+    },
+    {
+      "beat_id": "b05",
+      "image_file": "chapters/01/scenes/scene_010_awakening_platform.png",
+      "fx": 0.68,
+      "fy": 0.42,
+      "zoom0": 1.04,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 71,
+      "hold_seconds": 2.84,
+      "start_seconds": 21.96,
+      "end_seconds": 24.8,
+      "clip_file": "chapters/01/scenes/shot_09_b05.mp4"
+    },
+    {
+      "beat_id": "b05",
+      "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+      "fx": 0.5,
+      "fy": 0.2,
+      "zoom0": 1.14,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 71,
+      "hold_seconds": 2.84,
+      "start_seconds": 24.8,
+      "end_seconds": 27.64,
+      "clip_file": "chapters/01/scenes/shot_10_b05.mp4"
+    },
+    {
+      "beat_id": "b06",
+      "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.55,
+      "frames": 70,
+      "hold_seconds": 2.7940000000000005,
+      "start_seconds": 27.64,
+      "end_seconds": 30.44,
+      "clip_file": "chapters/01/scenes/shot_11_b06.mp4"
+    },
+    {
+      "beat_id": "b06",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_full.png",
+      "fx": 0.72,
+      "fy": 0.3,
+      "zoom0": 1.08,
+      "motion": "pull_out",
+      "weight": 0.45,
+      "frames": 57,
+      "hold_seconds": 2.286,
+      "start_seconds": 30.44,
+      "end_seconds": 32.72,
+      "clip_file": "chapters/01/scenes/shot_12_b06.mp4"
+    },
+    {
+      "beat_id": "b07",
+      "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+      "fx": 0.5,
+      "fy": 0.28,
+      "zoom0": 1.1,
+      "motion": "push_in",
+      "weight": 0.6,
+      "frames": 62,
+      "hold_seconds": 2.472,
+      "start_seconds": 32.72,
+      "end_seconds": 35.2,
+      "clip_file": "chapters/01/scenes/shot_13_b07.mp4"
+    },
+    {
+      "beat_id": "b07",
+      "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+      "fx": 0.32,
+      "fy": 0.62,
+      "zoom0": 1.02,
+      "motion": "pull_out",
+      "weight": 0.4,
+      "frames": 41,
+      "hold_seconds": 1.6480000000000001,
+      "start_seconds": 35.2,
+      "end_seconds": 36.84,
+      "clip_file": "chapters/01/scenes/shot_14_b07.mp4"
+    },
+    {
+      "beat_id": "b08",
+      "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+      "fx": 0.68,
+      "fy": 0.42,
+      "zoom0": 1.04,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 57,
+      "hold_seconds": 2.26,
+      "start_seconds": 36.84,
+      "end_seconds": 39.12,
+      "clip_file": "chapters/01/scenes/shot_15_b08.mp4"
+    },
+    {
+      "beat_id": "b08",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+      "fx": 0.5,
+      "fy": 0.2,
+      "zoom0": 1.14,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 56,
+      "hold_seconds": 2.26,
+      "start_seconds": 39.12,
+      "end_seconds": 41.36,
+      "clip_file": "chapters/01/scenes/shot_16_b08.mp4"
+    },
+    {
+      "beat_id": "b09",
+      "image_file": "chapters/01/scenes/scene_009_sister_dawn.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.55,
+      "frames": 58,
+      "hold_seconds": 2.3320000000000003,
+      "start_seconds": 41.36,
+      "end_seconds": 43.68,
+      "clip_file": "chapters/01/scenes/shot_17_b09.mp4"
+    },
+    {
+      "beat_id": "b09",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+      "fx": 0.72,
+      "fy": 0.3,
+      "zoom0": 1.08,
+      "motion": "pull_out",
+      "weight": 0.45,
+      "frames": 48,
+      "hold_seconds": 1.9080000000000001,
+      "start_seconds": 43.68,
+      "end_seconds": 45.6,
+      "clip_file": "chapters/01/scenes/shot_18_b09.mp4"
+    },
+    {
+      "beat_id": "b10",
+      "image_file": "chapters/01/scenes/scene_008_mc_last_seat.png",
+      "fx": 0.5,
+      "fy": 0.28,
+      "zoom0": 1.1,
+      "motion": "push_in",
+      "weight": 0.6,
+      "frames": 74,
+      "hold_seconds": 2.952,
+      "start_seconds": 45.6,
+      "end_seconds": 48.56,
+      "clip_file": "chapters/01/scenes/shot_19_b10.mp4"
+    },
+    {
+      "beat_id": "b10",
+      "image_file": "characters/anchors/core/Ye_Xiao_anchor_face.png",
+      "fx": 0.32,
+      "fy": 0.62,
+      "zoom0": 1.02,
+      "motion": "pull_out",
+      "weight": 0.4,
+      "frames": 49,
+      "hold_seconds": 1.968,
+      "start_seconds": 48.56,
+      "end_seconds": 50.52,
+      "clip_file": "chapters/01/scenes/shot_20_b10.mp4"
+    }
+  ]
+}
