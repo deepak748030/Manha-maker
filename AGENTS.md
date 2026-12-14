@@ -29,6 +29,14 @@
 - After every video render, run a full decode and verify video/audio stream start times, durations, frame rate/count, resolution, sample rate/channels, and audio/video offset/drift. Inspect chapter joins and a representative sample, then listen to the beginning, joins and ending.
 - Target measured A/V offset within one video frame (e.g. 0.04 s at 25 fps) or stricter if the user specifies it. A one-frame duration delta can be an acceptable technical tolerance, but do not call sync “perfect” unless measured evidence and review support the claim.
 - If sync or decode checks fail, stop delivery, diagnose, fix and rerun the checks. Record the measurement and tolerance in the project QA report. If `ffprobe` or another required tool is unavailable, say so and do not claim unverified precision.
+- Read stream durations from the **last** `out_time_us` of an ffmpeg `-progress` dump (the first value is mid-stream and corrupts QA numbers). Use `tools/verify_av_sync.py` as the standard gate.
+
+## Episode pacing and delivery standards
+- Never hold one static image for 24–34 s. Split each narration beat into 2–4 sub-shots — a distinct generated angle, or a virtual cut (same image, different crop focus and Ken Burns direction) — so no single image dwells longer than ~15 s, and give every shot visible motion (~6% zoom push/pull). `tools/build_episode_video.py` enforces `--max-dwell`.
+- Measured TTS segment durations are the only timing ground truth; record them in `quality/<name>_timing.json` together with per-shot frame counts and start/end times. Do not reduce narration time (no speed-up, no cuts) unless the user explicitly asks.
+- Pin video to audio: total frames = round(audio_seconds × fps) with cumulative per-shot rounding; give each clip +0.5 s input-time margin before `-frames:v`. A one-frame input shortfall is enough to break A/V sync.
+- Commit only character anchor/reference images to Git. Generated scene images, audio, rendered video and QA frames stay out of the repository; keep size + SHA-256 manifests in the project so any external copy can be verified (user policy, 2026-12-13).
+- Deliver masters over the upload cap as verified playable chunks cut at shot starts (`tools/split_episode_for_delivery.py`), never as byte-split files. Verify every chunk (full decode, A/V delta, duration) before handoff.
 
 ## Feedback and history
 - Keep project-specific feedback in that project's `feedback/` and `corrections/`; do not merge another manhua's character/story feedback into it.

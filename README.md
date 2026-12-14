@@ -18,6 +18,8 @@ This repository is a **container for multiple separate manhua projects**. Each s
 4. Read `templates/manhua_project/README.md` and the generated project `AGENTS.md` before adding files.
 5. Keep that series' character Bible/anchors, chapter data, prompts, audio, visuals, feedback, QA, history and manifests entirely inside its project folder.
 6. Run `python tools/validate_multi_manhua_repo.py` after adding or moving a project.
+7. Build each chapter episode with `python tools/build_episode_video.py --chapter projects/<slug>/chapters/<nn>` (sub-shot pacing plan in the beats JSON; max ~15 s dwell per image), then gate delivery with `python tools/verify_av_sync.py <output.mp4> --fps 25`.
+8. For masters over the upload cap, deliver verified chunks with `python tools/split_episode_for_delivery.py` (cuts at shot boundaries; each chunk independently playable).
 
 ## Global operating limits and safety
 
@@ -32,7 +34,7 @@ This repository is a **container for multiple separate manhua projects**. Each s
 - `projects/` — one self-contained namespace per manhua.
 - `voice_profiles/` — the single explicitly shared user-approved narrator reference, not story-specific media.
 - `templates/manhua_project/` — scaffold/template for a new series.
-- `tools/` — repo-wide project scaffold and isolation validator.
+- `tools/` — repo-wide project scaffold, isolation validator, and the episode build/QA/delivery tools (`build_episode_video.py`, `verify_av_sync.py`, `split_episode_for_delivery.py`).
 - `requirements.txt` — shared Python dependencies; project-specific dependencies belong inside that project's directory.
 
-No GitHub commit/push was made by the assistant. Upload the **repository root** if you want the multi-manhua layout and template; upload only one `projects/<slug>/` folder if you want to hand off a single series.
+No GitHub commit/push was made by the assistant at the time of the original 2026-12-10 handoff (correction: the repository now receives regular commits and pull requests). Upload the **repository root** if you want the multi-manhua layout and template; upload only one `projects/<slug>/` folder if you want to hand off a single series.
