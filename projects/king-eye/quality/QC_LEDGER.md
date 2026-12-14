@@ -958,3 +958,28 @@ Images: 10/100 generated (1376x768 PNG, ~2.4–2.8 MB each). Visual QA:
 | k01_009_lion_becomes_well_frog | (not eyeballed) | pending look. |
 | k01_010_sect_vs_village_scale | **FIX** | Wide shot shows a large adult man in white-blue robes in foreground — no place for him. Regenerate with "absolutely no foreground figure, only tiny distant disciples on the field, camera high above". |
 Note: image tool returns 1376x768; episode builder scales/crops to 1920x1080 (Ken Burns).
+
+### 2026-12-14 — ch01 v2 STYLE REBUILD (user: "illustration nhi lagna chahiye") + batch audio 021–040
+User rejected the previous 20 renders as "illustration" (storybook look) and asked for full regeneration where every frame matches the uploaded manhua reference frames (rich anime-realism manhua panels).
+Actions:
+- Built clean reference plates `characters/anchors/style_refs/clean/clean_ref_01..06.jpg` (+ `_thumb`s): cropped out black side bars, page-number boxes and corner logo from the 6 style_refs (1699x1058, 16:9).
+- Rewrote the STYLE block and NEGATIVE block of all 100 prompts in `characters/prompts/ch01_v2_image_prompts.md` (now "Premium Chinese cultivation MANHUA / donghua full-colour webtoon frame — NOT a children's storybook illustration…", "Match the reference plates EXACTLY…", plus no flat/storybook/chibi/watercolour/desaturated/3D/photoreal negatives) and switched every Reference-plates line to `style_refs/clean/clean_ref_NN_*`. Parsed copy saved at `characters/prompts/ch01_v2_prompts.json` (100 entries: file, refs, prompt).
+- Moves: all 20 old-fashioned renders moved to `chapters/01/scenes/v2_illustrated_backup/` (gitignored) and regenerated beats 001–010 with the new style + clean refs.
+- Total audio on disk now **40/100** (`beat_001..040.mp3`, 286.1 s → projected ≈ 11.9 min, none over 12.0 s).
+- Image generation cap hit for this turn after the 10 rebuilds; images 011+ pending in next turns.
+
+New-style image QA (batch R1 = beats 001–010, 1376x768 PNG):
+| file | verdict | note |
+|---|---|---|
+| k01_001_dawn_boy_bolts_up | PASS | Dark mud room, cold blue window beam, oil lamp, spiky hair, grey-blue robe + brown sash, sandals on floor, brown eyes; manhua shading. |
+| k01_002_boy_fire_in_eyes | PASS | Close-up, glossy spiky hair, lit eyes, brown eyes, dawn window behind. |
+| k01_003_zhao_feng_promise | PASS | Boy at open window, hand on chest, sect + mountains at sunrise. |
+| k01_004_second_rank_vow_wall | PASS | Boy alone on empty stone field, banners, dawn mist. |
+| k01_005_small_branch_to_main_sect | PASS | Village → winding road → walled sect city on mountain; two tiny figures on road. |
+| k01_006_village_genius_first_rank | PASS | Boy on well rim, bamboo village, villagers; some indigo-robed boys present in bg (acceptable). |
+| k01_007_two_boys_every_five_years | FIX-lite | Elder blessing boy + braided girl, gate, road; but 5 indigo-robed boys stand at left (not in beat) and painted backpacks => modern-ish; keep for now, regenerate in polish pass if turn budget allows. |
+| k01_008_zhao_sue_arrives | PASS | Braided girl, pale green/white robe with crest, wooden gateway, morning light. |
+| k01_009_lion_becomes_well_frog | PASS | Small boy centered between tall pillars/banners, distant disciples. |
+| k01_010_sect_vs_village_scale | PASS | Elevated vista: walled compound, tiled halls, banners, two long ranks of tiny disciples, mountains. |
+
+Next turn: rebuild images 011–020 with the new style (10 image cap), then audio 041–050 (10 speech cap) — same batch rule.
