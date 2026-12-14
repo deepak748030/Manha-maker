@@ -914,3 +914,27 @@ Conclusion: the 5 x 1080p masters, 390 beats, 333 images are irrecoverably gone 
 
 Rebuild status: ch01 narration beats 01-20 regenerated (voice-00) at `chapters/01/audio/`. Next: ch01 beats 21-30 ... Remaining work: 370 beats (speech cap 10/turn) + 333 images (image cap 10/turn), then `build_episode_video.py` per chapter (produces 1080p 25 fps CRF 19 masters).
 Upload caveat (unchanged): no >100 MB single-file path from this sandbox exists (egress blocked, connector cap 100 MB, GH token lacks `workflows` permission to add a relay workflow file).
+
+
+---
+
+## 2026-12-14 — CHAPTER 1 REBUILD v2 (user: "Chapter 1 mai 100 images hingi and length 10 min minimum strictly ... firse video script likho sahi se images and voice over")
+
+**Decision (user-mandated):** Chapter 1 is rebuilt from scratch on a new **100-beat script = 100 unique images (one image per beat, no image reused)** and **≥ 10 minutes strictly**. The v1 110-beat / 84-unique-image script and its 40 regenerated audio clips are parked untouched in `chapters/01/archive_v1/` (gitignored audio inside `archive_v1/audio_v1_40clips/`).
+
+| Item | v2 value |
+|---|---|
+| Beats | 100 (`chapters/01/king_eye_ch01_beats.json`, ids 001–100) |
+| Unique images | 100 (`chapters/01/scenes/k01_001_*` … `k01_100_*`) |
+| Script | 8,733 Hindi chars, 9 acts — measured voice rate 12.53 chars/s → **≈ 11.6 min** (floor 10 min met with margin) |
+| Longest beat | 108 chars ≈ 8.6 s (limit 12.0 s) |
+| Prompt pack | `characters/prompts/ch01_v2_image_prompts.md` — 100 prompts, STYLE + FACE LOCK + CHARACTER LOCK + SCENE + EYE RULE + NEGATIVE |
+| Image refs | MC shots: `Zhao_Feng_anchor_full.png` first + style_refs; non-MC: 3 style_refs (max 6) |
+
+**Standing rules enforced in the v2 prompt pack (from the user's new message):**
+1. Same face, same height/proportions in every image — verbatim FACE LOCK paragraph + anchor plate first for every MC shot.
+2. Art quality must match the user-supplied reference frames (`style_refs/` + the 12 new screenshots in `/tmp/arena-coding-uploads/`): "Chinese cultivation manhua webtoon, painterly anime realism, glossy hair with strand highlights, luminous gradient eyes, crisp linework over airbrushed shading, high saturation with soft bloom, 16:9".
+3. **No written marks in the image text** — anything that might go wrong is written in the NEGATIVE block of the prompt only (no text, no letters, no numbers, no watermark, no logo, no symbols/runes, no inset panels). The user will report problems and they get fixed in the prompt, not stamped on the art.
+4. Eye timeline unchanged: 001–064 plain dark-brown eyes; 065–069 void (green only as the floating sphere); 070–100 soft jade tint in the LEFT iris = frame-RIGHT when facing camera; never a beam/fog leaving the eye.
+
+**Audio rebuild progress (v2, voice-00):** pending — this turn starts at beat_001.
