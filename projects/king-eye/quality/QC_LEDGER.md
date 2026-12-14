@@ -938,3 +938,6 @@ Upload caveat (unchanged): no >100 MB single-file path from this sandbox exists 
 4. Eye timeline unchanged: 001–064 plain dark-brown eyes; 065–069 void (green only as the floating sphere); 070–100 soft jade tint in the LEFT iris = frame-RIGHT when facing camera; never a beam/fog leaving the eye.
 
 **Audio rebuild progress (v2, voice-00):** pending — this turn starts at beat_001.
+
+**v2 audio progress (voice-00):** beats 001–010 recorded — 10/100 clips, 72.6 s total (avg 7.26 s/beat → projected ≈ 12.1 min for 100 beats; longest 8.16 s, none over 12.0 s).
+**v2 images progress:** 0/100 generated. Prompts locked in `characters/prompts/ch01_v2_image_prompts.md`.
