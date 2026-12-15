@@ -1,0 +1,1484 @@
+{
+  "project": "God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!",
+  "project_id": "adopted-fake-young-master",
+  "chapter": 64,
+  "title": "Shaun Ki Waapsi: Deewangi Ki Had!",
+  "source": "https://www.shuhaige.net/362440/125414821.html",
+  "parts": [
+    "https://www.shuhaige.net/362440/125414821.html",
+    "https://www.shuhaige.net/362440/125414821_2.html"
+  ],
+  "publisher_listing": "https://fanqienovel.com/page/7410614643342724121",
+  "notes": "Public Shuhaige Chinese reader, both parts; not publisher-verified. Hindi dialogue condensed and adapted, no gated reconstruction. Sister looks provisional; station matches ch63_s45. Car seating, room layouts and shots inferred. Gu uses station look, not visit outfit. Timing estimated, no recorded sync.",
+  "scene_count": 48,
+  "resolution": [
+    1360,
+    765
+  ],
+  "total_target_sec": 573,
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "s01",
+      "image_path": "scenes/ch64_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "visual": "Xun stops mid-stride and glances back",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "wide",
+      "blocking": {
+        "gu_qingwan": "far left",
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center', 'su_xinrou': 'right'}. wide: Xun stops mid-stride and glances back.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "थाने के बाहर शिनरो की आवाज़ सुनते ही शॉन के कदम रुक गए। उसने पलटकर पूछा, कौन भौंक रहा है वहाँ?",
+      "start_sec": 0,
+      "end_sec": 10,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "388dd70847aa17005bedd01af3669ee9b5b658c0aa166552b948f37b9627793e"
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "s02",
+      "image_path": "scenes/ch64_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "visual": "Xinrou studies Gu across the gap",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers",
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag"
+      },
+      "camera": "profile",
+      "blocking": {
+        "su_xinrou": "right",
+        "gu_qingwan": "far left"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers', 'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag'}. Positions {'su_xinrou': 'right', 'gu_qingwan': 'far left'}. profile: Xinrou studies Gu across the gap.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शिनरो की नज़र शॉन पर नहीं, उसके साथ खड़ी लड़की पर थी। उसने भौंहें सिकोड़कर पूछा, ये कौन है तुम्हारे साथ?",
+      "start_sec": 10,
+      "end_sec": 20,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "593af43faeeb4f4cb7910d252c857082cf6f8cc45b3ff0fd6fd255e1dfc784b8"
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "s03",
+      "image_path": "scenes/ch64_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "visual": "Xun looks right with disdain",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "close",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. close: Xun looks right with disdain.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "तुम्हें उससे क्या? शिनरो, तुम्हें अब भी लगता है कि पहले की तरह मेरी ज़िंदगी के फ़ैसले तुम करोगी?",
+      "start_sec": 20,
+      "end_sec": 29,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "854f88c238f749489a71fff32b482bd49e6811b8a02f9c7d43642613ea29ba17"
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "s04",
+      "image_path": "scenes/ch64_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "visual": "Xinrou recoils slightly",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "tight",
+      "blocking": {
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. tight: Xinrou recoils slightly.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "घर पर सब कहते थे कि शॉन बदल गया है। आज शिनरो ने ख़ुद सुन लिया। कभी उसके सामने इस लड़के की आवाज़ तक नहीं निकलती थी।",
+      "start_sec": 29,
+      "end_sec": 42,
+      "target_duration_sec": 13,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "3612aef5a4f6a1b7398d54b05dba6f45d35c70bcaf2d42e95be3fc19624042ff"
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "s05",
+      "image_path": "scenes/ch64_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "visual": "Xinrou looks left at Xun and promises protection",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou looks left at Xun and promises protection.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "इस बार शिनरो ने बड़े प्यार से कहा, शॉन, मेरे साथ घर चलो। अब मैं तुम्हारे साथ कोई नाइंसाफ़ी नहीं होने दूँगी।\n\nपुरानी बातें हों या आज रात जो हुआ, कोई तुम्हें कुछ नहीं कहेगा। ये मेरा वादा है। बस एक बार घर चलो।",
+      "start_sec": 42,
+      "end_sec": 64,
+      "target_duration_sec": 22,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "Hold composition for 11s then ease into a tighter reaction crop for 11s",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "95fb12639136a4eddcb7514cc348f65e43ec7fc3eab2d3d2f835da81e739db21"
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "s06",
+      "image_path": "scenes/ch64_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "visual": "Xun squints with a bitter half-smile",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "tight",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. tight: Xun squints with a bitter half-smile.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन ने उसे ऊपर से नीचे तक देखा। ये शिनरो ही बोल रही थी? और वो भी उसके लिए?\n\nकभी इसी एक आवाज़ के लिए वो कितना तरसा था। तब किसी ने उसकी तरफ़ देखा तक नहीं। आज उसे इन वादों की क्या ज़रूरत थी?",
+      "start_sec": 64,
+      "end_sec": 85,
+      "target_duration_sec": 21,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "Hold composition for 9s then ease into a tighter reaction crop for 12s",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "cc40896b470c4746a1f1454383243f95316532af4b942117eeeccf22bac71805"
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "s07",
+      "image_path": "scenes/ch64_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "visual": "Xun dismisses the offer; Xinrou goes still",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "two-shot",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. two-shot: Xun dismisses the offer; Xinrou goes still.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन ने कहा, माफ़ करना, मुझे तुम्हारा एहसान नहीं चाहिए। शिनरो को यक़ीन नहीं हुआ। क्या कहा तुमने?",
+      "start_sec": 85,
+      "end_sec": 94,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "997789c83d2ac8368e0b49bd343cee295e14cbc451746fe6eed1f7421810889c"
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "s08",
+      "image_path": "scenes/ch64_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "visual": "Xun warns offscreen right, strict profile on left, nose and eye pointing to right edge",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "low-angle",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. low-angle: Xun warns offscreen right, strict profile on left, nose and eye pointing to right edge.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "सुनाई नहीं दिया? मुझे बहला के वापस ले जाओगी, फिर वही पुराना खेल शुरू करोगी? एक बात सोच लो। इस बार मैं लौटा तो मुसीबत तुम्हारी होगी।",
+      "start_sec": 94,
+      "end_sec": 107,
+      "target_duration_sec": 13,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "efef4cc8759177076389acc5a530b4addf69ab66728ea192fe1d787fb1e8817d"
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "s09",
+      "image_path": "scenes/ch64_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "visual": "Gu glances between them",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag"
+      },
+      "camera": "close",
+      "blocking": {
+        "gu_qingwan": "far left"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag'}. Positions {'gu_qingwan': 'far left'}. close: Gu glances between them.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "गु छिंगवान को ये बात समझ नहीं आ रही थी। कहाँ शहर का इतना नामी सु परिवार, और कहाँ ये लड़का, जिसके बारे में कोई कुछ जानता ही नहीं था।",
+      "start_sec": 107,
+      "end_sec": 121,
+      "target_duration_sec": 14,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "f2f63b9d0d662effec1650c6eb6042ecd54a6d5d65b4fbeb796594f098a0f079"
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "s10",
+      "image_path": "scenes/ch64_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "visual": "Gu asks quietly as Xun shrugs across a respectful gap",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "gu_qingwan": "far left",
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. medium: Gu asks quietly as Xun shrugs across a respectful gap.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "उसने धीरे से पूछा, शॉन, तुम इन लोगों को अच्छी तरह जानते हो क्या? शॉन बोला, हाँ, थोड़ी जान-पहचान तो है।\n\nफिर उसने अपने ही घरवालों का परिचय ऐसे दिया, जैसे बरसों किराए पर रहा हो। ये लोग मेरे पुराने मकान मालिक हैं।",
+      "start_sec": 121,
+      "end_sec": 142,
+      "target_duration_sec": 21,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "Hold composition for 10s then ease into a tighter reaction crop for 11s",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "8689d2260a7ece12918e70f9452f1036aaf70ef37382cdd8061219ef36f28fdc"
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "s11",
+      "image_path": "scenes/ch64_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "visual": "Gu raises a doubtful eyebrow",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag"
+      },
+      "camera": "profile",
+      "blocking": {
+        "gu_qingwan": "far left"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag'}. Positions {'gu_qingwan': 'far left'}. profile: Gu raises a doubtful eyebrow.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "छिंगवान बोली, अच्छा, बस मकान मालिक? मगर वो दोनों लड़कियाँ तो तुम्हारी बड़ी फ़िक्र करती दिख रही हैं। एक बार बात कर लो ना।",
+      "start_sec": 142,
+      "end_sec": 153,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "1a3447b2a7cc5362fa44c7f350c4a1f2550d87845178946a10e087e07da1f358"
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "s12",
+      "image_path": "scenes/ch64_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "visual": "Xun turns toward the curb left",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "wide",
+      "blocking": {
+        "gu_qingwan": "far left",
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. wide: Xun turns toward the curb left.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन ने कहा, तुम्हें ग़लतफ़हमी हुई है। चलो यहाँ से। उसे तो बस जल्दी से बिस्तर पर पहुँचकर सोना था।",
+      "start_sec": 153,
+      "end_sec": 163,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "8369c4d84c5afa5a73acd84199eff397c5279be6477936ceae5a4cce67fe2bd5"
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "s13",
+      "image_path": "scenes/ch64_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "visual": "Navy sleeve reaches in from right and catches black cuff",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "insert",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Right hand holds black left cuff.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. insert: Navy sleeve reaches in from right and catches black cuff. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "अभी वो दो कदम भी नहीं चला था कि किसी ने उसकी कलाई पकड़ ली। पीछे मुड़ा तो शिनरो खड़ी थी।",
+      "start_sec": 163,
+      "end_sec": 173,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "7e196c6435edbd1a7a5fcd0ebff7f75b574e0ea3cf19fa86db5159429f438bfb"
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "s14",
+      "image_path": "scenes/ch64_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "visual": "Xinrou leans forward, solemn",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Right hand holds black left cuff.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou leans forward, solemn.  Strict right-facing profile for Xun, nose points to right edge. Chest crop above elbows; grip continues off frame. No hands visible, text or extras.",
+      "narration_hi": "शॉन, मेरी बात मानो। मैं घरवालों को मना लूँगी। वो तुम्हारी सारी पुरानी ग़लतियाँ माफ़ कर देंगे।",
+      "start_sec": 173,
+      "end_sec": 182,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "38616993809c7208ae62da75334d670bc25ef962de0b0740cf823fbbb93bbd15"
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "s15",
+      "image_path": "scenes/ch64_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "visual": "Xun reacts sharply to the offer",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "close",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. close: Xun reacts sharply to the offer. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing. Strict right-facing profile for Xun, nose points to right edge. Chest crop above elbows; grip continues off frame. No hands visible, text or extras.",
+      "narration_hi": "माफ़ कर देंगे? शिनरो, तुम्हारा दिमाग़ तो ठीक है? मैंने कब कहा कि मुझे तुम्हारी मेहरबानी चाहिए?",
+      "start_sec": 182,
+      "end_sec": 191,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "ac02d1414673b4e78c8979f888475a90026861317ef4e4e7516e70b76520a0a8"
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "s16",
+      "image_path": "scenes/ch64_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "visual": "Xinrou insists, eyes fixed left",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "tight",
+      "blocking": {
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. tight: Xinrou insists, eyes fixed left. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शिनरो ने ज़ोर देकर कहा, मैं सच में तुम्हारी मदद करना चाहती हूँ। और इस वक़्त सिर्फ़ मैं ही तुम्हारी मदद कर सकती हूँ।",
+      "start_sec": 191,
+      "end_sec": 202,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "cb0355c2642c1f6b5e03204ce5c939daf51e5c592f7a860dfe0a6ac8aac79300"
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "s17",
+      "image_path": "scenes/ch64_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "visual": "Xun glances down at his free hand",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. medium: Xun glances down at his free hand. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन हँस पड़ा। मेरी मदद के लिए मेरी मुट्ठियाँ काफ़ी हैं। और जब मुझे तुम्हारी ज़रूरत थी, तब कहाँ थीं तुम?",
+      "start_sec": 202,
+      "end_sec": 212,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "14c8b27f67278fcf413152f2d2595d8ee97b7b071a8e6c273ea9b8ad448b41a7"
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "s18",
+      "image_path": "scenes/ch64_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "visual": "Xinrou resumes her scolding tone",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "profile",
+      "blocking": {
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. profile: Xinrou resumes her scolding tone. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "अब ज़िद छोड़ो, शॉन। इतनी रात हो गई है। क्या आज भी किसी और के घर सोने का इरादा है?",
+      "start_sec": 212,
+      "end_sec": 222,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "a25aa7299d793af0cdace14aabc8c7314d140a0b9f9103f630e742abfe7afd92"
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "s19",
+      "image_path": "scenes/ch64_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "visual": "Xun turns squarely toward Xinrou",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "side",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Right hand holds black left cuff.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. side: Xun turns squarely toward Xinrou.  Strict right-facing profile for Xun, nose points to right edge. Chest crop above elbows; grip continues off frame. No hands visible, text or extras.",
+      "narration_hi": "मैं जहाँ भी रहूँ, तुम्हें क्या? वो ज़माना गया जब तुम मुझे डाँटकर चुप करा देती थीं। अबकी बार थप्पड़ खाओगी।",
+      "start_sec": 222,
+      "end_sec": 232,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "b513de965a2a5fbfcfd098e1dec8148d7e77f635cddb909eee882f0a651ecc41"
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "s20",
+      "image_path": "scenes/ch64_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "visual": "Xinrou lifts her chin defiantly",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "close",
+      "blocking": {
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. close: Xinrou lifts her chin defiantly. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शिनरो ने उसकी आँखों में देखा और बोली, तो मारो मुझे थप्पड़। शॉन ने बस इतना कहा, अच्छा।",
+      "start_sec": 232,
+      "end_sec": 241,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "6b575e8125c8cb50afba52809b1ee033533b62b28b65639568ab573e40dcf7ed"
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "s21",
+      "image_path": "scenes/ch64_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "visual": "Aftermath only, Xinrou stunned with face turned aside",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "tight",
+      "blocking": {
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. tight: Aftermath only, Xinrou stunned with face turned aside. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "और अगले ही पल थप्पड़ की आवाज़ गूँजी। शिनरो का चेहरा एक तरफ़ मुड़ गया। कानों में सनसनाहट थी। उसने सच में मुझे मार दिया?",
+      "start_sec": 241,
+      "end_sec": 253,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "43d9a14289672b327cb438ad6755654c9f2f3292da9e7667c657cc260633d835"
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "s22",
+      "image_path": "scenes/ch64_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "visual": "Wanqing and Qiming hurry beside Xinrou",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers",
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers",
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xinrou": "right",
+        "su_wanqing": "behind right",
+        "su_qiming": "far right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers', 'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers', 'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt'}. Positions {'su_xinrou': 'right', 'su_wanqing': 'behind right', 'su_qiming': 'far right'}. medium: Wanqing and Qiming hurry beside Xinrou. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "वानछिंग और क़िमिंग फ़ौरन शिनरो के पास पहुँचे। किसी को अंदाज़ा नहीं था कि शॉन अपनी बहन पर सच में हाथ उठा देगा।",
+      "start_sec": 253,
+      "end_sec": 264,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png",
+        "characters/anchors/su_wanqing/v01/close.png",
+        "characters/anchors/su_qiming/v01/close.png"
+      ],
+      "sha256": "cb0d2166aff0892901be473ea6d8e3a3a72d69c7b9cb13ce47f354f29ea46fbe"
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "s23",
+      "image_path": "scenes/ch64_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "visual": "Gu freezes as Xun looks back at her",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "two-shot",
+      "blocking": {
+        "gu_qingwan": "far left",
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. two-shot: Gu freezes as Xun looks back at her. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "छिंगवान भी उसे देखती रह गई। शॉन ने उल्टा पूछ लिया, ऐसे क्या देख रहे हो? उसी ने तो कहा था!",
+      "start_sec": 264,
+      "end_sec": 274,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "81cb9510f86e750967383c2b0967c227f60210c4820a55a7faa9e9a9a6e1ef6f"
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "s24",
+      "image_path": "scenes/ch64_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "visual": "Qiming bites back an angry retort",
+      "cast": {
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
+      },
+      "camera": "close",
+      "blocking": {
+        "su_qiming": "far right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt'}. Positions {'su_qiming': 'far right'}. close: Qiming bites back an angry retort.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "क़िमिंग ने गुस्से में मुँह खोला, फिर तुरंत बंद कर लिया। लगा, एक शब्द और बोला तो अगली बारी उसकी होगी।",
+      "start_sec": 274,
+      "end_sec": 284,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_qiming/v01/close.png"
+      ],
+      "sha256": "1348f100f70e183b6d5308be4c849eb739cc4687939d0ac62087944f9077bc80"
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "s25",
+      "image_path": "scenes/ch64_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "visual": "Wanqing protests toward screen left",
+      "cast": {
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_wanqing": "behind right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_wanqing': 'behind right'}. medium: Wanqing protests toward screen left.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "मगर वानछिंग चुप नहीं रही। शॉन, हद कर दी तुमने! हमें अपना नहीं मानते, ठीक है। पर किसी लड़की पर हाथ कैसे उठा सकते हो?",
+      "start_sec": 284,
+      "end_sec": 296,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_wanqing/v01/close.png"
+      ],
+      "sha256": "845092239cfaa35d802f53a6725c9a610903f4795c17f8925efb4dae7593f7f8"
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "s26",
+      "image_path": "scenes/ch64_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "visual": "Xun looks up at the moon, entirely serious",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "low-angle",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. low-angle: Xun looks up at the moon, entirely serious. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन ने चाँद की तरफ़ देखा। लड़की हो या लड़का, मेरे लिए सब बराबर हैं। सामने जो खड़ा है, वो मेरा मुक़ाबला करने आया है।",
+      "start_sec": 296,
+      "end_sec": 308,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "93be8506b362a03262b5be14ae4a989241a5f14bf6bd39fea1c4aaaed9f1904f"
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "s27",
+      "image_path": "scenes/ch64_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "visual": "Xun shouts back at Wanqing, who falls silent",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
+      },
+      "camera": "diagonal",
+      "blocking": {
+        "su_xun": "left center",
+        "su_wanqing": "behind right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_xun': 'left center', 'su_wanqing': 'behind right'}. diagonal: Xun shouts back at Wanqing, who falls silent. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "वानछिंग चिल्लाई, तुम ऐसे कैसे हो गए? शॉन उससे भी ऊँची आवाज़ में गरजा, तुम लोगों ने बनाया है मुझे ऐसा!\n\nतुम्हें लगता है सिर्फ़ तुम्हें चिल्लाना आता है? चलो, आज देख ही लेते हैं किसकी आवाज़ ज़्यादा ऊँची है!",
+      "start_sec": 308,
+      "end_sec": 327,
+      "target_duration_sec": 19,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "Hold composition for 10s then ease into a tighter reaction crop for 9s",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_wanqing/v01/close.png"
+      ],
+      "sha256": "2fc8dfc4dcc07da41c4d04a19f308a2d1cefdbb9aae3e2dd22ab43e04a2efd6d"
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "s28",
+      "image_path": "scenes/ch64_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "visual": "Leaves stir above two motionless figures",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "wide",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Right hand holds black left cuff.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. wide: Leaves stir above two motionless figures. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing. Wide horizontal chest crop above elbows. Leaves in foreground, no hands visible.",
+      "narration_hi": "इसके बाद किसी की आवाज़ नहीं निकली। थाने के बाहर बस हवा चल रही थी और पेड़ के पत्ते सरसरा रहे थे।",
+      "start_sec": 327,
+      "end_sec": 338,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "d21d6cab3ff6df75f0e82bc0984a6e58d39f63cd1ed1e187378d72e7cb3d56ad"
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "s29",
+      "image_path": "scenes/ch64_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "visual": "Xun looks down at the still captive wrist",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "insert",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Right hand holds black left cuff.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. insert: Xun looks down at the still captive wrist. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing. POV looking down. Only two arms total: one navy cuff from right gripping a single black cuff from left. No other limbs.",
+      "narration_hi": "तीसरी बार शॉन जाने को मुड़ा। मगर उसकी कलाई पर शिनरो की पकड़ ज़रा भी ढीली नहीं हुई थी। अब क्या बाक़ी है?",
+      "start_sec": 338,
+      "end_sec": 349,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "430e35e0f35c2b6cff30b24e91430b61ec4cc9ac59f11ea99a346123829e8be0"
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "s30",
+      "image_path": "scenes/ch64_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "visual": "Wanqing anxiously pleads with Xinrou",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers",
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xinrou": "right",
+        "su_wanqing": "behind right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers', 'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_xinrou': 'right', 'su_wanqing': 'behind right'}. medium: Wanqing anxiously pleads with Xinrou. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "वानछिंग घबरा गई। शिनरो, छोड़ दो उसे। कहीं वो फिर से तुम पर हाथ न उठा दे। जवाब आया, नहीं।",
+      "start_sec": 349,
+      "end_sec": 359,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png",
+        "characters/anchors/su_wanqing/v01/close.png"
+      ],
+      "sha256": "ce72883fd549f6001d150cc608392ee3c105e2166a0467b6a383fdd7be28f14a"
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "s31",
+      "image_path": "scenes/ch64_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "visual": "Xinrou lifts red eyes and delivers the ultimatum",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "two-shot",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Right hand holds black left cuff.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. two-shot: Xinrou lifts red eyes and delivers the ultimatum. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शिनरो ने धीरे से सिर उठाया। आँखें लाल थीं, मगर चेहरा बिल्कुल शांत था। इस थप्पड़ की बात मैं भूल सकती हूँ।\n\nलेकिन आज तुम्हें मेरे साथ घर चलना ही होगा। शॉन ने आँखें सिकोड़ लीं। ज़रा फिर से कहना तो।",
+      "start_sec": 359,
+      "end_sec": 379,
+      "target_duration_sec": 20,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "Hold composition for 11s then ease into a tighter reaction crop for 9s",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "354d5a2a7d37f69afdc4d5a7c4ddfee53a2a1b5bf51889654e74f351a075448c"
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "s32",
+      "image_path": "scenes/ch64_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "visual": "Xinrou stares unwaveringly left",
+      "cast": {
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "low-angle",
+      "blocking": {
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. low-angle: Xinrou stares unwaveringly left. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "मैंने कहा, आज ही घर चलो। बाद में तुम्हें लाने के लिए मुझे लोग भेजने पड़े, तो वो इतने प्यार से नहीं पूछेंगे।",
+      "start_sec": 379,
+      "end_sec": 390,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "4fb46ed03b8965e0a555d19f809b54f85d6d8706bfc21522a4d8ee48c92e71e2"
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "s33",
+      "image_path": "scenes/ch64_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "visual": "Wanqing swallows nervously",
+      "cast": {
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
+      },
+      "camera": "tight",
+      "blocking": {
+        "su_wanqing": "behind right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_wanqing': 'behind right'}. tight: Wanqing swallows nervously.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "वानछिंग का गला सूख गया। उसे लगा शॉन अब फट पड़ेगा। मगर तभी उसे हँसने की आवाज़ सुनाई दी।",
+      "start_sec": 390,
+      "end_sec": 399,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_wanqing/v01/close.png"
+      ],
+      "sha256": "b017c6bfdfe8d5a230356cbf9bbe2d007f8f5d88af19d2851833ac77d17eb308"
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "s34",
+      "image_path": "scenes/ch64_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "visual": "Xun covers part of his face laughing",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "Wrist hold continues outside crop.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. medium: Xun covers part of his face laughing. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन अपने चेहरे पर हाथ रखकर हँस रहा था। अच्छा! इतनी ही ज़िद है कि मैं घर लौटूँ? ठीक है। बाद में पछताना मत!",
+      "start_sec": 399,
+      "end_sec": 410,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "31e52490cf530c39daa51decb31eef14582645f9eae832439cd4337dc7f2f762"
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "s35",
+      "image_path": "scenes/ch64_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "visual": "Qiming looks uneasy",
+      "cast": {
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
+      },
+      "camera": "close",
+      "blocking": {
+        "su_qiming": "far right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt'}. Positions {'su_qiming': 'far right'}. close: Qiming looks uneasy.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "ये सुनते ही क़िमिंग का दिल बैठ गया। शॉन इतनी आसानी से मान गया था। ज़रूर कुछ गड़बड़ थी।",
+      "start_sec": 410,
+      "end_sec": 419,
+      "target_duration_sec": 9,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_qiming/v01/close.png"
+      ],
+      "sha256": "1bec2a24319c7e332f4c7ab32a7b73d22bd0ee8f5db2714da25c7d77f1a6dc02"
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "s36",
+      "image_path": "scenes/ch64_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "visual": "Xinrou switches from cuff grip to linking arms",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "medium",
+      "blocking": {
+        "su_xun": "left center",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou switches from cuff grip to linking arms.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शिनरो मुस्कुराकर उसकी बाँह थामते हुए बोली, मुझे पता था तुम मेरी बात मानोगे। वहाँ मैं तुम्हारा ख़याल रखूँगी। शॉन बोला, अपना वादा याद रखना।",
+      "start_sec": 419,
+      "end_sec": 431,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "f0b691c061410e8dd777073a2ed318149b0d8196d99179c14b3840e4f3a03c08"
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "s37",
+      "image_path": "scenes/ch64_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "visual": "Xun bids Gu farewell without approaching",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "wide",
+      "blocking": {
+        "gu_qingwan": "far left",
+        "su_xun": "left center"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. wide: Xun bids Gu farewell without approaching.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "उसने छिंगवान से कहा, दीदी, आप जाइए। मुझे यहाँ कुछ काम निपटाना है। छिंगवान ने कहा, ठीक है, जल्दी लौट आना।",
+      "start_sec": 431,
+      "end_sec": 441,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "5c869967fe48ad0b444c2f9d5c66ebd655bea15c3627dd7cfc8f0cb15d408465"
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "s38",
+      "image_path": "scenes/ch64_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "visual": "Gu pauses on hearing Xinrou behind her",
+      "cast": {
+        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "profile",
+      "blocking": {
+        "gu_qingwan": "far left",
+        "su_xinrou": "right"
+      },
+      "location": "station at night, amber lamp and curb left, blue doors right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xinrou': 'right'}. profile: Gu pauses on hearing Xinrou behind her.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "छिंगवान मुड़ी ही थी कि पीछे से शिनरो बोली, वो वापस नहीं आएगा। उन शब्दों में इतनी कड़वाहट क्यों थी? छिंगवान को कुछ अजीब लगा।",
+      "start_sec": 441,
+      "end_sec": 453,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xinrou/v01/close.png",
+        "ch63_s45.jpg: isolated Gu crop"
+      ],
+      "sha256": "dc75413855a2e38a7659ed59e19f3ad5ccc92cb684d3c0f6e7f8d785e173f6a5"
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "s39",
+      "image_path": "scenes/ch64_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "visual": "Xun seated in front passenger seat watches black car depart, all doors shut",
+      "cast": {
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "curbside",
+      "blocking": "Windshield view: Xun seated left, Wanqing at wheel right before rear passengers board",
+      "location": "station curb at night",
+      "props": "departing black car, ivory sedan with tan seats",
+      "continuity": "",
+      "prompt": "16:9 Chinese urban manhua night amber light. Xun seated in front passenger seat watches black car depart, all doors shut. Xun black hoodie seated viewer left, Wanqing sage cardigan driving viewer right. No open doors or lettering.",
+      "narration_hi": "शॉन वहीं खड़ा रहा। पहले छिंगवान की गाड़ी निकली। उसके जाने के बाद ही वो वानछिंग की कार में बैठा।",
+      "start_sec": 453,
+      "end_sec": 463,
+      "target_duration_sec": 10,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_wanqing/v01/close.png",
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "e5c4c152cc06c576ca55ff2b6f9bcff79d00982532a85f3214a536b35073e69a"
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "s40",
+      "image_path": "scenes/ch64_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "visual": "Qiming broods in rear seat behind Xun",
+      "cast": {
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "close",
+      "blocking": "ivory sedan tan leather, passenger side rear right Qiming behind front right Xun",
+      "location": "ivory sedan tan leather, passenger side rear right Qiming behind front right Xun",
+      "props": "seatbelts and vehicle interior",
+      "continuity": "",
+      "prompt": "16:9 Chinese urban manhua night amber streetlights blue shadows crisp cel ink. Qiming broods in rear seat behind Xun. ivory sedan tan leather, passenger side rear right Qiming behind front right Xun. {'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Natural seated anatomy, belts, no text or extras.",
+      "narration_hi": "रास्ते भर क़िमिंग ख़ामोश रहा। यहाँ उसकी सुनता भी कौन? वो मन ही मन सोच रहा था कि घर पहुँचकर शॉन से कैसे निपटेगा।",
+      "start_sec": 463,
+      "end_sec": 474,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_qiming/v01/close.png",
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "7ddf9bbf746430c87652eacfac23027d0b1d9e81ff73b599c3d6a1c5a2e64a6e"
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "s41",
+      "image_path": "scenes/ch64_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "visual": "Wanqing drives Xun and family home",
+      "cast": {
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "dashboard",
+      "blocking": "ivory sedan tan leather, exterior windshield view: Xun screen left, Wanqing driving screen right, Qiming behind Xun, Xinrou behind Wanqing",
+      "location": "ivory sedan tan leather, exterior windshield view: Xun screen left, Wanqing driving screen right, Qiming behind Xun, Xinrou behind Wanqing",
+      "props": "seatbelts and vehicle interior",
+      "continuity": "",
+      "prompt": "16:9 Chinese urban manhua night amber streetlights blue shadows crisp cel ink. Wanqing drives Xun and family home. ivory sedan tan leather, exterior windshield view: Xun screen left, Wanqing driving screen right, Qiming behind Xun, Xinrou behind Wanqing. {'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Natural seated anatomy, belts, no text or extras.",
+      "narration_hi": "उधर वानछिंग के चेहरे पर मुस्कान थी। शॉन ज़िंदा था, और घर भी लौट रहा था। अब शायद बड़ी दीदी का दुख कुछ कम हो जाए।",
+      "start_sec": 474,
+      "end_sec": 486,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_wanqing/v01/close.png",
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_qiming/v01/close.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "ff9fcf65710dc5d30bdce5de650dc5d8a4f6dcef44c61d3c2506f9a92b3eaf94"
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "s42",
+      "image_path": "scenes/ch64_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "visual": "Xun crosses a dark mansion threshold",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "wide",
+      "blocking": {
+        "su_xun": "left"
+      },
+      "location": "Su villa foyer 2am",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. Su villa foyer 2am. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left'}. wide: Xun crosses a dark mansion threshold.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "सु परिवार के घर पहुँचते-पहुँचते रात के दो बज गए। सब सो रहे थे। तय हुआ कि शॉन की वापसी की ख़बर सुबह देंगे।",
+      "start_sec": 486,
+      "end_sec": 497,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "0ad6f07544d3e70e9f4cc2567c42f9ed30a05810e92ffad34b4627e71e2c41e9"
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "s43",
+      "image_path": "scenes/ch64_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "visual": "Xinrou leaves Xun in her doorway for the next room",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
+      },
+      "camera": "corridor",
+      "blocking": {
+        "su_xun": "left",
+        "su_xinrou": "right"
+      },
+      "location": "dim corridor, bedroom left, adjacent door right",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. dim corridor, bedroom left, adjacent door right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left', 'su_xinrou': 'right'}. corridor: Xinrou leaves Xun in her doorway for the next room.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन को उसके पुराने कमरे की जगह शिनरो के कमरे में सुलाया गया। शिनरो ख़ुद बगल में वानछिंग के कमरे में चली गई।",
+      "start_sec": 497,
+      "end_sec": 508,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "c0c0bac559ce89132edfc9335838d5ce6e8a7fa5f61a79ec7398f63e02d9f51f"
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "s44",
+      "image_path": "scenes/ch64_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "visual": "Xun falls asleep fully dressed",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "overhead",
+      "blocking": {
+        "su_xun": "left"
+      },
+      "location": "navy bedroom, pillow left at night",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. navy bedroom, pillow left at night. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left'}. overhead: Xun falls asleep fully dressed.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन ने पूछा तक नहीं कि अपना कमरा छोड़कर यहाँ क्यों सोना है। सिर तकिए पर रखा और सो गया। जवाब उसे सुबह मिला।",
+      "start_sec": 508,
+      "end_sec": 519,
+      "target_duration_sec": 11,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "06a104b730eb0d3ab93cb7c3ab1f36f3aa4dd6b8086fb85c3b89a7d3ea4b2457"
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "s45",
+      "image_path": "scenes/ch64_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "visual": "Xun stops before an empty floor",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "wide",
+      "blocking": {
+        "su_xun": "left"
+      },
+      "location": "vacant fifth floor in morning light from left",
+      "props": "no extra props",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. vacant fifth floor in morning light from left. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left'}. wide: Xun stops before an empty floor.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "अगली सुबह पाँचवीं मंज़िल पर पहुँचते ही शॉन ठिठक गया। जहाँ उसका कमरा हुआ करता था, वहाँ अब खुली जगह थी। पूरा कमरा तुड़वा दिया था!",
+      "start_sec": 519,
+      "end_sec": 531,
+      "target_duration_sec": 12,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "83548324d4ae7ae6004a039c6a3691bacdbb42eedca062e811a50262622a99a2"
+    },
+    {
+      "beat_id": "b46",
+      "scene_id": "s46",
+      "image_path": "scenes/ch64_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "visual": "Xun studies the back of a dark wooden memorial tablet",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "detail",
+      "blocking": {
+        "su_xun": "left"
+      },
+      "location": "vacant fifth floor in morning light from left",
+      "props": "wooden tablet, inscription hidden",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. vacant fifth floor in morning light from left. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left'}. detail: Xun studies the back of a dark wooden memorial tablet.  wooden tablet, inscription hidden. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "और उसके हाथ में थी उसी के नाम की एक लकड़ी की पट्टी। ऐसी पट्टी जो किसी की मौत के बाद उसकी याद में रखी जाती है।",
+      "start_sec": 531,
+      "end_sec": 544,
+      "target_duration_sec": 13,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "e6525b5f69e196d19d7a5509815c23c46f64d8154d07117b1963f19924a6f050"
+    },
+    {
+      "beat_id": "b47",
+      "scene_id": "s47",
+      "image_path": "scenes/ch64_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "visual": "The tablet is now in two pieces in his hands",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "insert",
+      "blocking": {
+        "su_xun": "left"
+      },
+      "location": "vacant fifth floor in morning light from left",
+      "props": "wooden tablet, inscription hidden",
+      "continuity": "",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. vacant fifth floor in morning light from left. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left'}. insert: The tablet is now in two pieces in his hands.  wooden tablet, inscription hidden. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "तो इसलिए रात को मुझे यहाँ नहीं आने दिया! कमरा तोड़ दिया, ऊपर से मेरी याद में ये पट्टी बनवाई। और वो भी इतनी बदसूरत! पट्टी दो टुकड़े हो गई।",
+      "start_sec": 544,
+      "end_sec": 558,
+      "target_duration_sec": 14,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "efc9bc017e686eb47aa0394b9b7afcdbb1ac49d6a6e9671698b1f01fbf82c73f"
+    },
+    {
+      "beat_id": "b48",
+      "scene_id": "s48",
+      "image_path": "scenes/ch64_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "visual": "Xun shouts amid wrecked lounge, shattered round coffee table between sofas, overturned chairs, scattered debris",
+      "cast": {
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
+      },
+      "camera": "low-angle",
+      "blocking": {
+        "su_xun": "left"
+      },
+      "location": "first floor lounge morning, broken coffee table foreground, damaged furniture behind",
+      "props": "shattered round marble coffee table on rug between sofas, overturned chairs, scattered debris",
+      "continuity": "",
+      "prompt": "16:9 cinematic Chinese urban manhua crisp ink cel shadows. Xun shouts amid wrecked lounge, shattered round coffee table between sofas, overturned chairs, scattered debris. {'su_xun': 'left'} {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'} first floor lounge morning, broken coffee table foreground, damaged furniture behind. No lettering or extras. shattered round marble coffee table on rug between sofas, overturned chairs, scattered debris; intact floor, no family yet. Raw anger, lowered knitted brows, jaw tense, leaning forward yelling in accusation, no celebration or victorious pose.",
+      "narration_hi": "शॉन बेसबॉल बैट लेकर पहली मंज़िल पर पहुँचा। एक ज़ोरदार आवाज़ आई। पहले सेंटर टेबल टूटी, फिर आसपास का फ़र्नीचर। मलबे के बीच शॉन दहाड़ा, सु परिवार! तुम्हारा राजा वापस आ गया है!",
+      "start_sec": 558,
+      "end_sec": 573,
+      "target_duration_sec": 15,
+      "source_status": "public reader / adapted Hindi",
+      "source": "https://www.shuhaige.net/362440/125414821_2.html",
+      "motion": "hold then slow 5% push to focal action",
+      "reference_candidates": [
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "a3f84e576b9a2d76167564781e292282aca48d39ebf259cd19bdc418e30fad3c"
+    }
+  ],
+  "vehicle_continuity": "Separate cars. Gu departs alone in charcoal sedan. Then ivory sedan: Wanqing front left driver, Xun front right, Qiming rear right, Xinrou rear left. Seats and colors adapted."
+}
