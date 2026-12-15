@@ -85,21 +85,6 @@ the result to the table.
    `size` must equal the local byte count (109,768,069 for the example above),
    then give the `webViewLink`. An upload without a verified size is not done.
 
-## Rebuilding the single file if only the delivered chunks exist
-
-If the original master is lost but the two chunk files from the 2026-12-13
-Drive delivery are at hand, rebuild the single MP4 losslessly (video stream is
-bit-identical; only the audio seam carries one extra AAC generation):
-
-```bash
-printf "file '%s'\nfile '%s'\n" chapter01_hindi_v1_chunk1of2.mp4 chapter01_hindi_v1_chunk2of2.mp4 > /tmp/list.txt
-ffmpeg -f concat -safe 0 -i /tmp/list.txt -c copy chapter01_hindi_v1.mp4
-```
-
-(Those chunks live in the Drive folder "Richest Man: Divine-Grade Reconstruct
-System", ids `1sy09o3NjkJF0-BBG3f8DERzitYFLDlF7` and
-`1gELpUAfMji-bXf-0BoW4n6TKzIeLB7Bo`.)
-
 ## Security checklist
 
 - [ ] Session URI never printed in chat, commits, or logs (helper redacts; check its output before sharing)

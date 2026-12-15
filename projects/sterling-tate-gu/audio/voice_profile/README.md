@@ -1,8 +1,0 @@
-# Sterling/Tate/Gu approved voice profile
-
-- Historical production logs for Chapters 45/46 and 51–55 use the legacy alias `voice-10`; voice IDs are session-specific.
-- User feedback in `private_archive/user_uploads/inbox/Screenshot_20261210_230607.jpg` asks for the second ~17-second audition rather than the selected 15-second sample, and a resend for confirmation. The screenshot contains no playable audio/portable ID; `Screenshot_20261210_130927.jpg` is a manhua reference image.
-- A prior skipped choice auto-assigned `voice-12`; the user did not choose it. It is not approved and was not used.
-- In the fresh Hindi audition, the user selected session voice `voice-13` and explicitly approved the **17.56-second** confirmation sample. The approved copy is `approved_voice_reference.wav`; checksum and profile details are in root `voice_profiles/approved_hindi_narrator/PROFILE.json`.
-- `voice-13` remains session-specific. In future sessions, audition against the approved reference and ask before any substitute. Use this shared approved profile across all chapters and, where supported, all manhua. Project-specific narration stays inside each project folder.
-- `confirmation_candidate_17s.wav` is retained as the original audition output and is byte-identical to the approved reference (same SHA-256); it is not a separate option. Use the clearly named `approved_voice_reference.wav` as the profile sample. `confirmation_candidate.wav` (12.32 s) and `confirmation_candidate_19s.wav` (19.04 s) remain unapproved calibration candidates. Full narration remains in the original source tree, listed in `manifests/source_media_manifest.csv`.

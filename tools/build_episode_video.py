@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build one chapter episode video from a sub-shot plan plus narration audio.
 
-Promoted from the richest-man Chapter 1 build (2026-12-13 session). Lessons baked in:
+Production lessons:
 
 - Pacing: never hold a single image for 24-34 s. Every narration beat carries 2-4
   sub-shots (a distinct generated image, or a "virtual cut" = same image with a

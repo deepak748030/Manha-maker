@@ -31,9 +31,6 @@ Thumbs.db
 !projects/*/audio/
 !projects/*/audio/voice_profile/
 !projects/*/audio/voice_profile/approved_voice_reference.wav
-!templates/manhua_project/audio/
-!templates/manhua_project/audio/voice_profile/
-!templates/manhua_project/audio/voice_profile/README.md
 !voice_profiles/
 !voice_profiles/*/
 !voice_profiles/*/approved_voice_reference.wav
@@ -53,3 +50,8 @@ projects/*/source_archive/reference/
 # Character anchor/reference images are the only generated images committed (user policy 2026-12-13).
 !projects/*/characters/anchors/
 !projects/*/characters/anchors/*.png
+*.zip
+projects/*/chapters/*/fixes/
+projects/*/chapters/*/retake/
+projects/*/characters/drafts/
+projects/*/chapters/*/*.jpg
