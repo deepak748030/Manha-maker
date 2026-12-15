@@ -35,6 +35,22 @@ for folder in sorted((root / 'chapters').iterdir()):
         continue
     n = folder.name
     beats = json.loads((folder / f'chapter{n}_beats.json').read_text())['beats']
+    if not (folder / 'images.json').exists():
+        status = json.loads((folder / f'chapter{n}_preproduction_status.json').read_text())
+        check(status['status'] == 'preproduction' and len(beats) == status['scene_count'] > 0, n)
+        narration = (folder / f'Chapter_{n}_Hindi_Narration.txt').read_text().strip()
+        summary = (folder / f'Chapter_{n}_BeatSync_Summary.md').read_text()
+        check(narration == '\n\n'.join(b['narration_hi'] for b in beats), n)
+        elapsed = 0
+        for i, b in enumerate(beats, 1):
+            check(b['beat_id'] == f'b{i:02}' and b['image_path'] == f'scenes/ch{n}_s{i:02}.jpg', n)
+            check(b['start_sec'] == elapsed and b['target_duration_sec'] > 0, n)
+            elapsed += b['target_duration_sec']
+            check(b['end_sec'] == elapsed and b['narration_hi'] in summary, n)
+            check(b['prompt'] and set(b['cast']) <= cast.keys(), n)
+        check(elapsed == status['total_target_sec'], n)
+        print(n, len(beats), 'planned beats OK')
+        continue
     rows = json.loads((folder / 'images.json').read_text())
     check(len(rows) == len(beats) > 0, n)
     for i, (row, beat) in enumerate(zip(rows, beats), 1):
