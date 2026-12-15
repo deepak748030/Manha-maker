@@ -55,3 +55,14 @@ projects/*/chapters/*/fixes/
 projects/*/chapters/*/retake/
 projects/*/characters/drafts/
 projects/*/chapters/*/*.jpg
+
+# Only character reference art belongs in Git.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.webp
+*.gif
+*.avif
+*.svg
+!projects/adopted-fake-young-master/characters/anchors/*/v*/close.png
+!projects/adopted-fake-young-master/characters/anchors/*/v*/mirror.png

@@ -1,4 +1,5 @@
-# Single series only: Adopted Fake Young Master
+# Single series only: God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+Read projects/adopted-fake-young-master/STORY.md and the recurring-cast policy in PRODUCTION_PROMPT.md every session. Use Hinglish titles and Romanized names only; no Chinese script in repository text. Only character references may enter Git as images.
 **Mandatory every session:** Before chapter or image work read `projects/adopted-fake-young-master/PRODUCTION_PROMPT.md` in full. Apply it as the user workflow, including the reference gate and batch stop. Reading these instructions is NOT a request to generate anything.
 Before work check git status --short and inspect relevant folders. From projects/adopted-fake-young-master read PROJECT.yaml, AGENTS.md, characters/cast.json, characters/STYLE.md and relevant chapter summary, beats and review. Check the actual latest anchors and adjacent final frames, not just descriptions. Run python tools/check_series.py from repo root. Never silently substitute a visual identity. Only this series belongs here.
 
