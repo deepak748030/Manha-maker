@@ -23,6 +23,7 @@ for key, person in cast.items():
     check(person['relation'] and person['name'], key)
     if person['status'] == 'approved':
         check(person.get('approval') and person.get('anchors'), key)
+    if person.get("anchors"):
         folder = characters / 'anchors' / key
         for name, sha in person['anchors'].items():
             path = (folder / name).resolve()

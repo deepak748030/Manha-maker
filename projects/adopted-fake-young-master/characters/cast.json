@@ -1,17 +1,159 @@
 {
   "basis": "Working continuity, not verified genealogy. Chapter 63 reader https://www.shuhaige.net/362440/125414819.html and chapter 56 https://www.shuhaige.net/362440/125414807_2.html. Visual matches provisional until user confirms. No biological relationship implied by adoptive titles.",
   "cast": {
-    "su_xun": {"name": "苏寻 · Su Xun · शॉन", "relation": "MC, adopted into Su family", "look": "Young adult, tousled black hair, black hoodie, dark trousers", "status": "approved", "approval": "User selected front option 2 of 2, v01 only", "anchors": {"v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"}, "identity": "Warm peach skin, tapered jaw, almond dark brown eyes, thick straight brows, voluminous asymmetric black fringe, one tiny mole below his LEFT outer eye (viewer right in front view). Never mirror."},
-    "su_qiming": {"name":"苏启名 · Su Qiming", "relation":"adoptive father", "look":"Swept silver hair, white moustache and goatee; charcoal suit, white shirt and black tie at station. No visible injury.", "status":"provisional"},
-    "qin_xinlan": {"name":"秦心兰 · Qin Xinlan", "relation":"adoptive mother", "status":"unassigned"},
-    "su_muyan": {"name":"苏沐颜 · Su Muyan", "relation":"eldest adoptive sister", "status":"unassigned"},
-    "su_wanqing": {"name":"苏晚卿 · Su Wanqing", "relation":"second adoptive sister", "look":"Ch63 S32: warm brown waves, star earrings, sage cardigan; no black ponytail", "status":"provisional"},
-    "su_xinrou": {"name":"苏馨柔 · Su Xinrou", "relation":"third adoptive sister", "look":"Ch63 S37: chestnut low pearl bun, navy blazer, ivory blouse", "status":"provisional"},
-    "su_qingxia": {"name":"苏清夏 · Su Qingxia", "relation":"fourth adoptive sister (verify)", "status":"unassigned"},
-    "su_bainian": {"name":"苏白念 · Su Bainian", "relation":"fifth adoptive sister", "status":"unassigned"},
-    "su_wen": {"name":"苏文 · Su Wen", "relation":"Su family's biological son, adoptive brother", "status":"unassigned"},
-    "gu_qingwan": {"name":"顾倾婉 · Gu Qingwan", "relation":"ally, not a sister", "look":"Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.", "status":"provisional"},
-    "lead_officer": {"name":"Station officer (unnamed)", "relation":"mediates dispute", "look":"Ch63 S18, navy uniform, bareheaded", "status":"provisional"}
+    "su_xun": {
+      "name": "苏寻 · Su Xun · शॉन",
+      "relation": "MC, adopted into Su family",
+      "look": "Young adult, tousled black hair, black hoodie, dark trousers",
+      "status": "approved",
+      "approval": "User selected front option 2 of 2, v01 only",
+      "anchors": {
+        "v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "v01/Su-Xun-9.jpg": "b28bca7de5f61b0bf06a0adafaa836fec1a05b9f2cd8a6e29f60db0eb2c8c22f"
+      },
+      "identity": "Warm peach skin, tapered jaw, almond dark brown eyes, thick straight brows, voluminous asymmetric black fringe, one tiny mole below his LEFT outer eye (viewer right in front view). Never mirror."
+    },
+    "su_qiming": {
+      "name": "苏启名 · Su Qiming",
+      "relation": "adoptive father",
+      "look": "Swept silver hair, white moustache and goatee; charcoal suit, white shirt and black tie at station. No visible injury.",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9",
+        "v01/mirror.png": "8cedea11cb2ff8c7e305f279958fe49498875db0f7a90fab3fa4e3ae75a9fdb6"
+      }
+    },
+    "qin_xinlan": {
+      "name": "秦心兰 · Qin Xinlan",
+      "relation": "adoptive mother",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c",
+        "v01/mirror.png": "9382fabe156852cfaac0216edf9a4a2739d033024591527593fc25e5cd70b7c6"
+      }
+    },
+    "su_muyan": {
+      "name": "苏沐颜 · Su Muyan",
+      "relation": "eldest adoptive sister",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390",
+        "v01/mirror.png": "2395da3d92d113fcb3fe240404638cd77ef97e761240b598db9b153f40bd76ec"
+      }
+    },
+    "su_wanqing": {
+      "name": "苏晚卿 · Su Wanqing",
+      "relation": "second adoptive sister",
+      "look": "Ch63 S32: warm brown waves, star earrings, sage cardigan; no black ponytail",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "a2e4610d911408608d0aeac8756b1dc5cce3bbff58dcabbaff1e334b9e04540d",
+        "v01/mirror.png": "27be06de33a36ee6b1d74b619e663e6b53e69acf08b045da25b551f17cb47c01"
+      }
+    },
+    "su_xinrou": {
+      "name": "苏馨柔 · Su Xinrou",
+      "relation": "third adoptive sister",
+      "look": "Ch63 S37: chestnut low pearl bun, navy blazer, ivory blouse",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574",
+        "v01/mirror.png": "6690a2cf698e79a0de1a7f826ddf59ad57ecb5f18f344f1465943ea968afec76"
+      }
+    },
+    "su_qingxia": {
+      "name": "苏清夏 · Su Qingxia",
+      "relation": "fourth adoptive sister (verify)",
+      "status": "unassigned"
+    },
+    "su_bainian": {
+      "name": "苏白念 · Su Bainian",
+      "relation": "fifth adoptive sister",
+      "status": "provisional",
+      "restriction": "Reference study only; not authorized for chapter scenes.",
+      "anchors": {
+        "v01/close.png": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c",
+        "v01/mirror.png": "1584e3b685faab81acff4759a3bc551acc672d4fca3b855955d152ea4ac3e60f"
+      }
+    },
+    "su_wen": {
+      "name": "苏文 · Su Wen",
+      "relation": "Su family's biological son, adoptive brother",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "v01/mirror.png": "12756f6034b273fc6715a3d0956bfbd91f3bc86c959c66b209330d780c69f5bf"
+      }
+    },
+    "gu_qingwan": {
+      "name": "顾倾婉 · Gu Qingwan",
+      "relation": "ally, not a sister",
+      "look": "Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.",
+      "status": "user-mapped",
+      "reference_scope": "Visit look: dark low bun, cream blazer, teal blouse. For station wardrobe and hair use corrected Ch63 S11/S12.",
+      "anchors": {
+        "v01/close.png": "afc2d79aeb457bfd2ea189dbcb176a4f2820ec6ce6d3a0c5c3b820ded96d722c",
+        "v01/mirror.png": "34ba0ac42a4f1b54e42580da4aee64ff2d5824053bb905af410a6750fe005474"
+      }
+    },
+    "lead_officer": {
+      "name": "Station officer (unnamed)",
+      "relation": "mediates dispute",
+      "look": "Ch63 S18, navy uniform, bareheaded",
+      "status": "provisional"
+    },
+    "gu_tianwei": {
+      "name": "顾天威·Gu Tianwei",
+      "relation": "Wheelchair elder treated by Xun; Qingwan’s father",
+      "status": "user-mapped",
+      "anchors": {
+        "v01/close.png": "2d3478f0925135894bdc16b438b9cef2c0497b21f3653d9be4bb68236ca8d231",
+        "v01/mirror.png": "701daffcc9a15e8b4b8d066e1f5b62018db14f0cefa7e17bf06a0418a2485f1b"
+      }
+    },
+    "gu_pingsheng": {
+      "name": "顾平生·Gu Pingsheng",
+      "relation": "Qingwan’s brother; thanks Xun for treating their father",
+      "status": "user-mapped",
+      "anchors": {
+        "v01/close.png": "bd45f890f99906e26f825b9cdc5633da76bfe9cb1833f9b4fd343d76254d9282",
+        "v01/mirror.png": "9366dbb3073b9b3b3c710088b4c1bcc936ece12692f79b3927e6ebc1116dee2e"
+      }
+    },
+    "tang_shanhe": {
+      "name": "唐山河·Tang Shanhe",
+      "relation": "Elder whose treatment Xun refused; name tentative",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "8a1a094b40c8e40fd47f06a068796c2d1c229d0c0c0853b35e9675816eb5c252",
+        "v01/mirror.png": "08d678a5d3af172a0ceac3a158660c5c2019ad48d0b6ff39ca34aaff90519dc9"
+      }
+    },
+    "tang_shuyu": {
+      "name": "唐舒雨·Tang Shuyu",
+      "relation": "Tang treatment dispute; headband woman, attribution tentative",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "4a46f88d36045908161413c22812db2b6af0a230e9070ce8a0715924b09ebbf8",
+        "v01/mirror.png": "1559351d40069338ef32af793e9c9d5256adbe7a2c9916be9196da9e5e22a43c"
+      }
+    },
+    "tang_chengye": {
+      "name": "唐成业·Tang Chengye",
+      "relation": "Tang treatment dispute; Mandarin collar man, attribution tentative",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "c81520dbb4c9d9de914969188e0df3275ee7c2207523dfcc0897c1199aa39775",
+        "v01/mirror.png": "42d80edb60e7694d9f8e19c714ef83a62f7d459ab1b70a1cd8e48ba9b8597cc2"
+      }
+    }
   },
-  "chapter63_keys":{"S":"su_xun","Q":"su_qiming","G":"gu_qingwan","P":"lead_officer","W":"su_wanqing","R":"su_xinrou"}
+  "chapter63_keys": {
+    "S": "su_xun",
+    "Q": "su_qiming",
+    "G": "gu_qingwan",
+    "P": "lead_officer",
+    "W": "su_wanqing",
+    "R": "su_xinrou"
+  }
 }
