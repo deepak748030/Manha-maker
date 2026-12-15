@@ -63,8 +63,14 @@
     },
     "su_qingxia": {
       "name": "Su Qingxia",
-      "relation": "fourth adoptive sister (verify)",
-      "status": "unassigned"
+      "relation": "Fourth adoptive sister, pop singer (Xia Xia)",
+      "status": "provisional",
+      "source": "https://www.shuhaige.net/362440/125414754_2.html",
+      "look": "Original adaptation, not novel-confirmed appearance: burgundy side-part waves, silver star drops, lavender blazer and pumps, white square neck top and white trousers.",
+      "anchors": {
+        "v01/close.png": "3f308ad38123bdc46b73cf526912c8446c3f39409e3706eb573d9e8ff74e1248",
+        "v01/mirror.png": "ec8a865c23f0d40dcaead8142a56338eae4554812155a1bb65174354c0e94c26"
+      }
     },
     "su_bainian": {
       "name": "Su Bainian",
