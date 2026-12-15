@@ -1,5 +1,5 @@
 # Character reference library · v01
-Publication authorized for all 14 pairs. This does not confirm provisional names. Use only the visible cast; inspect portraits first, crop single angles as needed. Never pass a whole multi-view sheet for scene layout. See cast.json for relationships and hashes.
+Publication authorized for all 15 pairs. This does not confirm provisional names. Use only the visible cast; inspect portraits first, crop single angles as needed. Never pass a whole multi-view sheet for scene layout. See cast.json for relationships and hashes.
 
 |ID|Identity mapping|Face|Angles|
 |---|---|---|---|
@@ -17,3 +17,4 @@ Publication authorized for all 14 pairs. This does not confirm provisional names
 |tang_shanhe|provisional|[portrait](tang_shanhe/v01/close.png)|[views](tang_shanhe/v01/mirror.png)|
 |tang_shuyu|provisional|[portrait](tang_shuyu/v01/close.png)|[views](tang_shuyu/v01/mirror.png)|
 |tang_chengye|provisional|[portrait](tang_chengye/v01/close.png)|[views](tang_chengye/v01/mirror.png)|
+|su_qingxia|provisional design|[portrait](su_qingxia/v01/close.png)|[views](su_qingxia/v01/mirror.png)|
