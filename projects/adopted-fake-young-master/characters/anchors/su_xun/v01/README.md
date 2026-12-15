@@ -1,4 +1,4 @@
-# Su Xun · 苏寻 · शॉन — v01
+# Su Xun · Su Xun · शॉन — v01
 User selected option 2. Neutral front original 1920×1280 preserved without cropping. For 16:9 extend the background, not the face. Four user screenshots informed this portrait; dining closeup for facial landmarks and dining medium shots for neutral expression. Private uploads excluded. Other views not approved yet.
 
 ## Identity prompt — append STYLE.md art direction

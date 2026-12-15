@@ -2,7 +2,7 @@
   "basis": "Working continuity, not verified genealogy. Chapter 63 reader https://www.shuhaige.net/362440/125414819.html and chapter 56 https://www.shuhaige.net/362440/125414807_2.html. Visual matches provisional until user confirms. No biological relationship implied by adoptive titles.",
   "cast": {
     "su_xun": {
-      "name": "苏寻 · Su Xun · शॉन",
+      "name": "Su Xun · शॉन",
       "relation": "MC, adopted into Su family",
       "look": "Young adult, tousled black hair, black hoodie, dark trousers",
       "status": "approved",
@@ -14,7 +14,7 @@
       "identity": "Warm peach skin, tapered jaw, almond dark brown eyes, thick straight brows, voluminous asymmetric black fringe, one tiny mole below his LEFT outer eye (viewer right in front view). Never mirror."
     },
     "su_qiming": {
-      "name": "苏启名 · Su Qiming",
+      "name": "Su Qiming",
       "relation": "adoptive father",
       "look": "Swept silver hair, white moustache and goatee; charcoal suit, white shirt and black tie at station. No visible injury.",
       "status": "provisional",
@@ -24,7 +24,7 @@
       }
     },
     "qin_xinlan": {
-      "name": "秦心兰 · Qin Xinlan",
+      "name": "Qin Xinlan",
       "relation": "adoptive mother",
       "status": "provisional",
       "anchors": {
@@ -33,7 +33,7 @@
       }
     },
     "su_muyan": {
-      "name": "苏沐颜 · Su Muyan",
+      "name": "Su Muyan",
       "relation": "eldest adoptive sister",
       "status": "provisional",
       "anchors": {
@@ -42,7 +42,7 @@
       }
     },
     "su_wanqing": {
-      "name": "苏晚卿 · Su Wanqing",
+      "name": "Su Wanqing",
       "relation": "second adoptive sister",
       "look": "Ch63 S32: warm brown waves, star earrings, sage cardigan; no black ponytail",
       "status": "provisional",
@@ -52,7 +52,7 @@
       }
     },
     "su_xinrou": {
-      "name": "苏馨柔 · Su Xinrou",
+      "name": "Su Xinrou",
       "relation": "third adoptive sister",
       "look": "Ch63 S37: chestnut low pearl bun, navy blazer, ivory blouse",
       "status": "provisional",
@@ -62,12 +62,12 @@
       }
     },
     "su_qingxia": {
-      "name": "苏清夏 · Su Qingxia",
+      "name": "Su Qingxia",
       "relation": "fourth adoptive sister (verify)",
       "status": "unassigned"
     },
     "su_bainian": {
-      "name": "苏白念 · Su Bainian",
+      "name": "Su Bainian",
       "relation": "fifth adoptive sister",
       "status": "provisional",
       "restriction": "Reference study only; not authorized for chapter scenes.",
@@ -77,7 +77,7 @@
       }
     },
     "su_wen": {
-      "name": "苏文 · Su Wen",
+      "name": "Su Wen",
       "relation": "Su family's biological son, adoptive brother",
       "status": "provisional",
       "anchors": {
@@ -86,7 +86,7 @@
       }
     },
     "gu_qingwan": {
-      "name": "顾倾婉 · Gu Qingwan",
+      "name": "Gu Qingwan",
       "relation": "ally, not a sister",
       "look": "Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.",
       "status": "user-mapped",
@@ -103,7 +103,7 @@
       "status": "provisional"
     },
     "gu_tianwei": {
-      "name": "顾天威·Gu Tianwei",
+      "name": "Gu Tianwei",
       "relation": "Wheelchair elder treated by Xun; Qingwan’s father",
       "status": "user-mapped",
       "anchors": {
@@ -112,7 +112,7 @@
       }
     },
     "gu_pingsheng": {
-      "name": "顾平生·Gu Pingsheng",
+      "name": "Gu Pingsheng",
       "relation": "Qingwan’s brother; thanks Xun for treating their father",
       "status": "user-mapped",
       "anchors": {
@@ -121,7 +121,7 @@
       }
     },
     "tang_shanhe": {
-      "name": "唐山河·Tang Shanhe",
+      "name": "Tang Shanhe",
       "relation": "Elder whose treatment Xun refused; name tentative",
       "status": "provisional",
       "anchors": {
@@ -130,7 +130,7 @@
       }
     },
     "tang_shuyu": {
-      "name": "唐舒雨·Tang Shuyu",
+      "name": "Tang Shuyu",
       "relation": "Tang treatment dispute; headband woman, attribution tentative",
       "status": "provisional",
       "anchors": {
@@ -139,7 +139,7 @@
       }
     },
     "tang_chengye": {
-      "name": "唐成业·Tang Chengye",
+      "name": "Tang Chengye",
       "relation": "Tang treatment dispute; Mandarin collar man, attribution tentative",
       "status": "provisional",
       "anchors": {

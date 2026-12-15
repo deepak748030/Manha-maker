@@ -1,7 +1,9 @@
-# 穿成养子假少，开局我只想跑路！
-**Adopted Fake Young Master** · 根号山 · Hindi manhua production
+# God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+Gen Hao Shan · Hindi manhua production
 
 [Cast & relationships](projects/adopted-fake-young-master/characters/cast.json) · [Visual guide and reusable prompts](projects/adopted-fake-young-master/characters/STYLE.md) · [Character library](projects/adopted-fake-young-master/characters/anchors) · [Session instructions](AGENTS.md)
+
+[Story guide 1–63](projects/adopted-fake-young-master/STORY.md) · [Novel research entry](https://www.shuhaige.net/362440/125414807_2.html)
 
 |Chapter|Production notes|External stills|
 |---|---|---|

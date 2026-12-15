@@ -1,5 +1,6 @@
 """Check single-series layout, external manifests and approved character assets."""
 import hashlib
+import subprocess
 import json
 from pathlib import Path
 
@@ -43,3 +44,14 @@ for folder in sorted((root / 'chapters').iterdir()):
         if path.exists():
             check(path.stat().st_size == row['bytes'] and digest(path) == row['sha256'], path)
     print(n, len(rows), 'manifest entries OK')
+
+# Include staged files; ignore local production media.
+registered = {(characters / 'anchors' / key / name).resolve()
+              for key, person in cast.items() for name in person.get('anchors', {})}
+repo = projects.parent
+for raw in subprocess.check_output(['git', 'ls-files', '-z'], cwd=repo).split(b'\0'):
+    if not raw:
+        continue
+    path = repo / raw.decode()
+    if path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif', '.svg', '.bmp', '.tiff'}:
+        check(path.resolve() in registered, f'Not a registered reference: {path}')
