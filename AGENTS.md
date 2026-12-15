@@ -1,11 +1,5 @@
-# Global agent rules for the multi-manhua repository
-
-## Isolation is mandatory
-- Every new manhua gets its own unique `projects/<slug>/` directory. Use the verified official manhua title, or the official source-novel title when that is the canonical name the user wants, as `series_name`; preserve official wording and record the source URL. Do not invent a protagonist-based or recap/marketing title. Derive a stable ASCII slug from the official title and ask if title/adaptation/transliteration is ambiguous. Existing project names are not retroactively renamed without authorization.
-- Never copy, rename, reuse or reference another project's raw characters, images, narration, prompt history, audio, chapter data, or feedback as if it belonged to this project. Only reuse generic process templates unless the user explicitly authorizes shared assets.
-- Keep each project's `PROJECT.yaml`, `AGENTS.md`, character Bible/anchors, chapter scripts, prompts, generated media, corrections, feedback, QA, history, manifests and Drive links inside that project's folder.
-- Before work, read the target project's `PROJECT.yaml` and `AGENTS.md`; do not infer a project from a filename alone. Use project-local output paths and project IDs in reports/manifests.
-- Do not place project-specific files at repository root. Use `tools/create_manhua_project.py` for new series and `tools/validate_multi_manhua_repo.py` to check the boundary.
+# Single series only: Adopted Fake Young Master
+Before work check git status --short and inspect relevant folders. From projects/adopted-fake-young-master read PROJECT.yaml, AGENTS.md, characters/cast.json, characters/STYLE.md and relevant chapter summary, beats and review. Check the actual latest anchors and adjacent final frames, not just descriptions. Run python tools/check_series.py from repo root. Never silently substitute a visual identity. Only this series belongs here.
 
 ## Generation/resource limits
 - User-provided operating cap: no more than **10 image outputs and 10 audio clips per turn**. Never exceed the lower of this user cap and the platform's current cap.

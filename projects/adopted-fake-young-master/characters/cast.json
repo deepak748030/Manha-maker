@@ -1,0 +1,17 @@
+{
+  "basis": "Working continuity, not verified genealogy. Chapter 63 reader https://www.shuhaige.net/362440/125414819.html and chapter 56 https://www.shuhaige.net/362440/125414807_2.html. Visual matches provisional until user confirms. No biological relationship implied by adoptive titles.",
+  "cast": {
+    "su_xun": {"name":"苏寻 · Su Xun · शॉन", "relation":"MC, adopted into Su family", "look":"Young adult, tousled black hair, black hoodie, dark trousers", "status":"awaiting_upload"},
+    "su_qiming": {"name":"苏启名 · Su Qiming", "relation":"adoptive father", "look":"Swept silver hair, white moustache and goatee; charcoal suit, white shirt and black tie at station. No visible injury.", "status":"provisional"},
+    "qin_xinlan": {"name":"秦心兰 · Qin Xinlan", "relation":"adoptive mother", "status":"unassigned"},
+    "su_muyan": {"name":"苏沐颜 · Su Muyan", "relation":"eldest adoptive sister", "status":"unassigned"},
+    "su_wanqing": {"name":"苏晚卿 · Su Wanqing", "relation":"second adoptive sister", "look":"Ch63 S32: warm brown waves, star earrings, sage cardigan; no black ponytail", "status":"provisional"},
+    "su_xinrou": {"name":"苏馨柔 · Su Xinrou", "relation":"third adoptive sister", "look":"Ch63 S37: chestnut low pearl bun, navy blazer, ivory blouse", "status":"provisional"},
+    "su_qingxia": {"name":"苏清夏 · Su Qingxia", "relation":"fourth adoptive sister (verify)", "status":"unassigned"},
+    "su_bainian": {"name":"苏白念 · Su Bainian", "relation":"fifth adoptive sister", "status":"unassigned"},
+    "su_wen": {"name":"苏文 · Su Wen", "relation":"Su family's biological son, adoptive brother", "status":"unassigned"},
+    "gu_qingwan": {"name":"顾倾婉 · Gu Qingwan", "relation":"ally, not a sister", "look":"Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.", "status":"provisional"},
+    "lead_officer": {"name":"Station officer (unnamed)", "relation":"mediates dispute", "look":"Ch63 S18, navy uniform, bareheaded", "status":"provisional"}
+  },
+  "chapter63_keys":{"S":"su_xun","Q":"su_qiming","G":"gu_qingwan","P":"lead_officer","W":"su_wanqing","R":"su_xinrou"}
+}
