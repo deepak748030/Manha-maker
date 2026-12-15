@@ -1,0 +1,8 @@
+# Identity locks — use with cast.json and STYLE.md
+- Su Xun: approved anchors/su_xun/v01/front.png, anatomical left mole never flipped. Black hoodie and dark trousers unless supported change. Match face, build, age, skin and height.
+- Su Qiming: silver swept hair, white moustache and goatee, charcoal formal suit. Preserve injury state; no wounds when unhurt.
+- Gu Qingwan: match approved feminine face and hair. Distinguish visit look (dark low bun, cream blazer, teal blouse) from established station continuity (structured ivory collared blouse, muted taupe tailored blazer, straight tailored trousers). Never robe, wrap or sash. Respectful nonromantic alliance with Xun; no contact unless explicitly required and permitted.
+- Gu Tianwei: treated wheelchair elder; Gu Pingsheng: Gu family son. Do not confuse with refused Tang patient (cane, navy blazer, white facial hair; Tang Shanhe provisional). Never infer family identity from similar suits.
+- Ch64 Su Xinrou provisional, not canon: mature composed adult, long dark chestnut hair styled in low pearl bun for station continuity, deep navy tailored jacket, ivory blouse, dark trousers. Su Wanqing provisional: warm brown waves, star earrings, sage cardigan. No inferred fourth sister from other families.
+- Keep relatives understated; no new featured faces. No light-brown bob yellow hoodie pale trousers woman or lookalikes anywhere, including reflections, art or inputs. Separate ponytail study does not authorize chapter inclusion.
+- Local drafts are not guaranteed in Git or automatically approved. Never treat a description as an image. Ask for a missing required master rather than inventing a new face.

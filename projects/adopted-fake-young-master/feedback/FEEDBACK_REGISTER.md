@@ -1,0 +1,1 @@
+Use only necessary inspected character references. Match Chapters 61–63 by scene context. Two assets per requested character design, not separate angles. See corrections/ and chapter reviews. Record future decisions with scope and superseded state.
