@@ -1,4 +1,5 @@
 # Single series only: Adopted Fake Young Master
+**Mandatory every session:** Before chapter or image work read `projects/adopted-fake-young-master/PRODUCTION_PROMPT.md` in full. Apply it as the user workflow, including the reference gate and batch stop. Reading these instructions is NOT a request to generate anything.
 Before work check git status --short and inspect relevant folders. From projects/adopted-fake-young-master read PROJECT.yaml, AGENTS.md, characters/cast.json, characters/STYLE.md and relevant chapter summary, beats and review. Check the actual latest anchors and adjacent final frames, not just descriptions. Run python tools/check_series.py from repo root. Never silently substitute a visual identity. Only this series belongs here.
 
 ## Generation/resource limits
