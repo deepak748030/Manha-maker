@@ -1,0 +1,65 @@
+# Batch 1: 10 calls, 1360x765. Wide review vs Ch63 S45 and portraits. S=Xun front, R=Xinrou close, G=S45 left crop.
+1 S45 S R stop accepted 388dd70847aa17005bedd01af3669ee9b5b658c0aa166552b948f37b9627793e
+2 R G question accepted 593af43faeeb4f4cb7910d252c857082cf6f8cc45b3ff0fd6fd255e1dfc784b8
+3 S retort accepted 854f88c238f749489a71fff32b482bd49e6811b8a02f9c7d43642613ea29ba17
+4 R shock accepted 3612aef5a4f6a1b7398d54b05dba6f45d35c70bcaf2d42e95be3fc19624042ff
+5 S R promise accepted 95fb12639136a4eddcb7514cc348f65e43ec7fc3eab2d3d2f835da81e739db21
+6 S bitter smile accepted cc40896b470c4746a1f1454383243f95316532af4b942117eeeccf22bac71805
+7 S R dismissal accepted 997789c83d2ac8368e0b49bd343cee295e14cbc451746fe6eed1f7421810889c
+8 S warning gaze reads left; reframe clear right profile next turn needs correction a7e1a4d985452dc0c99f913c9d2cfe4d9e3aacaed036c2fb33257262c929066b
+9 G puzzled accepted f2f63b9d0d662effec1650c6eb6042ecd54a6d5d65b4fbeb796594f098a0f079
+10 G S shrug accepted 8689d2260a7ece12918e70f9452f1036aaf70ef37382cdd8061219ef36f28fdc
+
+Batch 2: 10 calls, 1360x765
+8 S corrected right accepted efef4cc8759177076389acc5a530b4addf69ab66728ea192fe1d787fb1e8817d
+11 G question accepted 1a3447b2a7cc5362fa44c7f350c4a1f2550d87845178946a10e087e07da1f358
+12 S10 S G departure accepted 8369c4d84c5afa5a73acd84199eff397c5279be6477936ceae5a4cce67fe2bd5
+13 S05 cuff accepted 7e196c6435edbd1a7a5fcd0ebff7f75b574e0ea3cf19fa86db5159429f438bfb
+14 S R S05 fix gaze right and lower grip to cuff 740be0aed5a8884533c8e301e4a9f3088644a8972bfc154c587270f3cd3918c0
+15 S fix left-facing gaze to right 7b8f37a3e47d3ff8725f9bf2781ba382365d72c6fb27319f155d8c40a58252f6
+16 R appeal accepted cb0355c2642c1f6b5e03204ce5c939daf51e5c592f7a860dfe0a6ac8aac79300
+17 S fist accepted 14c8b27f67278fcf413152f2d2595d8ee97b7b071a8e6c273ea9b8ad448b41a7
+18 R scold accepted a25aa7299d793af0cdace14aabc8c7314d140a0b9f9103f630e742abfe7afd92
+19 S R S05 fix detached sleeve by cropping above hands 835f1d835e40e18556e1ad9bd216df879ffa05d914313a405e98e57777ad9bef
+
+Batch 3: 10 calls reviewed 1360x765. Cuff grip outside framing. Q and W portraits.
+14 S05 S R appeal right corrected accepted 38616993809c7208ae62da75334d670bc25ef962de0b0740cf823fbbb93bbd15
+15 S retort right corrected accepted ac02d1414673b4e78c8979f888475a90026861317ef4e4e7516e70b76520a0a8
+19 S05 S R cropped argument corrected accepted b513de965a2a5fbfcfd098e1dec8148d7e77f635cddb909eee882f0a651ecc41
+20 R challenge accepted 6b575e8125c8cb50afba52809b1ee033533b62b28b65639568ab573e40dcf7ed
+21 R shock accepted 43d9a14289672b327cb438ad6755654c9f2f3292da9e7667c657cc260633d835
+22 R W Q concern accepted cb0d2166aff0892901be473ea6d8e3a3a72d69c7b9cb13ce47f354f29ea46fbe
+23 S10 S G reaction accepted 81cb9510f86e750967383c2b0967c227f60210c4820a55a7faa9e9a9a6e1ef6f
+24 Q restraint accepted 1348f100f70e183b6d5308be4c849eb739cc4687939d0ac62087944f9077bc80
+25 W protest accepted 845092239cfaa35d802f53a6725c9a610903f4795c17f8925efb4dae7593f7f8
+26 S moon accepted 93be8506b362a03262b5be14ae4a989241a5f14bf6bd39fea1c4aaaed9f1904f
+
+Batch 4: 10 calls reviewed 1360x765
+27 SW25 shout accepted 2fc8dfc4dcc07da41c4d04a19f308a2d1cefdbb9aae3e2dd22ab43e04a2efd6d
+28 SR19 sleeve appears stretched; crop above grip needs correction d6dc7c04612d2f028ba6c18608aa87b9b86dd425bdac7a46c37b576da8647616
+29 19 extra navy arm; redo single hand on black sleeve needs correction 6b7ac24ded473539bfef1fb011434fa1bc53dc7cc56d54f78f2850be37901574
+30 RW plea accepted ce72883fd549f6001d150cc608392ee3c105e2166a0467b6a383fdd7be28f14a
+31 SR ultimatum accepted 354d5a2a7d37f69afdc4d5a7c4ddfee53a2a1b5bf51889654e74f351a075448c
+32 R warning accepted 4fb46ed03b8965e0a555d19f809b54f85d6d8706bfc21522a4d8ee48c92e71e2
+33 W25 fear accepted b017c6bfdfe8d5a230356cbf9bbe2d007f8f5d88af19d2851833ac77d17eb308
+34 S26 laughter accepted 31e52490cf530c39daa51decb31eef14582645f9eae832439cd4337dc7f2f762
+35 Q24 shock accepted 1bec2a24319c7e332f4c7ab32a7b73d22bd0ee8f5db2714da25c7d77f1a6dc02
+36 SR arm accepted f0b691c061410e8dd777073a2ed318149b0d8196d99179c14b3840e4f3a03c08
+
+Batch 5: 10 calls reviewed 1360x765
+28 SR silence crop corrected accepted d21d6cab3ff6df75f0e82bc0984a6e58d39f63cd1ed1e187378d72e7cb3d56ad
+29 13 grip corrected accepted 430e35e0f35c2b6cff30b24e91430b61ec4cc9ac59f11ea99a346123829e8be0
+37 23SG farewell accepted 5c869967fe48ad0b444c2f9d5c66ebd655bea15c3627dd7cfc8f0cb15d408465
+38 GR warning accepted dc75413855a2e38a7659ed59e19f3ad5ccc92cb684d3c0f6e7f8d785e173f6a5
+39 23G car accepted 5d4f20e791f9d8c71ca2a158b0f4775c88743502b9594d0b4246da56095af45f
+40 35Q passenger accepted 1427db2dac647aa65ed7800b318dea033246d67542d1c90de02d62442e9238d4
+41 W33 driver accepted 1753f523c6fb42d93a4371bc78b5972c3a15486086373f3a1783d89473dc372d
+42 S threshold accepted 0ad6f07544d3e70e9f4cc2567c42f9ed30a05810e92ffad34b4627e71e2c41e9
+43 SR adjacent rooms accepted c0c0bac559ce89132edfc9335838d5ce6e8a7fa5f61a79ec7398f63e02d9f51f
+44 S asleep accepted 06a104b730eb0d3ab93cb7c3ab1f36f3aa4dd6b8086fb85c3b89a7d3ea4b2457
+
+Batch 6: 7 accepted 1360x765. B39–41 replace ambiguous seating and empty passenger seat. 39 S37/G charcoal departure; 40 Q35/S rear and front passenger; 41 W/S/Q35/R windshield confirms driver and occupants. 45 S vacant floor; 46 S memorial; 47 S46 broken wood; 48 S/S42 lounge aftermath. Final hashes in images.json. Drive not refreshed.
+
+Revision 2: 39 W/S Wanqing only driver, passenger door corrected by exterior composite preserving cabin. Rear passengers board offscreen. 40–41 unchanged checked. 48 S/S42 wrecked lounge before family arrives. Both accepted. Ch65 opening https://www.shuhaige.net/362440/125414823.html
+B39 v3 reviewed: closed doors, Xun seated viewer left Wanqing driving right. Supersedes earlier packs.
+B48 v4 reviewed: furious outburst not celebration. PreAnger and Xun front. Ch65 opening confirms wrecked lounge.

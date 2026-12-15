@@ -19,7 +19,7 @@ b04|29–42|scenes/ch64_s04.jpg|tight|Xinrou recoils slightly|घर पर स�
 b05|42–64|scenes/ch64_s05.jpg|medium|Xinrou looks left at Xun and promises protection|इस बार शिनरो ने बड़े प्यार से कहा, शॉन, मेरे साथ घर चलो। अब मैं तुम्हारे साथ कोई नाइंसाफ़ी नहीं होने दूँगी। पुरानी बातें हों या आज रात जो हुआ, कोई तुम्हें कुछ नहीं कहेगा। ये मेरा वादा है। बस एक बार घर चलो।
 b06|64–85|scenes/ch64_s06.jpg|tight|Xun squints with a bitter half-smile|शॉन ने उसे ऊपर से नीचे तक देखा। ये शिनरो ही बोल रही थी? और वो भी उसके लिए? कभी इसी एक आवाज़ के लिए वो कितना तरसा था। तब किसी ने उसकी तरफ़ देखा तक नहीं। आज उसे इन वादों की क्या ज़रूरत थी?
 b07|85–94|scenes/ch64_s07.jpg|two-shot|Xun dismisses the offer; Xinrou goes still|शॉन ने कहा, माफ़ करना, मुझे तुम्हारा एहसान नहीं चाहिए। शिनरो को यक़ीन नहीं हुआ। क्या कहा तुमने?
-b08|94–107|scenes/ch64_s08.jpg|low-angle|Xun warns her with a level stare|सुनाई नहीं दिया? मुझे बहला के वापस ले जाओगी, फिर वही पुराना खेल शुरू करोगी? एक बात सोच लो। इस बार मैं लौटा तो मुसीबत तुम्हारी होगी।
+b08|94–107|scenes/ch64_s08.jpg|low-angle|Xun warns offscreen right, strict profile on left, nose and eye pointing to right edge|सुनाई नहीं दिया? मुझे बहला के वापस ले जाओगी, फिर वही पुराना खेल शुरू करोगी? एक बात सोच लो। इस बार मैं लौटा तो मुसीबत तुम्हारी होगी।
 b09|107–121|scenes/ch64_s09.jpg|close|Gu glances between them|गु छिंगवान को ये बात समझ नहीं आ रही थी। कहाँ शहर का इतना नामी सु परिवार, और कहाँ ये लड़का, जिसके बारे में कोई कुछ जानता ही नहीं था।
 b10|121–142|scenes/ch64_s10.jpg|medium|Gu asks quietly as Xun shrugs across a respectful gap|उसने धीरे से पूछा, शॉन, तुम इन लोगों को अच्छी तरह जानते हो क्या? शॉन बोला, हाँ, थोड़ी जान-पहचान तो है। फिर उसने अपने ही घरवालों का परिचय ऐसे दिया, जैसे बरसों किराए पर रहा हो। ये लोग मेरे पुराने मकान मालिक हैं।
 b11|142–153|scenes/ch64_s11.jpg|profile|Gu raises a doubtful eyebrow|छिंगवान बोली, अच्छा, बस मकान मालिक? मगर वो दोनों लड़कियाँ तो तुम्हारी बड़ी फ़िक्र करती दिख रही हैं। एक बार बात कर लो ना।
@@ -50,13 +50,15 @@ b35|410–419|scenes/ch64_s35.jpg|close|Qiming looks uneasy|ये सुनत�
 b36|419–431|scenes/ch64_s36.jpg|medium|Xinrou switches from cuff grip to linking arms|शिनरो मुस्कुराकर उसकी बाँह थामते हुए बोली, मुझे पता था तुम मेरी बात मानोगे। वहाँ मैं तुम्हारा ख़याल रखूँगी। शॉन बोला, अपना वादा याद रखना।
 b37|431–441|scenes/ch64_s37.jpg|wide|Xun bids Gu farewell without approaching|उसने छिंगवान से कहा, दीदी, आप जाइए। मुझे यहाँ कुछ काम निपटाना है। छिंगवान ने कहा, ठीक है, जल्दी लौट आना।
 b38|441–453|scenes/ch64_s38.jpg|profile|Gu pauses on hearing Xinrou behind her|छिंगवान मुड़ी ही थी कि पीछे से शिनरो बोली, वो वापस नहीं आएगा। उन शब्दों में इतनी कड़वाहट क्यों थी? छिंगवान को कुछ अजीब लगा।
-b39|453–463|scenes/ch64_s39.jpg|curbside|Gu gets into a dark car at left while Xun watches|शॉन वहीं खड़ा रहा। पहले छिंगवान की गाड़ी निकली। उसके जाने के बाद ही वो वानछिंग की कार में बैठा।
-b40|463–474|scenes/ch64_s40.jpg|close|Qiming stares out a side window|रास्ते भर क़िमिंग ख़ामोश रहा। यहाँ उसकी सुनता भी कौन? वो मन ही मन सोच रहा था कि घर पहुँचकर शॉन से कैसे निपटेगा।
-b41|474–486|scenes/ch64_s41.jpg|dashboard|Wanqing watches the road with a faint smile|उधर वानछिंग के चेहरे पर मुस्कान थी। शॉन ज़िंदा था, और घर भी लौट रहा था। अब शायद बड़ी दीदी का दुख कुछ कम हो जाए।
+b39|453–463|scenes/ch64_s39.jpg|curbside|Xun seated in front passenger seat watches black car depart, all doors shut|शॉन वहीं खड़ा रहा। पहले छिंगवान की गाड़ी निकली। उसके जाने के बाद ही वो वानछिंग की कार में बैठा।
+b40|463–474|scenes/ch64_s40.jpg|close|Qiming broods in rear seat behind Xun|रास्ते भर क़िमिंग ख़ामोश रहा। यहाँ उसकी सुनता भी कौन? वो मन ही मन सोच रहा था कि घर पहुँचकर शॉन से कैसे निपटेगा।
+b41|474–486|scenes/ch64_s41.jpg|dashboard|Wanqing drives Xun and family home|उधर वानछिंग के चेहरे पर मुस्कान थी। शॉन ज़िंदा था, और घर भी लौट रहा था। अब शायद बड़ी दीदी का दुख कुछ कम हो जाए।
 b42|486–497|scenes/ch64_s42.jpg|wide|Xun crosses a dark mansion threshold|सु परिवार के घर पहुँचते-पहुँचते रात के दो बज गए। सब सो रहे थे। तय हुआ कि शॉन की वापसी की ख़बर सुबह देंगे।
 b43|497–508|scenes/ch64_s43.jpg|corridor|Xinrou leaves Xun in her doorway for the next room|शॉन को उसके पुराने कमरे की जगह शिनरो के कमरे में सुलाया गया। शिनरो ख़ुद बगल में वानछिंग के कमरे में चली गई।
 b44|508–519|scenes/ch64_s44.jpg|overhead|Xun falls asleep fully dressed|शॉन ने पूछा तक नहीं कि अपना कमरा छोड़कर यहाँ क्यों सोना है। सिर तकिए पर रखा और सो गया। जवाब उसे सुबह मिला।
 b45|519–531|scenes/ch64_s45.jpg|wide|Xun stops before an empty floor|अगली सुबह पाँचवीं मंज़िल पर पहुँचते ही शॉन ठिठक गया। जहाँ उसका कमरा हुआ करता था, वहाँ अब खुली जगह थी। पूरा कमरा तुड़वा दिया था!
 b46|531–544|scenes/ch64_s46.jpg|detail|Xun studies the back of a dark wooden memorial tablet|और उसके हाथ में थी उसी के नाम की एक लकड़ी की पट्टी। ऐसी पट्टी जो किसी की मौत के बाद उसकी याद में रखी जाती है।
 b47|544–558|scenes/ch64_s47.jpg|insert|The tablet is now in two pieces in his hands|तो इसलिए रात को मुझे यहाँ नहीं आने दिया! कमरा तोड़ दिया, ऊपर से मेरी याद में ये पट्टी बनवाई। और वो भी इतनी बदसूरत! पट्टी दो टुकड़े हो गई।
-b48|558–573|scenes/ch64_s48.jpg|low-angle|Xun stands in the wrecked lounge, staring ahead|शॉन बेसबॉल बैट लेकर पहली मंज़िल पर पहुँचा। एक ज़ोरदार आवाज़ आई। पहले सेंटर टेबल टूटी, फिर आसपास का फ़र्नीचर। मलबे के बीच शॉन दहाड़ा, सु परिवार! तुम्हारा राजा वापस आ गया है!
+b48|558–573|scenes/ch64_s48.jpg|low-angle|Xun shouts amid wrecked lounge, shattered round coffee table between sofas, overturned chairs, scattered debris|शॉन बेसबॉल बैट लेकर पहली मंज़िल पर पहुँचा। एक ज़ोरदार आवाज़ आई। पहले सेंटर टेबल टूटी, फिर आसपास का फ़र्नीचर। मलबे के बीच शॉन दहाड़ा, सु परिवार! तुम्हारा राजा वापस आ गया है!
+
+Separate cars. Gu departs alone in charcoal sedan. Then ivory sedan: Wanqing front left driver, Xun front right, Qiming rear right, Xinrou rear left. Seats and colors adapted.

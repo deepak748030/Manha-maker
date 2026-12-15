@@ -49,7 +49,8 @@
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "388dd70847aa17005bedd01af3669ee9b5b658c0aa166552b948f37b9627793e"
     },
     {
       "beat_id": "b02",
@@ -80,7 +81,8 @@
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "593af43faeeb4f4cb7910d252c857082cf6f8cc45b3ff0fd6fd255e1dfc784b8"
     },
     {
       "beat_id": "b03",
@@ -108,7 +110,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "854f88c238f749489a71fff32b482bd49e6811b8a02f9c7d43642613ea29ba17"
     },
     {
       "beat_id": "b04",
@@ -136,7 +139,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "3612aef5a4f6a1b7398d54b05dba6f45d35c70bcaf2d42e95be3fc19624042ff"
     },
     {
       "beat_id": "b05",
@@ -167,7 +171,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "95fb12639136a4eddcb7514cc348f65e43ec7fc3eab2d3d2f835da81e739db21"
     },
     {
       "beat_id": "b06",
@@ -195,7 +200,8 @@
       "motion": "Hold composition for 9s then ease into a tighter reaction crop for 12s",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "cc40896b470c4746a1f1454383243f95316532af4b942117eeeccf22bac71805"
     },
     {
       "beat_id": "b07",
@@ -226,14 +232,15 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "997789c83d2ac8368e0b49bd343cee295e14cbc451746fe6eed1f7421810889c"
     },
     {
       "beat_id": "b08",
       "scene_id": "s08",
       "image_path": "scenes/ch64_s08.jpg",
       "audio_path": "audio/b08.wav",
-      "visual": "Xun warns her with a level stare",
+      "visual": "Xun warns offscreen right, strict profile on left, nose and eye pointing to right edge",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
       },
@@ -244,7 +251,7 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. low-angle: Xun warns her with a level stare.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. low-angle: Xun warns offscreen right, strict profile on left, nose and eye pointing to right edge.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
       "narration_hi": "सुनाई नहीं दिया? मुझे बहला के वापस ले जाओगी, फिर वही पुराना खेल शुरू करोगी? एक बात सोच लो। इस बार मैं लौटा तो मुसीबत तुम्हारी होगी।",
       "start_sec": 94,
       "end_sec": 107,
@@ -254,7 +261,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "efef4cc8759177076389acc5a530b4addf69ab66728ea192fe1d787fb1e8817d"
     },
     {
       "beat_id": "b09",
@@ -282,7 +290,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "f2f63b9d0d662effec1650c6eb6042ecd54a6d5d65b4fbeb796594f098a0f079"
     },
     {
       "beat_id": "b10",
@@ -313,7 +322,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "8689d2260a7ece12918e70f9452f1036aaf70ef37382cdd8061219ef36f28fdc"
     },
     {
       "beat_id": "b11",
@@ -341,7 +351,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "1a3447b2a7cc5362fa44c7f350c4a1f2550d87845178946a10e087e07da1f358"
     },
     {
       "beat_id": "b12",
@@ -372,7 +383,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "8369c4d84c5afa5a73acd84199eff397c5279be6477936ceae5a4cce67fe2bd5"
     },
     {
       "beat_id": "b13",
@@ -403,7 +415,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "7e196c6435edbd1a7a5fcd0ebff7f75b574e0ea3cf19fa86db5159429f438bfb"
     },
     {
       "beat_id": "b14",
@@ -423,7 +436,7 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Right hand holds black left cuff.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou leans forward, solemn. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou leans forward, solemn.  Strict right-facing profile for Xun, nose points to right edge. Chest crop above elbows; grip continues off frame. No hands visible, text or extras.",
       "narration_hi": "शॉन, मेरी बात मानो। मैं घरवालों को मना लूँगी। वो तुम्हारी सारी पुरानी ग़लतियाँ माफ़ कर देंगे।",
       "start_sec": 173,
       "end_sec": 182,
@@ -434,7 +447,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "38616993809c7208ae62da75334d670bc25ef962de0b0740cf823fbbb93bbd15"
     },
     {
       "beat_id": "b15",
@@ -452,7 +466,7 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Wrist hold continues outside crop.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. close: Xun reacts sharply to the offer. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. close: Xun reacts sharply to the offer. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing. Strict right-facing profile for Xun, nose points to right edge. Chest crop above elbows; grip continues off frame. No hands visible, text or extras.",
       "narration_hi": "माफ़ कर देंगे? शिनरो, तुम्हारा दिमाग़ तो ठीक है? मैंने कब कहा कि मुझे तुम्हारी मेहरबानी चाहिए?",
       "start_sec": 182,
       "end_sec": 191,
@@ -462,7 +476,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "ac02d1414673b4e78c8979f888475a90026861317ef4e4e7516e70b76520a0a8"
     },
     {
       "beat_id": "b16",
@@ -490,7 +505,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "cb0355c2642c1f6b5e03204ce5c939daf51e5c592f7a860dfe0a6ac8aac79300"
     },
     {
       "beat_id": "b17",
@@ -518,7 +534,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "14c8b27f67278fcf413152f2d2595d8ee97b7b071a8e6c273ea9b8ad448b41a7"
     },
     {
       "beat_id": "b18",
@@ -546,7 +563,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "a25aa7299d793af0cdace14aabc8c7314d140a0b9f9103f630e742abfe7afd92"
     },
     {
       "beat_id": "b19",
@@ -566,7 +584,7 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Right hand holds black left cuff.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. side: Xun turns squarely toward Xinrou. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. side: Xun turns squarely toward Xinrou.  Strict right-facing profile for Xun, nose points to right edge. Chest crop above elbows; grip continues off frame. No hands visible, text or extras.",
       "narration_hi": "मैं जहाँ भी रहूँ, तुम्हें क्या? वो ज़माना गया जब तुम मुझे डाँटकर चुप करा देती थीं। अबकी बार थप्पड़ खाओगी।",
       "start_sec": 222,
       "end_sec": 232,
@@ -577,7 +595,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "b513de965a2a5fbfcfd098e1dec8148d7e77f635cddb909eee882f0a651ecc41"
     },
     {
       "beat_id": "b20",
@@ -605,7 +624,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "6b575e8125c8cb50afba52809b1ee033533b62b28b65639568ab573e40dcf7ed"
     },
     {
       "beat_id": "b21",
@@ -633,7 +653,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "43d9a14289672b327cb438ad6755654c9f2f3292da9e7667c657cc260633d835"
     },
     {
       "beat_id": "b22",
@@ -667,7 +688,8 @@
         "characters/anchors/su_xinrou/v01/close.png",
         "characters/anchors/su_wanqing/v01/close.png",
         "characters/anchors/su_qiming/v01/close.png"
-      ]
+      ],
+      "sha256": "cb0d2166aff0892901be473ea6d8e3a3a72d69c7b9cb13ce47f354f29ea46fbe"
     },
     {
       "beat_id": "b23",
@@ -698,7 +720,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "81cb9510f86e750967383c2b0967c227f60210c4820a55a7faa9e9a9a6e1ef6f"
     },
     {
       "beat_id": "b24",
@@ -726,7 +749,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_qiming/v01/close.png"
-      ]
+      ],
+      "sha256": "1348f100f70e183b6d5308be4c849eb739cc4687939d0ac62087944f9077bc80"
     },
     {
       "beat_id": "b25",
@@ -754,7 +778,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_wanqing/v01/close.png"
-      ]
+      ],
+      "sha256": "845092239cfaa35d802f53a6725c9a610903f4795c17f8925efb4dae7593f7f8"
     },
     {
       "beat_id": "b26",
@@ -782,7 +807,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "93be8506b362a03262b5be14ae4a989241a5f14bf6bd39fea1c4aaaed9f1904f"
     },
     {
       "beat_id": "b27",
@@ -813,7 +839,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_wanqing/v01/close.png"
-      ]
+      ],
+      "sha256": "2fc8dfc4dcc07da41c4d04a19f308a2d1cefdbb9aae3e2dd22ab43e04a2efd6d"
     },
     {
       "beat_id": "b28",
@@ -833,7 +860,7 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Right hand holds black left cuff.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. wide: Leaves stir above two motionless figures. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. wide: Leaves stir above two motionless figures. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing. Wide horizontal chest crop above elbows. Leaves in foreground, no hands visible.",
       "narration_hi": "इसके बाद किसी की आवाज़ नहीं निकली। थाने के बाहर बस हवा चल रही थी और पेड़ के पत्ते सरसरा रहे थे।",
       "start_sec": 327,
       "end_sec": 338,
@@ -844,7 +871,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "d21d6cab3ff6df75f0e82bc0984a6e58d39f63cd1ed1e187378d72e7cb3d56ad"
     },
     {
       "beat_id": "b29",
@@ -864,7 +892,7 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Right hand holds black left cuff.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. insert: Xun looks down at the still captive wrist. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. insert: Xun looks down at the still captive wrist. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing. POV looking down. Only two arms total: one navy cuff from right gripping a single black cuff from left. No other limbs.",
       "narration_hi": "तीसरी बार शॉन जाने को मुड़ा। मगर उसकी कलाई पर शिनरो की पकड़ ज़रा भी ढीली नहीं हुई थी। अब क्या बाक़ी है?",
       "start_sec": 338,
       "end_sec": 349,
@@ -875,7 +903,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "430e35e0f35c2b6cff30b24e91430b61ec4cc9ac59f11ea99a346123829e8be0"
     },
     {
       "beat_id": "b30",
@@ -906,7 +935,8 @@
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png",
         "characters/anchors/su_wanqing/v01/close.png"
-      ]
+      ],
+      "sha256": "ce72883fd549f6001d150cc608392ee3c105e2166a0467b6a383fdd7be28f14a"
     },
     {
       "beat_id": "b31",
@@ -937,7 +967,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "354d5a2a7d37f69afdc4d5a7c4ddfee53a2a1b5bf51889654e74f351a075448c"
     },
     {
       "beat_id": "b32",
@@ -965,7 +996,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "4fb46ed03b8965e0a555d19f809b54f85d6d8706bfc21522a4d8ee48c92e71e2"
     },
     {
       "beat_id": "b33",
@@ -993,7 +1025,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_wanqing/v01/close.png"
-      ]
+      ],
+      "sha256": "b017c6bfdfe8d5a230356cbf9bbe2d007f8f5d88af19d2851833ac77d17eb308"
     },
     {
       "beat_id": "b34",
@@ -1021,7 +1054,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "31e52490cf530c39daa51decb31eef14582645f9eae832439cd4337dc7f2f762"
     },
     {
       "beat_id": "b35",
@@ -1049,7 +1083,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_qiming/v01/close.png"
-      ]
+      ],
+      "sha256": "1bec2a24319c7e332f4c7ab32a7b73d22bd0ee8f5db2714da25c7d77f1a6dc02"
     },
     {
       "beat_id": "b36",
@@ -1080,7 +1115,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "f0b691c061410e8dd777073a2ed318149b0d8196d99179c14b3840e4f3a03c08"
     },
     {
       "beat_id": "b37",
@@ -1111,7 +1147,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "5c869967fe48ad0b444c2f9d5c66ebd655bea15c3627dd7cfc8f0cb15d408465"
     },
     {
       "beat_id": "b38",
@@ -1142,27 +1179,25 @@
       "reference_candidates": [
         "characters/anchors/su_xinrou/v01/close.png",
         "ch63_s45.jpg: isolated Gu crop"
-      ]
+      ],
+      "sha256": "dc75413855a2e38a7659ed59e19f3ad5ccc92cb684d3c0f6e7f8d785e173f6a5"
     },
     {
       "beat_id": "b39",
       "scene_id": "s39",
       "image_path": "scenes/ch64_s39.jpg",
       "audio_path": "audio/b39.wav",
-      "visual": "Gu gets into a dark car at left while Xun watches",
+      "visual": "Xun seated in front passenger seat watches black car depart, all doors shut",
       "cast": {
-        "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers",
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
       },
       "camera": "curbside",
-      "blocking": {
-        "gu_qingwan": "far left",
-        "su_xun": "left center"
-      },
-      "location": "station at night, amber lamp and curb left, blue doors right",
-      "props": "dark sedan left",
+      "blocking": "Windshield view: Xun seated left, Wanqing at wheel right before rear passengers board",
+      "location": "station curb at night",
+      "props": "departing black car, ivory sedan with tan seats",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. curbside: Gu gets into a dark car at left while Xun watches.  dark sedan left. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "16:9 Chinese urban manhua night amber light. Xun seated in front passenger seat watches black car depart, all doors shut. Xun black hoodie seated viewer left, Wanqing sage cardigan driving viewer right. No open doors or lettering.",
       "narration_hi": "शॉन वहीं खड़ा रहा। पहले छिंगवान की गाड़ी निकली। उसके जाने के बाद ही वो वानछिंग की कार में बैठा।",
       "start_sec": 453,
       "end_sec": 463,
@@ -1171,27 +1206,27 @@
       "source": "https://www.shuhaige.net/362440/125414821_2.html",
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
-        "characters/anchors/su_xun/v01/front.png",
-        "ch63_s45.jpg: isolated Gu crop"
-      ]
+        "characters/anchors/su_wanqing/v01/close.png",
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "e5c4c152cc06c576ca55ff2b6f9bcff79d00982532a85f3214a536b35073e69a"
     },
     {
       "beat_id": "b40",
       "scene_id": "s40",
       "image_path": "scenes/ch64_s40.jpg",
       "audio_path": "audio/b40.wav",
-      "visual": "Qiming stares out a side window",
+      "visual": "Qiming broods in rear seat behind Xun",
       "cast": {
-        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
       },
       "camera": "close",
-      "blocking": {
-        "su_qiming": "rear passenger"
-      },
-      "location": "night sedan, cool passing lights",
-      "props": "no extra props",
+      "blocking": "ivory sedan tan leather, passenger side rear right Qiming behind front right Xun",
+      "location": "ivory sedan tan leather, passenger side rear right Qiming behind front right Xun",
+      "props": "seatbelts and vehicle interior",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. night sedan, cool passing lights. Only {'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt'}. Positions {'su_qiming': 'rear passenger'}. close: Qiming stares out a side window.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "16:9 Chinese urban manhua night amber streetlights blue shadows crisp cel ink. Qiming broods in rear seat behind Xun. ivory sedan tan leather, passenger side rear right Qiming behind front right Xun. {'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Natural seated anatomy, belts, no text or extras.",
       "narration_hi": "रास्ते भर क़िमिंग ख़ामोश रहा। यहाँ उसकी सुनता भी कौन? वो मन ही मन सोच रहा था कि घर पहुँचकर शॉन से कैसे निपटेगा।",
       "start_sec": 463,
       "end_sec": 474,
@@ -1200,26 +1235,29 @@
       "source": "https://www.shuhaige.net/362440/125414821_2.html",
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
-        "characters/anchors/su_qiming/v01/close.png"
-      ]
+        "characters/anchors/su_qiming/v01/close.png",
+        "characters/anchors/su_xun/v01/front.png"
+      ],
+      "sha256": "7ddf9bbf746430c87652eacfac23027d0b1d9e81ff73b599c3d6a1c5a2e64a6e"
     },
     {
       "beat_id": "b41",
       "scene_id": "s41",
       "image_path": "scenes/ch64_s41.jpg",
       "audio_path": "audio/b41.wav",
-      "visual": "Wanqing watches the road with a faint smile",
+      "visual": "Wanqing drives Xun and family home",
       "cast": {
-        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
+        "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers",
+        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
+        "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt",
+        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
       },
       "camera": "dashboard",
-      "blocking": {
-        "su_wanqing": "driver facing road"
-      },
-      "location": "night sedan, cool passing lights",
-      "props": "no extra props",
+      "blocking": "ivory sedan tan leather, exterior windshield view: Xun screen left, Wanqing driving screen right, Qiming behind Xun, Xinrou behind Wanqing",
+      "location": "ivory sedan tan leather, exterior windshield view: Xun screen left, Wanqing driving screen right, Qiming behind Xun, Xinrou behind Wanqing",
+      "props": "seatbelts and vehicle interior",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. night sedan, cool passing lights. Only {'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_wanqing': 'driver facing road'}. dashboard: Wanqing watches the road with a faint smile.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "16:9 Chinese urban manhua night amber streetlights blue shadows crisp cel ink. Wanqing drives Xun and family home. ivory sedan tan leather, exterior windshield view: Xun screen left, Wanqing driving screen right, Qiming behind Xun, Xinrou behind Wanqing. {'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_qiming': 'silver hair white goatee and moustache charcoal suit black tie unhurt', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Natural seated anatomy, belts, no text or extras.",
       "narration_hi": "उधर वानछिंग के चेहरे पर मुस्कान थी। शॉन ज़िंदा था, और घर भी लौट रहा था। अब शायद बड़ी दीदी का दुख कुछ कम हो जाए।",
       "start_sec": 474,
       "end_sec": 486,
@@ -1228,8 +1266,12 @@
       "source": "https://www.shuhaige.net/362440/125414821_2.html",
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
-        "characters/anchors/su_wanqing/v01/close.png"
-      ]
+        "characters/anchors/su_wanqing/v01/close.png",
+        "characters/anchors/su_xun/v01/front.png",
+        "characters/anchors/su_qiming/v01/close.png",
+        "characters/anchors/su_xinrou/v01/close.png"
+      ],
+      "sha256": "ff9fcf65710dc5d30bdce5de650dc5d8a4f6dcef44c61d3c2506f9a92b3eaf94"
     },
     {
       "beat_id": "b42",
@@ -1257,7 +1299,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "0ad6f07544d3e70e9f4cc2567c42f9ed30a05810e92ffad34b4627e71e2c41e9"
     },
     {
       "beat_id": "b43",
@@ -1288,7 +1331,8 @@
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
-      ]
+      ],
+      "sha256": "c0c0bac559ce89132edfc9335838d5ce6e8a7fa5f61a79ec7398f63e02d9f51f"
     },
     {
       "beat_id": "b44",
@@ -1316,7 +1360,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "06a104b730eb0d3ab93cb7c3ab1f36f3aa4dd6b8086fb85c3b89a7d3ea4b2457"
     },
     {
       "beat_id": "b45",
@@ -1344,7 +1389,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "83548324d4ae7ae6004a039c6a3691bacdbb42eedca062e811a50262622a99a2"
     },
     {
       "beat_id": "b46",
@@ -1372,7 +1418,8 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "e6525b5f69e196d19d7a5509815c23c46f64d8154d07117b1963f19924a6f050"
     },
     {
       "beat_id": "b47",
@@ -1400,14 +1447,15 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "efc9bc017e686eb47aa0394b9b7afcdbb1ac49d6a6e9671698b1f01fbf82c73f"
     },
     {
       "beat_id": "b48",
       "scene_id": "s48",
       "image_path": "scenes/ch64_s48.jpg",
       "audio_path": "audio/b48.wav",
-      "visual": "Xun stands in the wrecked lounge, staring ahead",
+      "visual": "Xun shouts amid wrecked lounge, shattered round coffee table between sofas, overturned chairs, scattered debris",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
       },
@@ -1416,9 +1464,9 @@
         "su_xun": "left"
       },
       "location": "first floor lounge morning, broken coffee table foreground, damaged furniture behind",
-      "props": "broken furniture only",
+      "props": "shattered round marble coffee table on rug between sofas, overturned chairs, scattered debris",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. first floor lounge morning, broken coffee table foreground, damaged furniture behind. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left'}. low-angle: Xun stands in the wrecked lounge, staring ahead.  broken furniture only. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "prompt": "16:9 cinematic Chinese urban manhua crisp ink cel shadows. Xun shouts amid wrecked lounge, shattered round coffee table between sofas, overturned chairs, scattered debris. {'su_xun': 'left'} {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'} first floor lounge morning, broken coffee table foreground, damaged furniture behind. No lettering or extras. shattered round marble coffee table on rug between sofas, overturned chairs, scattered debris; intact floor, no family yet. Raw anger, lowered knitted brows, jaw tense, leaning forward yelling in accusation, no celebration or victorious pose.",
       "narration_hi": "शॉन बेसबॉल बैट लेकर पहली मंज़िल पर पहुँचा। एक ज़ोरदार आवाज़ आई। पहले सेंटर टेबल टूटी, फिर आसपास का फ़र्नीचर। मलबे के बीच शॉन दहाड़ा, सु परिवार! तुम्हारा राजा वापस आ गया है!",
       "start_sec": 558,
       "end_sec": 573,
@@ -1428,7 +1476,9 @@
       "motion": "hold then slow 5% push to focal action",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
-      ]
+      ],
+      "sha256": "a3f84e576b9a2d76167564781e292282aca48d39ebf259cd19bdc418e30fad3c"
     }
-  ]
+  ],
+  "vehicle_continuity": "Separate cars. Gu departs alone in charcoal sedan. Then ivory sedan: Wanqing front left driver, Xun front right, Qiming rear right, Xinrou rear left. Seats and colors adapted."
 }
