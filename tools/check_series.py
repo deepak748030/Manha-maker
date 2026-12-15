@@ -46,7 +46,7 @@ for folder in sorted((root / 'chapters').iterdir()):
             check(b['beat_id'] == f'b{i:02}' and b['image_path'] == f'scenes/ch{n}_s{i:02}.jpg', n)
             check(b['start_sec'] == elapsed and b['target_duration_sec'] > 0, n)
             elapsed += b['target_duration_sec']
-            check(b['end_sec'] == elapsed and b['narration_hi'] in summary, n)
+            check(b['end_sec'] == elapsed and b['narration_hi'].replace('\n\n', ' ') in summary, n)
             check(b['prompt'] and set(b['cast']) <= cast.keys(), n)
         check(elapsed == status['total_target_sec'], n)
         print(n, len(beats), 'planned beats OK')

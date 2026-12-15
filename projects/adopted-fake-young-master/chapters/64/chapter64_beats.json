@@ -10,7 +10,7 @@
   ],
   "publisher_listing": "https://fanqienovel.com/page/7410614643342724121",
   "notes": "Public Shuhaige Chinese reader, both parts; not publisher-verified. Hindi dialogue condensed and adapted, no gated reconstruction. Sister looks provisional; station matches ch63_s45. Car seating, room layouts and shots inferred. Gu uses station look, not visit outfit. Timing estimated, no recorded sync.",
-  "scene_count": 53,
+  "scene_count": 48,
   "resolution": [
     1360,
     765
@@ -143,7 +143,7 @@
       "scene_id": "s05",
       "image_path": "scenes/ch64_s05.jpg",
       "audio_path": "audio/b05.wav",
-      "visual": "Xinrou softens and appeals to Xun",
+      "visual": "Xinrou looks left at Xun and promises protection",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -156,14 +156,14 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou softens and appeals to Xun.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "इस बार शिनरो ने बड़े प्यार से कहा, शॉन, मेरे साथ घर चलो। अब मैं तुम्हारे साथ कोई नाइंसाफ़ी नहीं होने दूँगी।",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. medium: Xinrou looks left at Xun and promises protection.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "इस बार शिनरो ने बड़े प्यार से कहा, शॉन, मेरे साथ घर चलो। अब मैं तुम्हारे साथ कोई नाइंसाफ़ी नहीं होने दूँगी।\n\nपुरानी बातें हों या आज रात जो हुआ, कोई तुम्हें कुछ नहीं कहेगा। ये मेरा वादा है। बस एक बार घर चलो।",
       "start_sec": 42,
-      "end_sec": 53,
-      "target_duration_sec": 11,
+      "end_sec": 64,
+      "target_duration_sec": 22,
       "source_status": "public reader / adapted Hindi",
       "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
+      "motion": "Hold composition for 11s then ease into a tighter reaction crop for 11s",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
@@ -174,35 +174,7 @@
       "scene_id": "s06",
       "image_path": "scenes/ch64_s06.jpg",
       "audio_path": "audio/b06.wav",
-      "visual": "Xinrou holds his gaze to the left",
-      "cast": {
-        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
-      },
-      "camera": "portrait",
-      "blocking": {
-        "su_xinrou": "right"
-      },
-      "location": "station at night, amber lamp and curb left, blue doors right",
-      "props": "no extra props",
-      "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. portrait: Xinrou holds his gaze to the left.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "पुरानी बातें हों या आज रात जो हुआ, कोई तुम्हें कुछ नहीं कहेगा। ये मेरा वादा है। बस एक बार घर चलो।",
-      "start_sec": 53,
-      "end_sec": 64,
-      "target_duration_sec": 11,
-      "source_status": "public reader / adapted Hindi",
-      "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
-      "reference_candidates": [
-        "characters/anchors/su_xinrou/v01/close.png"
-      ]
-    },
-    {
-      "beat_id": "b07",
-      "scene_id": "s07",
-      "image_path": "scenes/ch64_s07.jpg",
-      "audio_path": "audio/b07.wav",
-      "visual": "Xun squints in disbelief",
+      "visual": "Xun squints with a bitter half-smile",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
       },
@@ -213,51 +185,23 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. tight: Xun squints in disbelief.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "शॉन ने उसे ऊपर से नीचे तक देखा। ये शिनरो ही बोल रही थी? और वो भी उसके लिए?",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. tight: Xun squints with a bitter half-smile.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शॉन ने उसे ऊपर से नीचे तक देखा। ये शिनरो ही बोल रही थी? और वो भी उसके लिए?\n\nकभी इसी एक आवाज़ के लिए वो कितना तरसा था। तब किसी ने उसकी तरफ़ देखा तक नहीं। आज उसे इन वादों की क्या ज़रूरत थी?",
       "start_sec": 64,
-      "end_sec": 73,
-      "target_duration_sec": 9,
-      "source_status": "public reader / adapted Hindi",
-      "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
-      "reference_candidates": [
-        "characters/anchors/su_xun/v01/front.png"
-      ]
-    },
-    {
-      "beat_id": "b08",
-      "scene_id": "s08",
-      "image_path": "scenes/ch64_s08.jpg",
-      "audio_path": "audio/b08.wav",
-      "visual": "A bitter smile fades",
-      "cast": {
-        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
-      },
-      "camera": "profile",
-      "blocking": {
-        "su_xun": "left center"
-      },
-      "location": "station at night, amber lamp and curb left, blue doors right",
-      "props": "no extra props",
-      "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. profile: A bitter smile fades.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "कभी इसी एक आवाज़ के लिए वो कितना तरसा था। तब किसी ने उसकी तरफ़ देखा तक नहीं। आज उसे इन वादों की क्या ज़रूरत थी?",
-      "start_sec": 73,
       "end_sec": 85,
-      "target_duration_sec": 12,
+      "target_duration_sec": 21,
       "source_status": "public reader / adapted Hindi",
       "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
+      "motion": "Hold composition for 9s then ease into a tighter reaction crop for 12s",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png"
       ]
     },
     {
-      "beat_id": "b09",
-      "scene_id": "s09",
-      "image_path": "scenes/ch64_s09.jpg",
-      "audio_path": "audio/b09.wav",
+      "beat_id": "b07",
+      "scene_id": "s07",
+      "image_path": "scenes/ch64_s07.jpg",
+      "audio_path": "audio/b07.wav",
       "visual": "Xun dismisses the offer; Xinrou goes still",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -285,10 +229,10 @@
       ]
     },
     {
-      "beat_id": "b10",
-      "scene_id": "s10",
-      "image_path": "scenes/ch64_s10.jpg",
-      "audio_path": "audio/b10.wav",
+      "beat_id": "b08",
+      "scene_id": "s08",
+      "image_path": "scenes/ch64_s08.jpg",
+      "audio_path": "audio/b08.wav",
       "visual": "Xun warns her with a level stare",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -313,10 +257,10 @@
       ]
     },
     {
-      "beat_id": "b11",
-      "scene_id": "s11",
-      "image_path": "scenes/ch64_s11.jpg",
-      "audio_path": "audio/b11.wav",
+      "beat_id": "b09",
+      "scene_id": "s09",
+      "image_path": "scenes/ch64_s09.jpg",
+      "audio_path": "audio/b09.wav",
       "visual": "Gu glances between them",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag"
@@ -341,11 +285,11 @@
       ]
     },
     {
-      "beat_id": "b12",
-      "scene_id": "s12",
-      "image_path": "scenes/ch64_s12.jpg",
-      "audio_path": "audio/b12.wav",
-      "visual": "Gu asks quietly across a respectful gap",
+      "beat_id": "b10",
+      "scene_id": "s10",
+      "image_path": "scenes/ch64_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "visual": "Gu asks quietly as Xun shrugs across a respectful gap",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -358,52 +302,24 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. medium: Gu asks quietly across a respectful gap.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "उसने धीरे से पूछा, शॉन, तुम इन लोगों को अच्छी तरह जानते हो क्या? शॉन बोला, हाँ, थोड़ी जान-पहचान तो है।",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'gu_qingwan': 'long dark hair, taupe pantsuit ivory collar black handbag', 'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'gu_qingwan': 'far left', 'su_xun': 'left center'}. medium: Gu asks quietly as Xun shrugs across a respectful gap.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "उसने धीरे से पूछा, शॉन, तुम इन लोगों को अच्छी तरह जानते हो क्या? शॉन बोला, हाँ, थोड़ी जान-पहचान तो है।\n\nफिर उसने अपने ही घरवालों का परिचय ऐसे दिया, जैसे बरसों किराए पर रहा हो। ये लोग मेरे पुराने मकान मालिक हैं।",
       "start_sec": 121,
-      "end_sec": 131,
-      "target_duration_sec": 10,
+      "end_sec": 142,
+      "target_duration_sec": 21,
       "source_status": "public reader / adapted Hindi",
       "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
+      "motion": "Hold composition for 10s then ease into a tighter reaction crop for 11s",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "ch63_s45.jpg: isolated Gu crop"
       ]
     },
     {
-      "beat_id": "b13",
-      "scene_id": "s13",
-      "image_path": "scenes/ch64_s13.jpg",
-      "audio_path": "audio/b13.wav",
-      "visual": "Xun gives a tiny shrug",
-      "cast": {
-        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
-      },
-      "camera": "deadpan",
-      "blocking": {
-        "su_xun": "left center"
-      },
-      "location": "station at night, amber lamp and curb left, blue doors right",
-      "props": "no extra props",
-      "continuity": "",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. deadpan: Xun gives a tiny shrug.  no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "फिर उसने अपने ही घरवालों का परिचय ऐसे दिया, जैसे बरसों किराए पर रहा हो। ये लोग मेरे पुराने मकान मालिक हैं।",
-      "start_sec": 131,
-      "end_sec": 142,
-      "target_duration_sec": 11,
-      "source_status": "public reader / adapted Hindi",
-      "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
-      "reference_candidates": [
-        "characters/anchors/su_xun/v01/front.png"
-      ]
-    },
-    {
-      "beat_id": "b14",
-      "scene_id": "s14",
-      "image_path": "scenes/ch64_s14.jpg",
-      "audio_path": "audio/b14.wav",
+      "beat_id": "b11",
+      "scene_id": "s11",
+      "image_path": "scenes/ch64_s11.jpg",
+      "audio_path": "audio/b11.wav",
       "visual": "Gu raises a doubtful eyebrow",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag"
@@ -428,10 +344,10 @@
       ]
     },
     {
-      "beat_id": "b15",
-      "scene_id": "s15",
-      "image_path": "scenes/ch64_s15.jpg",
-      "audio_path": "audio/b15.wav",
+      "beat_id": "b12",
+      "scene_id": "s12",
+      "image_path": "scenes/ch64_s12.jpg",
+      "audio_path": "audio/b12.wav",
       "visual": "Xun turns toward the curb left",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
@@ -459,10 +375,10 @@
       ]
     },
     {
-      "beat_id": "b16",
-      "scene_id": "s16",
-      "image_path": "scenes/ch64_s16.jpg",
-      "audio_path": "audio/b16.wav",
+      "beat_id": "b13",
+      "scene_id": "s13",
+      "image_path": "scenes/ch64_s13.jpg",
+      "audio_path": "audio/b13.wav",
       "visual": "Navy sleeve reaches in from right and catches black cuff",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -490,10 +406,10 @@
       ]
     },
     {
-      "beat_id": "b17",
-      "scene_id": "s17",
-      "image_path": "scenes/ch64_s17.jpg",
-      "audio_path": "audio/b17.wav",
+      "beat_id": "b14",
+      "scene_id": "s14",
+      "image_path": "scenes/ch64_s14.jpg",
+      "audio_path": "audio/b14.wav",
       "visual": "Xinrou leans forward, solemn",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -521,10 +437,10 @@
       ]
     },
     {
-      "beat_id": "b18",
-      "scene_id": "s18",
-      "image_path": "scenes/ch64_s18.jpg",
-      "audio_path": "audio/b18.wav",
+      "beat_id": "b15",
+      "scene_id": "s15",
+      "image_path": "scenes/ch64_s15.jpg",
+      "audio_path": "audio/b15.wav",
       "visual": "Xun reacts sharply to the offer",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -549,10 +465,10 @@
       ]
     },
     {
-      "beat_id": "b19",
-      "scene_id": "s19",
-      "image_path": "scenes/ch64_s19.jpg",
-      "audio_path": "audio/b19.wav",
+      "beat_id": "b16",
+      "scene_id": "s16",
+      "image_path": "scenes/ch64_s16.jpg",
+      "audio_path": "audio/b16.wav",
       "visual": "Xinrou insists, eyes fixed left",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -577,10 +493,10 @@
       ]
     },
     {
-      "beat_id": "b20",
-      "scene_id": "s20",
-      "image_path": "scenes/ch64_s20.jpg",
-      "audio_path": "audio/b20.wav",
+      "beat_id": "b17",
+      "scene_id": "s17",
+      "image_path": "scenes/ch64_s17.jpg",
+      "audio_path": "audio/b17.wav",
       "visual": "Xun glances down at his free hand",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -605,10 +521,10 @@
       ]
     },
     {
-      "beat_id": "b21",
-      "scene_id": "s21",
-      "image_path": "scenes/ch64_s21.jpg",
-      "audio_path": "audio/b21.wav",
+      "beat_id": "b18",
+      "scene_id": "s18",
+      "image_path": "scenes/ch64_s18.jpg",
+      "audio_path": "audio/b18.wav",
       "visual": "Xinrou resumes her scolding tone",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -633,10 +549,10 @@
       ]
     },
     {
-      "beat_id": "b22",
-      "scene_id": "s22",
-      "image_path": "scenes/ch64_s22.jpg",
-      "audio_path": "audio/b22.wav",
+      "beat_id": "b19",
+      "scene_id": "s19",
+      "image_path": "scenes/ch64_s19.jpg",
+      "audio_path": "audio/b19.wav",
       "visual": "Xun turns squarely toward Xinrou",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -664,10 +580,10 @@
       ]
     },
     {
-      "beat_id": "b23",
-      "scene_id": "s23",
-      "image_path": "scenes/ch64_s23.jpg",
-      "audio_path": "audio/b23.wav",
+      "beat_id": "b20",
+      "scene_id": "s20",
+      "image_path": "scenes/ch64_s20.jpg",
+      "audio_path": "audio/b20.wav",
       "visual": "Xinrou lifts her chin defiantly",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -692,10 +608,10 @@
       ]
     },
     {
-      "beat_id": "b24",
-      "scene_id": "s24",
-      "image_path": "scenes/ch64_s24.jpg",
-      "audio_path": "audio/b24.wav",
+      "beat_id": "b21",
+      "scene_id": "s21",
+      "image_path": "scenes/ch64_s21.jpg",
+      "audio_path": "audio/b21.wav",
       "visual": "Aftermath only, Xinrou stunned with face turned aside",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -720,10 +636,10 @@
       ]
     },
     {
-      "beat_id": "b25",
-      "scene_id": "s25",
-      "image_path": "scenes/ch64_s25.jpg",
-      "audio_path": "audio/b25.wav",
+      "beat_id": "b22",
+      "scene_id": "s22",
+      "image_path": "scenes/ch64_s22.jpg",
+      "audio_path": "audio/b22.wav",
       "visual": "Wanqing and Qiming hurry beside Xinrou",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers",
@@ -754,10 +670,10 @@
       ]
     },
     {
-      "beat_id": "b26",
-      "scene_id": "s26",
-      "image_path": "scenes/ch64_s26.jpg",
-      "audio_path": "audio/b26.wav",
+      "beat_id": "b23",
+      "scene_id": "s23",
+      "image_path": "scenes/ch64_s23.jpg",
+      "audio_path": "audio/b23.wav",
       "visual": "Gu freezes as Xun looks back at her",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
@@ -785,10 +701,10 @@
       ]
     },
     {
-      "beat_id": "b27",
-      "scene_id": "s27",
-      "image_path": "scenes/ch64_s27.jpg",
-      "audio_path": "audio/b27.wav",
+      "beat_id": "b24",
+      "scene_id": "s24",
+      "image_path": "scenes/ch64_s24.jpg",
+      "audio_path": "audio/b24.wav",
       "visual": "Qiming bites back an angry retort",
       "cast": {
         "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
@@ -813,10 +729,10 @@
       ]
     },
     {
-      "beat_id": "b28",
-      "scene_id": "s28",
-      "image_path": "scenes/ch64_s28.jpg",
-      "audio_path": "audio/b28.wav",
+      "beat_id": "b25",
+      "scene_id": "s25",
+      "image_path": "scenes/ch64_s25.jpg",
+      "audio_path": "audio/b25.wav",
       "visual": "Wanqing protests toward screen left",
       "cast": {
         "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
@@ -841,10 +757,10 @@
       ]
     },
     {
-      "beat_id": "b29",
-      "scene_id": "s29",
-      "image_path": "scenes/ch64_s29.jpg",
-      "audio_path": "audio/b29.wav",
+      "beat_id": "b26",
+      "scene_id": "s26",
+      "image_path": "scenes/ch64_s26.jpg",
+      "audio_path": "audio/b26.wav",
       "visual": "Xun looks up at the moon, entirely serious",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -869,11 +785,11 @@
       ]
     },
     {
-      "beat_id": "b30",
-      "scene_id": "s30",
-      "image_path": "scenes/ch64_s30.jpg",
-      "audio_path": "audio/b30.wav",
-      "visual": "Wanqing confronts Xun who shouts back",
+      "beat_id": "b27",
+      "scene_id": "s27",
+      "image_path": "scenes/ch64_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "visual": "Xun shouts back at Wanqing, who falls silent",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
         "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
@@ -886,52 +802,24 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Wrist hold continues outside crop.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_xun': 'left center', 'su_wanqing': 'behind right'}. diagonal: Wanqing confronts Xun who shouts back. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "वानछिंग चिल्लाई, तुम ऐसे कैसे हो गए? शॉन उससे भी ऊँची आवाज़ में गरजा, तुम लोगों ने बनाया है मुझे ऐसा!",
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_wanqing': 'warm brown waves star earrings sage cardigan white top ivory trousers'}. Positions {'su_xun': 'left center', 'su_wanqing': 'behind right'}. diagonal: Xun shouts back at Wanqing, who falls silent. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "वानछिंग चिल्लाई, तुम ऐसे कैसे हो गए? शॉन उससे भी ऊँची आवाज़ में गरजा, तुम लोगों ने बनाया है मुझे ऐसा!\n\nतुम्हें लगता है सिर्फ़ तुम्हें चिल्लाना आता है? चलो, आज देख ही लेते हैं किसकी आवाज़ ज़्यादा ऊँची है!",
       "start_sec": 308,
-      "end_sec": 318,
-      "target_duration_sec": 10,
+      "end_sec": 327,
+      "target_duration_sec": 19,
       "source_status": "public reader / adapted Hindi",
       "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
+      "motion": "Hold composition for 10s then ease into a tighter reaction crop for 9s",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_wanqing/v01/close.png"
       ]
     },
     {
-      "beat_id": "b31",
-      "scene_id": "s31",
-      "image_path": "scenes/ch64_s31.jpg",
-      "audio_path": "audio/b31.wav",
-      "visual": "Xun raises his voice a final time",
-      "cast": {
-        "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
-      },
-      "camera": "tight",
-      "blocking": {
-        "su_xun": "left center"
-      },
-      "location": "station at night, amber lamp and curb left, blue doors right",
-      "props": "no extra props",
-      "continuity": "Wrist hold continues outside crop.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers'}. Positions {'su_xun': 'left center'}. tight: Xun raises his voice a final time. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "तुम्हें लगता है सिर्फ़ तुम्हें चिल्लाना आता है? चलो, आज देख ही लेते हैं किसकी आवाज़ ज़्यादा ऊँची है!",
-      "start_sec": 318,
-      "end_sec": 327,
-      "target_duration_sec": 9,
-      "source_status": "public reader / adapted Hindi",
-      "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
-      "reference_candidates": [
-        "characters/anchors/su_xun/v01/front.png"
-      ]
-    },
-    {
-      "beat_id": "b32",
-      "scene_id": "s32",
-      "image_path": "scenes/ch64_s32.jpg",
-      "audio_path": "audio/b32.wav",
+      "beat_id": "b28",
+      "scene_id": "s28",
+      "image_path": "scenes/ch64_s28.jpg",
+      "audio_path": "audio/b28.wav",
       "visual": "Leaves stir above two motionless figures",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -959,10 +847,10 @@
       ]
     },
     {
-      "beat_id": "b33",
-      "scene_id": "s33",
-      "image_path": "scenes/ch64_s33.jpg",
-      "audio_path": "audio/b33.wav",
+      "beat_id": "b29",
+      "scene_id": "s29",
+      "image_path": "scenes/ch64_s29.jpg",
+      "audio_path": "audio/b29.wav",
       "visual": "Xun looks down at the still captive wrist",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -990,10 +878,10 @@
       ]
     },
     {
-      "beat_id": "b34",
-      "scene_id": "s34",
-      "image_path": "scenes/ch64_s34.jpg",
-      "audio_path": "audio/b34.wav",
+      "beat_id": "b30",
+      "scene_id": "s30",
+      "image_path": "scenes/ch64_s30.jpg",
+      "audio_path": "audio/b30.wav",
       "visual": "Wanqing anxiously pleads with Xinrou",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers",
@@ -1021,39 +909,11 @@
       ]
     },
     {
-      "beat_id": "b35",
-      "scene_id": "s35",
-      "image_path": "scenes/ch64_s35.jpg",
-      "audio_path": "audio/b35.wav",
-      "visual": "Xinrou raises reddened eyes, expression flat",
-      "cast": {
-        "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
-      },
-      "camera": "close",
-      "blocking": {
-        "su_xinrou": "right"
-      },
-      "location": "station at night, amber lamp and curb left, blue doors right",
-      "props": "no extra props",
-      "continuity": "Wrist hold continues outside crop.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xinrou': 'right'}. close: Xinrou raises reddened eyes, expression flat. Wrist hold continues outside crop. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "शिनरो ने धीरे से सिर उठाया। आँखें लाल थीं, मगर चेहरा बिल्कुल शांत था। इस थप्पड़ की बात मैं भूल सकती हूँ।",
-      "start_sec": 359,
-      "end_sec": 370,
-      "target_duration_sec": 11,
-      "source_status": "public reader / adapted Hindi",
-      "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
-      "reference_candidates": [
-        "characters/anchors/su_xinrou/v01/close.png"
-      ]
-    },
-    {
-      "beat_id": "b36",
-      "scene_id": "s36",
-      "image_path": "scenes/ch64_s36.jpg",
-      "audio_path": "audio/b36.wav",
-      "visual": "Xinrou issues an ultimatum",
+      "beat_id": "b31",
+      "scene_id": "s31",
+      "image_path": "scenes/ch64_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "visual": "Xinrou lifts red eyes and delivers the ultimatum",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -1066,24 +926,24 @@
       "location": "station at night, amber lamp and curb left, blue doors right",
       "props": "no extra props",
       "continuity": "Right hand holds black left cuff.",
-      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. two-shot: Xinrou issues an ultimatum. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
-      "narration_hi": "लेकिन आज तुम्हें मेरे साथ घर चलना ही होगा। शॉन ने आँखें सिकोड़ लीं। ज़रा फिर से कहना तो।",
-      "start_sec": 370,
+      "prompt": "One 16:9 urban Chinese manhua frame, precise tapered ink, two-step cel shadows, natural skin and anatomy. station at night, amber lamp and curb left, blue doors right. Only {'su_xun': 'messy black hair, mole below left outer eye, black hoodie dark trousers', 'su_xinrou': 'chestnut low pearl bun navy blazer ivory blouse dark trousers'}. Positions {'su_xun': 'left center', 'su_xinrou': 'right'}. two-shot: Xinrou lifts red eyes and delivers the ultimatum. Right hand holds black left cuff. no extra props. No text, marks, logos, panels, phones, cash, extras, yellow hoodie, gore or romantic framing.",
+      "narration_hi": "शिनरो ने धीरे से सिर उठाया। आँखें लाल थीं, मगर चेहरा बिल्कुल शांत था। इस थप्पड़ की बात मैं भूल सकती हूँ।\n\nलेकिन आज तुम्हें मेरे साथ घर चलना ही होगा। शॉन ने आँखें सिकोड़ लीं। ज़रा फिर से कहना तो।",
+      "start_sec": 359,
       "end_sec": 379,
-      "target_duration_sec": 9,
+      "target_duration_sec": 20,
       "source_status": "public reader / adapted Hindi",
       "source": "https://www.shuhaige.net/362440/125414821.html",
-      "motion": "hold then slow 5% push to focal action",
+      "motion": "Hold composition for 11s then ease into a tighter reaction crop for 9s",
       "reference_candidates": [
         "characters/anchors/su_xun/v01/front.png",
         "characters/anchors/su_xinrou/v01/close.png"
       ]
     },
     {
-      "beat_id": "b37",
-      "scene_id": "s37",
-      "image_path": "scenes/ch64_s37.jpg",
-      "audio_path": "audio/b37.wav",
+      "beat_id": "b32",
+      "scene_id": "s32",
+      "image_path": "scenes/ch64_s32.jpg",
+      "audio_path": "audio/b32.wav",
       "visual": "Xinrou stares unwaveringly left",
       "cast": {
         "su_xinrou": "chestnut low pearl bun navy blazer ivory blouse dark trousers"
@@ -1108,10 +968,10 @@
       ]
     },
     {
-      "beat_id": "b38",
-      "scene_id": "s38",
-      "image_path": "scenes/ch64_s38.jpg",
-      "audio_path": "audio/b38.wav",
+      "beat_id": "b33",
+      "scene_id": "s33",
+      "image_path": "scenes/ch64_s33.jpg",
+      "audio_path": "audio/b33.wav",
       "visual": "Wanqing swallows nervously",
       "cast": {
         "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
@@ -1136,10 +996,10 @@
       ]
     },
     {
-      "beat_id": "b39",
-      "scene_id": "s39",
-      "image_path": "scenes/ch64_s39.jpg",
-      "audio_path": "audio/b39.wav",
+      "beat_id": "b34",
+      "scene_id": "s34",
+      "image_path": "scenes/ch64_s34.jpg",
+      "audio_path": "audio/b34.wav",
       "visual": "Xun covers part of his face laughing",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -1164,10 +1024,10 @@
       ]
     },
     {
-      "beat_id": "b40",
-      "scene_id": "s40",
-      "image_path": "scenes/ch64_s40.jpg",
-      "audio_path": "audio/b40.wav",
+      "beat_id": "b35",
+      "scene_id": "s35",
+      "image_path": "scenes/ch64_s35.jpg",
+      "audio_path": "audio/b35.wav",
       "visual": "Qiming looks uneasy",
       "cast": {
         "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
@@ -1192,10 +1052,10 @@
       ]
     },
     {
-      "beat_id": "b41",
-      "scene_id": "s41",
-      "image_path": "scenes/ch64_s41.jpg",
-      "audio_path": "audio/b41.wav",
+      "beat_id": "b36",
+      "scene_id": "s36",
+      "image_path": "scenes/ch64_s36.jpg",
+      "audio_path": "audio/b36.wav",
       "visual": "Xinrou switches from cuff grip to linking arms",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -1223,10 +1083,10 @@
       ]
     },
     {
-      "beat_id": "b42",
-      "scene_id": "s42",
-      "image_path": "scenes/ch64_s42.jpg",
-      "audio_path": "audio/b42.wav",
+      "beat_id": "b37",
+      "scene_id": "s37",
+      "image_path": "scenes/ch64_s37.jpg",
+      "audio_path": "audio/b37.wav",
       "visual": "Xun bids Gu farewell without approaching",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
@@ -1254,10 +1114,10 @@
       ]
     },
     {
-      "beat_id": "b43",
-      "scene_id": "s43",
-      "image_path": "scenes/ch64_s43.jpg",
-      "audio_path": "audio/b43.wav",
+      "beat_id": "b38",
+      "scene_id": "s38",
+      "image_path": "scenes/ch64_s38.jpg",
+      "audio_path": "audio/b38.wav",
       "visual": "Gu pauses on hearing Xinrou behind her",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
@@ -1285,10 +1145,10 @@
       ]
     },
     {
-      "beat_id": "b44",
-      "scene_id": "s44",
-      "image_path": "scenes/ch64_s44.jpg",
-      "audio_path": "audio/b44.wav",
+      "beat_id": "b39",
+      "scene_id": "s39",
+      "image_path": "scenes/ch64_s39.jpg",
+      "audio_path": "audio/b39.wav",
       "visual": "Gu gets into a dark car at left while Xun watches",
       "cast": {
         "gu_qingwan": "long dark hair, taupe pantsuit ivory collar black handbag",
@@ -1316,10 +1176,10 @@
       ]
     },
     {
-      "beat_id": "b45",
-      "scene_id": "s45",
-      "image_path": "scenes/ch64_s45.jpg",
-      "audio_path": "audio/b45.wav",
+      "beat_id": "b40",
+      "scene_id": "s40",
+      "image_path": "scenes/ch64_s40.jpg",
+      "audio_path": "audio/b40.wav",
       "visual": "Qiming stares out a side window",
       "cast": {
         "su_qiming": "silver hair white goatee and moustache charcoal suit black tie unhurt"
@@ -1344,10 +1204,10 @@
       ]
     },
     {
-      "beat_id": "b46",
-      "scene_id": "s46",
-      "image_path": "scenes/ch64_s46.jpg",
-      "audio_path": "audio/b46.wav",
+      "beat_id": "b41",
+      "scene_id": "s41",
+      "image_path": "scenes/ch64_s41.jpg",
+      "audio_path": "audio/b41.wav",
       "visual": "Wanqing watches the road with a faint smile",
       "cast": {
         "su_wanqing": "warm brown waves star earrings sage cardigan white top ivory trousers"
@@ -1372,10 +1232,10 @@
       ]
     },
     {
-      "beat_id": "b47",
-      "scene_id": "s47",
-      "image_path": "scenes/ch64_s47.jpg",
-      "audio_path": "audio/b47.wav",
+      "beat_id": "b42",
+      "scene_id": "s42",
+      "image_path": "scenes/ch64_s42.jpg",
+      "audio_path": "audio/b42.wav",
       "visual": "Xun crosses a dark mansion threshold",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -1400,10 +1260,10 @@
       ]
     },
     {
-      "beat_id": "b48",
-      "scene_id": "s48",
-      "image_path": "scenes/ch64_s48.jpg",
-      "audio_path": "audio/b48.wav",
+      "beat_id": "b43",
+      "scene_id": "s43",
+      "image_path": "scenes/ch64_s43.jpg",
+      "audio_path": "audio/b43.wav",
       "visual": "Xinrou leaves Xun in her doorway for the next room",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers",
@@ -1431,10 +1291,10 @@
       ]
     },
     {
-      "beat_id": "b49",
-      "scene_id": "s49",
-      "image_path": "scenes/ch64_s49.jpg",
-      "audio_path": "audio/b49.wav",
+      "beat_id": "b44",
+      "scene_id": "s44",
+      "image_path": "scenes/ch64_s44.jpg",
+      "audio_path": "audio/b44.wav",
       "visual": "Xun falls asleep fully dressed",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -1459,10 +1319,10 @@
       ]
     },
     {
-      "beat_id": "b50",
-      "scene_id": "s50",
-      "image_path": "scenes/ch64_s50.jpg",
-      "audio_path": "audio/b50.wav",
+      "beat_id": "b45",
+      "scene_id": "s45",
+      "image_path": "scenes/ch64_s45.jpg",
+      "audio_path": "audio/b45.wav",
       "visual": "Xun stops before an empty floor",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -1487,10 +1347,10 @@
       ]
     },
     {
-      "beat_id": "b51",
-      "scene_id": "s51",
-      "image_path": "scenes/ch64_s51.jpg",
-      "audio_path": "audio/b51.wav",
+      "beat_id": "b46",
+      "scene_id": "s46",
+      "image_path": "scenes/ch64_s46.jpg",
+      "audio_path": "audio/b46.wav",
       "visual": "Xun studies the back of a dark wooden memorial tablet",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -1515,10 +1375,10 @@
       ]
     },
     {
-      "beat_id": "b52",
-      "scene_id": "s52",
-      "image_path": "scenes/ch64_s52.jpg",
-      "audio_path": "audio/b52.wav",
+      "beat_id": "b47",
+      "scene_id": "s47",
+      "image_path": "scenes/ch64_s47.jpg",
+      "audio_path": "audio/b47.wav",
       "visual": "The tablet is now in two pieces in his hands",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
@@ -1543,10 +1403,10 @@
       ]
     },
     {
-      "beat_id": "b53",
-      "scene_id": "s53",
-      "image_path": "scenes/ch64_s53.jpg",
-      "audio_path": "audio/b53.wav",
+      "beat_id": "b48",
+      "scene_id": "s48",
+      "image_path": "scenes/ch64_s48.jpg",
+      "audio_path": "audio/b48.wav",
       "visual": "Xun stands in the wrecked lounge, staring ahead",
       "cast": {
         "su_xun": "messy black hair, mole below left outer eye, black hoodie dark trousers"
