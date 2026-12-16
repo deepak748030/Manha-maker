@@ -53,3 +53,12 @@ projects/*/source_archive/reference/
 # Character anchor/reference images are the only generated images committed (user policy 2026-12-13).
 !projects/*/characters/anchors/
 !projects/*/characters/anchors/*.png
+
+# User policy update (2026-12-14, supersedes the 2026-12-13 scene/audio exclusions above):
+# "character images bhi repo mai daal skte ho ya kuch bhi daal skte ho video nhi daalna" —
+# anything EXCEPT video may be committed for exact-clone reproducibility. Video (.mp4), the
+# narration WAV, shot intermediates and QA join frames stay out of Git.
+!projects/*/chapters/*/scenes/
+!projects/*/chapters/*/scenes/*.png
+!projects/*/chapters/*/audio/
+!projects/*/chapters/*/audio/*.mp3

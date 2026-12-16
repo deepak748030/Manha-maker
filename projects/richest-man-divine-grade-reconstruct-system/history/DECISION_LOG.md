@@ -38,3 +38,13 @@
 - Built with tools/build_episode_video.py: 37 sub-shots, max dwell 14.99 s, 10,221 frames @ 25 fps, A/V duration delta 0.00 s. tools/verify_av_sync.py: PASS (full decode clean).
 - Master: outputs/final/chapter01_hindi_v1.mp4 (116,797,820 bytes, sha256 bd4d67a2079763d6bc6463709dbe08a44507a886c58472ffc69668ee7e8270d1). Runtime 6:48.84.
 - Delivered on Drive as two verified chunks (chapter01_hindi_v1_r2_chunk1of2.mp4 60,048,283 B id 13ftZxlO-qXXQjyu5EV6pNksR5f8R6Nau; chapter01_hindi_v1_r2_chunk2of2.mp4 56,753,569 B id 17Jfhjz7S3dqqYUc_3dgytainE05CQGaV) in folder 1OMtdOaiRmcRbhrRVC1Dy2mbre0ehHfBv. The r2 pair supersedes the earlier chunk pair kept in the same folder (nothing deleted).
+
+## 2026-12-16 — Episode 2 "Midnight Super Pill" (ch02) COMPLETE
+- Pipeline identical to ch01: 13 Hindi beats (5,802 chars) → voice-00 TTS → 31 scene images (user 1.7× image rule; 37 sub-shots incl. 6 virtual cuts) → build_episode_video.py → verify_av_sync.py → split_episode_for_delivery.py → Drive chunks.
+- Typo fix: "लीन ई" → "श्याऊई" in narration txt + beats JSON (2 occurrences each) before build.
+- TTS variance: re-measured all 13 mp3s (ground truth); Σ 408.48s was 0.36s UNDER ch01 (408.84s) → per user rule "runtime not shorter, extend tail hold only": appended 2.0s silence to b13 (original speech preserved as ch02_b13_speech_only.mp3; concat demuxer -c copy, no re-encode) and re-weighted b13 sub_shots 0.28/0.28/0.44 → final s14c tail hold 14.09s (≤15s gate). No speed change, no narration cuts.
+- Build: 37/37 shots, master 100,795,991 B, sha256 3313d9aa7504528dc2c3eeaaa603831954ffee8c2f0f52e8baa90c54edeae8aa, runtime **410.56s = 6:50.5** (ch01 = 6:48.84 — NOT shorter ✓), max dwell 14.40s.
+- QA: verify_av_sync.py PASS — full decode clean, A/V delta 0.016s (≤0.04), 10264/10264 frames, H.264 High 1080p25 + AAC LC 48kHz stereo 191k.
+- Delivery: master >100MB → 2 verified chunks (shot-boundary cuts, segment-exact rebuild): chunk1of2 50,454,366 B (205.68s, Δ0.00s) + chunk2of2 50,345,403 B (204.88s, Δ0.016s), all_pass=true → Drive folder 1OMtdOaiRmcRbhrRVC1Dy2mbre0ehHfBv.
+- Preservation: 3 media backup zips uploaded across the session (final: chapter02_media_backup_final_2026-12-16.zip, 45 files). Manifests/chapter02_asset_manifest.json records sha256+bytes of all 50 media files.
+- Git policy (user, 2026-12-14): commit+push allowed; PR/merge only on explicit user instruction. Media: anything except video may be committed.

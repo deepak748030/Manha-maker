@@ -48,3 +48,15 @@
 ## Data safety
 - Preserve source assets. Before removing only authorized temporary duplicates, verify their archived copies by size and SHA-256 and record the exact deletion scope.
 - No ZIP, overwrite, upload/publish or destructive cleanup unless the user has authorized it. Never commit tokens, OAuth credentials, session URLs or private screenshot archives.
+
+## User policy update — 2026-12-14 (supersedes the 2026-12-13 media line above; history preserved)
+- Media in Git: the user granted that **anything except video may be committed** ("character images bhi
+  repo mai daal skte ho ya kuch bhi daal skte ho video nhi daalna"). Scene PNGs and narration MP3s MAY
+  be committed for exact-clone reproducibility; **never commit `.mp4` video, narration `.wav`, shot
+  clips or QA frames**. When unsure, keep media local and ask first.
+- Git workflow: `commit` + `push` to the working branch is allowed. **Never open a PR or merge into
+  main without the user's explicit instruction.**
+- Continue-mode operation: the user may send only "Continue"; work autonomously through the project's
+  documented pipeline, one bounded batch at a time, with Drive backups after every media batch.
+- Exact-clone playbook (any Arena session must read before producing episodes of the flagship series):
+  `projects/richest-man-divine-grade-reconstruct-system/EXACT_CLONE_PLAYBOOK.md`.

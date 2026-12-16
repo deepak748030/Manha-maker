@@ -1,0 +1,22 @@
+{
+  "full_decode_errors": "none",
+  "container_duration_header_s": "00:06:50.56",
+  "video_stream_duration_s": 410.56,
+  "audio_stream_duration_s": 410.544,
+  "av_duration_delta_s": 0.016,
+  "av_sync_pass": true,
+  "frame_count": 10264,
+  "expected_frames": 10264,
+  "fps": 25,
+  "tolerance_target_s": 0.04,
+  "stream_headers": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1766 kb/s, 25 fps, 25 tbr, 12800 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)"
+  ],
+  "human_listen_through": "not performed by tool; beginning/joins/end frames extracted for human check",
+  "outputs": {
+    "video": "outputs/final/chapter02_hindi_v1.mp4",
+    "video_sha256": "3313d9aa7504528dc2c3eeaaa603831954ffee8c2f0f52e8baa90c54edeae8aa",
+    "video_bytes": 100795991
+  }
+}

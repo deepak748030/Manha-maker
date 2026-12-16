@@ -1,0 +1,213 @@
+{
+  "manhua_id": "richest-man-divine-grade-reconstruct-system",
+  "chapter_id": "ch02",
+  "note": "Episode 2 'Midnight Super Pill' media manifest. User policy 2026-12-14: video (.mp4) never committed; scene PNGs + narration MP3s MAY be committed for exact-clone reproducibility. Master sha256 for the delivered artifact lives here regardless.",
+  "runtime_seconds": 410.56,
+  "runtime_report": "6 minutes 50 seconds",
+  "shot_count": 37,
+  "max_dwell_seconds": 14.4,
+  "av_delta_seconds": 0.016,
+  "qa": "PASS (tools/verify_av_sync.py, full decode clean, 10264/10264 frames)",
+  "files": {
+    "chapters/02/scenes/ch02_s01.png": {
+      "bytes": 2919199,
+      "sha256": "975dd289942d9e3829bde6e3adb1d35fca38136e6b350c09c0279309e87b7674"
+    },
+    "chapters/02/scenes/ch02_s01b.png": {
+      "bytes": 2520974,
+      "sha256": "e29717252947100da2eccb3003d785f3858e6223e69102067e63d5d4cb2df50c"
+    },
+    "chapters/02/scenes/ch02_s02.png": {
+      "bytes": 3086991,
+      "sha256": "7835dc5023493d1117403b99ae76c6e6c82798f07837cc7083f3bd64e34cb618"
+    },
+    "chapters/02/scenes/ch02_s03.png": {
+      "bytes": 3228433,
+      "sha256": "59b3b28119d67dba53c84f8c1a8b5d6a227872342913b7a3adfa2c7e4b653dfa"
+    },
+    "chapters/02/scenes/ch02_s04.png": {
+      "bytes": 3381123,
+      "sha256": "b738a527c0661a5868a93cd686804fa39f69d259b6f0a31f101ba5eb9e43b193"
+    },
+    "chapters/02/scenes/ch02_s04b.png": {
+      "bytes": 2819469,
+      "sha256": "e2a292d5da332acfb85b58e7ecc62340a2c92245c5687f22bcafacebc5c0092a"
+    },
+    "chapters/02/scenes/ch02_s05.png": {
+      "bytes": 3260336,
+      "sha256": "a6ba06eedbe82e043cf838539681d572a4afd6777262b72e61a523b8cb189494"
+    },
+    "chapters/02/scenes/ch02_s05b.png": {
+      "bytes": 3392230,
+      "sha256": "863975456ff43717406e079c4cc9a90d135fefaec19335931a4ef549a8df231d"
+    },
+    "chapters/02/scenes/ch02_s06.png": {
+      "bytes": 3276891,
+      "sha256": "8b794c52e3855f22856313d88e83bd72500f5c3eb9eef57c5fb42ad772f07c5c"
+    },
+    "chapters/02/scenes/ch02_s06b.png": {
+      "bytes": 2815525,
+      "sha256": "dc095aefe69d6df4cd36ac5a1317e013498741cb3df3a5feb1ab8972156b2613"
+    },
+    "chapters/02/scenes/ch02_s06c.png": {
+      "bytes": 2918561,
+      "sha256": "d6d265881f5387165baeb20b5a870511b4424d2d6601e2185d80dd495d477d98"
+    },
+    "chapters/02/scenes/ch02_s07.png": {
+      "bytes": 3096555,
+      "sha256": "c08bca768c5a708c79effbd14981ba248d91733859715a24406debffeda1b0f6"
+    },
+    "chapters/02/scenes/ch02_s07b.png": {
+      "bytes": 2984344,
+      "sha256": "d0304f466aaa2b8ca87d2c51c8e035bc6097be2ee07afb5f38d145f73a207f83"
+    },
+    "chapters/02/scenes/ch02_s08.png": {
+      "bytes": 3242232,
+      "sha256": "eb2978e480e2df17532f4479f6b6a1a6391ff7baca6b9926c657f8c7953de83f"
+    },
+    "chapters/02/scenes/ch02_s08b.png": {
+      "bytes": 3509809,
+      "sha256": "1e9022c9e1d9905e4582d28ccb7c6b7a8fcafcdc1f8bd534cc5c4cf76e9bbd9e"
+    },
+    "chapters/02/scenes/ch02_s09.png": {
+      "bytes": 3078366,
+      "sha256": "25e5071372a338bf9e63d9946d4b592efd16515b901e5e1fa4e084ad211668e7"
+    },
+    "chapters/02/scenes/ch02_s09b.png": {
+      "bytes": 2954360,
+      "sha256": "51e8901ac5d2e7e26676cd7462f7641af531af30e5500e925c27a7ee5dfbdae2"
+    },
+    "chapters/02/scenes/ch02_s09c.png": {
+      "bytes": 2401882,
+      "sha256": "19c74d07797e414b27a54a1d90ce9f77b1c184f2fcfb30e4e8ea63e8570bca79"
+    },
+    "chapters/02/scenes/ch02_s10.png": {
+      "bytes": 2612923,
+      "sha256": "a4ed379758194340cda2e611836171d1413eccb896464b74920fe9331f160ef9"
+    },
+    "chapters/02/scenes/ch02_s10b.png": {
+      "bytes": 3222906,
+      "sha256": "3c6ffabfde4187ef66680f004d82a02e438b64f0609a52809d80d0315531121f"
+    },
+    "chapters/02/scenes/ch02_s11.png": {
+      "bytes": 3099073,
+      "sha256": "3cd917222082b5edcdd1e5ba9e4269a07a3d5c190a1a34b4e12452d09b3f85fa"
+    },
+    "chapters/02/scenes/ch02_s11b.png": {
+      "bytes": 3196036,
+      "sha256": "ab6612216dc14c621e60bf1507db3dc77b20500035b1fceaa089cfb349a6c1f1"
+    },
+    "chapters/02/scenes/ch02_s11c.png": {
+      "bytes": 2908000,
+      "sha256": "a5c7a743b03eced11fbe654dd4d41aad8c190b260787e037b107d226ca10b6af"
+    },
+    "chapters/02/scenes/ch02_s12.png": {
+      "bytes": 3131993,
+      "sha256": "6eda69cbc3287c813f19d6679d99fa855023fcc569a35cd717bc8bc548a36f69"
+    },
+    "chapters/02/scenes/ch02_s12b.png": {
+      "bytes": 3026824,
+      "sha256": "f6b795e283a55b79a6cdd56b1df069a9954aa37b80ed3ea671894e851df51daa"
+    },
+    "chapters/02/scenes/ch02_s12c.png": {
+      "bytes": 2843318,
+      "sha256": "3482ce0e54ba4607134b331a99250a34e306a8270b425a81fd20e4f95c0c032b"
+    },
+    "chapters/02/scenes/ch02_s13.png": {
+      "bytes": 3063865,
+      "sha256": "36a5a73bf91935e759e6913bc9c89e2192e7e8467f0b840945c3ec0bed4ddc2d"
+    },
+    "chapters/02/scenes/ch02_s13b.png": {
+      "bytes": 3230189,
+      "sha256": "147be8e3d0a2a37f50ab8e112d104b5ce8ffbc19a7a3bbffa6e05daec48eb918"
+    },
+    "chapters/02/scenes/ch02_s14.png": {
+      "bytes": 2816397,
+      "sha256": "4916636b0ce6e88d037a7c43db65cc0781d3e0779eaedba0eda63a63965db4e6"
+    },
+    "chapters/02/scenes/ch02_s14b.png": {
+      "bytes": 2612343,
+      "sha256": "07a60a7a82a1f5795ce67ee4da4ed40bf75dcdf3182dc181e2edd4741852203f"
+    },
+    "chapters/02/scenes/ch02_s14c.png": {
+      "bytes": 3260475,
+      "sha256": "b618d54cc2a59f2da03ae5b5a2b95e268d9ea5848bd6c280bedfccfceea8fe97"
+    },
+    "chapters/02/audio/ch02_b01.mp3": {
+      "bytes": 119373,
+      "sha256": "482cc41005eec9d91577f40b986b3b1ffbef85c7e8d5e40832af08fc21789d1e"
+    },
+    "chapters/02/audio/ch02_b02.mp3": {
+      "bytes": 128301,
+      "sha256": "094764e8277b4a1ed718b9988e201d3b4bc55d4cb1af67b8980c779fa8c726fd"
+    },
+    "chapters/02/audio/ch02_b03.mp3": {
+      "bytes": 130029,
+      "sha256": "f19ca9054f053588c607c72bff9a912d8f1efceaa6c5f3a8b1bec8f7ef93f6a9"
+    },
+    "chapters/02/audio/ch02_b04.mp3": {
+      "bytes": 115629,
+      "sha256": "ae92463ccbbfc2275836cf09a1f8f7c9eea962fdf2bafbf6511b814745e34579"
+    },
+    "chapters/02/audio/ch02_b05.mp3": {
+      "bytes": 129453,
+      "sha256": "b2c4631245e45a5768e62dbf7e37267b36edb873777acb6285f2062c45f7b7fd"
+    },
+    "chapters/02/audio/ch02_b06.mp3": {
+      "bytes": 120333,
+      "sha256": "5d56e91e16ce679433969103c24ab947e87b91a99898f6afab2a47c902da1b37"
+    },
+    "chapters/02/audio/ch02_b07.mp3": {
+      "bytes": 123501,
+      "sha256": "1025d8d22c80d76b013a3bca207dc8e7c5d218059d6711ffc3d0cccccbbf6a9f"
+    },
+    "chapters/02/audio/ch02_b08.mp3": {
+      "bytes": 136461,
+      "sha256": "f0ba12f2c37ef7c881c743e9f34eafd4b387a0cd314a391c2e8187acf1a03e83"
+    },
+    "chapters/02/audio/ch02_b09.mp3": {
+      "bytes": 109101,
+      "sha256": "14db027d9ea480167263bae1de49c2b170c0e8f5f3a9acdc581c6fbd72795f34"
+    },
+    "chapters/02/audio/ch02_b10.mp3": {
+      "bytes": 126669,
+      "sha256": "bf5bcc733d5e131661acf372db90cb2ff61f7b5dc7dda5302f65a78cec43d6b4"
+    },
+    "chapters/02/audio/ch02_b11.mp3": {
+      "bytes": 138573,
+      "sha256": "2d8c14a78fee390c63637e281db61d0f02a66c6818c9f40ddc014eae905926ee"
+    },
+    "chapters/02/audio/ch02_b12.mp3": {
+      "bytes": 142221,
+      "sha256": "a7610df35c1a8c4338c57ee3d220a2acc6f7eca9c9aa4acc6f9e438e75877a88"
+    },
+    "chapters/02/audio/ch02_b13.mp3": {
+      "bytes": 153356,
+      "sha256": "8f1f5254ccfe9b75ef87195fc884f38ee9b88566e5d927838a4169a58a53590d"
+    },
+    "chapters/02/audio/ch02_b13_speech_only.mp3": {
+      "bytes": 120333,
+      "sha256": "67de34df7835d45ac86a6eeea9e6116f30eba5cf545128840fd53d6175bea2c2"
+    },
+    "outputs/final/chapter02_hindi_v1.mp4": {
+      "bytes": 100795991,
+      "sha256": "3313d9aa7504528dc2c3eeaaa603831954ffee8c2f0f52e8baa90c54edeae8aa"
+    },
+    "outputs/final/chapter02_hindi_v1_narration.wav": {
+      "bytes": 78824526,
+      "sha256": "0c6731a182d70546f407680f91ef7a055b8720fea411287210a3eb148ab10e11"
+    },
+    "outputs/final/chapter02_hindi_v1_video.mp4": {
+      "bytes": 90793966,
+      "sha256": "b253c1e0cc284cb84dc7bbe5b0253cb40e09db4148350ef1d6ea060c027e3bbb"
+    },
+    "outputs/final/chapter02_hindi_v1_chunk1of2.mp4": {
+      "bytes": 50454366,
+      "sha256": "612c97bd091f5edfc89ff712bfe865de365686a70dc0180a21acc8ca6ddcb8ba"
+    },
+    "outputs/final/chapter02_hindi_v1_chunk2of2.mp4": {
+      "bytes": 50345403,
+      "sha256": "e917ab67c346bf4de3612b8a0b738031c5703a3d66f38e54bd94d0caa5d00ea9"
+    }
+  }
+}
