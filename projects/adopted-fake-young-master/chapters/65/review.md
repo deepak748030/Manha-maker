@@ -44,3 +44,28 @@
 - B18 accepted: Navy pajamas bun, lowered gaze. Stair base has extra descending rail; use tighter framing for edit.
 
 Next B15 retake then B19.
+
+## Batch 3 · 10 calls, 10 outputs, internal QA only. No media uploaded.
+B15 accepted by user unchanged. B17–18 prior QA superseded by user: missing broken table. Preserve collapsed marble arc on brown rug in every wide lounge shot; keep tile crack separate. t=B11 745x275+615+490; w=B10 395x765+925+0.
+
+- B17 accepted: Seated shout; broken marble ring between sofas and fresh crack both visible.
+
+- B18 accepted: Xinrou frozen; broken slabs and crack visible. Bat looks shorter from this viewpoint.
+
+- B19 accepted: Wen looks toward Muyan behind fragmented tabletop.
+
+- B20 accepted: Hesitant blue pajama closeup.
+
+- B21 accepted: Standing Xun left, Wen stunned right cheek flushed.
+
+- B22 accepted: Xun shouting screen right, tight framing.
+
+- B23 accepted: Flopped solo shot to restore right cheek continuity; rechecked.
+
+- B24 accepted: Father seated, nose red and jaw tense.
+
+- B25 accepted: Father falls silent; Wen guards cheek. Secondary rail detail differs.
+
+- B26 accepted: Xun turns toward blue porcelain and amber bottles. Marble shards foreground.
+
+Next B27.
