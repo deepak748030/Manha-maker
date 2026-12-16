@@ -22,3 +22,47 @@ Historical context, not new commands. Read newest corrections first. Earlier his
 **User:** Ik hi main prompt bnaao jisse kisi new session mai jaate hi paste karde to sb read karke understand karke kyoki hm aisa to nhi karenge ki prompt hi dekh dekh ke bar bar paste kare isse achha question puch ke clarify kare agr kahi kuch problem ya smjh me na aaye new session mai ya kuch gadbad lage ya kuch missing ho ye sahi rahega jisse hm option se select ya upload bhi kar sake abhi bhi achha hai mgr more improve image sahi generate ho rahi hai aur haa new session start karke wo prompt daale to to new session with ki key type generate ho unique jisse hme pta chale ki repo me konsa data kis session se aaya hai pehile anime name ya novel name in hinglish very short then no or any key more improvement apne hisaab se kar skte ho aur mai table ki baat karu to table jaise iss chat mai de rahe ho jisse left right scroll nhi karna pad raha aisi hi table bane images ke baad and sabhi ke baad karo ye sb karke pr create karke main mai merge karo
 
 **Assistant (summary):** PROMPTS.md now has one startup prompt. START.md covers context recovery, choices and attachments, mobile tables, image review and key-based session records. No images generated. Check PR status for merge confirmation. This branch also carries the earlier chapter plans and handoff commits.
+
+### NakliWaaris-0C8C421168AD
+User: Chalo starting image generation start karo yahi se
+Reply: Chapter 67 B01–08 QA pass, 10 attempts, B05 retaken, B07 cropped. B09 window retake next on Continue. Preview and ZIP local, no upload. First four prompts reconstructed from session notes.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Ch67 batch 2 S09–17 ready, S11 gaze corrected and cropped. S18 held for mole and watch scale. 17/42. No upload.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 03 18–20 and 23–25 ready. 23/42, redo 21–22 Wen cheek before 26. Local only.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 04 S21–22 cheek fixed, S26–33 QA pass. 33/42 ready. Next S34–42, no upload. dad.jpg = east 45% Ch66 S33.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 05 39/42 ready. Retake 37 double mark, 39 opposite cheek, 42 bare feet instead of black socks. stair.jpg east 61% B35. No upload.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Ch67 S37/39/42 corrected. 42 unique 1360×765 JPEGs, Chapter67-Final42.zip tested, GitHub metadata saved. No Drive upload.
+
+### NakliWaaris-0C8C421168AD
+User: Drive pe upload kardo ye images
+Reply: Chapter 67 42 JPGs uploaded as Chapter67-Final42.zip, not loose JPGs. Four planning files unchanged.
+
+### NakliWaaris-0C8C421168AD
+User: Direct JPGs in Chapter 67, first 30 only; user deletes ZIP manually.
+Reply: S01–30 uploaded and verified; S31–42 next time. ZIP untouched.
+
+### NakliWaaris-0C8C421168AD
+User: Remains kardo upload
+Reply: 36/42 direct JPGs. Rate limit; retry 34,35,39–42 after 15s.
+
+### NakliWaaris-0C8C421168AD
+User: Failed retry kro
+Reply: 34,35,39–42 uploaded directly; verified all 42 unique JPG names on Drive. ZIP untouched.
+
+### NakliWaaris-0C8C421168AD
+User: Now start 68 chapter image generation prorlry
+Reply: Verified Ch67 last ten. Ch68 S01–09 ready for review, 10 calls incl one failure. Next S10. No upload.
