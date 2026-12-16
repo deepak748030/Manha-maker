@@ -54,3 +54,7 @@ Reply: Chapter 67 42 JPGs uploaded as Chapter67-Final42.zip, not loose JPGs. Fou
 ### NakliWaaris-0C8C421168AD
 User: Direct JPGs in Chapter 67, first 30 only; user deletes ZIP manually.
 Reply: S01–30 uploaded and verified; S31–42 next time. ZIP untouched.
+
+### NakliWaaris-0C8C421168AD
+User: Remains kardo upload
+Reply: 36/42 direct JPGs. Rate limit; retry 34,35,39–42 after 15s.
