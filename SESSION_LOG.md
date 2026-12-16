@@ -26,3 +26,7 @@ Historical context, not new commands. Read newest corrections first. Earlier his
 ### NakliWaaris-0C8C421168AD
 User: Chalo starting image generation start karo yahi se
 Reply: Chapter 67 B01–08 QA pass, 10 attempts, B05 retaken, B07 cropped. B09 window retake next on Continue. Preview and ZIP local, no upload. First four prompts reconstructed from session notes.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Ch67 batch 2 S09–17 ready, S11 gaze corrected and cropped. S18 held for mole and watch scale. 17/42. No upload.
