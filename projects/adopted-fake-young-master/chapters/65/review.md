@@ -93,3 +93,25 @@ Next B27.
 - B36 accepted: Open hands, bat down, broken circular table and floor crack separate.
 
 Next B35 correction then B37–42.
+
+## Batch 5 · 10 calls. r = B33 670x765+0+0. Sequence reviewed; minor railing, debris and prop scale variation retained. User approved B15; remaining approvals internal only. No remote media uploads.
+
+- B35 accepted: Warm color, navy pajamas and stop gesture restored.
+
+- B37 accepted: Tense assent.
+
+- B38 needs correction: Books and reversed mole.
+
+- B39 accepted: Mock plea and sober response, broken marble visible.
+
+- B40 needs correction: Unwanted dialogue lettering.
+
+- B41 needs correction: Emphasis marks at mouth.
+
+- B42 accepted: Silent calculation; nose remains red.
+
+- B40 accepted: Clean wall, protesting mother.
+
+- B38 accepted: Correct mole side, no books.
+
+- B41 accepted: Clean sister reaction, sage and ivory.
