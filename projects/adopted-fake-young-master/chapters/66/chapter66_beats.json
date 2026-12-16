@@ -5,10 +5,11 @@
     "https://www.shuhaige.net/362440/125414825.html"
   ],
   "listing": "https://fanqienovel.com/page/7410614643342724121",
-  "status": "preproduction",
+  "status": "images_reviewed",
+  "render_status": "complete",
   "scene_count": 42,
   "total_target_sec": 318,
-  "images_generated": 0,
+  "images_generated": 42,
   "timing": "estimated, no audio",
   "design": "provisional staging and wardrobe; check anchors before render",
   "beats": [
@@ -43,7 +44,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Su hall, parents ignore Xun. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: su_qiming: अगले दो दिन चीमिंग और शिनलान ने शॉन को देखा तक नहीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Su hall, parents ignore Xun. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: su_qiming: अगले दो दिन चीमिंग और शिनलान ने शॉन को देखा तक नहीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "241badf998668ccbf35914fa39d5ae229d511dd5f6cb21163a773432829b1620",
+          "bytes": 360529,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "google_drive/ch65_s42.jpg",
+              "8ed3244b8988b92d3dd51cbbdbfc7ba883d4f0f86f574599d49c73a5f5504f9b"
+            ]
+          ]
+        }
+      ],
+      "sha256": "241badf998668ccbf35914fa39d5ae229d511dd5f6cb21163a773432829b1620"
     },
     {
       "beat_id": "b02",
@@ -73,7 +96,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Su hall, parents ignore Xun. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन को अजीब लगा। आधा घर टूट गया और दोनों चुप हैं? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Su hall, parents ignore Xun. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन को अजीब लगा। आधा घर टूट गया और दोनों चुप हैं? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "e4a02981b4e1c42cd72e5ae8d20384ad880111ebbe4ed52362db6e1e4f2051f3",
+          "bytes": 319291,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "google_drive/ch65_s38.jpg",
+              "01a7e5244637a888f7e4c0dfb010a1f71d8ff81225ecbc38c1eb87aed9debbe8"
+            ],
+            [
+              "google_drive/ch65_s36.jpg",
+              "8ed07ff2c62ad0b547d6ff5fac0579788cdea16058fb7e8c37d9a52325313e40"
+            ]
+          ]
+        }
+      ],
+      "sha256": "e4a02981b4e1c42cd72e5ae8d20384ad880111ebbe4ed52362db6e1e4f2051f3"
     },
     {
       "beat_id": "b03",
@@ -103,7 +148,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Su hall, parents ignore Xun. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: उसने मुस्कुराकर सोचा, ये ख़ामोशी ज़्यादा दिन नहीं टिकेगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Su hall, parents ignore Xun. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: उसने मुस्कुराकर सोचा, ये ख़ामोशी ज़्यादा दिन नहीं टिकेगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90",
+          "bytes": 219882,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s02.jpg",
+              "0151b503c75c7967eae9ba318f3ab7fd5738d5a1b6b4f802c6adb4770edffc3a"
+            ]
+          ]
+        }
+      ],
+      "sha256": "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90"
     },
     {
       "beat_id": "b04",
@@ -133,7 +196,21 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: तभी मुयान ने उसे चौथी मंज़िल का खाली कमरा दिखाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: तभी मुयान ने उसे चौथी मंज़िल का खाली कमरा दिखाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "276e87c854089d74977853483458ef2b795bc01e445f63213bc9c8b0c7bd537b",
+          "bytes": 257254,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ]
+          ]
+        }
+      ],
+      "sha256": "276e87c854089d74977853483458ef2b795bc01e445f63213bc9c8b0c7bd537b"
     },
     {
       "beat_id": "b05",
@@ -166,7 +243,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_muyan: यहाँ बस मैं और बाइनियन रहते हैं। तुम आ जाओगे तो रौनक रहेगी। अरे, ये सामान मुझे दो। तुम थोड़ी देर बैठो। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_muyan: यहाँ बस मैं और बाइनियन रहते हैं। तुम आ जाओगे तो रौनक रहेगी। अरे, ये सामान मुझे दो। तुम थोड़ी देर बैठो। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "3d1d81d67a095cdb2e36186f9870d3f9bcb4670e86757ec08a0509fe1ae453a8",
+          "bytes": 276549,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s04.jpg",
+              "2956954a226c0b6d33136fec2c82d9483f6cef812730895dfd5654cb99f552c2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "3d1d81d67a095cdb2e36186f9870d3f9bcb4670e86757ec08a0509fe1ae453a8"
     },
     {
       "beat_id": "b06",
@@ -196,7 +295,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: चादर मैं बिछा देती हूँ। पानी चाहिए? ताज़ा जूस भी है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: चादर मैं बिछा देती हूँ। पानी चाहिए? ताज़ा जूस भी है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "63e4857967c1178daa32c3384c3fcfb0cd191dadccb9d65f2f32a41168596827",
+          "bytes": 285877,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s04.jpg",
+              "2956954a226c0b6d33136fec2c82d9483f6cef812730895dfd5654cb99f552c2"
+            ]
+          ]
+        }
+      ],
+      "sha256": "63e4857967c1178daa32c3384c3fcfb0cd191dadccb9d65f2f32a41168596827"
     },
     {
       "beat_id": "b07",
@@ -226,7 +343,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन झल्लाया, दीदी, मैं बीमार नहीं हूँ। अपने हाथ से काम कर सकता हूँ! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन झल्लाया, दीदी, मैं बीमार नहीं हूँ। अपने हाथ से काम कर सकता हूँ! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "92e665c6deaba8f14b67082a04bdde3a010f774e530abecffbf392efec082a40",
+          "bytes": 224899,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s03.jpg",
+              "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90"
+            ]
+          ]
+        }
+      ],
+      "sha256": "92e665c6deaba8f14b67082a04bdde3a010f774e530abecffbf392efec082a40"
     },
     {
       "beat_id": "b08",
@@ -259,7 +394,33 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: घर लौटने के बाद उसे बस एक ही परेशानी थी। मुयान उसे अकेला छोड़ती ही नहीं थी। बाकी सब तो उससे डरते थे। मुयान उल्टे और ज़्यादा ख़याल रखने लगी थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: घर लौटने के बाद उसे बस एक ही परेशानी थी। मुयान उसे अकेला छोड़ती ही नहीं थी। बाकी सब तो उससे डरते थे। मुयान उल्टे और ज़्यादा ख़याल रखने लगी थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "1aaaad42607b68125b9c5969896b657db67ae58f50b203a2416e47567555cf1e",
+          "bytes": 308535,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s06.jpg",
+              "b50282fc33f3fc61930d2a1f9323fd2e53ee940eec67b24f6d8928b9007b062e"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s05.jpg",
+              "50d2ce388d2cc3164478cb539d4a228ff6df77c3f2345d5ddd4998d09c8bc415"
+            ]
+          ]
+        }
+      ],
+      "sha256": "1aaaad42607b68125b9c5969896b657db67ae58f50b203a2416e47567555cf1e"
     },
     {
       "beat_id": "b09",
@@ -292,7 +453,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: काश वो फिर दफ़्तर जाने लगती! शॉन ने गहरी साँस ली। देखो, मैं समझता हूँ तुम मेरी भलाई चाहती हो। मगर इतना करने की ज़रूरत नहीं है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: काश वो फिर दफ़्तर जाने लगती! शॉन ने गहरी साँस ली। देखो, मैं समझता हूँ तुम मेरी भलाई चाहती हो। मगर इतना करने की ज़रूरत नहीं है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "27c72f0c74e216bd85ca1215fdf9c05b1d24537e9516b8df27ef6ad41a0a5b44",
+          "bytes": 276149,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s05.jpg",
+              "50d2ce388d2cc3164478cb539d4a228ff6df77c3f2345d5ddd4998d09c8bc415"
+            ]
+          ]
+        }
+      ],
+      "sha256": "27c72f0c74e216bd85ca1215fdf9c05b1d24537e9516b8df27ef6ad41a0a5b44"
     },
     {
       "beat_id": "b10",
@@ -322,7 +505,40 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान बोली, जब सुना कि तुम नहीं रहे, पता है मुझ पर क्या बीती थी? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान बोली, जब सुना कि तुम नहीं रहे, पता है मुझ पर क्या बीती थी? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "needs correction",
+          "sha256": "658870aa3b3c6aa400e3a006d89f94a9bf29b78b74be765c21e67aa6a3d49d52",
+          "bytes": 204749,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s06.jpg",
+              "b50282fc33f3fc61930d2a1f9323fd2e53ee940eec67b24f6d8928b9007b062e"
+            ]
+          ]
+        },
+        {
+          "qa": "accepted",
+          "sha256": "d0f9018f723a930fc71410ef91356b294503d7389722f41a69a3530d8cd73f45",
+          "bytes": 209028,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s06.jpg",
+              "b50282fc33f3fc61930d2a1f9323fd2e53ee940eec67b24f6d8928b9007b062e"
+            ]
+          ]
+        }
+      ],
+      "sha256": "d0f9018f723a930fc71410ef91356b294503d7389722f41a69a3530d8cd73f45"
     },
     {
       "beat_id": "b11",
@@ -355,7 +571,52 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_muyan: फिर अचानक तुम सामने आ गए। अब मेरे पास वक़्त है तो कुछ अच्छा करना चाहती हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_muyan: फिर अचानक तुम सामने आ गए। अब मेरे पास वक़्त है तो कुछ अच्छा करना चाहती हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "needs correction",
+          "sha256": "6ac82d3e28499e63459980c21a7da21b98cb6aedcacdc766f46e36504d496bc9",
+          "bytes": 253387,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s09.jpg",
+              "c8b6f7d9ed58eb61d6b9f2f1b323b3087577507ca75349605711e8fbfad6d0c0"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s10.jpg",
+              "4c8164483ec9c7c330f6ddb376450f41645aaad1efa834931ed27af0b98eb062"
+            ]
+          ]
+        },
+        {
+          "qa": "accepted",
+          "sha256": "1be077b106986935a145a5b0b437929d5c6486cd7f362a98e11463bd62056ee1",
+          "bytes": 268068,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/ch66_s11.jpg",
+              "6ac82d3e28499e63459980c21a7da21b98cb6aedcacdc766f46e36504d496bc9"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ]
+          ]
+        }
+      ],
+      "sha256": "1be077b106986935a145a5b0b437929d5c6486cd7f362a98e11463bd62056ee1"
     },
     {
       "beat_id": "b12",
@@ -388,7 +649,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: तो अपना हुनर इस्तेमाल करो। कारोबार में फिर से नाम कमाओ। मेरे पीछे घूमने से तुम्हें क्या मिलेगा? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: तो अपना हुनर इस्तेमाल करो। कारोबार में फिर से नाम कमाओ। मेरे पीछे घूमने से तुम्हें क्या मिलेगा? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "ed4813185839bae9134d6a9051aa0874c8ed4e102b6d4b89657b503fc8d100c7",
+          "bytes": 258274,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/raw/ch66_s09.jpg",
+              "c8b6f7d9ed58eb61d6b9f2f1b323b3087577507ca75349605711e8fbfad6d0c0"
+            ]
+          ]
+        }
+      ],
+      "sha256": "ed4813185839bae9134d6a9051aa0874c8ed4e102b6d4b89657b503fc8d100c7"
     },
     {
       "beat_id": "b13",
@@ -418,7 +701,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान मुस्कुराई। पहले मुझे भी लगता था कि बस खुद को साबित करना है। उसी चक्कर में अपनों को भूल गई। अब जो साथ हैं, उनकी कद्र करना चाहती हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान मुस्कुराई। पहले मुझे भी लगता था कि बस खुद को साबित करना है। उसी चक्कर में अपनों को भूल गई। अब जो साथ हैं, उनकी कद्र करना चाहती हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "9cf8d60fe7f9b25ce5f654f40f65e6b59cefd05e1b409864b70bdcd6f6a7ac39",
+          "bytes": 230635,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s10.jpg",
+              "d0f9018f723a930fc71410ef91356b294503d7389722f41a69a3530d8cd73f45"
+            ]
+          ]
+        }
+      ],
+      "sha256": "9cf8d60fe7f9b25ce5f654f40f65e6b59cefd05e1b409864b70bdcd6f6a7ac39"
     },
     {
       "beat_id": "b14",
@@ -448,7 +749,40 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन ने हार मान ली। अच्छा बाबा, जिसमें तुम्हें खुशी मिले। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन ने हार मान ली। अच्छा बाबा, जिसमें तुम्हें खुशी मिले। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "needs correction",
+          "sha256": "e32ba0240e2fad7fd7b52ee273b2ffafeba4e299fb6cbad0b53316eba00d9999",
+          "bytes": 155251,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s03.jpg",
+              "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90"
+            ]
+          ]
+        },
+        {
+          "qa": "accepted",
+          "sha256": "e5255e11a476125b3dfcf5187f2df8e03c3ed077a984d3ab614534c675562cdd",
+          "bytes": 248346,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s03.jpg",
+              "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90"
+            ]
+          ]
+        }
+      ],
+      "sha256": "e5255e11a476125b3dfcf5187f2df8e03c3ed077a984d3ab614534c675562cdd"
     },
     {
       "beat_id": "b15",
@@ -478,7 +812,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: तो तय रहा, अब तुम यहीं रहोगे। पाँचवीं मंज़िल वाला कमरा तो टूट ही चुका है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: तो तय रहा, अब तुम यहीं रहोगे। पाँचवीं मंज़िल वाला कमरा तो टूट ही चुका है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "54ef5aa5a1a144a17e46906751b4091f1d19255fd003b39a67e6bda9547a3ed7",
+          "bytes": 237676,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b3/ch66_s13.jpg",
+              "26d5328cc5c6e504f678102fda946941d62779aea7635cdbad45efddf92e3c53"
+            ]
+          ]
+        }
+      ],
+      "sha256": "54ef5aa5a1a144a17e46906751b4091f1d19255fd003b39a67e6bda9547a3ed7"
     },
     {
       "beat_id": "b16",
@@ -508,7 +860,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: बस वहाँ से सामान समेटना बाकी है। दो दिन से याद ही नहीं रहा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: बस वहाँ से सामान समेटना बाकी है। दो दिन से याद ही नहीं रहा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "6bdfa6870044b678facbfdb4d4df4ac2713f900aa1bff45961aad588236bcdae",
+          "bytes": 273803,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s06.jpg",
+              "63e4857967c1178daa32c3384c3fcfb0cd191dadccb9d65f2f32a41168596827"
+            ]
+          ]
+        }
+      ],
+      "sha256": "6bdfa6870044b678facbfdb4d4df4ac2713f900aa1bff45961aad588236bcdae"
     },
     {
       "beat_id": "b17",
@@ -538,7 +908,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन की भौंहें तन गईं। अरे हाँ! मेरे नाम की वो यादगार पट्टी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन की भौंहें तन गईं। अरे हाँ! मेरे नाम की वो यादगार पट्टी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "facd5c7b0b6d567d871c33754db8d4726bc972ac69eaee6d97a8659145ae7758",
+          "bytes": 218572,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s03.jpg",
+              "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90"
+            ]
+          ]
+        }
+      ],
+      "sha256": "facd5c7b0b6d567d871c33754db8d4726bc972ac69eaee6d97a8659145ae7758"
     },
     {
       "beat_id": "b18",
@@ -568,7 +956,40 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: दोनों से उसका हिसाब तो लिया ही नहीं। ऊपर से इतनी बदसूरत बनवाई थी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: दोनों से उसका हिसाब तो लिया ही नहीं। ऊपर से इतनी बदसूरत बनवाई थी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "needs correction",
+          "sha256": "50a35580500c4255b2fe8b2e6742632633a62f0aee618dcf9e7f0e61acffe6af",
+          "bytes": 237003,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b3/ch66_s17.jpg",
+              "d63ca9b4a32d85940f92a7f5a7b699f9ca1bb84bc0a46bf3387842d0a1fda919"
+            ]
+          ]
+        },
+        {
+          "qa": "accepted",
+          "sha256": "8199063d9e492102541f5407b19820ff1f642b5ed5959b5cd8f1427c31c2bee3",
+          "bytes": 231338,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s17.jpg",
+              "facd5c7b0b6d567d871c33754db8d4726bc972ac69eaee6d97a8659145ae7758"
+            ]
+          ]
+        }
+      ],
+      "sha256": "8199063d9e492102541f5407b19820ff1f642b5ed5959b5cd8f1427c31c2bee3"
     },
     {
       "beat_id": "b19",
@@ -598,7 +1019,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान चुप हुई, फिर बोली, मैं फल काट लाती हूँ। देखती हूँ नाश्ता तैयार है या नहीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान चुप हुई, फिर बोली, मैं फल काट लाती हूँ। देखती हूँ नाश्ता तैयार है या नहीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "076448e1ada8127dcae742dd47495c9cf93c3ae9dcce6aa918f2d74941ce1afa",
+          "bytes": 222999,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s04.jpg",
+              "276e87c854089d74977853483458ef2b795bc01e445f63213bc9c8b0c7bd537b"
+            ]
+          ]
+        }
+      ],
+      "sha256": "076448e1ada8127dcae742dd47495c9cf93c3ae9dcce6aa918f2d74941ce1afa"
     },
     {
       "beat_id": "b20",
@@ -628,7 +1067,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, stairwell to second floor. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: मुयान गई तो शॉन को चैन मिला। मगर कुछ ही देर में वो भी नीचे चल दिया। पहली मंज़िल तक जाने के बजाय वो दूसरी पर रुक गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, stairwell to second floor. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: मुयान गई तो शॉन को चैन मिला। मगर कुछ ही देर में वो भी नीचे चल दिया। पहली मंज़िल तक जाने के बजाय वो दूसरी पर रुक गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "c306abc3ed954e15666cbe6bb48960f09cd3871d1fa73f67341bd8e51d841d40",
+          "bytes": 355828,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s03.jpg",
+              "7db35573089fd9bc85b615f86b4be31b07dd8662ea3bb279085276a165903a90"
+            ]
+          ]
+        }
+      ],
+      "sha256": "c306abc3ed954e15666cbe6bb48960f09cd3871d1fa73f67341bd8e51d841d40"
     },
     {
       "beat_id": "b21",
@@ -658,7 +1115,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, stairwell to second floor. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: लोगों को उस पर इल्ज़ाम लगाने का बड़ा शौक था। आज उसने वो इल्ज़ाम सच करने की ठान ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, stairwell to second floor. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: लोगों को उस पर इल्ज़ाम लगाने का बड़ा शौक था। आज उसने वो इल्ज़ाम सच करने की ठान ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "63b706407fb85b64c71ec577cef8b5f71f44b3d2fd563b3410c5247d2dcfa5a7",
+          "bytes": 398259,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s20.jpg",
+              "c306abc3ed954e15666cbe6bb48960f09cd3871d1fa73f67341bd8e51d841d40"
+            ]
+          ]
+        }
+      ],
+      "sha256": "63b706407fb85b64c71ec577cef8b5f71f44b3d2fd563b3410c5247d2dcfa5a7"
     },
     {
       "beat_id": "b22",
@@ -688,7 +1163,21 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_wen: उधर सु वेन अपने कमरे में गहरी नींद सो रहा था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_wen: उधर सु वेन अपने कमरे में गहरी नींद सो रहा था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "7735f631d92d1b16c93645527c89d62930198a82abec880789045a6772719b29",
+          "bytes": 266754,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ]
+          ]
+        }
+      ],
+      "sha256": "7735f631d92d1b16c93645527c89d62930198a82abec880789045a6772719b29"
     },
     {
       "beat_id": "b23",
@@ -718,7 +1207,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_xun: शॉन ने हैंडल घुमाया। दरवाज़ा अंदर से बंद था। अगले ही पल एक धमाके के साथ दरवाज़ा खुला। शॉन चिल्लाया, कमरे की जाँच होगी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_xun: शॉन ने हैंडल घुमाया। दरवाज़ा अंदर से बंद था। अगले ही पल एक धमाके के साथ दरवाज़ा खुला। शॉन चिल्लाया, कमरे की जाँच होगी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "2b6704144dece61876279dbf10c7378f509368d1a6c9fd06c2c0b57a65e4af54",
+          "bytes": 360436,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s21.jpg",
+              "a7cf510f43990caffb43c9fad576df28df49916ddf9244b683dc225e968f0098"
+            ]
+          ]
+        }
+      ],
+      "sha256": "2b6704144dece61876279dbf10c7378f509368d1a6c9fd06c2c0b57a65e4af54"
     },
     {
       "beat_id": "b24",
@@ -748,7 +1255,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_wen: वेन घबराकर उठ बैठा। शॉन भैया? उसने रज़ाई खींच ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_wen: वेन घबराकर उठ बैठा। शॉन भैया? उसने रज़ाई खींच ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "500ac0b6a1e64c2fd9088a56fd609ccec4c316ee36bdf67ee1b881c70d77f714",
+          "bytes": 289171,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s22.jpg",
+              "7c4e1b7449de5f248e66e4a61e978488dcb90bb5fc580dce88560f494baafa8b"
+            ]
+          ]
+        }
+      ],
+      "sha256": "500ac0b6a1e64c2fd9088a56fd609ccec4c316ee36bdf67ee1b881c70d77f714"
     },
     {
       "beat_id": "b25",
@@ -781,7 +1306,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Wen bedroom door left bed right. Only {'su_xun': 'left', 'su_wen': 'near right'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_xun: अंदर ही अंदर उसे गुस्सा आ रहा था। मगर चेहरे पर उसने सिर्फ़ डर दिखाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Wen bedroom door left bed right. Only {'su_xun': 'left', 'su_wen': 'near right'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_xun: अंदर ही अंदर उसे गुस्सा आ रहा था। मगर चेहरे पर उसने सिर्फ़ डर दिखाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "da49e145288973f333d234ea8da35d89fee0db67831d84ac0e1054747d0ba6a8",
+          "bytes": 280319,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s24.jpg",
+              "fec5ae344efcf6098e38c9ae2160c582ab4a612e17c844fa613f2a1dcb6b5f34"
+            ]
+          ]
+        }
+      ],
+      "sha256": "da49e145288973f333d234ea8da35d89fee0db67831d84ac0e1054747d0ba6a8"
     },
     {
       "beat_id": "b26",
@@ -814,7 +1361,52 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_xun': 'left', 'su_wen': 'near right'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: एक थप्पड़ पड़ा। शॉन ने उसकी कलाई देखी। घड़ी कहाँ है? जल्दी निकाल! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_xun': 'left', 'su_wen': 'near right'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: एक थप्पड़ पड़ा। शॉन ने उसकी कलाई देखी। घड़ी कहाँ है? जल्दी निकाल! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "needs correction",
+          "sha256": "9e313808440026ce085ece1cb0d328c63fcef728c5688083fe2e7907ee7be3a6",
+          "bytes": 169944,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s24.jpg",
+              "fec5ae344efcf6098e38c9ae2160c582ab4a612e17c844fa613f2a1dcb6b5f34"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s21.jpg",
+              "a7cf510f43990caffb43c9fad576df28df49916ddf9244b683dc225e968f0098"
+            ]
+          ]
+        },
+        {
+          "qa": "accepted",
+          "sha256": "fe56f329b5e09daea75bc8d94f885d757b7bf4fafa3ada01312aeeaa32aac31a",
+          "bytes": 399529,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/ch66_s26.jpg",
+              "9e313808440026ce085ece1cb0d328c63fcef728c5688083fe2e7907ee7be3a6"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ]
+          ]
+        }
+      ],
+      "sha256": "fe56f329b5e09daea75bc8d94f885d757b7bf4fafa3ada01312aeeaa32aac31a"
     },
     {
       "beat_id": "b27",
@@ -844,7 +1436,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch retrieved by Xun. Convey through gesture and gaze, no lettering: su_xun: वेन कुछ समझता, उससे पहले तकिए के नीचे की घड़ी शॉन के हाथ में थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch retrieved by Xun. Convey through gesture and gaze, no lettering: su_xun: वेन कुछ समझता, उससे पहले तकिए के नीचे की घड़ी शॉन के हाथ में थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "2935ca45da113d6448a647dfb7b329f948f36017fdad0b27a903c1f5ec4c9046",
+          "bytes": 357781,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s21.jpg",
+              "a7cf510f43990caffb43c9fad576df28df49916ddf9244b683dc225e968f0098"
+            ]
+          ]
+        }
+      ],
+      "sha256": "2935ca45da113d6448a647dfb7b329f948f36017fdad0b27a903c1f5ec4c9046"
     },
     {
       "beat_id": "b28",
@@ -874,7 +1484,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: भैया, लौटा दो ना! माँ पापा ने सबसे पहले यही तोहफ़ा दिया था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: भैया, लौटा दो ना! माँ पापा ने सबसे पहले यही तोहफ़ा दिया था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "e83a904d40d06d09e3324e09154b4d9d7280acf74a176952217c16a9c854c8e0",
+          "bytes": 337683,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b4/ch66_s24.jpg",
+              "fec5ae344efcf6098e38c9ae2160c582ab4a612e17c844fa613f2a1dcb6b5f34"
+            ]
+          ]
+        }
+      ],
+      "sha256": "e83a904d40d06d09e3324e09154b4d9d7280acf74a176952217c16a9c854c8e0"
     },
     {
       "beat_id": "b29",
@@ -904,7 +1532,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: जवाब में एक और थप्पड़ पड़ा। शॉन बोला, मुझे मिली है, तो मेरी हुई! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: जवाब में एक और थप्पड़ पड़ा। शॉन बोला, मुझे मिली है, तो मेरी हुई! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "b490df966c6d22ec50d9465b2717fdcb340c0d9f45c45b36b60f68b36afd9b38",
+          "bytes": 330888,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s27.jpg",
+              "2935ca45da113d6448a647dfb7b329f948f36017fdad0b27a903c1f5ec4c9046"
+            ]
+          ]
+        }
+      ],
+      "sha256": "b490df966c6d22ec50d9465b2717fdcb340c0d9f45c45b36b60f68b36afd9b38"
     },
     {
       "beat_id": "b30",
@@ -934,7 +1580,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन की आँखें भर आईं। याद तो थी ही, लाखों की घड़ी भी गई। फिर अचानक उसके चेहरे पर मुस्कान आई। इतने दिनों बाद शॉन के ख़िलाफ़ सबूत मिला था! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन की आँखें भर आईं। याद तो थी ही, लाखों की घड़ी भी गई। फिर अचानक उसके चेहरे पर मुस्कान आई। इतने दिनों बाद शॉन के ख़िलाफ़ सबूत मिला था! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "95cedf066a39e2b378cfeb8daa4f73353dd33f0595b4c4bce6857ec737420d79",
+          "bytes": 296755,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s28.jpg",
+              "e83a904d40d06d09e3324e09154b4d9d7280acf74a176952217c16a9c854c8e0"
+            ]
+          ]
+        }
+      ],
+      "sha256": "95cedf066a39e2b378cfeb8daa4f73353dd33f0595b4c4bce6857ec737420d79"
     },
     {
       "beat_id": "b31",
@@ -964,7 +1628,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fruit plate dining entrance. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: अब देखता हूँ बड़ी दीदी कैसे बचाती हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fruit plate dining entrance. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: अब देखता हूँ बड़ी दीदी कैसे बचाती हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "84ccd64bd3141449636da3424f194be034518bcf78f0fa7edfd368986b183051",
+          "bytes": 340413,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b5/ch66_s30.jpg",
+              "c2d8c19b7d776754b8a349329451eb79d90cd99d9121b239873040633ca84047"
+            ]
+          ]
+        }
+      ],
+      "sha256": "84ccd64bd3141449636da3424f194be034518bcf78f0fa7edfd368986b183051"
     },
     {
       "beat_id": "b32",
@@ -997,7 +1679,33 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fruit plate dining entrance. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: उधर मुयान ने शॉन को फल खाने बुलाया। फल ख़त्म होते ही नाश्ते का वक़्त हो गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fruit plate dining entrance. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: उधर मुयान ने शॉन को फल खाने बुलाया। फल ख़त्म होते ही नाश्ते का वक़्त हो गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "08d6ad95e314567133401fed47b89177ff31b8e5d2f347b91f01970f480575de",
+          "bytes": 308534,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s13.jpg",
+              "9cf8d60fe7f9b25ce5f654f40f65e6b59cefd05e1b409864b70bdcd6f6a7ac39"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b5/ch66_s29.jpg",
+              "ea5a397fcf3742e60cfa671f4e69820ac5496349ed74fda52f4c0a16c3a1d3fb"
+            ]
+          ]
+        }
+      ],
+      "sha256": "08d6ad95e314567133401fed47b89177ff31b8e5d2f347b91f01970f480575de"
     },
     {
       "beat_id": "b33",
@@ -1030,7 +1738,29 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_qiming: सब मेज़ पर बैठे ही थे कि शिनलान चीख उठीं। वेन, तुम्हारा गाल फिर कैसे सूज गया? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_qiming: सब मेज़ पर बैठे ही थे कि शिनलान चीख उठीं। वेन, तुम्हारा गाल फिर कैसे सूज गया? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "159d502e0225ccb82f4c58d7bbcfe627b6571906343d7bc7e1a8510a0dcf6f48",
+          "bytes": 329192,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s01.jpg",
+              "241badf998668ccbf35914fa39d5ae229d511dd5f6cb21163a773432829b1620"
+            ]
+          ]
+        }
+      ],
+      "sha256": "159d502e0225ccb82f4c58d7bbcfe627b6571906343d7bc7e1a8510a0dcf6f48"
     },
     {
       "beat_id": "b34",
@@ -1060,7 +1790,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन बोला, माँ, ज़रा टकरा गया था। मगर शॉन की तरफ़ देखते ही उसने नज़र झुका ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन बोला, माँ, ज़रा टकरा गया था। मगर शॉन की तरफ़ देखते ही उसने नज़र झुका ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97",
+          "bytes": 278802,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b5/ch66_s30.jpg",
+              "c2d8c19b7d776754b8a349329451eb79d90cd99d9121b239873040633ca84047"
+            ]
+          ]
+        }
+      ],
+      "sha256": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97"
     },
     {
       "beat_id": "b35",
@@ -1090,7 +1838,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: दो दिन का दबा गुस्सा फूट पड़ा। शॉन, मेरे बेटे ने तुम्हारा क्या बिगाड़ा है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: दो दिन का दबा गुस्सा फूट पड़ा। शॉन, मेरे बेटे ने तुम्हारा क्या बिगाड़ा है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "5a722bd51d8e0dd02a209ba1ed25d2489befdebacdb04c45b2c74e2b609bc5aa",
+          "bytes": 334943,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/mom.png",
+              "790d058252c9be838759bc83f49fd712754ee6a86d1f1fed4c201b6361a8b466"
+            ]
+          ]
+        }
+      ],
+      "sha256": "5a722bd51d8e0dd02a209ba1ed25d2489befdebacdb04c45b2c74e2b609bc5aa"
     },
     {
       "beat_id": "b36",
@@ -1120,7 +1886,25 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: माँ, भैया को दोष मत दो। कोई ग़लतफ़हमी होगी, तभी तो दरवाज़ा तोड़कर मुझे मारा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: माँ, भैया को दोष मत दो। कोई ग़लतफ़हमी होगी, तभी तो दरवाज़ा तोड़कर मुझे मारा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "247a906422d5ecd8b1370db601a5c9998866c06a6d36db0c8252ac6372e69e1b",
+          "bytes": 308249,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b5/ch66_s34.jpg",
+              "dbcfe3b4169f080f4c8281baa1fbdb518c0e1d526c0d64a2c251f80469a9ecfc"
+            ]
+          ]
+        }
+      ],
+      "sha256": "247a906422d5ecd8b1370db601a5c9998866c06a6d36db0c8252ac6372e69e1b"
     },
     {
       "beat_id": "b37",
@@ -1153,7 +1937,33 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_wen': 'near right', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: और घड़ी तो मैंने खुद दी थी! माँ चौंकीं। क्या? घड़ी भी छीन ली? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_wen': 'near right', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: और घड़ी तो मैंने खुद दी थी! माँ चौंकीं। क्या? घड़ी भी छीन ली? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "sha256": "739f28a10585532fdf3ef77829320c78bc9a2fd1298a0093bfd8a8c0379543d1",
+          "bytes": 308640,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b5/ch66_s34.jpg",
+              "dbcfe3b4169f080f4c8281baa1fbdb518c0e1d526c0d64a2c251f80469a9ecfc"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/mom.png",
+              "790d058252c9be838759bc83f49fd712754ee6a86d1f1fed4c201b6361a8b466"
+            ]
+          ]
+        }
+      ],
+      "sha256": "739f28a10585532fdf3ef77829320c78bc9a2fd1298a0093bfd8a8c0379543d1"
     },
     {
       "beat_id": "b38",
@@ -1183,7 +1993,41 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन ने मुँह ढक लिया। नहीं माँ, मेरे मुँह से ग़लती से निकल गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन ने मुँह ढक लिया। नहीं माँ, मेरे मुँह से ग़लती से निकल गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "attempts": [
+        {
+          "qa": "needs correction",
+          "sha256": "625827126941e56620d2461db361c5e4687cd79801235e08acc50ba01700500c",
+          "bytes": 348437,
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b5/ch66_s34.jpg",
+              "dbcfe3b4169f080f4c8281baa1fbdb518c0e1d526c0d64a2c251f80469a9ecfc"
+            ]
+          ]
+        },
+        {
+          "qa": "accepted",
+          "name": "ch66_s38.jpg",
+          "bytes": 294687,
+          "sha256": "e1c52e8e50bfc21f022134359a524ca1ba2b8293a00fcf794cb9ff99a9f49cf5",
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s34.jpg",
+              "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97"
+            ]
+          ]
+        }
+      ],
+      "sha256": "e1c52e8e50bfc21f022134359a524ca1ba2b8293a00fcf794cb9ff99a9f49cf5"
     },
     {
       "beat_id": "b39",
@@ -1216,7 +2060,30 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_wen': 'near right'}, {'qin_xinlan': 'rose blouse short waves', 'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: qin_xinlan: वही घड़ी जो हमने दी थी? वेन ने धीरे से सिर हिला दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_wen': 'near right'}, {'qin_xinlan': 'rose blouse short waves', 'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: qin_xinlan: वही घड़ी जो हमने दी थी? वेन ने धीरे से सिर हिला दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "sha256": "c28d012159c64980c6c15a0e3311da59551a2fe6b33c102f3619e5c9b3c6137d",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "name": "ch66_s39.jpg",
+          "bytes": 371928,
+          "sha256": "c28d012159c64980c6c15a0e3311da59551a2fe6b33c102f3619e5c9b3c6137d",
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s37.jpg",
+              "739f28a10585532fdf3ef77829320c78bc9a2fd1298a0093bfd8a8c0379543d1"
+            ]
+          ]
+        }
+      ]
     },
     {
       "beat_id": "b40",
@@ -1246,7 +2113,26 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान बेटियों से बोलीं, ये है वो जिसकी तुम तरफ़दारी करती हो? वेन तुम्हारा सगा भाई है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान बेटियों से बोलीं, ये है वो जिसकी तुम तरफ़दारी करती हो? वेन तुम्हारा सगा भाई है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "sha256": "f84f619b74eb816affe2540b94f3005c7d847c51a00991b38631d7dfddf8ce5e",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "name": "ch66_s40.jpg",
+          "bytes": 306057,
+          "sha256": "f84f619b74eb816affe2540b94f3005c7d847c51a00991b38631d7dfddf8ce5e",
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s35.jpg",
+              "5a722bd51d8e0dd02a209ba1ed25d2489befdebacdb04c45b2c74e2b609bc5aa"
+            ]
+          ]
+        }
+      ]
     },
     {
       "beat_id": "b41",
@@ -1276,7 +2162,26 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: तभी शॉन ने तिरस्कार से मुँह फेरकर एक हल्की सी आवाज़ निकाली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: तभी शॉन ने तिरस्कार से मुँह फेरकर एक हल्की सी आवाज़ निकाली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "sha256": "ab3445298dc7a8939e8f07674337c95a965b4adb6f863ce0e313f3f263673c9f",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "name": "ch66_s41.jpg",
+          "bytes": 262210,
+          "sha256": "ab3445298dc7a8939e8f07674337c95a965b4adb6f863ce0e313f3f263673c9f",
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/scenes/ch66_s29.jpg",
+              "b490df966c6d22ec50d9465b2717fdcb340c0d9f45c45b36b60f68b36afd9b38"
+            ]
+          ]
+        }
+      ]
     },
     {
       "beat_id": "b42",
@@ -1309,7 +2214,37 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_xun': 'left'}, {'qin_xinlan': 'rose blouse short waves', 'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान उसकी तरफ़ पलटीं। अब भी अकड़ दिखा रहे हो? आख़िर चाहते क्या हो? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_xun': 'left'}, {'qin_xinlan': 'rose blouse short waves', 'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान उसकी तरफ़ पलटीं। अब भी अकड़ दिखा रहे हो? आख़िर चाहते क्या हो? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "sha256": "961fea7b08efa59a32601c602afb8c71915e51d368cda6e142dd49eec18bbd6e",
+      "attempts": [
+        {
+          "qa": "accepted",
+          "name": "ch66_s42.jpg",
+          "bytes": 333316,
+          "sha256": "961fea7b08efa59a32601c602afb8c71915e51d368cda6e142dd49eec18bbd6e",
+          "refs": [
+            [
+              "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            ],
+            [
+              "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b6/ch66_s41.jpg",
+              "3597dfa47de65ec5853dea06fdc8bc67695d054533fd10c27e5c50cb8aac9011"
+            ],
+            [
+              "projects/adopted-fake-young-master/chapters/66/retake/b6/ch66_s40.jpg",
+              "d4322358d29cf17929320b53ef32aa7565797765c6c663f8f6c5367e9e523bab"
+            ]
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "next_beat": null,
+  "accepted_count": 42,
+  "drive_images_uploaded": 42
 }
