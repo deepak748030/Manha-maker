@@ -115,3 +115,6 @@ Next B35 correction then B37–42.
 - B38 accepted: Correct mole side, no books.
 
 - B41 accepted: Clean sister reaction, sage and ivory.
+
+## Drive delivery
+[Chapter 65](https://drive.google.com/drive/folders/15qQ9U_Y3esRpANqVRniHpMNjiZRplNQh): verified 42 unique scene filenames (01–30 then 31–42) plus four original planning documents. Use repository hashes and review for final metadata.

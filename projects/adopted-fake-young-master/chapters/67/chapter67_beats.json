@@ -1,0 +1,1309 @@
+{
+  "chapter": 67,
+  "title": "Shaun Haar Nahin Maanta",
+  "source": [
+    "https://www.shuhaige.net/362440/125414826.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 42,
+  "total_target_sec": 309,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "provisional staging and wardrobe; check anchors before render",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch67_s01",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन बोला, कैमरे की रिकॉर्डिंग देख लो। मैंने किया है तो सीधे निकाल देना। मैं एक पल भी रुकूँ तो कहना!",
+      "narration_hi": "शॉन बोला, कैमरे की रिकॉर्डिंग देख लो। मैंने किया है तो सीधे निकाल देना। मैं एक पल भी रुकूँ तो कहना!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 0,
+      "end_sec": 10,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch67_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: शॉन बोला, कैमरे की रिकॉर्डिंग देख लो। मैंने किया है तो सीधे निकाल देना। मैं एक पल भी रुकूँ तो कहना! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch67_s02",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान गुस्से में हँस पड़ीं। दो दिन पहले करोड़ से ज़्यादा का नुकसान किया है। इतना तो तुम्हें जेल भेजने के लिए ही काफ़ी है। हमारी चुप्पी को कमज़ोरी मत समझो।",
+      "narration_hi": "शिनलान गुस्से में हँस पड़ीं। दो दिन पहले करोड़ से ज़्यादा का नुकसान किया है। इतना तो तुम्हें जेल भेजने के लिए ही काफ़ी है। हमारी चुप्पी को कमज़ोरी मत समझो।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 10,
+      "end_sec": 24,
+      "target_duration_sec": 14,
+      "image_path": "scenes/ch67_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान गुस्से में हँस पड़ीं। दो दिन पहले करोड़ से ज़्यादा का नुकसान किया है। इतना तो तुम्हें जेल भेजने के लिए ही काफ़ी है। हमारी चुप्पी को कमज़ोरी मत समझो। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch67_s03",
+      "cast": [
+        "su_muyan",
+        "qin_xinlan"
+      ],
+      "action": "su_muyan: मुयान ने माँ कहा ही था कि शिनलान बरस पड़ीं। अब फिर इसे बचाओगी?",
+      "narration_hi": "मुयान ने माँ कहा ही था कि शिनलान बरस पड़ीं। अब फिर इसे बचाओगी?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 24,
+      "end_sec": 31,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_muyan': 'back left', 'qin_xinlan': 'right'}, {'su_muyan': 'ivory blouse long straight black hair', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: मुयान ने माँ कहा ही था कि शिनलान बरस पड़ीं। अब फिर इसे बचाओगी? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch67_s04",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: माँ, आपको नहीं लगता ये सब पहले भी हो चुका है?",
+      "narration_hi": "माँ, आपको नहीं लगता ये सब पहले भी हो चुका है?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 31,
+      "end_sec": 36,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: माँ, आपको नहीं लगता ये सब पहले भी हो चुका है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch67_s05",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: वेन जो कहता है, आप बिना जाँचे मान लेती हैं।",
+      "narration_hi": "वेन जो कहता है, आप बिना जाँचे मान लेती हैं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 36,
+      "end_sec": 41,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: वेन जो कहता है, आप बिना जाँचे मान लेती हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch67_s06",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: शॉन खुद रिकॉर्डिंग देखने को कह रहा है। कहीं वेन फिर इसे फँसा तो नहीं रहा?",
+      "narration_hi": "शॉन खुद रिकॉर्डिंग देखने को कह रहा है। कहीं वेन फिर इसे फँसा तो नहीं रहा?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 41,
+      "end_sec": 49,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch67_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: शॉन खुद रिकॉर्डिंग देखने को कह रहा है। कहीं वेन फिर इसे फँसा तो नहीं रहा? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch67_s07",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन चौंका। ये कैसी कहानी बना ली? इस बार सच में मैंने किया है!",
+      "narration_hi": "शॉन चौंका। ये कैसी कहानी बना ली? इस बार सच में मैंने किया है!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 49,
+      "end_sec": 56,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: शॉन चौंका। ये कैसी कहानी बना ली? इस बार सच में मैंने किया है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch67_s08",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: मुयान बोली, चिंता मत करो। तुम पर झूठा इल्ज़ाम नहीं लगने दूँगी।",
+      "narration_hi": "मुयान बोली, चिंता मत करो। तुम पर झूठा इल्ज़ाम नहीं लगने दूँगी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 56,
+      "end_sec": 62,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: मुयान बोली, चिंता मत करो। तुम पर झूठा इल्ज़ाम नहीं लगने दूँगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch67_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: अरे, कौन सा झूठा इल्ज़ाम? सुनाई नहीं देता क्या?",
+      "narration_hi": "अरे, कौन सा झूठा इल्ज़ाम? सुनाई नहीं देता क्या?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 62,
+      "end_sec": 67,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: अरे, कौन सा झूठा इल्ज़ाम? सुनाई नहीं देता क्या? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch67_s10",
+      "cast": [
+        "su_muyan",
+        "qin_xinlan"
+      ],
+      "action": "su_muyan: मुयान ने इसे नाराज़गी समझा। माँ, पहले वेन से तो पूछिए कि हुआ क्या था।",
+      "narration_hi": "मुयान ने इसे नाराज़गी समझा। माँ, पहले वेन से तो पूछिए कि हुआ क्या था।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 67,
+      "end_sec": 74,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_muyan': 'back left', 'qin_xinlan': 'right'}, {'su_muyan': 'ivory blouse long straight black hair', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: मुयान ने इसे नाराज़गी समझा। माँ, पहले वेन से तो पूछिए कि हुआ क्या था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch67_s11",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान को यक़ीन नहीं हुआ। अपने बेटे को छोड़कर किसी और की बात मान लें?",
+      "narration_hi": "शिनलान को यक़ीन नहीं हुआ। अपने बेटे को छोड़कर किसी और की बात मान लें?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 74,
+      "end_sec": 81,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान को यक़ीन नहीं हुआ। अपने बेटे को छोड़कर किसी और की बात मान लें? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch67_s12",
+      "cast": [
+        "qin_xinlan",
+        "su_muyan"
+      ],
+      "action": "qin_xinlan: वो खुद मान रहा है, मुयान। क्या वेन के गाल का निशान भी नकली है?",
+      "narration_hi": "वो खुद मान रहा है, मुयान। क्या वेन के गाल का निशान भी नकली है?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 81,
+      "end_sec": 88,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_muyan': 'back left'}, {'qin_xinlan': 'rose blouse short waves', 'su_muyan': 'ivory blouse long straight black hair'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: वो खुद मान रहा है, मुयान। क्या वेन के गाल का निशान भी नकली है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch67_s13",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: निशान असली है। मगर थप्पड़ उसने खुद भी तो मारा हो सकता है।",
+      "narration_hi": "निशान असली है। मगर थप्पड़ उसने खुद भी तो मारा हो सकता है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 88,
+      "end_sec": 94,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: निशान असली है। मगर थप्पड़ उसने खुद भी तो मारा हो सकता है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch67_s14",
+      "cast": [
+        "qin_xinlan",
+        "su_bainian"
+      ],
+      "action": "qin_xinlan: माँ भड़क उठीं। अपना गाल खुद मारेगा? बाइनियन बोली, क्यों नहीं?",
+      "narration_hi": "माँ भड़क उठीं। अपना गाल खुद मारेगा? बाइनियन बोली, क्यों नहीं?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 94,
+      "end_sec": 99,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_bainian': 'center back'}, {'qin_xinlan': 'rose blouse short waves', 'su_bainian': 'sage sweater auburn ponytail'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: माँ भड़क उठीं। अपना गाल खुद मारेगा? बाइनियन बोली, क्यों नहीं? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch67_s15",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "su_bainian: शॉन को मारना होता तो सबके सामने मारता। छिपकर क्यों जाता?",
+      "narration_hi": "शॉन को मारना होता तो सबके सामने मारता। छिपकर क्यों जाता?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 99,
+      "end_sec": 104,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_bainian: शॉन को मारना होता तो सबके सामने मारता। छिपकर क्यों जाता? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch67_s16",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "su_bainian: और ये घड़ी भी शॉन के लौटते ही फिर गायब हुई! पिछली बार की बात भूल गईं?",
+      "narration_hi": "और ये घड़ी भी शॉन के लौटते ही फिर गायब हुई! पिछली बार की बात भूल गईं?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 104,
+      "end_sec": 112,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch67_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_bainian: और ये घड़ी भी शॉन के लौटते ही फिर गायब हुई! पिछली बार की बात भूल गईं? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch67_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन सोचने लगा, पिछली बार? फिर उसे जेब में रखी घड़ी याद आई। अरे, गवाह भी है और सबूत भी! अब देखते हैं कौन बचाता है।",
+      "narration_hi": "शॉन सोचने लगा, पिछली बार? फिर उसे जेब में रखी घड़ी याद आई। अरे, गवाह भी है और सबूत भी! अब देखते हैं कौन बचाता है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 112,
+      "end_sec": 124,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch67_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: शॉन सोचने लगा, पिछली बार? फिर उसे जेब में रखी घड़ी याद आई। अरे, गवाह भी है और सबूत भी! अब देखते हैं कौन बचाता है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch67_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: उसने जेब से घड़ी निकालकर ज़ोर से मेज़ पर रख दी।",
+      "narration_hi": "उसने जेब से घड़ी निकालकर ज़ोर से मेज़ पर रख दी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 124,
+      "end_sec": 129,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_xun: उसने जेब से घड़ी निकालकर ज़ोर से मेज़ पर रख दी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch67_s19",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: सुनो सब लोग! वेन को मैंने मारा और घड़ी भी मैंने छीनी है।",
+      "narration_hi": "सुनो सब लोग! वेन को मैंने मारा और घड़ी भी मैंने छीनी है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 129,
+      "end_sec": 135,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_xun: सुनो सब लोग! वेन को मैंने मारा और घड़ी भी मैंने छीनी है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch67_s20",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "su_bainian: एक और धमाका हुआ। इस बार बाइनियन मेज़ पर हाथ मारकर खड़ी हुई थी।",
+      "narration_hi": "एक और धमाका हुआ। इस बार बाइनियन मेज़ पर हाथ मारकर खड़ी हुई थी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 135,
+      "end_sec": 142,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_bainian: एक और धमाका हुआ। इस बार बाइनियन मेज़ पर हाथ मारकर खड़ी हुई थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch67_s21",
+      "cast": [
+        "su_bainian",
+        "su_wen"
+      ],
+      "action": "su_bainian: उसने वेन पर उँगली तानी। अच्छा! सबूत भी शॉन की जेब में रख दिया था?",
+      "narration_hi": "उसने वेन पर उँगली तानी। अच्छा! सबूत भी शॉन की जेब में रख दिया था?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_bainian": "center back",
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch on table by Xun; Wen flushed cheek",
+      "start_sec": 142,
+      "end_sec": 149,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_bainian': 'center back', 'su_wen': 'near right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_bainian: उसने वेन पर उँगली तानी। अच्छा! सबूत भी शॉन की जेब में रख दिया था? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch67_s22",
+      "cast": [
+        "su_muyan",
+        "su_wen"
+      ],
+      "action": "su_muyan: मुयान ने वेन को घूरा। एक ही चाल कितनी बार चलोगे? ज़रा भी शर्म नहीं आती?",
+      "narration_hi": "मुयान ने वेन को घूरा। एक ही चाल कितनी बार चलोगे? ज़रा भी शर्म नहीं आती?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left",
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch on table by Xun; Wen flushed cheek",
+      "start_sec": 149,
+      "end_sec": 157,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch67_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_muyan': 'back left', 'su_wen': 'near right'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_muyan: मुयान ने वेन को घूरा। एक ही चाल कितनी बार चलोगे? ज़रा भी शर्म नहीं आती? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch67_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन ने सिर पकड़ लिया। अरे, तुम दोनों कर क्या रही हो?",
+      "narration_hi": "शॉन ने सिर पकड़ लिया। अरे, तुम दोनों कर क्या रही हो?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 157,
+      "end_sec": 163,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_xun: शॉन ने सिर पकड़ लिया। अरे, तुम दोनों कर क्या रही हो? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch67_s24",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "su_muyan: दोनों एक साथ बोलीं, आज कोई तुम्हें नहीं फँसा पाएगा!",
+      "narration_hi": "दोनों एक साथ बोलीं, आज कोई तुम्हें नहीं फँसा पाएगा!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left",
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 163,
+      "end_sec": 168,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_muyan': 'back left', 'su_bainian': 'center back'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_muyan: दोनों एक साथ बोलीं, आज कोई तुम्हें नहीं फँसा पाएगा! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch67_s25",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: शॉन से भी बुरा हाल वेन का था। झूठ पर भरोसा न करें, समझ आता है। सच का क्या?",
+      "narration_hi": "शॉन से भी बुरा हाल वेन का था। झूठ पर भरोसा न करें, समझ आता है। सच का क्या?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch on table by Xun; Wen flushed cheek",
+      "start_sec": 168,
+      "end_sec": 177,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch67_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: शॉन से भी बुरा हाल वेन का था। झूठ पर भरोसा न करें, समझ आता है। सच का क्या? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch67_s26",
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "su_wen: उसकी आँखें भर आईं। माँ, इस बार झूठ नहीं बोला। रहने दो, मेरी वजह से सब परेशान हैं।",
+      "narration_hi": "उसकी आँखें भर आईं। माँ, इस बार झूठ नहीं बोला। रहने दो, मेरी वजह से सब परेशान हैं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch on table by Xun; Wen flushed cheek",
+      "start_sec": 177,
+      "end_sec": 185,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch67_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: उसकी आँखें भर आईं। माँ, इस बार झूठ नहीं बोला। रहने दो, मेरी वजह से सब परेशान हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch67_s27",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान बोलीं, ऐसे कैसे छोड़ दूँ? अभी रिकॉर्डिंग देखते हैं।",
+      "narration_hi": "शिनलान बोलीं, ऐसे कैसे छोड़ दूँ? अभी रिकॉर्डिंग देखते हैं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 185,
+      "end_sec": 190,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch67_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान बोलीं, ऐसे कैसे छोड़ दूँ? अभी रिकॉर्डिंग देखते हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch67_s28",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "su_bainian: बाइनियन ने दलिये का घूँट लिया। पिछली बार कैमरे बंद हुए थे, फिर चालू ही नहीं हुए। वेन को ये पता था। अब सबूत नहीं है तो जो चाहे कह सकता है।",
+      "narration_hi": "बाइनियन ने दलिये का घूँट लिया। पिछली बार कैमरे बंद हुए थे, फिर चालू ही नहीं हुए। वेन को ये पता था। अब सबूत नहीं है तो जो चाहे कह सकता है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 190,
+      "end_sec": 204,
+      "target_duration_sec": 14,
+      "image_path": "scenes/ch67_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_bainian: बाइनियन ने दलिये का घूँट लिया। पिछली बार कैमरे बंद हुए थे, फिर चालू ही नहीं हुए। वेन को ये पता था। अब सबूत नहीं है तो जो चाहे कह सकता है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch67_s29",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन को पहली बार कैमरे बंद होने का इतना अफ़सोस हुआ। क्या मार भी बेकार गई?",
+      "narration_hi": "वेन को पहली बार कैमरे बंद होने का इतना अफ़सोस हुआ। क्या मार भी बेकार गई?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch on table by Xun; Wen flushed cheek",
+      "start_sec": 204,
+      "end_sec": 212,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch67_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन को पहली बार कैमरे बंद होने का इतना अफ़सोस हुआ। क्या मार भी बेकार गई? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch67_s30",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: बार बार झूठ बोलने का यही नतीजा था। आज चीमिंग तक को शक था कि वेन ने तमाशा खड़ा किया है।",
+      "narration_hi": "बार बार झूठ बोलने का यही नतीजा था। आज चीमिंग तक को शक था कि वेन ने तमाशा खड़ा किया है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 212,
+      "end_sec": 222,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch67_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_qiming: बार बार झूठ बोलने का यही नतीजा था। आज चीमिंग तक को शक था कि वेन ने तमाशा खड़ा किया है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch67_s31",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: बस, नाश्ता करो! चीमिंग ने एक वाक्य में मामला ख़त्म कर दिया।",
+      "narration_hi": "बस, नाश्ता करो! चीमिंग ने एक वाक्य में मामला ख़त्म कर दिया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 222,
+      "end_sec": 228,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_qiming: बस, नाश्ता करो! चीमिंग ने एक वाक्य में मामला ख़त्म कर दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch67_s32",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: मुयान भी चुप रही। वेन को वैसे भी दो बातें सुनाकर छोड़ देते। इंसाफ़ की उम्मीद कब की जा चुकी थी।",
+      "narration_hi": "मुयान भी चुप रही। वेन को वैसे भी दो बातें सुनाकर छोड़ देते। इंसाफ़ की उम्मीद कब की जा चुकी थी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 228,
+      "end_sec": 238,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch67_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_muyan: मुयान भी चुप रही। वेन को वैसे भी दो बातें सुनाकर छोड़ देते। इंसाफ़ की उम्मीद कब की जा चुकी थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch67_s33",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन परेशान था। आख़िर गड़बड़ कहाँ हुई? उसने एक और कोशिश करने की ठानी।",
+      "narration_hi": "शॉन परेशान था। आख़िर गड़बड़ कहाँ हुई? उसने एक और कोशिश करने की ठानी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch on table by Xun",
+      "start_sec": 238,
+      "end_sec": 245,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_xun: शॉन परेशान था। आख़िर गड़बड़ कहाँ हुई? उसने एक और कोशिश करने की ठानी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch67_s34",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: उधर वेन भी हार मानने वाला नहीं था। इस बार वो ऐसा ख़तरा उठाएगा कि कोई शक ही न करे।",
+      "narration_hi": "उधर वेन भी हार मानने वाला नहीं था। इस बार वो ऐसा ख़तरा उठाएगा कि कोई शक ही न करे।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch on table by Xun; Wen flushed cheek",
+      "start_sec": 245,
+      "end_sec": 254,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch67_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: उधर वेन भी हार मानने वाला नहीं था। इस बार वो ऐसा ख़तरा उठाएगा कि कोई शक ही न करे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch67_s35",
+      "cast": [
+        "su_wen",
+        "su_xun"
+      ],
+      "action": "su_wen: नाश्ते के बाद शॉन उठा तो वेन उससे पहले सीढ़ियों की तरफ़ चल दिया।",
+      "narration_hi": "नाश्ते के बाद शॉन उठा तो वेन उससे पहले सीढ़ियों की तरफ़ चल दिया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "mid stairs",
+        "su_xun": "below Wen"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 254,
+      "end_sec": 261,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, walnut stairs rising screen right. Only {'su_wen': 'mid stairs', 'su_xun': 'below Wen'}, {'su_wen': 'pale blue shirt blond', 'su_xun': 'black hoodie dark pants'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: नाश्ते के बाद शॉन उठा तो वेन उससे पहले सीढ़ियों की तरफ़ चल दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch67_s36",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वो सोच में डूबने का नाटक करते हुए धीमा पड़ गया। शॉन आगे निकलेगा तो वो गिरने का नाटक करेगा।",
+      "narration_hi": "वो सोच में डूबने का नाटक करते हुए धीमा पड़ गया। शॉन आगे निकलेगा तो वो गिरने का नाटक करेगा।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "mid stairs"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 261,
+      "end_sec": 270,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch67_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, walnut stairs rising screen right. Only {'su_wen': 'mid stairs'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वो सोच में डूबने का नाटक करते हुए धीमा पड़ गया। शॉन आगे निकलेगा तो वो गिरने का नाटक करेगा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch67_s37",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: दर्जन भर से ज़्यादा सीढ़ियाँ चढ़कर नीचे देखा तो उसके होश उड़ गए।",
+      "narration_hi": "दर्जन भर से ज़्यादा सीढ़ियाँ चढ़कर नीचे देखा तो उसके होश उड़ गए।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "mid stairs"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 270,
+      "end_sec": 276,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, walnut stairs rising screen right. Only {'su_wen': 'mid stairs'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: दर्जन भर से ज़्यादा सीढ़ियाँ चढ़कर नीचे देखा तो उसके होश उड़ गए। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch67_s38",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "su_xun: अब लौटना मुश्किल था। शॉन उसके बगल से निकलकर दो सीढ़ियाँ आगे जा चुका था।",
+      "narration_hi": "अब लौटना मुश्किल था। शॉन उसके बगल से निकलकर दो सीढ़ियाँ आगे जा चुका था।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_xun": "passing Wen",
+        "su_wen": "mid stairs"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 276,
+      "end_sec": 283,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, walnut stairs rising screen right. Only {'su_xun': 'passing Wen', 'su_wen': 'mid stairs'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: अब लौटना मुश्किल था। शॉन उसके बगल से निकलकर दो सीढ़ियाँ आगे जा चुका था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch67_s39",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन पीछे झुका। अब बड़ी दीदी भी शॉन को नहीं बचा पाएँगी।",
+      "narration_hi": "वेन पीछे झुका। अब बड़ी दीदी भी शॉन को नहीं बचा पाएँगी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "tight reaction",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "mid stairs"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 283,
+      "end_sec": 289,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, walnut stairs rising screen right. Only {'su_wen': 'mid stairs'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन पीछे झुका। अब बड़ी दीदी भी शॉन को नहीं बचा पाएँगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch67_s40",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: तभी शॉन पलटा। उसके चेहरे की मुस्कान देखते ही वेन का दिल बैठ गया।",
+      "narration_hi": "तभी शॉन पलटा। उसके चेहरे की मुस्कान देखते ही वेन का दिल बैठ गया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "medium three quarter",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_xun": "higher right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 289,
+      "end_sec": 296,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, walnut stairs rising screen right. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: तभी शॉन पलटा। उसके चेहरे की मुस्कान देखते ही वेन का दिल बैठ गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch67_s41",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "su_xun: वेन को नाटक करने का मौका ही नहीं मिला। शॉन अचानक उछला।",
+      "narration_hi": "वेन को नाटक करने का मौका ही नहीं मिला। शॉन अचानक उछला।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "eye level portrait",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_xun": "higher right",
+        "su_wen": "mid stairs"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 296,
+      "end_sec": 302,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch67_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, walnut stairs rising screen right. Only {'su_xun': 'higher right', 'su_wen': 'mid stairs'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: वेन को नाटक करने का मौका ही नहीं मिला। शॉन अचानक उछला। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch67_s42",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: उसने ज़ोर से कहा, अब जाओ! और सच में वेन को लात मार दी।",
+      "narration_hi": "उसने ज़ोर से कहा, अब जाओ! और सच में वेन को लात मार दी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414826.html",
+      "camera": "low medium",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_xun": "higher right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 302,
+      "end_sec": 309,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch67_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, walnut stairs rising screen right. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: उसने ज़ोर से कहा, अब जाओ! और सच में वेन को लात मार दी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    }
+  ]
+}
