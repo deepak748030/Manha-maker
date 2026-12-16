@@ -1,4 +1,7 @@
 # God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+
+**[Mandatory Arena start, Drive links and test prompt](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
+
 Gen Hao Shan · Hindi manhua production
 
 [Cast & relationships](projects/adopted-fake-young-master/characters/cast.json) · [Visual guide and reusable prompts](projects/adopted-fake-young-master/characters/STYLE.md) · [Character library](projects/adopted-fake-young-master/characters/anchors) · [Session instructions](AGENTS.md)

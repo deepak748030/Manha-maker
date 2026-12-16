@@ -1,4 +1,7 @@
 # Single series only: God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+
+**[Mandatory Arena start, Drive links and test prompt](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
+
 Every new chapter N automatically requires four matching files before rendering: `chapterN_beats.json`, `Chapter_N_Hindi_Narration.txt`, `Chapter_N_BeatSync_Summary.md`, `chapterN_preproduction_status.json`. Substitute N throughout. On Drive delivery verify all four in the sibling Chapter N folder; never duplicate.
 Read projects/adopted-fake-young-master/STORY.md and the recurring-cast policy in PRODUCTION_PROMPT.md every session. Use Hinglish titles and Romanized names only; no Chinese script in repository text. Only character references may enter Git as images.
 **Mandatory every session:** Before chapter or image work read `projects/adopted-fake-young-master/PRODUCTION_PROMPT.md` in full. Apply it as the user workflow, including the reference gate and batch stop. Reading these instructions is NOT a request to generate anything.
@@ -7,7 +10,7 @@ Before work check git status --short and inspect relevant folders. From projects
 ## Generation/resource limits
 - User-provided operating cap: no more than **10 image outputs and 10 audio clips per turn**. Never exceed the lower of this user cap and the platform's current cap.
 - User-provided environment budget: **2 GB RAM and 20 GB total storage**. Keep a per-project storage budget, avoid duplicating large media, and prefer manifests/checksums plus verified external storage for large assets.
-- Work in bounded batches. At a generation cap, on a failed generation, or when a result is missing/ambiguous, stop and ask a clear question before retrying or proceeding to the next batch. Regenerate only failed items after user approval. Do not regenerate successful outputs or silently skip an unresolved failure.
+- Work in bounded batches. At a generation cap, on a failed generation, or when a result is missing/ambiguous, stop and ask a clear question before retrying or proceeding to the next batch. Rendered visual rejects have standing retake approval under ARENA.md; tool failures still require confirmation. Do not regenerate successful outputs or silently skip an unresolved failure.
 - If an image/audio tool fails, record the failed item and retry count; do not count an absent result as completed. Only start the next batch after the current batch is complete or the user explicitly approves a different plan.
 
 ## Same-voice policy

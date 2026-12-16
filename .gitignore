@@ -66,3 +66,6 @@ projects/*/chapters/*/*.jpg
 *.svg
 !projects/adopted-fake-young-master/characters/anchors/*/v*/close.png
 !projects/adopted-fake-young-master/characters/anchors/*/v*/mirror.png
+
+/google_drive/
+/arena_tests/
