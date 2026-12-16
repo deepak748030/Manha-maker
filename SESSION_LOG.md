@@ -30,3 +30,7 @@ Reply: Chapter 67 B01–08 QA pass, 10 attempts, B05 retaken, B07 cropped. B09 w
 ### NakliWaaris-0C8C421168AD
 User: Continue
 Reply: Ch67 batch 2 S09–17 ready, S11 gaze corrected and cropped. S18 held for mole and watch scale. 17/42. No upload.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 03 18–20 and 23–25 ready. 23/42, redo 21–22 Wen cheek before 26. Local only.
