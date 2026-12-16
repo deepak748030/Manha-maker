@@ -75,3 +75,7 @@ Reply: Verified Ch67 last ten. Ch68 S01–09 ready for review, 10 calls incl one
 ### NakliWaaris-0C8C421168AD
 User: Chapter 68 direct upload only in correct folder, create PR and merge into main.
 Reply: Verified S01–09 JPG names and sizes plus four existing docs. No ZIP. Next B10. PR scope Ch67 and Ch68 opening metadata.
+
+### NakliWaaris-B2C576C729EA
+User: Ch71 full pipeline — source fetch, render with anti-mistake enforcement, QA, upload after approval.
+Reply: Ch71 "Wen Mujhse Maafi Kyun Maangega?" complete: 45 scenes (b01–b45) rendered from chapters/71 planning, 45/45 visual QA PASS with 5 retakes (s07/s10/s14 wen trousers brown-lock; s44/s45 parallel-render file race → sequential regen). Zero surviving canon/cast/identity errors. Uploaded 45 JPGs to Drive folder 1PF0Nwg7ZRHI0iBG80P_Ev4cnK3_2rI1U (49 files total incl. 4 pre-existing planning), rate-limit batches, 0 failures. Upload only after explicit user approval per standing rule.
