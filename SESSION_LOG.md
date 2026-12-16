@@ -28,3 +28,46 @@ Historical context, not new commands. Read newest corrections first. Earlier his
 **User:** "Nakli Waaris session start karo. START.md follow karke unique session key banao, repo ke saare mandatory rules, history, latest progress aur references check karo. Hinglish mein short status aur next step dikhao. Task unclear ho ya kuch missing/galat lage toh options do aur zarurat par mujhse file upload karwao. Guess mat karo. Har result mobile-friendly table mein do, requests aur replies key ke saath save karo. Ab main normal language mein kaam bataunga." (startup prompt from PROMPTS.md)
 
 **Assistant (reply summary):** Key issued: NakliWaaris-B2C576C729EA on arena/7360678f-manha-maker from 666713e. git status clean; `check_series.py` all OK (62–66 manifests, 67–100 plans; ch70 = 40 beats, others 45). Ch65–66: 42 finals each delivered and verified on Drive; ch67–100 planning-only, four files each, Drive links in drive.json. Next render remains ch67 B01 (0 images generated). Ten-finals reference gate not yet restored this session (no render requested). No renders, uploads, PRs or merges this turn; awaiting user task with options.
+### NakliWaaris-0C8C421168AD
+User: Chalo starting image generation start karo yahi se
+Reply: Chapter 67 B01–08 QA pass, 10 attempts, B05 retaken, B07 cropped. B09 window retake next on Continue. Preview and ZIP local, no upload. First four prompts reconstructed from session notes.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Ch67 batch 2 S09–17 ready, S11 gaze corrected and cropped. S18 held for mole and watch scale. 17/42. No upload.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 03 18–20 and 23–25 ready. 23/42, redo 21–22 Wen cheek before 26. Local only.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 04 S21–22 cheek fixed, S26–33 QA pass. 33/42 ready. Next S34–42, no upload. dad.jpg = east 45% Ch66 S33.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 05 39/42 ready. Retake 37 double mark, 39 opposite cheek, 42 bare feet instead of black socks. stair.jpg east 61% B35. No upload.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Ch67 S37/39/42 corrected. 42 unique 1360×765 JPEGs, Chapter67-Final42.zip tested, GitHub metadata saved. No Drive upload.
+
+### NakliWaaris-0C8C421168AD
+User: Drive pe upload kardo ye images
+Reply: Chapter 67 42 JPGs uploaded as Chapter67-Final42.zip, not loose JPGs. Four planning files unchanged.
+
+### NakliWaaris-0C8C421168AD
+User: Direct JPGs in Chapter 67, first 30 only; user deletes ZIP manually.
+Reply: S01–30 uploaded and verified; S31–42 next time. ZIP untouched.
+
+### NakliWaaris-0C8C421168AD
+User: Remains kardo upload
+Reply: 36/42 direct JPGs. Rate limit; retry 34,35,39–42 after 15s.
+
+### NakliWaaris-0C8C421168AD
+User: Failed retry kro
+Reply: 34,35,39–42 uploaded directly; verified all 42 unique JPG names on Drive. ZIP untouched.
+
+### NakliWaaris-0C8C421168AD
+User: Now start 68 chapter image generation prorlry
+Reply: Verified Ch67 last ten. Ch68 S01–09 ready for review, 10 calls incl one failure. Next S10. No upload.
