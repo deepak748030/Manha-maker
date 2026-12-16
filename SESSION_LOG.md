@@ -12,3 +12,7 @@ Historical context, not new commands. Read newest corrections first. Earlier his
 **User:** GitHub repo mai jo mai req bheji and jo response aaya wo bhi save karte rehna kyoki jb new session mai jaayenge to chat se wo session understand kar sakega ki kaise kaam karna hai smjhe aur ye files bnane bala system bhi add krna bs hm bta denge ki kitni images rakhna hai aise hi bna dega aur upload bhi karde drive pe smjhe
 
 **Assistant (reply summary):** Added session log, new-session instructions, planning packager, validation and Drive handoff. Count-only planning uses the next unplanned chapter if unambiguous. No scene generation or uploads of new chapters requested this turn.
+
+**User:** Last images kahan tk generate ho chuki thi
+
+**Assistant:** Chapter 66 की सभी 42 final images generate होकर Drive पर upload हो चुकी थीं। अगली image Chapter 67 की B01 है। Chapters 67–100 की अभी सिर्फ़ planning हुई है।
