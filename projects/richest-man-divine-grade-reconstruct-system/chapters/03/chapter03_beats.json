@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "manhua_id": "richest-man-divine-grade-reconstruct-system",
+  "chapter_id": "ch03",
+  "part_id": "part-1",
+  "language": "hi",
+  "narration_file": "chapters/03/Chapter_03_Hindi_Narration.txt",
+  "style_tail": "modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+  "character_core": "young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt, dark navy jeans, plain white sneakers without logos",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch03_s01",
+      "image_file": "chapters/03/scenes/ch03_s01.png",
+      "audio_file": "chapters/03/audio/ch03_b01.mp3",
+      "characters": ["shitai", "shaoyi"],
+      "outfit_state": "default",
+      "props": ["test paper with abstract handwritten answers (no readable text)", "teacher's desk"],
+      "camera_and_geography": "teacher's desk in classroom; Shitai standing behind desk holding the test paper with both hands, wide-eyed with sweat drop; students seated in rows in background; medium shot; warm afternoon light from windows on camera-left",
+      "narration": "टेस्ट पेपर हाथ में लेते ही शिताई मैम की सांसें जैसे रुक गईं। उन्हें लगा था कि श्याऊई ने कुछ भी उल्टा-पुल्टा लिख दिया होगा, पर जैसे-जैसे उनकी नजरें आंसर्स पर पड़ीं, उनके पसीने छूटने लगे। एक-एक जवाब बिल्कुल सही था, और आखिरी इंग्लिश एस्स इतना लाजवाब था कि उसे किसी मॉडल बुक में छापा जा सकता था। पूरी क्लास सांस रोके देख रही थी — कल तक जो लड़का खाली पेपर जमा करता था, आज उसने असंभव कर दिखाया था। मैम के हाथ थोड़े कांप रहे थे, जैसे उनके हाथ में इम्तिहान नहीं, कोई चमत्कार पकड़ा हो।",
+      "image_prompt": "A middle-aged Chinese female teacher (original character, consistent design): stern sharp face, dark hair in a neat tight bun, small rectangular eyeglasses, formal dark maroon blazer over white blouse — standing behind a teacher's desk holding a test paper with both hands, eyes stretched wide in disbelief, a sweat drop on her temple, students seated in blurred rows behind, warm afternoon classroom light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s01.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.0, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s01b.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.15, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch03_s02",
+      "image_file": "chapters/03/scenes/ch03_s02.png",
+      "audio_file": "chapters/03/audio/ch03_b02.mp3",
+      "characters": ["shaoyi", "jihan"],
+      "outfit_state": "default",
+      "props": ["pen returned with an easy smile"],
+      "camera_and_geography": "first-row desk; a shy girl seated looking down blushing while a standing young man in gray hoodie hands back her pen with a smile; close medium shot; warm classroom light",
+      "narration": "श्याऊई ने आराम से पेन का ढक्कन मुंह से निकाला, उसे बंद किया और पास बैठी श्याओ जिहान को लौटा दिया। वो शर्म से लाल हो चुकी थी। श्याऊई ने मुस्कुराकर कहा, 'शुक्रिया, तुम्हारा पेन काफी लकी है।' जिहान ने बहुत धीमी और प्यारी आवाज में कहा, 'नहीं, शुक्रिया की कोई बात नहीं।' उसकी आवाज सुनकर श्याऊई को अपने दोस्त ली हुई चुन पर गुस्सा आया — वो उसे बदसूरत बत्तख कहता था। भाई, ऐसी आवाज तो किसी परी की ही हो सकती है! झुकी पलकें और गालों की लाली देखकर श्याऊई का मन किया कि समय यहीं थम जाए।",
+      "image_prompt": "Classroom first row: a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt — handing a pen back with an easy warm smile to a shy teenage Chinese girl (original character, consistent design): long straight dark hair, oversized round glasses, loose navy school uniform — who sits looking down with blushing cheeks, warm classroom light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s02.png", "fx": 0.45, "fy": 0.45, "zoom0": 1.0, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s02b.png", "fx": 0.5, "fy": 0.42, "zoom0": 1.12, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch03_s03",
+      "image_file": "chapters/03/scenes/ch03_s03.png",
+      "audio_file": "chapters/03/audio/ch03_b03.mp3",
+      "characters": ["jihan", "shaoyi", "shitai"],
+      "outfit_state": "default",
+      "props": ["blackboard with abstract chalk strokes (no readable text)", "open textbooks"],
+      "camera_and_geography": "classroom wide from middle rows: girl writing on big blackboard at front; in the back corner a boy flipping book pages rapidly; teacher mid-lesson; warm daylight through big windows",
+      "narration": "मैम ने राहत भरी नजरों से श्याऊई को देखा और क्लास शुरू की। उन्होंने श्याओ जिहान से कहा कि वह श्याऊई का एस्स ब्लैकबोर्ड पर लिखे, ताकि सब उसे देख सकें। क्लास में टीचर पढ़ा रही थीं, पर पीछे कोने में श्याऊई फिर से किताबों के पन्ने सरसर पलटने लगा। इस बार टीचर ने उसे टोका नहीं — उनके चेहरे पर एक अजीब सा गर्व था, जैसे कोई शेर अपने शावक को दौड़ता देख रहा हो। ब्लैकबोर्ड पर श्याऊई के शब्द उतर रहे थे और जिहान की कलम हवा में नाच रही थी।",
+      "image_prompt": "Classroom wide interior: a shy teenage Chinese girl (original character, consistent design): long straight dark hair, oversized round glasses, loose navy school uniform — writing abstract chalk strokes on a big green blackboard (no readable text) at the front, while in the far back corner a young Chinese man (short messy black hair with side-swept fringe, light gray zip-up hoodie) rapidly flips textbook pages at his desk, a middle-aged female teacher with a tight bun and rectangular eyeglasses teaching mid-lesson with a proud expression, warm daylight through big windows, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s03.png", "fx": 0.55, "fy": 0.45, "zoom0": 1.0, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s03b.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.18, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch03_s04",
+      "image_file": "chapters/03/scenes/ch03_s04.png",
+      "audio_file": "chapters/03/audio/ch03_b04.mp3",
+      "characters": ["shaoyi", "shitai"],
+      "outfit_state": "default",
+      "props": ["office desk with papers", "sunlight through window"],
+      "camera_and_geography": "teachers' office; Shitai seated behind her desk asking directly; Shaoyi standing relaxed and smiling across the desk; afternoon sun through window on camera-right; two-shot medium",
+      "narration": "बेल बजते ही मैम ने श्याऊई को ऑफिस में बुलाया। वहां उन्होंने सीधा सवाल किया, 'श्याऊई, सच-सच बताओ — तुम्हारी इंग्लिश इतनी बेहतर कैसे हो गई? तुम तो मुझसे भी अच्छी इंग्लिश बोल रहे थे।' श्याऊई ने मुस्कुराकर कहा, 'मैम, यह आपकी मेहनत है और थोड़ा मेरा सुपर दिमाग। मेरी मेमोरी अब इतनी तेज है कि मैं चाहकर भी कुछ नहीं भूल पाता।' मैम हंस भी रही थीं और हैरान भी। ऑफिस की खिड़की से आती धूप में उनकी आंखों में एक सवाल और भी था — यह बदलाव रातोंरात कैसे हुआ?",
+      "image_prompt": "Teachers' office: a middle-aged Chinese female teacher (original character, consistent design): stern sharp face, dark hair in a neat tight bun, small rectangular eyeglasses, formal dark maroon blazer over white blouse — seated behind her desk asking a direct question with curious raised eyebrows, while a young Chinese man (short messy black hair with side-swept fringe, light gray zip-up hoodie over white t-shirt) stands across the desk relaxed and smiling, afternoon sunlight through a window on the right, papers on desk, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s04.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.0, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s04b.png", "fx": 0.5, "fy": 0.4, "zoom0": 1.12, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch03_s05",
+      "image_file": "chapters/03/scenes/ch03_s05.png",
+      "audio_file": "chapters/03/audio/ch03_b05.mp3",
+      "characters": ["dong", "shaoyi"],
+      "outfit_state": "default",
+      "props": ["periodic table chart on wall (abstract grid of colored cells, no readable text)"],
+      "camera_and_geography": "teachers' office; a short sly-eyed male teacher pointing sourly at a periodic table chart on the wall; Shaoyi turning to face him calmly; medium shot; tense mood",
+      "narration": "तभी पास से एक कड़वी आवाज आई, 'बड़ी-बड़ी डींगे हांकने से जुबान नहीं कटती क्या? अगर याददाश्त इतनी ही तेज है, तो यह पीरियडिक टेबल दस मिनट में याद करके दिखाओ!' बिना पीछे मुड़े श्याऊई समझ गया — यह केमिस्ट्री टीचर डोंग जिंगजिंग है। नाम भले ही जिंगजिंग था, पर यह पूरा आदमी था — सवा पांच फुट का कद, छोटी-छोटी चालाक आंखें और दूसरों को नीचा दिखाने की आदत। श्याऊई ने पलटकर कहा, 'ठीक है, शर्त मंजूर — पर एक बदलाव के साथ। अगर मैंने इसे पांच मिनट में सुना दिया, तो आपको पूरी क्लास के सामने गाना गाना पड़ेगा।'",
+      "image_prompt": "Teachers' office: a middle-aged Chinese male chemistry teacher (original character, consistent design): short stature about 5 feet 5 inches, small sly narrow eyes, thinning short black hair combed sideways, cheap gray short-sleeve shirt with a loosened striped tie, condescending sour expression — pointing accusingly at a periodic table chart on the wall (a grid of small colored cells, no readable text), while a young Chinese man (short messy black hair with side-swept fringe, light gray zip-up hoodie) turns to face him with a calm confident look, tense office atmosphere, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s05.png", "fx": 0.55, "fy": 0.45, "zoom0": 1.0, "motion": "push_in", "weight": 0.34},
+        {"image_file": "chapters/03/scenes/ch03_s05b.png", "fx": 0.45, "fy": 0.45, "zoom0": 1.1, "motion": "pull_out", "weight": 0.33},
+        {"image_file": "chapters/03/scenes/ch03_s05c.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.2, "motion": "push_in", "weight": 0.33}
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch03_s06",
+      "image_file": "chapters/03/scenes/ch03_s06.png",
+      "audio_file": "chapters/03/audio/ch03_b06.mp3",
+      "characters": ["shaoyi", "dong"],
+      "outfit_state": "default",
+      "props": ["periodic table chart (abstract colored grid, no readable text)", "phone timer glow (no readable text)"],
+      "camera_and_geography": "office; Shaoyi glancing at the wall chart for only one second in casual profile, chart visible at frame edge; then handing it back; bright office light",
+      "narration": "डोंग जिंगजिंग को लगा कि श्याऊई हवा में बातें कर रहा है। इज्जत बचाने के लिए उसने दस मिनट घटाकर पांच मिनट कर दिए और शर्त मान ली। उसने फोन निकाला, टाइमर चालू किया — 'चलो, चार मिनट इक्यावन सेकंड बचे हैं, शुरू हो जाओ!' श्याऊई ने हिकारत भरी नजर डाली और बस एक सेकंड के लिए उस चार्ट को देखा। उसका दिमाग उस वक्त किसी हाई स्पीड स्कैनर की तरह काम कर रहा था। अगले ही पल उसने वो चार्ट डोंग के हाथ में वापस थमा दिया।",
+      "image_prompt": "Teachers' office: a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie — glancing sideways at a periodic table chart on the wall (a grid of small colored cells, no readable text) for only one second with a cool dismissive look, one hand casually extending the chart back toward a short sly-eyed male teacher in a gray shirt whose hand holds a phone with a glowing timer screen (no readable text), bright office light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s06.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.05, "motion": "pull_out", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s06b.png", "fx": 0.5, "fy": 0.4, "zoom0": 1.15, "motion": "push_in", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch03_s07",
+      "image_file": "chapters/03/scenes/ch03_s07.png",
+      "audio_file": "chapters/03/audio/ch03_b07.mp3",
+      "characters": ["shaoyi", "dong"],
+      "outfit_state": "default",
+      "props": [],
+      "camera_and_geography": "office; Shaoyi standing calm reciting with eyes half closed and fingers subtly counting; Dong mid-laugh freezing as color drains from his face; sound-echo mood",
+      "narration": "डोंग जोर से हंसा, 'क्या हुआ? घबरा गए? अक्षरों की पहचान भी नहीं हो रही क्या?' श्याऊई ने शांति से कहा, 'टीचर डोंग, जल्दी मत कीजिए। टाइमर देखिए और अब मेरा सुनना शुरू कीजिए।' इससे पहले कि वो कुछ और बोल पाता, श्याऊई की आवाज पूरे ऑफिस में गूंजने लगी — 'हाइड्रोजन, हीलियम, लिथियम, बेरिलियम, बोरॉन, कार्बन, नाइट्रोजन, ऑक्सीजन, फ्लोरीन, निऑन...' शब्द गोलियों की तरह निकल रहे थे और डोंग जिंगजिंग का चेहरा धीरे-धीरे सफेद पड़ने लगा।",
+      "image_prompt": "Teachers' office: a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie — standing calm and composed reciting from memory with eyes half closed and one hand subtly counting on his fingers, voice echoing mood with soft radial light lines, while a short sly-eyed male chemistry teacher in a gray shirt freezes mid-laugh with his face turning pale, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s07.png", "fx": 0.5, "fy": 0.42, "zoom0": 1.0, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s07b.png", "fx": 0.5, "fy": 0.42, "zoom0": 1.15, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch03_s08",
+      "image_file": "chapters/03/scenes/ch03_s08.png",
+      "audio_file": "chapters/03/audio/ch03_b08.mp3",
+      "characters": ["dong", "shaoyi"],
+      "outfit_state": "default",
+      "props": ["phone timer on desk (glowing screen, no readable text)"],
+      "camera_and_geography": "wide office shot: the short sly-eyed teacher standing statue-like frozen mid-room, the young man standing calm and smiling opposite; clock-tense mood; even office lighting",
+      "narration": "गिनती बढ़ती जा रही थी — एक, पांच, दस... शुरुआत में किसी को कुछ समझ नहीं आया, पर जैसे-जैसे एक-एक तत्व श्याऊई की जुबान से गोलियों की तरह निकल रहा था, डोंग जिंगजिंग के चेहरे की हवाइयां उड़ने लगीं। दो मिनट के अंदर श्याऊई ने पूरे एक सौ अठारह तत्व बिना एक भी गलती के सुना दिए। वो डोंग जिंगजिंग जो उसे हमेशा नालायक समझता था, आज बुत बना खड़ा था। उसे यकीन नहीं हो रहा था कि जिस लड़के को केमिस्ट्री में चालीस नंबर आते थे, उसने एक नजर में पूरी पीरियडिक टेबल रट ली।",
+      "image_prompt": "Wide teachers' office shot: a middle-aged Chinese male chemistry teacher (original character, consistent design): short stature about 5 feet 5 inches, small sly narrow eyes, thinning short black hair combed sideways, cheap gray short-sleeve shirt with loosened striped tie — standing statue-like frozen in the middle of the room with wide disbelieving eyes and a pale face, while opposite him a young Chinese man (short messy black hair with side-swept fringe, light gray zip-up hoodie) stands perfectly calm with a small confident smile, a phone with a glowing timer face on the desk (no readable text), tense silent atmosphere, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s08.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.0, "motion": "push_in", "weight": 0.34},
+        {"image_file": "chapters/03/scenes/ch03_s08b.png", "fx": 0.5, "fy": 0.42, "zoom0": 1.15, "motion": "pull_out", "weight": 0.33},
+        {"image_file": "chapters/03/scenes/ch03_s08c.png", "fx": 0.45, "fy": 0.45, "zoom0": 1.1, "motion": "push_in", "weight": 0.33}
+      ]
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch03_s09",
+      "image_file": "chapters/03/scenes/ch03_s09.png",
+      "audio_file": "chapters/03/audio/ch03_b09.mp3",
+      "characters": ["dong", "shaoyi"],
+      "outfit_state": "default",
+      "props": ["office door threshold"],
+      "camera_and_geography": "office doorway; the short sly-eyed teacher running out and stumbling at the threshold with flailing arms, comedic motion lines; then the young man leaning at the door frame calling after him",
+      "narration": "श्याऊई ने चुटकी लेते हुए कहा, 'सॉरी टीचर डोंग, पर अब मैं आपके गाने का इंतजार कर रहा हूं।' डोंग ने बहस करने की कोशिश की, पर श्याऊई के जवाब में कोई गलती थी ही नहीं। इज्जत बचाने के लिए वो झेपते हुए बोला, 'पीरियडिक टेबल रटने से कोई कलेक्टर नहीं बन जाता... एंट्रेंस एग्जाम में और भी बहुत कुछ आता है!' और मुंह लेकर ऑफिस से बाहर भागने लगा। श्याऊई ने पीछे से आवाज लगाई, 'टीचर डोंग, क्या आपको गाने के बोल लिखकर दे दूं?' डोंग दहलीज पर लड़खड़ा गया। उसे भागते देख श्याऊई के चेहरे पर टेढ़ी मुस्कान आ गई — यह वही आदमी था जो बात-बात पर उसके घर फोन मिलाता था।",
+      "image_prompt": "Office doorway: a middle-aged Chinese male chemistry teacher (original character, consistent design): short stature about 5 feet 5 inches, small sly narrow eyes, thinning short black hair combed sideways, cheap gray short-sleeve shirt with loosened striped tie — running out of the office and stumbling clumsily at the door threshold with flailing arms and an embarrassed flustered face, comedic motion lines, papers fluttering, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s09.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.05, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s09b.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.12, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch03_s10",
+      "image_file": "chapters/03/scenes/ch03_s10.png",
+      "audio_file": "chapters/03/audio/ch03_b10.mp3",
+      "characters": ["shitai", "shaoyi"],
+      "outfit_state": "default",
+      "props": ["thick random book held up for a live test"],
+      "camera_and_geography": "office; Shitai standing holding up a thick book with narrowed suspicious eyes; Shaoyi reading the shown page calmly; then her stunned close-up",
+      "narration": "पर असली खलनायक तो अभी ऑफिस में ही थी — होमरूम टीचर शिताई मैम। उन्होंने श्याऊई को शक भरी नजरों से देखा, 'सच बता रैस्कल, तूने इसे पहले से रट रखा था ना?' जब श्याऊई ने मना किया, तो मैम ने उसका लाइव टेस्ट लिया। उन्होंने कोई भी रैंडम किताब उठाई और श्याऊई को एक पेज पढ़ने को दिया। पांच मिनट बाद उनकी आंखें फटी की फटी रह गईं — यह सच था। श्याऊई जो एक बार देख लेता, वह दिमाग में छप जाता। मैम को उस पर गुस्सा भी आ रहा था और प्यार भी — वो सोचने लगीं, इस गधे के पास इतना दिमाग था, तो इसने पहले पढ़ाई क्यों नहीं की?",
+      "image_prompt": "Teachers' office: a middle-aged Chinese female teacher (original character, consistent design): stern sharp face, dark hair in a neat tight bun, small rectangular eyeglasses, formal dark maroon blazer — holding up a thick hardcover book toward a young Chinese man (short messy black hair with side-swept fringe, light gray zip-up hoodie) with narrowed suspicious testing eyes, while he looks at the shown page with a calm quick-read expression, office shelves blurred behind, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s10.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.0, "motion": "push_in", "weight": 0.34},
+        {"image_file": "chapters/03/scenes/ch03_s10b.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.12, "motion": "pull_out", "weight": 0.33},
+        {"image_file": "chapters/03/scenes/ch03_s10c.png", "fx": 0.5, "fy": 0.4, "zoom0": 1.15, "motion": "push_in", "weight": 0.33}
+      ]
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch03_s11",
+      "image_file": "chapters/03/scenes/ch03_s11.png",
+      "audio_file": "chapters/03/audio/ch03_b11.mp3",
+      "characters": ["shitai", "shaoyi"],
+      "outfit_state": "default",
+      "props": ["a mountain of books and notes stacked on a desk"],
+      "camera_and_geography": "office desk: Shitai stacking a big mountain of books and notes with a stern raised finger; then corridor/class door: Shaoyi carrying the huge stack taller than his head; determined mood",
+      "narration": "अब सिर्फ चार दिन बचे थे। मैम ने तुरंत डेस्क से किताबों और नोट्स का एक पहाड़ खड़ा कर दिया, 'यह सब घर ले जाओ और घोट कर पी जाओ। अगर समझ न आए तो मुझे फोन करो। इन चार दिनों में तुम्हें सोना नहीं है — बस पढ़ना है, वरना मैं तुम्हें फेल करके अगले साल फिर यहीं बैठा दूंगी।' बेल बजी और श्याऊई किताबों का ढेर उठाकर क्लास में पहुंचा। उसकी पीठ पर किताबों का बोझ था, पर दिमाग में चार दिन का पूरा प्लान बन चुका था। यह पहाड़ बोझ नहीं, एग्जाम जीतने का हथियार था।",
+      "image_prompt": "Teachers' office: a middle-aged Chinese female teacher (original character, consistent design): stern sharp face, dark hair in a neat tight bun, small rectangular eyeglasses, formal dark maroon blazer — stacking a tall mountain of textbooks and notes on her desk with a stern raised finger giving strict orders, warm office light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s11.png", "fx": 0.55, "fy": 0.5, "zoom0": 1.0, "motion": "push_in", "weight": 0.34},
+        {"image_file": "chapters/03/scenes/ch03_s11b.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.12, "motion": "pull_out", "weight": 0.33},
+        {"image_file": "chapters/03/scenes/ch03_s11c.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.18, "motion": "push_in", "weight": 0.33}
+      ]
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch03_s12",
+      "image_file": "chapters/03/scenes/ch03_s12.png",
+      "audio_file": "chapters/03/audio/ch03_b12.mp3",
+      "characters": ["dong", "shaoyi", "mom"],
+      "outfit_state": "default",
+      "props": [],
+      "camera_and_geography": "classroom front: the short sly-eyed teacher singing awkwardly with closed eyes; wide class shot of students cheering and swaying; comedic embarrassed mood",
+      "narration": "क्लास में डोंग जिंगजिंग पहले से मौजूद थे। उन्होंने श्याऊई को इग्नोर करने की कोशिश की, पर श्याऊई कहां मानने वाला था — उसने मुस्कुराकर कहा, 'टीचर डोंग, मर्द की जुबान की कीमत होती है।' डोंग ने मन ही मन सौ गालियां दी होंगी, पर क्लास के सामने मुस्कुराकर बोला, 'बच्चों, चार दिन बाद आपका एग्जाम है... इसलिए आज मैं आपके लिए गाना गाऊंगा!' और फिर शुरू हुआ वो अजीब सा गाना। क्लास झूम रही थी, पर सब जानते थे कि यह डोंग की मजबूरी थी। उधर मैम ने श्याऊई की मम्मी को फोन लगाया। टीचर की तारीफें सुनकर मां सन्न रह गईं — उन्हें लगा वो कोई सपना देख रही हैं।",
+      "image_prompt": "Classroom front: a middle-aged Chinese male chemistry teacher (original character, consistent design): short stature about 5 feet 5 inches, small sly narrow eyes, thinning short black hair combed sideways, cheap gray short-sleeve shirt with loosened striped tie — standing awkwardly singing with his eyes squeezed shut and mouth open mid-note, deeply embarrassed red cheeks, comic sweat drops, while students in navy uniforms in the foreground turn with amused expressions, warm classroom light, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s12.png", "fx": 0.5, "fy": 0.42, "zoom0": 1.0, "motion": "push_in", "weight": 0.5},
+        {"image_file": "chapters/03/scenes/ch03_s12b.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.1, "motion": "pull_out", "weight": 0.5}
+      ]
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch03_s13",
+      "image_file": "chapters/03/scenes/ch03_s13.png",
+      "audio_file": "chapters/03/audio/ch03_b13.mp3",
+      "characters": ["shaoyi"],
+      "outfit_state": "default",
+      "props": ["small open box with broken clay and porcelain antique shards", "kitchen pots and steam"],
+      "camera_and_geography": "home living room evening: Shaoyi at the coffee table with a small open box of broken antique shards, eyes sparkling with faint blue glow; close-up of hands over the shards with holographic scan-lines; then kitchen stove scene with night-blue window",
+      "narration": "दिन भर में श्याऊई ने हाई स्कूल का आधा सिलेबस खत्म कर लिया था। घर पहुंचा तो कॉफी टेबल के छोटे बक्से में मिट्टी के टूटे पुराने टुकड़े दिखे — पापा का चार रुपये वाला एंटीक शौक। उन्हें देखते ही श्याऊई की आंखें चमक उठीं — उसके पास डिसेंबली और रिकंस्ट्रक्शन सिस्टम था! यह तो पैसा छापने की मशीन है! टुकड़े एक ही काल के थे। श्याऊई ने बक्सा चुपके से कमरे में छिपाया और मम्मी-पापा के लिए चार डिश बना दीं। टीचर की तारीफें सुनकर मां-बाप सन्न थे — अब घर में उसकी इज्जत पापा से भी ज्यादा होने वाली थी। पर असली खेल तो आधी रात को था, जब ये टूटे टुकड़े असली खजाने में बदलेंगे — कहानी अभी बाकी है।",
+      "image_prompt": "Home living room at evening: a young Chinese man about 19 years old (original character, consistent design): slim athletic build, short messy black hair with side-swept fringe, dark brown eyes, light gray zip-up hoodie worn open over a plain white t-shirt — crouching at a coffee table with a small open wooden box filled with broken clay and porcelain antique shards, his eyes sparkling with wonder reflecting a faint blue holographic glow, cozy warm home lamplight, modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading, cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark",
+      "sub_shots": [
+        {"image_file": "chapters/03/scenes/ch03_s13.png", "fx": 0.5, "fy": 0.5, "zoom0": 1.0, "motion": "push_in", "weight": 0.34},
+        {"image_file": "chapters/03/scenes/ch03_s13b.png", "fx": 0.5, "fy": 0.55, "zoom0": 1.18, "motion": "pull_out", "weight": 0.33},
+        {"image_file": "chapters/03/scenes/ch03_s13c.png", "fx": 0.5, "fy": 0.45, "zoom0": 1.1, "motion": "push_in", "weight": 0.33}
+      ]
+    }
+  ]
+}
