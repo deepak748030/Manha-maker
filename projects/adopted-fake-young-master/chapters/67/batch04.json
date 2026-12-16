@@ -1,0 +1,144 @@
+{
+  "session": "NakliWaaris-0C8C421168AD",
+  "calls": [
+    {
+      "raw": "google_drive/b21v2.jpg",
+      "sha": "090ae0311627dbf9f3870578cf1b9391b47890fe76f1dff56141594af794eede",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_bainian/v01/close.png": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c",
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b20v2.jpg": "3d357dd957174f0a73aff13fafeaa779ffd51dac861ffe581da0a4b751cf21a6",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_bainian': 'center back', 'su_wen': 'near right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_bainian: उसने वेन पर उँगली तानी। अच्छा! सबूत भी शॉन की जेब में रख दिया था? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Pointing; frontal cheek screen left",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s21.jpg",
+      "final_sha": "ef633eedad90c1fd0daba1945a423d28cfa8d73847704f4b4267d52252fdc834"
+    },
+    {
+      "raw": "google_drive/b22v2.jpg",
+      "sha": "03c37353330d36063f86b4a1c52b5f836122b57d2e6e7bcef9613ceaeaee594b",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390",
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b04.jpg": "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_muyan': 'back left', 'su_wen': 'near right'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_muyan: मुयान ने वेन को घूरा। एक ही चाल कितनी बार चलोगे? ज़रा भी शर्म नहीं आती? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Reprimand; frontal cheek screen left",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s22.jpg",
+      "final_sha": "0760e6969ca1dbc705555744d0d39c9cc5358297b5f2439a1b3f4de3338f2437"
+    },
+    {
+      "raw": "google_drive/b26.jpg",
+      "sha": "45460bd8d0d1c26d91b7e1cd38220c20bcafef876852f16c3ed62cdf50f4f795",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97",
+        "google_drive/b02.jpg": "9ff1f24f88306d79431039b208208275baf2aa23335a74bb268c2c80793a0080"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: उसकी आँखें भर आईं। माँ, इस बार झूठ नहीं बोला। रहने दो, मेरी वजह से सब परेशान हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Tears cheek left mother supporting",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s26.jpg",
+      "final_sha": "bb6fcba6b211b0e497efad6633a95ca0f602ec8f861d583cf8419226eac03c4a"
+    },
+    {
+      "raw": "google_drive/b27.jpg",
+      "sha": "13aa2c4c020ca27446bac0e6b191bd8b0edfe958540f0b41742e888809eb6d70",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c",
+        "google_drive/b02.jpg": "9ff1f24f88306d79431039b208208275baf2aa23335a74bb268c2c80793a0080"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान बोलीं, ऐसे कैसे छोड़ दूँ? अभी रिकॉर्डिंग देखते हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Firm demand gaze left",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s27.jpg",
+      "final_sha": "37b1e42aca2ee19069c143570336d799a52190022194270c61f7eeae3e1a7907"
+    },
+    {
+      "raw": "google_drive/b28.jpg",
+      "sha": "8375c36cd0371bef8012ff22d07d56ec5538a3fccc79eebd169a2def4fe49058",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_bainian/v01/close.png": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c",
+        "google_drive/b16.jpg": "d630a5ccc55f5c1f927ee10a9f2e010330c2ea4970d741e74af169f039e1fc2a"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_bainian: बाइनियन ने दलिये का घूँट लिया। पिछली बार कैमरे बंद हुए थे, फिर चालू ही नहीं हुए। वेन को ये पता था। अब सबूत नहीं है तो जो चाहे कह सकता है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Sage sweater bowl sip",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s28.jpg",
+      "final_sha": "bc736ef03eb145f72229bbe1e11c1ac9e493fa72fa4cbb46af139a89cad8849f"
+    },
+    {
+      "raw": "google_drive/b29.jpg",
+      "sha": "ccf01168e76aa06eb343694122e003cd358e23d6d229beb63b0ee2756018848f",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b25.jpg": "c8802ef80ce6e82b563339509819ab126c75099a309880472d12ee71237dabcb"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन को पहली बार कैमरे बंद होने का इतना अफ़सोस हुआ। क्या मार भी बेकार गई? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Tear flushed screen left",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s29.jpg",
+      "final_sha": "4cdbfad79019f558974b89c5cb61e78e495fb285db85edcac73320c9b5b3c7dd"
+    },
+    {
+      "raw": "google_drive/b30.jpg",
+      "sha": "51a5525a018197e447a2e138b8705b708ecc0561270c0054e55b883ff74e2459",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9",
+        "google_drive/dad.jpg": "7bc63e1517de6c90e69a2200eca280be32d222d60d7eb7e07ce516b488434d7d"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_qiming: बार बार झूठ बोलने का यही नतीजा था। आज चीमिंग तक को शक था कि वेन ने तमाशा खड़ा किया है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Suspicious glance",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s30.jpg",
+      "final_sha": "a5c26886e979f7861b1bc1ff8fa20a727456c57d1e334a1eb17e90fbe9089875"
+    },
+    {
+      "raw": "google_drive/b31.jpg",
+      "sha": "53a0f7bbdab9f7fdf5917100cf2469d8ece30700d3ac16879250ee5bae8defc2",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9",
+        "google_drive/dad.jpg": "7bc63e1517de6c90e69a2200eca280be32d222d60d7eb7e07ce516b488434d7d"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_qiming: बस, नाश्ता करो! चीमिंग ने एक वाक्य में मामला ख़त्म कर दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Stern order tight",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s31.jpg",
+      "final_sha": "628459bcb720af132c161c88b9111638fdb4f1e47932a400bcab104d59d1145b"
+    },
+    {
+      "raw": "google_drive/b32.jpg",
+      "sha": "d6ffe2a7fd307da38060ab23c0be729bab10c55c36e2b59d950ba65de68dae71",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390",
+        "google_drive/b04.jpg": "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_muyan: मुयान भी चुप रही। वेन को वैसे भी दो बातें सुनाकर छोड़ देते। इंसाफ़ की उम्मीद कब की जा चुकी थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Resigned silence",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s32.jpg",
+      "final_sha": "6eddf1f3e0333bed6edd0c6fe4e74b136944bc44a220e3207c8b2eefbb88b46f"
+    },
+    {
+      "raw": "google_drive/b33.jpg",
+      "sha": "ba39b00abaa4bcb908a09483db862dedaabfff7b0e63855a0d049825b000e80e",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "google_drive/b19v2.jpg": "38b9b726b65a966870fc60ad902223db412963e5087fda29f97e3f364ade5d3d"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch on table by Xun. Convey through gesture and gaze, no lettering: su_xun: शॉन परेशान था। आख़िर गड़बड़ कहाँ हुई? उसने एक और कोशिश करने की ठानी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Thinking mole screen right",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s33.jpg",
+      "final_sha": "ede92a5dc38a89f6662e5237bde7057a8eb21cfe702742cc49796f9a3d53a8cf"
+    }
+  ],
+  "next": "34",
+  "uploaded": false,
+  "user_approved": false
+}
