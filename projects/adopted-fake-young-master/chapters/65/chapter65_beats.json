@@ -1679,7 +1679,34 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming watches porcelain shards fall. Qiming sore nose. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming watches porcelain shards fall. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            },
+            {
+              "key": "j",
+              "path": "/tmp/shelf65.jpg",
+              "sha256": "3acaaeb34e763919f5e99491d57e68671e0af9bb77dc8cb84dec97bd2b2e0ea1"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Broken blue porcelain and amber glass; father stunned.",
+          "bytes": 217583,
+          "sha256": "24314a37a058cd5f1c90342908334b1146d6f83f42617bd55c27b81d8adbe7d1",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming watches porcelain shards fall. Qiming sore nose. No text, extras, logos, gore or devices. Broken blue porcelain and amber glass; father stunned."
+        }
+      ]
     },
     {
       "beat_id": "b28",
@@ -1712,7 +1739,39 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming gestures urgently. Qiming sore nose. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming gestures urgently. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Father gestures left, daughter startled, marble visible.",
+          "bytes": 227795,
+          "sha256": "5cf54c8e4bc0560d5092410145c59a3f3750a05d027e8ecb0c12e9cd785ad7bb",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming gestures urgently. Qiming sore nose. No text, extras, logos, gore or devices. Father gestures left, daughter startled, marble visible."
+        }
+      ]
     },
     {
       "beat_id": "b29",
@@ -1745,7 +1804,34 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_xinrou': 'near stairs right'}. {'su_xun': 'black hoodie dark trousers', 'su_xinrou': 'chestnut bun navy pajamas'}. su_xun halts sister with glare. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_xinrou': 'near stairs right'}. {'su_xun': 'black hoodie dark trousers', 'su_xinrou': 'chestnut bun navy pajamas'}. su_xun halts sister with glare. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Xun shouting left, sister frozen right; slight wall crack variation.",
+          "bytes": 224290,
+          "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_xinrou': 'near stairs right'}. {'su_xun': 'black hoodie dark trousers', 'su_xinrou': 'chestnut bun navy pajamas'}. su_xun halts sister with glare. No text, extras, logos, gore or devices. Xun shouting left, sister frozen right; slight wall crack variation."
+        }
+      ]
     },
     {
       "beat_id": "b30",
@@ -1778,7 +1864,39 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming father laments sister looks away. Qiming sore nose. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming father laments sister looks away. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Sore nose and lament, daughter looks away.",
+          "bytes": 189802,
+          "sha256": "aa7d88149aa10226991ac7a428a48ab68b706d24d6b2e1f888d24a99fcff0095",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming father laments sister looks away. Qiming sore nose. No text, extras, logos, gore or devices. Sore nose and lament, daughter looks away."
+        }
+      ]
     },
     {
       "beat_id": "b31",
@@ -1811,7 +1929,39 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan asks in disbelief. Qiming sore nose. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan asks in disbelief. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "c",
+              "path": "/tmp/c65.jpg",
+              "sha256": "b871aef3ad50f91b3853e0484631f520521e26e17a6a0b422d15d87a531c8e3d"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Mother leans toward seated father; rose and charcoal piping.",
+          "bytes": 207572,
+          "sha256": "467495e04c82a966c69ebc66ad3ea9fdef59bbf5f0841f9fadb79d81ecaa99bf",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan asks in disbelief. Qiming sore nose. No text, extras, logos, gore or devices. Mother leans toward seated father; rose and charcoal piping."
+        }
+      ]
     },
     {
       "beat_id": "b32",
@@ -1844,7 +1994,34 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming points blame at third daughter. Qiming sore nose. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming points blame at third daughter. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "m",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s28.jpg",
+              "sha256": "5cf54c8e4bc0560d5092410145c59a3f3750a05d027e8ecb0c12e9cd785ad7bb"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Cropped 790x444+490+0 to avoid unsupported change to armchair; accusing gesture reads.",
+          "bytes": 145264,
+          "sha256": "a80b74f31647f600394cfcd89c0ffa8092ae98a74b949b2d6dc14b2dbb4b0548",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming points blame at third daughter. Qiming sore nose. No text, extras, logos, gore or devices. Cropped 790x444+490+0 to avoid unsupported change to armchair; accusing gesture reads."
+        }
+      ]
     },
     {
       "beat_id": "b33",
@@ -1877,7 +2054,39 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_xinrou': 'near stairs right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xinrou': 'chestnut bun navy pajamas'}. qin_xinlan studies third daughter. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_xinrou': 'near stairs right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xinrou': 'chestnut bun navy pajamas'}. qin_xinlan studies third daughter. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "c",
+              "path": "/tmp/c65.jpg",
+              "sha256": "b871aef3ad50f91b3853e0484631f520521e26e17a6a0b422d15d87a531c8e3d"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Mother questions daughter, correct eyelines.",
+          "bytes": 169971,
+          "sha256": "0e2740d7e3d6cff450ff94a2cc2772e9195088c198a5c2cce2b632111e2c7855",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_xinrou': 'near stairs right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xinrou': 'chestnut bun navy pajamas'}. qin_xinlan studies third daughter. No text, extras, logos, gore or devices. Mother questions daughter, correct eyelines."
+        }
+      ]
     },
     {
       "beat_id": "b34",
@@ -1907,7 +2116,29 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou clenches fist remembering warning. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou clenches fist remembering warning. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Clenched fist and angry expression; crop 1090x613+200+0 reduces empty floor.",
+          "bytes": 142663,
+          "sha256": "c051d0a66fdeb5e293956fb2a1e943d4e20078c18c50ca02f7c9c996b7dd47a9",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou clenches fist remembering warning. No text, extras, logos, gore or devices. Clenched fist and angry expression; crop 1090x613+200+0 reduces empty floor."
+        }
+      ]
     },
     {
       "beat_id": "b35",
@@ -1940,7 +2171,34 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right', 'su_xun': 'left facing right'}. {'su_xinrou': 'chestnut bun navy pajamas', 'su_xun': 'black hoodie dark trousers'}. su_xinrou tries to intervene. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right', 'su_xun': 'left facing right'}. {'su_xinrou': 'chestnut bun navy pajamas', 'su_xun': 'black hoodie dark trousers'}. su_xinrou tries to intervene. No text, extras, logos, gore or devices. Full warm color only. Use B18 and B33 to lock navy button pajamas with ivory piping, no blazer, no monochrome. Keep stop gesture and broken marble.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "n",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s29.jpg",
+              "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Desaturated characters and blazer instead of navy pajamas.",
+          "bytes": 217802,
+          "sha256": "3f92b694285b3b217f80090e805ce1d2cfbd10026a2202642be89a4ad6b8c54a",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right', 'su_xun': 'left facing right'}. {'su_xinrou': 'chestnut bun navy pajamas', 'su_xun': 'black hoodie dark trousers'}. su_xinrou tries to intervene. No text, extras, logos, gore or devices. Desaturated characters and blazer instead of navy pajamas."
+        }
+      ]
     },
     {
       "beat_id": "b36",
@@ -1970,7 +2228,29 @@
         "first half push 6% focal face",
         "second half ease out to context"
       ],
-      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun opens empty palms bat resting on floor. No text, extras, logos, gore or devices."
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun opens empty palms bat resting on floor. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "F",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s17.jpg",
+              "sha256": "56b75dc5d069e9f5dc6ff3cbf0f3d179d43073b4d754df41d63ca7a0af78f7fc"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Open hands, bat down, broken circular table and floor crack separate.",
+          "bytes": 211612,
+          "sha256": "8ed07ff2c62ad0b547d6ff5fac0579788cdea16058fb7e8c37d9a52325313e40",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun opens empty palms bat resting on floor. No text, extras, logos, gore or devices. Open hands, bat down, broken circular table and floor crack separate."
+        }
+      ]
     },
     {
       "beat_id": "b37",

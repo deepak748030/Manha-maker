@@ -9,12 +9,14 @@
   "listing": "https://fanqienovel.com/page/7410614643342724121",
   "status": "preproduction",
   "scene_count": 42,
-  "images_generated": 26,
+  "images_generated": 36,
   "timing": "estimated; no audio",
   "design": "provisional morning costumes and blocking; verify anchors before rendering",
   "total_target_sec": 420,
-  "accepted": 26,
-  "retakes": [],
-  "next_unrendered": 27,
-  "generation_calls": 30
+  "accepted": 35,
+  "retakes": [
+    35
+  ],
+  "next_unrendered": 37,
+  "generation_calls": 40
 }

@@ -69,3 +69,27 @@ B15 accepted by user unchanged. B17–18 prior QA superseded by user: missing br
 - B26 accepted: Xun turns toward blue porcelain and amber bottles. Marble shards foreground.
 
 Next B27.
+
+## Batch 4 · 10 calls, 10 outputs, internal visual QA, no media uploads. j=B26 crop 440x695+705+0.
+
+- B27 accepted: Broken blue porcelain and amber glass; father stunned.
+
+- B28 accepted: Father gestures left, daughter startled, marble visible.
+
+- B29 accepted: Xun shouting left, sister frozen right; slight wall crack variation.
+
+- B30 accepted: Sore nose and lament, daughter looks away.
+
+- B31 accepted: Mother leans toward seated father; rose and charcoal piping.
+
+- B32 accepted: Cropped 790x444+490+0 to avoid unsupported change to armchair; accusing gesture reads.
+
+- B33 accepted: Mother questions daughter, correct eyelines.
+
+- B34 accepted: Clenched fist and angry expression; crop 1090x613+200+0 reduces empty floor.
+
+- B35 needs correction: Desaturated characters and blazer instead of navy pajamas.
+
+- B36 accepted: Open hands, bat down, broken circular table and floor crack separate.
+
+Next B35 correction then B37–42.
