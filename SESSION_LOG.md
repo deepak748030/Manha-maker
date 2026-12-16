@@ -71,3 +71,7 @@ Reply: 34,35,39–42 uploaded directly; verified all 42 unique JPG names on Driv
 ### NakliWaaris-0C8C421168AD
 User: Now start 68 chapter image generation prorlry
 Reply: Verified Ch67 last ten. Ch68 S01–09 ready for review, 10 calls incl one failure. Next S10. No upload.
+
+### NakliWaaris-0C8C421168AD
+User: Chapter 68 direct upload only in correct folder, create PR and merge into main.
+Reply: Verified S01–09 JPG names and sizes plus four existing docs. No ZIP. Next B10. PR scope Ch67 and Ch68 opening metadata.
