@@ -1,0 +1,1 @@
+NakliWaaris-0C8C421168AD — 55 renders, 42 internal selects. See batch01–06 for shot QA. Reviewed full sequence; minor furniture, bowl and railing detail variations. S37 single blush; S39 backward profile; S42 black socks. SHA, dimensions, archive and series checks passed. No user approval or Drive upload yet.
