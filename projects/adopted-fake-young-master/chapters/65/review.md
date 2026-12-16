@@ -20,3 +20,27 @@
 - 09 accepted: Father seated holding nose after blow; retain sore nose going forward.
 
 - 10 accepted: Muyan left ivory shirt dark trousers, Wen right blue pajamas; preserve from here.
+
+## Batch 2 · 10 calls, 10 outputs. Internal visual review, not user approval. No image uploads. U = 425x765+498+0 from B10. Prior 05/06 retained locally.
+
+- B05 accepted: Parents descending in order; curved walnut restored, glass infill variation.
+
+- B06 accepted: Horrified parents at curved stair foot, overturned furniture. Crop 920x518+440+2 removes raised table mismatch.
+
+- B11 accepted: Crossed legs on left sofa, defiant amid debris.
+
+- B12 accepted: Tears and ivory collar match B10.
+
+- B13 accepted: Muyan approaches from right; table and sofa aligned.
+
+- B14 accepted: Tentative fingertip at lower cheek near chin.
+
+- B15 needs correction: Sibling embrace reads well but wrong stacked stone fireplace persists after 800x450+265+60 crop; light pants in wide.
+
+- B16 accepted: Separation clear, raised hand, dark trousers restored.
+
+- B17 accepted: Shout from left sofa, fresh crack and bat on floor.
+
+- B18 accepted: Navy pajamas bun, lowered gaze. Stair base has extra descending rail; use tighter framing for edit.
+
+Next B15 retake then B19.
