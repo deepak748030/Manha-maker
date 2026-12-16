@@ -50,3 +50,7 @@ Reply: Ch67 S37/39/42 corrected. 42 unique 1360×765 JPEGs, Chapter67-Final42.zi
 ### NakliWaaris-0C8C421168AD
 User: Drive pe upload kardo ye images
 Reply: Chapter 67 42 JPGs uploaded as Chapter67-Final42.zip, not loose JPGs. Four planning files unchanged.
+
+### NakliWaaris-0C8C421168AD
+User: Direct JPGs in Chapter 67, first 30 only; user deletes ZIP manually.
+Reply: S01–30 uploaded and verified; S31–42 next time. ZIP untouched.
