@@ -1,8 +1,8 @@
 # God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
 
-**[Copy-paste prompts: Test, production, Continue, Drive upload aur PR](PROMPTS.md)**
+**[One startup prompt](PROMPTS.md)** · [New session workflow](START.md)
 
-**[Mandatory Arena start, Drive links and test prompt](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
+**[Mandatory Arena start, Drive links and reference checks](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
 
 Gen Hao Shan · Hindi manhua production
 

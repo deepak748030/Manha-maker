@@ -2,12 +2,11 @@
   "chapter": 70,
   "title": "Xinrou Ki Tarkeeb",
   "source": [
-    "https://www.shuhaige.net/362440/125414833.html",
-    "https://www.shuhaige.net/362440/125414833_2.html"
+    "https://www.shuhaige.net/362440/125414833.html"
   ],
   "listing": "https://fanqienovel.com/page/7410614643342724121",
   "status": "preproduction",
-  "scene_count": 42,
+  "scene_count": 40,
   "total_target_sec": 352,
   "images_generated": 0,
   "timing": "estimated, no audio",
@@ -146,7 +145,7 @@
         "su_bainian",
         "qin_xinlan"
       ],
-      "action": "su_bainian: पास खड़ी बाइनियन ऊब गई। इन कुछ दिनों में शॉन को फँसाने की छह सात कहानियाँ सुना चुके हो। माँ ने उसे जाने को कहा। वो बोली, जा रही हूँ। मुझे भी आपके बेटे के किस्से नहीं सुनने।",
+      "action": "su_bainian: पास खड़ी बाइनियन ऊब गई। इन कुछ दिनों में शॉन को फँसाने की छह सात कहानियाँ सुना चुके हो। su_bainian: माँ ने उसे जाने को कहा। वो बोली, जा रही हूँ। मुझे भी आपके बेटे के किस्से नहीं सुनने।",
       "narration_hi": "पास खड़ी बाइनियन ऊब गई। इन कुछ दिनों में शॉन को फँसाने की छह सात कहानियाँ सुना चुके हो। माँ ने उसे जाने को कहा। वो बोली, जा रही हूँ। मुझे भी आपके बेटे के किस्से नहीं सुनने।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
       "url": "https://www.shuhaige.net/362440/125414833.html",
@@ -170,7 +169,7 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_bainian': 'center back', 'qin_xinlan': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: su_bainian: पास खड़ी बाइनियन ऊब गई। इन कुछ दिनों में शॉन को फँसाने की छह सात कहानियाँ सुना चुके हो। माँ ने उसे जाने को कहा। वो बोली, जा रही हूँ। मुझे भी आपके बेटे के किस्से नहीं सुनने। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_bainian': 'center back', 'qin_xinlan': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: su_bainian: पास खड़ी बाइनियन ऊब गई। इन कुछ दिनों में शॉन को फँसाने की छह सात कहानियाँ सुना चुके हो। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices. Same frame, continue VO: माँ ने उसे जाने को कहा। वो बोली, जा रही हूँ। मुझे भी आपके बेटे के किस्से नहीं सुनने।"
     },
     {
       "beat_id": "b06",
@@ -183,7 +182,7 @@
       "action": "qin_xinlan: शिनलान बेटे को बाँहों में लेकर रो पड़ीं। उन्होंने चीमिंग को घूरा। कब तक सहें हम? अब भी अपने बेटे के लिए कुछ नहीं करोगे?",
       "narration_hi": "शिनलान बेटे को बाँहों में लेकर रो पड़ीं। उन्होंने चीमिंग को घूरा। कब तक सहें हम? अब भी अपने बेटे के लिए कुछ नहीं करोगे?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -217,7 +216,7 @@
       "action": "su_qiming: चीमिंग ने थके स्वर में पूछा, शॉन ने तुम्हारा कार्ड चुराकर पैसे खर्च किए हैं?",
       "narration_hi": "चीमिंग ने थके स्वर में पूछा, शॉन ने तुम्हारा कार्ड चुराकर पैसे खर्च किए हैं?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -247,7 +246,7 @@
       "action": "su_wen: वेन बोला, चोरी क्या, खुली लूट है! मेरी लगभग सारी बचत उड़ा दी।",
       "narration_hi": "वेन बोला, चोरी क्या, खुली लूट है! मेरी लगभग सारी बचत उड़ा दी।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -275,10 +274,10 @@
         "su_qiming",
         "su_wen"
       ],
-      "action": "su_qiming: अच्छा, अपना फ़ोन दो। वेन चौंका, मगर फ़ोन पिता को दे दिया। पासकोड लेकर चीमिंग ने पहले खरीदारी की सूची खोली, फिर बैंक का हिसाब देखा।",
+      "action": "su_qiming: अच्छा, अपना फ़ोन दो। वेन चौंका, मगर फ़ोन पिता को दे दिया। su_qiming: पासकोड लेकर चीमिंग ने पहले खरीदारी की सूची खोली, फिर बैंक का हिसाब देखा।",
       "narration_hi": "अच्छा, अपना फ़ोन दो। वेन चौंका, मगर फ़ोन पिता को दे दिया। पासकोड लेकर चीमिंग ने पहले खरीदारी की सूची खोली, फिर बैंक का हिसाब देखा।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -299,7 +298,7 @@
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right', 'su_wen': 'near right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, handoff to father. Convey through gesture and gaze, no lettering: su_qiming: अच्छा, अपना फ़ोन दो। वेन चौंका, मगर फ़ोन पिता को दे दिया। पासकोड लेकर चीमिंग ने पहले खरीदारी की सूची खोली, फिर बैंक का हिसाब देखा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right', 'su_wen': 'near right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, handoff to father. Convey through gesture and gaze, no lettering: su_qiming: अच्छा, अपना फ़ोन दो। वेन चौंका, मगर फ़ोन पिता को दे दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices. Same frame, continue VO: पासकोड लेकर चीमिंग ने पहले खरीदारी की सूची खोली, फिर बैंक का हिसाब देखा।"
     },
     {
       "beat_id": "b10",
@@ -310,7 +309,7 @@
       "action": "su_qiming: हाल के ऑर्डरों में ऐसी निजी चीज़ें थीं कि उनका चेहरा उतर गया। मगर पुराने खर्च देखते ही शर्म की जगह गुस्से ने ले ली।",
       "narration_hi": "हाल के ऑर्डरों में ऐसी निजी चीज़ें थीं कि उनका चेहरा उतर गया। मगर पुराने खर्च देखते ही शर्म की जगह गुस्से ने ले ली।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -337,10 +336,10 @@
       "cast": [
         "su_qiming"
       ],
-      "action": "su_qiming: महँगे नाइटक्लबों के बिल थे। श्याओ ली और श्याओ जुआन के नाम पैसे भी भेजे गए थे।",
-      "narration_hi": "महँगे नाइटक्लबों के बिल थे। श्याओ ली और श्याओ जुआन के नाम पैसे भी भेजे गए थे।",
+      "action": "su_qiming: महँगे नाइटक्लबों के बिल थे। श्याओ ली और श्याओ जुआन के नाम पैसे भी भेजे गए थे। su_qiming: फिर एक नाम बार बार दिखा। वेईचांग। हर बार कई लाख की रकम!",
+      "narration_hi": "महँगे नाइटक्लबों के बिल थे। श्याओ ली और श्याओ जुआन के नाम पैसे भी भेजे गए थे। फिर एक नाम बार बार दिखा। वेईचांग। हर बार कई लाख की रकम!",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -351,15 +350,15 @@
       },
       "props": "Wen phone, unreadable, father holds",
       "start_sec": 95,
-      "end_sec": 103,
-      "target_duration_sec": 8,
+      "end_sec": 109,
+      "target_duration_sec": 14,
       "image_path": "scenes/ch70_s11.jpg",
       "audio_path": "audio/b11.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: महँगे नाइटक्लबों के बिल थे। श्याओ ली और श्याओ जुआन के नाम पैसे भी भेजे गए थे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: महँगे नाइटक्लबों के बिल थे। श्याओ ली और श्याओ जुआन के नाम पैसे भी भेजे गए थे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices. Same frame, continue VO: फिर एक नाम बार बार दिखा। वेईचांग। हर बार कई लाख की रकम!"
     },
     {
       "beat_id": "b12",
@@ -367,40 +366,10 @@
       "cast": [
         "su_qiming"
       ],
-      "action": "su_qiming: फिर एक नाम बार बार दिखा। वेईचांग। हर बार कई लाख की रकम!",
-      "narration_hi": "फिर एक नाम बार बार दिखा। वेईचांग। हर बार कई लाख की रकम!",
-      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
-      "camera": "medium three quarter",
-      "geography": "days later, lounge cream sofa against wall",
-      "positions": {
-        "su_qiming": "far end right"
-      },
-      "outfits": {
-        "su_qiming": "charcoal vest white shirt silver hair"
-      },
-      "props": "Wen phone, unreadable, father holds",
-      "start_sec": 103,
-      "end_sec": 109,
-      "target_duration_sec": 6,
-      "image_path": "scenes/ch70_s12.jpg",
-      "audio_path": "audio/b12.wav",
-      "motion": [
-        "first half 6% push focal face",
-        "second half pull back to context"
-      ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: फिर एक नाम बार बार दिखा। वेईचांग। हर बार कई लाख की रकम! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
-    },
-    {
-      "beat_id": "b13",
-      "scene_id": "ch70_s13",
-      "cast": [
-        "su_qiming"
-      ],
       "action": "su_qiming: वो ये भी सह जाते। मगर अगली एंट्री मकाऊ के हुआंग परिवार के कसीनो की थी।",
       "narration_hi": "वो ये भी सह जाते। मगर अगली एंट्री मकाऊ के हुआंग परिवार के कसीनो की थी।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -413,8 +382,8 @@
       "start_sec": 109,
       "end_sec": 117,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s13.jpg",
-      "audio_path": "audio/b13.wav",
+      "image_path": "scenes/ch70_s12.jpg",
+      "audio_path": "audio/b12.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -422,8 +391,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: वो ये भी सह जाते। मगर अगली एंट्री मकाऊ के हुआंग परिवार के कसीनो की थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b14",
-      "scene_id": "ch70_s14",
+      "beat_id": "b13",
+      "scene_id": "ch70_s13",
       "cast": [
         "su_qiming",
         "su_wen"
@@ -431,7 +400,7 @@
       "action": "su_qiming: तू जुआ खेलने लगा है? चीमिंग का हाथ उठा और वेन के गाल पर थप्पड़ पड़ा।",
       "narration_hi": "तू जुआ खेलने लगा है? चीमिंग का हाथ उठा और वेन के गाल पर थप्पड़ पड़ा।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -446,8 +415,8 @@
       "start_sec": 117,
       "end_sec": 125,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s14.jpg",
-      "audio_path": "audio/b14.wav",
+      "image_path": "scenes/ch70_s13.jpg",
+      "audio_path": "audio/b13.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -455,15 +424,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right', 'su_wen': 'near right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: तू जुआ खेलने लगा है? चीमिंग का हाथ उठा और वेन के गाल पर थप्पड़ पड़ा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b15",
-      "scene_id": "ch70_s15",
+      "beat_id": "b14",
+      "scene_id": "ch70_s14",
       "cast": [
         "su_wen"
       ],
       "action": "su_wen: वेन गाल पकड़कर पिता को देखने लगा। शिकायत तो वो शॉन की करने आया था।",
       "narration_hi": "वेन गाल पकड़कर पिता को देखने लगा। शिकायत तो वो शॉन की करने आया था।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -476,8 +445,8 @@
       "start_sec": 125,
       "end_sec": 132,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s15.jpg",
-      "audio_path": "audio/b15.wav",
+      "image_path": "scenes/ch70_s14.jpg",
+      "audio_path": "audio/b14.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -485,8 +454,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_wen: वेन गाल पकड़कर पिता को देखने लगा। शिकायत तो वो शॉन की करने आया था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b16",
-      "scene_id": "ch70_s16",
+      "beat_id": "b15",
+      "scene_id": "ch70_s15",
       "cast": [
         "qin_xinlan",
         "su_wen"
@@ -494,7 +463,7 @@
       "action": "qin_xinlan: शिनलान उसके आगे आ गईं। मार उसी को रहे हो जिसे सताया गया है?",
       "narration_hi": "शिनलान उसके आगे आ गईं। मार उसी को रहे हो जिसे सताया गया है?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -509,8 +478,8 @@
       "start_sec": 132,
       "end_sec": 139,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s16.jpg",
-      "audio_path": "audio/b16.wav",
+      "image_path": "scenes/ch70_s15.jpg",
+      "audio_path": "audio/b15.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -518,8 +487,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'qin_xinlan': 'right', 'su_wen': 'near right'}, {'qin_xinlan': 'rose blouse short waves', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान उसके आगे आ गईं। मार उसी को रहे हो जिसे सताया गया है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b17",
-      "scene_id": "ch70_s17",
+      "beat_id": "b16",
+      "scene_id": "ch70_s16",
       "cast": [
         "su_qiming",
         "qin_xinlan"
@@ -527,7 +496,7 @@
       "action": "su_qiming: चीमिंग बोले, हिसाब देखो! ये पैसे इसने खुद खर्च किए हैं। तो खर्च कर दिए! उसके लिए मारना ज़रूरी था क्या?",
       "narration_hi": "चीमिंग बोले, हिसाब देखो! ये पैसे इसने खुद खर्च किए हैं। तो खर्च कर दिए! उसके लिए मारना ज़रूरी था क्या?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -542,8 +511,8 @@
       "start_sec": 139,
       "end_sec": 149,
       "target_duration_sec": 10,
-      "image_path": "scenes/ch70_s17.jpg",
-      "audio_path": "audio/b17.wav",
+      "image_path": "scenes/ch70_s16.jpg",
+      "audio_path": "audio/b16.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -551,15 +520,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: चीमिंग बोले, हिसाब देखो! ये पैसे इसने खुद खर्च किए हैं। तो खर्च कर दिए! उसके लिए मारना ज़रूरी था क्या? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b18",
-      "scene_id": "ch70_s18",
+      "beat_id": "b17",
+      "scene_id": "ch70_s17",
       "cast": [
         "su_qiming"
       ],
       "action": "su_qiming: पहले देख लो उसने खरीदा क्या है! और तुम्हें सुनाई नहीं दिया कि ये जुआ खेलता है?",
       "narration_hi": "पहले देख लो उसने खरीदा क्या है! और तुम्हें सुनाई नहीं दिया कि ये जुआ खेलता है?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -572,8 +541,8 @@
       "start_sec": 149,
       "end_sec": 157,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s18.jpg",
-      "audio_path": "audio/b18.wav",
+      "image_path": "scenes/ch70_s17.jpg",
+      "audio_path": "audio/b17.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -581,15 +550,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, father holds. Convey through gesture and gaze, no lettering: su_qiming: पहले देख लो उसने खरीदा क्या है! और तुम्हें सुनाई नहीं दिया कि ये जुआ खेलता है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b19",
-      "scene_id": "ch70_s19",
+      "beat_id": "b18",
+      "scene_id": "ch70_s18",
       "cast": [
         "qin_xinlan"
       ],
       "action": "qin_xinlan: शिनलान ने फ़ोन ले लिया। खर्चों की सूची पढ़ते पढ़ते उनके चेहरे का रंग बदल गया।",
       "narration_hi": "शिनलान ने फ़ोन ले लिया। खर्चों की सूची पढ़ते पढ़ते उनके चेहरे का रंग बदल गया।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -602,8 +571,8 @@
       "start_sec": 157,
       "end_sec": 165,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s19.jpg",
-      "audio_path": "audio/b19.wav",
+      "image_path": "scenes/ch70_s18.jpg",
+      "audio_path": "audio/b18.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -611,8 +580,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान ने फ़ोन ले लिया। खर्चों की सूची पढ़ते पढ़ते उनके चेहरे का रंग बदल गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b20",
-      "scene_id": "ch70_s20",
+      "beat_id": "b19",
+      "scene_id": "ch70_s19",
       "cast": [
         "qin_xinlan",
         "su_wen"
@@ -620,7 +589,7 @@
       "action": "qin_xinlan: वेन, ये वेईचांग कौन है? कहीं तुम दोनों के बीच कोई रिश्ता तो नहीं?",
       "narration_hi": "वेन, ये वेईचांग कौन है? कहीं तुम दोनों के बीच कोई रिश्ता तो नहीं?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -635,8 +604,8 @@
       "start_sec": 165,
       "end_sec": 172,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s20.jpg",
-      "audio_path": "audio/b20.wav",
+      "image_path": "scenes/ch70_s19.jpg",
+      "audio_path": "audio/b19.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -644,15 +613,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'qin_xinlan': 'right', 'su_wen': 'near right'}, {'qin_xinlan': 'rose blouse short waves', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: qin_xinlan: वेन, ये वेईचांग कौन है? कहीं तुम दोनों के बीच कोई रिश्ता तो नहीं? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b21",
-      "scene_id": "ch70_s21",
+      "beat_id": "b20",
+      "scene_id": "ch70_s20",
       "cast": [
         "su_wen"
       ],
       "action": "su_wen: माँ, वो मेरा बिज़नेस पार्टनर है! मैंने अपना काम शुरू करने के लिए निवेश किया था।",
       "narration_hi": "माँ, वो मेरा बिज़नेस पार्टनर है! मैंने अपना काम शुरू करने के लिए निवेश किया था।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -665,8 +634,8 @@
       "start_sec": 172,
       "end_sec": 180,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s21.jpg",
-      "audio_path": "audio/b21.wav",
+      "image_path": "scenes/ch70_s20.jpg",
+      "audio_path": "audio/b20.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -674,8 +643,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_wen: माँ, वो मेरा बिज़नेस पार्टनर है! मैंने अपना काम शुरू करने के लिए निवेश किया था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b22",
-      "scene_id": "ch70_s22",
+      "beat_id": "b21",
+      "scene_id": "ch70_s21",
       "cast": [
         "qin_xinlan",
         "su_qiming"
@@ -683,7 +652,7 @@
       "action": "qin_xinlan: शिनलान ने राहत की साँस ली। अच्छा, तो ये बात थी। चीमिंग झल्लाए, बाकी बातें बाद में कर लेना। पहले समझो कि जुए की लत का मतलब क्या होता है!",
       "narration_hi": "शिनलान ने राहत की साँस ली। अच्छा, तो ये बात थी। चीमिंग झल्लाए, बाकी बातें बाद में कर लेना। पहले समझो कि जुए की लत का मतलब क्या होता है!",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -698,8 +667,8 @@
       "start_sec": 180,
       "end_sec": 193,
       "target_duration_sec": 13,
-      "image_path": "scenes/ch70_s22.jpg",
-      "audio_path": "audio/b22.wav",
+      "image_path": "scenes/ch70_s21.jpg",
+      "audio_path": "audio/b21.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -707,15 +676,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'qin_xinlan': 'right', 'su_qiming': 'far end right'}, {'qin_xinlan': 'rose blouse short waves', 'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान ने राहत की साँस ली। अच्छा, तो ये बात थी। चीमिंग झल्लाए, बाकी बातें बाद में कर लेना। पहले समझो कि जुए की लत का मतलब क्या होता है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b23",
-      "scene_id": "ch70_s23",
+      "beat_id": "b22",
+      "scene_id": "ch70_s22",
       "cast": [
         "qin_xinlan"
       ],
       "action": "qin_xinlan: तब जाकर शिनलान का ध्यान कसीनो वाले खर्च पर गया। बेटा, सच में जुआ खेलने गए थे?",
       "narration_hi": "तब जाकर शिनलान का ध्यान कसीनो वाले खर्च पर गया। बेटा, सच में जुआ खेलने गए थे?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -728,8 +697,8 @@
       "start_sec": 193,
       "end_sec": 201,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s23.jpg",
-      "audio_path": "audio/b23.wav",
+      "image_path": "scenes/ch70_s22.jpg",
+      "audio_path": "audio/b22.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -737,15 +706,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: qin_xinlan: तब जाकर शिनलान का ध्यान कसीनो वाले खर्च पर गया। बेटा, सच में जुआ खेलने गए थे? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b24",
-      "scene_id": "ch70_s24",
+      "beat_id": "b23",
+      "scene_id": "ch70_s23",
       "cast": [
         "su_wen"
       ],
       "action": "su_wen: वेन ने नज़रें चुराईं। नहीं माँ, मैंने ऐसा कुछ नहीं किया…",
       "narration_hi": "वेन ने नज़रें चुराईं। नहीं माँ, मैंने ऐसा कुछ नहीं किया…",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -758,8 +727,8 @@
       "start_sec": 201,
       "end_sec": 206,
       "target_duration_sec": 5,
-      "image_path": "scenes/ch70_s24.jpg",
-      "audio_path": "audio/b24.wav",
+      "image_path": "scenes/ch70_s23.jpg",
+      "audio_path": "audio/b23.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -767,15 +736,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_wen: वेन ने नज़रें चुराईं। नहीं माँ, मैंने ऐसा कुछ नहीं किया… Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b25",
-      "scene_id": "ch70_s25",
+      "beat_id": "b24",
+      "scene_id": "ch70_s24",
       "cast": [
         "su_qiming"
       ],
       "action": "su_qiming: तो क्या लाखों का ये हिसाब झूठा है? या तुम्हारे किसी साथी का नाम हुआंग कसीनो है?",
       "narration_hi": "तो क्या लाखों का ये हिसाब झूठा है? या तुम्हारे किसी साथी का नाम हुआंग कसीनो है?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -788,8 +757,8 @@
       "start_sec": 206,
       "end_sec": 214,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s25.jpg",
-      "audio_path": "audio/b25.wav",
+      "image_path": "scenes/ch70_s24.jpg",
+      "audio_path": "audio/b24.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -797,15 +766,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_qiming: तो क्या लाखों का ये हिसाब झूठा है? या तुम्हारे किसी साथी का नाम हुआंग कसीनो है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b26",
-      "scene_id": "ch70_s26",
+      "beat_id": "b25",
+      "scene_id": "ch70_s25",
       "cast": [
         "su_wen"
       ],
       "action": "su_wen: वेन के गले में शब्द अटक गए। शॉन से शुरू हुई बात उसकी अपनी करतूतों तक कैसे पहुँच गई?",
       "narration_hi": "वेन के गले में शब्द अटक गए। शॉन से शुरू हुई बात उसकी अपनी करतूतों तक कैसे पहुँच गई?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -818,8 +787,8 @@
       "start_sec": 214,
       "end_sec": 223,
       "target_duration_sec": 9,
-      "image_path": "scenes/ch70_s26.jpg",
-      "audio_path": "audio/b26.wav",
+      "image_path": "scenes/ch70_s25.jpg",
+      "audio_path": "audio/b25.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -827,15 +796,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_wen: वेन के गले में शब्द अटक गए। शॉन से शुरू हुई बात उसकी अपनी करतूतों तक कैसे पहुँच गई? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b27",
-      "scene_id": "ch70_s27",
+      "beat_id": "b26",
+      "scene_id": "ch70_s26",
       "cast": [
         "su_xinrou"
       ],
       "action": "su_xinrou: तभी शिनरो की आवाज़ आई। माँ पापा, घबराइए मत। बात हद से न बढ़े तो सँभाली जा सकती है।",
       "narration_hi": "तभी शिनरो की आवाज़ आई। माँ पापा, घबराइए मत। बात हद से न बढ़े तो सँभाली जा सकती है।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -848,8 +817,8 @@
       "start_sec": 223,
       "end_sec": 232,
       "target_duration_sec": 9,
-      "image_path": "scenes/ch70_s27.jpg",
-      "audio_path": "audio/b27.wav",
+      "image_path": "scenes/ch70_s26.jpg",
+      "audio_path": "audio/b26.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -857,8 +826,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: तभी शिनरो की आवाज़ आई। माँ पापा, घबराइए मत। बात हद से न बढ़े तो सँभाली जा सकती है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b28",
-      "scene_id": "ch70_s28",
+      "beat_id": "b27",
+      "scene_id": "ch70_s27",
       "cast": [
         "su_wen",
         "su_xinrou"
@@ -866,7 +835,7 @@
       "action": "su_wen: वेन की आँखें चमक उठीं। तीसरी दीदी! इस बार भी वही उसे बचाने आई थीं।",
       "narration_hi": "वेन की आँखें चमक उठीं। तीसरी दीदी! इस बार भी वही उसे बचाने आई थीं।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -881,8 +850,8 @@
       "start_sec": 232,
       "end_sec": 239,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s28.jpg",
-      "audio_path": "audio/b28.wav",
+      "image_path": "scenes/ch70_s27.jpg",
+      "audio_path": "audio/b27.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -890,15 +859,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'su_wen': 'near right', 'su_xinrou': 'far left'}, {'su_wen': 'pale blue shirt blond', 'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_wen: वेन की आँखें चमक उठीं। तीसरी दीदी! इस बार भी वही उसे बचाने आई थीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b29",
-      "scene_id": "ch70_s29",
+      "beat_id": "b28",
+      "scene_id": "ch70_s28",
       "cast": [
         "su_qiming"
       ],
       "action": "su_qiming: चीमिंग बोले, कई बार गया है। लाखों हार चुका है। और कितनी हद पार करेगा?",
       "narration_hi": "चीमिंग बोले, कई बार गया है। लाखों हार चुका है। और कितनी हद पार करेगा?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -911,8 +880,8 @@
       "start_sec": 239,
       "end_sec": 246,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s29.jpg",
-      "audio_path": "audio/b29.wav",
+      "image_path": "scenes/ch70_s28.jpg",
+      "audio_path": "audio/b28.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -920,15 +889,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_qiming: चीमिंग बोले, कई बार गया है। लाखों हार चुका है। और कितनी हद पार करेगा? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b30",
-      "scene_id": "ch70_s30",
+      "beat_id": "b29",
+      "scene_id": "ch70_s29",
       "cast": [
         "su_xinrou"
       ],
       "action": "su_xinrou: पापा, हमारे परिवार के लिए ये रकम बड़ी नहीं है। अभी पता चल गया, अब भी सुधार का वक़्त है।",
       "narration_hi": "पापा, हमारे परिवार के लिए ये रकम बड़ी नहीं है। अभी पता चल गया, अब भी सुधार का वक़्त है।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -941,8 +910,8 @@
       "start_sec": 246,
       "end_sec": 255,
       "target_duration_sec": 9,
-      "image_path": "scenes/ch70_s30.jpg",
-      "audio_path": "audio/b30.wav",
+      "image_path": "scenes/ch70_s29.jpg",
+      "audio_path": "audio/b29.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -950,8 +919,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: पापा, हमारे परिवार के लिए ये रकम बड़ी नहीं है। अभी पता चल गया, अब भी सुधार का वक़्त है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b31",
-      "scene_id": "ch70_s31",
+      "beat_id": "b30",
+      "scene_id": "ch70_s30",
       "cast": [
         "su_xinrou",
         "su_wen"
@@ -959,7 +928,7 @@
       "action": "su_xinrou: फिर वो वेन की तरफ़ मुड़ी। तो जुए के लिए तुमने हमारे तोहफ़े बेचे थे?",
       "narration_hi": "फिर वो वेन की तरफ़ मुड़ी। तो जुए के लिए तुमने हमारे तोहफ़े बेचे थे?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -974,8 +943,8 @@
       "start_sec": 255,
       "end_sec": 262,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s31.jpg",
-      "audio_path": "audio/b31.wav",
+      "image_path": "scenes/ch70_s30.jpg",
+      "audio_path": "audio/b30.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -983,15 +952,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left', 'su_wen': 'near right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: फिर वो वेन की तरफ़ मुड़ी। तो जुए के लिए तुमने हमारे तोहफ़े बेचे थे? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b32",
-      "scene_id": "ch70_s32",
+      "beat_id": "b31",
+      "scene_id": "ch70_s31",
       "cast": [
         "su_xinrou"
       ],
       "action": "su_xinrou: बचत या कारोबार के लिए बेचते तो मैं साथ देती। मगर तुमने हमारी भावनाओं की क्या क़ीमत रखी?",
       "narration_hi": "बचत या कारोबार के लिए बेचते तो मैं साथ देती। मगर तुमने हमारी भावनाओं की क्या क़ीमत रखी?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1004,8 +973,8 @@
       "start_sec": 262,
       "end_sec": 270,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s32.jpg",
-      "audio_path": "audio/b32.wav",
+      "image_path": "scenes/ch70_s31.jpg",
+      "audio_path": "audio/b31.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -1013,15 +982,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: बचत या कारोबार के लिए बेचते तो मैं साथ देती। मगर तुमने हमारी भावनाओं की क्या क़ीमत रखी? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b33",
-      "scene_id": "ch70_s33",
+      "beat_id": "b32",
+      "scene_id": "ch70_s32",
       "cast": [
         "su_wen"
       ],
       "action": "su_wen: नहीं दीदी, बस थोड़ा सा पैसा उसमें लगाया था। बोलते बोलते उसकी आवाज़ धीमी पड़ गई।",
       "narration_hi": "नहीं दीदी, बस थोड़ा सा पैसा उसमें लगाया था। बोलते बोलते उसकी आवाज़ धीमी पड़ गई।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1034,8 +1003,8 @@
       "start_sec": 270,
       "end_sec": 278,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s33.jpg",
-      "audio_path": "audio/b33.wav",
+      "image_path": "scenes/ch70_s32.jpg",
+      "audio_path": "audio/b32.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -1043,15 +1012,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_wen: नहीं दीदी, बस थोड़ा सा पैसा उसमें लगाया था। बोलते बोलते उसकी आवाज़ धीमी पड़ गई। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b34",
-      "scene_id": "ch70_s34",
+      "beat_id": "b33",
+      "scene_id": "ch70_s33",
       "cast": [
         "su_xinrou"
       ],
-      "action": "su_xinrou: शिनरो मुस्कुराई। ग़लती से ज़्यादा बुरी बात है उसे जानकर भी न सुधारना।",
-      "narration_hi": "शिनरो मुस्कुराई। ग़लती से ज़्यादा बुरी बात है उसे जानकर भी न सुधारना।",
+      "action": "su_xinrou: शिनरो मुस्कुराई। ग़लती से ज़्यादा बुरी बात है उसे जानकर भी न सुधारना। su_xinrou: मुझे पता है तुम्हें कुछ खो देने का डर है। उस दबाव में तुम कई ग़लतियाँ कर बैठे।",
+      "narration_hi": "शिनरो मुस्कुराई। ग़लती से ज़्यादा बुरी बात है उसे जानकर भी न सुधारना। मुझे पता है तुम्हें कुछ खो देने का डर है। उस दबाव में तुम कई ग़लतियाँ कर बैठे।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1062,49 +1031,19 @@
       },
       "props": "Wen phone, unreadable, mother holds",
       "start_sec": 278,
-      "end_sec": 284,
-      "target_duration_sec": 6,
-      "image_path": "scenes/ch70_s34.jpg",
-      "audio_path": "audio/b34.wav",
-      "motion": [
-        "first half 6% push focal face",
-        "second half pull back to context"
-      ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: शिनरो मुस्कुराई। ग़लती से ज़्यादा बुरी बात है उसे जानकर भी न सुधारना। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
-    },
-    {
-      "beat_id": "b35",
-      "scene_id": "ch70_s35",
-      "cast": [
-        "su_xinrou"
-      ],
-      "action": "su_xinrou: मुझे पता है तुम्हें कुछ खो देने का डर है। उस दबाव में तुम कई ग़लतियाँ कर बैठे।",
-      "narration_hi": "मुझे पता है तुम्हें कुछ खो देने का डर है। उस दबाव में तुम कई ग़लतियाँ कर बैठे।",
-      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
-      "camera": "tight reaction",
-      "geography": "days later, lounge cream sofa against wall",
-      "positions": {
-        "su_xinrou": "far left"
-      },
-      "outfits": {
-        "su_xinrou": "navy jacket chestnut low bun"
-      },
-      "props": "Wen phone, unreadable, mother holds",
-      "start_sec": 284,
       "end_sec": 292,
-      "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s35.jpg",
-      "audio_path": "audio/b35.wav",
+      "target_duration_sec": 14,
+      "image_path": "scenes/ch70_s33.jpg",
+      "audio_path": "audio/b33.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: मुझे पता है तुम्हें कुछ खो देने का डर है। उस दबाव में तुम कई ग़लतियाँ कर बैठे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: शिनरो मुस्कुराई। ग़लती से ज़्यादा बुरी बात है उसे जानकर भी न सुधारना। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices. Same frame, continue VO: मुझे पता है तुम्हें कुछ खो देने का डर है। उस दबाव में तुम कई ग़लतियाँ कर बैठे।"
     },
     {
-      "beat_id": "b36",
-      "scene_id": "ch70_s36",
+      "beat_id": "b34",
+      "scene_id": "ch70_s34",
       "cast": [
         "su_xinrou",
         "su_wen"
@@ -1112,7 +1051,7 @@
       "action": "su_xinrou: खुद अपनी ग़लती मान लो। सब माफ़ कर देंगे। वेन ने पूछा, माँ पापा भी?",
       "narration_hi": "खुद अपनी ग़लती मान लो। सब माफ़ कर देंगे। वेन ने पूछा, माँ पापा भी?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "medium three quarter",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1127,8 +1066,8 @@
       "start_sec": 292,
       "end_sec": 299,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s36.jpg",
-      "audio_path": "audio/b36.wav",
+      "image_path": "scenes/ch70_s34.jpg",
+      "audio_path": "audio/b34.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -1136,15 +1075,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left', 'su_wen': 'near right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: खुद अपनी ग़लती मान लो। सब माफ़ कर देंगे। वेन ने पूछा, माँ पापा भी? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b37",
-      "scene_id": "ch70_s37",
+      "beat_id": "b35",
+      "scene_id": "ch70_s35",
       "cast": [
         "su_xinrou"
       ],
       "action": "su_xinrou: हाँ, वरना अभी तक मेरी बात पर एतराज़ नहीं करते?",
       "narration_hi": "हाँ, वरना अभी तक मेरी बात पर एतराज़ नहीं करते?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1157,8 +1096,8 @@
       "start_sec": 299,
       "end_sec": 304,
       "target_duration_sec": 5,
-      "image_path": "scenes/ch70_s37.jpg",
-      "audio_path": "audio/b37.wav",
+      "image_path": "scenes/ch70_s35.jpg",
+      "audio_path": "audio/b35.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -1166,8 +1105,8 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: हाँ, वरना अभी तक मेरी बात पर एतराज़ नहीं करते? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b38",
-      "scene_id": "ch70_s38",
+      "beat_id": "b36",
+      "scene_id": "ch70_s36",
       "cast": [
         "su_qiming",
         "qin_xinlan"
@@ -1175,7 +1114,7 @@
       "action": "su_qiming: वेन ने चुप बैठे माता पिता को देखा। वो भी उसे इज़्ज़त से अपनी ग़लती मानने का मौका दे रहे थे।",
       "narration_hi": "वेन ने चुप बैठे माता पिता को देखा। वो भी उसे इज़्ज़त से अपनी ग़लती मानने का मौका दे रहे थे।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1190,8 +1129,8 @@
       "start_sec": 304,
       "end_sec": 314,
       "target_duration_sec": 10,
-      "image_path": "scenes/ch70_s38.jpg",
-      "audio_path": "audio/b38.wav",
+      "image_path": "scenes/ch70_s36.jpg",
+      "audio_path": "audio/b36.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -1199,16 +1138,16 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, days later, lounge cream sofa against wall. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_qiming: वेन ने चुप बैठे माता पिता को देखा। वो भी उसे इज़्ज़त से अपनी ग़लती मानने का मौका दे रहे थे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b39",
-      "scene_id": "ch70_s39",
+      "beat_id": "b37",
+      "scene_id": "ch70_s37",
       "cast": [
         "su_xinrou",
         "su_wen"
       ],
-      "action": "su_xinrou: मैं सबको नीचे बुलाऊँगी। सबके सामने माँ पापा से माफ़ी माँगना। वादा करना कि दोबारा ऐसा नहीं करोगे। वेन ने फ़ौरन हामी भर दी। हाँ दीदी, ज़रूर करूँगा!",
-      "narration_hi": "मैं सबको नीचे बुलाऊँगी। सबके सामने माँ पापा से माफ़ी माँगना। वादा करना कि दोबारा ऐसा नहीं करोगे। वेन ने फ़ौरन हामी भर दी। हाँ दीदी, ज़रूर करूँगा!",
+      "action": "su_xinrou: मैं सबको नीचे बुलाऊँगी। सबके सामने माँ पापा से माफ़ी माँगना। वादा करना कि दोबारा ऐसा नहीं करोगे।",
+      "narration_hi": "मैं सबको नीचे बुलाऊँगी। सबके सामने माँ पापा से माफ़ी माँगना। वादा करना कि दोबारा ऐसा नहीं करोगे।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "tight reaction",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1221,28 +1160,28 @@
       },
       "props": "Wen phone, unreadable, mother holds",
       "start_sec": 314,
-      "end_sec": 326,
-      "target_duration_sec": 12,
-      "image_path": "scenes/ch70_s39.jpg",
-      "audio_path": "audio/b39.wav",
+      "end_sec": 322,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch70_s37.jpg",
+      "audio_path": "audio/b37.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left', 'su_wen': 'near right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: मैं सबको नीचे बुलाऊँगी। सबके सामने माँ पापा से माफ़ी माँगना। वादा करना कि दोबारा ऐसा नहीं करोगे। वेन ने फ़ौरन हामी भर दी। हाँ दीदी, ज़रूर करूँगा! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left', 'su_wen': 'near right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: मैं सबको नीचे बुलाऊँगी। सबके सामने माँ पापा से माफ़ी माँगना। वादा करना कि दोबारा ऐसा नहीं करोगे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b40",
-      "scene_id": "ch70_s40",
+      "beat_id": "b38",
+      "scene_id": "ch70_s38",
       "cast": [
         "su_xinrou",
         "su_wen"
       ],
-      "action": "su_xinrou: और बहनों से उनके तोहफ़े बेचने के लिए माफ़ी माँगना। आगे से उन्हें सँभालकर रखना। बिल्कुल! अब कभी पैसों के लिए तोहफ़े नहीं बेचूँगा।",
-      "narration_hi": "और बहनों से उनके तोहफ़े बेचने के लिए माफ़ी माँगना। आगे से उन्हें सँभालकर रखना। बिल्कुल! अब कभी पैसों के लिए तोहफ़े नहीं बेचूँगा।",
+      "action": "su_wen: वेन ने फ़ौरन हामी भर दी। हाँ दीदी, ज़रूर करूँगा! su_xinrou: और बहनों से उनके तोहफ़े बेचने के लिए माफ़ी माँगना। आगे से उन्हें सँभालकर रखना। बिल्कुल! अब कभी पैसों के लिए तोहफ़े नहीं बेचूँगा।",
+      "narration_hi": "वेन ने फ़ौरन हामी भर दी। हाँ दीदी, ज़रूर करूँगा! और बहनों से उनके तोहफ़े बेचने के लिए माफ़ी माँगना। आगे से उन्हें सँभालकर रखना। बिल्कुल! अब कभी पैसों के लिए तोहफ़े नहीं बेचूँगा।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
-      "camera": "medium three quarter",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
+      "camera": "tight on Wen nodding eagerly to Xinrou",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
         "su_xinrou": "far left",
@@ -1253,27 +1192,27 @@
         "su_wen": "pale blue shirt blond"
       },
       "props": "Wen phone, unreadable, mother holds",
-      "start_sec": 326,
+      "start_sec": 322,
       "end_sec": 337,
-      "target_duration_sec": 11,
-      "image_path": "scenes/ch70_s40.jpg",
-      "audio_path": "audio/b40.wav",
+      "target_duration_sec": 15,
+      "image_path": "scenes/ch70_s38.jpg",
+      "audio_path": "audio/b38.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
       ],
-      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left', 'su_wen': 'near right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: और बहनों से उनके तोहफ़े बेचने के लिए माफ़ी माँगना। आगे से उन्हें सँभालकर रखना। बिल्कुल! अब कभी पैसों के लिए तोहफ़े नहीं बेचूँगा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight on Wen nodding eagerly to Xinrou, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left', 'su_wen': 'near right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_wen: वेन ने फ़ौरन हामी भर दी। हाँ दीदी, ज़रूर करूँगा! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices. Same frame, continue VO: और बहनों से उनके तोहफ़े बेचने के लिए माफ़ी माँगना। आगे से उन्हें सँभालकर रखना। बिल्कुल! अब कभी पैसों के लिए तोहफ़े नहीं बेचूँगा।"
     },
     {
-      "beat_id": "b41",
-      "scene_id": "ch70_s41",
+      "beat_id": "b39",
+      "scene_id": "ch70_s39",
       "cast": [
         "su_xinrou"
       ],
       "action": "su_xinrou: मुझे पता था तुम समझदार हो। अब आख़िरी बात। अपने शॉन भैया से भी माफ़ी माँग लेना।",
       "narration_hi": "मुझे पता था तुम समझदार हो। अब आख़िरी बात। अपने शॉन भैया से भी माफ़ी माँग लेना।",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "eye level portrait",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1286,8 +1225,8 @@
       "start_sec": 337,
       "end_sec": 345,
       "target_duration_sec": 8,
-      "image_path": "scenes/ch70_s41.jpg",
-      "audio_path": "audio/b41.wav",
+      "image_path": "scenes/ch70_s39.jpg",
+      "audio_path": "audio/b39.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"
@@ -1295,15 +1234,15 @@
       "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, days later, lounge cream sofa against wall. Only {'su_xinrou': 'far left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. Wen phone, unreadable, mother holds. Convey through gesture and gaze, no lettering: su_xinrou: मुझे पता था तुम समझदार हो। अब आख़िरी बात। अपने शॉन भैया से भी माफ़ी माँग लेना। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
     },
     {
-      "beat_id": "b42",
-      "scene_id": "ch70_s42",
+      "beat_id": "b40",
+      "scene_id": "ch70_s40",
       "cast": [
         "su_wen"
       ],
       "action": "su_wen: वेन ने मुस्कुराकर कहा, ये तो आसान है, मैं… एक मिनट! दीदी, किससे कहा आपने?",
       "narration_hi": "वेन ने मुस्कुराकर कहा, ये तो आसान है, मैं… एक मिनट! दीदी, किससे कहा आपने?",
       "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
-      "url": "https://www.shuhaige.net/362440/125414833_2.html",
+      "url": "https://www.shuhaige.net/362440/125414833.html",
       "camera": "low medium",
       "geography": "days later, lounge cream sofa against wall",
       "positions": {
@@ -1316,8 +1255,8 @@
       "start_sec": 345,
       "end_sec": 352,
       "target_duration_sec": 7,
-      "image_path": "scenes/ch70_s42.jpg",
-      "audio_path": "audio/b42.wav",
+      "image_path": "scenes/ch70_s40.jpg",
+      "audio_path": "audio/b40.wav",
       "motion": [
         "first half 6% push focal face",
         "second half pull back to context"

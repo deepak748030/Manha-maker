@@ -1,0 +1,1421 @@
+{
+  "chapter": 75,
+  "title": "Muyan Par Shaadi Ka Dabaav",
+  "source": [
+    "https://www.shuhaige.net/362440/125414846.html",
+    "https://www.shuhaige.net/362440/125414846_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 325,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch75_s01",
+      "cast": [
+        "su_qingxia",
+        "su_bainian"
+      ],
+      "action": "माँ पापा की लड़ाई थमी भी नहीं थी कि चिंगश्या बाइनियन के सामने आ खड़ी हुई।",
+      "narration_hi": "माँ पापा की लड़ाई थमी भी नहीं थी कि चिंगश्या बाइनियन के सामने आ खड़ी हुई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_qingxia": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_qingxia": "lilac blouse",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 0,
+      "end_sec": 7,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. medium two shot, only {'su_qingxia': 'right', 'su_bainian': 'left'}, {'su_qingxia': 'lilac blouse', 'su_bainian': 'sage sweater auburn ponytail'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: माँ पापा की लड़ाई थमी भी नहीं थी कि चिंगश्या बाइनियन के सामने आ खड़ी हुई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch75_s02",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "छोटी, ये कौन सा तरीक़ा है माँ पापा से बात करने का?",
+      "narration_hi": "छोटी, ये कौन सा तरीक़ा है माँ पापा से बात करने का?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac blouse"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 7,
+      "end_sec": 13,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch75_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac blouse'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: छोटी, ये कौन सा तरीक़ा है माँ पापा से बात करने का? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch75_s03",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "तुम कौन होती हो मुझे समझाने वाली?",
+      "narration_hi": "तुम कौन होती हो मुझे समझाने वाली?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 13,
+      "end_sec": 17,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch75_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: तुम कौन होती हो मुझे समझाने वाली? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch75_s04",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "मैं तुम्हारी चौथी बहन हूँ! ज़रा अपनी ज़बान तो देखो।",
+      "narration_hi": "मैं तुम्हारी चौथी बहन हूँ! ज़रा अपनी ज़बान तो देखो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac blouse"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 17,
+      "end_sec": 22,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac blouse'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: मैं तुम्हारी चौथी बहन हूँ! ज़रा अपनी ज़बान तो देखो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch75_s05",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "ज़बान तो मेरी हमेशा से ऐसी है। बस अब तुम्हारी धौंस नहीं सहूँगी।",
+      "narration_hi": "ज़बान तो मेरी हमेशा से ऐसी है। बस अब तुम्हारी धौंस नहीं सहूँगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 22,
+      "end_sec": 28,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch75_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. medium profile, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: ज़बान तो मेरी हमेशा से ऐसी है। बस अब तुम्हारी धौंस नहीं सहूँगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch75_s06",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने पलकें झपकाईं। अरे, ये तो मेरा डायलॉग है!",
+      "narration_hi": "शॉन ने पलकें झपकाईं। अरे, ये तो मेरा डायलॉग है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 28,
+      "end_sec": 33,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: शॉन ने पलकें झपकाईं। अरे, ये तो मेरा डायलॉग है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch75_s07",
+      "cast": [
+        "su_qingxia",
+        "su_bainian"
+      ],
+      "action": "सू बाइनियन! सू चिंगश्या! दोनों एक दूसरे का नाम चिल्लाने लगीं।",
+      "narration_hi": "सू बाइनियन! सू चिंगश्या! दोनों एक दूसरे का नाम चिल्लाने लगीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_qingxia": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_qingxia": "lilac blouse",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 33,
+      "end_sec": 38,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. medium two shot, only {'su_qingxia': 'right', 'su_bainian': 'left'}, {'su_qingxia': 'lilac blouse', 'su_bainian': 'sage sweater auburn ponytail'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: सू बाइनियन! सू चिंगश्या! दोनों एक दूसरे का नाम चिल्लाने लगीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch75_s08",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "तुम्हें तो सबक सिखाना पड़ेगा। बाइनियन बोली, हाथ लगाकर तो देखो!",
+      "narration_hi": "तुम्हें तो सबक सिखाना पड़ेगा। बाइनियन बोली, हाथ लगाकर तो देखो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac blouse"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 38,
+      "end_sec": 43,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac blouse'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: तुम्हें तो सबक सिखाना पड़ेगा। बाइनियन बोली, हाथ लगाकर तो देखो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch75_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आगे माँ पापा लड़ रहे थे, पीछे बहनें। शॉन को अब अपना ही घर समझ नहीं आ रहा था।",
+      "narration_hi": "आगे माँ पापा लड़ रहे थे, पीछे बहनें। शॉन को अब अपना ही घर समझ नहीं आ रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned broken table, fallen chair, dinner debris",
+      "start_sec": 43,
+      "end_sec": 51,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room night, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned broken table, fallen chair, dinner debris. Wordless expression and gaze for: आगे माँ पापा लड़ रहे थे, पीछे बहनें। शॉन को अब अपना ही घर समझ नहीं आ रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch75_s10",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "सुबह तक सारा मलबा हट चुका था। नई मेज़ तो पिछली से भी भारी थी।",
+      "narration_hi": "सुबह तक सारा मलबा हट चुका था। नई मेज़ तो पिछली से भी भारी थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 51,
+      "end_sec": 58,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. new heavier table upright, clean floor. Wordless expression and gaze for: सुबह तक सारा मलबा हट चुका था। नई मेज़ तो पिछली से भी भारी थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch75_s11",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "रात भर में चीमिंग और शिनलान की सुलह भी हो गई थी। अब दोनों का एक ही मकसद था।",
+      "narration_hi": "रात भर में चीमिंग और शिनलान की सुलह भी हो गई थी। अब दोनों का एक ही मकसद था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 58,
+      "end_sec": 66,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. new heavier table upright, clean floor. Wordless expression and gaze for: रात भर में चीमिंग और शिनलान की सुलह भी हो गई थी। अब दोनों का एक ही मकसद था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch75_s12",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "शॉन को सोता जानकर उन्होंने बाक़ी सबको सुबह ही बुला लिया।",
+      "narration_hi": "शॉन को सोता जानकर उन्होंने बाक़ी सबको सुबह ही बुला लिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 66,
+      "end_sec": 71,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: शॉन को सोता जानकर उन्होंने बाक़ी सबको सुबह ही बुला लिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch75_s13",
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ, जो करना पड़े करो। शॉन को इस घर से निकालो!",
+      "narration_hi": "शिनरोउ, जो करना पड़े करो। शॉन को इस घर से निकालो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 71,
+      "end_sec": 76,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'su_xinrou': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_xinrou': 'navy jacket chestnut low bun'}. new heavier table upright, clean floor. Wordless expression and gaze for: शिनरोउ, जो करना पड़े करो। शॉन को इस घर से निकालो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch75_s14",
+      "cast": [
+        "su_qiming",
+        "su_muyan"
+      ],
+      "action": "मुयान, तुम्हारी माँ और मैंने तुम्हारा रिश्ता तय कर दिया है। शादी की तैयारी करो।",
+      "narration_hi": "मुयान, तुम्हारी माँ और मैंने तुम्हारा रिश्ता तय कर दिया है। शादी की तैयारी करो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 76,
+      "end_sec": 83,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'su_muyan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: मुयान, तुम्हारी माँ और मैंने तुम्हारा रिश्ता तय कर दिया है। शादी की तैयारी करो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch75_s15",
+      "cast": [
+        "su_qiming",
+        "su_bainian"
+      ],
+      "action": "और बाइनियन, डिग्री मिलते ही जहाँ जाना है जाओ। तुम्हें सँभालना हमारे बस में नहीं।",
+      "narration_hi": "और बाइनियन, डिग्री मिलते ही जहाँ जाना है जाओ। तुम्हें सँभालना हमारे बस में नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 83,
+      "end_sec": 90,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'su_bainian': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_bainian': 'sage sweater auburn ponytail'}. new heavier table upright, clean floor. Wordless expression and gaze for: और बाइनियन, डिग्री मिलते ही जहाँ जाना है जाओ। तुम्हें सँभालना हमारे बस में नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch75_s16",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "मेरी छोड़िए। बड़ी दीदी की शादी से आपका मतलब क्या है? कारोबार के लिए रिश्ता जोड़ रहे हैं?",
+      "narration_hi": "मेरी छोड़िए। बड़ी दीदी की शादी से आपका मतलब क्या है? कारोबार के लिए रिश्ता जोड़ रहे हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 90,
+      "end_sec": 98,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. eye level portrait, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. new heavier table upright, clean floor. Wordless expression and gaze for: मेरी छोड़िए। बड़ी दीदी की शादी से आपका मतलब क्या है? कारोबार के लिए रिश्ता जोड़ रहे हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch75_s17",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "हाँ, तो क्या हुआ? तुम चाहती हो वो उम्र भर कुँवारी रहे?",
+      "narration_hi": "हाँ, तो क्या हुआ? तुम चाहती हो वो उम्र भर कुँवारी रहे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 98,
+      "end_sec": 104,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch75_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: हाँ, तो क्या हुआ? तुम चाहती हो वो उम्र भर कुँवारी रहे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch75_s18",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "आपने दीदी से पूछा भी? मैं इस ज़बरदस्ती के ख़िलाफ़ हूँ!",
+      "narration_hi": "आपने दीदी से पूछा भी? मैं इस ज़बरदस्ती के ख़िलाफ़ हूँ!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 104,
+      "end_sec": 109,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. new heavier table upright, clean floor. Wordless expression and gaze for: आपने दीदी से पूछा भी? मैं इस ज़बरदस्ती के ख़िलाफ़ हूँ! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch75_s19",
+      "cast": [
+        "qin_xinlan",
+        "su_bainian"
+      ],
+      "action": "तुम्हारे विरोध से कुछ नहीं होगा। शिनलान ने उसे परे हटा दिया।",
+      "narration_hi": "तुम्हारे विरोध से कुछ नहीं होगा। शिनलान ने उसे परे हटा दिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 109,
+      "end_sec": 114,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'qin_xinlan': 'right', 'su_bainian': 'left'}, {'qin_xinlan': 'rose blouse short waves', 'su_bainian': 'sage sweater auburn ponytail'}. new heavier table upright, clean floor. Wordless expression and gaze for: तुम्हारे विरोध से कुछ नहीं होगा। शिनलान ने उसे परे हटा दिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch75_s20",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "और अगर मैं विरोध करूँ तो? मुयान की आवाज़ सुनते ही सन्नाटा छा गया।",
+      "narration_hi": "और अगर मैं विरोध करूँ तो? मुयान की आवाज़ सुनते ही सन्नाटा छा गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 114,
+      "end_sec": 120,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch75_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: और अगर मैं विरोध करूँ तो? मुयान की आवाज़ सुनते ही सन्नाटा छा गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch75_s21",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "माँ पापा ने तो उसकी राय पूछने का सोचा तक नहीं था। उनके लिए फ़ैसला हो चुका था।",
+      "narration_hi": "माँ पापा ने तो उसकी राय पूछने का सोचा तक नहीं था। उनके लिए फ़ैसला हो चुका था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 120,
+      "end_sec": 128,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. new heavier table upright, clean floor. Wordless expression and gaze for: माँ पापा ने तो उसकी राय पूछने का सोचा तक नहीं था। उनके लिए फ़ैसला हो चुका था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch75_s22",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मुयान, अब तुम्हारी शादी की उम्र है। पड़ोस के शहर के हान परिवार का लड़का है। तुम्हें पसंद आएगा।",
+      "narration_hi": "मुयान, अब तुम्हारी शादी की उम्र है। पड़ोस के शहर के हान परिवार का लड़का है। तुम्हें पसंद आएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 128,
+      "end_sec": 136,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: मुयान, अब तुम्हारी शादी की उम्र है। पड़ोस के शहर के हान परिवार का लड़का है। तुम्हें पसंद आएगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch75_s23",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "पसंद? मैंने कब कहा कि मुझे शादी करनी है?",
+      "narration_hi": "पसंद? मैंने कब कहा कि मुझे शादी करनी है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 136,
+      "end_sec": 141,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch75_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: पसंद? मैंने कब कहा कि मुझे शादी करनी है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch75_s24",
+      "cast": [
+        "su_qiming",
+        "su_muyan"
+      ],
+      "action": "तो ज़िंदगी भर अकेली रहोगी? हाँ, अगर मेरी मर्ज़ी हुई तो! आप मुझे मजबूर नहीं कर सकते।",
+      "narration_hi": "तो ज़िंदगी भर अकेली रहोगी? हाँ, अगर मेरी मर्ज़ी हुई तो! आप मुझे मजबूर नहीं कर सकते।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 141,
+      "end_sec": 149,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'su_muyan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: तो ज़िंदगी भर अकेली रहोगी? हाँ, अगर मेरी मर्ज़ी हुई तो! आप मुझे मजबूर नहीं कर सकते। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch75_s25",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "ये शादी होकर रहेगी। इतने बड़े परिवार में पली हो। अब कुछ लौटाने की बारी तुम्हारी है!",
+      "narration_hi": "ये शादी होकर रहेगी। इतने बड़े परिवार में पली हो। अब कुछ लौटाने की बारी तुम्हारी है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 149,
+      "end_sec": 156,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: ये शादी होकर रहेगी। इतने बड़े परिवार में पली हो। अब कुछ लौटाने की बारी तुम्हारी है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch75_s26",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मैं अपना कर्ज़ चुका चुकी हूँ! जब मैंने कंपनी सँभाली थी, उसकी क़ीमत सौ करोड़ युआन भी नहीं थी।",
+      "narration_hi": "मैं अपना कर्ज़ चुका चुकी हूँ! जब मैंने कंपनी सँभाली थी, उसकी क़ीमत सौ करोड़ युआन भी नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 156,
+      "end_sec": 164,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: मैं अपना कर्ज़ चुका चुकी हूँ! जब मैंने कंपनी सँभाली थी, उसकी क़ीमत सौ करोड़ युआन भी नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch75_s27",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "उसे हज़ार करोड़ से ऊपर पहुँचाया। क्या वो भी काफ़ी नहीं है?",
+      "narration_hi": "उसे हज़ार करोड़ से ऊपर पहुँचाया। क्या वो भी काफ़ी नहीं है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 164,
+      "end_sec": 170,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch75_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: उसे हज़ार करोड़ से ऊपर पहुँचाया। क्या वो भी काफ़ी नहीं है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch75_s28",
+      "cast": [
+        "su_bainian",
+        "su_xinrou"
+      ],
+      "action": "बहनों ने बड़ी दीदी को पापा पर इस तरह बरसते कभी नहीं देखा था।",
+      "narration_hi": "बहनों ने बड़ी दीदी को पापा पर इस तरह बरसते कभी नहीं देखा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_bainian": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 170,
+      "end_sec": 176,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch75_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_bainian': 'left', 'su_xinrou': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xinrou': 'navy jacket chestnut low bun'}. new heavier table upright, clean floor. Wordless expression and gaze for: बहनों ने बड़ी दीदी को पापा पर इस तरह बरसते कभी नहीं देखा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch75_s29",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग के पास जवाब नहीं था। मुयान कॉलेज के दिनों से ही कंपनी में काम कर रही थी।",
+      "narration_hi": "चीमिंग के पास जवाब नहीं था। मुयान कॉलेज के दिनों से ही कंपनी में काम कर रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium profile",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 176,
+      "end_sec": 184,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: चीमिंग के पास जवाब नहीं था। मुयान कॉलेज के दिनों से ही कंपनी में काम कर रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch75_s30",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "उसी के फ़ैसलों से जियांगचेंग ही नहीं, पूरे प्रांत में सू कंपनी का नाम हुआ था।",
+      "narration_hi": "उसी के फ़ैसलों से जियांगचेंग ही नहीं, पूरे प्रांत में सू कंपनी का नाम हुआ था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 184,
+      "end_sec": 191,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: उसी के फ़ैसलों से जियांगचेंग ही नहीं, पूरे प्रांत में सू कंपनी का नाम हुआ था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch75_s31",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "फिर उन्हें आज की गिरावट याद आई। तुम्हारा योगदान बड़ा था, मगर तुम्हारी ग़लतियाँ भी छोटी नहीं थीं।",
+      "narration_hi": "फिर उन्हें आज की गिरावट याद आई। तुम्हारा योगदान बड़ा था, मगर तुम्हारी ग़लतियाँ भी छोटी नहीं थीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 191,
+      "end_sec": 199,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: फिर उन्हें आज की गिरावट याद आई। तुम्हारा योगदान बड़ा था, मगर तुम्हारी ग़लतियाँ भी छोटी नहीं थीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch75_s32",
+      "cast": [
+        "su_qiming",
+        "su_muyan"
+      ],
+      "action": "आज की मुसीबत तुम्हारी देन है। भरपाई तुम्हें करनी होगी। हमें हान परिवार की मदद चाहिए।",
+      "narration_hi": "आज की मुसीबत तुम्हारी देन है। भरपाई तुम्हें करनी होगी। हमें हान परिवार की मदद चाहिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 199,
+      "end_sec": 206,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'su_muyan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: आज की मुसीबत तुम्हारी देन है। भरपाई तुम्हें करनी होगी। हमें हान परिवार की मदद चाहिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch75_s33",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान हँस पड़ी। मन में सोचा, वेन को कुर्सी पर बिठाने की इतनी जल्दी किसे थी?",
+      "narration_hi": "मुयान हँस पड़ी। मन में सोचा, वेन को कुर्सी पर बिठाने की इतनी जल्दी किसे थी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 206,
+      "end_sec": 213,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: मुयान हँस पड़ी। मन में सोचा, वेन को कुर्सी पर बिठाने की इतनी जल्दी किसे थी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch75_s34",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "पापा, ज़िम्मेदार कौन है, सब जानते हैं। आज आधी क़ीमत पर भी कंपनी पहले से कहीं बड़ी है। मुझे गुनहगार मत बनाइए।",
+      "narration_hi": "पापा, ज़िम्मेदार कौन है, सब जानते हैं। आज आधी क़ीमत पर भी कंपनी पहले से कहीं बड़ी है। मुझे गुनहगार मत बनाइए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 213,
+      "end_sec": 222,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch75_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: पापा, ज़िम्मेदार कौन है, सब जानते हैं। आज आधी क़ीमत पर भी कंपनी पहले से कहीं बड़ी है। मुझे गुनहगार मत बनाइए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch75_s35",
+      "cast": [
+        "su_qiming",
+        "su_muyan"
+      ],
+      "action": "घर की ज़रा भी परवाह नहीं? परवाह की थी, तभी तो अपनों ने पीठ में छुरा घोंपा। मेरी कभी सोची आपने?",
+      "narration_hi": "घर की ज़रा भी परवाह नहीं? परवाह की थी, तभी तो अपनों ने पीठ में छुरा घोंपा। मेरी कभी सोची आपने?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 222,
+      "end_sec": 232,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch75_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_qiming': 'left', 'su_muyan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: घर की ज़रा भी परवाह नहीं? परवाह की थी, तभी तो अपनों ने पीठ में छुरा घोंपा। मेरी कभी सोची आपने? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch75_s36",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "तुम्हें हान परिवार में ही जाना होगा। और शॉन को शिनरोउ लाई थी, मगर बचाती तुम हो। उसे निकालो, वरना मैं ख़ुद कुछ करूँगा।",
+      "narration_hi": "तुम्हें हान परिवार में ही जाना होगा। और शॉन को शिनरोउ लाई थी, मगर बचाती तुम हो। उसे निकालो, वरना मैं ख़ुद कुछ करूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "close reaction",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 232,
+      "end_sec": 242,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch75_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: तुम्हें हान परिवार में ही जाना होगा। और शॉन को शिनरोउ लाई थी, मगर बचाती तुम हो। उसे निकालो, वरना मैं ख़ुद कुछ करूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch75_s37",
+      "cast": [
+        "su_muyan",
+        "su_qiming"
+      ],
+      "action": "मतलब? मुयान घबरा गई। चीमिंग बोले, अब इज़्ज़त की परवाह भी नहीं करूँगा। वो यहाँ दिखना नहीं चाहिए। बैठक वहीं ख़त्म हो गई।",
+      "narration_hi": "मतलब? मुयान घबरा गई। चीमिंग बोले, अब इज़्ज़त की परवाह भी नहीं करूँगा। वो यहाँ दिखना नहीं चाहिए। बैठक वहीं ख़त्म हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right",
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 242,
+      "end_sec": 252,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch75_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium two shot, only {'su_muyan': 'right', 'su_qiming': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_qiming': 'charcoal vest white shirt silver hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: मतलब? मुयान घबरा गई। चीमिंग बोले, अब इज़्ज़त की परवाह भी नहीं करूँगा। वो यहाँ दिखना नहीं चाहिए। बैठक वहीं ख़त्म हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch75_s38",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान ने फ़ैसला कर लिया। अपनी और शॉन की ख़ातिर अब ये घर छोड़ना ही होगा।",
+      "narration_hi": "मुयान ने फ़ैसला कर लिया। अपनी और शॉन की ख़ातिर अब ये घर छोड़ना ही होगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "medium profile",
+      "geography": "Su dining room next morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new heavier table upright, clean floor",
+      "start_sec": 252,
+      "end_sec": 259,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch75_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room next morning, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new heavier table upright, clean floor. Wordless expression and gaze for: मुयान ने फ़ैसला कर लिया। अपनी और शॉन की ख़ातिर अब ये घर छोड़ना ही होगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch75_s39",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "शॉन, उठो! घूमने चलें? उसने करवट ली। मुझे नहीं जाना। अरे, गाड़ी में सो लेना, आज ही निकलना है।",
+      "narration_hi": "शॉन, उठो! घूमने चलें? उसने करवट ली। मुझे नहीं जाना। अरे, गाड़ी में सो लेना, आज ही निकलना है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom morning",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "taupe headboard white duvet",
+      "start_sec": 259,
+      "end_sec": 267,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom morning, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. taupe headboard white duvet. Wordless expression and gaze for: शॉन, उठो! घूमने चलें? उसने करवट ली। मुझे नहीं जाना। अरे, गाड़ी में सो लेना, आज ही निकलना है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch75_s40",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इतनी घबराहट क्यों? चीमिंग मेरे पीछे पड़े हैं और तुम्हारी ज़बरदस्ती शादी कराना चाहते हैं। बस इतना ही ना?",
+      "narration_hi": "इतनी घबराहट क्यों? चीमिंग मेरे पीछे पड़े हैं और तुम्हारी ज़बरदस्ती शादी कराना चाहते हैं। बस इतना ही ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor bedroom morning",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "taupe headboard white duvet",
+      "start_sec": 267,
+      "end_sec": 276,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch75_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom morning, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. taupe headboard white duvet. Wordless expression and gaze for: इतनी घबराहट क्यों? चीमिंग मेरे पीछे पड़े हैं और तुम्हारी ज़बरदस्ती शादी कराना चाहते हैं। बस इतना ही ना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch75_s41",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "तुम्हें कैसे पता? शॉन ने जम्हाई ली। नीचे पीने को कुछ लेने गया था। तुम लोग बातों में मगन थे, मैंने टोका नहीं।",
+      "narration_hi": "तुम्हें कैसे पता? शॉन ने जम्हाई ली। नीचे पीने को कुछ लेने गया था। तुम लोग बातों में मगन थे, मैंने टोका नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom morning",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "taupe headboard white duvet",
+      "start_sec": 276,
+      "end_sec": 286,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch75_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom morning, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. taupe headboard white duvet. Wordless expression and gaze for: तुम्हें कैसे पता? शॉन ने जम्हाई ली। नीचे पीने को कुछ लेने गया था। तुम लोग बातों में मगन थे, मैंने टोका नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch75_s42",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान तो उसे बिना बताए दूर ले जाना चाहती थी। कहीं वो जानबूझकर ख़तरा मोल ले और पापा पहले ही कुछ कर बैठें तो?",
+      "narration_hi": "मुयान तो उसे बिना बताए दूर ले जाना चाहती थी। कहीं वो जानबूझकर ख़तरा मोल ले और पापा पहले ही कुछ कर बैठें तो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "close reaction",
+      "geography": "fourth floor bedroom morning",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "taupe headboard white duvet",
+      "start_sec": 286,
+      "end_sec": 296,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch75_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom morning, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. taupe headboard white duvet. Wordless expression and gaze for: मुयान तो उसे बिना बताए दूर ले जाना चाहती थी। कहीं वो जानबूझकर ख़तरा मोल ले और पापा पहले ही कुछ कर बैठें तो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch75_s43",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "किसी शांत जगह चलेंगे। मैं तुम्हारा ख़याल रखूँगी। शॉन फिर लेट गया। अपने आप भाग जाऊँ? उस बूढ़े ने मुझे निकाला तो है नहीं!",
+      "narration_hi": "किसी शांत जगह चलेंगे। मैं तुम्हारा ख़याल रखूँगी। शॉन फिर लेट गया। अपने आप भाग जाऊँ? उस बूढ़े ने मुझे निकाला तो है नहीं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom morning",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "taupe headboard white duvet",
+      "start_sec": 296,
+      "end_sec": 306,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch75_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom morning, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. taupe headboard white duvet. Wordless expression and gaze for: किसी शांत जगह चलेंगे। मैं तुम्हारा ख़याल रखूँगी। शॉन फिर लेट गया। अपने आप भाग जाऊँ? उस बूढ़े ने मुझे निकाला तो है नहीं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch75_s44",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "तो मैं निकाल दूँ? शॉन ने एक आँख खोली। तुम? यक़ीन नहीं होता। अच्छा, तुम्हारा नाम परिवार के रजिस्टर से अलग करवा दूँ?",
+      "narration_hi": "तो मैं निकाल दूँ? शॉन ने एक आँख खोली। तुम? यक़ीन नहीं होता। अच्छा, तुम्हारा नाम परिवार के रजिस्टर से अलग करवा दूँ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom morning",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "taupe headboard white duvet",
+      "start_sec": 306,
+      "end_sec": 317,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch75_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom morning, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. taupe headboard white duvet. Wordless expression and gaze for: तो मैं निकाल दूँ? शॉन ने एक आँख खोली। तुम? यक़ीन नहीं होता। अच्छा, तुम्हारा नाम परिवार के रजिस्टर से अलग करवा दूँ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch75_s45",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन बिस्तर से उछला और चप्पल पहनकर दरवाज़े तक पहुँच गया। जल्दी करो! कर्मचारियों के लंच का वक़्त हो जाएगा।",
+      "narration_hi": "शॉन बिस्तर से उछला और चप्पल पहनकर दरवाज़े तक पहुँच गया। जल्दी करो! कर्मचारियों के लंच का वक़्त हो जाएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414846_2.html",
+      "camera": "close reaction",
+      "geography": "bedroom doorway",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "slippers on Shaun",
+      "start_sec": 317,
+      "end_sec": 325,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch75_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. bedroom doorway, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. slippers on Shaun. Wordless expression and gaze for: शॉन बिस्तर से उछला और चप्पल पहनकर दरवाज़े तक पहुँच गया। जल्दी करो! कर्मचारियों के लंच का वक़्त हो जाएगा। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

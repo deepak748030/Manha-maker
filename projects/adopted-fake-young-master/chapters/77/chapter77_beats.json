@@ -1,0 +1,1396 @@
+{
+  "chapter": 77,
+  "title": "Shaadi Ka Certificate Aur Vidaai",
+  "source": [
+    "https://www.shuhaige.net/362440/125414850.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 263,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch77_s01",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "पहली बार मुयान ने शॉन की आँखों में थकान के साथ वो अटल फ़ैसला भी देखा।",
+      "narration_hi": "पहली बार मुयान ने शॉन की आँखों में थकान के साथ वो अटल फ़ैसला भी देखा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "household registry steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "handbag",
+      "start_sec": 0,
+      "end_sec": 7,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. handbag. Wordless expression and gaze for: पहली बार मुयान ने शॉन की आँखों में थकान के साथ वो अटल फ़ैसला भी देखा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch77_s02",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "किसी की परवाह करने का मतलब उसे रोकना नहीं होता। कभी उसे जाने भी देना पड़ता है।",
+      "narration_hi": "किसी की परवाह करने का मतलब उसे रोकना नहीं होता। कभी उसे जाने भी देना पड़ता है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "household registry steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "handbag",
+      "start_sec": 7,
+      "end_sec": 14,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. handbag. Wordless expression and gaze for: किसी की परवाह करने का मतलब उसे रोकना नहीं होता। कभी उसे जाने भी देना पड़ता है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch77_s03",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "ठीक है, मैं तुम्हारी बात मानूँगी।",
+      "narration_hi": "ठीक है, मैं तुम्हारी बात मानूँगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "household registry steps",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 14,
+      "end_sec": 17,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch77_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: ठीक है, मैं तुम्हारी बात मानूँगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch77_s04",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "कभी मेरी याद आए तो फ़ोन कर लेना। मैं हमेशा यहीं रहूँगी।",
+      "narration_hi": "कभी मेरी याद आए तो फ़ोन कर लेना। मैं हमेशा यहीं रहूँगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "household registry steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "handbag",
+      "start_sec": 17,
+      "end_sec": 22,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. handbag. Wordless expression and gaze for: कभी मेरी याद आए तो फ़ोन कर लेना। मैं हमेशा यहीं रहूँगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch77_s05",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शुक्रिया, सू मुयान। शॉन की नज़रें कुछ पल उस पर टिकी रहीं।",
+      "narration_hi": "शुक्रिया, सू मुयान। शॉन की नज़रें कुछ पल उस पर टिकी रहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "household registry steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 22,
+      "end_sec": 27,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: शुक्रिया, सू मुयान। शॉन की नज़रें कुछ पल उस पर टिकी रहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch77_s06",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जिससे सबसे कम उम्मीद थी, वही आज उसे आज़ाद करने वाली थी।",
+      "narration_hi": "जिससे सबसे कम उम्मीद थी, वही आज उसे आज़ाद करने वाली थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "household registry steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 27,
+      "end_sec": 32,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: जिससे सबसे कम उम्मीद थी, वही आज उसे आज़ाद करने वाली थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch77_s07",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "ऊपर से वो बिल्कुल शांत था। अंदर ही अंदर हँसी नहीं रुक रही थी।",
+      "narration_hi": "ऊपर से वो बिल्कुल शांत था। अंदर ही अंदर हँसी नहीं रुक रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "household registry steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 32,
+      "end_sec": 38,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: ऊपर से वो बिल्कुल शांत था। अंदर ही अंदर हँसी नहीं रुक रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch77_s08",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इतनी देर उदास बनने का फ़ायदा हुआ! आख़िर मुयान मान गई।",
+      "narration_hi": "इतनी देर उदास बनने का फ़ायदा हुआ! आख़िर मुयान मान गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "household registry steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 38,
+      "end_sec": 43,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: इतनी देर उदास बनने का फ़ायदा हुआ! आख़िर मुयान मान गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch77_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "न जाने कितने वक़्त से इस दिन का इंतज़ार था। अब मैं घर जा सकूँगा!",
+      "narration_hi": "न जाने कितने वक़्त से इस दिन का इंतज़ार था। अब मैं घर जा सकूँगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "household registry steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 43,
+      "end_sec": 50,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: न जाने कितने वक़्त से इस दिन का इंतज़ार था। अब मैं घर जा सकूँगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch77_s10",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "शॉन, मेरे चेहरे पर कुछ लगा है क्या? ऐसे क्यों देख रहे हो?",
+      "narration_hi": "शॉन, मेरे चेहरे पर कुछ लगा है क्या? ऐसे क्यों देख रहे हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "household registry steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "handbag",
+      "start_sec": 50,
+      "end_sec": 56,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. handbag. Wordless expression and gaze for: शॉन, मेरे चेहरे पर कुछ लगा है क्या? ऐसे क्यों देख रहे हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch77_s11",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "नहीं। सोच रहा था, जाने से पहले तुम्हारे लिए भी कुछ कर दूँ।",
+      "narration_hi": "नहीं। सोच रहा था, जाने से पहले तुम्हारे लिए भी कुछ कर दूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "household registry steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "handbag",
+      "start_sec": 56,
+      "end_sec": 62,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. household registry steps, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. handbag. Wordless expression and gaze for: नहीं। सोच रहा था, जाने से पहले तुम्हारे लिए भी कुछ कर दूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch77_s12",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "थोड़ी देर बाद दोनों शादी का रजिस्ट्रेशन करने वाले दफ़्तर के बाहर खड़े थे।",
+      "narration_hi": "थोड़ी देर बाद दोनों शादी का रजिस्ट्रेशन करने वाले दफ़्तर के बाहर खड़े थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 62,
+      "end_sec": 68,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: थोड़ी देर बाद दोनों शादी का रजिस्ट्रेशन करने वाले दफ़्तर के बाहर खड़े थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch77_s13",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "आसपास से गुज़रते लोगों की आवाज़ों में नई ज़िंदगी शुरू करने की ख़ुशी थी।",
+      "narration_hi": "आसपास से गुज़रते लोगों की आवाज़ों में नई ज़िंदगी शुरू करने की ख़ुशी थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 68,
+      "end_sec": 74,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: आसपास से गुज़रते लोगों की आवाज़ों में नई ज़िंदगी शुरू करने की ख़ुशी थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch77_s14",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान ने दरवाज़े के ऊपर निगाह उठाई। अब उसे कुछ समझ आने लगा।",
+      "narration_hi": "मुयान ने दरवाज़े के ऊपर निगाह उठाई। अब उसे कुछ समझ आने लगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 74,
+      "end_sec": 80,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: मुयान ने दरवाज़े के ऊपर निगाह उठाई। अब उसे कुछ समझ आने लगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch77_s15",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "तुम मुझे उस तय किए हुए रिश्ते से बचाना चाहते हो?",
+      "narration_hi": "तुम मुझे उस तय किए हुए रिश्ते से बचाना चाहते हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 80,
+      "end_sec": 85,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: तुम मुझे उस तय किए हुए रिश्ते से बचाना चाहते हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch77_s16",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने हामी भरी। बड़े घरानों को अपनी इज़्ज़त बहुत प्यारी होती है।",
+      "narration_hi": "शॉन ने हामी भरी। बड़े घरानों को अपनी इज़्ज़त बहुत प्यारी होती है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 85,
+      "end_sec": 91,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: शॉन ने हामी भरी। बड़े घरानों को अपनी इज़्ज़त बहुत प्यारी होती है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch77_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पहले से शादीशुदा लड़की से रिश्ता जोड़ने पर लोग बातें बनाएँगे।",
+      "narration_hi": "पहले से शादीशुदा लड़की से रिश्ता जोड़ने पर लोग बातें बनाएँगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 91,
+      "end_sec": 96,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: पहले से शादीशुदा लड़की से रिश्ता जोड़ने पर लोग बातें बनाएँगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch77_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "चीमिंग कितना भी दबाव डालें, हान परिवार ख़ुद पीछे हट सकता है।",
+      "narration_hi": "चीमिंग कितना भी दबाव डालें, हान परिवार ख़ुद पीछे हट सकता है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 96,
+      "end_sec": 101,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: चीमिंग कितना भी दबाव डालें, हान परिवार ख़ुद पीछे हट सकता है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch77_s19",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तुम ये जोखिम उठाने को तैयार हो तो मुझे यही सबसे पक्का रास्ता लगता है।",
+      "narration_hi": "तुम ये जोखिम उठाने को तैयार हो तो मुझे यही सबसे पक्का रास्ता लगता है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 101,
+      "end_sec": 108,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: तुम ये जोखिम उठाने को तैयार हो तो मुझे यही सबसे पक्का रास्ता लगता है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch77_s20",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "तो ये था उसका विदाई का तोहफ़ा।",
+      "narration_hi": "तो ये था उसका विदाई का तोहफ़ा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 108,
+      "end_sec": 111,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch77_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: तो ये था उसका विदाई का तोहफ़ा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch77_s21",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "शॉन के चले जाने के बाद भी शादी का सबूत घरवालों का दबाव रोक सकता था।",
+      "narration_hi": "शॉन के चले जाने के बाद भी शादी का सबूत घरवालों का दबाव रोक सकता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 111,
+      "end_sec": 118,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: शॉन के चले जाने के बाद भी शादी का सबूत घरवालों का दबाव रोक सकता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch77_s22",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "मतलब तुम और मैं… हम दोनों शादी करेंगे?",
+      "narration_hi": "मतलब तुम और मैं… हम दोनों शादी करेंगे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 118,
+      "end_sec": 122,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch77_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: मतलब तुम और मैं… हम दोनों शादी करेंगे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch77_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हाँ। मेरी वजह से तुम्हारी ज़िंदगी नहीं रुकेगी।",
+      "narration_hi": "हाँ। मेरी वजह से तुम्हारी ज़िंदगी नहीं रुकेगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 122,
+      "end_sec": 126,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch77_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: हाँ। मेरी वजह से तुम्हारी ज़िंदगी नहीं रुकेगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch77_s24",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वक़्त आने पर तुम आज़ाद हो जाओगी। बस इतना आख़िरी काम कर सकता हूँ।",
+      "narration_hi": "वक़्त आने पर तुम आज़ाद हो जाओगी। बस इतना आख़िरी काम कर सकता हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 126,
+      "end_sec": 132,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: वक़्त आने पर तुम आज़ाद हो जाओगी। बस इतना आख़िरी काम कर सकता हूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch77_s25",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मगर मैं तो परिवार का रजिस्टर लाई ही नहीं।",
+      "narration_hi": "मगर मैं तो परिवार का रजिस्टर लाई ही नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 132,
+      "end_sec": 136,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch77_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: मगर मैं तो परिवार का रजिस्टर लाई ही नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch77_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैंने तुम्हारे बैग में देखा है। तुमने भी बच निकलने का रास्ता सोच रखा था।",
+      "narration_hi": "मैंने तुम्हारे बैग में देखा है। तुमने भी बच निकलने का रास्ता सोच रखा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 136,
+      "end_sec": 143,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: मैंने तुम्हारे बैग में देखा है। तुमने भी बच निकलने का रास्ता सोच रखा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch77_s27",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "चीमिंग को जानती हो। जो ठान लें, करके छोड़ते हैं। मुझे तुम्हारी मदद करने दो।",
+      "narration_hi": "चीमिंग को जानती हो। जो ठान लें, करके छोड़ते हैं। मुझे तुम्हारी मदद करने दो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 143,
+      "end_sec": 150,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. household register inside handbag. Wordless expression and gaze for: चीमिंग को जानती हो। जो ठान लें, करके छोड़ते हैं। मुझे तुम्हारी मदद करने दो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch77_s28",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान ने कुछ देर सोचा। फिर धीरे से बोली, अच्छा, ठीक है।",
+      "narration_hi": "मुयान ने कुछ देर सोचा। फिर धीरे से बोली, अच्छा, ठीक है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "civil affairs entrance daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "household register inside handbag",
+      "start_sec": 150,
+      "end_sec": 155,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs entrance daylight, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. household register inside handbag. Wordless expression and gaze for: मुयान ने कुछ देर सोचा। फिर धीरे से बोली, अच्छा, ठीक है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch77_s29",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "दोनों अंदर चल दिए। मुयान चाहती थी कि शॉन रुक जाए।",
+      "narration_hi": "दोनों अंदर चल दिए। मुयान चाहती थी कि शॉन रुक जाए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "civil affairs doorway",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "bag",
+      "start_sec": 155,
+      "end_sec": 160,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs doorway, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. bag. Wordless expression and gaze for: दोनों अंदर चल दिए। मुयान चाहती थी कि शॉन रुक जाए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch77_s30",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मगर ज़बरदस्ती रोक नहीं सकती थी। कम से कम उनकी एक निशानी तो रहेगी।",
+      "narration_hi": "मगर ज़बरदस्ती रोक नहीं सकती थी। कम से कम उनकी एक निशानी तो रहेगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "civil affairs doorway",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "bag",
+      "start_sec": 160,
+      "end_sec": 166,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs doorway, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. bag. Wordless expression and gaze for: मगर ज़बरदस्ती रोक नहीं सकती थी। कम से कम उनकी एक निशानी तो रहेगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch77_s31",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "बाहर निकले तो दोनों के हाथ में एक एक लाल पुस्तिका थी।",
+      "narration_hi": "बाहर निकले तो दोनों के हाथ में एक एक लाल पुस्तिका थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "civil affairs steps",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "one red certificate per person",
+      "start_sec": 166,
+      "end_sec": 171,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs steps, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. one red certificate per person. Wordless expression and gaze for: बाहर निकले तो दोनों के हाथ में एक एक लाल पुस्तिका थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch77_s32",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "आसपास ख़ुशियाँ थीं। मगर उनके चेहरों पर विदाई की उदासी थी।",
+      "narration_hi": "आसपास ख़ुशियाँ थीं। मगर उनके चेहरों पर विदाई की उदासी थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "civil affairs steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "one red certificate per person",
+      "start_sec": 171,
+      "end_sec": 176,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs steps, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. one red certificate per person. Wordless expression and gaze for: आसपास ख़ुशियाँ थीं। मगर उनके चेहरों पर विदाई की उदासी थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch77_s33",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "जो काग़ज़ दो लोगों का रिश्ता जोड़ता है, वही उनके बिछड़ने की शुरुआत बन गया।",
+      "narration_hi": "जो काग़ज़ दो लोगों का रिश्ता जोड़ता है, वही उनके बिछड़ने की शुरुआत बन गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "civil affairs steps",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "one red certificate per person",
+      "start_sec": 176,
+      "end_sec": 183,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs steps, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. one red certificate per person. Wordless expression and gaze for: जो काग़ज़ दो लोगों का रिश्ता जोड़ता है, वही उनके बिछड़ने की शुरुआत बन गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch77_s34",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान बचपन से इस दिन की कल्पना करती आई थी। मगर साथ में शॉन होगा, ये कभी नहीं सोचा था।",
+      "narration_hi": "मुयान बचपन से इस दिन की कल्पना करती आई थी। मगर साथ में शॉन होगा, ये कभी नहीं सोचा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "civil affairs steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "one red certificate per person",
+      "start_sec": 183,
+      "end_sec": 191,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch77_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. civil affairs steps, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. one red certificate per person. Wordless expression and gaze for: मुयान बचपन से इस दिन की कल्पना करती आई थी। मगर साथ में शॉन होगा, ये कभी नहीं सोचा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch77_s35",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "शॉन हल्का सा मुस्कुराया और अपनी पुस्तिका भी उसकी हथेली पर रख दी।",
+      "narration_hi": "शॉन हल्का सा मुस्कुराया और अपनी पुस्तिका भी उसकी हथेली पर रख दी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "Shaun hands his red booklet to Muyan",
+      "start_sec": 191,
+      "end_sec": 197,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. Shaun hands his red booklet to Muyan. Wordless expression and gaze for: शॉन हल्का सा मुस्कुराया और अपनी पुस्तिका भी उसकी हथेली पर रख दी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch77_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मेरे जाने के बाद ये तुम्हारे पास ही रहे तो अच्छा है।",
+      "narration_hi": "मेरे जाने के बाद ये तुम्हारे पास ही रहे तो अच्छा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 197,
+      "end_sec": 202,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. both red booklets with Muyan. Wordless expression and gaze for: मेरे जाने के बाद ये तुम्हारे पास ही रहे तो अच्छा है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch77_s37",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन बोला, दो साल बाद तुम तलाक़ के लिए अर्ज़ी दे सकोगी। फिर अपनी ख़ुशी ढूँढ़ लेना।",
+      "narration_hi": "शॉन बोला, दो साल बाद तुम तलाक़ के लिए अर्ज़ी दे सकोगी। फिर अपनी ख़ुशी ढूँढ़ लेना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 202,
+      "end_sec": 209,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. both red booklets with Muyan. Wordless expression and gaze for: शॉन बोला, दो साल बाद तुम तलाक़ के लिए अर्ज़ी दे सकोगी। फिर अपनी ख़ुशी ढूँढ़ लेना। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch77_s38",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "अब अपना वादा पूरा करो। मुयान ने भोलेपन से पूछा, कौन सा वादा?",
+      "narration_hi": "अब अपना वादा पूरा करो। मुयान ने भोलेपन से पूछा, कौन सा वादा?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 209,
+      "end_sec": 215,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. both red booklets with Muyan. Wordless expression and gaze for: अब अपना वादा पूरा करो। मुयान ने भोलेपन से पूछा, कौन सा वादा? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch77_s39",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अरे, मुझे निकालने वाला! तुमने कहा था मेरी आख़िरी उम्मीद तोड़ दोगी।",
+      "narration_hi": "अरे, मुझे निकालने वाला! तुमने कहा था मेरी आख़िरी उम्मीद तोड़ दोगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 215,
+      "end_sec": 220,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch77_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. both red booklets with Muyan. Wordless expression and gaze for: अरे, मुझे निकालने वाला! तुमने कहा था मेरी आख़िरी उम्मीद तोड़ दोगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch77_s40",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "सच? मैंने ऐसा कब कहा?",
+      "narration_hi": "सच? मैंने ऐसा कब कहा?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "eye level portrait",
+      "geography": "same steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 220,
+      "end_sec": 223,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch77_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. both red booklets with Muyan. Wordless expression and gaze for: सच? मैंने ऐसा कब कहा? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch77_s41",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन की आँखें फैल गईं। कहीं इतनी देर से नाटक तुम तो नहीं कर रही थीं?",
+      "narration_hi": "शॉन की आँखें फैल गईं। कहीं इतनी देर से नाटक तुम तो नहीं कर रही थीं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 223,
+      "end_sec": 230,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch77_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. both red booklets with Muyan. Wordless expression and gaze for: शॉन की आँखें फैल गईं। कहीं इतनी देर से नाटक तुम तो नहीं कर रही थीं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch77_s42",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान हँस पड़ी। मज़ाक था! मगर हँसी जाते ही उदासी फिर लौट आई। सच में जाना है?",
+      "narration_hi": "मुयान हँस पड़ी। मज़ाक था! मगर हँसी जाते ही उदासी फिर लौट आई। सच में जाना है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "same steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 230,
+      "end_sec": 238,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch77_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. both red booklets with Muyan. Wordless expression and gaze for: मुयान हँस पड़ी। मज़ाक था! मगर हँसी जाते ही उदासी फिर लौट आई। सच में जाना है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch77_s43",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "शॉन ने सीने पर हाथ रखा। डरा दिया! नहीं जाऊँगा तो क्या तुम खिलाओगी? हाँ, उम्र भर।",
+      "narration_hi": "शॉन ने सीने पर हाथ रखा। डरा दिया! नहीं जाऊँगा तो क्या तुम खिलाओगी? हाँ, उम्र भर।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium two shot",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 238,
+      "end_sec": 246,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch77_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. both red booklets with Muyan. Wordless expression and gaze for: शॉन ने सीने पर हाथ रखा। डरा दिया! नहीं जाऊँगा तो क्या तुम खिलाओगी? हाँ, उम्र भर। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch77_s44",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तब तो बढ़िया… अरे नहीं! कभी तो बिछड़ना ही था। अब कह भी दो।",
+      "narration_hi": "तब तो बढ़िया… अरे नहीं! कभी तो बिछड़ना ही था। अब कह भी दो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "medium profile",
+      "geography": "same steps",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 246,
+      "end_sec": 252,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch77_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. both red booklets with Muyan. Wordless expression and gaze for: तब तो बढ़िया… अरे नहीं! कभी तो बिछड़ना ही था। अब कह भी दो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch77_s45",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान ने आँसू रोककर उसकी सूरत जी भरकर देखी। आवाज़ काँप रही थी। शॉन, मैं तुम्हें सू परिवार से निकालती हूँ। अब कभी लौटकर मत आना।",
+      "narration_hi": "मुयान ने आँसू रोककर उसकी सूरत जी भरकर देखी। आवाज़ काँप रही थी। शॉन, मैं तुम्हें सू परिवार से निकालती हूँ। अब कभी लौटकर मत आना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414850.html",
+      "camera": "close reaction",
+      "geography": "same steps",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "both red booklets with Muyan",
+      "start_sec": 252,
+      "end_sec": 263,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch77_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. same steps, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. both red booklets with Muyan. Wordless expression and gaze for: मुयान ने आँसू रोककर उसकी सूरत जी भरकर देखी। आवाज़ काँप रही थी। शॉन, मैं तुम्हें सू परिवार से निकालती हूँ। अब कभी लौटकर मत आना। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

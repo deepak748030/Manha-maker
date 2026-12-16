@@ -1,6 +1,8 @@
+**New chat:** Follow [START.md](START.md) for session keys, questions, compact tables and provenance. [Only startup prompt](PROMPTS.md).
 # Single series only: God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+**Every session:** Read [request/reply history](SESSION_LOG.md) and [count-driven planning](PLANNING.md). Append each public request and reply as described there. Latest explicit user correction wins.
 
-**[Mandatory Arena start, Drive links and test prompt](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
+**[Mandatory Arena start, Drive links and reference checks](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
 
 Every new chapter N automatically requires four matching files before rendering: `chapterN_beats.json`, `Chapter_N_Hindi_Narration.txt`, `Chapter_N_BeatSync_Summary.md`, `chapterN_preproduction_status.json`. Substitute N throughout. On Drive delivery verify all four in the sibling Chapter N folder; never duplicate.
 Read projects/adopted-fake-young-master/STORY.md and the recurring-cast policy in PRODUCTION_PROMPT.md every session. Use Hinglish titles and Romanized names only; no Chinese script in repository text. Only character references may enter Git as images.

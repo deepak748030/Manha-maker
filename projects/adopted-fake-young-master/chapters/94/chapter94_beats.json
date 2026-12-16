@@ -1,0 +1,1403 @@
+{
+  "chapter": 94,
+  "title": "Dono Mujhe Chhod Gaye",
+  "source": [
+    "https://www.shuhaige.net/362440/125414884.html",
+    "https://www.shuhaige.net/362440/125414884_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 338,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch94_s01",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "नालायक, तेरी इतनी… शिनलान की गाली अधूरी रह गई।",
+      "narration_hi": "नालायक, तेरी इतनी… शिनलान की गाली अधूरी रह गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "parents down by curb",
+      "start_sec": 0,
+      "end_sec": 4,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch94_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. parents down by curb. Wordless expression and gaze for: नालायक, तेरी इतनी… शिनलान की गाली अधूरी रह गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch94_s02",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "चुप रहो! एक थप्पड़ की आवाज़ गूँजी।",
+      "narration_hi": "चुप रहो! एक थप्पड़ की आवाज़ गूँजी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 4,
+      "end_sec": 7,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch94_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: चुप रहो! एक थप्पड़ की आवाज़ गूँजी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch94_s03",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "होश सँभला तो शिनलान ज़मीन पर चीमिंग के बगल में थी।",
+      "narration_hi": "होश सँभला तो शिनलान ज़मीन पर चीमिंग के बगल में थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "parents down by curb",
+      "start_sec": 7,
+      "end_sec": 12,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch94_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. parents down by curb. Wordless expression and gaze for: होश सँभला तो शिनलान ज़मीन पर चीमिंग के बगल में थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch94_s04",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उसे साफ़ महसूस हुआ था कि उसके दोनों पैर हवा में उठ गए थे। जान बच गई, यही बहुत था।",
+      "narration_hi": "उसे साफ़ महसूस हुआ था कि उसके दोनों पैर हवा में उठ गए थे। जान बच गई, यही बहुत था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "parents down by curb",
+      "start_sec": 12,
+      "end_sec": 20,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. parents down by curb. Wordless expression and gaze for: उसे साफ़ महसूस हुआ था कि उसके दोनों पैर हवा में उठ गए थे। जान बच गई, यही बहुत था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch94_s05",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "माँ, ठीक हो ना? मुयान और बाइनियन बिना सोचे उसे उठाने दौड़ीं।",
+      "narration_hi": "माँ, ठीक हो ना? मुयान और बाइनियन बिना सोचे उसे उठाने दौड़ीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "parents down by curb",
+      "start_sec": 20,
+      "end_sec": 26,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_muyan': 'right', 'su_bainian': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. parents down by curb. Wordless expression and gaze for: माँ, ठीक हो ना? मुयान और बाइनियन बिना सोचे उसे उठाने दौड़ीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch94_s06",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उसने दोनों को धक्का दे दिया। हटो! माँ मानती हो तो घर चलो और हमारी बात मानो!",
+      "narration_hi": "उसने दोनों को धक्का दे दिया। हटो! माँ मानती हो तो घर चलो और हमारी बात मानो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "parents down by curb",
+      "start_sec": 26,
+      "end_sec": 33,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. parents down by curb. Wordless expression and gaze for: उसने दोनों को धक्का दे दिया। हटो! माँ मानती हो तो घर चलो और हमारी बात मानो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch94_s07",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "दोनों की फ़िक्र पल भर में ठंडी पड़ गई। इस वक़्त भी वही शर्त?",
+      "narration_hi": "दोनों की फ़िक्र पल भर में ठंडी पड़ गई। इस वक़्त भी वही शर्त?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "parents down by curb",
+      "start_sec": 33,
+      "end_sec": 39,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_muyan': 'right', 'su_bainian': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. parents down by curb. Wordless expression and gaze for: दोनों की फ़िक्र पल भर में ठंडी पड़ गई। इस वक़्त भी वही शर्त? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch94_s08",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "क्या अपने फ़ायदे के आगे माँ को बेटियों का प्यार भी दिखाई नहीं देता था?",
+      "narration_hi": "क्या अपने फ़ायदे के आगे माँ को बेटियों का प्यार भी दिखाई नहीं देता था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "parents down by curb",
+      "start_sec": 39,
+      "end_sec": 46,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_muyan': 'left'}, {'su_muyan': 'ivory blouse straight black hair'}. parents down by curb. Wordless expression and gaze for: क्या अपने फ़ायदे के आगे माँ को बेटियों का प्यार भी दिखाई नहीं देता था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch94_s09",
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "तभी शॉन ने दोनों को कॉलर से पकड़कर ऐसे उठा लिया जैसे दो चूज़े हों।",
+      "narration_hi": "तभी शॉन ने दोनों को कॉलर से पकड़कर ऐसे उठा लिया जैसे दो चूज़े हों।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "parents down by curb",
+      "start_sec": 46,
+      "end_sec": 53,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_xun': 'left', 'su_bainian': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_bainian': 'sage sweater auburn ponytail'}. parents down by curb. Wordless expression and gaze for: तभी शॉन ने दोनों को कॉलर से पकड़कर ऐसे उठा लिया जैसे दो चूज़े हों। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch94_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जब उन्हें तुम्हारी परवाह ही नहीं तो बार बार उनके पास क्यों जाती हो?",
+      "narration_hi": "जब उन्हें तुम्हारी परवाह ही नहीं तो बार बार उनके पास क्यों जाती हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 53,
+      "end_sec": 59,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: जब उन्हें तुम्हारी परवाह ही नहीं तो बार बार उनके पास क्यों जाती हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch94_s11",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "किसी के पास इसका जवाब नहीं था।",
+      "narration_hi": "किसी के पास इसका जवाब नहीं था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "parents down by curb",
+      "start_sec": 59,
+      "end_sec": 62,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch94_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_muyan': 'right', 'su_bainian': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. parents down by curb. Wordless expression and gaze for: किसी के पास इसका जवाब नहीं था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch94_s12",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "शिनलान फिर गाली देने लगी। डर के मारे चीमिंग ने उसका मुँह ढक दिया।",
+      "narration_hi": "शिनलान फिर गाली देने लगी। डर के मारे चीमिंग ने उसका मुँह ढक दिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "parents down by curb",
+      "start_sec": 62,
+      "end_sec": 68,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. parents down by curb. Wordless expression and gaze for: शिनलान फिर गाली देने लगी। डर के मारे चीमिंग ने उसका मुँह ढक दिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch94_s13",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने आँखें तरेरीं। चीमिंग ने सोचा, अच्छा हुआ वक़्त पर रोक लिया।",
+      "narration_hi": "शॉन ने आँखें तरेरीं। चीमिंग ने सोचा, अच्छा हुआ वक़्त पर रोक लिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 68,
+      "end_sec": 74,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: शॉन ने आँखें तरेरीं। चीमिंग ने सोचा, अच्छा हुआ वक़्त पर रोक लिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch94_s14",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "मगर अगली ही लात से दोनों लुढ़क गए। शिनलान के पास बैठना चीमिंग को भारी पड़ गया।",
+      "narration_hi": "मगर अगली ही लात से दोनों लुढ़क गए। शिनलान के पास बैठना चीमिंग को भारी पड़ गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "parents down by curb",
+      "start_sec": 74,
+      "end_sec": 81,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. parents down by curb. Wordless expression and gaze for: मगर अगली ही लात से दोनों लुढ़क गए। शिनलान के पास बैठना चीमिंग को भारी पड़ गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch94_s15",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "कितने ही राहगीरों ने देख लिया था। शर्म से चीमिंग का चेहरा लाल पड़ गया।",
+      "narration_hi": "कितने ही राहगीरों ने देख लिया था। शर्म से चीमिंग का चेहरा लाल पड़ गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "parents down by curb",
+      "start_sec": 81,
+      "end_sec": 88,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. parents down by curb. Wordless expression and gaze for: कितने ही राहगीरों ने देख लिया था। शर्म से चीमिंग का चेहरा लाल पड़ गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch94_s16",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "शॉन, आख़िर चाहते क्या हो? उसने गाली भी नहीं दी। फिर हाथ क्यों उठाया?",
+      "narration_hi": "शॉन, आख़िर चाहते क्या हो? उसने गाली भी नहीं दी। फिर हाथ क्यों उठाया?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "parents down by curb",
+      "start_sec": 88,
+      "end_sec": 95,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. parents down by curb. Wordless expression and gaze for: शॉन, आख़िर चाहते क्या हो? उसने गाली भी नहीं दी। फिर हाथ क्यों उठाया? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch94_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैंने हाथ कहाँ उठाया? शॉन ने बड़ी मासूमियत से पूछा।",
+      "narration_hi": "मैंने हाथ कहाँ उठाया? शॉन ने बड़ी मासूमियत से पूछा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 95,
+      "end_sec": 100,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch94_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: मैंने हाथ कहाँ उठाया? शॉन ने बड़ी मासूमियत से पूछा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch94_s18",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "झूठ बोलते शर्म नहीं आती? जो किया वो मानने की हिम्मत भी नहीं है?",
+      "narration_hi": "झूठ बोलते शर्म नहीं आती? जो किया वो मानने की हिम्मत भी नहीं है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "parents down by curb",
+      "start_sec": 100,
+      "end_sec": 107,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. parents down by curb. Wordless expression and gaze for: झूठ बोलते शर्म नहीं आती? जो किया वो मानने की हिम्मत भी नहीं है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch94_s19",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अरे, मैंने तो पैर उठाया था।",
+      "narration_hi": "अरे, मैंने तो पैर उठाया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 107,
+      "end_sec": 110,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch94_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: अरे, मैंने तो पैर उठाया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch94_s20",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग ने सीना पकड़ लिया। ऊपर से शॉन की सफ़ाई अभी बाक़ी थी।",
+      "narration_hi": "चीमिंग ने सीना पकड़ लिया। ऊपर से शॉन की सफ़ाई अभी बाक़ी थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "parents down by curb",
+      "start_sec": 110,
+      "end_sec": 116,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. parents down by curb. Wordless expression and gaze for: चीमिंग ने सीना पकड़ लिया। ऊपर से शॉन की सफ़ाई अभी बाक़ी थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch94_s21",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "किसने कहा गाली नहीं दी? मन ही मन जो कह रही थीं, मैंने सुन लिया। बस आदत से मजबूर हूँ। बुरा मत मानना!",
+      "narration_hi": "किसने कहा गाली नहीं दी? मन ही मन जो कह रही थीं, मैंने सुन लिया। बस आदत से मजबूर हूँ। बुरा मत मानना!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 116,
+      "end_sec": 126,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch94_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: किसने कहा गाली नहीं दी? मन ही मन जो कह रही थीं, मैंने सुन लिया। बस आदत से मजबूर हूँ। बुरा मत मानना! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch94_s22",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मन की आवाज़? आदत? चीमिंग को सीने में इतना दर्द हुआ कि लगा दिल की बीमारी लग गई।",
+      "narration_hi": "मन की आवाज़? आदत? चीमिंग को सीने में इतना दर्द हुआ कि लगा दिल की बीमारी लग गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "parents down by curb",
+      "start_sec": 126,
+      "end_sec": 134,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. parents down by curb. Wordless expression and gaze for: मन की आवाज़? आदत? चीमिंग को सीने में इतना दर्द हुआ कि लगा दिल की बीमारी लग गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch94_s23",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "माँ! पापा! आप ठीक हैं? वेन आँखों में आँसू लिए दोनों को सँभालने आया।",
+      "narration_hi": "माँ! पापा! आप ठीक हैं? वेन आँखों में आँसू लिए दोनों को सँभालने आया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "parents down by curb",
+      "start_sec": 134,
+      "end_sec": 140,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch94_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. parents down by curb. Wordless expression and gaze for: माँ! पापा! आप ठीक हैं? वेन आँखों में आँसू लिए दोनों को सँभालने आया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch94_s24",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "शॉन भैया, आप सबके सामने माँ पापा को कैसे मार सकते हैं? आपने सोचा भी…",
+      "narration_hi": "शॉन भैया, आप सबके सामने माँ पापा को कैसे मार सकते हैं? आपने सोचा भी…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "parents down by curb",
+      "start_sec": 140,
+      "end_sec": 147,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. parents down by curb. Wordless expression and gaze for: शॉन भैया, आप सबके सामने माँ पापा को कैसे मार सकते हैं? आपने सोचा भी… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch94_s25",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "क्या सोचूँ? यही कि तुम्हें तो भूल ही गया था?",
+      "narration_hi": "क्या सोचूँ? यही कि तुम्हें तो भूल ही गया था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "parents down by curb",
+      "start_sec": 147,
+      "end_sec": 152,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch94_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. parents down by curb. Wordless expression and gaze for: क्या सोचूँ? यही कि तुम्हें तो भूल ही गया था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch94_s26",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "अगले पल शॉन ने उसका सिर पकड़ लिया। वेन का माथा बार बार ज़मीन से टकराया।",
+      "narration_hi": "अगले पल शॉन ने उसका सिर पकड़ लिया। वेन का माथा बार बार ज़मीन से टकराया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 152,
+      "end_sec": 159,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: अगले पल शॉन ने उसका सिर पकड़ लिया। वेन का माथा बार बार ज़मीन से टकराया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch94_s27",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बड़ा होशियार बन रहा है? चेहरे की सूजन उतरी नहीं और मेरे सामने फिर चालाकी?",
+      "narration_hi": "बड़ा होशियार बन रहा है? चेहरे की सूजन उतरी नहीं और मेरे सामने फिर चालाकी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 159,
+      "end_sec": 166,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: बड़ा होशियार बन रहा है? चेहरे की सूजन उतरी नहीं और मेरे सामने फिर चालाकी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch94_s28",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "सात आठ बार सिर टकराने तक वेन को चक्कर आने लगे। माँ चीखी, मेरा बेटा! शॉन रुक जा, जान लेगा क्या?",
+      "narration_hi": "सात आठ बार सिर टकराने तक वेन को चक्कर आने लगे। माँ चीखी, मेरा बेटा! शॉन रुक जा, जान लेगा क्या?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 166,
+      "end_sec": 175,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch94_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: सात आठ बार सिर टकराने तक वेन को चक्कर आने लगे। माँ चीखी, मेरा बेटा! शॉन रुक जा, जान लेगा क्या? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch94_s29",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "छूटते ही वेन ने माथा छुआ। ठीक बीच में एक छोटी सी कंकड़ी फँस गई थी। वो चीख पड़ा।",
+      "narration_hi": "छूटते ही वेन ने माथा छुआ। ठीक बीच में एक छोटी सी कंकड़ी फँस गई थी। वो चीख पड़ा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 175,
+      "end_sec": 183,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: छूटते ही वेन ने माथा छुआ। ठीक बीच में एक छोटी सी कंकड़ी फँस गई थी। वो चीख पड़ा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch94_s30",
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "आँखें बंद हुईं तो चीमिंग उसे होश में लाने लगे। बेटा, जागते रहो। अभी अस्पताल ले चलता हूँ। वेन सोच रहा था, बेहोश ही रहने देते!",
+      "narration_hi": "आँखें बंद हुईं तो चीमिंग उसे होश में लाने लगे। बेटा, जागते रहो। अभी अस्पताल ले चलता हूँ। वेन सोच रहा था, बेहोश ही रहने देते!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 183,
+      "end_sec": 194,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch94_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_qiming': 'left', 'su_wen': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: आँखें बंद हुईं तो चीमिंग उसे होश में लाने लगे। बेटा, जागते रहो। अभी अस्पताल ले चलता हूँ। वेन सोच रहा था, बेहोश ही रहने देते! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch94_s31",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वेन, अब तो तीसरी आँख भी खुल गई। बस एक काले कुत्ते की कमी है! चीमिंग गरजे, शॉन, इसकी क़ीमत चुकाओगे!",
+      "narration_hi": "वेन, अब तो तीसरी आँख भी खुल गई। बस एक काले कुत्ते की कमी है! चीमिंग गरजे, शॉन, इसकी क़ीमत चुकाओगे!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 194,
+      "end_sec": 203,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch94_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: वेन, अब तो तीसरी आँख भी खुल गई। बस एक काले कुत्ते की कमी है! चीमिंग गरजे, शॉन, इसकी क़ीमत चुकाओगे! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch94_s32",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "शॉन ने धमकी हँसी में उड़ा दी। मगर मुयान डर गई। इतने लोगों ने देखा था। पुलिस में शिकायत हो गई तो?",
+      "narration_hi": "शॉन ने धमकी हँसी में उड़ा दी। मगर मुयान डर गई। इतने लोगों ने देखा था। पुलिस में शिकायत हो गई तो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 203,
+      "end_sec": 213,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch94_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_muyan': 'left'}, {'su_muyan': 'ivory blouse straight black hair'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: शॉन ने धमकी हँसी में उड़ा दी। मगर मुयान डर गई। इतने लोगों ने देखा था। पुलिस में शिकायत हो गई तो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch94_s33",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "रुकिए! मैं घर चलूँगी, बस आप लोग… शॉन ने उसका मुँह ढक दिया। मुयान की आँखें उससे बस एक बात कह रही थीं। अब रुक जाओ।",
+      "narration_hi": "रुकिए! मैं घर चलूँगी, बस आप लोग… शॉन ने उसका मुँह ढक दिया। मुयान की आँखें उससे बस एक बात कह रही थीं। अब रुक जाओ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 213,
+      "end_sec": 224,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch94_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: रुकिए! मैं घर चलूँगी, बस आप लोग… शॉन ने उसका मुँह ढक दिया। मुयान की आँखें उससे बस एक बात कह रही थीं। अब रुक जाओ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch94_s34",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन जानबूझकर इधर उधर देखने लगा। चीमिंग को लगा, इसने तो बनती बात बिगाड़ दी।",
+      "narration_hi": "शॉन जानबूझकर इधर उधर देखने लगा। चीमिंग को लगा, इसने तो बनती बात बिगाड़ दी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 224,
+      "end_sec": 231,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch94_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: शॉन जानबूझकर इधर उधर देखने लगा। चीमिंग को लगा, इसने तो बनती बात बिगाड़ दी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch94_s35",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "फिर शॉन बोला, मुझे भी मुफ़्त का खाना खिला दो। मुयान को हान परिवार से मिलवाने मैं ख़ुद ले आऊँगा।",
+      "narration_hi": "फिर शॉन बोला, मुझे भी मुफ़्त का खाना खिला दो। मुयान को हान परिवार से मिलवाने मैं ख़ुद ले आऊँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 231,
+      "end_sec": 239,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: फिर शॉन बोला, मुझे भी मुफ़्त का खाना खिला दो। मुयान को हान परिवार से मिलवाने मैं ख़ुद ले आऊँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch94_s36",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "दो हल्की थपकियाँ महसूस होते ही मुयान समझ गई। अब दोनों अपना आख़िरी पत्ता खोलेंगे। शॉन के होते उसे डरने की ज़रूरत नहीं थी।",
+      "narration_hi": "दो हल्की थपकियाँ महसूस होते ही मुयान समझ गई। अब दोनों अपना आख़िरी पत्ता खोलेंगे। शॉन के होते उसे डरने की ज़रूरत नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 239,
+      "end_sec": 249,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch94_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_muyan': 'left'}, {'su_muyan': 'ivory blouse straight black hair'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: दो हल्की थपकियाँ महसूस होते ही मुयान समझ गई। अब दोनों अपना आख़िरी पत्ता खोलेंगे। शॉन के होते उसे डरने की ज़रूरत नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch94_s37",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "चीमिंग और शिनलान को शक हुआ। कहीं ये रिश्ता तुड़वाने तो नहीं आ रहा? मगर उसे रोकने का हक़ ही क्या था?",
+      "narration_hi": "चीमिंग और शिनलान को शक हुआ। कहीं ये रिश्ता तुड़वाने तो नहीं आ रहा? मगर उसे रोकने का हक़ ही क्या था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium two shot",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 249,
+      "end_sec": 259,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch94_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: चीमिंग और शिनलान को शक हुआ। कहीं ये रिश्ता तुड़वाने तो नहीं आ रहा? मगर उसे रोकने का हक़ ही क्या था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch94_s38",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "ठीक है, मगर कोई तमाशा मत करना। शॉन ने कसम खा ली कि हाथ नहीं उठाएगा। अब दोनों को लगा कि रिश्ता पक्का है।",
+      "narration_hi": "ठीक है, मगर कोई तमाशा मत करना। शॉन ने कसम खा ली कि हाथ नहीं उठाएगा। अब दोनों को लगा कि रिश्ता पक्का है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium profile",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 259,
+      "end_sec": 269,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch94_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: ठीक है, मगर कोई तमाशा मत करना। शॉन ने कसम खा ली कि हाथ नहीं उठाएगा। अब दोनों को लगा कि रिश्ता पक्का है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch94_s39",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "पता भेज दीजिए। ऊपर से एक चीज़ लेकर आते हैं। चीमिंग ने मना किया तो मुयान बोली, भागूँगी नहीं। भरोसा नहीं तो बाइनियन को ज़मानत रख लीजिए।",
+      "narration_hi": "पता भेज दीजिए। ऊपर से एक चीज़ लेकर आते हैं। चीमिंग ने मना किया तो मुयान बोली, भागूँगी नहीं। भरोसा नहीं तो बाइनियन को ज़मानत रख लीजिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "close reaction",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_muyan": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 269,
+      "end_sec": 280,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch94_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. close reaction, only {'su_muyan': 'left'}, {'su_muyan': 'ivory blouse straight black hair'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: पता भेज दीजिए। ऊपर से एक चीज़ लेकर आते हैं। चीमिंग ने मना किया तो मुयान बोली, भागूँगी नहीं। भरोसा नहीं तो बाइनियन को ज़मानत रख लीजिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch94_s40",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "बाइनियन ने ख़ुद की ओर इशारा किया। मैं? मुझे बंधक बनाकर छोड़ जाओगे? और सच में उसे वहीं छोड़ दिया गया।",
+      "narration_hi": "बाइनियन ने ख़ुद की ओर इशारा किया। मैं? मुझे बंधक बनाकर छोड़ जाओगे? और सच में उसे वहीं छोड़ दिया गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "eye level portrait",
+      "geography": "supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "Wen forehead mark after B28, no gore; certificates unseen",
+      "start_sec": 280,
+      "end_sec": 290,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch94_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. supermarket curb 11am, Mercedes left, distant black Rolls right; imply impacts offscreen, key left. eye level portrait, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. Wen forehead mark after B28, no gore; certificates unseen. Wordless expression and gaze for: बाइनियन ने ख़ुद की ओर इशारा किया। मैं? मुझे बंधक बनाकर छोड़ जाओगे? और सच में उसे वहीं छोड़ दिया गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch94_s41",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "पापा को मुयान की ज़बान पर भरोसा था। पता देकर वो बाइनियन को भी वेन के साथ अस्पताल ले गए।",
+      "narration_hi": "पापा को मुयान की ज़बान पर भरोसा था। पता देकर वो बाइनियन को भी वेन के साथ अस्पताल ले गए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium profile",
+      "geography": "hospital lobby",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "dressing",
+      "start_sec": 290,
+      "end_sec": 298,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. hospital lobby, key left. medium profile, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. dressing. Wordless expression and gaze for: पापा को मुयान की ज़बान पर भरोसा था। पता देकर वो बाइनियन को भी वेन के साथ अस्पताल ले गए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch94_s42",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मरहम पट्टी के बाद वेन को घर भेज दिया गया। माँ पापा बाइनियन को लेकर दावत में पहुँचे।",
+      "narration_hi": "मरहम पट्टी के बाद वेन को घर भेज दिया गया। माँ पापा बाइनियन को लेकर दावत में पहुँचे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "close reaction",
+      "geography": "hospital lobby",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "dressing",
+      "start_sec": 298,
+      "end_sec": 306,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. hospital lobby, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. dressing. Wordless expression and gaze for: मरहम पट्टी के बाद वेन को घर भेज दिया गया। माँ पापा बाइनियन को लेकर दावत में पहुँचे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch94_s43",
+      "cast": [
+        "han_father",
+        "han_mother"
+      ],
+      "action": "हान परिवार ख़ुश था। बेटे को मनपसंद लड़की मिलने वाली थी। मुयान की क़ाबिलियत भी किसी से छिपी नहीं थी।",
+      "narration_hi": "हान परिवार ख़ुश था। बेटे को मनपसंद लड़की मिलने वाली थी। मुयान की क़ाबिलियत भी किसी से छिपी नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium two shot",
+      "geography": "banquet room",
+      "positions": {
+        "han_father": "left",
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "empty places, phones",
+      "start_sec": 306,
+      "end_sec": 314,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch94_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. banquet room, key left. medium two shot, only {'han_father': 'left', 'han_mother': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mother': 'plum dress, dark updo'}. empty places, phones. Wordless expression and gaze for: हान परिवार ख़ुश था। बेटे को मनपसंद लड़की मिलने वाली थी। मुयान की क़ाबिलियत भी किसी से छिपी नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch94_s44",
+      "cast": [
+        "han_father"
+      ],
+      "action": "मगर बातें धीरे धीरे थम गईं। दोपहर का एक बज गया था। तय वक़्त से एक घंटे से ज़्यादा बीत चुका था। आख़िर हान परिवार ने जवाब माँगा।",
+      "narration_hi": "मगर बातें धीरे धीरे थम गईं। दोपहर का एक बज गया था। तय वक़्त से एक घंटे से ज़्यादा बीत चुका था। आख़िर हान परिवार ने जवाब माँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium profile",
+      "geography": "banquet room",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "empty places, phones",
+      "start_sec": 314,
+      "end_sec": 326,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch94_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. banquet room, key left. medium profile, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. empty places, phones. Wordless expression and gaze for: मगर बातें धीरे धीरे थम गईं। दोपहर का एक बज गया था। तय वक़्त से एक घंटे से ज़्यादा बीत चुका था। आख़िर हान परिवार ने जवाब माँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch94_s45",
+      "cast": [
+        "su_qiming",
+        "su_bainian"
+      ],
+      "action": "मुयान ने फिर पापा का फ़ोन नहीं उठाया। उन्होंने बाइनियन से पता करने को कहा। जवाब सुनते ही उसका मुँह खुला रह गया। वो दोनों… मुझे छोड़ गए!",
+      "narration_hi": "मुयान ने फिर पापा का फ़ोन नहीं उठाया। उन्होंने बाइनियन से पता करने को कहा। जवाब सुनते ही उसका मुँह खुला रह गया। वो दोनों… मुझे छोड़ गए!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414884_2.html",
+      "camera": "medium two shot",
+      "geography": "banquet room",
+      "positions": {
+        "su_qiming": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "empty places, phones",
+      "start_sec": 326,
+      "end_sec": 338,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch94_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. banquet room, key left. medium two shot, only {'su_qiming': 'right', 'su_bainian': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_bainian': 'sage sweater auburn ponytail'}. empty places, phones. Wordless expression and gaze for: मुयान ने फिर पापा का फ़ोन नहीं उठाया। उन्होंने बाइनियन से पता करने को कहा। जवाब सुनते ही उसका मुँह खुला रह गया। वो दोनों… मुझे छोड़ गए! No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

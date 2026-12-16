@@ -1,0 +1,1378 @@
+{
+  "chapter": 80,
+  "title": "Shaun Ka Jhootha Dar",
+  "source": [
+    "https://www.shuhaige.net/362440/125414857.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 268,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch80_s01",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "शॉन की बात सुनकर वानचिंग के हाथ सुन्न पड़ गए।",
+      "narration_hi": "शॉन की बात सुनकर वानचिंग के हाथ सुन्न पड़ गए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 0,
+      "end_sec": 5,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: शॉन की बात सुनकर वानचिंग के हाथ सुन्न पड़ गए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch80_s02",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "उसे डर था कि कहीं ऐसा न हो। और अब वही बात उसके सामने थी।",
+      "narration_hi": "उसे डर था कि कहीं ऐसा न हो। और अब वही बात उसके सामने थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 5,
+      "end_sec": 12,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: उसे डर था कि कहीं ऐसा न हो। और अब वही बात उसके सामने थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch80_s03",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन उसके चेहरे का उड़ा रंग देखकर मन ही मन ख़ुश हुआ।",
+      "narration_hi": "शॉन उसके चेहरे का उड़ा रंग देखकर मन ही मन ख़ुश हुआ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 12,
+      "end_sec": 17,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: शॉन उसके चेहरे का उड़ा रंग देखकर मन ही मन ख़ुश हुआ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch80_s04",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मगर सिर्फ़ डर से काम नहीं चलता। उसे वानचिंग को गुस्सा दिलाना था।",
+      "narration_hi": "मगर सिर्फ़ डर से काम नहीं चलता। उसे वानचिंग को गुस्सा दिलाना था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 17,
+      "end_sec": 23,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: मगर सिर्फ़ डर से काम नहीं चलता। उसे वानचिंग को गुस्सा दिलाना था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch80_s05",
+      "cast": [
+        "su_xun",
+        "su_wanqing"
+      ],
+      "action": "कुछ बोलोगी नहीं? मैं तुम्हारे लायक नहीं हूँ क्या?",
+      "narration_hi": "कुछ बोलोगी नहीं? मैं तुम्हारे लायक नहीं हूँ क्या?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium two shot",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 23,
+      "end_sec": 28,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium two shot, only {'su_xun': 'left', 'su_wanqing': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: कुछ बोलोगी नहीं? मैं तुम्हारे लायक नहीं हूँ क्या? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch80_s06",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वैसे भी अब इस घर में कितने दिन बचेंगे मेरे? सोचा, जाने से पहले दिल की कह दूँ।",
+      "narration_hi": "वैसे भी अब इस घर में कितने दिन बचेंगे मेरे? सोचा, जाने से पहले दिल की कह दूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 28,
+      "end_sec": 36,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch80_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: वैसे भी अब इस घर में कितने दिन बचेंगे मेरे? सोचा, जाने से पहले दिल की कह दूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch80_s07",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "नहीं शॉन। वानचिंग ने उसका हाथ रोक लिया। तुम होश में नहीं हो।",
+      "narration_hi": "नहीं शॉन। वानचिंग ने उसका हाथ रोक लिया। तुम होश में नहीं हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 36,
+      "end_sec": 42,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: नहीं शॉन। वानचिंग ने उसका हाथ रोक लिया। तुम होश में नहीं हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch80_s08",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "अभी चले जाओ। मैं मान लूँगी कि आज कुछ हुआ ही नहीं।",
+      "narration_hi": "अभी चले जाओ। मैं मान लूँगी कि आज कुछ हुआ ही नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 42,
+      "end_sec": 47,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: अभी चले जाओ। मैं मान लूँगी कि आज कुछ हुआ ही नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch80_s09",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "पहले दिमाग़ ठंडा करो। एक पल की ज़िद में अपनी ज़िंदगी मत बिगाड़ो।",
+      "narration_hi": "पहले दिमाग़ ठंडा करो। एक पल की ज़िद में अपनी ज़िंदगी मत बिगाड़ो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 47,
+      "end_sec": 53,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: पहले दिमाग़ ठंडा करो। एक पल की ज़िद में अपनी ज़िंदगी मत बिगाड़ो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch80_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मुझे परवाह नहीं! शॉन ने उसे अपनी ओर देखने पर मजबूर किया।",
+      "narration_hi": "मुझे परवाह नहीं! शॉन ने उसे अपनी ओर देखने पर मजबूर किया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 53,
+      "end_sec": 58,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: मुझे परवाह नहीं! शॉन ने उसे अपनी ओर देखने पर मजबूर किया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch80_s11",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "उसकी आँखों का भाव देखकर वानचिंग सहम गई।",
+      "narration_hi": "उसकी आँखों का भाव देखकर वानचिंग सहम गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 58,
+      "end_sec": 62,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch80_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: उसकी आँखों का भाव देखकर वानचिंग सहम गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch80_s12",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वो पीछे हटना चाहती थी, मगर हिल भी नहीं पाई। फिर भी उसकी नज़रों में विरोध साफ़ था।",
+      "narration_hi": "वो पीछे हटना चाहती थी, मगर हिल भी नहीं पाई। फिर भी उसकी नज़रों में विरोध साफ़ था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 62,
+      "end_sec": 70,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch80_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: वो पीछे हटना चाहती थी, मगर हिल भी नहीं पाई। फिर भी उसकी नज़रों में विरोध साफ़ था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch80_s13",
+      "cast": [
+        "su_xun",
+        "su_wanqing"
+      ],
+      "action": "दोनों की नज़रें टिकी रहीं। कमरे में ख़ामोशी लंबी खिंचती गई।",
+      "narration_hi": "दोनों की नज़रें टिकी रहीं। कमरे में ख़ामोशी लंबी खिंचती गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium two shot",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 70,
+      "end_sec": 75,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium two shot, only {'su_xun': 'left', 'su_wanqing': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: दोनों की नज़रें टिकी रहीं। कमरे में ख़ामोशी लंबी खिंचती गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch80_s14",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन अब थकने लगा था। अरे, कुछ तो बोलो!",
+      "narration_hi": "शॉन अब थकने लगा था। अरे, कुछ तो बोलो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 75,
+      "end_sec": 79,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch80_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: शॉन अब थकने लगा था। अरे, कुछ तो बोलो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch80_s15",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पहले तो मेरे हर जवाब पर दस सवाल तैयार रहते थे। आज क्या हो गया?",
+      "narration_hi": "पहले तो मेरे हर जवाब पर दस सवाल तैयार रहते थे। आज क्या हो गया?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 79,
+      "end_sec": 86,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: पहले तो मेरे हर जवाब पर दस सवाल तैयार रहते थे। आज क्या हो गया? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch80_s16",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आख़िर उसने एक और चाल चली। अच्छा, तो तुम्हारी चुप्पी को हाँ समझूँ?",
+      "narration_hi": "आख़िर उसने एक और चाल चली। अच्छा, तो तुम्हारी चुप्पी को हाँ समझूँ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 86,
+      "end_sec": 92,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: आख़िर उसने एक और चाल चली। अच्छा, तो तुम्हारी चुप्पी को हाँ समझूँ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch80_s17",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "नहीं! वानचिंग चिल्लाई। शॉन, तुम ख़ुद को बर्बाद कर लोगे!",
+      "narration_hi": "नहीं! वानचिंग चिल्लाई। शॉन, तुम ख़ुद को बर्बाद कर लोगे!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 92,
+      "end_sec": 97,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: नहीं! वानचिंग चिल्लाई। शॉन, तुम ख़ुद को बर्बाद कर लोगे! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch80_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इतनी फ़िक्र है कि अब भी मुझे घर से नहीं निकालोगी? फिर तो…",
+      "narration_hi": "इतनी फ़िक्र है कि अब भी मुझे घर से नहीं निकालोगी? फिर तो…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 97,
+      "end_sec": 103,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: इतनी फ़िक्र है कि अब भी मुझे घर से नहीं निकालोगी? फिर तो… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch80_s19",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "रुको! उसकी आवाज़ सुनकर शॉन ठिठक गया।",
+      "narration_hi": "रुको! उसकी आवाज़ सुनकर शॉन ठिठक गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 103,
+      "end_sec": 106,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch80_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: रुको! उसकी आवाज़ सुनकर शॉन ठिठक गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch80_s20",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अब क्या कहना है?",
+      "narration_hi": "अब क्या कहना है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 106,
+      "end_sec": 109,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch80_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: अब क्या कहना है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch80_s21",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "मैं तुम्हें नहीं निकालूँगी। बस रुक जाओ।",
+      "narration_hi": "मैं तुम्हें नहीं निकालूँगी। बस रुक जाओ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 109,
+      "end_sec": 112,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch80_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: मैं तुम्हें नहीं निकालूँगी। बस रुक जाओ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch80_s22",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "आज की बात किसी को पता नहीं चलेगी। मैं वादा करती हूँ।",
+      "narration_hi": "आज की बात किसी को पता नहीं चलेगी। मैं वादा करती हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 112,
+      "end_sec": 117,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: आज की बात किसी को पता नहीं चलेगी। मैं वादा करती हूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch80_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन का माथा ठनका। इतनी मेहनत ये सुनने के लिए की थी?",
+      "narration_hi": "शॉन का माथा ठनका। इतनी मेहनत ये सुनने के लिए की थी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 117,
+      "end_sec": 123,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: शॉन का माथा ठनका। इतनी मेहनत ये सुनने के लिए की थी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch80_s24",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसने नाटक छोड़ दिया। अभी कहो कि तुम मुझे सू परिवार से निकाल रही हो!",
+      "narration_hi": "उसने नाटक छोड़ दिया। अभी कहो कि तुम मुझे सू परिवार से निकाल रही हो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 123,
+      "end_sec": 130,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: उसने नाटक छोड़ दिया। अभी कहो कि तुम मुझे सू परिवार से निकाल रही हो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch80_s25",
+      "cast": [
+        "su_xun",
+        "su_wanqing"
+      ],
+      "action": "उसने धमकी दी कि मना करने पर वो कुछ ऐसा कर देगा जिसका पछतावा उम्र भर रहेगा।",
+      "narration_hi": "उसने धमकी दी कि मना करने पर वो कुछ ऐसा कर देगा जिसका पछतावा उम्र भर रहेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium two shot",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 130,
+      "end_sec": 137,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium two shot, only {'su_xun': 'left', 'su_wanqing': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: उसने धमकी दी कि मना करने पर वो कुछ ऐसा कर देगा जिसका पछतावा उम्र भर रहेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch80_s26",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "मुझे पता है तुम नाराज़ हो। इतने साल मैंने तुम्हारा ख़याल नहीं रखा।",
+      "narration_hi": "मुझे पता है तुम नाराज़ हो। इतने साल मैंने तुम्हारा ख़याल नहीं रखा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 137,
+      "end_sec": 143,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: मुझे पता है तुम नाराज़ हो। इतने साल मैंने तुम्हारा ख़याल नहीं रखा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch80_s27",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "मगर शॉन, ऐसा मत करो। इसमें तुम्हारा ही नुकसान होगा।",
+      "narration_hi": "मगर शॉन, ऐसा मत करो। इसमें तुम्हारा ही नुकसान होगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 143,
+      "end_sec": 148,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: मगर शॉन, ऐसा मत करो। इसमें तुम्हारा ही नुकसान होगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch80_s28",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मुझे ये दिखावे की हमदर्दी नहीं चाहिए। जो कहा वो बोलो!",
+      "narration_hi": "मुझे ये दिखावे की हमदर्दी नहीं चाहिए। जो कहा वो बोलो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 148,
+      "end_sec": 153,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: मुझे ये दिखावे की हमदर्दी नहीं चाहिए। जो कहा वो बोलो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch80_s29",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग ने मुँह फेर लिया। आँखें भर आईं, मगर उसने एक शब्द नहीं कहा।",
+      "narration_hi": "वानचिंग ने मुँह फेर लिया। आँखें भर आईं, मगर उसने एक शब्द नहीं कहा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 153,
+      "end_sec": 159,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: वानचिंग ने मुँह फेर लिया। आँखें भर आईं, मगर उसने एक शब्द नहीं कहा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch80_s30",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन को समझ नहीं आया। एक वाक्य बोलने में इतना क्या था?",
+      "narration_hi": "शॉन को समझ नहीं आया। एक वाक्य बोलने में इतना क्या था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 159,
+      "end_sec": 165,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: शॉन को समझ नहीं आया। एक वाक्य बोलने में इतना क्या था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch80_s31",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "धमकी सच करने का उसका इरादा था नहीं। वो बड़बड़ाता हुआ निकल गया।",
+      "narration_hi": "धमकी सच करने का उसका इरादा था नहीं। वो बड़बड़ाता हुआ निकल गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F vanity",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 165,
+      "end_sec": 171,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. mirror, keep physical distance. Wordless expression and gaze for: धमकी सच करने का उसका इरादा था नहीं। वो बड़बड़ाता हुआ निकल गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch80_s32",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "मुझे पता था तुम ऐसा नहीं करोगे। वानचिंग की धीमी आवाज़ दरवाज़े के पार नहीं पहुँची।",
+      "narration_hi": "मुझे पता था तुम ऐसा नहीं करोगे। वानचिंग की धीमी आवाज़ दरवाज़े के पार नहीं पहुँची।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F vanity",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "mirror, keep physical distance",
+      "start_sec": 171,
+      "end_sec": 178,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F vanity, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. mirror, keep physical distance. Wordless expression and gaze for: मुझे पता था तुम ऐसा नहीं करोगे। वानचिंग की धीमी आवाज़ दरवाज़े के पार नहीं पहुँची। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch80_s33",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन जानता कि उसने उसका झाँसा पकड़ लिया था, तो शायद फिर लौट आता। अब वो सामने वाले कमरे में गया।",
+      "narration_hi": "शॉन जानता कि उसने उसका झाँसा पकड़ लिया था, तो शायद फिर लौट आता। अब वो सामने वाले कमरे में गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "landing",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "opposite doors",
+      "start_sec": 178,
+      "end_sec": 187,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch80_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. landing, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. opposite doors. Wordless expression and gaze for: शॉन जानता कि उसने उसका झाँसा पकड़ लिया था, तो शायद फिर लौट आता। अब वो सामने वाले कमरे में गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch80_s34",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ बिस्तर पर फ़ोन देख रही थी। उसने पास की जगह थपथपाई। आओ, बैठो।",
+      "narration_hi": "शिनरोउ बिस्तर पर फ़ोन देख रही थी। उसने पास की जगह थपथपाई। आओ, बैठो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F bed",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 187,
+      "end_sec": 193,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. eye level portrait, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: शिनरोउ बिस्तर पर फ़ोन देख रही थी। उसने पास की जगह थपथपाई। आओ, बैठो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch80_s35",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसकी बेफ़िक्री देख शॉन और चिढ़ गया। बैठूँ क्यों? उठो! तुम्हें अभी…",
+      "narration_hi": "उसकी बेफ़िक्री देख शॉन और चिढ़ गया। बैठूँ क्यों? उठो! तुम्हें अभी…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 193,
+      "end_sec": 199,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: उसकी बेफ़िक्री देख शॉन और चिढ़ गया। बैठूँ क्यों? उठो! तुम्हें अभी… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch80_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसने हड़बड़ी में रज़ाई हटा दी थी। नज़र झुकाकर वो अचानक चुप हो गया।",
+      "narration_hi": "उसने हड़बड़ी में रज़ाई हटा दी थी। नज़र झुकाकर वो अचानक चुप हो गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 199,
+      "end_sec": 205,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: उसने हड़बड़ी में रज़ाई हटा दी थी। नज़र झुकाकर वो अचानक चुप हो गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch80_s37",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पल भर बाद सँभला। मेरे पीछे दोहराओ। मैं शिनरोउ, शॉन को सू परिवार से निकालती हूँ।",
+      "narration_hi": "पल भर बाद सँभला। मेरे पीछे दोहराओ। मैं शिनरोउ, शॉन को सू परिवार से निकालती हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 205,
+      "end_sec": 212,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: पल भर बाद सँभला। मेरे पीछे दोहराओ। मैं शिनरोउ, शॉन को सू परिवार से निकालती हूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch80_s38",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "उसकी धमकी सुनकर शिनरोउ हँस पड़ी। सुबह सुबह मुझसे मज़ाक करने आए हो?",
+      "narration_hi": "उसकी धमकी सुनकर शिनरोउ हँस पड़ी। सुबह सुबह मुझसे मज़ाक करने आए हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F bed",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 212,
+      "end_sec": 218,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. medium profile, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: उसकी धमकी सुनकर शिनरोउ हँस पड़ी। सुबह सुबह मुझसे मज़ाक करने आए हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch80_s39",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने फिर डराना चाहा। मगर इस बार जवाब सुनकर उसी के होश उड़ गए।",
+      "narration_hi": "शॉन ने फिर डराना चाहा। मगर इस बार जवाब सुनकर उसी के होश उड़ गए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 218,
+      "end_sec": 225,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: शॉन ने फिर डराना चाहा। मगर इस बार जवाब सुनकर उसी के होश उड़ गए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch80_s40",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "अच्छा, तो आओ। शिनरोउ ने उसी की बात उसी पर पलट दी।",
+      "narration_hi": "अच्छा, तो आओ। शिनरोउ ने उसी की बात उसी पर पलट दी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "3F bed",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 225,
+      "end_sec": 230,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch80_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. eye level portrait, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: अच्छा, तो आओ। शिनरोउ ने उसी की बात उसी पर पलट दी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch80_s41",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन झटके से पीछे हटा। तुम सच में पागल हो! वो बोली, तुम्हारी ही बात तो मान रही हूँ।",
+      "narration_hi": "शॉन झटके से पीछे हटा। तुम सच में पागल हो! वो बोली, तुम्हारी ही बात तो मान रही हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "3F bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 230,
+      "end_sec": 238,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch80_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: शॉन झटके से पीछे हटा। तुम सच में पागल हो! वो बोली, तुम्हारी ही बात तो मान रही हूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch80_s42",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "अगले पल शिनरोउ बेहोश थी। शॉन ने उसे रज़ाई ओढ़ाई और निकल गया।",
+      "narration_hi": "अगले पल शिनरोउ बेहोश थी। शॉन ने उसे रज़ाई ओढ़ाई और निकल गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "close reaction",
+      "geography": "3F bed",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "phone, quilt, fully covered; faces only",
+      "start_sec": 238,
+      "end_sec": 244,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch80_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 3F bed, key left. close reaction, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. phone, quilt, fully covered; faces only. Wordless expression and gaze for: अगले पल शिनरोउ बेहोश थी। शॉन ने उसे रज़ाई ओढ़ाई और निकल गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch80_s43",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इसके पास आना ही बेकार था। वो दूसरी मंज़िल पर उतरा। अभी घर में और लोग भी तो थे।",
+      "narration_hi": "इसके पास आना ही बेकार था। वो दूसरी मंज़िल पर उतरा। अभी घर में और लोग भी तो थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bedroom",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "open door and quilt",
+      "start_sec": 244,
+      "end_sec": 252,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch80_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bedroom, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. open door and quilt. Wordless expression and gaze for: इसके पास आना ही बेकार था। वो दूसरी मंज़िल पर उतरा। अभी घर में और लोग भी तो थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch80_s44",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "सबसे पास वेन का कमरा था। दरवाज़ा धमाके से खुला, फिर भी वेन की नींद नहीं टूटी।",
+      "narration_hi": "सबसे पास वेन का कमरा था। दरवाज़ा धमाके से खुला, फिर भी वेन की नींद नहीं टूटी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bedroom",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "open door and quilt",
+      "start_sec": 252,
+      "end_sec": 259,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch80_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bedroom, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. open door and quilt. Wordless expression and gaze for: सबसे पास वेन का कमरा था। दरवाज़ा धमाके से खुला, फिर भी वेन की नींद नहीं टूटी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch80_s45",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "शॉन का रहा सहा सब्र भी गया। उसने वेन को उठाकर कई थप्पड़ जड़ दिए। बस कर, अब उठ भी जा!",
+      "narration_hi": "शॉन का रहा सहा सब्र भी गया। उसने वेन को उठाकर कई थप्पड़ जड़ दिए। बस कर, अब उठ भी जा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414857.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bedroom",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "open door and quilt",
+      "start_sec": 259,
+      "end_sec": 268,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch80_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bedroom, key left. medium two shot, only {'su_xun': 'left', 'su_wen': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wen': 'pale blue pajamas, blond'}. open door and quilt. Wordless expression and gaze for: शॉन का रहा सहा सब्र भी गया। उसने वेन को उठाकर कई थप्पड़ जड़ दिए। बस कर, अब उठ भी जा! No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

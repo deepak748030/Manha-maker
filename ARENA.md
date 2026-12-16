@@ -1,14 +1,10 @@
 # Arena handoff — God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+Read [session history](SESSION_LOG.md) and [planning workflow](PLANNING.md) before starting; update history each turn.
+For chapter research, retry transient reader failures before reporting a block. Continue other independently accessible chapters; never invent missing text.
+Chapter 70: 40 planned scenes only. Chapters 71–100: 45 each. Chapter 70 active plan: https://drive.google.com/drive/folders/14ToAWbzMxXZO79aB-028TDRH-YpYhFCm
 
-Connect this GitHub repo at a revision containing this file and enable Google Drive with access to the [series folder](https://drive.google.com/drive/folders/1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6). [Chapter links 61–70](projects/adopted-fake-young-master/drive.json) are pointers, not credentials. No public sharing. These are repo instructions, not a background service.
-
-**One-image smoke test (paste):**
-
-> Repo apply karo. ARENA.md ka TEST mode, Chapter 66 B01. Last 10 Drive frames download aur verify karke anchors ke saath dekho. Sirf ek test image generate karo, preview aur comparison QA table dikhao. No retry, upload, commit ya production changes.
-
-**Production (paste):**
-
-> Repo apply karo, Chapter 66 production start/resume karo. ARENA.md follow karo, 42 scenes, 10 calls per batch including retakes. QA table dikhao. Scene upload mere kehne par hi.
+Connect this GitHub repo at a revision containing this file and enable Google Drive with access to the [series folder](https://drive.google.com/drive/folders/1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6). [Chapter links 61–100](projects/adopted-fake-young-master/drive.json) are pointers, not credentials. No public sharing. These are repo instructions, not a background service.
+See [one startup prompt](PROMPTS.md) and [session protocol](START.md). Chapter 66 examples below are historical, not the current target.
 
 ## Mandatory for every agent using this repo
 

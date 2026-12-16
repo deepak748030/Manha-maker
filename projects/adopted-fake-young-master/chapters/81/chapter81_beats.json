@@ -1,0 +1,1385 @@
+{
+  "chapter": 81,
+  "title": "Wen Ki Saazish Theory",
+  "source": [
+    "https://www.shuhaige.net/362440/125414860.html",
+    "https://www.shuhaige.net/362440/125414860_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 303,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch81_s01",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "कौन है? किसने मारा? वेन नींद में ही चिल्लाया।",
+      "narration_hi": "कौन है? किसने मारा? वेन नींद में ही चिल्लाया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 0,
+      "end_sec": 5,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: कौन है? किसने मारा? वेन नींद में ही चिल्लाया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch81_s02",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैं हूँ, तेरा बाप!",
+      "narration_hi": "मैं हूँ, तेरा बाप!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 5,
+      "end_sec": 8,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch81_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: मैं हूँ, तेरा बाप! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch81_s03",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "पापा? अरे, तुम! आवाज़ पहचानते ही वेन की नींद उड़ गई।",
+      "narration_hi": "पापा? अरे, तुम! आवाज़ पहचानते ही वेन की नींद उड़ गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 8,
+      "end_sec": 13,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: पापा? अरे, तुम! आवाज़ पहचानते ही वेन की नींद उड़ गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch81_s04",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "गुस्सा पीकर उसने सुर बदला। शॉन भैया, अब मैंने क्या किया? मुझे छोड़ दो ना।",
+      "narration_hi": "गुस्सा पीकर उसने सुर बदला। शॉन भैया, अब मैंने क्या किया? मुझे छोड़ दो ना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 13,
+      "end_sec": 20,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: गुस्सा पीकर उसने सुर बदला। शॉन भैया, अब मैंने क्या किया? मुझे छोड़ दो ना। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch81_s05",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "नहीं। तुम मेरी ज़रा भी इज़्ज़त नहीं करते।",
+      "narration_hi": "नहीं। तुम मेरी ज़रा भी इज़्ज़त नहीं करते।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 20,
+      "end_sec": 24,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch81_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: नहीं। तुम मेरी ज़रा भी इज़्ज़त नहीं करते। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch81_s06",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मैं तो सो रहा था। नींद में आपकी बेइज़्ज़ती कैसे कर दी?",
+      "narration_hi": "मैं तो सो रहा था। नींद में आपकी बेइज़्ज़ती कैसे कर दी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 24,
+      "end_sec": 30,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: मैं तो सो रहा था। नींद में आपकी बेइज़्ज़ती कैसे कर दी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch81_s07",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैंने इतनी ज़ोर से दरवाज़ा खोला और तुम हिले तक नहीं! अब तुझे इज़्ज़त का मतलब समझाना पड़ेगा।",
+      "narration_hi": "मैंने इतनी ज़ोर से दरवाज़ा खोला और तुम हिले तक नहीं! अब तुझे इज़्ज़त का मतलब समझाना पड़ेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 30,
+      "end_sec": 38,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch81_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: मैंने इतनी ज़ोर से दरवाज़ा खोला और तुम हिले तक नहीं! अब तुझे इज़्ज़त का मतलब समझाना पड़ेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch81_s08",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "शॉन की मुस्कान देखकर वेन सिहर उठा। अरे, कल भी तो मिलना है। शांति से नहीं रह सकते?",
+      "narration_hi": "शॉन की मुस्कान देखकर वेन सिहर उठा। अरे, कल भी तो मिलना है। शांति से नहीं रह सकते?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 38,
+      "end_sec": 46,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch81_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: शॉन की मुस्कान देखकर वेन सिहर उठा। अरे, कल भी तो मिलना है। शांति से नहीं रह सकते? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch81_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शांति? पहले मुझे झूठे मामलों में फँसाते थे। अब मेरी बराबरी करने चले हो?",
+      "narration_hi": "शांति? पहले मुझे झूठे मामलों में फँसाते थे। अब मेरी बराबरी करने चले हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 46,
+      "end_sec": 53,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: शांति? पहले मुझे झूठे मामलों में फँसाते थे। अब मेरी बराबरी करने चले हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch81_s10",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "रज़ाई में उलझे वेन पर घूँसे बरसने लगे। उसकी साँस तक फूल गई।",
+      "narration_hi": "रज़ाई में उलझे वेन पर घूँसे बरसने लगे। उसकी साँस तक फूल गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 53,
+      "end_sec": 59,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: रज़ाई में उलझे वेन पर घूँसे बरसने लगे। उसकी साँस तक फूल गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch81_s11",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "जब शॉन रुका तो वेन ने लंबी साँस खींची। ज़िंदा रहने का सुख आज पता चला था।",
+      "narration_hi": "जब शॉन रुका तो वेन ने लंबी साँस खींची। ज़िंदा रहने का सुख आज पता चला था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 59,
+      "end_sec": 66,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: जब शॉन रुका तो वेन ने लंबी साँस खींची। ज़िंदा रहने का सुख आज पता चला था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch81_s12",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मगर साँस सँभलते ही डर की जगह नफ़रत ने ले ली। अब वो भोला बनने वाला नहीं था।",
+      "narration_hi": "मगर साँस सँभलते ही डर की जगह नफ़रत ने ले ली। अब वो भोला बनने वाला नहीं था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 66,
+      "end_sec": 74,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch81_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: मगर साँस सँभलते ही डर की जगह नफ़रत ने ले ली। अब वो भोला बनने वाला नहीं था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch81_s13",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "शॉन, ताक़त के सिवा है क्या तेरे पास? माँ पापा और बहनें सब मेरे साथ हैं!",
+      "narration_hi": "शॉन, ताक़त के सिवा है क्या तेरे पास? माँ पापा और बहनें सब मेरे साथ हैं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 74,
+      "end_sec": 81,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: शॉन, ताक़त के सिवा है क्या तेरे पास? माँ पापा और बहनें सब मेरे साथ हैं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch81_s14",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मेरे रहते इस घर में तेरी हैसियत नाली के कीड़े से ज़्यादा नहीं होगी।",
+      "narration_hi": "मेरे रहते इस घर में तेरी हैसियत नाली के कीड़े से ज़्यादा नहीं होगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 81,
+      "end_sec": 87,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: मेरे रहते इस घर में तेरी हैसियत नाली के कीड़े से ज़्यादा नहीं होगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch81_s15",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "कीड़ा किसे कहा? फिर थप्पड़ पड़े। वेन चिल्लाया, हद मत पार करो!",
+      "narration_hi": "कीड़ा किसे कहा? फिर थप्पड़ पड़े। वेन चिल्लाया, हद मत पार करो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 87,
+      "end_sec": 93,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium two shot, only {'su_xun': 'left', 'su_wen': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: कीड़ा किसे कहा? फिर थप्पड़ पड़े। वेन चिल्लाया, हद मत पार करो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch81_s16",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "कर ली हद पार। अब क्या कर लोगे? शॉन की आवाज़ और ऊँची हो गई।",
+      "narration_hi": "कर ली हद पार। अब क्या कर लोगे? शॉन की आवाज़ और ऊँची हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 93,
+      "end_sec": 100,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: कर ली हद पार। अब क्या कर लोगे? शॉन की आवाज़ और ऊँची हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch81_s17",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन गाल ढककर सिमट गया। अब नाम लेकर चिल्लाने की हिम्मत भी नहीं बची थी।",
+      "narration_hi": "वेन गाल ढककर सिमट गया। अब नाम लेकर चिल्लाने की हिम्मत भी नहीं बची थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 100,
+      "end_sec": 107,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: वेन गाल ढककर सिमट गया। अब नाम लेकर चिल्लाने की हिम्मत भी नहीं बची थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch81_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पहले ही सीधे हो जाते। चलो, अब एक बात बोल दो तो छोड़ दूँगा।",
+      "narration_hi": "पहले ही सीधे हो जाते। चलो, अब एक बात बोल दो तो छोड़ दूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 107,
+      "end_sec": 113,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: पहले ही सीधे हो जाते। चलो, अब एक बात बोल दो तो छोड़ दूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch81_s19",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बस कहो कि तुम मुझे सू परिवार से निकालते हो।",
+      "narration_hi": "बस कहो कि तुम मुझे सू परिवार से निकालते हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 113,
+      "end_sec": 118,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: बस कहो कि तुम मुझे सू परिवार से निकालते हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch81_s20",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन ने हैरानी से उसे देखा। ये कैसी माँग है?",
+      "narration_hi": "वेन ने हैरानी से उसे देखा। ये कैसी माँग है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 118,
+      "end_sec": 123,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: वेन ने हैरानी से उसे देखा। ये कैसी माँग है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch81_s21",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "सवाल मत करो। बोलो! वेन का जवाब आया, नहीं बोलूँगा।",
+      "narration_hi": "सवाल मत करो। बोलो! वेन का जवाब आया, नहीं बोलूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 123,
+      "end_sec": 128,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium two shot, only {'su_xun': 'left', 'su_wen': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: सवाल मत करो। बोलो! वेन का जवाब आया, नहीं बोलूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch81_s22",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "फिर मार पड़ी। मगर सूजे हुए गाल पर हाथ रखकर भी वेन अपनी ज़िद पर अड़ा रहा।",
+      "narration_hi": "फिर मार पड़ी। मगर सूजे हुए गाल पर हाथ रखकर भी वेन अपनी ज़िद पर अड़ा रहा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 128,
+      "end_sec": 135,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: फिर मार पड़ी। मगर सूजे हुए गाल पर हाथ रखकर भी वेन अपनी ज़िद पर अड़ा रहा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch81_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन हँसा। इतनी हिम्मत कहाँ से आई? देखता हूँ कितनी देर टिकती है।",
+      "narration_hi": "शॉन हँसा। इतनी हिम्मत कहाँ से आई? देखता हूँ कितनी देर टिकती है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 135,
+      "end_sec": 141,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: शॉन हँसा। इतनी हिम्मत कहाँ से आई? देखता हूँ कितनी देर टिकती है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch81_s24",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "एक और चोट लगी। वेन ने नाक ढक ली। अब उसकी आँखों में डर नहीं था।",
+      "narration_hi": "एक और चोट लगी। वेन ने नाक ढक ली। अब उसकी आँखों में डर नहीं था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, imply blows via reactions",
+      "start_sec": 141,
+      "end_sec": 148,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, imply blows via reactions. Wordless expression and gaze for: एक और चोट लगी। वेन ने नाक ढक ली। अब उसकी आँखों में डर नहीं था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch81_s25",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "उसने नाक से ख़ून पोंछा और अचानक ठहाके मारने लगा।",
+      "narration_hi": "उसने नाक से ख़ून पोंछा और अचानक ठहाके मारने लगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 148,
+      "end_sec": 153,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: उसने नाक से ख़ून पोंछा और अचानक ठहाके मारने लगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch81_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन उसे घूरता रह गया। कहीं सचमुच इसका दिमाग़ तो नहीं हिल गया?",
+      "narration_hi": "शॉन उसे घूरता रह गया। कहीं सचमुच इसका दिमाग़ तो नहीं हिल गया?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 153,
+      "end_sec": 159,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: शॉन उसे घूरता रह गया। कहीं सचमुच इसका दिमाग़ तो नहीं हिल गया? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch81_s27",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "शॉन, समझ गया! अब मुझे सब समझ आ गया!",
+      "narration_hi": "शॉन, समझ गया! अब मुझे सब समझ आ गया!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 159,
+      "end_sec": 163,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch81_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: शॉन, समझ गया! अब मुझे सब समझ आ गया! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch81_s28",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "क्या समझे? ज़िद करोगे तो मार पड़ेगी? वेन बोला, जान चली जाए फिर भी तुम्हारी मुराद पूरी नहीं होगी।",
+      "narration_hi": "क्या समझे? ज़िद करोगे तो मार पड़ेगी? वेन बोला, जान चली जाए फिर भी तुम्हारी मुराद पूरी नहीं होगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 163,
+      "end_sec": 172,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch81_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium two shot, only {'su_xun': 'left', 'su_wen': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: क्या समझे? ज़िद करोगे तो मार पड़ेगी? वेन बोला, जान चली जाए फिर भी तुम्हारी मुराद पूरी नहीं होगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch81_s29",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "फिर मार खाकर उसमें उठने का दम नहीं बचा था। फिर भी जवाब वही था। नहीं बोलूँगा!",
+      "narration_hi": "फिर मार खाकर उसमें उठने का दम नहीं बचा था। फिर भी जवाब वही था। नहीं बोलूँगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 172,
+      "end_sec": 179,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: फिर मार खाकर उसमें उठने का दम नहीं बचा था। फिर भी जवाब वही था। नहीं बोलूँगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch81_s30",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन को पहली बार लगा कि वेन मज़ाक नहीं कर रहा।",
+      "narration_hi": "शॉन को पहली बार लगा कि वेन मज़ाक नहीं कर रहा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 179,
+      "end_sec": 184,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch81_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: शॉन को पहली बार लगा कि वेन मज़ाक नहीं कर रहा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch81_s31",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन बिस्तर के कोने में खाँसते हुए हँसा। तुम मेरे लिए जाल बिछा रहे हो।",
+      "narration_hi": "वेन बिस्तर के कोने में खाँसते हुए हँसा। तुम मेरे लिए जाल बिछा रहे हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 184,
+      "end_sec": 191,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: वेन बिस्तर के कोने में खाँसते हुए हँसा। तुम मेरे लिए जाल बिछा रहे हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch81_s32",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मेरे मुँह से वो बात निकली नहीं कि सबकी नज़र में मैं बुरा बन जाऊँगा।",
+      "narration_hi": "मेरे मुँह से वो बात निकली नहीं कि सबकी नज़र में मैं बुरा बन जाऊँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 191,
+      "end_sec": 198,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: मेरे मुँह से वो बात निकली नहीं कि सबकी नज़र में मैं बुरा बन जाऊँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch81_s33",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "फिर तुम कुछ भी करो, कहोगे शुरुआत मैंने की। घरवाले तुम्हें दोष भी नहीं देंगे।",
+      "narration_hi": "फिर तुम कुछ भी करो, कहोगे शुरुआत मैंने की। घरवाले तुम्हें दोष भी नहीं देंगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 198,
+      "end_sec": 205,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: फिर तुम कुछ भी करो, कहोगे शुरुआत मैंने की। घरवाले तुम्हें दोष भी नहीं देंगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch81_s34",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "दूसरी, तीसरी और चौथी दीदी अभी मेरा साथ देती हैं। तुम वो भी छीनना चाहते हो।",
+      "narration_hi": "दूसरी, तीसरी और चौथी दीदी अभी मेरा साथ देती हैं। तुम वो भी छीनना चाहते हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 205,
+      "end_sec": 212,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: दूसरी, तीसरी और चौथी दीदी अभी मेरा साथ देती हैं। तुम वो भी छीनना चाहते हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch81_s35",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "फिर तुम बेचारे बन जाओगे और माँ पापा के सिवा सब तुम्हारे साथ होंगे।",
+      "narration_hi": "फिर तुम बेचारे बन जाओगे और माँ पापा के सिवा सब तुम्हारे साथ होंगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 212,
+      "end_sec": 218,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: फिर तुम बेचारे बन जाओगे और माँ पापा के सिवा सब तुम्हारे साथ होंगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch81_s36",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "इतने दिनों से मुझे उकसा रहे थे ताकि मेरी हालत भेड़िया आया वाली कहानी जैसी हो जाए। अब पापा भी मेरी बात नहीं मानते!",
+      "narration_hi": "इतने दिनों से मुझे उकसा रहे थे ताकि मेरी हालत भेड़िया आया वाली कहानी जैसी हो जाए। अब पापा भी मेरी बात नहीं मानते!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 218,
+      "end_sec": 228,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch81_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: इतने दिनों से मुझे उकसा रहे थे ताकि मेरी हालत भेड़िया आया वाली कहानी जैसी हो जाए। अब पापा भी मेरी बात नहीं मानते! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch81_s37",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "आज तुम्हें निकाल दिया तो मेरी माफ़ी भी बेकार जाएगी। मगर मैं तुम्हें ये मौका नहीं दूँगा!",
+      "narration_hi": "आज तुम्हें निकाल दिया तो मेरी माफ़ी भी बेकार जाएगी। मगर मैं तुम्हें ये मौका नहीं दूँगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 228,
+      "end_sec": 235,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch81_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: आज तुम्हें निकाल दिया तो मेरी माफ़ी भी बेकार जाएगी। मगर मैं तुम्हें ये मौका नहीं दूँगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch81_s38",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन को समझ नहीं आया कि हँसे या रोए। इतनी बड़ी साज़िश इसने अपने आप ही गढ़ ली थी!",
+      "narration_hi": "शॉन को समझ नहीं आया कि हँसे या रोए। इतनी बड़ी साज़िश इसने अपने आप ही गढ़ ली थी!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 235,
+      "end_sec": 243,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch81_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: शॉन को समझ नहीं आया कि हँसे या रोए। इतनी बड़ी साज़िश इसने अपने आप ही गढ़ ली थी! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch81_s39",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "शॉन को चुप देखकर वेन का यक़ीन और पक्का हो गया। पकड़े गए ना? अब माँ पापा को भी वो बात नहीं कहने दूँगा।",
+      "narration_hi": "शॉन को चुप देखकर वेन का यक़ीन और पक्का हो गया। पकड़े गए ना? अब माँ पापा को भी वो बात नहीं कहने दूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "close reaction",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 243,
+      "end_sec": 253,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch81_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: शॉन को चुप देखकर वेन का यक़ीन और पक्का हो गया। पकड़े गए ना? अब माँ पापा को भी वो बात नहीं कहने दूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch81_s40",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "तुम जितना चाहो हंगामा करो। मैं बहनों के सामने तुम्हारी तारीफ़ करूँगा, तुम्हें रोकूँगा। देखना, समझदार भाई कौन कहलाएगा!",
+      "narration_hi": "तुम जितना चाहो हंगामा करो। मैं बहनों के सामने तुम्हारी तारीफ़ करूँगा, तुम्हें रोकूँगा। देखना, समझदार भाई कौन कहलाएगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "eye level portrait",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 253,
+      "end_sec": 261,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch81_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: तुम जितना चाहो हंगामा करो। मैं बहनों के सामने तुम्हारी तारीफ़ करूँगा, तुम्हें रोकूँगा। देखना, समझदार भाई कौन कहलाएगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch81_s41",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "फिर कौन तुम्हारा साथ देगा? इस घर का इकलौता असली वारिस मैं हूँ!",
+      "narration_hi": "फिर कौन तुम्हारा साथ देगा? इस घर का इकलौता असली वारिस मैं हूँ!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 261,
+      "end_sec": 267,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch81_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: फिर कौन तुम्हारा साथ देगा? इस घर का इकलौता असली वारिस मैं हूँ! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch81_s42",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "जी हुज़ूर! शॉन ने फिर थप्पड़ बरसाए। वेन चिल्लाया, वक़्त बदलेगा! अनाथ कहीं के, मैं तुझे चैन से नहीं जीने दूँगा!",
+      "narration_hi": "जी हुज़ूर! शॉन ने फिर थप्पड़ बरसाए। वेन चिल्लाया, वक़्त बदलेगा! अनाथ कहीं के, मैं तुझे चैन से नहीं जीने दूँगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 267,
+      "end_sec": 276,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch81_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium two shot, only {'su_xun': 'left', 'su_wen': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: जी हुज़ूर! शॉन ने फिर थप्पड़ बरसाए। वेन चिल्लाया, वक़्त बदलेगा! अनाथ कहीं के, मैं तुझे चैन से नहीं जीने दूँगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch81_s43",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "तभी आवाज़ आई, शॉन, रुक जाओ! मुयान और बाइनियन को देखकर वेन की जान में जान आई। आख़िर किसी ने देख ही लिया!",
+      "narration_hi": "तभी आवाज़ आई, शॉन, रुक जाओ! मुयान और बाइनियन को देखकर वेन की जान में जान आई। आख़िर किसी ने देख ही लिया!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_muyan": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 276,
+      "end_sec": 286,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch81_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium two shot, only {'su_muyan': 'right', 'su_bainian': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: तभी आवाज़ आई, शॉन, रुक जाओ! मुयान और बाइनियन को देखकर वेन की जान में जान आई। आख़िर किसी ने देख ही लिया! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch81_s44",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "उसने झट रोनी सूरत बना ली। दीदी, ज़रा और देर होती तो शायद मैं आपको फिर कभी नहीं देख पाता!",
+      "narration_hi": "उसने झट रोनी सूरत बना ली। दीदी, ज़रा और देर होती तो शायद मैं आपको फिर कभी नहीं देख पाता!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "medium profile",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 286,
+      "end_sec": 294,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch81_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: उसने झट रोनी सूरत बना ली। दीदी, ज़रा और देर होती तो शायद मैं आपको फिर कभी नहीं देख पाता! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch81_s45",
+      "cast": [
+        "su_muyan",
+        "su_wen"
+      ],
+      "action": "मगर मुयान ने आते ही उसे थप्पड़ जड़ दिया। वेन की आँखें फैल गईं। अरे, मार तो मुझे पड़ी थी ना?",
+      "narration_hi": "मगर मुयान ने आते ही उसे थप्पड़ जड़ दिया। वेन की आँखें फैल गईं। अरे, मार तो मुझे पड़ी थी ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414860_2.html",
+      "camera": "medium two shot",
+      "geography": "2F Wen bed",
+      "positions": {
+        "su_muyan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_wen": "pale blue pajamas, blond"
+      },
+      "props": "rumpled quilt, faint nose mark on Wen",
+      "start_sec": 294,
+      "end_sec": 303,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch81_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. 2F Wen bed, key left. medium two shot, only {'su_muyan': 'left', 'su_wen': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_wen': 'pale blue pajamas, blond'}. rumpled quilt, faint nose mark on Wen. Wordless expression and gaze for: मगर मुयान ने आते ही उसे थप्पड़ जड़ दिया। वेन की आँखें फैल गईं। अरे, मार तो मुझे पड़ी थी ना? No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

@@ -152,6 +152,48 @@
         "v01/close.png": "c81520dbb4c9d9de914969188e0df3275ee7c2207523dfcc0897c1199aa39775",
         "v01/mirror.png": "42d80edb60e7694d9f8e19c714ef83a62f7d459ab1b70a1cd8e48ba9b8597cc2"
       }
+    },
+    "su_security": {
+      "name": "Villa security",
+      "relation": "eight guards; one spokesman",
+      "status": "provisional",
+      "anchors": {}
+    },
+    "han_father": {
+      "name": "Chairman Han",
+      "relation": "Mingyu father",
+      "status": "provisional",
+      "anchors": {}
+    },
+    "han_mother": {
+      "name": "Madam Han",
+      "relation": "Mingyu mother",
+      "status": "provisional",
+      "anchors": {}
+    },
+    "han_mingyu": {
+      "name": "Han Mingyu",
+      "relation": "Muyan suitor",
+      "status": "provisional",
+      "anchors": {}
+    },
+    "tang_xingjun": {
+      "name": "Tang Xingjun",
+      "relation": "Shanhe grandson, third branch",
+      "status": "provisional",
+      "anchors": {}
+    },
+    "pursuit_leader": {
+      "name": "Pursuit leader",
+      "relation": "Hired pursuer",
+      "status": "provisional",
+      "anchors": {}
+    },
+    "pursuit_aide": {
+      "name": "Pursuit aide",
+      "relation": "Hired pursuer",
+      "status": "provisional",
+      "anchors": {}
     }
   },
   "chapter63_keys": {
