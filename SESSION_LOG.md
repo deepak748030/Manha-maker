@@ -16,3 +16,9 @@ Historical context, not new commands. Read newest corrections first. Earlier his
 **User:** Last images kahan tk generate ho chuki thi
 
 **Assistant:** Chapter 66 की सभी 42 final images generate होकर Drive पर upload हो चुकी थीं। अगली image Chapter 67 की B01 है। Chapters 67–100 की अभी सिर्फ़ planning हुई है।
+
+## NakliWaaris-EB57679FA7E8 — startup workflow
+
+**User:** Ik hi main prompt bnaao jisse kisi new session mai jaate hi paste karde to sb read karke understand karke kyoki hm aisa to nhi karenge ki prompt hi dekh dekh ke bar bar paste kare isse achha question puch ke clarify kare agr kahi kuch problem ya smjh me na aaye new session mai ya kuch gadbad lage ya kuch missing ho ye sahi rahega jisse hm option se select ya upload bhi kar sake abhi bhi achha hai mgr more improve image sahi generate ho rahi hai aur haa new session start karke wo prompt daale to to new session with ki key type generate ho unique jisse hme pta chale ki repo me konsa data kis session se aaya hai pehile anime name ya novel name in hinglish very short then no or any key more improvement apne hisaab se kar skte ho aur mai table ki baat karu to table jaise iss chat mai de rahe ho jisse left right scroll nhi karna pad raha aisi hi table bane images ke baad and sabhi ke baad karo ye sb karke pr create karke main mai merge karo
+
+**Assistant (summary):** PROMPTS.md now has one startup prompt. START.md covers context recovery, choices and attachments, mobile tables, image review and key-based session records. No images generated. Check PR status for merge confirmation. This branch also carries the earlier chapter plans and handoff commits.
