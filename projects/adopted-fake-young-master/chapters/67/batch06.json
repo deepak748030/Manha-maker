@@ -1,0 +1,62 @@
+{
+  "session": "NakliWaaris-0C8C421168AD",
+  "calls": [
+    {
+      "raw": "google_drive/b37v2.jpg",
+      "sha": "09472f8a2f917204daf5776df057f8fa50883e6b5350576d90b0c3e2e72aba69",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97",
+        "google_drive/stair.jpg": "d19bd0d97035b9730c0149930818fdb0dee89a57d32489bb37c6beae4a96269b"
+      },
+      "qa": "single blush shock",
+      "accepted": true,
+      "final_sha": "d2f584adf52f64f4df3f28c4dee379dcedee8540b41c0f5d7c793f76a8342895"
+    },
+    {
+      "raw": "google_drive/b39v2.jpg",
+      "sha": "05eb720643d704c8f7302bc8b792b0e3adb8406c3cfb3da411a90b2e3fbefe97",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b36.jpg": "6542a3191817afbf56e78e90ede6e31d0bce95f2432011dc40e2a1c2cfcbc7ec"
+      },
+      "qa": "reject forward",
+      "accepted": false,
+      "final_sha": null
+    },
+    {
+      "raw": "google_drive/b42v2.jpg",
+      "sha": "b4f958593aff9531537c49ee2e0da4525582f0816c111682d7e1e8dc8f03551c",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "google_drive/b40.jpg": "95f772f2d9adf8eececa1f0f29ba18a093889865794116a6e2a702cb742ca0fe",
+        "google_drive/b42.jpg": "6536ddb583675add599d5490b428180710ba94c6377b43a50b76bdd2be824f05"
+      },
+      "qa": "black socks airborne",
+      "accepted": true,
+      "final_sha": "68a080810ea1543b196b53095b135e265022bad7bb3803ae200e24a77202c18f"
+    },
+    {
+      "raw": "google_drive/b39v3.jpg",
+      "sha": "3afacc1bf049d57df6c3ca1e60c2d6928343ff3a3c1200aa54cfb3be6ee87f20",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b37v2.jpg": "09472f8a2f917204daf5776df057f8fa50883e6b5350576d90b0c3e2e72aba69"
+      },
+      "qa": "reject opposite profile",
+      "accepted": false,
+      "final_sha": null
+    },
+    {
+      "raw": "google_drive/b39v4.jpg",
+      "sha": "d7983e4054e6c0a2da45991582144581ec25fe3114029b001b5c7eb7e7db8a56",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b39v2.jpg": "05eb720643d704c8f7302bc8b792b0e3adb8406c3cfb3da411a90b2e3fbefe97"
+      },
+      "qa": "right profile backward",
+      "accepted": true,
+      "final_sha": "9ef1fc5bdc71ec15ac44935a65173a25625c042ceca523163c5f118e4d7716f5"
+    }
+  ]
+}
