@@ -58,3 +58,7 @@ Reply: S01–30 uploaded and verified; S31–42 next time. ZIP untouched.
 ### NakliWaaris-0C8C421168AD
 User: Remains kardo upload
 Reply: 36/42 direct JPGs. Rate limit; retry 34,35,39–42 after 15s.
+
+### NakliWaaris-0C8C421168AD
+User: Failed retry kro
+Reply: 34,35,39–42 uploaded directly; verified all 42 unique JPG names on Drive. ZIP untouched.
