@@ -1,0 +1,2741 @@
+{
+  "chapter": 65,
+  "title": "Su Ghar Mein Hungama!",
+  "source": [
+    "https://www.shuhaige.net/362440/125414823.html",
+    "https://www.shuhaige.net/362440/125414823_2.html"
+  ],
+  "language": "Chinese",
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "images_reviewed",
+  "scene_count": 42,
+  "images_generated": 42,
+  "timing": "estimated; no audio",
+  "design": "provisional morning costumes and blocking; verify anchors before rendering",
+  "total_target_sec": 420,
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch65_s01",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming wakes irritated",
+      "narration_hi": "सुबह होते ही धड़ाम की आवाज़ से सु चीमिंग की नींद खुली। वो बड़बड़ाए, शिनलान, इतनी सुबह किसने काम शुरू करवा दिया?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. second floor bedroom, bed left door right",
+      "positions": {
+        "su_qiming": "right foreground",
+        "qin_xinlan": "far right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "qin_xinlan": "rose pajamas short waves"
+      },
+      "props": "Morning light left. second floor bedroom, bed left door right",
+      "start_sec": 0,
+      "end_sec": 10,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. second floor bedroom, bed left door right. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming wakes irritated. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Left Qiming questions waking Xinlan right; lock white piping and warm bedroom.",
+          "bytes": 183024,
+          "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. second floor bedroom, bed left door right. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming wakes irritated. No text, extras, logos, gore or devices. Left Qiming questions waking Xinlan right; lock white piping and warm bedroom."
+        }
+      ],
+      "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff"
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch65_s02",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan sits up puzzled",
+      "narration_hi": "छिन शिनलान उठ बैठीं। काम वाले तो दो दिन बाद आएँगे। और मरम्मत पाँचवीं मंज़िल पर होनी है, हम तो दूसरी पर हैं।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. second floor bedroom, bed left door right",
+      "positions": {
+        "qin_xinlan": "far right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose pajamas short waves"
+      },
+      "props": "Morning light left. second floor bedroom, bed left door right",
+      "start_sec": 10,
+      "end_sec": 20,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. second floor bedroom, bed left door right. Only {'qin_xinlan': 'far right'}. {'qin_xinlan': 'rose pajamas short waves'}. qin_xinlan sits up puzzled. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Rose pajamas and mature face match; puzzled glance left.",
+          "bytes": 134937,
+          "sha256": "e49f17d968ff6b83769485a9f54202faacef251c34ba15e2f77afc7f0ad3d209",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. second floor bedroom, bed left door right. Only {'qin_xinlan': 'far right'}. {'qin_xinlan': 'rose pajamas short waves'}. qin_xinlan sits up puzzled. No text, extras, logos, gore or devices. Rose pajamas and mature face match; puzzled glance left."
+        }
+      ],
+      "sha256": "e49f17d968ff6b83769485a9f54202faacef251c34ba15e2f77afc7f0ad3d209"
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch65_s03",
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "qin_xinlan listens downward",
+      "narration_hi": "फिर वही धमाका हुआ। इस बार शिनलान ने ध्यान से सुना। अरे, ये आवाज़ तो नीचे से आ रही है!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. second floor bedroom, bed left door right",
+      "positions": {
+        "qin_xinlan": "far right",
+        "su_qiming": "right foreground"
+      },
+      "outfits": {
+        "qin_xinlan": "rose pajamas short waves",
+        "su_qiming": "silver hair charcoal pajamas"
+      },
+      "props": "Morning light left. second floor bedroom, bed left door right",
+      "start_sec": 20,
+      "end_sec": 29,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. second floor bedroom, bed left door right. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan listens downward. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "A",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s01.jpg",
+              "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Listening gesture correct. Cropped out blurred door patch 1140x641+0+0 then resized.",
+          "bytes": 167427,
+          "sha256": "3eaff901d43747af80c08a5b20993c33be366b92fb9fd6f70a67ff7cf8d56d8c",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. second floor bedroom, bed left door right. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan listens downward. No text, extras, logos, gore or devices. Listening gesture correct. Cropped out blurred door patch 1140x641+0+0 then resized."
+        }
+      ],
+      "sha256": "3eaff901d43747af80c08a5b20993c33be366b92fb9fd6f70a67ff7cf8d56d8c"
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch65_s04",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming bolts through doorway",
+      "narration_hi": "नीचे से? चीमिंग एकदम उठ खड़े हुए। उन्हें रात की बात याद आ गई। कपड़े बदलने तक का होश नहीं रहा।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. second floor bedroom, bed left door right",
+      "positions": {
+        "su_qiming": "right foreground"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas"
+      },
+      "props": "Morning light left. second floor bedroom, bed left door right",
+      "start_sec": 29,
+      "end_sec": 38,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. second floor bedroom, bed left door right. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming bolts through doorway. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "q",
+              "path": "/tmp/q65.jpg",
+              "sha256": "4314d9f73bf23d22f2609162fd6e84d50575e0f13a3b81cfb81db9c2ef091ec1"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Barefoot father rushes right; correct charcoal set.",
+          "bytes": 184081,
+          "sha256": "f08232e8916d250feadbed60039c3c2346c11c6e6a7cbefa6df00184f70e905b",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. second floor bedroom, bed left door right. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming bolts through doorway. No text, extras, logos, gore or devices. Barefoot father rushes right; correct charcoal set."
+        }
+      ],
+      "sha256": "f08232e8916d250feadbed60039c3c2346c11c6e6a7cbefa6df00184f70e905b"
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch65_s05",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming hurries downstairs",
+      "narration_hi": "शिनलान पूछती रह गईं, अरे, कहाँ जा रहे हो? जवाब नहीं मिला तो वो भी उनके पीछे दौड़ीं।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_qiming": "right foreground",
+        "qin_xinlan": "far right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "qin_xinlan": "rose pajamas short waves"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 38,
+      "end_sec": 46,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming hurries downstairs. No text, extras, logos, gore or devices. Father ahead, mother following. Rail spindles differ from Ch64. Retake with thin dark rails and solid curved walnut fascia as T.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "A",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s01.jpg",
+              "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Father ahead, mother following. Rail spindles differ from Ch64. Retake with thin dark rails and solid curved walnut fascia as T.",
+          "bytes": 233709,
+          "sha256": "00cbdb5940845dbb7a4cf77358064e9de1d1a9c634c076fa3d1bbfb7782d52f8",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming hurries downstairs. No text, extras, logos, gore or devices. Father ahead, mother following. Rail spindles differ from Ch64. Retake with thin dark rails and solid curved walnut fascia as T."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            },
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "A",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s01.jpg",
+              "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Parents descending in order; curved walnut restored, glass infill variation.",
+          "bytes": 195787,
+          "sha256": "960c4d990cd35033fd06e8606852e360b8ea4868754786eb01892994d2fbd072",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming hurries downstairs. No text, extras, logos, gore or devices. Father ahead, mother following. Rail spindles differ from Ch64. Retake with thin dark rails and solid curved walnut fascia as T. Parents descending in order; curved walnut restored, glass infill variation."
+        }
+      ],
+      "sha256": "960c4d990cd35033fd06e8606852e360b8ea4868754786eb01892994d2fbd072"
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch65_s06",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming freezes at stair foot",
+      "narration_hi": "नीचे पहुँचते ही दोनों के कदम थम गए। जिस हॉल में कल तक हर चीज़ करीने से सजी थी, वहाँ पैर रखने की जगह नहीं बची थी।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_qiming": "right foreground",
+        "qin_xinlan": "far right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "qin_xinlan": "rose pajamas short waves"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 46,
+      "end_sec": 58,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch65_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming freezes at stair foot. No text, extras, logos, gore or devices. Reactions correct but rail mismatch and too little debris. Retake with T rail, more rubble and barefoot parents, frontal gaze toward Xun.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "A",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s01.jpg",
+              "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Reactions correct but rail mismatch and too little debris. Retake with T rail, more rubble and barefoot parents, frontal gaze toward Xun.",
+          "bytes": 236950,
+          "sha256": "9ce37a43d2487de41122cb53f52d5108d9eb6a973adee0490413d3b6e4470ab5",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming freezes at stair foot. No text, extras, logos, gore or devices. Reactions correct but rail mismatch and too little debris. Retake with T rail, more rubble and barefoot parents, frontal gaze toward Xun."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            },
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "A",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s01.jpg",
+              "sha256": "873b73d9e18c644b2148330e2f414e1358ce128ace11da0c07bb419733aac1ff"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Horrified parents at curved stair foot, overturned furniture. Crop 920x518+440+2 removes raised table mismatch.",
+          "bytes": 156419,
+          "sha256": "afb243a564611abcfd30d228e15baa565f5118be67fba751552ecce5e61571fc",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming freezes at stair foot. No text, extras, logos, gore or devices. Reactions correct but rail mismatch and too little debris. Retake with T rail, more rubble and barefoot parents, frontal gaze toward Xun. Horrified parents at curved stair foot, overturned furniture. Crop 920x518+440+2 removes raised table mismatch."
+        }
+      ],
+      "sha256": "afb243a564611abcfd30d228e15baa565f5118be67fba751552ecce5e61571fc"
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch65_s07",
+      "cast": [
+        "qin_xinlan",
+        "su_xun"
+      ],
+      "action": "qin_xinlan stares across shattered marble table",
+      "narration_hi": "टूटी मेज़ के उस पार एक जाना पहचाना चेहरा दिखा। शिनलान के मुँह से निकला, शॉन? मगर वो तो मर गया था ना?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "qin_xinlan": "far right",
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose pajamas short waves",
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 58,
+      "end_sec": 68,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'qin_xinlan': 'far right', 'su_xun': 'left facing right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xun': 'black hoodie dark trousers'}. qin_xinlan stares across shattered marble table. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "c",
+              "path": "/tmp/c65.jpg",
+              "sha256": "b871aef3ad50f91b3853e0484631f520521e26e17a6a0b422d15d87a531c8e3d"
+            },
+            {
+              "key": "L",
+              "path": "google_drive/ch64_s48.jpg",
+              "sha256": "a3f84e576b9a2d76167564781e292282aca48d39ebf259cd19bdc418e30fad3c"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Xun left shoulder, Xinlan right recognizes him; broken table retained.",
+          "bytes": 192747,
+          "sha256": "a6c3160cdb13dde1a0a31a5f82c0f60988dd1a272697b25598632e43478cb1f2",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'qin_xinlan': 'far right', 'su_xun': 'left facing right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xun': 'black hoodie dark trousers'}. qin_xinlan stares across shattered marble table. No text, extras, logos, gore or devices. Xun left shoulder, Xinlan right recognizes him; broken table retained."
+        }
+      ],
+      "sha256": "a6c3160cdb13dde1a0a31a5f82c0f60988dd1a272697b25598632e43478cb1f2"
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch65_s08",
+      "cast": [
+        "su_qiming",
+        "su_xun"
+      ],
+      "action": "su_qiming shouts across room",
+      "narration_hi": "चीमिंग को उसके ज़िंदा होने पर कोई हैरानी नहीं थी। वो गरजे, आखिर तू चाहता क्या है?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_qiming": "right foreground",
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 68,
+      "end_sec": 76,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'su_xun': 'left facing right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xun': 'black hoodie dark trousers'}. su_qiming shouts across room. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "q",
+              "path": "/tmp/q65.jpg",
+              "sha256": "4314d9f73bf23d22f2609162fd6e84d50575e0f13a3b81cfb81db9c2ef091ec1"
+            },
+            {
+              "key": "L",
+              "path": "google_drive/ch64_s48.jpg",
+              "sha256": "a3f84e576b9a2d76167564781e292282aca48d39ebf259cd19bdc418e30fad3c"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Left Xun facing right, father yelling before injury.",
+          "bytes": 207032,
+          "sha256": "ebc896c480ada503d07cfb2385d663faf8dca8c1c99f36657dd9cef2b0dd5754",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground', 'su_xun': 'left facing right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xun': 'black hoodie dark trousers'}. su_qiming shouts across room. No text, extras, logos, gore or devices. Left Xun facing right, father yelling before injury."
+        }
+      ],
+      "sha256": "ebc896c480ada503d07cfb2385d663faf8dca8c1c99f36657dd9cef2b0dd5754"
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch65_s09",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming falls covering nose",
+      "narration_hi": "जवाब इतनी जल्दी मिला कि सँभलने का मौका ही नहीं मिला। शॉन की कोहनी लगी और चीमिंग नाक पकड़कर नीचे गिर पड़े।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_qiming": "right foreground"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 76,
+      "end_sec": 86,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming falls covering nose. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "q",
+              "path": "/tmp/q65.jpg",
+              "sha256": "4314d9f73bf23d22f2609162fd6e84d50575e0f13a3b81cfb81db9c2ef091ec1"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Father seated holding nose after blow; retain sore nose going forward.",
+          "bytes": 210534,
+          "sha256": "e9bf88940313f56e8f6a6becfbb861465c0ae5588742c3ff5d1d65cf8d486b7c",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming falls covering nose. Qiming sore nose. No text, extras, logos, gore or devices. Father seated holding nose after blow; retain sore nose going forward."
+        }
+      ],
+      "sha256": "e9bf88940313f56e8f6a6becfbb861465c0ae5588742c3ff5d1d65cf8d486b7c"
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch65_s10",
+      "cast": [
+        "su_muyan",
+        "su_wen"
+      ],
+      "action": "su_muyan arrives at landing",
+      "narration_hi": "शोर सुनकर ऊपर और नीचे के कमरों से घरवाले हॉल में आ जुटे। किसी की समझ में नहीं आया कि पहले किसे सँभालें।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_muyan": "center",
+        "su_wen": "center rear"
+      },
+      "outfits": {
+        "su_muyan": "straight black hair ivory sleep shirt",
+        "su_wen": "blond pale blue pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 86,
+      "end_sec": 96,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_wen': 'center rear'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_wen': 'blond pale blue pajamas'}. su_muyan arrives at landing. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "W",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "sha256": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Muyan left ivory shirt dark trousers, Wen right blue pajamas; preserve from here.",
+          "bytes": 206306,
+          "sha256": "5b508bc3eeb63911544255e9e20b0b02b075fe0b66ff76efbbeb311e1c7d1b8c",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_wen': 'center rear'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_wen': 'blond pale blue pajamas'}. su_muyan arrives at landing. No text, extras, logos, gore or devices. Muyan left ivory shirt dark trousers, Wen right blue pajamas; preserve from here."
+        }
+      ],
+      "sha256": "5b508bc3eeb63911544255e9e20b0b02b075fe0b66ff76efbbeb311e1c7d1b8c"
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch65_s11",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun sits legs crossed amid debris",
+      "narration_hi": "और इन सबके बीच शॉन बड़े आराम से एक पैर पर दूसरा पैर चढ़ाए बैठा था। चेहरे पर ज़रा भी पछतावा नहीं था।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 96,
+      "end_sec": 106,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun sits legs crossed amid debris. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "L",
+              "path": "google_drive/ch64_s48.jpg",
+              "sha256": "a3f84e576b9a2d76167564781e292282aca48d39ebf259cd19bdc418e30fad3c"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Crossed legs on left sofa, defiant amid debris.",
+          "bytes": 228877,
+          "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun sits legs crossed amid debris. No text, extras, logos, gore or devices. Crossed legs on left sofa, defiant amid debris."
+        }
+      ],
+      "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch65_s12",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan eyes fill with tears",
+      "narration_hi": "बड़ी बहन सु मुयान को न टूटा सामान दिखा, न आसपास खड़े लोग। उसके होंठ काँपे। शॉन…",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "straight black hair ivory sleep shirt"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 106,
+      "end_sec": 114,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center'}. {'su_muyan': 'straight black hair ivory sleep shirt'}. su_muyan eyes fill with tears. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "U",
+              "path": "/tmp/mu65.jpg",
+              "sha256": "9b5e4810d0f14c04bdaee0b65ba3ac4aa4ca05aa0af52205f6f34cfdfb5dee17"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Tears and ivory collar match B10.",
+          "bytes": 107073,
+          "sha256": "1941b41596fbe5dac64b2be22f1219a298fa58082e0096e5b7c42d3dcb6c1c13",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center'}. {'su_muyan': 'straight black hair ivory sleep shirt'}. su_muyan eyes fill with tears. No text, extras, logos, gore or devices. Tears and ivory collar match B10."
+        }
+      ],
+      "sha256": "1941b41596fbe5dac64b2be22f1219a298fa58082e0096e5b7c42d3dcb6c1c13"
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch65_s13",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan approaches hesitantly",
+      "narration_hi": "वो एक एक कदम रखती हुई उसके पास पहुँची। डर था कि कहीं आँख खुली तो ये सपना भी टूट जाएगा।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_muyan": "center",
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_muyan": "straight black hair ivory sleep shirt",
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 114,
+      "end_sec": 123,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_xun': 'left facing right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_xun': 'black hoodie dark trousers'}. su_muyan approaches hesitantly. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "U",
+              "path": "/tmp/mu65.jpg",
+              "sha256": "9b5e4810d0f14c04bdaee0b65ba3ac4aa4ca05aa0af52205f6f34cfdfb5dee17"
+            },
+            {
+              "key": "X",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s11.jpg",
+              "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Muyan approaches from right; table and sofa aligned.",
+          "bytes": 228257,
+          "sha256": "ca996284e2a02b9756ec2c52fbd003602e6fe2893491e60a1eac5f225634b831",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_xun': 'left facing right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_xun': 'black hoodie dark trousers'}. su_muyan approaches hesitantly. No text, extras, logos, gore or devices. Muyan approaches from right; table and sofa aligned."
+        }
+      ],
+      "sha256": "ca996284e2a02b9756ec2c52fbd003602e6fe2893491e60a1eac5f225634b831"
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch65_s14",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan touches cheek tentatively",
+      "narration_hi": "काँपती उँगलियों से उसने शॉन का गाल छुआ। उसकी उँगलियों को गर्माहट महसूस हुई। ये सच था!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_muyan": "center",
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_muyan": "straight black hair ivory sleep shirt",
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 123,
+      "end_sec": 131,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_xun': 'left facing right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_xun': 'black hoodie dark trousers'}. su_muyan touches cheek tentatively. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "Y",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s12.jpg",
+              "sha256": "1941b41596fbe5dac64b2be22f1219a298fa58082e0096e5b7c42d3dcb6c1c13"
+            },
+            {
+              "key": "X",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s11.jpg",
+              "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Tentative fingertip at lower cheek near chin.",
+          "bytes": 174971,
+          "sha256": "8fbaaa2ebf63b6a8fbfccab7411c7741f5e70bba1f544f56761c5df0a11c42d4",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_xun': 'left facing right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_xun': 'black hoodie dark trousers'}. su_muyan touches cheek tentatively. No text, extras, logos, gore or devices. Tentative fingertip at lower cheek near chin."
+        }
+      ],
+      "sha256": "8fbaaa2ebf63b6a8fbfccab7411c7741f5e70bba1f544f56761c5df0a11c42d4"
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch65_s15",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan embraces brother in relief",
+      "narration_hi": "मुयान ने अपने भाई को कसकर गले लगा लिया। उसकी आवाज़ भर्रा गई। शॉन, तू ज़िंदा है!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_muyan": "center",
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_muyan": "straight black hair ivory sleep shirt",
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 131,
+      "end_sec": 139,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_xun': 'left facing right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_xun': 'black hoodie dark trousers'}. su_muyan embraces brother in relief. No text, extras, logos, gore or devices. Keep dark trousers and torn sofa; tight sibling embrace against plain cream panels and window only. No stone hearth or books.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "Y",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s12.jpg",
+              "sha256": "1941b41596fbe5dac64b2be22f1219a298fa58082e0096e5b7c42d3dcb6c1c13"
+            },
+            {
+              "key": "X",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s11.jpg",
+              "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Sibling embrace reads well but wrong stacked stone fireplace persists after 800x450+265+60 crop; light pants in wide.",
+          "bytes": 148033,
+          "sha256": "7c6a0b2361f12c8bd0c702d2e0599827cb83b7890f8907ebc1e89a44fe9f90de",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_muyan': 'center', 'su_xun': 'left facing right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_xun': 'black hoodie dark trousers'}. su_muyan embraces brother in relief. No text, extras, logos, gore or devices. Sibling embrace reads well but wrong stacked stone fireplace persists after 800x450+265+60 crop; light pants in wide."
+        }
+      ],
+      "user_approved": true,
+      "sha256": "7c6a0b2361f12c8bd0c702d2e0599827cb83b7890f8907ebc1e89a44fe9f90de"
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch65_s16",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "su_xun recoils from embrace",
+      "narration_hi": "शॉन ने उसे झटककर दूर कर दिया। जिस बात पर मुयान को इतनी खुशी थी, उसी बात से उसका खून खौल रहा था।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "positions": {
+        "su_xun": "left facing right",
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers",
+        "su_muyan": "straight black hair ivory sleep shirt"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor",
+      "start_sec": 139,
+      "end_sec": 149,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_xun': 'left facing right', 'su_muyan': 'center'}. {'su_xun': 'black hoodie dark trousers', 'su_muyan': 'straight black hair ivory sleep shirt'}. su_xun recoils from embrace. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "Y",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s12.jpg",
+              "sha256": "1941b41596fbe5dac64b2be22f1219a298fa58082e0096e5b7c42d3dcb6c1c13"
+            },
+            {
+              "key": "X",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s11.jpg",
+              "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Separation clear, raised hand, dark trousers restored.",
+          "bytes": 227915,
+          "sha256": "e461f1158732eb24cada4095e84c9fec9cf4a772ae1122857b5039e99af6128d",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; intact floor. Only {'su_xun': 'left facing right', 'su_muyan': 'center'}. {'su_xun': 'black hoodie dark trousers', 'su_muyan': 'straight black hair ivory sleep shirt'}. su_xun recoils from embrace. No text, extras, logos, gore or devices. Separation clear, raised hand, dark trousers restored."
+        }
+      ],
+      "sha256": "e461f1158732eb24cada4095e84c9fec9cf4a772ae1122857b5039e99af6128d"
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch65_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun demands answer over freshly cracked floor",
+      "narration_hi": "पास रखा बल्ला फ़र्श पर पड़ा और टाइल में दरार दौड़ गई। शॉन चिल्लाया, मेरे मरने की खबर किसने उड़ाई थी? सामने आओ!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 149,
+      "end_sec": 159,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun demands answer over freshly cracked floor. No text, extras, logos, gore or devices. Mandatory: show collapsed round white marble slabs on rug between torn cream sofas as in B11 plus fresh tile crack.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "X",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s11.jpg",
+              "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Shout from left sofa, fresh crack and bat on floor.",
+          "bytes": 182299,
+          "sha256": "9b9eccae8d29623c98827bf67ac1f5de47912a75201beab10b866761387a1653",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun demands answer over freshly cracked floor. No text, extras, logos, gore or devices. Shout from left sofa, fresh crack and bat on floor.",
+          "user_feedback": "Broken round table missing; superseded."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "X",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s11.jpg",
+              "sha256": "c68fed2d9393a09adb95ae79c597199ae210c551a59b4a06b6c7721f5ab91c85"
+            },
+            {
+              "key": "D",
+              "path": "projects/adopted-fake-young-master/chapters/65/retake/ch65_s17.jpg",
+              "sha256": "9b9eccae8d29623c98827bf67ac1f5de47912a75201beab10b866761387a1653"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Seated shout; broken marble ring between sofas and fresh crack both visible.",
+          "bytes": 198670,
+          "sha256": "56b75dc5d069e9f5dc6ff3cbf0f3d179d43073b4d754df41d63ca7a0af78f7fc",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun demands answer over freshly cracked floor. No text, extras, logos, gore or devices. Mandatory: show collapsed round white marble slabs on rug between torn cream sofas as in B11 plus fresh tile crack. Seated shout; broken marble ring between sofas and fresh crack both visible."
+        }
+      ],
+      "sha256": "56b75dc5d069e9f5dc6ff3cbf0f3d179d43073b4d754df41d63ca7a0af78f7fc"
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch65_s18",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "su_xinrou looks down at crack",
+      "narration_hi": "सबकी नज़रें उस दरार पर टिक गईं। अभी तक जो उसे घूर रहे थे, उनमें से किसी ने मुँह नहीं खोला।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 159,
+      "end_sec": 168,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou looks down at crack. No text, extras, logos, gore or devices. Mandatory: show collapsed round white marble slabs on rug between torn cream sofas as in B11 plus fresh tile crack.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Navy pajamas bun, lowered gaze. Stair base has extra descending rail; use tighter framing for edit.",
+          "bytes": 150564,
+          "sha256": "e018afb67b4a549d0c4dd7a937fb874aef7a348aa505ab81a782eb15007939f8",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou looks down at crack. No text, extras, logos, gore or devices. Navy pajamas bun, lowered gaze. Stair base has extra descending rail; use tighter framing for edit.",
+          "user_feedback": "Broken round table missing; superseded."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "E",
+              "path": "projects/adopted-fake-young-master/chapters/65/retake/ch65_s18.jpg",
+              "sha256": "e018afb67b4a549d0c4dd7a937fb874aef7a348aa505ab81a782eb15007939f8"
+            },
+            {
+              "key": "t",
+              "path": "/tmp/t65.jpg",
+              "sha256": "13b9809cb722baae760bc74336884d26c56ae5f93d831cf4e128244b06026d5b"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Xinrou frozen; broken slabs and crack visible. Bat looks shorter from this viewpoint.",
+          "bytes": 210901,
+          "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou looks down at crack. No text, extras, logos, gore or devices. Mandatory: show collapsed round white marble slabs on rug between torn cream sofas as in B11 plus fresh tile crack. Xinrou frozen; broken slabs and crack visible. Bat looks shorter from this viewpoint."
+        }
+      ],
+      "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch65_s19",
+      "cast": [
+        "su_wen",
+        "su_muyan"
+      ],
+      "action": "su_wen glances slyly toward sister",
+      "narration_hi": "सिर्फ़ सु वेन के दिमाग में कुछ और चल रहा था। बड़ी बहन ने पिछली बार उसका विरोध किया था। आज हिसाब चुकाने का मौका था।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_wen": "center rear",
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_wen": "blond pale blue pajamas",
+        "su_muyan": "straight black hair ivory sleep shirt"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 168,
+      "end_sec": 179,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch65_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_wen': 'center rear', 'su_muyan': 'center'}. {'su_wen': 'blond pale blue pajamas', 'su_muyan': 'straight black hair ivory sleep shirt'}. su_wen glances slyly toward sister. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "W",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "sha256": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            },
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "w",
+              "path": "/tmp/w65.jpg",
+              "sha256": "c625cc1973e2615371031fd0d87e07472935f8b080618b3ee07d74c8fea01158"
+            },
+            {
+              "key": "U",
+              "path": "/tmp/mu65.jpg",
+              "sha256": "9b5e4810d0f14c04bdaee0b65ba3ac4aa4ca05aa0af52205f6f34cfdfb5dee17"
+            },
+            {
+              "key": "t",
+              "path": "/tmp/t65.jpg",
+              "sha256": "13b9809cb722baae760bc74336884d26c56ae5f93d831cf4e128244b06026d5b"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Wen looks toward Muyan behind fragmented tabletop.",
+          "bytes": 223856,
+          "sha256": "7ca898ee1065d62f5d94966c158bee6808aef8ead21326cb88b59df10f38245e",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_wen': 'center rear', 'su_muyan': 'center'}. {'su_wen': 'blond pale blue pajamas', 'su_muyan': 'straight black hair ivory sleep shirt'}. su_wen glances slyly toward sister. No text, extras, logos, gore or devices. Wen looks toward Muyan behind fragmented tabletop."
+        }
+      ],
+      "sha256": "7ca898ee1065d62f5d94966c158bee6808aef8ead21326cb88b59df10f38245e"
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch65_s20",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen feigns hesitation",
+      "narration_hi": "वेन हकलाया, भैया, पक्का तो किसी ने नहीं कहा था। बस अंदाज़ा था। वैसे बड़ी दीदी…",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_wen": "center rear"
+      },
+      "outfits": {
+        "su_wen": "blond pale blue pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 179,
+      "end_sec": 186,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch65_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_wen': 'center rear'}. {'su_wen': 'blond pale blue pajamas'}. su_wen feigns hesitation. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "W",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "sha256": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            },
+            {
+              "key": "w",
+              "path": "/tmp/w65.jpg",
+              "sha256": "c625cc1973e2615371031fd0d87e07472935f8b080618b3ee07d74c8fea01158"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Hesitant blue pajama closeup.",
+          "bytes": 140732,
+          "sha256": "93d5d864cf554c2230df27c68bbd2123ffecfc0a026775363a3061e5143dcdb3",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_wen': 'center rear'}. {'su_wen': 'blond pale blue pajamas'}. su_wen feigns hesitation. No text, extras, logos, gore or devices. Hesitant blue pajama closeup."
+        }
+      ],
+      "sha256": "93d5d864cf554c2230df27c68bbd2123ffecfc0a026775363a3061e5143dcdb3"
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch65_s21",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "su_xun interrupts mid sentence",
+      "narration_hi": "बात पूरी होने से पहले ही शॉन अपनी जगह से उठ खड़ा हुआ। एक थप्पड़ में वेन की सारी चालाकी धरी रह गई।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers",
+        "su_wen": "blond pale blue pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 186,
+      "end_sec": 196,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_wen': 'center'}. {'su_xun': 'black hoodie dark trousers', 'su_wen': 'blond pale blue pajamas'}. su_xun interrupts mid sentence. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "W",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "sha256": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            },
+            {
+              "key": "G",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s20.jpg",
+              "sha256": "93d5d864cf554c2230df27c68bbd2123ffecfc0a026775363a3061e5143dcdb3"
+            },
+            {
+              "key": "T",
+              "path": "google_drive/stair65.jpg",
+              "sha256": "91db89f07e88bc309c92325b7e94c50093b63961a021770cc21350c2d4497e08"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Standing Xun left, Wen stunned right cheek flushed.",
+          "bytes": 214419,
+          "sha256": "2d89a6333ab83a567d37c7c86f8396fed4c87ced3d2fd0033d44c316776bc825",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_wen': 'center'}. {'su_xun': 'black hoodie dark trousers', 'su_wen': 'blond pale blue pajamas'}. su_xun interrupts mid sentence. No text, extras, logos, gore or devices. Standing Xun left, Wen stunned right cheek flushed."
+        }
+      ],
+      "sha256": "2d89a6333ab83a567d37c7c86f8396fed4c87ced3d2fd0033d44c316776bc825"
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch65_s22",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun accuses Wen offscreen",
+      "narration_hi": "शॉन गरजा, तुझसे किसने पूछा? मुझे मालूम है, ये काम तेरा और तेरे माँ बाप का ही होगा!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 196,
+      "end_sec": 204,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun accuses Wen offscreen. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "F",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s17.jpg",
+              "sha256": "56b75dc5d069e9f5dc6ff3cbf0f3d179d43073b4d754df41d63ca7a0af78f7fc"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Xun shouting screen right, tight framing.",
+          "bytes": 168683,
+          "sha256": "1fb2e356b2471e679c5c91a0f29c83f77081611a44d0c40ddaed9ef14db592db",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun accuses Wen offscreen. No text, extras, logos, gore or devices. Xun shouting screen right, tight framing."
+        }
+      ],
+      "sha256": "1fb2e356b2471e679c5c91a0f29c83f77081611a44d0c40ddaed9ef14db592db"
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch65_s23",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen sways hand on swollen cheek",
+      "narration_hi": "वेन ने दोबारा बड़ी बहन का नाम लेना चाहा। कुछ और थप्पड़ पड़े और उसके गाल का एक हिस्सा सूज गया। उसे चक्कर आने लगे।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "blond pale blue pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 204,
+      "end_sec": 215,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch65_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_wen': 'center'}. {'su_wen': 'blond pale blue pajamas'}. su_wen sways hand on swollen cheek. Wen swollen cheek. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "W",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "sha256": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            },
+            {
+              "key": "G",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s20.jpg",
+              "sha256": "93d5d864cf554c2230df27c68bbd2123ffecfc0a026775363a3061e5143dcdb3"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Flopped solo shot to restore right cheek continuity; rechecked.",
+          "bytes": 150745,
+          "sha256": "2e953f72d2999fc73b86cd9665403ecc8a3db77fe7ede78ab4a04f2135ececa3",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_wen': 'center'}. {'su_wen': 'blond pale blue pajamas'}. su_wen sways hand on swollen cheek. Wen swollen cheek. No text, extras, logos, gore or devices. Flopped solo shot to restore right cheek continuity; rechecked."
+        }
+      ],
+      "sha256": "2e953f72d2999fc73b86cd9665403ecc8a3db77fe7ede78ab4a04f2135ececa3"
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch65_s24",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming furious at memory",
+      "narration_hi": "चीमिंग को कल रात का अफ़सोस होने लगा। काश उनके चेहरे पर कोई निशान रह गया होता! तब पुलिस ने शॉन को छोड़ा ही न होता।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 215,
+      "end_sec": 226,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch65_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming furious at memory. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "H",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s09.jpg",
+              "sha256": "e9bf88940313f56e8f6a6becfbb861465c0ae5588742c3ff5d1d65cf8d486b7c"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Father seated, nose red and jaw tense.",
+          "bytes": 194983,
+          "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming furious at memory. Qiming sore nose. No text, extras, logos, gore or devices. Father seated, nose red and jaw tense."
+        }
+      ],
+      "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch65_s25",
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "su_qiming bites back protest",
+      "narration_hi": "अब अपने बेटे की हालत देखकर भी वो चुप रहे। कौन जाने, बोलते ही उनकी नाक पर फिर एक कोहनी आ पड़ती!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "su_wen": "blond pale blue pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 226,
+      "end_sec": 236,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_wen': 'center'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_wen': 'blond pale blue pajamas'}. su_qiming bites back protest. Qiming sore nose. Wen swollen cheek. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "W",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png",
+              "sha256": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8"
+            },
+            {
+              "key": "H",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s09.jpg",
+              "sha256": "e9bf88940313f56e8f6a6becfbb861465c0ae5588742c3ff5d1d65cf8d486b7c"
+            },
+            {
+              "key": "G",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s20.jpg",
+              "sha256": "93d5d864cf554c2230df27c68bbd2123ffecfc0a026775363a3061e5143dcdb3"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Father falls silent; Wen guards cheek. Secondary rail detail differs.",
+          "bytes": 224198,
+          "sha256": "0d3863cac29324ef23ddecc9e713c8b303aa07fd4ca8625103ee0dd37d1a92d1",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_wen': 'center'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_wen': 'blond pale blue pajamas'}. su_qiming bites back protest. Qiming sore nose. Wen swollen cheek. No text, extras, logos, gore or devices. Father falls silent; Wen guards cheek. Secondary rail detail differs."
+        }
+      ],
+      "sha256": "0d3863cac29324ef23ddecc9e713c8b303aa07fd4ca8625103ee0dd37d1a92d1"
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch65_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun turns toward broken display shelf",
+      "narration_hi": "उधर शॉन का गुस्सा अभी उतरा नहीं था। बचा खुचा फ़र्नीचर भी टूटने लगा। फिर बारी आई चीमिंग की सबसे प्यारी चीज़ों की।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 236,
+      "end_sec": 246,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun turns toward broken display shelf. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "F",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s17.jpg",
+              "sha256": "56b75dc5d069e9f5dc6ff3cbf0f3d179d43073b4d754df41d63ca7a0af78f7fc"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Xun turns toward blue porcelain and amber bottles. Marble shards foreground.",
+          "bytes": 185849,
+          "sha256": "f39f4ae950a041c82635de38b292c609138a9f559fbcca27cf127573c483e4d2",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun turns toward broken display shelf. No text, extras, logos, gore or devices. Xun turns toward blue porcelain and amber bottles. Marble shards foreground."
+        }
+      ],
+      "sha256": "f39f4ae950a041c82635de38b292c609138a9f559fbcca27cf127573c483e4d2"
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch65_s27",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming watches porcelain shards fall",
+      "narration_hi": "पहले उनकी चहेती चायदानी, फिर कीमती पुरानी सजावटी चीज़ें और सँभालकर रखी शराब की बोतलें। हर आवाज़ पर उनका कलेजा बैठ जाता।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 246,
+      "end_sec": 256,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming watches porcelain shards fall. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            },
+            {
+              "key": "j",
+              "path": "/tmp/shelf65.jpg",
+              "sha256": "3acaaeb34e763919f5e99491d57e68671e0af9bb77dc8cb84dec97bd2b2e0ea1"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Broken blue porcelain and amber glass; father stunned.",
+          "bytes": 217583,
+          "sha256": "24314a37a058cd5f1c90342908334b1146d6f83f42617bd55c27b81d8adbe7d1",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground'}. {'su_qiming': 'silver hair charcoal pajamas'}. su_qiming watches porcelain shards fall. Qiming sore nose. No text, extras, logos, gore or devices. Broken blue porcelain and amber glass; father stunned."
+        }
+      ],
+      "sha256": "24314a37a058cd5f1c90342908334b1146d6f83f42617bd55c27b81d8adbe7d1"
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch65_s28",
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "su_qiming gestures urgently",
+      "narration_hi": "आखिर वो फट पड़े। तुम लोग खड़े क्या देख रहे हो? इसे रोको! पूरा घर गिरा देगा क्या?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground",
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 256,
+      "end_sec": 264,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch65_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming gestures urgently. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Father gestures left, daughter startled, marble visible.",
+          "bytes": 227795,
+          "sha256": "5cf54c8e4bc0560d5092410145c59a3f3750a05d027e8ecb0c12e9cd785ad7bb",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming gestures urgently. Qiming sore nose. No text, extras, logos, gore or devices. Father gestures left, daughter startled, marble visible."
+        }
+      ],
+      "sha256": "5cf54c8e4bc0560d5092410145c59a3f3750a05d027e8ecb0c12e9cd785ad7bb"
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch65_s29",
+      "cast": [
+        "su_xun",
+        "su_xinrou"
+      ],
+      "action": "su_xun halts sister with glare",
+      "narration_hi": "बहनों ने अभी कदम बढ़ाया ही था कि शॉन दहाड़ा, वहीं रुक जाओ! और सच में, सबके पैर वहीं जम गए।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right",
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers",
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 264,
+      "end_sec": 273,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_xinrou': 'near stairs right'}. {'su_xun': 'black hoodie dark trousers', 'su_xinrou': 'chestnut bun navy pajamas'}. su_xun halts sister with glare. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Xun shouting left, sister frozen right; slight wall crack variation.",
+          "bytes": 224290,
+          "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_xinrou': 'near stairs right'}. {'su_xun': 'black hoodie dark trousers', 'su_xinrou': 'chestnut bun navy pajamas'}. su_xun halts sister with glare. No text, extras, logos, gore or devices. Xun shouting left, sister frozen right; slight wall crack variation."
+        }
+      ],
+      "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a"
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch65_s30",
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "su_qiming father laments sister looks away",
+      "narration_hi": "चीमिंग कराह उठे, हमने ऐसा कौन सा पाप किया था? घरवालों के मन में एक ही सवाल था। शॉन की इस हालत में आपका कोई हाथ नहीं है क्या?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground",
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 273,
+      "end_sec": 286,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch65_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming father laments sister looks away. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Sore nose and lament, daughter looks away.",
+          "bytes": 189802,
+          "sha256": "aa7d88149aa10226991ac7a428a48ab68b706d24d6b2e1f888d24a99fcff0095",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming father laments sister looks away. Qiming sore nose. No text, extras, logos, gore or devices. Sore nose and lament, daughter looks away."
+        }
+      ],
+      "sha256": "aa7d88149aa10226991ac7a428a48ab68b706d24d6b2e1f888d24a99fcff0095"
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch65_s31",
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "qin_xinlan asks in disbelief",
+      "narration_hi": "शिनलान को अब जाकर बोलने की सुध आई। ये सब क्या हो रहा है? शॉन ज़िंदा है तो अचानक यहाँ कैसे आ गया?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "qin_xinlan": "far right",
+        "su_qiming": "right foreground"
+      },
+      "outfits": {
+        "qin_xinlan": "rose pajamas short waves",
+        "su_qiming": "silver hair charcoal pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 286,
+      "end_sec": 296,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan asks in disbelief. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "c",
+              "path": "/tmp/c65.jpg",
+              "sha256": "b871aef3ad50f91b3853e0484631f520521e26e17a6a0b422d15d87a531c8e3d"
+            },
+            {
+              "key": "k",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s24.jpg",
+              "sha256": "85c1dc204d56fb226cc0d7b152019a6e7af2b816e4d1cdd6e95e788290472af8"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Mother leans toward seated father; rose and charcoal piping.",
+          "bytes": 207572,
+          "sha256": "467495e04c82a966c69ebc66ad3ea9fdef59bbf5f0841f9fadb79d81ecaa99bf",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_qiming': 'right foreground'}. {'qin_xinlan': 'rose pajamas short waves', 'su_qiming': 'silver hair charcoal pajamas'}. qin_xinlan asks in disbelief. Qiming sore nose. No text, extras, logos, gore or devices. Mother leans toward seated father; rose and charcoal piping."
+        }
+      ],
+      "sha256": "467495e04c82a966c69ebc66ad3ea9fdef59bbf5f0841f9fadb79d81ecaa99bf"
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch65_s32",
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "su_qiming points blame at third daughter",
+      "narration_hi": "चीमिंग बोले, इसे तो कुछ हुआ ही नहीं था! और वापस क्यों आया, ये अपनी लाडली से पूछो। वो खुद आना नहीं चाहता था।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground",
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 296,
+      "end_sec": 307,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch65_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming points blame at third daughter. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "m",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s28.jpg",
+              "sha256": "5cf54c8e4bc0560d5092410145c59a3f3750a05d027e8ecb0c12e9cd785ad7bb"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Cropped 790x444+490+0 to avoid unsupported change to armchair; accusing gesture reads.",
+          "bytes": 145264,
+          "sha256": "a80b74f31647f600394cfcd89c0ffa8092ae98a74b949b2d6dc14b2dbb4b0548",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'su_xinrou': 'near stairs right'}. {'su_qiming': 'silver hair charcoal pajamas', 'su_xinrou': 'chestnut bun navy pajamas'}. su_qiming points blame at third daughter. Qiming sore nose. No text, extras, logos, gore or devices. Cropped 790x444+490+0 to avoid unsupported change to armchair; accusing gesture reads."
+        }
+      ],
+      "sha256": "a80b74f31647f600394cfcd89c0ffa8092ae98a74b949b2d6dc14b2dbb4b0548"
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch65_s33",
+      "cast": [
+        "qin_xinlan",
+        "su_xinrou"
+      ],
+      "action": "qin_xinlan studies third daughter",
+      "narration_hi": "शिनलान चौंकीं। शिनरो उसे लाई है? उनकी तीसरी बेटी तो बचपन से शॉन की हर बात में नुक्स निकालती आई थी।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "qin_xinlan": "far right",
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose pajamas short waves",
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 307,
+      "end_sec": 316,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_xinrou': 'near stairs right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xinrou': 'chestnut bun navy pajamas'}. qin_xinlan studies third daughter. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "c",
+              "path": "/tmp/c65.jpg",
+              "sha256": "b871aef3ad50f91b3853e0484631f520521e26e17a6a0b422d15d87a531c8e3d"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Mother questions daughter, correct eyelines.",
+          "bytes": 169971,
+          "sha256": "0e2740d7e3d6cff450ff94a2cc2772e9195088c198a5c2cce2b632111e2c7855",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'qin_xinlan': 'far right', 'su_xinrou': 'near stairs right'}. {'qin_xinlan': 'rose pajamas short waves', 'su_xinrou': 'chestnut bun navy pajamas'}. qin_xinlan studies third daughter. No text, extras, logos, gore or devices. Mother questions daughter, correct eyelines."
+        }
+      ],
+      "sha256": "0e2740d7e3d6cff450ff94a2cc2772e9195088c198a5c2cce2b632111e2c7855"
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch65_s34",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "su_xinrou clenches fist remembering warning",
+      "narration_hi": "शिनरो की मुट्ठी कस गई। रात को शॉन ने कहा था, मुझे वापस लाकर पछताओगी। तो क्या ये सब उसे नीचा दिखाने के लिए था?",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 316,
+      "end_sec": 327,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch65_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou clenches fist remembering warning. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "l",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s18.jpg",
+              "sha256": "3531d5659714df4cd9b9ae0f927a997a9a65587a2c964b462d81e5d094b5622e"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Clenched fist and angry expression; crop 1090x613+200+0 reduces empty floor.",
+          "bytes": 142663,
+          "sha256": "c051d0a66fdeb5e293956fb2a1e943d4e20078c18c50ca02f7c9c996b7dd47a9",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou clenches fist remembering warning. No text, extras, logos, gore or devices. Clenched fist and angry expression; crop 1090x613+200+0 reduces empty floor."
+        }
+      ],
+      "sha256": "c051d0a66fdeb5e293956fb2a1e943d4e20078c18c50ca02f7c9c996b7dd47a9"
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch65_s35",
+      "cast": [
+        "su_xinrou",
+        "su_xun"
+      ],
+      "action": "su_xinrou tries to intervene",
+      "narration_hi": "बात हाथ से निकलती देखकर शिनरो ने आवाज़ कड़ी की। शॉन, बहुत हो गया। अब भी रुक जाओ तो…",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xinrou": "near stairs right",
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xinrou": "chestnut bun navy pajamas",
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 327,
+      "end_sec": 336,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right', 'su_xun': 'left facing right'}. {'su_xinrou': 'chestnut bun navy pajamas', 'su_xun': 'black hoodie dark trousers'}. su_xinrou tries to intervene. No text, extras, logos, gore or devices. Full warm color only. Use B18 and B33 to lock navy button pajamas with ivory piping, no blazer, no monochrome. Keep stop gesture and broken marble.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "n",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s29.jpg",
+              "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Desaturated characters and blazer instead of navy pajamas.",
+          "bytes": 217802,
+          "sha256": "3f92b694285b3b217f80090e805ce1d2cfbd10026a2202642be89a4ad6b8c54a",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right', 'su_xun': 'left facing right'}. {'su_xinrou': 'chestnut bun navy pajamas', 'su_xun': 'black hoodie dark trousers'}. su_xinrou tries to intervene. No text, extras, logos, gore or devices. Desaturated characters and blazer instead of navy pajamas."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "r",
+              "path": "/tmp/r65.png",
+              "sha256": "c5df62c4698a3ab3a77d62427e651c1dd3ee1cf180505530a126edcf96e92dbe"
+            },
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "n",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s29.jpg",
+              "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Warm color, navy pajamas and stop gesture restored.",
+          "bytes": 195281,
+          "sha256": "84196a43b30316e668992b8409b2971b6ef6c03e7607681ac982943dcd1633af",
+          "prompt_brief": "su_xinrou tries to intervene Warm color, navy pajamas and stop gesture restored."
+        }
+      ],
+      "sha256": "84196a43b30316e668992b8409b2971b6ef6c03e7607681ac982943dcd1633af"
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch65_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun opens empty palms bat resting on floor",
+      "narration_hi": "शॉन ने बल्ला छोड़ दिया। लो, रुक गया। अब सब ठीक है ना? किसी ने वादा किया था कि मेरा साथ देगी। उम्मीद है उसे याद होगा।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 336,
+      "end_sec": 348,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch65_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun opens empty palms bat resting on floor. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "F",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s17.jpg",
+              "sha256": "56b75dc5d069e9f5dc6ff3cbf0f3d179d43073b4d754df41d63ca7a0af78f7fc"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Open hands, bat down, broken circular table and floor crack separate.",
+          "bytes": 211612,
+          "sha256": "8ed07ff2c62ad0b547d6ff5fac0579788cdea16058fb7e8c37d9a52325313e40",
+          "prompt_brief": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun opens empty palms bat resting on floor. No text, extras, logos, gore or devices. Open hands, bat down, broken circular table and floor crack separate."
+        }
+      ],
+      "sha256": "8ed07ff2c62ad0b547d6ff5fac0579788cdea16058fb7e8c37d9a52325313e40"
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch65_s37",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "su_xinrou nods through clenched teeth",
+      "narration_hi": "शिनरो ने बड़ी मुश्किल से गुस्सा दबाया। ठीक है, आगे से बिना वजह किसी पर हाथ मत उठाना। मैं तुम्हें बचाऊँगी।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823_2.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 348,
+      "end_sec": 357,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch65_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right'}. {'su_xinrou': 'chestnut bun navy pajamas'}. su_xinrou nods through clenched teeth. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "r",
+              "path": "/tmp/r65.png",
+              "sha256": "c5df62c4698a3ab3a77d62427e651c1dd3ee1cf180505530a126edcf96e92dbe"
+            },
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Tense assent.",
+          "bytes": 125346,
+          "sha256": "b9ba9f7a30fa201eab471b639450f1a60060ac6208f9b800478c9be6e455fd76",
+          "prompt_brief": "su_xinrou nods through clenched teeth Tense assent."
+        }
+      ],
+      "sha256": "b9ba9f7a30fa201eab471b639450f1a60060ac6208f9b800478c9be6e455fd76"
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch65_s38",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun smiles with mock innocence",
+      "narration_hi": "शॉन भोला बनकर बोला, मैं तो पढ़ा लिखा आदमी हूँ। मारपीट मुझे कहाँ पसंद है? बस कोई बेवजह छेड़े तो मुझ पर भूत सवार हो जाता है।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823_2.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 357,
+      "end_sec": 369,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch65_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right'}. {'su_xun': 'black hoodie dark trousers'}. su_xun smiles with mock innocence. No text, extras, logos, gore or devices. No books; anatomical left mole viewer right only.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "v",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s36.jpg",
+              "sha256": "8ed07ff2c62ad0b547d6ff5fac0579788cdea16058fb7e8c37d9a52325313e40"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Books and reversed mole.",
+          "bytes": 127276,
+          "sha256": "6fe080aa795e8364fe06c5aac0eb8c6d8a8e823811d7e9c57753fafd50a11d88",
+          "prompt_brief": "su_xun smiles with mock innocence Books and reversed mole."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "v",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s36.jpg",
+              "sha256": "8ed07ff2c62ad0b547d6ff5fac0579788cdea16058fb7e8c37d9a52325313e40"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Correct mole side, no books.",
+          "bytes": 142436,
+          "sha256": "01a7e5244637a888f7e4c0dfb010a1f71d8ff81225ecbc38c1eb87aed9debbe8",
+          "prompt_brief": "su_xun smiles with mock innocence Correct mole side, no books."
+        }
+      ],
+      "sha256": "01a7e5244637a888f7e4c0dfb010a1f71d8ff81225ecbc38c1eb87aed9debbe8"
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch65_s39",
+      "cast": [
+        "su_xun",
+        "su_xinrou"
+      ],
+      "action": "su_xun cold smile meets sober nod",
+      "narration_hi": "फिर उसकी मुस्कान बदल गई। अगर ऐसा हुआ तो हाथ जोड़कर कहता हूँ, मुझे रोक लेना। शिनरो इशारा समझ गई। बोली, मंज़ूर है।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823_2.html",
+      "camera": "wide context",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xun": "left facing right",
+        "su_xinrou": "near stairs right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark trousers",
+        "su_xinrou": "chestnut bun navy pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 369,
+      "end_sec": 379,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch65_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. wide context. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xun': 'left facing right', 'su_xinrou': 'near stairs right'}. {'su_xun': 'black hoodie dark trousers', 'su_xinrou': 'chestnut bun navy pajamas'}. su_xun cold smile meets sober nod. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "S",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+              "sha256": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+            },
+            {
+              "key": "r",
+              "path": "/tmp/r65.png",
+              "sha256": "c5df62c4698a3ab3a77d62427e651c1dd3ee1cf180505530a126edcf96e92dbe"
+            },
+            {
+              "key": "n",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s29.jpg",
+              "sha256": "b29464364d2d7f8dac33c818c6d38a6371cd46e84e545ad28ef03dcaf1782e9a"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Mock plea and sober response, broken marble visible.",
+          "bytes": 228949,
+          "sha256": "d65e15279bb0ef1fe6cd62894ae33ac2af44634a4a16f1a00ae563b211a152cf",
+          "prompt_brief": "su_xun cold smile meets sober nod Mock plea and sober response, broken marble visible."
+        }
+      ],
+      "sha256": "d65e15279bb0ef1fe6cd62894ae33ac2af44634a4a16f1a00ae563b211a152cf"
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch65_s40",
+      "cast": [
+        "su_xinrou",
+        "qin_xinlan"
+      ],
+      "action": "su_xinrou addresses protesting mother",
+      "narration_hi": "माँ बाप बोले, हमने कब हामी भरी? शिनरो बोली, इसे यहाँ तक आपने पहुँचाया है। गलती हमारी भी है। प्यार नहीं दे सकते तो कम से कम इसे छेड़िए मत।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823_2.html",
+      "camera": "eye-level medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_xinrou": "near stairs right",
+        "qin_xinlan": "far right"
+      },
+      "outfits": {
+        "su_xinrou": "chestnut bun navy pajamas",
+        "qin_xinlan": "rose pajamas short waves"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 379,
+      "end_sec": 392,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch65_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. eye-level medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_xinrou': 'near stairs right', 'qin_xinlan': 'far right'}. {'su_xinrou': 'chestnut bun navy pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_xinrou addresses protesting mother. No text, extras, logos, gore or devices. Silent cinematic frame, blank wall; ban balloons, lettering and effects.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "u",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s33.jpg",
+              "sha256": "0e2740d7e3d6cff450ff94a2cc2772e9195088c198a5c2cce2b632111e2c7855"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Unwanted dialogue lettering.",
+          "bytes": 195958,
+          "sha256": "1a9ece158982bc2c12ed40b696a2ad2a03a184034ba1071cb20c4f4cd890ec68",
+          "prompt_brief": "su_xinrou addresses protesting mother Unwanted dialogue lettering."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "R",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_xinrou/v01/close.png",
+              "sha256": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "u",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s33.jpg",
+              "sha256": "0e2740d7e3d6cff450ff94a2cc2772e9195088c198a5c2cce2b632111e2c7855"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Clean wall, protesting mother.",
+          "bytes": 176206,
+          "sha256": "c90c1323406d2ba9146e289f9ce90c7a6e6cf9d0c5a725d03b58f966bfc89124",
+          "prompt_brief": "su_xinrou addresses protesting mother Clean wall, protesting mother."
+        }
+      ],
+      "sha256": "c90c1323406d2ba9146e289f9ce90c7a6e6cf9d0c5a725d03b58f966bfc89124"
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch65_s41",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "su_muyan sisters stand together",
+      "narration_hi": "मुयान ने कहा, वो खुद झगड़ा शुरू नहीं करेगा। बाइनियन भी बोली, अगली बार हम उसे रोक नहीं पाएँगे। दोनों ने साफ मना किया तो शिनरो बोली, फिर निकालकर दिखाइए उसे!",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823_2.html",
+      "camera": "tight portrait",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_muyan": "center",
+        "su_bainian": "center right"
+      },
+      "outfits": {
+        "su_muyan": "straight black hair ivory sleep shirt",
+        "su_bainian": "auburn ponytail sage pajamas"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 392,
+      "end_sec": 405,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch65_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. tight portrait. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_muyan': 'center', 'su_bainian': 'center right'}. {'su_muyan': 'straight black hair ivory sleep shirt', 'su_bainian': 'auburn ponytail sage pajamas'}. su_muyan sisters stand together. No text, extras, logos, gore or devices. No emphasis strokes or symbols.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "B",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_bainian/v01/close.png",
+              "sha256": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c"
+            },
+            {
+              "key": "U",
+              "path": "/tmp/mu65.jpg",
+              "sha256": "9b5e4810d0f14c04bdaee0b65ba3ac4aa4ca05aa0af52205f6f34cfdfb5dee17"
+            }
+          ],
+          "qa": "needs correction",
+          "note": "Emphasis marks at mouth.",
+          "bytes": 200442,
+          "sha256": "9787924f23fd0b4ebc1a8657239d0637b061cb7c38b7d1dd28731cc861a32e68",
+          "prompt_brief": "su_muyan sisters stand together Emphasis marks at mouth."
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            {
+              "key": "M",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+              "sha256": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+            },
+            {
+              "key": "B",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_bainian/v01/close.png",
+              "sha256": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c"
+            },
+            {
+              "key": "z",
+              "path": "projects/adopted-fake-young-master/chapters/65/retake/ch65_s41.jpg",
+              "sha256": "9787924f23fd0b4ebc1a8657239d0637b061cb7c38b7d1dd28731cc861a32e68"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Clean sister reaction, sage and ivory.",
+          "bytes": 189954,
+          "sha256": "1314a14f8eca4b890fe6eaaa6a7593cf37da3892257e4b4884009c03c4023fa0",
+          "prompt_brief": "su_muyan sisters stand together Clean sister reaction, sage and ivory."
+        }
+      ],
+      "sha256": "1314a14f8eca4b890fe6eaaa6a7593cf37da3892257e4b4884009c03c4023fa0"
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch65_s42",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming exchange calculating looks",
+      "narration_hi": "चीमिंग और शिनलान एक दूसरे को देखने लगे। निकालना इतना आसान होता तो बात ही क्या थी! दोनों मान गए। मन में यही था कि अनदेखा करते रहेंगे, तो एक दिन शॉन खुद ही चला जाएगा।",
+      "source_status": "public reader; adapted Hindi including dialogue",
+      "url": "https://www.shuhaige.net/362440/125414823_2.html",
+      "camera": "three-quarter medium",
+      "geography": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "positions": {
+        "su_qiming": "right foreground",
+        "qin_xinlan": "far right"
+      },
+      "outfits": {
+        "su_qiming": "silver hair charcoal pajamas",
+        "qin_xinlan": "rose pajamas short waves"
+      },
+      "props": "Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile",
+      "start_sec": 405,
+      "end_sec": 420,
+      "target_duration_sec": 15,
+      "image_path": "scenes/ch65_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "first half push 6% focal face",
+        "second half ease out to context"
+      ],
+      "prompt": "16:9 urban manhua like Ch64, clean bold ink cel shading. three-quarter medium. Morning light left. walnut stairs right to ruined lounge, cream sofas, broken marble table center; cracked tile. Only {'su_qiming': 'right foreground', 'qin_xinlan': 'far right'}. {'su_qiming': 'silver hair charcoal pajamas', 'qin_xinlan': 'rose pajamas short waves'}. su_qiming exchange calculating looks. Qiming sore nose. No text, extras, logos, gore or devices.",
+      "attempts": [
+        {
+          "attempt": 1,
+          "refs": [
+            {
+              "key": "Q",
+              "path": "projects/adopted-fake-young-master/characters/anchors/su_qiming/v01/close.png",
+              "sha256": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9"
+            },
+            {
+              "key": "C",
+              "path": "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+              "sha256": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+            },
+            {
+              "key": "y",
+              "path": "projects/adopted-fake-young-master/chapters/65/scenes/ch65_s31.jpg",
+              "sha256": "467495e04c82a966c69ebc66ad3ea9fdef59bbf5f0841f9fadb79d81ecaa99bf"
+            }
+          ],
+          "qa": "accepted",
+          "note": "Silent calculation; nose remains red.",
+          "bytes": 190826,
+          "sha256": "8ed3244b8988b92d3dd51cbbdbfc7ba883d4f0f86f574599d49c73a5f5504f9b",
+          "prompt_brief": "su_qiming exchange calculating looks Silent calculation; nose remains red."
+        }
+      ],
+      "sha256": "8ed3244b8988b92d3dd51cbbdbfc7ba883d4f0f86f574599d49c73a5f5504f9b"
+    }
+  ],
+  "accepted": 42,
+  "retakes": [],
+  "next_unrendered": null,
+  "generation_calls": 50
+}

@@ -1,0 +1,1313 @@
+{
+  "chapter": 68,
+  "title": "Kya Muyan Ko Nikala Jaayega?",
+  "source": [
+    "https://www.shuhaige.net/362440/125414828.html",
+    "https://www.shuhaige.net/362440/125414828_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 42,
+  "total_target_sec": 295,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "provisional staging and wardrobe; check anchors before render",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch68_s01",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन के पैरों के नीचे से सीढ़ियाँ गायब हो गईं। वो सचमुच हवा में था। चंद सेकंड उसे इतने लंबे लगे कि उसने अपनी मौत तक की कल्पना कर ली।",
+      "narration_hi": "वेन के पैरों के नीचे से सीढ़ियाँ गायब हो गईं। वो सचमुच हवा में था। चंद सेकंड उसे इतने लंबे लगे कि उसने अपनी मौत तक की कल्पना कर ली।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "falling left"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 0,
+      "end_sec": 13,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch68_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, walnut stairs rising screen right. Only {'su_wen': 'falling left'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन के पैरों के नीचे से सीढ़ियाँ गायब हो गईं। वो सचमुच हवा में था। चंद सेकंड उसे इतने लंबे लगे कि उसने अपनी मौत तक की कल्पना कर ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch68_s02",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वो तो बस गिरने का नाटक करने वाला था। शॉन ने तो सच में उसे नीचे उछाल दिया!",
+      "narration_hi": "वो तो बस गिरने का नाटक करने वाला था। शॉन ने तो सच में उसे नीचे उछाल दिया!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "falling left"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 13,
+      "end_sec": 21,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, walnut stairs rising screen right. Only {'su_wen': 'falling left'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वो तो बस गिरने का नाटक करने वाला था। शॉन ने तो सच में उसे नीचे उछाल दिया! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch68_s03",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: धड़ाम की आवाज़ आई। वेन ने डर से आँखें बंद कर लीं।",
+      "narration_hi": "धड़ाम की आवाज़ आई। वेन ने डर से आँखें बंद कर लीं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 21,
+      "end_sec": 27,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch68_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, walnut stairs rising screen right. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: धड़ाम की आवाज़ आई। वेन ने डर से आँखें बंद कर लीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch68_s04",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: दर्द बहुत था। मगर वो ज़िंदा था और होश में भी था।",
+      "narration_hi": "दर्द बहुत था। मगर वो ज़िंदा था और होश में भी था।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 27,
+      "end_sec": 33,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch68_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, walnut stairs rising screen right. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: दर्द बहुत था। मगर वो ज़िंदा था और होश में भी था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch68_s05",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: अब उसे कोई चाल नहीं सूझ रही थी। बस सबको बताना था कि उसका क्या हाल हुआ है।",
+      "narration_hi": "अब उसे कोई चाल नहीं सूझ रही थी। बस सबको बताना था कि उसका क्या हाल हुआ है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 33,
+      "end_sec": 41,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, walnut stairs rising screen right. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: अब उसे कोई चाल नहीं सूझ रही थी। बस सबको बताना था कि उसका क्या हाल हुआ है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch68_s06",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: उसकी चीख से घर की बची खुची शांति भी जाती रही।",
+      "narration_hi": "उसकी चीख से घर की बची खुची शांति भी जाती रही।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "walnut stairs rising screen right",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 41,
+      "end_sec": 46,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, walnut stairs rising screen right. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: उसकी चीख से घर की बची खुची शांति भी जाती रही। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch68_s07",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन ऊपर सीढ़ी पर बैठा बड़े गौर से उसे देख रहा था।",
+      "narration_hi": "शॉन ऊपर सीढ़ी पर बैठा बड़े गौर से उसे देख रहा था।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_xun": "higher right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 46,
+      "end_sec": 52,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch68_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन ऊपर सीढ़ी पर बैठा बड़े गौर से उसे देख रहा था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch68_s08",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: उसे पहले से शक था कि कोई अनोखी किस्मत वेन की हिफ़ाज़त करती है। मगर इतनी ऊँचाई से गिरकर भी हाथ पैर सलामत? और चिल्लाने की ताक़त भी बची थी!",
+      "narration_hi": "उसे पहले से शक था कि कोई अनोखी किस्मत वेन की हिफ़ाज़त करती है। मगर इतनी ऊँचाई से गिरकर भी हाथ पैर सलामत? और चिल्लाने की ताक़त भी बची थी!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_xun": "higher right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 52,
+      "end_sec": 65,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch68_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: उसे पहले से शक था कि कोई अनोखी किस्मत वेन की हिफ़ाज़त करती है। मगर इतनी ऊँचाई से गिरकर भी हाथ पैर सलामत? और चिल्लाने की ताक़त भी बची थी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch68_s09",
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "qin_xinlan: शिनलान भागकर आईं। वेन! बेटा, बोलो ना, क्या हुआ?",
+      "narration_hi": "शिनलान भागकर आईं। वेन! बेटा, बोलो ना, क्या हुआ?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 65,
+      "end_sec": 70,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'qin_xinlan': 'right', 'su_wen': 'curled at stair foot'}, {'qin_xinlan': 'rose blouse short waves', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान भागकर आईं। वेन! बेटा, बोलो ना, क्या हुआ? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch68_s10",
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "su_qiming: चीमिंग भी नीचे दोहरे हुए बेटे को देखकर घबरा गए।",
+      "narration_hi": "चीमिंग भी नीचे दोहरे हुए बेटे को देखकर घबरा गए।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right",
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 70,
+      "end_sec": 75,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_qiming': 'far end right', 'su_wen': 'curled at stair foot'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_qiming: चीमिंग भी नीचे दोहरे हुए बेटे को देखकर घबरा गए। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch68_s11",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान ने ऊपर देखा। उन्हें पूछने की ज़रूरत ही नहीं लगी।",
+      "narration_hi": "शिनलान ने ऊपर देखा। उन्हें पूछने की ज़रूरत ही नहीं लगी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 75,
+      "end_sec": 80,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान ने ऊपर देखा। उन्हें पूछने की ज़रूरत ही नहीं लगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch68_s12",
+      "cast": [
+        "qin_xinlan",
+        "su_xun"
+      ],
+      "action": "qin_xinlan: शॉन! मेरे बेटे की जान लेकर ही चैन मिलेगा तुम्हें?",
+      "narration_hi": "शॉन! मेरे बेटे की जान लेकर ही चैन मिलेगा तुम्हें?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_xun": "higher right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 80,
+      "end_sec": 85,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'qin_xinlan': 'right', 'su_xun': 'higher right'}, {'qin_xinlan': 'rose blouse short waves', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: qin_xinlan: शॉन! मेरे बेटे की जान लेकर ही चैन मिलेगा तुम्हें? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch68_s13",
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "su_wen: वेन ने माँ की बाँह पकड़ी। मैं खुद फिसला था। भैया ने जानबूझकर थोड़े ही किया होगा।",
+      "narration_hi": "वेन ने माँ की बाँह पकड़ी। मैं खुद फिसला था। भैया ने जानबूझकर थोड़े ही किया होगा।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_wen": "curled at stair foot",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 85,
+      "end_sec": 93,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_wen': 'curled at stair foot', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन ने माँ की बाँह पकड़ी। मैं खुद फिसला था। भैया ने जानबूझकर थोड़े ही किया होगा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch68_s14",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान ने उँगली उठाई। तो ये तुम्हारा ही काम है! इतना बेरहम कैसे हो सकते हो?",
+      "narration_hi": "शिनलान ने उँगली उठाई। तो ये तुम्हारा ही काम है! इतना बेरहम कैसे हो सकते हो?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 93,
+      "end_sec": 101,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान ने उँगली उठाई। तो ये तुम्हारा ही काम है! इतना बेरहम कैसे हो सकते हो? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch68_s15",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: माँ, उन्हें कुछ मत कहो। घर में शांति रहे तो मुझे और कुछ नहीं चाहिए।",
+      "narration_hi": "माँ, उन्हें कुछ मत कहो। घर में शांति रहे तो मुझे और कुछ नहीं चाहिए।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 101,
+      "end_sec": 108,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch68_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: माँ, उन्हें कुछ मत कहो। घर में शांति रहे तो मुझे और कुछ नहीं चाहिए। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch68_s16",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: तू बहुत सीधा है बेटा। इसीलिए सब तुझे सताते हैं। मैं तुझे इंसाफ़ दिलाऊँगी।",
+      "narration_hi": "तू बहुत सीधा है बेटा। इसीलिए सब तुझे सताते हैं। मैं तुझे इंसाफ़ दिलाऊँगी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 108,
+      "end_sec": 115,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch68_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: qin_xinlan: तू बहुत सीधा है बेटा। इसीलिए सब तुझे सताते हैं। मैं तुझे इंसाफ़ दिलाऊँगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch68_s17",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "su_bainian: बाइनियन ने आँखें घुमाईं। माँ, कितनी बार बेवकूफ़ बनोगी? पहली चाल नाकाम हुई तो दूसरी चल दी।",
+      "narration_hi": "बाइनियन ने आँखें घुमाईं। माँ, कितनी बार बेवकूफ़ बनोगी? पहली चाल नाकाम हुई तो दूसरी चल दी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "",
+      "start_sec": 115,
+      "end_sec": 123,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. . Convey through gesture and gaze, no lettering: su_bainian: बाइनियन ने आँखें घुमाईं। माँ, कितनी बार बेवकूफ़ बनोगी? पहली चाल नाकाम हुई तो दूसरी चल दी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch68_s18",
+      "cast": [
+        "su_bainian",
+        "su_wen"
+      ],
+      "action": "su_bainian: इतना घुमा क्यों रहा है? सीधे बोल दे कि शॉन ने लात मारकर उड़ा दिया!",
+      "narration_hi": "इतना घुमा क्यों रहा है? सीधे बोल दे कि शॉन ने लात मारकर उड़ा दिया!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_bainian": "center back",
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 123,
+      "end_sec": 130,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch68_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_bainian': 'center back', 'su_wen': 'curled at stair foot'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_bainian: इतना घुमा क्यों रहा है? सीधे बोल दे कि शॉन ने लात मारकर उड़ा दिया! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch68_s19",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन के मुँह से निकला, सच में उसी ने लात मारी है!",
+      "narration_hi": "वेन के मुँह से निकला, सच में उसी ने लात मारी है!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 130,
+      "end_sec": 136,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch68_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन के मुँह से निकला, सच में उसी ने लात मारी है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch68_s20",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "su_bainian: बाइनियन हँस पड़ी। देखा? ज़रा सा इशारा मिला और झट से कहानी बना ली।",
+      "narration_hi": "बाइनियन हँस पड़ी। देखा? ज़रा सा इशारा मिला और झट से कहानी बना ली।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_bainian": "center back"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "",
+      "start_sec": 136,
+      "end_sec": 143,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch68_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'su_bainian': 'center back'}, {'su_bainian': 'sage sweater auburn ponytail'}. . Convey through gesture and gaze, no lettering: su_bainian: बाइनियन हँस पड़ी। देखा? ज़रा सा इशारा मिला और झट से कहानी बना ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch68_s21",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: बस करो! चीमिंग की आवाज़ सुनते ही बहस रुक गई।",
+      "narration_hi": "बस करो! चीमिंग की आवाज़ सुनते ही बहस रुक गई।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "",
+      "start_sec": 143,
+      "end_sec": 148,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. . Convey through gesture and gaze, no lettering: su_qiming: बस करो! चीमिंग की आवाज़ सुनते ही बहस रुक गई। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch68_s22",
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "su_qiming: वेन, मुझे सच सच बता। तेरे साथ हुआ क्या था?",
+      "narration_hi": "वेन, मुझे सच सच बता। तेरे साथ हुआ क्या था?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right",
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 148,
+      "end_sec": 153,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_qiming': 'far end right', 'su_wen': 'curled at stair foot'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_qiming: वेन, मुझे सच सच बता। तेरे साथ हुआ क्या था? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch68_s23",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: पापा, वो मुझसे ग़लती से निकल गया। मैं ठीक हूँ।",
+      "narration_hi": "पापा, वो मुझसे ग़लती से निकल गया। मैं ठीक हूँ।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 153,
+      "end_sec": 158,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: पापा, वो मुझसे ग़लती से निकल गया। मैं ठीक हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch68_s24",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: मैंने पूछा हुआ क्या था! चीमिंग की डाँट से इस बार सच में वेन की बोलती बंद हो गई।",
+      "narration_hi": "मैंने पूछा हुआ क्या था! चीमिंग की डाँट से इस बार सच में वेन की बोलती बंद हो गई।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "",
+      "start_sec": 158,
+      "end_sec": 167,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch68_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. . Convey through gesture and gaze, no lettering: su_qiming: मैंने पूछा हुआ क्या था! चीमिंग की डाँट से इस बार सच में वेन की बोलती बंद हो गई। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch68_s25",
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "qin_xinlan: शिनलान बिगड़ गईं। बेटे की मदद नहीं कर सकते तो कम से कम उस पर चिल्लाओ मत!",
+      "narration_hi": "शिनलान बिगड़ गईं। बेटे की मदद नहीं कर सकते तो कम से कम उस पर चिल्लाओ मत!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "",
+      "start_sec": 167,
+      "end_sec": 175,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'qin_xinlan': 'right', 'su_qiming': 'far end right'}, {'qin_xinlan': 'rose blouse short waves', 'su_qiming': 'charcoal vest white shirt silver hair'}. . Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान बिगड़ गईं। बेटे की मदद नहीं कर सकते तो कम से कम उस पर चिल्लाओ मत! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch68_s26",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: मैं सिर्फ़ सच जानना चाहता हूँ। अगर इसकी बात सही है तो मैं खुद इसके साथ खड़ा हूँगा।",
+      "narration_hi": "मैं सिर्फ़ सच जानना चाहता हूँ। अगर इसकी बात सही है तो मैं खुद इसके साथ खड़ा हूँगा।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "",
+      "start_sec": 175,
+      "end_sec": 183,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. . Convey through gesture and gaze, no lettering: su_qiming: मैं सिर्फ़ सच जानना चाहता हूँ। अगर इसकी बात सही है तो मैं खुद इसके साथ खड़ा हूँगा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch68_s27",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: पुरानी ग़लतियों की सज़ा इसे ज़िंदगी भर दोगे? कैसे पिता हो तुम?",
+      "narration_hi": "पुरानी ग़लतियों की सज़ा इसे ज़िंदगी भर दोगे? कैसे पिता हो तुम?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 183,
+      "end_sec": 189,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch68_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: qin_xinlan: पुरानी ग़लतियों की सज़ा इसे ज़िंदगी भर दोगे? कैसे पिता हो तुम? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch68_s28",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: हर बार इसका पक्ष लेकर शर्मिंदा हुआ हूँ। आज एक बार पूछ लिया तो क्या बुरा किया?",
+      "narration_hi": "हर बार इसका पक्ष लेकर शर्मिंदा हुआ हूँ। आज एक बार पूछ लिया तो क्या बुरा किया?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "",
+      "start_sec": 189,
+      "end_sec": 197,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. . Convey through gesture and gaze, no lettering: su_qiming: हर बार इसका पक्ष लेकर शर्मिंदा हुआ हूँ। आज एक बार पूछ लिया तो क्या बुरा किया? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch68_s29",
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "su_qiming: चीमिंग ने फिर पूछा, क्या शॉन ने तुम्हें धक्का दिया था?",
+      "narration_hi": "चीमिंग ने फिर पूछा, क्या शॉन ने तुम्हें धक्का दिया था?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right",
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 197,
+      "end_sec": 202,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_qiming': 'far end right', 'su_wen': 'curled at stair foot'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_qiming: चीमिंग ने फिर पूछा, क्या शॉन ने तुम्हें धक्का दिया था? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch68_s30",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन समझ गया कि अब सीधे बोलना पड़ेगा। पापा, शॉन भैया ने मुझे लात मारी थी।",
+      "narration_hi": "वेन समझ गया कि अब सीधे बोलना पड़ेगा। पापा, शॉन भैया ने मुझे लात मारी थी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 202,
+      "end_sec": 210,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन समझ गया कि अब सीधे बोलना पड़ेगा। पापा, शॉन भैया ने मुझे लात मारी थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch68_s31",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: मेरी जान जाते जाते बची है। ऐसा मज़ाक क्यों करूँगा? हो सकता है उन्हें कोई ग़लतफ़हमी हुई हो।",
+      "narration_hi": "मेरी जान जाते जाते बची है। ऐसा मज़ाक क्यों करूँगा? हो सकता है उन्हें कोई ग़लतफ़हमी हुई हो।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_wen": "curled at stair foot"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "; Wen flushed cheek",
+      "start_sec": 210,
+      "end_sec": 218,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_wen': 'curled at stair foot'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: मेरी जान जाते जाते बची है। ऐसा मज़ाक क्यों करूँगा? हो सकता है उन्हें कोई ग़लतफ़हमी हुई हो। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch68_s32",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान चिल्लाईं, देखा! मैंने कहा था ना, उस नालायक ने ही…",
+      "narration_hi": "शिनलान चिल्लाईं, देखा! मैंने कहा था ना, उस नालायक ने ही…",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 218,
+      "end_sec": 223,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान चिल्लाईं, देखा! मैंने कहा था ना, उस नालायक ने ही… Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch68_s33",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: तभी ऊपर से शॉन की आवाज़ गूँजी, तूफ़ानी किक!",
+      "narration_hi": "तभी ऊपर से शॉन की आवाज़ गूँजी, तूफ़ानी किक!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_xun": "higher right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 223,
+      "end_sec": 228,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: तभी ऊपर से शॉन की आवाज़ गूँजी, तूफ़ानी किक! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch68_s34",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "su_qiming: चीमिंग ने उसे सीढ़ियों से नीचे आते देखा और चिल्लाए, हटो!",
+      "narration_hi": "चीमिंग ने उसे सीढ़ियों से नीचे आते देखा और चिल्लाए, हटो!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "far end right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "",
+      "start_sec": 228,
+      "end_sec": 233,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_qiming': 'far end right'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. . Convey through gesture and gaze, no lettering: su_qiming: चीमिंग ने उसे सीढ़ियों से नीचे आते देखा और चिल्लाए, हटो! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch68_s35",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming: शिनलान हिली तक नहीं। चीमिंग ने उन्हें धकेलकर रास्ते से हटाया।",
+      "narration_hi": "शिनलान हिली तक नहीं। चीमिंग ने उन्हें धकेलकर रास्ते से हटाया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_qiming": "left foreground",
+        "qin_xinlan": "right by sofa"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 233,
+      "end_sec": 238,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch68_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_qiming': 'left foreground', 'qin_xinlan': 'right by sofa'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: su_qiming: शिनलान हिली तक नहीं। चीमिंग ने उन्हें धकेलकर रास्ते से हटाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch68_s36",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: वो नीचे जा बैठीं। दर्द से बड़बड़ाती हुई उठ ही रही थीं कि ज़ोर का धमाका हुआ।",
+      "narration_hi": "वो नीचे जा बैठीं। दर्द से बड़बड़ाती हुई उठ ही रही थीं कि ज़ोर का धमाका हुआ।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right by sofa"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 238,
+      "end_sec": 246,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'qin_xinlan': 'right by sofa'}, {'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: qin_xinlan: वो नीचे जा बैठीं। दर्द से बड़बड़ाती हुई उठ ही रही थीं कि ज़ोर का धमाका हुआ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch68_s37",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन दोनों के बीच उतरा था। उसके पैरों के नीचे फ़र्श में नई दरारें फैल रही थीं।",
+      "narration_hi": "शॉन दोनों के बीच उतरा था। उसके पैरों के नीचे फ़र्श में नई दरारें फैल रही थीं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_xun": "center between parents"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "fresh floor cracks below Xun",
+      "start_sec": 246,
+      "end_sec": 254,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_xun': 'center between parents'}, {'su_xun': 'black hoodie dark pants'}. fresh floor cracks below Xun. Convey through gesture and gaze, no lettering: su_xun: शॉन दोनों के बीच उतरा था। उसके पैरों के नीचे फ़र्श में नई दरारें फैल रही थीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch68_s38",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan: मुयान दौड़ी। इतनी ऊँचाई से कूदने के बाद भी शॉन को खरोंच तक नहीं आई थी।",
+      "narration_hi": "मुयान दौड़ी। इतनी ऊँचाई से कूदने के बाद भी शॉन को खरोंच तक नहीं आई थी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_muyan": "back left",
+        "su_xun": "center between parents"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "fresh floor cracks below Xun",
+      "start_sec": 254,
+      "end_sec": 262,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'su_muyan': 'back left', 'su_xun': 'center between parents'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. fresh floor cracks below Xun. Convey through gesture and gaze, no lettering: su_muyan: मुयान दौड़ी। इतनी ऊँचाई से कूदने के बाद भी शॉन को खरोंच तक नहीं आई थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch68_s39",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: उसने राहत की साँस ली। उसकी नज़र में ये फिर वेन का फैलाया झूठ था जिसकी कीमत दूसरे चुका रहे थे।",
+      "narration_hi": "उसने राहत की साँस ली। उसकी नज़र में ये फिर वेन का फैलाया झूठ था जिसकी कीमत दूसरे चुका रहे थे।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "tight reaction",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "fresh floor cracks below Xun",
+      "start_sec": 262,
+      "end_sec": 272,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch68_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, hall at foot of walnut staircase. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. fresh floor cracks below Xun. Convey through gesture and gaze, no lettering: su_muyan: उसने राहत की साँस ली। उसकी नज़र में ये फिर वेन का फैलाया झूठ था जिसकी कीमत दूसरे चुका रहे थे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch68_s40",
+      "cast": [
+        "su_muyan",
+        "su_wen"
+      ],
+      "action": "su_muyan: वो पलटी। वेन, कब तक यही करोगे? माँ पापा, कारोबार, परिवार का भविष्य, सब तो तुम्हारा है!",
+      "narration_hi": "वो पलटी। वेन, कब तक यही करोगे? माँ पापा, कारोबार, परिवार का भविष्य, सब तो तुम्हारा है!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "medium three quarter",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_muyan": "back left",
+        "su_wen": "low right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "fresh floor cracks below Xun; Wen flushed cheek",
+      "start_sec": 272,
+      "end_sec": 280,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch68_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, hall at foot of walnut staircase. Only {'su_muyan': 'back left', 'su_wen': 'low right'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_wen': 'pale blue shirt blond'}. fresh floor cracks below Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_muyan: वो पलटी। वेन, कब तक यही करोगे? माँ पापा, कारोबार, परिवार का भविष्य, सब तो तुम्हारा है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch68_s41",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: अब क्या चाहिए? निकल जाओ इस घर से। और दोबारा मत लौटना!",
+      "narration_hi": "अब क्या चाहिए? निकल जाओ इस घर से। और दोबारा मत लौटना!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "eye level portrait",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "fresh floor cracks below Xun",
+      "start_sec": 280,
+      "end_sec": 286,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch68_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, hall at foot of walnut staircase. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. fresh floor cracks below Xun. Convey through gesture and gaze, no lettering: su_muyan: अब क्या चाहिए? निकल जाओ इस घर से। और दोबारा मत लौटना! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch68_s42",
+      "cast": [
+        "qin_xinlan",
+        "su_muyan"
+      ],
+      "action": "qin_xinlan: सब सन्न रह गए। शिनलान गरजीं, मुयान! जाना है तो तुम जाओ। मेरे बेटे को निकालने वाली तुम कौन हो?",
+      "narration_hi": "सब सन्न रह गए। शिनलान गरजीं, मुयान! जाना है तो तुम जाओ। मेरे बेटे को निकालने वाली तुम कौन हो?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414828_2.html",
+      "camera": "low medium",
+      "geography": "hall at foot of walnut staircase",
+      "positions": {
+        "qin_xinlan": "right by sofa",
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "fresh floor cracks below Xun",
+      "start_sec": 286,
+      "end_sec": 295,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch68_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, hall at foot of walnut staircase. Only {'qin_xinlan': 'right by sofa', 'su_muyan': 'back left'}, {'qin_xinlan': 'rose blouse short waves', 'su_muyan': 'ivory blouse long straight black hair'}. fresh floor cracks below Xun. Convey through gesture and gaze, no lettering: qin_xinlan: सब सन्न रह गए। शिनलान गरजीं, मुयान! जाना है तो तुम जाओ। मेरे बेटे को निकालने वाली तुम कौन हो? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    }
+  ]
+}

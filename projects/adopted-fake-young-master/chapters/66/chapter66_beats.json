@@ -1,0 +1,1315 @@
+{
+  "chapter": 66,
+  "title": "Su Wen Ka Ilzaam?",
+  "source": [
+    "https://www.shuhaige.net/362440/125414825.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 42,
+  "total_target_sec": 318,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "provisional staging and wardrobe; check anchors before render",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch66_s01",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming: अगले दो दिन चीमिंग और शिनलान ने शॉन को देखा तक नहीं।",
+      "narration_hi": "अगले दो दिन चीमिंग और शिनलान ने शॉन को देखा तक नहीं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "Su hall, parents ignore Xun",
+      "positions": {
+        "su_qiming": "far end right",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Su hall, parents ignore Xun. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. . Convey through gesture and gaze, no lettering: su_qiming: अगले दो दिन चीमिंग और शिनलान ने शॉन को देखा तक नहीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch66_s02",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन को अजीब लगा। आधा घर टूट गया और दोनों चुप हैं?",
+      "narration_hi": "शॉन को अजीब लगा। आधा घर टूट गया और दोनों चुप हैं?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "Su hall, parents ignore Xun",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 6,
+      "end_sec": 12,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Su hall, parents ignore Xun. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन को अजीब लगा। आधा घर टूट गया और दोनों चुप हैं? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch66_s03",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: उसने मुस्कुराकर सोचा, ये ख़ामोशी ज़्यादा दिन नहीं टिकेगी।",
+      "narration_hi": "उसने मुस्कुराकर सोचा, ये ख़ामोशी ज़्यादा दिन नहीं टिकेगी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "Su hall, parents ignore Xun",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 12,
+      "end_sec": 17,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch66_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Su hall, parents ignore Xun. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: उसने मुस्कुराकर सोचा, ये ख़ामोशी ज़्यादा दिन नहीं टिकेगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch66_s04",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: तभी मुयान ने उसे चौथी मंज़िल का खाली कमरा दिखाया।",
+      "narration_hi": "तभी मुयान ने उसे चौथी मंज़िल का खाली कमरा दिखाया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 17,
+      "end_sec": 22,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch66_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: तभी मुयान ने उसे चौथी मंज़िल का खाली कमरा दिखाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch66_s05",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan: यहाँ बस मैं और बाइनियन रहते हैं। तुम आ जाओगे तो रौनक रहेगी। अरे, ये सामान मुझे दो। तुम थोड़ी देर बैठो।",
+      "narration_hi": "यहाँ बस मैं और बाइनियन रहते हैं। तुम आ जाओगे तो रौनक रहेगी। अरे, ये सामान मुझे दो। तुम थोड़ी देर बैठो।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 22,
+      "end_sec": 32,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch66_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_muyan: यहाँ बस मैं और बाइनियन रहते हैं। तुम आ जाओगे तो रौनक रहेगी। अरे, ये सामान मुझे दो। तुम थोड़ी देर बैठो। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch66_s06",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: चादर मैं बिछा देती हूँ। पानी चाहिए? ताज़ा जूस भी है।",
+      "narration_hi": "चादर मैं बिछा देती हूँ। पानी चाहिए? ताज़ा जूस भी है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 32,
+      "end_sec": 37,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch66_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: चादर मैं बिछा देती हूँ। पानी चाहिए? ताज़ा जूस भी है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch66_s07",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन झल्लाया, दीदी, मैं बीमार नहीं हूँ। अपने हाथ से काम कर सकता हूँ!",
+      "narration_hi": "शॉन झल्लाया, दीदी, मैं बीमार नहीं हूँ। अपने हाथ से काम कर सकता हूँ!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 37,
+      "end_sec": 44,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन झल्लाया, दीदी, मैं बीमार नहीं हूँ। अपने हाथ से काम कर सकता हूँ! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch66_s08",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "su_xun: घर लौटने के बाद उसे बस एक ही परेशानी थी। मुयान उसे अकेला छोड़ती ही नहीं थी। बाकी सब तो उससे डरते थे। मुयान उल्टे और ज़्यादा ख़याल रखने लगी थी।",
+      "narration_hi": "घर लौटने के बाद उसे बस एक ही परेशानी थी। मुयान उसे अकेला छोड़ती ही नहीं थी। बाकी सब तो उससे डरते थे। मुयान उल्टे और ज़्यादा ख़याल रखने लगी थी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 44,
+      "end_sec": 58,
+      "target_duration_sec": 14,
+      "image_path": "scenes/ch66_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: घर लौटने के बाद उसे बस एक ही परेशानी थी। मुयान उसे अकेला छोड़ती ही नहीं थी। बाकी सब तो उससे डरते थे। मुयान उल्टे और ज़्यादा ख़याल रखने लगी थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch66_s09",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "su_xun: काश वो फिर दफ़्तर जाने लगती! शॉन ने गहरी साँस ली। देखो, मैं समझता हूँ तुम मेरी भलाई चाहती हो। मगर इतना करने की ज़रूरत नहीं है।",
+      "narration_hi": "काश वो फिर दफ़्तर जाने लगती! शॉन ने गहरी साँस ली। देखो, मैं समझता हूँ तुम मेरी भलाई चाहती हो। मगर इतना करने की ज़रूरत नहीं है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 58,
+      "end_sec": 70,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch66_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: काश वो फिर दफ़्तर जाने लगती! शॉन ने गहरी साँस ली। देखो, मैं समझता हूँ तुम मेरी भलाई चाहती हो। मगर इतना करने की ज़रूरत नहीं है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch66_s10",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: मुयान बोली, जब सुना कि तुम नहीं रहे, पता है मुझ पर क्या बीती थी?",
+      "narration_hi": "मुयान बोली, जब सुना कि तुम नहीं रहे, पता है मुझ पर क्या बीती थी?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 70,
+      "end_sec": 77,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान बोली, जब सुना कि तुम नहीं रहे, पता है मुझ पर क्या बीती थी? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch66_s11",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan: फिर अचानक तुम सामने आ गए। अब मेरे पास वक़्त है तो कुछ अच्छा करना चाहती हूँ।",
+      "narration_hi": "फिर अचानक तुम सामने आ गए। अब मेरे पास वक़्त है तो कुछ अच्छा करना चाहती हूँ।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 77,
+      "end_sec": 85,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_muyan: फिर अचानक तुम सामने आ गए। अब मेरे पास वक़्त है तो कुछ अच्छा करना चाहती हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch66_s12",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "su_xun: तो अपना हुनर इस्तेमाल करो। कारोबार में फिर से नाम कमाओ। मेरे पीछे घूमने से तुम्हें क्या मिलेगा?",
+      "narration_hi": "तो अपना हुनर इस्तेमाल करो। कारोबार में फिर से नाम कमाओ। मेरे पीछे घूमने से तुम्हें क्या मिलेगा?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 85,
+      "end_sec": 93,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left', 'su_muyan': 'back left'}, {'su_xun': 'black hoodie dark pants', 'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_xun: तो अपना हुनर इस्तेमाल करो। कारोबार में फिर से नाम कमाओ। मेरे पीछे घूमने से तुम्हें क्या मिलेगा? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch66_s13",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: मुयान मुस्कुराई। पहले मुझे भी लगता था कि बस खुद को साबित करना है। उसी चक्कर में अपनों को भूल गई। अब जो साथ हैं, उनकी कद्र करना चाहती हूँ।",
+      "narration_hi": "मुयान मुस्कुराई। पहले मुझे भी लगता था कि बस खुद को साबित करना है। उसी चक्कर में अपनों को भूल गई। अब जो साथ हैं, उनकी कद्र करना चाहती हूँ।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 93,
+      "end_sec": 106,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch66_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान मुस्कुराई। पहले मुझे भी लगता था कि बस खुद को साबित करना है। उसी चक्कर में अपनों को भूल गई। अब जो साथ हैं, उनकी कद्र करना चाहती हूँ। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch66_s14",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन ने हार मान ली। अच्छा बाबा, जिसमें तुम्हें खुशी मिले।",
+      "narration_hi": "शॉन ने हार मान ली। अच्छा बाबा, जिसमें तुम्हें खुशी मिले।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 106,
+      "end_sec": 111,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch66_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन ने हार मान ली। अच्छा बाबा, जिसमें तुम्हें खुशी मिले। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch66_s15",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: तो तय रहा, अब तुम यहीं रहोगे। पाँचवीं मंज़िल वाला कमरा तो टूट ही चुका है।",
+      "narration_hi": "तो तय रहा, अब तुम यहीं रहोगे। पाँचवीं मंज़िल वाला कमरा तो टूट ही चुका है।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 111,
+      "end_sec": 119,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: तो तय रहा, अब तुम यहीं रहोगे। पाँचवीं मंज़िल वाला कमरा तो टूट ही चुका है। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch66_s16",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: बस वहाँ से सामान समेटना बाकी है। दो दिन से याद ही नहीं रहा।",
+      "narration_hi": "बस वहाँ से सामान समेटना बाकी है। दो दिन से याद ही नहीं रहा।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 119,
+      "end_sec": 126,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: बस वहाँ से सामान समेटना बाकी है। दो दिन से याद ही नहीं रहा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch66_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन की भौंहें तन गईं। अरे हाँ! मेरे नाम की वो यादगार पट्टी!",
+      "narration_hi": "शॉन की भौंहें तन गईं। अरे हाँ! मेरे नाम की वो यादगार पट्टी!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 126,
+      "end_sec": 132,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: शॉन की भौंहें तन गईं। अरे हाँ! मेरे नाम की वो यादगार पट्टी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch66_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: दोनों से उसका हिसाब तो लिया ही नहीं। ऊपर से इतनी बदसूरत बनवाई थी!",
+      "narration_hi": "दोनों से उसका हिसाब तो लिया ही नहीं। ऊपर से इतनी बदसूरत बनवाई थी!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 132,
+      "end_sec": 139,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, fourth floor spare room, bed right, luggage left. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: दोनों से उसका हिसाब तो लिया ही नहीं। ऊपर से इतनी बदसूरत बनवाई थी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch66_s19",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "su_muyan: मुयान चुप हुई, फिर बोली, मैं फल काट लाती हूँ। देखती हूँ नाश्ता तैयार है या नहीं।",
+      "narration_hi": "मुयान चुप हुई, फिर बोली, मैं फल काट लाती हूँ। देखती हूँ नाश्ता तैयार है या नहीं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor spare room, bed right, luggage left",
+      "positions": {
+        "su_muyan": "back left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair"
+      },
+      "props": "",
+      "start_sec": 139,
+      "end_sec": 147,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fourth floor spare room, bed right, luggage left. Only {'su_muyan': 'back left'}, {'su_muyan': 'ivory blouse long straight black hair'}. . Convey through gesture and gaze, no lettering: su_muyan: मुयान चुप हुई, फिर बोली, मैं फल काट लाती हूँ। देखती हूँ नाश्ता तैयार है या नहीं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch66_s20",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: मुयान गई तो शॉन को चैन मिला। मगर कुछ ही देर में वो भी नीचे चल दिया। पहली मंज़िल तक जाने के बजाय वो दूसरी पर रुक गया।",
+      "narration_hi": "मुयान गई तो शॉन को चैन मिला। मगर कुछ ही देर में वो भी नीचे चल दिया। पहली मंज़िल तक जाने के बजाय वो दूसरी पर रुक गया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "stairwell to second floor",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 147,
+      "end_sec": 159,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch66_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, stairwell to second floor. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: मुयान गई तो शॉन को चैन मिला। मगर कुछ ही देर में वो भी नीचे चल दिया। पहली मंज़िल तक जाने के बजाय वो दूसरी पर रुक गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch66_s21",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: लोगों को उस पर इल्ज़ाम लगाने का बड़ा शौक था। आज उसने वो इल्ज़ाम सच करने की ठान ली।",
+      "narration_hi": "लोगों को उस पर इल्ज़ाम लगाने का बड़ा शौक था। आज उसने वो इल्ज़ाम सच करने की ठान ली।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "stairwell to second floor",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "",
+      "start_sec": 159,
+      "end_sec": 168,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch66_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, stairwell to second floor. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: लोगों को उस पर इल्ज़ाम लगाने का बड़ा शौक था। आज उसने वो इल्ज़ाम सच करने की ठान ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch66_s22",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: उधर सु वेन अपने कमरे में गहरी नींद सो रहा था।",
+      "narration_hi": "उधर सु वेन अपने कमरे में गहरी नींद सो रहा था।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch hidden under pillow",
+      "start_sec": 168,
+      "end_sec": 173,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch66_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_wen: उधर सु वेन अपने कमरे में गहरी नींद सो रहा था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch66_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: शॉन ने हैंडल घुमाया। दरवाज़ा अंदर से बंद था। अगले ही पल एक धमाके के साथ दरवाज़ा खुला। शॉन चिल्लाया, कमरे की जाँच होगी!",
+      "narration_hi": "शॉन ने हैंडल घुमाया। दरवाज़ा अंदर से बंद था। अगले ही पल एक धमाके के साथ दरवाज़ा खुला। शॉन चिल्लाया, कमरे की जाँच होगी!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch hidden under pillow",
+      "start_sec": 173,
+      "end_sec": 184,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch66_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_xun: शॉन ने हैंडल घुमाया। दरवाज़ा अंदर से बंद था। अगले ही पल एक धमाके के साथ दरवाज़ा खुला। शॉन चिल्लाया, कमरे की जाँच होगी! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch66_s24",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन घबराकर उठ बैठा। शॉन भैया? उसने रज़ाई खींच ली।",
+      "narration_hi": "वेन घबराकर उठ बैठा। शॉन भैया? उसने रज़ाई खींच ली।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch hidden under pillow",
+      "start_sec": 184,
+      "end_sec": 189,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch66_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_wen: वेन घबराकर उठ बैठा। शॉन भैया? उसने रज़ाई खींच ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch66_s25",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "su_xun: अंदर ही अंदर उसे गुस्सा आ रहा था। मगर चेहरे पर उसने सिर्फ़ डर दिखाया।",
+      "narration_hi": "अंदर ही अंदर उसे गुस्सा आ रहा था। मगर चेहरे पर उसने सिर्फ़ डर दिखाया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch hidden under pillow",
+      "start_sec": 189,
+      "end_sec": 196,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Wen bedroom door left bed right. Only {'su_xun': 'left', 'su_wen': 'near right'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow. Convey through gesture and gaze, no lettering: su_xun: अंदर ही अंदर उसे गुस्सा आ रहा था। मगर चेहरे पर उसने सिर्फ़ डर दिखाया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch66_s26",
+      "cast": [
+        "su_xun",
+        "su_wen"
+      ],
+      "action": "su_xun: एक थप्पड़ पड़ा। शॉन ने उसकी कलाई देखी। घड़ी कहाँ है? जल्दी निकाल!",
+      "narration_hi": "एक थप्पड़ पड़ा। शॉन ने उसकी कलाई देखी। घड़ी कहाँ है? जल्दी निकाल!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_xun": "left",
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch hidden under pillow; Wen flushed cheek",
+      "start_sec": 196,
+      "end_sec": 202,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_xun': 'left', 'su_wen': 'near right'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. silver watch hidden under pillow; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: एक थप्पड़ पड़ा। शॉन ने उसकी कलाई देखी। घड़ी कहाँ है? जल्दी निकाल! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch66_s27",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: वेन कुछ समझता, उससे पहले तकिए के नीचे की घड़ी शॉन के हाथ में थी।",
+      "narration_hi": "वेन कुछ समझता, उससे पहले तकिए के नीचे की घड़ी शॉन के हाथ में थी।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch retrieved by Xun",
+      "start_sec": 202,
+      "end_sec": 209,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch retrieved by Xun. Convey through gesture and gaze, no lettering: su_xun: वेन कुछ समझता, उससे पहले तकिए के नीचे की घड़ी शॉन के हाथ में थी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch66_s28",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: भैया, लौटा दो ना! माँ पापा ने सबसे पहले यही तोहफ़ा दिया था।",
+      "narration_hi": "भैया, लौटा दो ना! माँ पापा ने सबसे पहले यही तोहफ़ा दिया था।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 209,
+      "end_sec": 215,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: भैया, लौटा दो ना! माँ पापा ने सबसे पहले यही तोहफ़ा दिया था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch66_s29",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: जवाब में एक और थप्पड़ पड़ा। शॉन बोला, मुझे मिली है, तो मेरी हुई!",
+      "narration_hi": "जवाब में एक और थप्पड़ पड़ा। शॉन बोला, मुझे मिली है, तो मेरी हुई!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 215,
+      "end_sec": 222,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, Wen bedroom door left bed right. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: जवाब में एक और थप्पड़ पड़ा। शॉन बोला, मुझे मिली है, तो मेरी हुई! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch66_s30",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन की आँखें भर आईं। याद तो थी ही, लाखों की घड़ी भी गई। फिर अचानक उसके चेहरे पर मुस्कान आई। इतने दिनों बाद शॉन के ख़िलाफ़ सबूत मिला था!",
+      "narration_hi": "वेन की आँखें भर आईं। याद तो थी ही, लाखों की घड़ी भी गई। फिर अचानक उसके चेहरे पर मुस्कान आई। इतने दिनों बाद शॉन के ख़िलाफ़ सबूत मिला था!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "Wen bedroom door left bed right",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 222,
+      "end_sec": 235,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch66_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, Wen bedroom door left bed right. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन की आँखें भर आईं। याद तो थी ही, लाखों की घड़ी भी गई। फिर अचानक उसके चेहरे पर मुस्कान आई। इतने दिनों बाद शॉन के ख़िलाफ़ सबूत मिला था! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch66_s31",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: अब देखता हूँ बड़ी दीदी कैसे बचाती हैं।",
+      "narration_hi": "अब देखता हूँ बड़ी दीदी कैसे बचाती हैं।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "fruit plate dining entrance",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 235,
+      "end_sec": 239,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch66_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, fruit plate dining entrance. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: अब देखता हूँ बड़ी दीदी कैसे बचाती हैं। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch66_s32",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "su_muyan: उधर मुयान ने शॉन को फल खाने बुलाया। फल ख़त्म होते ही नाश्ते का वक़्त हो गया।",
+      "narration_hi": "उधर मुयान ने शॉन को फल खाने बुलाया। फल ख़त्म होते ही नाश्ते का वक़्त हो गया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "fruit plate dining entrance",
+      "positions": {
+        "su_muyan": "back left",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse long straight black hair",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 239,
+      "end_sec": 247,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, fruit plate dining entrance. Only {'su_muyan': 'back left', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse long straight black hair', 'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_muyan: उधर मुयान ने शॉन को फल खाने बुलाया। फल ख़त्म होते ही नाश्ते का वक़्त हो गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch66_s33",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "su_qiming: सब मेज़ पर बैठे ही थे कि शिनलान चीख उठीं। वेन, तुम्हारा गाल फिर कैसे सूज गया?",
+      "narration_hi": "सब मेज़ पर बैठे ही थे कि शिनलान चीख उठीं। वेन, तुम्हारा गाल फिर कैसे सूज गया?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_qiming": "far end right",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 247,
+      "end_sec": 255,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_qiming': 'far end right', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_qiming: सब मेज़ पर बैठे ही थे कि शिनलान चीख उठीं। वेन, तुम्हारा गाल फिर कैसे सूज गया? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch66_s34",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन बोला, माँ, ज़रा टकरा गया था। मगर शॉन की तरफ़ देखते ही उसने नज़र झुका ली।",
+      "narration_hi": "वेन बोला, माँ, ज़रा टकरा गया था। मगर शॉन की तरफ़ देखते ही उसने नज़र झुका ली।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 255,
+      "end_sec": 263,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन बोला, माँ, ज़रा टकरा गया था। मगर शॉन की तरफ़ देखते ही उसने नज़र झुका ली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch66_s35",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: दो दिन का दबा गुस्सा फूट पड़ा। शॉन, मेरे बेटे ने तुम्हारा क्या बिगाड़ा है?",
+      "narration_hi": "दो दिन का दबा गुस्सा फूट पड़ा। शॉन, मेरे बेटे ने तुम्हारा क्या बिगाड़ा है?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 263,
+      "end_sec": 270,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: दो दिन का दबा गुस्सा फूट पड़ा। शॉन, मेरे बेटे ने तुम्हारा क्या बिगाड़ा है? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch66_s36",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: माँ, भैया को दोष मत दो। कोई ग़लतफ़हमी होगी, तभी तो दरवाज़ा तोड़कर मुझे मारा।",
+      "narration_hi": "माँ, भैया को दोष मत दो। कोई ग़लतफ़हमी होगी, तभी तो दरवाज़ा तोड़कर मुझे मारा।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 270,
+      "end_sec": 277,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: माँ, भैया को दोष मत दो। कोई ग़लतफ़हमी होगी, तभी तो दरवाज़ा तोड़कर मुझे मारा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch66_s37",
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "su_wen: और घड़ी तो मैंने खुद दी थी! माँ चौंकीं। क्या? घड़ी भी छीन ली?",
+      "narration_hi": "और घड़ी तो मैंने खुद दी थी! माँ चौंकीं। क्या? घड़ी भी छीन ली?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 277,
+      "end_sec": 284,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_wen': 'near right', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: और घड़ी तो मैंने खुद दी थी! माँ चौंकीं। क्या? घड़ी भी छीन ली? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch66_s38",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "su_wen: वेन ने मुँह ढक लिया। नहीं माँ, मेरे मुँह से ग़लती से निकल गया।",
+      "narration_hi": "वेन ने मुँह ढक लिया। नहीं माँ, मेरे मुँह से ग़लती से निकल गया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 284,
+      "end_sec": 291,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन ने मुँह ढक लिया। नहीं माँ, मेरे मुँह से ग़लती से निकल गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch66_s39",
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "qin_xinlan: वही घड़ी जो हमने दी थी? वेन ने धीरे से सिर हिला दिया।",
+      "narration_hi": "वही घड़ी जो हमने दी थी? वेन ने धीरे से सिर हिला दिया।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "tight reaction",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_wen": "near right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "silver watch concealed in Xun pocket; Wen flushed cheek",
+      "start_sec": 291,
+      "end_sec": 297,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_wen': 'near right'}, {'qin_xinlan': 'rose blouse short waves', 'su_wen': 'pale blue shirt blond'}. silver watch concealed in Xun pocket; Wen flushed cheek. Convey through gesture and gaze, no lettering: qin_xinlan: वही घड़ी जो हमने दी थी? वेन ने धीरे से सिर हिला दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch66_s40",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "qin_xinlan: शिनलान बेटियों से बोलीं, ये है वो जिसकी तुम तरफ़दारी करती हो? वेन तुम्हारा सगा भाई है!",
+      "narration_hi": "शिनलान बेटियों से बोलीं, ये है वो जिसकी तुम तरफ़दारी करती हो? वेन तुम्हारा सगा भाई है!",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "medium three quarter",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 297,
+      "end_sec": 305,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch66_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, breakfast table, rice porridge. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान बेटियों से बोलीं, ये है वो जिसकी तुम तरफ़दारी करती हो? वेन तुम्हारा सगा भाई है! Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch66_s41",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "su_xun: तभी शॉन ने तिरस्कार से मुँह फेरकर एक हल्की सी आवाज़ निकाली।",
+      "narration_hi": "तभी शॉन ने तिरस्कार से मुँह फेरकर एक हल्की सी आवाज़ निकाली।",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "eye level portrait",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 305,
+      "end_sec": 311,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch66_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, breakfast table, rice porridge. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: su_xun: तभी शॉन ने तिरस्कार से मुँह फेरकर एक हल्की सी आवाज़ निकाली। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch66_s42",
+      "cast": [
+        "qin_xinlan",
+        "su_xun"
+      ],
+      "action": "qin_xinlan: शिनलान उसकी तरफ़ पलटीं। अब भी अकड़ दिखा रहे हो? आख़िर चाहते क्या हो?",
+      "narration_hi": "शिनलान उसकी तरफ़ पलटीं। अब भी अकड़ दिखा रहे हो? आख़िर चाहते क्या हो?",
+      "source_status": "public Chinese reader; Hindi adaptation incl dialogue",
+      "url": "https://www.shuhaige.net/362440/125414825.html",
+      "camera": "low medium",
+      "geography": "breakfast table, rice porridge",
+      "positions": {
+        "qin_xinlan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_xun": "black hoodie dark pants"
+      },
+      "props": "silver watch concealed in Xun pocket",
+      "start_sec": 311,
+      "end_sec": 318,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch66_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "first half 6% push focal face",
+        "second half pull back to context"
+      ],
+      "prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'qin_xinlan': 'right', 'su_xun': 'left'}, {'qin_xinlan': 'rose blouse short waves', 'su_xun': 'black hoodie dark pants'}. silver watch concealed in Xun pocket. Convey through gesture and gaze, no lettering: qin_xinlan: शिनलान उसकी तरफ़ पलटीं। अब भी अकड़ दिखा रहे हो? आख़िर चाहते क्या हो? Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices."
+    }
+  ]
+}
