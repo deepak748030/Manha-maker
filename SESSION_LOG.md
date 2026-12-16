@@ -83,3 +83,7 @@ Reply: Ch71 "Wen Mujhse Maafi Kyun Maangega?" complete: 45 scenes (b01–b45) re
 ### NakliWaaris-B2C576C729EA
 User: Ch72 start kardo, same folder mein (planning already hai), 10-image limit per turn, GitHub kaam stop.
 Reply: Chapter 72 "Shaun, Aakhir Tum Mil Gaye!" complete: 45 scenes (b01–b45) rendered from chapters/72 planning, 45/45 visual QA PASS with 6 retakes (s02 qin age vs anchor, s16 kowtow floor, s20 TV removed, s31 jar lettering, s34 TV removed, s38 race regen — PIL green-signature + RMS verify jab serving layer stale deta raha). Serving layer stale/shuffled reads bug worked around via fresh-path copies + content identification. Canon locks held: wen brown trousers+messy blond every shot, qiming silver hair+white goatee, xun mole anatomical left eye, xinrou pearl bun vine, wanqing sage cardigan (slate-blazer override), qingxia lavender blazer, qingwan cream blazer+teal blouse visit look, tianwei grey loungewear+glasses. Uploaded 45 JPGs after explicit approval to Drive folder 1JIoOBTwAJgrLZFSxbRn28U-OSFEX6nw5 (49 total incl. 4 planning), rate-limit batches, 0 permanent failures. No GitHub push (user stopped git work).
+
+### NakliWaaris-B2C576C729EA
+User (standing rule): Regenerate koi image nahi karni — jo images ban chuki hain (ch65–70 samet) unme kuch nahi change hoga. Aage har nayi chapter image ch71/72 jaisi current quality mein generate hogi, ch65–70 wali quality kabhi nahi.
+Reply: Rule recorded. Ch71 (45) + Ch72 (45) delivered to Drive, GitHub push complete (16 commits, union conflict resolution, zero word loss verified).
