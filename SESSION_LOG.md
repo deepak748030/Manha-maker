@@ -46,3 +46,7 @@ Reply: Batch 05 39/42 ready. Retake 37 double mark, 39 opposite cheek, 42 bare f
 ### NakliWaaris-0C8C421168AD
 User: Continue
 Reply: Ch67 S37/39/42 corrected. 42 unique 1360×765 JPEGs, Chapter67-Final42.zip tested, GitHub metadata saved. No Drive upload.
+
+### NakliWaaris-0C8C421168AD
+User: Drive pe upload kardo ye images
+Reply: Chapter 67 42 JPGs uploaded as Chapter67-Final42.zip, not loose JPGs. Four planning files unchanged.
