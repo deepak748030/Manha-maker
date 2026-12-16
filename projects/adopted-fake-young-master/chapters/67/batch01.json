@@ -1,0 +1,217 @@
+{
+  "session": "NakliWaaris-0C8C421168AD",
+  "brief": "Verified and inspected ch66_s33\u201342. Cream panels, daylight left, tan chairs, rice porridge, black hoodie mole viewer right, ivory blouse studs, rose cardigan pearls. wall.jpg S41 260x765+0+0. No watch visible. B07 crop 816x459+0+100.",
+  "calls": [
+    {
+      "attempt": "b01",
+      "raw": "google_drive/b01.jpg",
+      "sha": "4bab181cb23d2c3407499a83297dbc414bd10e53916c9ec7dfb6a9a7816c9ac8",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+          "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+        ],
+        [
+          "google_drive/ch66_s41.jpg",
+          "ab3445298dc7a8939e8f07674337c95a965b4adb6f863ce0e313f3f263673c9f"
+        ]
+      ],
+      "prompt": "Continue reference 2 exactly at breakfast. Only Shaun, identity 1, black hoodie seated slightly left, tan upholstered chair, white rice porridge bowl on walnut table. Eye level chest portrait. He turns his eyes right, eyebrow raised, mouth open mid confident dare to check footage. Tiny single mole below his anatomical LEFT eye (screen right), no other marks. No devices or watch. Match warm window light left, cream panels diagonal shadow. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Dare, correct mole, centered rather than left",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s01.jpg",
+      "final_sha": "70281d23ba5ab86e4d9070e9d5cdc368158192df041256eaf89adb17954045d0"
+    },
+    {
+      "attempt": "b02",
+      "raw": "google_drive/b02.jpg",
+      "sha": "9ff1f24f88306d79431039b208208275baf2aa23335a74bb268c2c80793a0080",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+          "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+        ],
+        [
+          "google_drive/ch66_s40.jpg",
+          "f84f619b74eb816affe2540b94f3005c7d847c51a00991b38631d7dfddf8ce5e"
+        ]
+      ],
+      "prompt": "Only Xinlan. Face 1 exact mature age, wardrobe and room 2. Low medium angle from breakfast table. On right leaning toward left, chin raised, furious sarcastic laugh, eyes narrowed left, one palm braced beside white porridge bowl. Rose cardigan white undershirt, pearl necklace studs. Warm daylight left. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Sarcastic laugh, pearls and waves",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s02.jpg",
+      "final_sha": "736b8513eba0a99d4f4eab839073f611183ea56dd8a02f6dbc54ebdb432a3bd1"
+    },
+    {
+      "attempt": "b03",
+      "raw": "google_drive/b03.jpg",
+      "sha": "ee9a385976d381e64ce5c9d737cd59401b7b963a8528896c954ae098f2e97234",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+          "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+        ],
+        [
+          "projects/adopted-fake-young-master/characters/anchors/qin_xinlan/v01/close.png",
+          "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c"
+        ],
+        [
+          "google_drive/b02.jpg",
+          "9ff1f24f88306d79431039b208208275baf2aa23335a74bb268c2c80793a0080"
+        ]
+      ],
+      "prompt": "Tight tense reaction two shot only. Adult daughter Muyan face 1 long straight black hair little studs, ivory collared blouse ONLY no blazer, slightly back left looks right worried lips parted, interrupted by furious mother Xinlan face 2 foreground right in rose cardigan and pearls snapping left at her. No contact. Room/light 3 cream panels diagonal sun from left breakfast. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Correct interruption and sides",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s03.jpg",
+      "final_sha": "3f034067a7ad864366b15cb779a23c938df42b7b960cdec084a815c75e92029e"
+    },
+    {
+      "attempt": "b04",
+      "raw": "google_drive/b04.jpg",
+      "sha": "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+          "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+        ],
+        [
+          "google_drive/wall.jpg",
+          "84cfdb4f6f3cc459cbb680321a37299d9fa10320bc336febf4dea08c230de9d5"
+        ]
+      ],
+      "prompt": "Only adult Muyan face 1 exact. No blazer, ivory collared blouse, small studs. Seated left on beige chair, three quarter medium shot facing right with questioning lifted brow, speaking gently, hands clasped on walnut breakfast table by white rice porridge bowl. Cream wall panels diagonal shadow window left as 2. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Composed question, hands clasped",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s04.jpg",
+      "final_sha": "c348f2575620f88d5fe5720777b079c9e6f40a5544cea415c6bf6e5b4c0b8840"
+    },
+    {
+      "attempt": "b05",
+      "raw": "google_drive/b05.jpg",
+      "sha": "4218643d0c10a1d555de8df159d14da82f265b94672bd932423ab914430f2a83",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+          "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+        ],
+        [
+          "google_drive/b04.jpg",
+          "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64"
+        ]
+      ],
+      "prompt": "Only Muyan face 1 outfit and room 2. Eye level close portrait left, head turns more toward screen right, eyes locked offscreen right. Wounded disbelief as she speaks pointedly about unfair favoritism. Crop hands and table out. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Wrong jacket and window",
+      "result": "reject",
+      "final": null,
+      "final_sha": null
+    },
+    {
+      "attempt": "b06",
+      "raw": "google_drive/b06.jpg",
+      "sha": "38b06af6aa4481c80d553324fba2f762f1a7228e5f24eebe60dca0669b0345ae",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+          "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+        ],
+        [
+          "google_drive/b04.jpg",
+          "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64"
+        ]
+      ],
+      "prompt": "Muyan alone face 1 exact, room and outfit 2. New low angle medium shot from tabletop, seated left leaning forward, brows drawn together, gaze sharp to right, one open palm turned up arguing for evidence. White porridge bowl. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Argument gesture and gaze",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s06.jpg",
+      "final_sha": "8a0ecc0aa8baf787571a80decc9542832a2e8fac75b17a1d00676c496f4c23e5"
+    },
+    {
+      "attempt": "b07",
+      "raw": "google_drive/b07.jpg",
+      "sha": "93dc1d36e74c6595ae80e2117384afa6c8cc0639b3c39763b31547bdf03f7cb2",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+          "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+        ],
+        [
+          "google_drive/b01.jpg",
+          "4bab181cb23d2c3407499a83297dbc414bd10e53916c9ec7dfb6a9a7816c9ac8"
+        ]
+      ],
+      "prompt": "Shaun only identity 1 and breakfast continuity 2. Tight reaction face closeup, left third, stunned wide eyes looking right, raised eyebrows, open mouth in comic disbelief at being defended, black hoodie. Single minute mole under anatomical LEFT eye screen right. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Cropped stray background hand; surprised, mole correct",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s07.jpg",
+      "final_sha": "32d005620d66964561e092c5633d2fc6b6ee72e0e2f0b65fde0f48d16ed907ed"
+    },
+    {
+      "attempt": "b05v2",
+      "raw": "google_drive/b05v2.jpg",
+      "sha": "bee90eaeacb40f675c49df8ad1474ab9faa5b4bc25040bb7a5e01ba1db47f4ab",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+          "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+        ],
+        [
+          "google_drive/b04.jpg",
+          "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64"
+        ],
+        [
+          "google_drive/b05.jpg",
+          "4218643d0c10a1d555de8df159d14da82f265b94672bd932423ab914430f2a83"
+        ]
+      ],
+      "prompt": "Correct reference 3: remove black jacket entirely, replace shoulders with ONLY cream blouse as ref 2 and replace window on right with solid cream panel wall lit from left. Preserve closeup expression gaze and face of Muyan, 1 face only. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Blouse restored, wider framing",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s05.jpg",
+      "final_sha": "452d9c8b9dc711e08af1b452cc1a55a1438f18d06ed886b1225665473ae29e57"
+    },
+    {
+      "attempt": "b08",
+      "raw": "google_drive/b08.jpg",
+      "sha": "c87202e2f3a462234ebd15f905d78ebd7cc5fbc6d7096ca97c49283d09b90e05",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_muyan/v01/close.png",
+          "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390"
+        ],
+        [
+          "google_drive/b04.jpg",
+          "d28bc5162f35dc1edf382197924b3302cd1fe72f9a2b237ddddd72cef20e9d64"
+        ]
+      ],
+      "prompt": "Only Muyan face ref 1, wardrobe strictly ref 2 ivory blouse only NO JACKET. Three quarter medium close, seated left, turns to reassure her brother offscreen, gentler brows, warm small confident smile, one hand on own heart. Window LEFT only. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Reassuring smile, hand to heart",
+      "result": "accepted",
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s08.jpg",
+      "final_sha": "e56938c89ceae4aae4b24058afa443f6adb8886e6d18dacab1ba84e8aa07ce6a"
+    },
+    {
+      "attempt": "b09",
+      "raw": "google_drive/b09.jpg",
+      "sha": "292ccf2655af6eb01f514400edbcf7b489e855834e13c6bc2ec381647e4d2b1f",
+      "refs": [
+        [
+          "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png",
+          "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029"
+        ],
+        [
+          "google_drive/b01.jpg",
+          "4bab181cb23d2c3407499a83297dbc414bd10e53916c9ec7dfb6a9a7816c9ac8"
+        ]
+      ],
+      "prompt": "Only Shaun face 1 breakfast room and black hoodie 2. Eye-level portrait leaning forward left, protesting loudly in exasperation eyes right, one hand pointing at his own chest. Tiny sole mole below anatomical LEFT eye viewer right. Watch hidden. Single full-bleed landscape 16:9 modern Chinese urban manhua still. Precise tapered near-black ink contours, outer silhouette heavier than inner features, clean hair masses with selective strand accents, almond eyes with small catchlights, adult anatomy, clear hand silhouettes. Two-step cel shadows with crisp edges, restrained reflected light, soft gradients only in backgrounds and light falloff. Preserve natural skin undertones and white balance. Clear facial planes, detailed but quiet architectural perspective. No photographic skin, 3D gloss, painted texture, chibi, exaggerated muscles, neon wash, alternate hairstyles, text, panels, logos, watermarks, speech bubbles, numbers or glyphs. No unnecessary people, devices, documents or props. Only required banknotes may carry printed denomination numerals, fine lettering, borders and security patterns. Exclude yellow hoodie and light-brown bob lookalikes.",
+      "qa": "Wrong window side, orange wall",
+      "result": "reject",
+      "final": null,
+      "final_sha": null
+    }
+  ],
+  "next": "B09 v2 restore cream wall and left window, keep mole",
+  "uploaded": false,
+  "user_approved": false
+}
