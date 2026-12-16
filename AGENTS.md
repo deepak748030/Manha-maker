@@ -1,4 +1,5 @@
 # Single series only: God Liya Hua Nakli Waaris: Mujhe Bas Yahan Se Bhaagna Hai!
+**Every session:** Read [request/reply history](SESSION_LOG.md) and [count-driven planning](PLANNING.md). Append each public request and reply as described there. Latest explicit user correction wins.
 
 **[Mandatory Arena start, Drive links and test prompt](ARENA.md)** — restore and visually compare ten verified finals before scene generation. Follow its scoped production retake and delivery rules.
 

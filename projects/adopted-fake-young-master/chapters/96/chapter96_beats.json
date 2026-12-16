@@ -1,0 +1,1385 @@
+{
+  "chapter": 96,
+  "title": "Teesra Kaun?",
+  "source": [
+    "https://www.shuhaige.net/362440/125414888.html",
+    "https://www.shuhaige.net/362440/125414888_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 288,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch96_s01",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "गाल थामे शिनलान चीखी, किसकी हिम्मत हुई मुझे मारने की?",
+      "narration_hi": "गाल थामे शिनलान चीखी, किसकी हिम्मत हुई मुझे मारने की?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 0,
+      "end_sec": 5,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: गाल थामे शिनलान चीखी, किसकी हिम्मत हुई मुझे मारने की? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch96_s02",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "ऊपर देखा तो आवाज़ बंद हो गई। शॉन! फिर वही!",
+      "narration_hi": "ऊपर देखा तो आवाज़ बंद हो गई। शॉन! फिर वही!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 5,
+      "end_sec": 10,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: ऊपर देखा तो आवाज़ बंद हो गई। शॉन! फिर वही! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch96_s03",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "वैसे उसके सिवा ऐसी हरकत कर भी कौन सकता था?",
+      "narration_hi": "वैसे उसके सिवा ऐसी हरकत कर भी कौन सकता था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 10,
+      "end_sec": 15,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: वैसे उसके सिवा ऐसी हरकत कर भी कौन सकता था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch96_s04",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "डर भी लगा और शर्म भी। जिसकी बुराई कर रही थी उसी ने सुन लिया था।",
+      "narration_hi": "डर भी लगा और शर्म भी। जिसकी बुराई कर रही थी उसी ने सुन लिया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 15,
+      "end_sec": 22,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: डर भी लगा और शर्म भी। जिसकी बुराई कर रही थी उसी ने सुन लिया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch96_s05",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "अब हान परिवार को ये मुलाक़ात जब भी याद आएगी, सबसे पहले उसकी बेइज़्ज़ती याद आएगी।",
+      "narration_hi": "अब हान परिवार को ये मुलाक़ात जब भी याद आएगी, सबसे पहले उसकी बेइज़्ज़ती याद आएगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 22,
+      "end_sec": 29,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: अब हान परिवार को ये मुलाक़ात जब भी याद आएगी, सबसे पहले उसकी बेइज़्ज़ती याद आएगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch96_s06",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "वो उठकर फिर चिल्लाई। शॉन, तू तो एकदम…",
+      "narration_hi": "वो उठकर फिर चिल्लाई। शॉन, तू तो एकदम…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 29,
+      "end_sec": 33,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch96_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: वो उठकर फिर चिल्लाई। शॉन, तू तो एकदम… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch96_s07",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "गाली मत देना! चीमिंग की चेतावनी देर से आई।",
+      "narration_hi": "गाली मत देना! चीमिंग की चेतावनी देर से आई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 33,
+      "end_sec": 37,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch96_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: गाली मत देना! चीमिंग की चेतावनी देर से आई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch96_s08",
+      "cast": [
+        "su_xun",
+        "qin_xinlan"
+      ],
+      "action": "एक और थप्पड़ पड़ा और शिनलान फिर नीचे जा गिरी।",
+      "narration_hi": "एक और थप्पड़ पड़ा और शिनलान फिर नीचे जा गिरी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 37,
+      "end_sec": 42,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'qin_xinlan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: एक और थप्पड़ पड़ा और शिनलान फिर नीचे जा गिरी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch96_s09",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग उसे सँभालने दौड़े। अपनी पत्नी को भी नहीं बचा पाए थे।",
+      "narration_hi": "चीमिंग उसे सँभालने दौड़े। अपनी पत्नी को भी नहीं बचा पाए थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 42,
+      "end_sec": 47,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: चीमिंग उसे सँभालने दौड़े। अपनी पत्नी को भी नहीं बचा पाए थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch96_s10",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "शॉन से भिड़ने की हिम्मत नहीं थी। बस गुस्से से उसे घूरते रहे।",
+      "narration_hi": "शॉन से भिड़ने की हिम्मत नहीं थी। बस गुस्से से उसे घूरते रहे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 47,
+      "end_sec": 53,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: शॉन से भिड़ने की हिम्मत नहीं थी। बस गुस्से से उसे घूरते रहे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch96_s11",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "तुमने कहा था हाथ नहीं उठाओगे। अब अपनी ही बात से मुकर गए?",
+      "narration_hi": "तुमने कहा था हाथ नहीं उठाओगे। अब अपनी ही बात से मुकर गए?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 53,
+      "end_sec": 59,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: तुमने कहा था हाथ नहीं उठाओगे। अब अपनी ही बात से मुकर गए? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch96_s12",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "क्या करूँ? मेरी स्किन बड़ी सेंसिटिव है। कोई उकसाए तो सहा नहीं जाता।",
+      "narration_hi": "क्या करूँ? मेरी स्किन बड़ी सेंसिटिव है। कोई उकसाए तो सहा नहीं जाता।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 59,
+      "end_sec": 65,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: क्या करूँ? मेरी स्किन बड़ी सेंसिटिव है। कोई उकसाए तो सहा नहीं जाता। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch96_s13",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "भूलो मत, तुमने कसम खाई थी! बुरा अंजाम होगा।",
+      "narration_hi": "भूलो मत, तुमने कसम खाई थी! बुरा अंजाम होगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 65,
+      "end_sec": 69,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch96_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: भूलो मत, तुमने कसम खाई थी! बुरा अंजाम होगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch96_s14",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हाँ, तो क्या हुआ?",
+      "narration_hi": "हाँ, तो क्या हुआ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 69,
+      "end_sec": 72,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch96_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: हाँ, तो क्या हुआ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch96_s15",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "क्या हुआ? इतनी बड़ी कसम तोड़ी है! तुम्हें उसके शाप का डर नहीं लगता?",
+      "narration_hi": "क्या हुआ? इतनी बड़ी कसम तोड़ी है! तुम्हें उसके शाप का डर नहीं लगता?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 72,
+      "end_sec": 79,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: क्या हुआ? इतनी बड़ी कसम तोड़ी है! तुम्हें उसके शाप का डर नहीं लगता? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch96_s16",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैं तो इन बातों को मानता ही नहीं। तुम्हारा शाप तुम्हें वापस!",
+      "narration_hi": "मैं तो इन बातों को मानता ही नहीं। तुम्हारा शाप तुम्हें वापस!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 79,
+      "end_sec": 84,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: मैं तो इन बातों को मानता ही नहीं। तुम्हारा शाप तुम्हें वापस! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch96_s17",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "शिनलान गुस्से से काँप रही थी। दोनों को अब अपनी ही अक़्ल पर पछतावा हो रहा था।",
+      "narration_hi": "शिनलान गुस्से से काँप रही थी। दोनों को अब अपनी ही अक़्ल पर पछतावा हो रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 84,
+      "end_sec": 91,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: शिनलान गुस्से से काँप रही थी। दोनों को अब अपनी ही अक़्ल पर पछतावा हो रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch96_s18",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "उधर बाइनियन ख़ुशी से मुयान के पास भागी। दीदी! आप दोनों तो भाग गए थे ना?",
+      "narration_hi": "उधर बाइनियन ख़ुशी से मुयान के पास भागी। दीदी! आप दोनों तो भाग गए थे ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 91,
+      "end_sec": 98,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: उधर बाइनियन ख़ुशी से मुयान के पास भागी। दीदी! आप दोनों तो भाग गए थे ना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch96_s19",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "पगली, तुम्हें छोड़कर चली जाऊँगी? ऐसी लगती हूँ मैं तुम्हें?",
+      "narration_hi": "पगली, तुम्हें छोड़कर चली जाऊँगी? ऐसी लगती हूँ मैं तुम्हें?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 98,
+      "end_sec": 103,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: पगली, तुम्हें छोड़कर चली जाऊँगी? ऐसी लगती हूँ मैं तुम्हें? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch96_s20",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "तो वो मैसेज? मेरी तो जान ही निकल गई थी!",
+      "narration_hi": "तो वो मैसेज? मेरी तो जान ही निकल गई थी!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 103,
+      "end_sec": 108,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: तो वो मैसेज? मेरी तो जान ही निकल गई थी! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch96_s21",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "और किसकी शरारत होगी? शॉन तुम्हें डरा रहा था।",
+      "narration_hi": "और किसकी शरारत होगी? शॉन तुम्हें डरा रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 108,
+      "end_sec": 113,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: और किसकी शरारत होगी? शॉन तुम्हें डरा रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch96_s22",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "अच्छा! उस शैतान को तो आज मैं छोड़ूँगी नहीं। दीदी, आपको पता भी है मुझे कैसा लगा था?",
+      "narration_hi": "अच्छा! उस शैतान को तो आज मैं छोड़ूँगी नहीं। दीदी, आपको पता भी है मुझे कैसा लगा था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 113,
+      "end_sec": 121,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch96_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: अच्छा! उस शैतान को तो आज मैं छोड़ूँगी नहीं। दीदी, आपको पता भी है मुझे कैसा लगा था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch96_s23",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "रहने दो। बाद में रोती हुई मेरे पास मत आना।",
+      "narration_hi": "रहने दो। बाद में रोती हुई मेरे पास मत आना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 121,
+      "end_sec": 126,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: रहने दो। बाद में रोती हुई मेरे पास मत आना। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch96_s24",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "तभी चीमिंग गरजे। तुम दोनों इधर आओ! अपनी माँ की हालत देखी है?",
+      "narration_hi": "तभी चीमिंग गरजे। तुम दोनों इधर आओ! अपनी माँ की हालत देखी है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 126,
+      "end_sec": 132,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: तभी चीमिंग गरजे। तुम दोनों इधर आओ! अपनी माँ की हालत देखी है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch96_s25",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "आदत से मजबूर दोनों बहनों के क़दम माँ की तरफ़ बढ़ गए।",
+      "narration_hi": "आदत से मजबूर दोनों बहनों के क़दम माँ की तरफ़ बढ़ गए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 132,
+      "end_sec": 137,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_muyan': 'left', 'su_bainian': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: आदत से मजबूर दोनों बहनों के क़दम माँ की तरफ़ बढ़ गए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch96_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने बाँह फैलाकर रोक दिया। फिर मदद करने जाओगी और फिर गालियाँ खाओगी?",
+      "narration_hi": "शॉन ने बाँह फैलाकर रोक दिया। फिर मदद करने जाओगी और फिर गालियाँ खाओगी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 137,
+      "end_sec": 143,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: शॉन ने बाँह फैलाकर रोक दिया। फिर मदद करने जाओगी और फिर गालियाँ खाओगी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch96_s27",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मगर वो हमारी… मुयान की बात पूरी भी नहीं हुई थी।",
+      "narration_hi": "मगर वो हमारी… मुयान की बात पूरी भी नहीं हुई थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 143,
+      "end_sec": 148,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch96_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: मगर वो हमारी… मुयान की बात पूरी भी नहीं हुई थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch96_s28",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "दूर रहो! मुझे इन एहसानफ़रामोश लड़कियों की हमदर्दी नहीं चाहिए। निकल जाओ दोनों!",
+      "narration_hi": "दूर रहो! मुझे इन एहसानफ़रामोश लड़कियों की हमदर्दी नहीं चाहिए। निकल जाओ दोनों!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 148,
+      "end_sec": 154,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: दूर रहो! मुझे इन एहसानफ़रामोश लड़कियों की हमदर्दी नहीं चाहिए। निकल जाओ दोनों! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch96_s29",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान के क़दम रुक गए। एक पल के लिए जो तरस आया था वो भी चला गया।",
+      "narration_hi": "मुयान के क़दम रुक गए। एक पल के लिए जो तरस आया था वो भी चला गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 154,
+      "end_sec": 161,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: मुयान के क़दम रुक गए। एक पल के लिए जो तरस आया था वो भी चला गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch96_s30",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान को एहसास तक नहीं था कि हर बार ऐसे बोलकर वो बेटियों को थोड़ा और खो रही थी।",
+      "narration_hi": "शिनलान को एहसास तक नहीं था कि हर बार ऐसे बोलकर वो बेटियों को थोड़ा और खो रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 161,
+      "end_sec": 169,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch96_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: शिनलान को एहसास तक नहीं था कि हर बार ऐसे बोलकर वो बेटियों को थोड़ा और खो रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch96_s31",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उसकी नज़र में माँ चाहे जो करे, बेटियों को उसी का साथ देना चाहिए था।",
+      "narration_hi": "उसकी नज़र में माँ चाहे जो करे, बेटियों को उसी का साथ देना चाहिए था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 169,
+      "end_sec": 176,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: उसकी नज़र में माँ चाहे जो करे, बेटियों को उसी का साथ देना चाहिए था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch96_s32",
+      "cast": [
+        "han_father",
+        "han_mother"
+      ],
+      "action": "चुपचाप देख रहे हान दंपती को अब समझ आया। यही शॉन है, ड्राइवर का बेटा!",
+      "narration_hi": "चुपचाप देख रहे हान दंपती को अब समझ आया। यही शॉन है, ड्राइवर का बेटा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 176,
+      "end_sec": 183,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch96_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'han_mother': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mother': 'plum dress, dark updo'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: चुपचाप देख रहे हान दंपती को अब समझ आया। यही शॉन है, ड्राइवर का बेटा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch96_s33",
+      "cast": [
+        "han_father"
+      ],
+      "action": "तुम ही शॉन हो? शॉन ने भौंह उठाई। और आप कौन?",
+      "narration_hi": "तुम ही शॉन हो? शॉन ने भौंह उठाई। और आप कौन?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 183,
+      "end_sec": 189,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: तुम ही शॉन हो? शॉन ने भौंह उठाई। और आप कौन? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch96_s34",
+      "cast": [
+        "han_father"
+      ],
+      "action": "मेरा नाम हान बोगे है। पड़ोसी शहर के हान ग्रुप का चेयरमैन हूँ।",
+      "narration_hi": "मेरा नाम हान बोगे है। पड़ोसी शहर के हान ग्रुप का चेयरमैन हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 189,
+      "end_sec": 195,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: मेरा नाम हान बोगे है। पड़ोसी शहर के हान ग्रुप का चेयरमैन हूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch96_s35",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हान बोगे? अरे वाह, अंग्रेज़ी नाम! हैमबर्गर साहब?",
+      "narration_hi": "हान बोगे? अरे वाह, अंग्रेज़ी नाम! हैमबर्गर साहब?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 195,
+      "end_sec": 199,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch96_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: हान बोगे? अरे वाह, अंग्रेज़ी नाम! हैमबर्गर साहब? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch96_s36",
+      "cast": [
+        "han_father"
+      ],
+      "action": "बोगे का चेहरा तमतमा गया। उसके नाम का मज़ाक उसके सामने उड़ाने की हिम्मत आज तक किसी ने नहीं की थी।",
+      "narration_hi": "बोगे का चेहरा तमतमा गया। उसके नाम का मज़ाक उसके सामने उड़ाने की हिम्मत आज तक किसी ने नहीं की थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 199,
+      "end_sec": 208,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch96_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: बोगे का चेहरा तमतमा गया। उसके नाम का मज़ाक उसके सामने उड़ाने की हिम्मत आज तक किसी ने नहीं की थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch96_s37",
+      "cast": [
+        "han_father",
+        "su_xun"
+      ],
+      "action": "जान प्यारी नहीं है क्या? शॉन की नज़र ठंडी हो गई। तो आप ऐसे धौंस जमाते हैं?",
+      "narration_hi": "जान प्यारी नहीं है क्या? शॉन की नज़र ठंडी हो गई। तो आप ऐसे धौंस जमाते हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 208,
+      "end_sec": 216,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch96_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'su_xun': 'right'}, {'han_father': 'gray suit, silver temples', 'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: जान प्यारी नहीं है क्या? शॉन की नज़र ठंडी हो गई। तो आप ऐसे धौंस जमाते हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch96_s38",
+      "cast": [
+        "han_father"
+      ],
+      "action": "मैं सबसे प्यार से पेश आता हूँ। मगर मुझे छेड़ने वालों को छोड़ता नहीं।",
+      "narration_hi": "मैं सबसे प्यार से पेश आता हूँ। मगर मुझे छेड़ने वालों को छोड़ता नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 216,
+      "end_sec": 222,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch96_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: मैं सबसे प्यार से पेश आता हूँ। मगर मुझे छेड़ने वालों को छोड़ता नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch96_s39",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "नाम ही तो लिया। इतना क़ीमती है कि कोई पुकार भी नहीं सकता तो रखा किसलिए है?",
+      "narration_hi": "नाम ही तो लिया। इतना क़ीमती है कि कोई पुकार भी नहीं सकता तो रखा किसलिए है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 222,
+      "end_sec": 230,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch96_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: नाम ही तो लिया। इतना क़ीमती है कि कोई पुकार भी नहीं सकता तो रखा किसलिए है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch96_s40",
+      "cast": [
+        "han_father"
+      ],
+      "action": "फिर वही बात! चलो, ये जाने दिया। मगर हमारे घर की बहू छीनने की हिम्मत कैसे हुई?",
+      "narration_hi": "फिर वही बात! चलो, ये जाने दिया। मगर हमारे घर की बहू छीनने की हिम्मत कैसे हुई?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888_2.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 230,
+      "end_sec": 238,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch96_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: फिर वही बात! चलो, ये जाने दिया। मगर हमारे घर की बहू छीनने की हिम्मत कैसे हुई? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch96_s41",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैंने किसे छीना? मुयान कब से आपके घर की हो गई? उसे पता है ये बात?",
+      "narration_hi": "मैंने किसे छीना? मुयान कब से आपके घर की हो गई? उसे पता है ये बात?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888_2.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 238,
+      "end_sec": 246,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch96_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: मैंने किसे छीना? मुयान कब से आपके घर की हो गई? उसे पता है ये बात? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch96_s42",
+      "cast": [
+        "han_father"
+      ],
+      "action": "दोनों परिवार तय कर चुके हैं। शॉन बोला, यानी ज़बरदस्ती? बोगे भड़क उठे। रिश्ता पहले से तय है। बीच में आते शर्म नहीं आती?",
+      "narration_hi": "दोनों परिवार तय कर चुके हैं। शॉन बोला, यानी ज़बरदस्ती? बोगे भड़क उठे। रिश्ता पहले से तय है। बीच में आते शर्म नहीं आती?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888_2.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 246,
+      "end_sec": 257,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch96_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: दोनों परिवार तय कर चुके हैं। शॉन बोला, यानी ज़बरदस्ती? बोगे भड़क उठे। रिश्ता पहले से तय है। बीच में आते शर्म नहीं आती? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch96_s43",
+      "cast": [
+        "han_father"
+      ],
+      "action": "बोगे को लगा था दौलत की धौंस पर लड़का और अकड़ेगा। शर्मिंदा करेंगे तो ख़ुद हट जाएगा। मगर शॉन ठहाके मारने लगा।",
+      "narration_hi": "बोगे को लगा था दौलत की धौंस पर लड़का और अकड़ेगा। शर्मिंदा करेंगे तो ख़ुद हट जाएगा। मगर शॉन ठहाके मारने लगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888_2.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "open door, papers hidden, Xinlan flushed cheek",
+      "start_sec": 257,
+      "end_sec": 266,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch96_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. open door, papers hidden, Xinlan flushed cheek. Wordless expression and gaze for: बोगे को लगा था दौलत की धौंस पर लड़का और अकड़ेगा। शर्मिंदा करेंगे तो ख़ुद हट जाएगा। मगर शॉन ठहाके मारने लगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch96_s44",
+      "cast": [
+        "han_father",
+        "su_xun"
+      ],
+      "action": "हँस क्यों रहे हो? किसी के रिश्ते में तीसरा बनना शान की बात है? शॉन ने हँसी रोककर दो लाल किताबें मेज़ पर पटक दीं।",
+      "narration_hi": "हँस क्यों रहे हो? किसी के रिश्ते में तीसरा बनना शान की बात है? शॉन ने हँसी रोककर दो लाल किताबें मेज़ पर पटक दीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888_2.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 266,
+      "end_sec": 277,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch96_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'su_xun': 'right'}, {'han_father': 'gray suit, silver temples', 'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: हँस क्यों रहे हो? किसी के रिश्ते में तीसरा बनना शान की बात है? शॉन ने हँसी रोककर दो लाल किताबें मेज़ पर पटक दीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch96_s45",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "ग़ौर से देखिए। क़ानून की नज़र में पति पत्नी हम हैं। बीच में आपका लाडला आया है। अब आप बताइए हैमबर्गर साहब, इसमें कितनी शान है?",
+      "narration_hi": "ग़ौर से देखिए। क़ानून की नज़र में पति पत्नी हम हैं। बीच में आपका लाडला आया है। अब आप बताइए हैमबर्गर साहब, इसमें कितनी शान है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414888_2.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 277,
+      "end_sec": 288,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch96_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: ग़ौर से देखिए। क़ानून की नज़र में पति पत्नी हम हैं। बीच में आपका लाडला आया है। अब आप बताइए हैमबर्गर साहब, इसमें कितनी शान है? No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

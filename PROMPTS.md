@@ -57,3 +57,11 @@ Chapter 66 Drive upload continue karo. B31–B42 ki sirf missing final JPGs uplo
 ```text
 Chapter 66 ki delivery verify karo. Repo validation aur diff check karo. Sirf relevant production records commit aur current branch par push karo. Images, ZIP ya unrelated files include mat karo. PR create karo ya isi branch ka existing PR use karo. Checks pass hone par main mein merge karo aur verified status ke saath PR link do.
 ```
+
+## Next chapter — sirf planning + Drive
+
+`Next chapter 45 images.`
+
+`Chapter 101–105, har chapter 40 images. Sirf planning.`
+
+Count badal sakte ho. Agent [planning workflow](PLANNING.md) se chaar files per chapter bana kar Drive par verify karega. Images render nahi hongi.

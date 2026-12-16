@@ -1,0 +1,1403 @@
+{
+  "chapter": 71,
+  "title": "Wen Mujhse Maafi Kyun Maangega?",
+  "source": [
+    "https://www.shuhaige.net/362440/125414835.html",
+    "https://www.shuhaige.net/362440/125414835_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 405,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional; match Ch70 lounge and Ch66 spare room. Fountain account is Shaun’s claim only.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch71_s01",
+      "cast": [
+        "su_xinrou",
+        "su_wen"
+      ],
+      "action": "शिनरोउ ने वेन का उतरा चेहरा देखा। क्यों, शॉन से माफ़ी माँगना मंज़ूर नहीं है?",
+      "narration_hi": "शिनरोउ ने वेन का उतरा चेहरा देखा। क्यों, शॉन से माफ़ी माँगना मंज़ूर नहीं है?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 0,
+      "end_sec": 7,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_xinrou': 'left', 'su_wen': 'center'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: शिनरोउ ने वेन का उतरा चेहरा देखा। क्यों, शॉन से माफ़ी माँगना मंज़ूर नहीं है? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch71_s02",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "नहीं दीदी, बात वो नहीं है। मैंने सच बताया था। अब जिसने मेरे साथ ये सब किया, उसी से…",
+      "narration_hi": "नहीं दीदी, बात वो नहीं है। मैंने सच बताया था। अब जिसने मेरे साथ ये सब किया, उसी से…",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 7,
+      "end_sec": 15,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch71_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: नहीं दीदी, बात वो नहीं है। मैंने सच बताया था। अब जिसने मेरे साथ ये सब किया, उसी से… No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch71_s03",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "वेन, एक बार भी तुम कोई सबूत दिखा पाते तो बात अलग थी। जानते हो तुमने क्या खोया है? अपनी बहनों का भरोसा।",
+      "narration_hi": "वेन, एक बार भी तुम कोई सबूत दिखा पाते तो बात अलग थी। जानते हो तुमने क्या खोया है? अपनी बहनों का भरोसा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 15,
+      "end_sec": 25,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: वेन, एक बार भी तुम कोई सबूत दिखा पाते तो बात अलग थी। जानते हो तुमने क्या खोया है? अपनी बहनों का भरोसा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch71_s04",
+      "cast": [
+        "su_xinrou",
+        "su_wen"
+      ],
+      "action": "वेन चुप हुआ तो शिनरोउ मुस्कुराई। बचपन में भेड़िया आया वाली कहानी सुनी थी ना?",
+      "narration_hi": "वेन चुप हुआ तो शिनरोउ मुस्कुराई। बचपन में भेड़िया आया वाली कहानी सुनी थी ना?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 25,
+      "end_sec": 32,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_xinrou': 'left', 'su_wen': 'center'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: वेन चुप हुआ तो शिनरोउ मुस्कुराई। बचपन में भेड़िया आया वाली कहानी सुनी थी ना? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch71_s05",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "बार बार झूठा ख़तरा बताओगे तो असली मुसीबत में भी कोई यक़ीन नहीं करेगा।",
+      "narration_hi": "बार बार झूठा ख़तरा बताओगे तो असली मुसीबत में भी कोई यक़ीन नहीं करेगा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 32,
+      "end_sec": 38,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch71_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: बार बार झूठा ख़तरा बताओगे तो असली मुसीबत में भी कोई यक़ीन नहीं करेगा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch71_s06",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "बड़ी दीदी की छोड़ो, अब तो दूसरी और चौथी दीदी को भी लगता है तुम जानबूझकर झगड़ा करवाते हो।",
+      "narration_hi": "बड़ी दीदी की छोड़ो, अब तो दूसरी और चौथी दीदी को भी लगता है तुम जानबूझकर झगड़ा करवाते हो।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 38,
+      "end_sec": 46,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch71_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: बड़ी दीदी की छोड़ो, अब तो दूसरी और चौथी दीदी को भी लगता है तुम जानबूझकर झगड़ा करवाते हो। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch71_s07",
+      "cast": [
+        "su_xinrou",
+        "su_wen"
+      ],
+      "action": "एकाध शरारत हम हँसकर टाल देंगी। मगर रोज़ रोज़? क्या तुम चाहते हो हम तुम्हें इसी तरह याद रखें?",
+      "narration_hi": "एकाध शरारत हम हँसकर टाल देंगी। मगर रोज़ रोज़? क्या तुम चाहते हो हम तुम्हें इसी तरह याद रखें?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 46,
+      "end_sec": 54,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch71_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_xinrou': 'left', 'su_wen': 'center'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: एकाध शरारत हम हँसकर टाल देंगी। मगर रोज़ रोज़? क्या तुम चाहते हो हम तुम्हें इसी तरह याद रखें? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch71_s08",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "शॉन से माफ़ी माँगकर देखो। शायद तुम दोनों दोस्त बन जाओ। फिर भी उसने कुछ किया तो गलती साफ़ उसी की होगी।",
+      "narration_hi": "शॉन से माफ़ी माँगकर देखो। शायद तुम दोनों दोस्त बन जाओ। फिर भी उसने कुछ किया तो गलती साफ़ उसी की होगी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 54,
+      "end_sec": 63,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: शॉन से माफ़ी माँगकर देखो। शायद तुम दोनों दोस्त बन जाओ। फिर भी उसने कुछ किया तो गलती साफ़ उसी की होगी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch71_s09",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "उसे घर वापस लाने की ज़िद मेरी थी। मैंने वादा किया था कि यहाँ कोई उसे निशाना नहीं बनाएगा।",
+      "narration_hi": "उसे घर वापस लाने की ज़िद मेरी थी। मैंने वादा किया था कि यहाँ कोई उसे निशाना नहीं बनाएगा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 63,
+      "end_sec": 71,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch71_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: उसे घर वापस लाने की ज़िद मेरी थी। मैंने वादा किया था कि यहाँ कोई उसे निशाना नहीं बनाएगा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch71_s10",
+      "cast": [
+        "su_xinrou",
+        "su_wen"
+      ],
+      "action": "अब उसके सामने सिर उठाने में शर्म आती है। अपनी इस तीसरी दीदी की ख़ातिर बस एक बार झुक जाओ।",
+      "narration_hi": "अब उसके सामने सिर उठाने में शर्म आती है। अपनी इस तीसरी दीदी की ख़ातिर बस एक बार झुक जाओ।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 71,
+      "end_sec": 80,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_xinrou': 'left', 'su_wen': 'center'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: अब उसके सामने सिर उठाने में शर्म आती है। अपनी इस तीसरी दीदी की ख़ातिर बस एक बार झुक जाओ। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch71_s11",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "फिर वो मुझे उस वादे का ताना नहीं दे पाएगा। और मैं खुलकर तुम्हारा साथ दे पाऊँगी।",
+      "narration_hi": "फिर वो मुझे उस वादे का ताना नहीं दे पाएगा। और मैं खुलकर तुम्हारा साथ दे पाऊँगी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 80,
+      "end_sec": 87,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: फिर वो मुझे उस वादे का ताना नहीं दे पाएगा। और मैं खुलकर तुम्हारा साथ दे पाऊँगी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch71_s12",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन को हर बात समझ आई। मगर सिर झुकता भी तो कैसे? इस बार उसने शॉन को फँसाया ही नहीं था।",
+      "narration_hi": "वेन को हर बात समझ आई। मगर सिर झुकता भी तो कैसे? इस बार उसने शॉन को फँसाया ही नहीं था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 87,
+      "end_sec": 96,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: वेन को हर बात समझ आई। मगर सिर झुकता भी तो कैसे? इस बार उसने शॉन को फँसाया ही नहीं था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch71_s13",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "तीसरी दीदी तक को उस पर भरोसा नहीं था। मार भी मैं खाऊँ और माफ़ी भी मैं माँगूँ? ये कहाँ का इंसाफ़ है!",
+      "narration_hi": "तीसरी दीदी तक को उस पर भरोसा नहीं था। मार भी मैं खाऊँ और माफ़ी भी मैं माँगूँ? ये कहाँ का इंसाफ़ है!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 96,
+      "end_sec": 106,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, eye level portrait. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: तीसरी दीदी तक को उस पर भरोसा नहीं था। मार भी मैं खाऊँ और माफ़ी भी मैं माँगूँ? ये कहाँ का इंसाफ़ है! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch71_s14",
+      "cast": [
+        "su_wen",
+        "su_xinrou"
+      ],
+      "action": "मगर दीदी, इस बार सच में भैया ने ही… वेन! शिनरोउ की आवाज़ अचानक सख़्त हो गई।",
+      "narration_hi": "मगर दीदी, इस बार सच में भैया ने ही… वेन! शिनरोउ की आवाज़ अचानक सख़्त हो गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center",
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond",
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 106,
+      "end_sec": 113,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_wen': 'center', 'su_xinrou': 'left'}, {'su_wen': 'pale blue shirt blond', 'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: मगर दीदी, इस बार सच में भैया ने ही… वेन! शिनरोउ की आवाज़ अचानक सख़्त हो गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch71_s15",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "ग़लती मान लेने से कोई छोटा नहीं होता। बात शॉन की नहीं है। ये माफ़ी तुम्हारी बहनों को दिखनी चाहिए!",
+      "narration_hi": "ग़लती मान लेने से कोई छोटा नहीं होता। बात शॉन की नहीं है। ये माफ़ी तुम्हारी बहनों को दिखनी चाहिए!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_xinrou": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 113,
+      "end_sec": 122,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_xinrou': 'left'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: ग़लती मान लेने से कोई छोटा नहीं होता। बात शॉन की नहीं है। ये माफ़ी तुम्हारी बहनों को दिखनी चाहिए! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch71_s16",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन का विरोध होंठों पर ही रुक गया। उसके कानों में एक ही बात गूँज रही थी। बहनों को दिखनी चाहिए।",
+      "narration_hi": "वेन का विरोध होंठों पर ही रुक गया। उसके कानों में एक ही बात गूँज रही थी। बहनों को दिखनी चाहिए।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 122,
+      "end_sec": 131,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, eye level portrait. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: वेन का विरोध होंठों पर ही रुक गया। उसके कानों में एक ही बात गूँज रही थी। बहनों को दिखनी चाहिए। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch71_s17",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "शॉन के रहते सू परिवार का सब कुछ उसका नहीं हो सकता था। ऐसे में ज़्यादातर बहनों का साथ खोना उसे महँगा पड़ता।",
+      "narration_hi": "शॉन के रहते सू परिवार का सब कुछ उसका नहीं हो सकता था। ऐसे में ज़्यादातर बहनों का साथ खोना उसे महँगा पड़ता।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 131,
+      "end_sec": 141,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: शॉन के रहते सू परिवार का सब कुछ उसका नहीं हो सकता था। ऐसे में ज़्यादातर बहनों का साथ खोना उसे महँगा पड़ता। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch71_s18",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "पास बैठी शिनलान मन ही मन जल रही थीं। मेरा लाड़ला उस एहसानफ़रामोश से माफ़ी माँगे? उसकी इतनी हैसियत है?",
+      "narration_hi": "पास बैठी शिनलान मन ही मन जल रही थीं। मेरा लाड़ला उस एहसानफ़रामोश से माफ़ी माँगे? उसकी इतनी हैसियत है?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 141,
+      "end_sec": 150,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: पास बैठी शिनलान मन ही मन जल रही थीं। मेरा लाड़ला उस एहसानफ़रामोश से माफ़ी माँगे? उसकी इतनी हैसियत है? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch71_s19",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मगर चीमिंग को बेटी की बात जँच गई। बहनों ने मुँह मोड़ लिया तो वेन अपने दम पर इतनी बड़ी कंपनी कैसे सँभालेगा?",
+      "narration_hi": "मगर चीमिंग को बेटी की बात जँच गई। बहनों ने मुँह मोड़ लिया तो वेन अपने दम पर इतनी बड़ी कंपनी कैसे सँभालेगा?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 150,
+      "end_sec": 160,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, eye level portrait. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: मगर चीमिंग को बेटी की बात जँच गई। बहनों ने मुँह मोड़ लिया तो वेन अपने दम पर इतनी बड़ी कंपनी कैसे सँभालेगा? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch71_s20",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "बड़ी बेटी से अब उम्मीद नहीं थी। पाँचवीं का भी कोई भरोसा नहीं। मगर दूसरी और चौथी को तो साथ रखना ही होगा।",
+      "narration_hi": "बड़ी बेटी से अब उम्मीद नहीं थी। पाँचवीं का भी कोई भरोसा नहीं। मगर दूसरी और चौथी को तो साथ रखना ही होगा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 160,
+      "end_sec": 170,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: बड़ी बेटी से अब उम्मीद नहीं थी। पाँचवीं का भी कोई भरोसा नहीं। मगर दूसरी और चौथी को तो साथ रखना ही होगा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch71_s21",
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "वेन, अपनी दीदी की सुनो। बस माफ़ी ही तो माँगनी है। दो दिन से हर बात में तुम्हारा नाम आ रहा है। अब लोगों की राय बदलो।",
+      "narration_hi": "वेन, अपनी दीदी की सुनो। बस माफ़ी ही तो माँगनी है। दो दिन से हर बात में तुम्हारा नाम आ रहा है। अब लोगों की राय बदलो।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left",
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 170,
+      "end_sec": 181,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch71_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_qiming': 'far left', 'su_wen': 'center'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: वेन, अपनी दीदी की सुनो। बस माफ़ी ही तो माँगनी है। दो दिन से हर बात में तुम्हारा नाम आ रहा है। अब लोगों की राय बदलो। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch71_s22",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "बिल्कुल नहीं! मेरा बेटा उस कमबख़्त से क्यों… तभी चीमिंग को लगा जैसे किसी ने कहा, जंगली…",
+      "narration_hi": "बिल्कुल नहीं! मेरा बेटा उस कमबख़्त से क्यों… तभी चीमिंग को लगा जैसे किसी ने कहा, जंगली…",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 181,
+      "end_sec": 188,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, eye level portrait. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: बिल्कुल नहीं! मेरा बेटा उस कमबख़्त से क्यों… तभी चीमिंग को लगा जैसे किसी ने कहा, जंगली… No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch71_s23",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चुप रहो! चीमिंग ने झट अपने मुँह पर हाथ रखा और घबराकर इधर उधर देखा। शॉन तो वहाँ था ही नहीं।",
+      "narration_hi": "चुप रहो! चीमिंग ने झट अपने मुँह पर हाथ रखा और घबराकर इधर उधर देखा। शॉन तो वहाँ था ही नहीं।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 188,
+      "end_sec": 197,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: चुप रहो! चीमिंग ने झट अपने मुँह पर हाथ रखा और घबराकर इधर उधर देखा। शॉन तो वहाँ था ही नहीं। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch71_s24",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "क्या ये उनका वहम था? अरबों का कारोबार चलाने वाले चीमिंग एक लड़के के नाम से सहमने लगे थे। शर्म से उनका चेहरा तप उठा।",
+      "narration_hi": "क्या ये उनका वहम था? अरबों का कारोबार चलाने वाले चीमिंग एक लड़के के नाम से सहमने लगे थे। शर्म से उनका चेहरा तप उठा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 197,
+      "end_sec": 208,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch71_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: क्या ये उनका वहम था? अरबों का कारोबार चलाने वाले चीमिंग एक लड़के के नाम से सहमने लगे थे। शर्म से उनका चेहरा तप उठा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch71_s25",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "सारा गुस्सा पत्नी पर उतरा। कभी आगे की भी सोच लिया करो! बहनें ही वेन को नापसंद करने लगीं तो कल उसका हाथ कौन बँटाएगा?",
+      "narration_hi": "सारा गुस्सा पत्नी पर उतरा। कभी आगे की भी सोच लिया करो! बहनें ही वेन को नापसंद करने लगीं तो कल उसका हाथ कौन बँटाएगा?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 208,
+      "end_sec": 219,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch71_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_qiming': 'far left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: सारा गुस्सा पत्नी पर उतरा। कभी आगे की भी सोच लिया करो! बहनें ही वेन को नापसंद करने लगीं तो कल उसका हाथ कौन बँटाएगा? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch71_s26",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान ने पलटकर कहा, दोनों बातों का क्या लेना देना? मेरा बेटा अकेला भी कर सकता है!",
+      "narration_hi": "शिनलान ने पलटकर कहा, दोनों बातों का क्या लेना देना? मेरा बेटा अकेला भी कर सकता है!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 219,
+      "end_sec": 226,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: शिनलान ने पलटकर कहा, दोनों बातों का क्या लेना देना? मेरा बेटा अकेला भी कर सकता है! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch71_s27",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "तो ठीक है! उसे सबको नाराज़ करने दो। बड़ी बेटी अकेली काफ़ी थी, मगर उससे दूरियाँ बढ़ गईं। पाँचवीं से भी कोई आस नहीं।",
+      "narration_hi": "तो ठीक है! उसे सबको नाराज़ करने दो। बड़ी बेटी अकेली काफ़ी थी, मगर उससे दूरियाँ बढ़ गईं। पाँचवीं से भी कोई आस नहीं।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 226,
+      "end_sec": 236,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: तो ठीक है! उसे सबको नाराज़ करने दो। बड़ी बेटी अकेली काफ़ी थी, मगर उससे दूरियाँ बढ़ गईं। पाँचवीं से भी कोई आस नहीं। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch71_s28",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "दूसरी के पीछे तियानवांग की पूरी कानूनी टीम है। कल कंपनी किसी बड़े मुक़दमे में फँसी तो वही रिश्ते काम आएँगे।",
+      "narration_hi": "दूसरी के पीछे तियानवांग की पूरी कानूनी टीम है। कल कंपनी किसी बड़े मुक़दमे में फँसी तो वही रिश्ते काम आएँगे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 236,
+      "end_sec": 245,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, eye level portrait. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: दूसरी के पीछे तियानवांग की पूरी कानूनी टीम है। कल कंपनी किसी बड़े मुक़दमे में फँसी तो वही रिश्ते काम आएँगे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch71_s29",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "और चौथी? उसकी शोहरत हर साल बढ़ रही है। कंपनी को उसके नाम से ही इतना फ़ायदा होगा कि वेन की कई ग़लतियाँ ढक जाएँगी।",
+      "narration_hi": "और चौथी? उसकी शोहरत हर साल बढ़ रही है। कंपनी को उसके नाम से ही इतना फ़ायदा होगा कि वेन की कई ग़लतियाँ ढक जाएँगी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 245,
+      "end_sec": 256,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch71_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_qiming': 'far left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. no visible devices. Act through expression and gaze: और चौथी? उसकी शोहरत हर साल बढ़ रही है। कंपनी को उसके नाम से ही इतना फ़ायदा होगा कि वेन की कई ग़लतियाँ ढक जाएँगी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch71_s30",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "आज उसे झुकने मत दो। फिर हमारे जाने के बाद देखना, वो अकेले कितने साल कंपनी बचा पाता है!",
+      "narration_hi": "आज उसे झुकने मत दो। फिर हमारे जाने के बाद देखना, वो अकेले कितने साल कंपनी बचा पाता है!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_qiming": "far left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 256,
+      "end_sec": 264,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch71_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, medium two shot. Only {'su_qiming': 'far left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: आज उसे झुकने मत दो। फिर हमारे जाने के बाद देखना, वो अकेले कितने साल कंपनी बचा पाता है! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch71_s31",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान सन्न रह गईं। ख़ुद अमीर घर में पली थीं। मन नहीं माना, मगर अकेले पड़ जाने की क़ीमत जानती थीं।",
+      "narration_hi": "शिनलान सन्न रह गईं। ख़ुद अमीर घर में पली थीं। मन नहीं माना, मगर अकेले पड़ जाने की क़ीमत जानती थीं।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 264,
+      "end_sec": 273,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, eye level portrait. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: शिनलान सन्न रह गईं। ख़ुद अमीर घर में पली थीं। मन नहीं माना, मगर अकेले पड़ जाने की क़ीमत जानती थीं। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch71_s32",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "आख़िर वेन ने सिर झुका दिया। माँ, पापा, मेरे लिए मत लड़िए। मैं माफ़ी माँग लूँगा।",
+      "narration_hi": "आख़िर वेन ने सिर झुका दिया। माँ, पापा, मेरे लिए मत लड़िए। मैं माफ़ी माँग लूँगा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835.html",
+      "camera": "three quarter medium",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "no visible devices",
+      "start_sec": 273,
+      "end_sec": 280,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch71_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, three quarter medium. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. no visible devices. Act through expression and gaze: आख़िर वेन ने सिर झुका दिया। माँ, पापा, मेरे लिए मत लड़िए। मैं माफ़ी माँग लूँगा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch71_s33",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "बेटे की समझदारी पर शिनलान का दिल भर आया। मगर शॉन ने इसका फ़ायदा उठाया तो मैं उसे छोड़ूँगी नहीं!",
+      "narration_hi": "बेटे की समझदारी पर शिनलान का दिल भर आया। मगर शॉन ने इसका फ़ायदा उठाया तो मैं उसे छोड़ूँगी नहीं!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge cream sofa",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "no visible devices",
+      "start_sec": 280,
+      "end_sec": 289,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. Su lounge cream sofa, tight reaction. Only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse short waves'}. no visible devices. Act through expression and gaze: बेटे की समझदारी पर शिनलान का दिल भर आया। मगर शॉन ने इसका फ़ायदा उठाया तो मैं उसे छोड़ूँगी नहीं! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch71_s34",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "उधर चौथी मंज़िल पर मुयान ने पूछा, शॉन, उस रात अचानक कहाँ चले गए थे? बाइनियन कह रही थी, घर से निकाले जाते ही तुम्हें मुक्ति मिल जाती।",
+      "narration_hi": "उधर चौथी मंज़िल पर मुयान ने पूछा, शॉन, उस रात अचानक कहाँ चले गए थे? बाइनियन कह रही थी, घर से निकाले जाते ही तुम्हें मुक्ति मिल जाती।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone in Shaun hand, dark display",
+      "start_sec": 289,
+      "end_sec": 301,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch71_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, medium two shot. Only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. phone in Shaun hand, dark display. Act through expression and gaze: उधर चौथी मंज़िल पर मुयान ने पूछा, शॉन, उस रात अचानक कहाँ चले गए थे? बाइनियन कह रही थी, घर से निकाले जाते ही तुम्हें मुक्ति मिल जाती। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch71_s35",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "कहीं तुम सच में किसी और दुनिया से तो नहीं आए हो?",
+      "narration_hi": "कहीं तुम सच में किसी और दुनिया से तो नहीं आए हो?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "three quarter medium",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 301,
+      "end_sec": 307,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch71_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, three quarter medium. Only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. no visible devices. Act through expression and gaze: कहीं तुम सच में किसी और दुनिया से तो नहीं आए हो? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch71_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन बोला, अरे नहीं! अँधेरे में निकलते वक़्त फव्वारे के हौज़ में गिर गया था। बेहोश हुआ तो रात वहीं गुज़र गई।",
+      "narration_hi": "शॉन बोला, अरे नहीं! अँधेरे में निकलते वक़्त फव्वारे के हौज़ में गिर गया था। बेहोश हुआ तो रात वहीं गुज़र गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone in Shaun hand, dark display",
+      "start_sec": 307,
+      "end_sec": 316,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, tight reaction. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone in Shaun hand, dark display. Act through expression and gaze: शॉन बोला, अरे नहीं! अँधेरे में निकलते वक़्त फव्वारे के हौज़ में गिर गया था। बेहोश हुआ तो रात वहीं गुज़र गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch71_s37",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "फव्वारा? मगर हमने तो… मुयान को याद आया। सब जगह ढूँढ़ा था, बस किसी ने हौज़ में नहीं झाँका था।",
+      "narration_hi": "फव्वारा? मगर हमने तो… मुयान को याद आया। सब जगह ढूँढ़ा था, बस किसी ने हौज़ में नहीं झाँका था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "no visible devices",
+      "start_sec": 316,
+      "end_sec": 325,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, eye level portrait. Only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. no visible devices. Act through expression and gaze: फव्वारा? मगर हमने तो… मुयान को याद आया। सब जगह ढूँढ़ा था, बस किसी ने हौज़ में नहीं झाँका था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch71_s38",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "गर्मी थी, वरना ठंड से मर जाता। भीगे कपड़ों में बुरा हाल था। बैठक से फ़ोन उठाकर निकल गया और तुम्हारे माँ बाप ने मेरी मौत की ख़बर फैला दी!",
+      "narration_hi": "गर्मी थी, वरना ठंड से मर जाता। भीगे कपड़ों में बुरा हाल था। बैठक से फ़ोन उठाकर निकल गया और तुम्हारे माँ बाप ने मेरी मौत की ख़बर फैला दी!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "three quarter medium",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone in Shaun hand, dark display",
+      "start_sec": 325,
+      "end_sec": 338,
+      "target_duration_sec": 13,
+      "image_path": "scenes/ch71_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, three quarter medium. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. phone in Shaun hand, dark display. Act through expression and gaze: गर्मी थी, वरना ठंड से मर जाता। भीगे कपड़ों में बुरा हाल था। बैठक से फ़ोन उठाकर निकल गया और तुम्हारे माँ बाप ने मेरी मौत की ख़बर फैला दी! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch71_s39",
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "बाइनियन ने उसके हाथ से फ़ोन झपट लिया। दीदी, ये तो वही है जो बैठक में नहीं मिला था! माँ पापा ने इसे नहीं फेंका था।",
+      "narration_hi": "बाइनियन ने उसके हाथ से फ़ोन झपट लिया। दीदी, ये तो वही है जो बैठक में नहीं मिला था! माँ पापा ने इसे नहीं फेंका था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_bainian": "center",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "Bainian takes phone, screen hidden",
+      "start_sec": 338,
+      "end_sec": 349,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch71_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, medium two shot. Only {'su_bainian': 'center', 'su_xun': 'left'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xun': 'black hoodie, mole under anatomical left eye'}. Bainian takes phone, screen hidden. Act through expression and gaze: बाइनियन ने उसके हाथ से फ़ोन झपट लिया। दीदी, ये तो वही है जो बैठक में नहीं मिला था! माँ पापा ने इसे नहीं फेंका था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch71_s40",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "मुयान बोली, तो बस ग़लतफ़हमी थी? शॉन हँसा। और क्या? मेरे पास कोई जादुई ताक़त है जो दुनिया बदल लूँगा?",
+      "narration_hi": "मुयान बोली, तो बस ग़लतफ़हमी थी? शॉन हँसा। और क्या? मेरे पास कोई जादुई ताक़त है जो दुनिया बदल लूँगा?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no visible devices",
+      "start_sec": 349,
+      "end_sec": 358,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, medium two shot. Only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. no visible devices. Act through expression and gaze: मुयान बोली, तो बस ग़लतफ़हमी थी? शॉन हँसा। और क्या? मेरे पास कोई जादुई ताक़त है जो दुनिया बदल लूँगा? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch71_s41",
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "बाइनियन ने पूछा, तो सबको बताया क्यों नहीं? घर छोड़कर क्यों भागे? शॉन भड़क गया। भागा कौन था?",
+      "narration_hi": "बाइनियन ने पूछा, तो सबको बताया क्यों नहीं? घर छोड़कर क्यों भागे? शॉन भड़क गया। भागा कौन था?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_bainian": "center",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "phone held low by Bainian",
+      "start_sec": 358,
+      "end_sec": 366,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch71_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, medium two shot. Only {'su_bainian': 'center', 'su_xun': 'left'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xun': 'black hoodie, mole under anatomical left eye'}. phone held low by Bainian. Act through expression and gaze: बाइनियन ने पूछा, तो सबको बताया क्यों नहीं? घर छोड़कर क्यों भागे? शॉन भड़क गया। भागा कौन था? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch71_s42",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अभी निकाला और अभी दुम हिलाता लौट आता? मेरी भी इज़्ज़त है! शिनरोउ पीछे नहीं पड़ती तो कौन आता इस घर में!",
+      "narration_hi": "अभी निकाला और अभी दुम हिलाता लौट आता? मेरी भी इज़्ज़त है! शिनरोउ पीछे नहीं पड़ती तो कौन आता इस घर में!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no visible devices",
+      "start_sec": 366,
+      "end_sec": 375,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, tight reaction. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no visible devices. Act through expression and gaze: अभी निकाला और अभी दुम हिलाता लौट आता? मेरी भी इज़्ज़त है! शिनरोउ पीछे नहीं पड़ती तो कौन आता इस घर में! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch71_s43",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "फिर भी बाइनियन को बात खटकी। लौट आए तो रोज़ हंगामा क्यों करते हैं? क्या ज़रा भी नाइंसाफ़ी बर्दाश्त नहीं होती?",
+      "narration_hi": "फिर भी बाइनियन को बात खटकी। लौट आए तो रोज़ हंगामा क्यों करते हैं? क्या ज़रा भी नाइंसाफ़ी बर्दाश्त नहीं होती?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "phone held low by Bainian",
+      "start_sec": 375,
+      "end_sec": 384,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch71_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, eye level portrait. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. phone held low by Bainian. Act through expression and gaze: फिर भी बाइनियन को बात खटकी। लौट आए तो रोज़ हंगामा क्यों करते हैं? क्या ज़रा भी नाइंसाफ़ी बर्दाश्त नहीं होती? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch71_s44",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "तभी दस्तक हुई। शिनरोउ दरवाज़ा खोलकर अंदर आई। अच्छा हुआ सब यहीं हो। नीचे चलो। शॉन, तुम भी। वेन सबसे माफ़ी माँगना चाहता है, ख़ासकर तुमसे।",
+      "narration_hi": "तभी दस्तक हुई। शिनरोउ दरवाज़ा खोलकर अंदर आई। अच्छा हुआ सब यहीं हो। नीचे चलो। शॉन, तुम भी। वेन सबसे माफ़ी माँगना चाहता है, ख़ासकर तुमसे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "three quarter medium",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_xinrou": "door right"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "no visible devices",
+      "start_sec": 384,
+      "end_sec": 395,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch71_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, three quarter medium. Only {'su_xinrou': 'door right'}, {'su_xinrou': 'navy jacket chestnut low bun'}. no visible devices. Act through expression and gaze: तभी दस्तक हुई। शिनरोउ दरवाज़ा खोलकर अंदर आई। अच्छा हुआ सब यहीं हो। नीचे चलो। शॉन, तुम भी। वेन सबसे माफ़ी माँगना चाहता है, ख़ासकर तुमसे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch71_s45",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन हक्का बक्का रह गया। क्या? रोज़ मुसीबत वो झेल रहा है, और माफ़ी मुझसे माँगेगा? सारी मुसीबत की जड़ तो मैं हूँ!",
+      "narration_hi": "शॉन हक्का बक्का रह गया। क्या? रोज़ मुसीबत वो झेल रहा है, और माफ़ी मुझसे माँगेगा? सारी मुसीबत की जड़ तो मैं हूँ!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414835_2.html",
+      "camera": "tight reaction",
+      "geography": "fourth floor bedroom, window left taupe headboard right",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no visible devices",
+      "start_sec": 395,
+      "end_sec": 405,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch71_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, daylight left. fourth floor bedroom, window left taupe headboard right, tight reaction. Only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no visible devices. Act through expression and gaze: शॉन हक्का बक्का रह गया। क्या? रोज़ मुसीबत वो झेल रहा है, और माफ़ी मुझसे माँगेगा? सारी मुसीबत की जड़ तो मैं हूँ! No lettering, extras, flashbacks or thought inserts."
+    }
+  ]
+}

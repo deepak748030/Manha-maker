@@ -1,0 +1,1406 @@
+{
+  "chapter": 73,
+  "title": "Tang Shuyu Ki Phir Se Minnat",
+  "source": [
+    "https://www.shuhaige.net/362440/125414840.html",
+    "https://www.shuhaige.net/362440/125414840_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 342,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional; Dinner questioner inferred, not named.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch73_s01",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "लो, भूत भी आ गया! शॉन के चेहरे से हँसी गायब हो गई।",
+      "narration_hi": "लो, भूत भी आ गया! शॉन के चेहरे से हँसी गायब हो गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: लो, भूत भी आ गया! शॉन के चेहरे से हँसी गायब हो गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch73_s02",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "सामने थी तांग शूयू। कई दिनों से वो इसी मुलाक़ात के इंतज़ार में थी।",
+      "narration_hi": "सामने थी तांग शूयू। कई दिनों से वो इसी मुलाक़ात के इंतज़ार में थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 6,
+      "end_sec": 12,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: सामने थी तांग शूयू। कई दिनों से वो इसी मुलाक़ात के इंतज़ार में थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch73_s03",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "घर में पहरा ढीला हुआ तो उसे समझ आया, दादाजी की कोशिश नाकाम रही।",
+      "narration_hi": "घर में पहरा ढीला हुआ तो उसे समझ आया, दादाजी की कोशिश नाकाम रही।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 12,
+      "end_sec": 18,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: घर में पहरा ढीला हुआ तो उसे समझ आया, दादाजी की कोशिश नाकाम रही। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch73_s04",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "अब सचमुच उसकी शादी घर में काम करने वाले के बेटे से करा दी जाएगी।",
+      "narration_hi": "अब सचमुच उसकी शादी घर में काम करने वाले के बेटे से करा दी जाएगी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 18,
+      "end_sec": 25,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: अब सचमुच उसकी शादी घर में काम करने वाले के बेटे से करा दी जाएगी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch73_s05",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "पिछली बार वो चुपके से निकली भी थी, मगर तब तक शॉन जा चुका था।",
+      "narration_hi": "पिछली बार वो चुपके से निकली भी थी, मगर तब तक शॉन जा चुका था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 25,
+      "end_sec": 32,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: पिछली बार वो चुपके से निकली भी थी, मगर तब तक शॉन जा चुका था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch73_s06",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "इस बार उसके गू परिवार के यहाँ पहुँचते ही शूयू को ख़बर मिल गई थी।",
+      "narration_hi": "इस बार उसके गू परिवार के यहाँ पहुँचते ही शूयू को ख़बर मिल गई थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 32,
+      "end_sec": 39,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: इस बार उसके गू परिवार के यहाँ पहुँचते ही शूयू को ख़बर मिल गई थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch73_s07",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "इलाज के लिए मना लिया तो सज़ा कैसी? उल्टे पूरा परिवार उसकी तारीफ़ करेगा!",
+      "narration_hi": "इलाज के लिए मना लिया तो सज़ा कैसी? उल्टे पूरा परिवार उसकी तारीफ़ करेगा!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 39,
+      "end_sec": 45,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: इलाज के लिए मना लिया तो सज़ा कैसी? उल्टे पूरा परिवार उसकी तारीफ़ करेगा! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch73_s08",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने टोका, अकेले अकेले किस बात पर हँस रही हो?",
+      "narration_hi": "शॉन ने टोका, अकेले अकेले किस बात पर हँस रही हो?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 45,
+      "end_sec": 50,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch73_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: शॉन ने टोका, अकेले अकेले किस बात पर हँस रही हो? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch73_s09",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "शूयू होश में आई और सीधे हुक्म दिया। शॉन, जाकर मेरे दादाजी का इलाज करो।",
+      "narration_hi": "शूयू होश में आई और सीधे हुक्म दिया। शॉन, जाकर मेरे दादाजी का इलाज करो।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 50,
+      "end_sec": 57,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू होश में आई और सीधे हुक्म दिया। शॉन, जाकर मेरे दादाजी का इलाज करो। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch73_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन को हँसी आ गई। मदद माँगने का ये कौन सा तरीक़ा है?",
+      "narration_hi": "शॉन को हँसी आ गई। मदद माँगने का ये कौन सा तरीक़ा है?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 57,
+      "end_sec": 63,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: शॉन को हँसी आ गई। मदद माँगने का ये कौन सा तरीक़ा है? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch73_s11",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "नहीं करूँगा। इतना कहकर वो वापस मुड़ गया। शूयू के सारे सपने टूट गए।",
+      "narration_hi": "नहीं करूँगा। इतना कहकर वो वापस मुड़ गया। शूयू के सारे सपने टूट गए।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 63,
+      "end_sec": 69,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: नहीं करूँगा। इतना कहकर वो वापस मुड़ गया। शूयू के सारे सपने टूट गए। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch73_s12",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "रुको! मैंने कहा रुको! सुनाई नहीं देता क्या?",
+      "narration_hi": "रुको! मैंने कहा रुको! सुनाई नहीं देता क्या?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 69,
+      "end_sec": 73,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch73_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: रुको! मैंने कहा रुको! सुनाई नहीं देता क्या? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch73_s13",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने पलटकर भी नहीं देखा। तुम होती कौन हो मुझे रोकने वाली?",
+      "narration_hi": "शॉन ने पलटकर भी नहीं देखा। तुम होती कौन हो मुझे रोकने वाली?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 73,
+      "end_sec": 79,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: शॉन ने पलटकर भी नहीं देखा। तुम होती कौन हो मुझे रोकने वाली? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch73_s14",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "कितनी बदतमीज़ी है! शूयू पैर पटकती हुई उसके पीछे भागी।",
+      "narration_hi": "कितनी बदतमीज़ी है! शूयू पैर पटकती हुई उसके पीछे भागी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 79,
+      "end_sec": 84,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch73_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: कितनी बदतमीज़ी है! शूयू पैर पटकती हुई उसके पीछे भागी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch73_s15",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "गू साहब के पैरों में कुछ ही दिनों में कितना सुधार हुआ था। फिर उसके दादाजी को क्यों नहीं बचाता?",
+      "narration_hi": "गू साहब के पैरों में कुछ ही दिनों में कितना सुधार हुआ था। फिर उसके दादाजी को क्यों नहीं बचाता?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 84,
+      "end_sec": 93,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch73_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: गू साहब के पैरों में कुछ ही दिनों में कितना सुधार हुआ था। फिर उसके दादाजी को क्यों नहीं बचाता? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch73_s16",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "शॉन, पैसे दूँगी! जितने चाहो उतने!",
+      "narration_hi": "शॉन, पैसे दूँगी! जितने चाहो उतने!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 93,
+      "end_sec": 97,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch73_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शॉन, पैसे दूँगी! जितने चाहो उतने! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch73_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "ठीक है, पाँच हज़ार करोड़ युआन।",
+      "narration_hi": "ठीक है, पाँच हज़ार करोड़ युआन।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 97,
+      "end_sec": 101,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch73_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: ठीक है, पाँच हज़ार करोड़ युआन। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch73_s18",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "शूयू की आँखें फैल गईं। इससे अच्छा डाका डालो! शॉन बोला, वहाँ इतनी जल्दी इतना पैसा कहाँ मिलेगा?",
+      "narration_hi": "शूयू की आँखें फैल गईं। इससे अच्छा डाका डालो! शॉन बोला, वहाँ इतनी जल्दी इतना पैसा कहाँ मिलेगा?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 101,
+      "end_sec": 109,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch73_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू की आँखें फैल गईं। इससे अच्छा डाका डालो! शॉन बोला, वहाँ इतनी जल्दी इतना पैसा कहाँ मिलेगा? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch73_s19",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "वो गुस्से से काँपने लगी। आज तक किसी ने उससे ऐसे बात नहीं की थी।",
+      "narration_hi": "वो गुस्से से काँपने लगी। आज तक किसी ने उससे ऐसे बात नहीं की थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 109,
+      "end_sec": 116,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: वो गुस्से से काँपने लगी। आज तक किसी ने उससे ऐसे बात नहीं की थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch73_s20",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "अब समझी, वो जानबूझकर उसे चिढ़ा रहा था। तुम्हें दस करोड़ चाहिए थे ना?",
+      "narration_hi": "अब समझी, वो जानबूझकर उसे चिढ़ा रहा था। तुम्हें दस करोड़ चाहिए थे ना?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 116,
+      "end_sec": 122,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: अब समझी, वो जानबूझकर उसे चिढ़ा रहा था। तुम्हें दस करोड़ चाहिए थे ना? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch73_s21",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "मेरे दादाजी को ठीक कर दो, वो सौ करोड़ भी दे देंगे!",
+      "narration_hi": "मेरे दादाजी को ठीक कर दो, वो सौ करोड़ भी दे देंगे!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 122,
+      "end_sec": 128,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: मेरे दादाजी को ठीक कर दो, वो सौ करोड़ भी दे देंगे! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch73_s22",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "और तुम? मुझसे मदद तुम्हें चाहिए। अपनी तरफ़ से क्या दोगी?",
+      "narration_hi": "और तुम? मुझसे मदद तुम्हें चाहिए। अपनी तरफ़ से क्या दोगी?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 128,
+      "end_sec": 133,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch73_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: और तुम? मुझसे मदद तुम्हें चाहिए। अपनी तरफ़ से क्या दोगी? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch73_s23",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "शूयू बोली, पापा या दादाजी के पैसे काफ़ी नहीं हैं? शॉन ने सिर हिलाया। एहसान तुम लोगी और पैसे कोई और देगा?",
+      "narration_hi": "शूयू बोली, पापा या दादाजी के पैसे काफ़ी नहीं हैं? शॉन ने सिर हिलाया। एहसान तुम लोगी और पैसे कोई और देगा?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 133,
+      "end_sec": 142,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch73_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू बोली, पापा या दादाजी के पैसे काफ़ी नहीं हैं? शॉन ने सिर हिलाया। एहसान तुम लोगी और पैसे कोई और देगा? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch73_s24",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "क्या फ़र्क पड़ता है? इलाज करोगे या नहीं?",
+      "narration_hi": "क्या फ़र्क पड़ता है? इलाज करोगे या नहीं?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 142,
+      "end_sec": 146,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch73_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: क्या फ़र्क पड़ता है? इलाज करोगे या नहीं? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch73_s25",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "पाँच हज़ार करोड़ में। शूयू चिल्लाई, सपने देखो! शॉन बोला, फिर तुम भी देखती रहो।",
+      "narration_hi": "पाँच हज़ार करोड़ में। शूयू चिल्लाई, सपने देखो! शॉन बोला, फिर तुम भी देखती रहो।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 146,
+      "end_sec": 153,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: पाँच हज़ार करोड़ में। शूयू चिल्लाई, सपने देखो! शॉन बोला, फिर तुम भी देखती रहो। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch73_s26",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "शूयू के पैर जैसे जम गए। वही पुराना डर लौट आया।",
+      "narration_hi": "शूयू के पैर जैसे जम गए। वही पुराना डर लौट आया।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 153,
+      "end_sec": 158,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch73_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू के पैर जैसे जम गए। वही पुराना डर लौट आया। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch73_s27",
+      "cast": [
+        "gu_qingwan",
+        "tang_shuyu"
+      ],
+      "action": "चिंगवान ने निराश होकर कहा, शूयू, तुम्हें इतना लाड़ मिला कि विनती और हुक्म में फ़र्क भूल गई?",
+      "narration_hi": "चिंगवान ने निराश होकर कहा, शूयू, तुम्हें इतना लाड़ मिला कि विनती और हुक्म में फ़र्क भूल गई?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "gu_qingwan": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "cream business suit",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 158,
+      "end_sec": 166,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch73_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'gu_qingwan': 'left', 'tang_shuyu': 'right'}, {'gu_qingwan': 'cream business suit', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: चिंगवान ने निराश होकर कहा, शूयू, तुम्हें इतना लाड़ मिला कि विनती और हुक्म में फ़र्क भूल गई? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch73_s28",
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "तुम्हारे दादाजी तक को इसके सामने हाथ जोड़ने पड़े थे।",
+      "narration_hi": "तुम्हारे दादाजी तक को इसके सामने हाथ जोड़ने पड़े थे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "eye level portrait",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "cream business suit"
+      },
+      "props": "no devices",
+      "start_sec": 166,
+      "end_sec": 171,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch73_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, eye level portrait. Only {'gu_qingwan': 'center'}, {'gu_qingwan': 'cream business suit'}. no devices. Act through expression and gaze: तुम्हारे दादाजी तक को इसके सामने हाथ जोड़ने पड़े थे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch73_s29",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "शूयू को अपनी भूल समझ आई। फिर से उसका घमंड बीच में आ गया था। माफ़ करना, मैं ग़लत बोल गई।",
+      "narration_hi": "शूयू को अपनी भूल समझ आई। फिर से उसका घमंड बीच में आ गया था। माफ़ करना, मैं ग़लत बोल गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 171,
+      "end_sec": 180,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch73_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू को अपनी भूल समझ आई। फिर से उसका घमंड बीच में आ गया था। माफ़ करना, मैं ग़लत बोल गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch73_s30",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "शॉन, प्लीज़ दादाजी को बचा लो। इतनी बड़ी रक़म पर भी घरवाले विचार करेंगे।",
+      "narration_hi": "शॉन, प्लीज़ दादाजी को बचा लो। इतनी बड़ी रक़म पर भी घरवाले विचार करेंगे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 180,
+      "end_sec": 186,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शॉन, प्लीज़ दादाजी को बचा लो। इतनी बड़ी रक़म पर भी घरवाले विचार करेंगे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch73_s31",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "तुम जैसे चाहो गुस्सा निकाल लो। ये कहते हुए वो घुटनों पर बैठ गई।",
+      "narration_hi": "तुम जैसे चाहो गुस्सा निकाल लो। ये कहते हुए वो घुटनों पर बैठ गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 186,
+      "end_sec": 192,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch73_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: तुम जैसे चाहो गुस्सा निकाल लो। ये कहते हुए वो घुटनों पर बैठ गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch73_s32",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने हाथ पीछे बाँध लिए। दूर देखते हुए बोला, देवी, हमारा साथ क़िस्मत में नहीं है।",
+      "narration_hi": "शॉन ने हाथ पीछे बाँध लिए। दूर देखते हुए बोला, देवी, हमारा साथ क़िस्मत में नहीं है।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 192,
+      "end_sec": 199,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: शॉन ने हाथ पीछे बाँध लिए। दूर देखते हुए बोला, देवी, हमारा साथ क़िस्मत में नहीं है। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch73_s33",
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "शूयू ने धूप में खड़े शॉन को देखा। उसके चेहरे पर रहम का नाम नहीं था।",
+      "narration_hi": "शूयू ने धूप में खड़े शॉन को देखा। उसके चेहरे पर रहम का नाम नहीं था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 199,
+      "end_sec": 206,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch73_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'tang_shuyu': 'center'}, {'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू ने धूप में खड़े शॉन को देखा। उसके चेहरे पर रहम का नाम नहीं था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch73_s34",
+      "cast": [
+        "su_xun",
+        "tang_shuyu"
+      ],
+      "action": "वो उसके पैर पकड़कर गिड़गिड़ाई। मैं हर शर्त मान लूँगी! शॉन ने उसे पैर से हटाया और एक तरफ़ चला गया।",
+      "narration_hi": "वो उसके पैर पकड़कर गिड़गिड़ाई। मैं हर शर्त मान लूँगी! शॉन ने उसे पैर से हटाया और एक तरफ़ चला गया।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 206,
+      "end_sec": 215,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch73_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'tang_shuyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: वो उसके पैर पकड़कर गिड़गिड़ाई। मैं हर शर्त मान लूँगी! शॉन ने उसे पैर से हटाया और एक तरफ़ चला गया। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch73_s35",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन थोड़ा बहुत भाग्य पढ़ना जानता था। उसे लगता था कि शूयू के कारण उसके अपने ही मुसीबत में पड़ेंगे।",
+      "narration_hi": "शॉन थोड़ा बहुत भाग्य पढ़ना जानता था। उसे लगता था कि शूयू के कारण उसके अपने ही मुसीबत में पड़ेंगे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 215,
+      "end_sec": 224,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch73_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: शॉन थोड़ा बहुत भाग्य पढ़ना जानता था। उसे लगता था कि शूयू के कारण उसके अपने ही मुसीबत में पड़ेंगे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch73_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तांग शानहे को कभी वो ख़ुशक़िस्मत मानता था। मदद भी करनी चाही थी। अब परिवार की अपनी बिगाड़ी हुई बेटी ही उन्हें भारी पड़ रही थी।",
+      "narration_hi": "तांग शानहे को कभी वो ख़ुशक़िस्मत मानता था। मदद भी करनी चाही थी। अब परिवार की अपनी बिगाड़ी हुई बेटी ही उन्हें भारी पड़ रही थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 224,
+      "end_sec": 235,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch73_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: तांग शानहे को कभी वो ख़ुशक़िस्मत मानता था। मदद भी करनी चाही थी। अब परिवार की अपनी बिगाड़ी हुई बेटी ही उन्हें भारी पड़ रही थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch73_s37",
+      "cast": [
+        "gu_qingwan",
+        "tang_shuyu"
+      ],
+      "action": "शूयू चिंगवान के पैरों तक पहुँची। आंटी, आप समझाइए ना! नौकर के बेटे से शादी हुई तो मेरी ज़िंदगी बर्बाद हो जाएगी। चिंगवान बोली, तुम किसी से ऊँची नहीं हो। मैं मदद नहीं कर सकती।",
+      "narration_hi": "शूयू चिंगवान के पैरों तक पहुँची। आंटी, आप समझाइए ना! नौकर के बेटे से शादी हुई तो मेरी ज़िंदगी बर्बाद हो जाएगी। चिंगवान बोली, तुम किसी से ऊँची नहीं हो। मैं मदद नहीं कर सकती।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "gu_qingwan": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "cream business suit",
+        "tang_shuyu": "dusty pink day dress"
+      },
+      "props": "no devices",
+      "start_sec": 235,
+      "end_sec": 250,
+      "target_duration_sec": 15,
+      "image_path": "scenes/ch73_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'gu_qingwan': 'left', 'tang_shuyu': 'right'}, {'gu_qingwan': 'cream business suit', 'tang_shuyu': 'dusty pink day dress'}. no devices. Act through expression and gaze: शूयू चिंगवान के पैरों तक पहुँची। आंटी, आप समझाइए ना! नौकर के बेटे से शादी हुई तो मेरी ज़िंदगी बर्बाद हो जाएगी। चिंगवान बोली, तुम किसी से ऊँची नहीं हो। मैं मदद नहीं कर सकती। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch73_s38",
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "लौट जाओ। और ज़िद की तो दादाजी की बची खुची उम्मीद भी चली जाएगी। दोनों चल दिए और शूयू वहीं घुटनों पर बैठी रह गई।",
+      "narration_hi": "लौट जाओ। और ज़िद की तो दादाजी की बची खुची उम्मीद भी चली जाएगी। दोनों चल दिए और शूयू वहीं घुटनों पर बैठी रह गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "three quarter medium",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "cream business suit"
+      },
+      "props": "no devices",
+      "start_sec": 250,
+      "end_sec": 261,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch73_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, three quarter medium. Only {'gu_qingwan': 'center'}, {'gu_qingwan': 'cream business suit'}. no devices. Act through expression and gaze: लौट जाओ। और ज़िद की तो दादाजी की बची खुची उम्मीद भी चली जाएगी। दोनों चल दिए और शूयू वहीं घुटनों पर बैठी रह गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch73_s39",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन को तांग परिवार की दोहरी चाल पसंद नहीं थी। वेन के साथ उनका सौदा अब भी जारी था।",
+      "narration_hi": "शॉन को तांग परिवार की दोहरी चाल पसंद नहीं थी। वेन के साथ उनका सौदा अब भी जारी था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "tight reaction",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "no devices",
+      "start_sec": 261,
+      "end_sec": 269,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch73_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, tight reaction. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. no devices. Act through expression and gaze: शॉन को तांग परिवार की दोहरी चाल पसंद नहीं थी। वेन के साथ उनका सौदा अब भी जारी था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch73_s40",
+      "cast": [
+        "su_xun",
+        "gu_qingwan"
+      ],
+      "action": "चिंगवान ने पूछा, अब यहाँ नहीं रुकोगे? शिनरोउ की वजह से? शॉन हँसा। उसकी वजह से क्यों? मेरा कुछ काम बाक़ी है। मिलने आता रहूँगा।",
+      "narration_hi": "चिंगवान ने पूछा, अब यहाँ नहीं रुकोगे? शिनरोउ की वजह से? शॉन हँसा। उसकी वजह से क्यों? मेरा कुछ काम बाक़ी है। मिलने आता रहूँगा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "medium two shot",
+      "geography": "Gu villa garden path, sunlight left",
+      "positions": {
+        "su_xun": "left",
+        "gu_qingwan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "gu_qingwan": "cream business suit"
+      },
+      "props": "no devices",
+      "start_sec": 269,
+      "end_sec": 280,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch73_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Gu villa garden path, sunlight left, medium two shot. Only {'su_xun': 'left', 'gu_qingwan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'gu_qingwan': 'cream business suit'}. no devices. Act through expression and gaze: चिंगवान ने पूछा, अब यहाँ नहीं रुकोगे? शिनरोउ की वजह से? शॉन हँसा। उसकी वजह से क्यों? मेरा कुछ काम बाक़ी है। मिलने आता रहूँगा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch73_s41",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "दोपहर के खाने का न्योता भी ठुकराकर शॉन सीधे एक इंटरनेट कैफ़े पहुँचा। इसी सौदे से तो सू कंपनी फिर सँभल सकती थी।",
+      "narration_hi": "दोपहर के खाने का न्योता भी ठुकराकर शॉन सीधे एक इंटरनेट कैफ़े पहुँचा। इसी सौदे से तो सू कंपनी फिर सँभल सकती थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "three quarter medium",
+      "geography": "internet cafe, monitor glow",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "monitor back only",
+      "start_sec": 280,
+      "end_sec": 290,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch73_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. internet cafe, monitor glow, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. monitor back only. Act through expression and gaze: दोपहर के खाने का न्योता भी ठुकराकर शॉन सीधे एक इंटरनेट कैफ़े पहुँचा। इसी सौदे से तो सू कंपनी फिर सँभल सकती थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch73_s42",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जाँचने पर पता चला, तांग परिवार ने तो और पैसे लगा दिए थे! शॉन मुस्कुराया। ग़लत आदमी पर दाँव लगाया है। वेन में इतनी क़ाबिलियत नहीं है।",
+      "narration_hi": "जाँचने पर पता चला, तांग परिवार ने तो और पैसे लगा दिए थे! शॉन मुस्कुराया। ग़लत आदमी पर दाँव लगाया है। वेन में इतनी क़ाबिलियत नहीं है।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "tight reaction",
+      "geography": "internet cafe, monitor glow",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "monitor back only",
+      "start_sec": 290,
+      "end_sec": 301,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch73_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. internet cafe, monitor glow, tight reaction. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. monitor back only. Act through expression and gaze: जाँचने पर पता चला, तांग परिवार ने तो और पैसे लगा दिए थे! शॉन मुस्कुराया। ग़लत आदमी पर दाँव लगाया है। वेन में इतनी क़ाबिलियत नहीं है। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch73_s43",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "शाम को शॉन घर पहुँचा तो खाना लग चुका था। नाश्ते के बाद कुछ नहीं खाया था। उसे टूट पड़ते देख माँ पापा के चेहरे उतर गए।",
+      "narration_hi": "शाम को शॉन घर पहुँचा तो खाना लग चुका था। नाश्ते के बाद कुछ नहीं खाया था। उसे टूट पड़ते देख माँ पापा के चेहरे उतर गए।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "heavy wood table chicken lobster",
+      "start_sec": 301,
+      "end_sec": 312,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch73_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. heavy wood table chicken lobster. Act through expression and gaze: शाम को शॉन घर पहुँचा तो खाना लग चुका था। नाश्ते के बाद कुछ नहीं खाया था। उसे टूट पड़ते देख माँ पापा के चेहरे उतर गए। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch73_s44",
+      "cast": [
+        "su_xun",
+        "su_xinrou"
+      ],
+      "action": "फिर उसी औरत के पास गए थे? शॉन बोला, मुझे खाने दो। मैं तुम्हारी भलाई के लिए पूछ रही हूँ! शॉन ने अनसुना किया। वाह, क्या चिकन है! लॉब्स्टर भी कमाल है। शॉन! चिल्ला क्यों रही हो?",
+      "narration_hi": "फिर उसी औरत के पास गए थे? शॉन बोला, मुझे खाने दो। मैं तुम्हारी भलाई के लिए पूछ रही हूँ! शॉन ने अनसुना किया। वाह, क्या चिकन है! लॉब्स्टर भी कमाल है। शॉन! चिल्ला क्यों रही हो?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "heavy wood table chicken lobster",
+      "start_sec": 312,
+      "end_sec": 327,
+      "target_duration_sec": 15,
+      "image_path": "scenes/ch73_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_xun': 'left', 'su_xinrou': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_xinrou': 'navy jacket chestnut low bun'}. heavy wood table chicken lobster. Act through expression and gaze: फिर उसी औरत के पास गए थे? शॉन बोला, मुझे खाने दो। मैं तुम्हारी भलाई के लिए पूछ रही हूँ! शॉन ने अनसुना किया। वाह, क्या चिकन है! लॉब्स्टर भी कमाल है। शॉन! चिल्ला क्यों रही हो? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch73_s45",
+      "cast": [
+        "su_xun",
+        "qin_xinlan"
+      ],
+      "action": "शिनलान ने ताना मारा, बाहर खाने के पैसे नहीं थे क्या? शॉन ने दोनों हाथों से ढाई सौ किलो से भी भारी लकड़ी की मेज़ पलट दी। मुझे नहीं खाने दोगे? तो अब कोई नहीं खाएगा!",
+      "narration_hi": "शिनलान ने ताना मारा, बाहर खाने के पैसे नहीं थे क्या? शॉन ने दोनों हाथों से ढाई सौ किलो से भी भारी लकड़ी की मेज़ पलट दी। मुझे नहीं खाने दोगे? तो अब कोई नहीं खाएगा!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414840_2.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "heavy wood table chicken lobster overturned",
+      "start_sec": 327,
+      "end_sec": 342,
+      "target_duration_sec": 15,
+      "image_path": "scenes/ch73_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_xun': 'left', 'qin_xinlan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'qin_xinlan': 'rose blouse short waves'}. heavy wood table chicken lobster overturned. Act through expression and gaze: शिनलान ने ताना मारा, बाहर खाने के पैसे नहीं थे क्या? शॉन ने दोनों हाथों से ढाई सौ किलो से भी भारी लकड़ी की मेज़ पलट दी। मुझे नहीं खाने दोगे? तो अब कोई नहीं खाएगा! No lettering, extras, flashbacks or thought inserts."
+    }
+  ]
+}

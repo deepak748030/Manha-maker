@@ -1,0 +1,1369 @@
+{
+  "chapter": 99,
+  "title": "Ek Pal Mein",
+  "source": [
+    "https://www.shuhaige.net/362440/125414893.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 283,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch99_s01",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "धमाके से कुछ पल पहले पीछा करने वालों में से एक ने आवाज़ लगाई। बॉस, वो रुक गए!",
+      "narration_hi": "धमाके से कुछ पल पहले पीछा करने वालों में से एक ने आवाज़ लगाई। बॉस, वो रुक गए!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 0,
+      "end_sec": 8,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. eye level portrait, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: धमाके से कुछ पल पहले पीछा करने वालों में से एक ने आवाज़ लगाई। बॉस, वो रुक गए! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch99_s02",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "लगता है समझ आ गया कि बच नहीं सकते। सब नीचे उतरो!",
+      "narration_hi": "लगता है समझ आ गया कि बच नहीं सकते। सब नीचे उतरो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 8,
+      "end_sec": 13,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: लगता है समझ आ गया कि बच नहीं सकते। सब नीचे उतरो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch99_s03",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "एक मिनट, बॉस। वो गाड़ी मुड़ क्यों रही है?",
+      "narration_hi": "एक मिनट, बॉस। वो गाड़ी मुड़ क्यों रही है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 13,
+      "end_sec": 18,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. close reaction, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: एक मिनट, बॉस। वो गाड़ी मुड़ क्यों रही है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch99_s04",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "अरे, वो तो सीधी हमारी तरफ़ आ रही है!",
+      "narration_hi": "अरे, वो तो सीधी हमारी तरफ़ आ रही है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 18,
+      "end_sec": 22,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch99_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. eye level portrait, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: अरे, वो तो सीधी हमारी तरफ़ आ रही है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch99_s05",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "सरगना ने सामने देखा तो उसका चेहरा सफ़ेद पड़ गया।",
+      "narration_hi": "सरगना ने सामने देखा तो उसका चेहरा सफ़ेद पड़ गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 22,
+      "end_sec": 27,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: सरगना ने सामने देखा तो उसका चेहरा सफ़ेद पड़ गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch99_s06",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "जिस गाड़ी का अभी तक पीछा कर रहे थे, अब उसी से जान बचाने की नौबत आ गई थी।",
+      "narration_hi": "जिस गाड़ी का अभी तक पीछा कर रहे थे, अब उसी से जान बचाने की नौबत आ गई थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 27,
+      "end_sec": 35,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: जिस गाड़ी का अभी तक पीछा कर रहे थे, अब उसी से जान बचाने की नौबत आ गई थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch99_s07",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "वापस बैठो! जल्दी! गाड़ी मोड़ो!",
+      "narration_hi": "वापस बैठो! जल्दी! गाड़ी मोड़ो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 35,
+      "end_sec": 38,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch99_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: वापस बैठो! जल्दी! गाड़ी मोड़ो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch99_s08",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उधर स्टीयरिंग के पीछे शॉन का चेहरा बिल्कुल शांत था।",
+      "narration_hi": "उधर स्टीयरिंग के पीछे शॉन का चेहरा बिल्कुल शांत था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "black sedan cabin; Shaun alone",
+      "start_sec": 38,
+      "end_sec": 43,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. black sedan cabin; Shaun alone. Wordless expression and gaze for: उधर स्टीयरिंग के पीछे शॉन का चेहरा बिल्कुल शांत था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch99_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बस आँखों में एक अजीब सी चमक थी।",
+      "narration_hi": "बस आँखों में एक अजीब सी चमक थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "black sedan cabin; Shaun alone",
+      "start_sec": 43,
+      "end_sec": 47,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch99_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. black sedan cabin; Shaun alone. Wordless expression and gaze for: बस आँखों में एक अजीब सी चमक थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch99_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वो जानना चाहता था कि ये लोग अपना काम पूरा करने के लिए ख़ुद की जान भी दाँव पर लगाएँगे या नहीं।",
+      "narration_hi": "वो जानना चाहता था कि ये लोग अपना काम पूरा करने के लिए ख़ुद की जान भी दाँव पर लगाएँगे या नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "black sedan cabin; Shaun alone",
+      "start_sec": 47,
+      "end_sec": 56,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch99_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. black sedan cabin; Shaun alone. Wordless expression and gaze for: वो जानना चाहता था कि ये लोग अपना काम पूरा करने के लिए ख़ुद की जान भी दाँव पर लगाएँगे या नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch99_s11",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "पीछे हटते आदमियों ने देखा कि काली कार की रफ़्तार कम हो रही है।",
+      "narration_hi": "पीछे हटते आदमियों ने देखा कि काली कार की रफ़्तार कम हो रही है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 56,
+      "end_sec": 62,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch99_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. medium profile, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: पीछे हटते आदमियों ने देखा कि काली कार की रफ़्तार कम हो रही है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch99_s12",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "दोनों गाड़ियाँ दूर जा चुकी थीं। काली कार भी रुक गई।",
+      "narration_hi": "दोनों गाड़ियाँ दूर जा चुकी थीं। काली कार भी रुक गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 62,
+      "end_sec": 67,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: दोनों गाड़ियाँ दूर जा चुकी थीं। काली कार भी रुक गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch99_s13",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "सरगना को लगा कि वो एक लड़के के झाँसे में आ गया।",
+      "narration_hi": "सरगना को लगा कि वो एक लड़के के झाँसे में आ गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 67,
+      "end_sec": 72,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: सरगना को लगा कि वो एक लड़के के झाँसे में आ गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch99_s14",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "इतने ख़तरे देख चुका था। फिर आज इतनी आसानी से डर कैसे गया?",
+      "narration_hi": "इतने ख़तरे देख चुका था। फिर आज इतनी आसानी से डर कैसे गया?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 72,
+      "end_sec": 78,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch99_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: इतने ख़तरे देख चुका था। फिर आज इतनी आसानी से डर कैसे गया? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch99_s15",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "अब वो पीछे हटने को तैयार नहीं था। उसने अपने लोगों को ललकारा।",
+      "narration_hi": "अब वो पीछे हटने को तैयार नहीं था। उसने अपने लोगों को ललकारा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 78,
+      "end_sec": 84,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch99_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: अब वो पीछे हटने को तैयार नहीं था। उसने अपने लोगों को ललकारा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch99_s16",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "मगर बात पूरी भी नहीं हुई थी कि सामने की गाड़ी फिर तेज़ हो गई।",
+      "narration_hi": "मगर बात पूरी भी नहीं हुई थी कि सामने की गाड़ी फिर तेज़ हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 84,
+      "end_sec": 91,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch99_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. eye level portrait, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: मगर बात पूरी भी नहीं हुई थी कि सामने की गाड़ी फिर तेज़ हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch99_s17",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "बचो! सरगना की सारी अकड़ एक पल में ग़ायब हो गई।",
+      "narration_hi": "बचो! सरगना की सारी अकड़ एक पल में ग़ायब हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "earlier on woodland road",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "silver SUV interior, black sedan beyond",
+      "start_sec": 91,
+      "end_sec": 96,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. earlier on woodland road, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. silver SUV interior, black sedan beyond. Wordless expression and gaze for: बचो! सरगना की सारी अकड़ एक पल में ग़ायब हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch99_s18",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "फिर ऐसा धमाका हुआ कि बाक़ी सब आवाज़ें दब गईं।",
+      "narration_hi": "फिर ऐसा धमाका हुआ कि बाक़ी सब आवाज़ें दब गईं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "road",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "flash reflected in window",
+      "start_sec": 96,
+      "end_sec": 101,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. road, key left. close reaction, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. flash reflected in window. Wordless expression and gaze for: फिर ऐसा धमाका हुआ कि बाक़ी सब आवाज़ें दब गईं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch99_s19",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "दूसरी एसयूवी और काली कार टकरा चुकी थीं। सामने बस आग दिख रही थी।",
+      "narration_hi": "दूसरी एसयूवी और काली कार टकरा चुकी थीं। सामने बस आग दिख रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 101,
+      "end_sec": 107,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch99_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: दूसरी एसयूवी और काली कार टकरा चुकी थीं। सामने बस आग दिख रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch99_s20",
+      "cast": [
+        "pursuit_leader",
+        "pursuit_aide"
+      ],
+      "action": "बचे लोग नीचे उतरे। सबके दिल इतनी तेज़ धड़क रहे थे कि कोई कुछ बोल नहीं पाया।",
+      "narration_hi": "बचे लोग नीचे उतरे। सबके दिल इतनी तेज़ धड़क रहे थे कि कोई कुछ बोल नहीं पाया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium two shot",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "left",
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket",
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 107,
+      "end_sec": 114,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch99_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium two shot, only {'pursuit_leader': 'left', 'pursuit_aide': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket', 'pursuit_aide': 'lean, dark denim jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: बचे लोग नीचे उतरे। सबके दिल इतनी तेज़ धड़क रहे थे कि कोई कुछ बोल नहीं पाया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch99_s21",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "दस लोग साथ निकले थे। एक ही पल में आधे चले गए।",
+      "narration_hi": "दस लोग साथ निकले थे। एक ही पल में आधे चले गए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 114,
+      "end_sec": 119,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: दस लोग साथ निकले थे। एक ही पल में आधे चले गए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch99_s22",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "वो ख़ुद जान लेने आए थे। मगर किसी ने नहीं सोचा था कि सामने वाला दोनों लड़कियों के साथ अपनी जान भी दे देगा।",
+      "narration_hi": "वो ख़ुद जान लेने आए थे। मगर किसी ने नहीं सोचा था कि सामने वाला दोनों लड़कियों के साथ अपनी जान भी दे देगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 119,
+      "end_sec": 129,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch99_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: वो ख़ुद जान लेने आए थे। मगर किसी ने नहीं सोचा था कि सामने वाला दोनों लड़कियों के साथ अपनी जान भी दे देगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch99_s23",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "बॉस, पाँच साथी गए। ऊपर से दोनों लड़कियाँ भी नहीं बचीं। अब क्या जवाब देंगे?",
+      "narration_hi": "बॉस, पाँच साथी गए। ऊपर से दोनों लड़कियाँ भी नहीं बचीं। अब क्या जवाब देंगे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 129,
+      "end_sec": 136,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch99_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: बॉस, पाँच साथी गए। ऊपर से दोनों लड़कियाँ भी नहीं बचीं। अब क्या जवाब देंगे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch99_s24",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "उन्हें सिर्फ़ शॉन की जान लेने को कहा गया था। दोनों बहनों को कुछ भी नहीं होना था।",
+      "narration_hi": "उन्हें सिर्फ़ शॉन की जान लेने को कहा गया था। दोनों बहनों को कुछ भी नहीं होना था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 136,
+      "end_sec": 144,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उन्हें सिर्फ़ शॉन की जान लेने को कहा गया था। दोनों बहनों को कुछ भी नहीं होना था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch99_s25",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "लड़का बड़ा ज़िद्दी निकला। जो हुआ वही बताएँगे।",
+      "narration_hi": "लड़का बड़ा ज़िद्दी निकला। जो हुआ वही बताएँगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 144,
+      "end_sec": 148,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch99_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: लड़का बड़ा ज़िद्दी निकला। जो हुआ वही बताएँगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch99_s26",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "मगर उन्होंने बार बार कहा था लड़कियों को चोट तक न लगे। अब पैसे मिलेंगे भी या नहीं?",
+      "narration_hi": "मगर उन्होंने बार बार कहा था लड़कियों को चोट तक न लगे। अब पैसे मिलेंगे भी या नहीं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 148,
+      "end_sec": 156,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: मगर उन्होंने बार बार कहा था लड़कियों को चोट तक न लगे। अब पैसे मिलेंगे भी या नहीं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch99_s27",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "तुम्हें अभी भी पैसों की पड़ी है? इतनी बड़ी मुसीबत से हमें वही लोग निकाल सकते हैं!",
+      "narration_hi": "तुम्हें अभी भी पैसों की पड़ी है? इतनी बड़ी मुसीबत से हमें वही लोग निकाल सकते हैं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 156,
+      "end_sec": 164,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: तुम्हें अभी भी पैसों की पड़ी है? इतनी बड़ी मुसीबत से हमें वही लोग निकाल सकते हैं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch99_s28",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तभी पीछे से आवाज़ आई। अच्छा? कौन निकालेगा तुम्हें इस मुसीबत से? मुझे भी तो बताओ।",
+      "narration_hi": "तभी पीछे से आवाज़ आई। अच्छा? कौन निकालेगा तुम्हें इस मुसीबत से? मुझे भी तो बताओ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 164,
+      "end_sec": 172,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: तभी पीछे से आवाज़ आई। अच्छा? कौन निकालेगा तुम्हें इस मुसीबत से? मुझे भी तो बताओ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch99_s29",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "सरगना के रोंगटे खड़े हो गए। सब एक साथ पीछे मुड़े।",
+      "narration_hi": "सरगना के रोंगटे खड़े हो गए। सब एक साथ पीछे मुड़े।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 172,
+      "end_sec": 177,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: सरगना के रोंगटे खड़े हो गए। सब एक साथ पीछे मुड़े। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch99_s30",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बीस बाईस साल का एक लड़का मुस्कुराता हुआ उनकी तरफ़ आ रहा था।",
+      "narration_hi": "बीस बाईस साल का एक लड़का मुस्कुराता हुआ उनकी तरफ़ आ रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 177,
+      "end_sec": 183,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch99_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: बीस बाईस साल का एक लड़का मुस्कुराता हुआ उनकी तरफ़ आ रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch99_s31",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "कौन हो तुम?",
+      "narration_hi": "कौन हो तुम?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 183,
+      "end_sec": 186,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch99_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: कौन हो तुम? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch99_s32",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "बॉस… ये तो वही है! जिसके लिए हम आए थे। शॉन!",
+      "narration_hi": "बॉस… ये तो वही है! जिसके लिए हम आए थे। शॉन!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 186,
+      "end_sec": 191,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: बॉस… ये तो वही है! जिसके लिए हम आए थे। शॉन! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch99_s33",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "क्या? बची हुई गाड़ी के पास खड़े पाँचों लोग चौकन्ने हो गए।",
+      "narration_hi": "क्या? बची हुई गाड़ी के पास खड़े पाँचों लोग चौकन्ने हो गए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 191,
+      "end_sec": 197,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch99_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: क्या? बची हुई गाड़ी के पास खड़े पाँचों लोग चौकन्ने हो गए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch99_s34",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "उसने अपनी आँखों से दोनों गाड़ियों को टकराते देखा था। फिर ये लड़का यहाँ कैसे खड़ा था?",
+      "narration_hi": "उसने अपनी आँखों से दोनों गाड़ियों को टकराते देखा था। फिर ये लड़का यहाँ कैसे खड़ा था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 197,
+      "end_sec": 205,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उसने अपनी आँखों से दोनों गाड़ियों को टकराते देखा था। फिर ये लड़का यहाँ कैसे खड़ा था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch99_s35",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "तुम आदमी हो या भूत?",
+      "narration_hi": "तुम आदमी हो या भूत?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 205,
+      "end_sec": 208,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch99_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: तुम आदमी हो या भूत? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch99_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आदमी ही हूँ। वैसे तुम्हारी मेहरबानी से भूत बनते बनते बचा हूँ।",
+      "narration_hi": "आदमी ही हूँ। वैसे तुम्हारी मेहरबानी से भूत बनते बनते बचा हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 208,
+      "end_sec": 213,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch99_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: आदमी ही हूँ। वैसे तुम्हारी मेहरबानी से भूत बनते बनते बचा हूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch99_s37",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "और वो दोनों लड़कियाँ कहाँ हैं?",
+      "narration_hi": "और वो दोनों लड़कियाँ कहाँ हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 213,
+      "end_sec": 216,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch99_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: और वो दोनों लड़कियाँ कहाँ हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch99_s38",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने झूठ बोल दिया। वो तो मर गईं। अब तो तुम लोग ख़ुश हो ना?",
+      "narration_hi": "शॉन ने झूठ बोल दिया। वो तो मर गईं। अब तो तुम लोग ख़ुश हो ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 216,
+      "end_sec": 223,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch99_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: शॉन ने झूठ बोल दिया। वो तो मर गईं। अब तो तुम लोग ख़ुश हो ना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch99_s39",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "सरगना के पैरों तले ज़मीन खिसक गई। जिसे मारना था वही बच गया! मगर तुम कैसे बच गए?",
+      "narration_hi": "सरगना के पैरों तले ज़मीन खिसक गई। जिसे मारना था वही बच गया! मगर तुम कैसे बच गए?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 223,
+      "end_sec": 231,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: सरगना के पैरों तले ज़मीन खिसक गई। जिसे मारना था वही बच गया! मगर तुम कैसे बच गए? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch99_s40",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आख़िरी पल में मेरा इरादा बदल गया। मैं गाड़ी से कूद गया। क़िस्मत अच्छी थी मेरी!",
+      "narration_hi": "आख़िरी पल में मेरा इरादा बदल गया। मैं गाड़ी से कूद गया। क़िस्मत अच्छी थी मेरी!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 231,
+      "end_sec": 238,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch99_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: आख़िरी पल में मेरा इरादा बदल गया। मैं गाड़ी से कूद गया। क़िस्मत अच्छी थी मेरी! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch99_s41",
+      "cast": [
+        "pursuit_aide"
+      ],
+      "action": "यानी ये दोनों को छोड़कर अकेला बच निकला? किसी को उसकी बात पर यक़ीन नहीं हो रहा था।",
+      "narration_hi": "यानी ये दोनों को छोड़कर अकेला बच निकला? किसी को उसकी बात पर यक़ीन नहीं हो रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_aide": "right"
+      },
+      "outfits": {
+        "pursuit_aide": "lean, dark denim jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 238,
+      "end_sec": 246,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_aide': 'right'}, {'pursuit_aide': 'lean, dark denim jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: यानी ये दोनों को छोड़कर अकेला बच निकला? किसी को उसकी बात पर यक़ीन नहीं हो रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch99_s42",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "इतना सब करके हँस कैसे रहे हो? अपने साथियों को मरने के लिए छोड़ दिया! ज़रा भी इंसानियत नहीं है?",
+      "narration_hi": "इतना सब करके हँस कैसे रहे हो? अपने साथियों को मरने के लिए छोड़ दिया! ज़रा भी इंसानियत नहीं है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 246,
+      "end_sec": 255,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch99_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: इतना सब करके हँस कैसे रहे हो? अपने साथियों को मरने के लिए छोड़ दिया! ज़रा भी इंसानियत नहीं है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch99_s43",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "ये नौबत किसकी वजह से आई? अब तुमसे हिसाब बराबर कर लूँ तो उनका बदला भी पूरा हो जाएगा।",
+      "narration_hi": "ये नौबत किसकी वजह से आई? अब तुमसे हिसाब बराबर कर लूँ तो उनका बदला भी पूरा हो जाएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 255,
+      "end_sec": 263,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch99_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: ये नौबत किसकी वजह से आई? अब तुमसे हिसाब बराबर कर लूँ तो उनका बदला भी पूरा हो जाएगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch99_s44",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "लड़का आराम से चलता आ रहा था। सरगना ने ख़ुद को समझाया, हम पाँच हैं। ये अकेला क्या कर लेगा? बचकर भी लौट आया, अब तू…",
+      "narration_hi": "लड़का आराम से चलता आ रहा था। सरगना ने ख़ुद को समझाया, हम पाँच हैं। ये अकेला क्या कर लेगा? बचकर भी लौट आया, अब तू…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 263,
+      "end_sec": 274,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch99_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: लड़का आराम से चलता आ रहा था। सरगना ने ख़ुद को समझाया, हम पाँच हैं। ये अकेला क्या कर लेगा? बचकर भी लौट आया, अब तू… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch99_s45",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "धमकी अधूरी रह गई। पलक झपकते ही उसके चारों साथी ज़मीन पर थे। सरगना काँप उठा। एक ही बार में… चारों?",
+      "narration_hi": "धमकी अधूरी रह गई। पलक झपकते ही उसके चारों साथी ज़मीन पर थे। सरगना काँप उठा। एक ही बार में… चारों?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414893.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 274,
+      "end_sec": 283,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch99_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: धमकी अधूरी रह गई। पलक झपकते ही उसके चारों साथी ज़मीन पर थे। सरगना काँप उठा। एक ही बार में… चारों? No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

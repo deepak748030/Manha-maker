@@ -1,0 +1,1406 @@
+{
+  "chapter": 74,
+  "title": "Aise Maa Baap Nahin Chahiye",
+  "source": [
+    "https://www.shuhaige.net/362440/125414844.html",
+    "https://www.shuhaige.net/362440/125414844_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 345,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional; Preserve overturned dining table from Ch73.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch74_s01",
+      "cast": [
+        "su_xun",
+        "su_qiming"
+      ],
+      "action": "खाने के कमरे में सन्नाटा छा गया। सामने ढाई सौ किलो से भी भारी मेज़ उलटी पड़ी थी।",
+      "narration_hi": "खाने के कमरे में सन्नाटा छा गया। सामने ढाई सौ किलो से भी भारी मेज़ उलटी पड़ी थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 0,
+      "end_sec": 8,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch74_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_xun': 'left', 'su_qiming': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_qiming': 'charcoal vest white shirt silver hair'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: खाने के कमरे में सन्नाटा छा गया। सामने ढाई सौ किलो से भी भारी मेज़ उलटी पड़ी थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch74_s02",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जिसे उठाने में अच्छे अच्छों के पसीने छूट जाएँ, शॉन ने उसे कितनी आसानी से पलट दिया था!",
+      "narration_hi": "जिसे उठाने में अच्छे अच्छों के पसीने छूट जाएँ, शॉन ने उसे कितनी आसानी से पलट दिया था!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 8,
+      "end_sec": 16,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch74_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: जिसे उठाने में अच्छे अच्छों के पसीने छूट जाएँ, शॉन ने उसे कितनी आसानी से पलट दिया था! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch74_s03",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग काँप उठे। तो अब तक ये हाथ हल्का रखता आया था! वरना मैं कब का मर गया होता।",
+      "narration_hi": "चीमिंग काँप उठे। तो अब तक ये हाथ हल्का रखता आया था! वरना मैं कब का मर गया होता।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 16,
+      "end_sec": 24,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch74_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'su_qiming': 'center'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: चीमिंग काँप उठे। तो अब तक ये हाथ हल्का रखता आया था! वरना मैं कब का मर गया होता। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch74_s04",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "उन्होंने ठान लिया। अब इसे घर में एक दिन भी और नहीं रख सकता।",
+      "narration_hi": "उन्होंने ठान लिया। अब इसे घर में एक दिन भी और नहीं रख सकता।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 24,
+      "end_sec": 30,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_qiming': 'center'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: उन्होंने ठान लिया। अब इसे घर में एक दिन भी और नहीं रख सकता। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch74_s05",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान के हाथ में चॉपस्टिक अब भी थी। उसमें मांस का एक टुकड़ा अटका था।",
+      "narration_hi": "शिनलान के हाथ में चॉपस्टिक अब भी थी। उसमें मांस का एक टुकड़ा अटका था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 30,
+      "end_sec": 37,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: शिनलान के हाथ में चॉपस्टिक अब भी थी। उसमें मांस का एक टुकड़ा अटका था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch74_s06",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उससे लाल तेल की बूँदें टपकने की आवाज़ तक सुनाई दे रही थी।",
+      "narration_hi": "उससे लाल तेल की बूँदें टपकने की आवाज़ तक सुनाई दे रही थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 37,
+      "end_sec": 43,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: उससे लाल तेल की बूँदें टपकने की आवाज़ तक सुनाई दे रही थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch74_s07",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "बेटियों ने माँ को देखा, फिर फ़र्श पर बिखरा खाना। थोड़ी देर चुप नहीं रह सकती थीं? अब कौन सँभालेगा ये सब?",
+      "narration_hi": "बेटियों ने माँ को देखा, फिर फ़र्श पर बिखरा खाना। थोड़ी देर चुप नहीं रह सकती थीं? अब कौन सँभालेगा ये सब?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 43,
+      "end_sec": 52,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_muyan': 'left', 'su_bainian': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: बेटियों ने माँ को देखा, फिर फ़र्श पर बिखरा खाना। थोड़ी देर चुप नहीं रह सकती थीं? अब कौन सँभालेगा ये सब? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch74_s08",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तभी शॉन गरजा। सबकी आवाज़ कहाँ गई? बोलो ना!",
+      "narration_hi": "तभी शॉन गरजा। सबकी आवाज़ कहाँ गई? बोलो ना!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 52,
+      "end_sec": 56,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch74_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: तभी शॉन गरजा। सबकी आवाज़ कहाँ गई? बोलो ना! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch74_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अभी तो एक से बढ़कर एक बातें सूझ रही थीं। अब ज़बान क्यों बंद है?",
+      "narration_hi": "अभी तो एक से बढ़कर एक बातें सूझ रही थीं। अब ज़बान क्यों बंद है?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 56,
+      "end_sec": 63,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: अभी तो एक से बढ़कर एक बातें सूझ रही थीं। अब ज़बान क्यों बंद है? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch74_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "कहा था ना, चैन से खाने दो। अब ये भूखा मर रहा है तो देखता हूँ तुम लोग कैसे खाते हो!",
+      "narration_hi": "कहा था ना, चैन से खाने दो। अब ये भूखा मर रहा है तो देखता हूँ तुम लोग कैसे खाते हो!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes",
+      "start_sec": 63,
+      "end_sec": 72,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes. Act through expression and gaze: कहा था ना, चैन से खाने दो। अब ये भूखा मर रहा है तो देखता हूँ तुम लोग कैसे खाते हो! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch74_s11",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "एक कड़क की आवाज़ आई। मेज़ का पाया टूट गया और उसका आधा हिस्सा शिनलान की तरफ़ उछला।",
+      "narration_hi": "एक कड़क की आवाज़ आई। मेज़ का पाया टूट गया और उसका आधा हिस्सा शिनलान की तरफ़ उछला।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg",
+      "start_sec": 72,
+      "end_sec": 80,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch74_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg. Act through expression and gaze: एक कड़क की आवाज़ आई। मेज़ का पाया टूट गया और उसका आधा हिस्सा शिनलान की तरफ़ उछला। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch74_s12",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "लकड़ी उनके गाल के पास से सनसनाती हुई निकल गई। पल भर को लगा जैसे परदादी उस पार से बुला रही हों।",
+      "narration_hi": "लकड़ी उनके गाल के पास से सनसनाती हुई निकल गई। पल भर को लगा जैसे परदादी उस पार से बुला रही हों।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg",
+      "start_sec": 80,
+      "end_sec": 89,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg. Act through expression and gaze: लकड़ी उनके गाल के पास से सनसनाती हुई निकल गई। पल भर को लगा जैसे परदादी उस पार से बुला रही हों। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch74_s13",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उनके पैर जवाब दे गए। पीछे को झुकीं तो कुर्सी समेत उलट गईं।",
+      "narration_hi": "उनके पैर जवाब दे गए। पीछे को झुकीं तो कुर्सी समेत उलट गईं।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 89,
+      "end_sec": 95,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: उनके पैर जवाब दे गए। पीछे को झुकीं तो कुर्सी समेत उलट गईं। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch74_s14",
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "माँ! वानचिंग और चिंगश्या उन्हें उठाने दौड़ीं।",
+      "narration_hi": "माँ! वानचिंग और चिंगश्या उन्हें उठाने दौड़ीं।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate blazer",
+        "su_qingxia": "lilac blouse"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 95,
+      "end_sec": 99,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch74_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_wanqing': 'left', 'su_qingxia': 'right'}, {'su_wanqing': 'slate blazer', 'su_qingxia': 'lilac blouse'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: माँ! वानचिंग और चिंगश्या उन्हें उठाने दौड़ीं। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch74_s15",
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "वेन भी घूमकर माँ के पास पहुँचा। माँ, कुछ बोलो! मुझे डर लग रहा है।",
+      "narration_hi": "वेन भी घूमकर माँ के पास पहुँचा। माँ, कुछ बोलो! मुझे डर लग रहा है।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 99,
+      "end_sec": 106,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_wen': 'left', 'qin_xinlan': 'right'}, {'su_wen': 'pale blue shirt blond', 'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: वेन भी घूमकर माँ के पास पहुँचा। माँ, कुछ बोलो! मुझे डर लग रहा है। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch74_s16",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "मैं ठीक हूँ बेटा। बस हाथ पैरों में जान नहीं रही।",
+      "narration_hi": "मैं ठीक हूँ बेटा। बस हाथ पैरों में जान नहीं रही।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 106,
+      "end_sec": 111,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch74_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: मैं ठीक हूँ बेटा। बस हाथ पैरों में जान नहीं रही। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch74_s17",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मेरी ग़लती है माँ। मैं आपको बचा नहीं पाया।",
+      "narration_hi": "मेरी ग़लती है माँ। मैं आपको बचा नहीं पाया।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 111,
+      "end_sec": 115,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch74_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_wen': 'center'}, {'su_wen': 'pale blue shirt blond'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: मेरी ग़लती है माँ। मैं आपको बचा नहीं पाया। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch74_s18",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "तुम्हारी क्या ग़लती है? ये तो सब उस… शिनलान की बात अधूरी रह गई।",
+      "narration_hi": "तुम्हारी क्या ग़लती है? ये तो सब उस… शिनलान की बात अधूरी रह गई।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 115,
+      "end_sec": 121,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: तुम्हारी क्या ग़लती है? ये तो सब उस… शिनलान की बात अधूरी रह गई। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch74_s19",
+      "cast": [
+        "su_xun",
+        "qin_xinlan"
+      ],
+      "action": "शॉन की एक नज़र ही काफ़ी थी। वो डर अब भी उनके सीने में बैठा था।",
+      "narration_hi": "शॉन की एक नज़र ही काफ़ी थी। वो डर अब भी उनके सीने में बैठा था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 121,
+      "end_sec": 128,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_xun': 'left', 'qin_xinlan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: शॉन की एक नज़र ही काफ़ी थी। वो डर अब भी उनके सीने में बैठा था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch74_s20",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग को भी डर था, मगर अब उनसे चुप नहीं रहा गया।",
+      "narration_hi": "चीमिंग को भी डर था, मगर अब उनसे चुप नहीं रहा गया।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 128,
+      "end_sec": 134,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_qiming': 'center'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: चीमिंग को भी डर था, मगर अब उनसे चुप नहीं रहा गया। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch74_s21",
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ! यही भरोसा दिलाया था तुमने? आज जवाब चाहिए, वरना ये घर कैसे चलेगा?",
+      "narration_hi": "शिनरोउ! यही भरोसा दिलाया था तुमने? आज जवाब चाहिए, वरना ये घर कैसे चलेगा?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 134,
+      "end_sec": 140,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_qiming': 'left', 'su_xinrou': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_xinrou': 'navy jacket chestnut low bun'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: शिनरोउ! यही भरोसा दिलाया था तुमने? आज जवाब चाहिए, वरना ये घर कैसे चलेगा? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch74_s22",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "पापा, मैंने बार बार समझाया था। ये तो माँ ने…",
+      "narration_hi": "पापा, मैंने बार बार समझाया था। ये तो माँ ने…",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 140,
+      "end_sec": 145,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch74_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_xinrou': 'center'}, {'su_xinrou': 'navy jacket chestnut low bun'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: पापा, मैंने बार बार समझाया था। ये तो माँ ने… No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch74_s23",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान ने बीच में ही बात काट दी। माँ और तुम, दोनों ने जानबूझकर उसे उकसाया है!",
+      "narration_hi": "मुयान ने बीच में ही बात काट दी। माँ और तुम, दोनों ने जानबूझकर उसे उकसाया है!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 145,
+      "end_sec": 152,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_muyan': 'center'}, {'su_muyan': 'ivory blouse straight black hair'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: मुयान ने बीच में ही बात काट दी। माँ और तुम, दोनों ने जानबूझकर उसे उकसाया है! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch74_s24",
+      "cast": [
+        "su_muyan",
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ, क्या हर वक़्त उसे सुधारना ज़रूरी है? कम से कम खाते वक़्त तो छोड़ देती!",
+      "narration_hi": "शिनरोउ, क्या हर वक़्त उसे सुधारना ज़रूरी है? कम से कम खाते वक़्त तो छोड़ देती!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 152,
+      "end_sec": 159,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_muyan': 'left', 'su_xinrou': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xinrou': 'navy jacket chestnut low bun'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: शिनरोउ, क्या हर वक़्त उसे सुधारना ज़रूरी है? कम से कम खाते वक़्त तो छोड़ देती! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch74_s25",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "मैंने ऐसा कुछ नहीं… मुयान ने उसे सफ़ाई देने तक का मौका नहीं दिया।",
+      "narration_hi": "मैंने ऐसा कुछ नहीं… मुयान ने उसे सफ़ाई देने तक का मौका नहीं दिया।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 159,
+      "end_sec": 165,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_xinrou': 'center'}, {'su_xinrou': 'navy jacket chestnut low bun'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: मैंने ऐसा कुछ नहीं… मुयान ने उसे सफ़ाई देने तक का मौका नहीं दिया। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch74_s26",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "तुमने कभी उसे अपने साथ रहने लायक नहीं समझा। कम से कम इतना खुलकर तो मत जताओ।",
+      "narration_hi": "तुमने कभी उसे अपने साथ रहने लायक नहीं समझा। कम से कम इतना खुलकर तो मत जताओ।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 165,
+      "end_sec": 172,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_muyan': 'center'}, {'su_muyan': 'ivory blouse straight black hair'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: तुमने कभी उसे अपने साथ रहने लायक नहीं समझा। कम से कम इतना खुलकर तो मत जताओ। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch74_s27",
+      "cast": [
+        "su_muyan",
+        "qin_xinlan"
+      ],
+      "action": "और माँ, ताना मारे बिना आपका खाना नहीं पचता? दिख नहीं रहा था कि वो पहले से गुस्से में है?",
+      "narration_hi": "और माँ, ताना मारे बिना आपका खाना नहीं पचता? दिख नहीं रहा था कि वो पहले से गुस्से में है?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 172,
+      "end_sec": 181,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_muyan': 'left', 'qin_xinlan': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: और माँ, ताना मारे बिना आपका खाना नहीं पचता? दिख नहीं रहा था कि वो पहले से गुस्से में है? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch74_s28",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "कहाँ गए सारे वादे? लगता है तुम लोग तो बस उसे घर से निकलवाना चाहते हो!",
+      "narration_hi": "कहाँ गए सारे वादे? लगता है तुम लोग तो बस उसे घर से निकलवाना चाहते हो!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 181,
+      "end_sec": 188,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_muyan': 'center'}, {'su_muyan': 'ivory blouse straight black hair'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: कहाँ गए सारे वादे? लगता है तुम लोग तो बस उसे घर से निकलवाना चाहते हो! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch74_s29",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन की आँखें चमक उठीं। हाँ, हाँ! ये हुई ना काम की बात!",
+      "narration_hi": "शॉन की आँखें चमक उठीं। हाँ, हाँ! ये हुई ना काम की बात!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 188,
+      "end_sec": 194,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch74_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: शॉन की आँखें चमक उठीं। हाँ, हाँ! ये हुई ना काम की बात! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch74_s30",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "बाइनियन भी बोली, सब चुप रहते तो आराम से खाना खाते। मैंने तो अभी दो कौर भी नहीं खाए थे।",
+      "narration_hi": "बाइनियन भी बोली, सब चुप रहते तो आराम से खाना खाते। मैंने तो अभी दो कौर भी नहीं खाए थे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 194,
+      "end_sec": 203,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: बाइनियन भी बोली, सब चुप रहते तो आराम से खाना खाते। मैंने तो अभी दो कौर भी नहीं खाए थे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch74_s31",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान फट पड़ीं। मेरी अपनी बेटियाँ एक पराए का साथ दे रही हैं! इससे अच्छा मैं मर ही जाऊँ!",
+      "narration_hi": "शिनलान फट पड़ीं। मेरी अपनी बेटियाँ एक पराए का साथ दे रही हैं! इससे अच्छा मैं मर ही जाऊँ!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 203,
+      "end_sec": 211,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch74_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'qin_xinlan': 'center'}, {'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: शिनलान फट पड़ीं। मेरी अपनी बेटियाँ एक पराए का साथ दे रही हैं! इससे अच्छा मैं मर ही जाऊँ! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch74_s32",
+      "cast": [
+        "su_muyan",
+        "qin_xinlan"
+      ],
+      "action": "माँ, अब तो ये ज़िद छोड़िए। ज़िद? मुयान, तुम मुझे अपनी माँ मानती भी हो?",
+      "narration_hi": "माँ, अब तो ये ज़िद छोड़िए। ज़िद? मुयान, तुम मुझे अपनी माँ मानती भी हो?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_muyan": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 211,
+      "end_sec": 218,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_muyan': 'left', 'qin_xinlan': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: माँ, अब तो ये ज़िद छोड़िए। ज़िद? मुयान, तुम मुझे अपनी माँ मानती भी हो? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch74_s33",
+      "cast": [
+        "su_bainian",
+        "qin_xinlan"
+      ],
+      "action": "बाइनियन ने कहना चाहा, बड़ी दीदी तो… चुप कर! तुझे पालना ही बेकार था। पैदा होते ही डुबो देना चाहिए था!",
+      "narration_hi": "बाइनियन ने कहना चाहा, बड़ी दीदी तो… चुप कर! तुझे पालना ही बेकार था। पैदा होते ही डुबो देना चाहिए था!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 218,
+      "end_sec": 227,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_bainian': 'left', 'qin_xinlan': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: बाइनियन ने कहना चाहा, बड़ी दीदी तो… चुप कर! तुझे पालना ही बेकार था। पैदा होते ही डुबो देना चाहिए था! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch74_s34",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "तो डुबो देतीं! बचपन में मेरे साथ खेला कौन? पढ़ाया किसने? स्कूल की मीटिंग में आप दोनों कभी आए?",
+      "narration_hi": "तो डुबो देतीं! बचपन में मेरे साथ खेला कौन? पढ़ाया किसने? स्कूल की मीटिंग में आप दोनों कभी आए?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 227,
+      "end_sec": 235,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch74_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: तो डुबो देतीं! बचपन में मेरे साथ खेला कौन? पढ़ाया किसने? स्कूल की मीटिंग में आप दोनों कभी आए? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch74_s35",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "एक घर से ग़ायब, दूसरी ख़रीदारी और माहजोंग में व्यस्त। पैसे और तोहफ़े मिले, मगर माँ पापा का वक़्त नहीं।",
+      "narration_hi": "एक घर से ग़ायब, दूसरी ख़रीदारी और माहजोंग में व्यस्त। पैसे और तोहफ़े मिले, मगर माँ पापा का वक़्त नहीं।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 235,
+      "end_sec": 244,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: एक घर से ग़ायब, दूसरी ख़रीदारी और माहजोंग में व्यस्त। पैसे और तोहफ़े मिले, मगर माँ पापा का वक़्त नहीं। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch74_s36",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "हाँ, कितने नंबर लाने हैं, किस स्कूल में जाना है, ये सब वो ज़रूर तय करते थे।",
+      "narration_hi": "हाँ, कितने नंबर लाने हैं, किस स्कूल में जाना है, ये सब वो ज़रूर तय करते थे।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 244,
+      "end_sec": 251,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch74_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: हाँ, कितने नंबर लाने हैं, किस स्कूल में जाना है, ये सब वो ज़रूर तय करते थे। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch74_s37",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "दोस्तों तक को हैसियत से तौलते थे। कितने दोस्त छूट गए। बचपन से आख़िर तक बस शॉन ही साथ रहा।",
+      "narration_hi": "दोस्तों तक को हैसियत से तौलते थे। कितने दोस्त छूट गए। बचपन से आख़िर तक बस शॉन ही साथ रहा।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 251,
+      "end_sec": 260,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: दोस्तों तक को हैसियत से तौलते थे। कितने दोस्त छूट गए। बचपन से आख़िर तक बस शॉन ही साथ रहा। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch74_s38",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "कभी माँ पापा की एक मुस्कान उसे कई दिन ख़ुश रखती थी। अब क्या फ़र्क पड़ता था? उसे तो बहनों ने पाला था।",
+      "narration_hi": "कभी माँ पापा की एक मुस्कान उसे कई दिन ख़ुश रखती थी। अब क्या फ़र्क पड़ता था? उसे तो बहनों ने पाला था।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "three quarter medium",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 260,
+      "end_sec": 270,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch74_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, three quarter medium. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: कभी माँ पापा की एक मुस्कान उसे कई दिन ख़ुश रखती थी। अब क्या फ़र्क पड़ता था? उसे तो बहनों ने पाला था। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch74_s39",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "ऐसे माँ बाप के बिना भी काम चल जाएगा। वेन को आगे बढ़ाने के लिए एक दिन उसी की बलि चढ़ती।",
+      "narration_hi": "ऐसे माँ बाप के बिना भी काम चल जाएगा। वेन को आगे बढ़ाने के लिए एक दिन उसी की बलि चढ़ती।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 270,
+      "end_sec": 279,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: ऐसे माँ बाप के बिना भी काम चल जाएगा। वेन को आगे बढ़ाने के लिए एक दिन उसी की बलि चढ़ती। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch74_s40",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "उसकी डिग्री पूरी होने वाली थी। अपने पैरों पर खड़ी हो सकती थी। घर छोड़ने की तैयारी भी कर चुकी थी।",
+      "narration_hi": "उसकी डिग्री पूरी होने वाली थी। अपने पैरों पर खड़ी हो सकती थी। घर छोड़ने की तैयारी भी कर चुकी थी।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 279,
+      "end_sec": 288,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: उसकी डिग्री पूरी होने वाली थी। अपने पैरों पर खड़ी हो सकती थी। घर छोड़ने की तैयारी भी कर चुकी थी। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch74_s41",
+      "cast": [
+        "qin_xinlan",
+        "su_bainian"
+      ],
+      "action": "तुम दोनों बग़ावत कर रही हो! बाइनियन ने ठुड्डी उठा ली। हाँ, आज तो मैं बग़ावत ही कर रही हूँ।",
+      "narration_hi": "तुम दोनों बग़ावत कर रही हो! बाइनियन ने ठुड्डी उठा ली। हाँ, आज तो मैं बग़ावत ही कर रही हूँ।",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 288,
+      "end_sec": 297,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch74_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'qin_xinlan': 'left', 'su_bainian': 'right'}, {'qin_xinlan': 'rose blouse short waves', 'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: तुम दोनों बग़ावत कर रही हो! बाइनियन ने ठुड्डी उठा ली। हाँ, आज तो मैं बग़ावत ही कर रही हूँ। No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch74_s42",
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "चीमिंग, देखो अपनी बेटी को! चीमिंग बोले, बड़ी तीनों को मैं देखता था। छोटी दोनों तुम्हारे ज़िम्मे थीं। अब सारा दोष मेरा कैसे हुआ?",
+      "narration_hi": "चीमिंग, देखो अपनी बेटी को! चीमिंग बोले, बड़ी तीनों को मैं देखता था। छोटी दोनों तुम्हारे ज़िम्मे थीं। अब सारा दोष मेरा कैसे हुआ?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse short waves",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 297,
+      "end_sec": 307,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch74_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'qin_xinlan': 'left', 'su_qiming': 'right'}, {'qin_xinlan': 'rose blouse short waves', 'su_qiming': 'charcoal vest white shirt silver hair'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: चीमिंग, देखो अपनी बेटी को! चीमिंग बोले, बड़ी तीनों को मैं देखता था। छोटी दोनों तुम्हारे ज़िम्मे थीं। अब सारा दोष मेरा कैसे हुआ? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch74_s43",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "बाइनियन हँसी। माँ तो कमाल थीं। खाने ले जाना हो या झूला झुलाने, हर बार माहजोंग। मैं तेज़ बुखार में अस्पताल में थी, तब भी माहजोंग!",
+      "narration_hi": "बाइनियन हँसी। माँ तो कमाल थीं। खाने ले जाना हो या झूला झुलाने, हर बार माहजोंग। मैं तेज़ बुखार में अस्पताल में थी, तब भी माहजोंग!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 307,
+      "end_sec": 318,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch74_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, eye level portrait. Only {'su_bainian': 'center'}, {'su_bainian': 'sage sweater auburn ponytail'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: बाइनियन हँसी। माँ तो कमाल थीं। खाने ले जाना हो या झूला झुलाने, हर बार माहजोंग। मैं तेज़ बुखार में अस्पताल में थी, तब भी माहजोंग! No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch74_s44",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "चीमिंग भड़क गए। मैं अकेले कंपनी सँभाल रहा था और तुम खेल के लिए बच्चों को छोड़ देती थीं? शिनलान बोलीं, तुम भी हफ़्ते में एक बार आते थे। कहीं बाहर कोई और तो नहीं थी?",
+      "narration_hi": "चीमिंग भड़क गए। मैं अकेले कंपनी सँभाल रहा था और तुम खेल के लिए बच्चों को छोड़ देती थीं? शिनलान बोलीं, तुम भी हफ़्ते में एक बार आते थे। कहीं बाहर कोई और तो नहीं थी?",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 318,
+      "end_sec": 333,
+      "target_duration_sec": 15,
+      "image_path": "scenes/ch74_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, medium two shot. Only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: चीमिंग भड़क गए। मैं अकेले कंपनी सँभाल रहा था और तुम खेल के लिए बच्चों को छोड़ देती थीं? शिनलान बोलीं, तुम भी हफ़्ते में एक बार आते थे। कहीं बाहर कोई और तो नहीं थी? No lettering, extras, flashbacks or thought inserts."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch74_s45",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "दोनों एक दूसरे के राज़ खोलने में ऐसे उलझे कि मेज़ की बात ही भूल गए। शॉन देखता रह गया। अरे, मेरा क्या? मुझे तो सब भूल ही गए!",
+      "narration_hi": "दोनों एक दूसरे के राज़ खोलने में ऐसे उलझे कि मेज़ की बात ही भूल गए। शॉन देखता रह गया। अरे, मेरा क्या? मुझे तो सब भूल ही गए!",
+      "source_status": "unofficial public reader, Hindi adaptation; blocking provisional",
+      "url": "https://www.shuhaige.net/362440/125414844_2.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room evening amber light",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair",
+      "start_sec": 333,
+      "end_sec": 345,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch74_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "4% push toward eyes",
+        "hold reaction"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink cel shading, key light left. Su dining room evening amber light, tight reaction. Only {'su_xun': 'center'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. overturned wooden dining table, spilled dinner and broken dishes, broken table leg, fallen chair. Act through expression and gaze: दोनों एक दूसरे के राज़ खोलने में ऐसे उलझे कि मेज़ की बात ही भूल गए। शॉन देखता रह गया। अरे, मेरा क्या? मुझे तो सब भूल ही गए! No lettering, extras, flashbacks or thought inserts."
+    }
+  ]
+}

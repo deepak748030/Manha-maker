@@ -1,0 +1,1394 @@
+{
+  "chapter": 79,
+  "title": "Wanqing, Bachpan Se Tumhe Pasand Karta Hoon",
+  "source": [
+    "https://www.shuhaige.net/362440/125414855.html",
+    "https://www.shuhaige.net/362440/125414855_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 312,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch79_s01",
+      "cast": [
+        "su_bainian",
+        "su_muyan"
+      ],
+      "action": "बड़ी दीदी, शॉन सच कह रहा है? आप दोनों भाग रहे हो?",
+      "narration_hi": "बड़ी दीदी, शॉन सच कह रहा है? आप दोनों भाग रहे हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open suitcase",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch79_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. medium two shot, only {'su_bainian': 'left', 'su_muyan': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_muyan': 'ivory blouse straight black hair'}. open suitcase. Wordless expression and gaze for: बड़ी दीदी, शॉन सच कह रहा है? आप दोनों भाग रहे हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch79_s02",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान ने माथा पकड़ लिया। कुछ ऐसा ही समझो। अब इस घर में रहना मुश्किल है। नई शुरुआत करेंगे।",
+      "narration_hi": "मुयान ने माथा पकड़ लिया। कुछ ऐसा ही समझो। अब इस घर में रहना मुश्किल है। नई शुरुआत करेंगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open suitcase",
+      "start_sec": 6,
+      "end_sec": 14,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch79_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open suitcase. Wordless expression and gaze for: मुयान ने माथा पकड़ लिया। कुछ ऐसा ही समझो। अब इस घर में रहना मुश्किल है। नई शुरुआत करेंगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch79_s03",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने चुटकी ली। सिर्फ़ भाग ही नहीं रहे, हमने तो शादी भी रजिस्टर करा ली है!",
+      "narration_hi": "शॉन ने चुटकी ली। सिर्फ़ भाग ही नहीं रहे, हमने तो शादी भी रजिस्टर करा ली है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "open suitcase",
+      "start_sec": 14,
+      "end_sec": 21,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. open suitcase. Wordless expression and gaze for: शॉन ने चुटकी ली। सिर्फ़ भाग ही नहीं रहे, हमने तो शादी भी रजिस्टर करा ली है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch79_s04",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "चल झूठे! बड़ी दीदी और तुमसे शादी? सपने देखना बंद करो।",
+      "narration_hi": "चल झूठे! बड़ी दीदी और तुमसे शादी? सपने देखना बंद करो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 21,
+      "end_sec": 26,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. eye level portrait, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: चल झूठे! बड़ी दीदी और तुमसे शादी? सपने देखना बंद करो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch79_s05",
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "भई, सच बोलो तो भी कोई नहीं मानता। बाइनियन बोली, तुम्हारी बात कौन मानेगा!",
+      "narration_hi": "भई, सच बोलो तो भी कोई नहीं मानता। बाइनियन बोली, तुम्हारी बात कौन मानेगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 26,
+      "end_sec": 32,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch79_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. medium two shot, only {'su_xun': 'left', 'su_bainian': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: भई, सच बोलो तो भी कोई नहीं मानता। बाइनियन बोली, तुम्हारी बात कौन मानेगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch79_s06",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "दीदी का तो कोई बॉयफ्रेंड भी नहीं था। और शादी करतीं भी तो शॉन से? सवाल ही नहीं उठता।",
+      "narration_hi": "दीदी का तो कोई बॉयफ्रेंड भी नहीं था। और शादी करतीं भी तो शॉन से? सवाल ही नहीं उठता।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 32,
+      "end_sec": 40,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch79_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: दीदी का तो कोई बॉयफ्रेंड भी नहीं था। और शादी करतीं भी तो शॉन से? सवाल ही नहीं उठता। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch79_s07",
+      "cast": [
+        "su_bainian",
+        "su_muyan"
+      ],
+      "action": "उसने शॉन को छोड़ मुयान की बाँह पकड़ ली। दीदी, मुझे भी साथ ले चलो ना।",
+      "narration_hi": "उसने शॉन को छोड़ मुयान की बाँह पकड़ ली। दीदी, मुझे भी साथ ले चलो ना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open suitcase",
+      "start_sec": 40,
+      "end_sec": 47,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. medium two shot, only {'su_bainian': 'left', 'su_muyan': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_muyan': 'ivory blouse straight black hair'}. open suitcase. Wordless expression and gaze for: उसने शॉन को छोड़ मुयान की बाँह पकड़ ली। दीदी, मुझे भी साथ ले चलो ना। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch79_s08",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "घर बदल चुका था। बाइनियन भी बाहर की ज़िंदगी देखना चाहती थी।",
+      "narration_hi": "घर बदल चुका था। बाइनियन भी बाहर की ज़िंदगी देखना चाहती थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 47,
+      "end_sec": 52,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. medium profile, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: घर बदल चुका था। बाइनियन भी बाहर की ज़िंदगी देखना चाहती थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch79_s09",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "सच तो ये था कि घर से भागना उसे बड़ा शानदार लग रहा था। कब से ऐसी बग़ावत का मन था!",
+      "narration_hi": "सच तो ये था कि घर से भागना उसे बड़ा शानदार लग रहा था। कब से ऐसी बग़ावत का मन था!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 52,
+      "end_sec": 61,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch79_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: सच तो ये था कि घर से भागना उसे बड़ा शानदार लग रहा था। कब से ऐसी बग़ावत का मन था! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch79_s10",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान एक और ज़िम्मेदारी नहीं चाहती थी। मगर छोटी बहन का उतरा चेहरा देखकर पिघल गई।",
+      "narration_hi": "मुयान एक और ज़िम्मेदारी नहीं चाहती थी। मगर छोटी बहन का उतरा चेहरा देखकर पिघल गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "open suitcase",
+      "start_sec": 61,
+      "end_sec": 68,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. open suitcase. Wordless expression and gaze for: मुयान एक और ज़िम्मेदारी नहीं चाहती थी। मगर छोटी बहन का उतरा चेहरा देखकर पिघल गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch79_s11",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "चलो, रौनक भी रहेगी। अब बाँह छोड़ो और सामान बाँधो। सुबह जल्दी निकलना है।",
+      "narration_hi": "चलो, रौनक भी रहेगी। अब बाँह छोड़ो और सामान बाँधो। सुबह जल्दी निकलना है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_muyan": "right",
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 68,
+      "end_sec": 74,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch79_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. medium two shot, only {'su_muyan': 'right', 'su_bainian': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: चलो, रौनक भी रहेगी। अब बाँह छोड़ो और सामान बाँधो। सुबह जल्दी निकलना है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch79_s12",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "पक्का दीदी! कल हम साथ भागेंगे।",
+      "narration_hi": "पक्का दीदी! कल हम साथ भागेंगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "fourth floor bedroom afternoon",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "open suitcase",
+      "start_sec": 74,
+      "end_sec": 77,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch79_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom afternoon, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. open suitcase. Wordless expression and gaze for: पक्का दीदी! कल हम साथ भागेंगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch79_s13",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "बाक़ी दिन हैरानी की हद तक शांत बीता। रात के खाने पर भी किसी ने किसी को नहीं टोका।",
+      "narration_hi": "बाक़ी दिन हैरानी की हद तक शांत बीता। रात के खाने पर भी किसी ने किसी को नहीं टोका।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "dining room evening",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse short waves"
+      },
+      "props": "new intact heavy table",
+      "start_sec": 77,
+      "end_sec": 85,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch79_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dining room evening, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse short waves'}. new intact heavy table. Wordless expression and gaze for: बाक़ी दिन हैरानी की हद तक शांत बीता। रात के खाने पर भी किसी ने किसी को नहीं टोका। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch79_s14",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान को तो ख़ुश होना चाहिए था। मगर जाने का वक़्त पास आते ही बेचैनी बढ़ती गई।",
+      "narration_hi": "मुयान को तो ख़ुश होना चाहिए था। मगर जाने का वक़्त पास आते ही बेचैनी बढ़ती गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "dining room evening",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new intact heavy table",
+      "start_sec": 85,
+      "end_sec": 92,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dining room evening, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new intact heavy table. Wordless expression and gaze for: मुयान को तो ख़ुश होना चाहिए था। मगर जाने का वक़्त पास आते ही बेचैनी बढ़ती गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch79_s15",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "अजीब बात ये थी कि शॉन इतनी आसानी से मान गया था।",
+      "narration_hi": "अजीब बात ये थी कि शॉन इतनी आसानी से मान गया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "dining room evening",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "new intact heavy table",
+      "start_sec": 92,
+      "end_sec": 97,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dining room evening, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. new intact heavy table. Wordless expression and gaze for: अजीब बात ये थी कि शॉन इतनी आसानी से मान गया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch79_s16",
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "action": "बाहर ही सीधे निकलने की बात पर तो उसने ज़िद करके घर वापसी करवाई थी। अब जाना ही था तो लौटा क्यों?",
+      "narration_hi": "बाहर ही सीधे निकलने की बात पर तो उसने ज़िद करके घर वापसी करवाई थी। अब जाना ही था तो लौटा क्यों?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "dining room evening",
+      "positions": {
+        "su_muyan": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "new intact heavy table",
+      "start_sec": 97,
+      "end_sec": 107,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch79_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dining room evening, key left. medium two shot, only {'su_muyan': 'right', 'su_xun': 'left'}, {'su_muyan': 'ivory blouse straight black hair', 'su_xun': 'black hoodie, mole under anatomical left eye'}. new intact heavy table. Wordless expression and gaze for: बाहर ही सीधे निकलने की बात पर तो उसने ज़िद करके घर वापसी करवाई थी। अब जाना ही था तो लौटा क्यों? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch79_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अगली सुबह मुयान के आने से पहले ही शॉन जाग गया।",
+      "narration_hi": "अगली सुबह मुयान के आने से पहले ही शॉन जाग गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "fourth floor bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "packed suitcase",
+      "start_sec": 107,
+      "end_sec": 112,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom dawn, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. packed suitcase. Wordless expression and gaze for: अगली सुबह मुयान के आने से पहले ही शॉन जाग गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch79_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "घर छोड़ने की हामी भरी थी। चुपचाप खिसकने की नहीं।",
+      "narration_hi": "घर छोड़ने की हामी भरी थी। चुपचाप खिसकने की नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "fourth floor bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "packed suitcase",
+      "start_sec": 112,
+      "end_sec": 117,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom dawn, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. packed suitcase. Wordless expression and gaze for: घर छोड़ने की हामी भरी थी। चुपचाप खिसकने की नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch79_s19",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जाने से पहले सू परिवार के किसी सदस्य से वो एक बात कहलवानी ही थी।",
+      "narration_hi": "जाने से पहले सू परिवार के किसी सदस्य से वो एक बात कहलवानी ही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "fourth floor bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "packed suitcase",
+      "start_sec": 117,
+      "end_sec": 124,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor bedroom dawn, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. packed suitcase. Wordless expression and gaze for: जाने से पहले सू परिवार के किसी सदस्य से वो एक बात कहलवानी ही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch79_s20",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "शॉन, उठ गए? चलने का वक़्त हो गया। मुयान ने फिर दरवाज़ा खटखटाया। शॉन?",
+      "narration_hi": "शॉन, उठ गए? चलने का वक़्त हो गया। मुयान ने फिर दरवाज़ा खटखटाया। शॉन?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "fourth floor doorway",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "only packed suitcase inside",
+      "start_sec": 124,
+      "end_sec": 131,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor doorway, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. only packed suitcase inside. Wordless expression and gaze for: शॉन, उठ गए? चलने का वक़्त हो गया। मुयान ने फिर दरवाज़ा खटखटाया। शॉन? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch79_s21",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "जवाब नहीं आया तो उसने दरवाज़ा खोल दिया। अंदर बस कल का बाँधा सूटकेस था। शॉन ग़ायब था।",
+      "narration_hi": "जवाब नहीं आया तो उसने दरवाज़ा खोल दिया। अंदर बस कल का बाँधा सूटकेस था। शॉन ग़ायब था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "fourth floor doorway",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "only packed suitcase inside",
+      "start_sec": 131,
+      "end_sec": 139,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch79_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. fourth floor doorway, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. only packed suitcase inside. Wordless expression and gaze for: जवाब नहीं आया तो उसने दरवाज़ा खोल दिया। अंदर बस कल का बाँधा सूटकेस था। शॉन ग़ायब था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch79_s22",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तीसरी मंज़िल पर शॉन ने धीरे से एक कमरे का हैंडल घुमाया।",
+      "narration_hi": "तीसरी मंज़िल पर शॉन ने धीरे से एक कमरे का हैंडल घुमाया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "third floor corridor",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "door handle",
+      "start_sec": 139,
+      "end_sec": 144,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. third floor corridor, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. door handle. Wordless expression and gaze for: तीसरी मंज़िल पर शॉन ने धीरे से एक कमरे का हैंडल घुमाया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch79_s23",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "हरे रंग से सजे कमरे में सफ़ेद रज़ाई के नीचे चिंगश्या गहरी नींद में थी।",
+      "narration_hi": "हरे रंग से सजे कमरे में सफ़ेद रज़ाई के नीचे चिंगश्या गहरी नींद में थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 144,
+      "end_sec": 151,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: हरे रंग से सजे कमरे में सफ़ेद रज़ाई के नीचे चिंगश्या गहरी नींद में थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch79_s24",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "अचानक साँस लेने में दिक़्क़त हुई तो उसकी आँख खुली। सामने शॉन को देखकर वो सिहर गई।",
+      "narration_hi": "अचानक साँस लेने में दिक़्क़त हुई तो उसकी आँख खुली। सामने शॉन को देखकर वो सिहर गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 151,
+      "end_sec": 158,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: अचानक साँस लेने में दिक़्क़त हुई तो उसकी आँख खुली। सामने शॉन को देखकर वो सिहर गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch79_s25",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने होंठों पर उँगली रखी। चुप। मेरी एक बात मान लो, फिर मैं कुछ नहीं करूँगा।",
+      "narration_hi": "शॉन ने होंठों पर उँगली रखी। चुप। मेरी एक बात मान लो, फिर मैं कुछ नहीं करूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 158,
+      "end_sec": 165,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: शॉन ने होंठों पर उँगली रखी। चुप। मेरी एक बात मान लो, फिर मैं कुछ नहीं करूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch79_s26",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "उसकी पकड़ छूटी तो चिंगश्या हाँफती हुई रज़ाई खींचकर पीछे खिसक गई। चाहते क्या हो?",
+      "narration_hi": "उसकी पकड़ छूटी तो चिंगश्या हाँफती हुई रज़ाई खींचकर पीछे खिसक गई। चाहते क्या हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 165,
+      "end_sec": 172,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: उसकी पकड़ छूटी तो चिंगश्या हाँफती हुई रज़ाई खींचकर पीछे खिसक गई। चाहते क्या हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch79_s27",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बस एक माँग है। मना किया तो आज मुश्किल में पड़ जाओगी।",
+      "narration_hi": "बस एक माँग है। मना किया तो आज मुश्किल में पड़ जाओगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 172,
+      "end_sec": 177,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: बस एक माँग है। मना किया तो आज मुश्किल में पड़ जाओगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch79_s28",
+      "cast": [
+        "su_qingxia",
+        "su_xun"
+      ],
+      "action": "कैसी माँग? शॉन बोला, मुझे सू परिवार से निकालो। अभी इसी वक़्त!",
+      "narration_hi": "कैसी माँग? शॉन बोला, मुझे सू परिवार से निकालो। अभी इसी वक़्त!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 177,
+      "end_sec": 183,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch79_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. medium two shot, only {'su_qingxia': 'right', 'su_xun': 'left'}, {'su_qingxia': 'lilac sleepwear', 'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: कैसी माँग? शॉन बोला, मुझे सू परिवार से निकालो। अभी इसी वक़्त! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch79_s29",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "ये कैसी बात हुई? मैं क्यों बुरी बनूँ? गाने के बोल वाली बात का बुरा लगा तो माफ़ी माँग लूँगी।",
+      "narration_hi": "ये कैसी बात हुई? मैं क्यों बुरी बनूँ? गाने के बोल वाली बात का बुरा लगा तो माफ़ी माँग लूँगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 183,
+      "end_sec": 192,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch79_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: ये कैसी बात हुई? मैं क्यों बुरी बनूँ? गाने के बोल वाली बात का बुरा लगा तो माफ़ी माँग लूँगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch79_s30",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "तुम नाराज़ होकर घर मत छोड़ो। बड़ी दीदी को पता चला तो मेरी ख़ैर नहीं।",
+      "narration_hi": "तुम नाराज़ होकर घर मत छोड़ो। बड़ी दीदी को पता चला तो मेरी ख़ैर नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 192,
+      "end_sec": 199,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: तुम नाराज़ होकर घर मत छोड़ो। बड़ी दीदी को पता चला तो मेरी ख़ैर नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch79_s31",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसे पता भी नहीं चलेगा। जल्दी बोलो! मुझे निकालो!",
+      "narration_hi": "उसे पता भी नहीं चलेगा। जल्दी बोलो! मुझे निकालो!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 199,
+      "end_sec": 203,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch79_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: उसे पता भी नहीं चलेगा। जल्दी बोलो! मुझे निकालो! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch79_s32",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "तुम बस गुस्से में हो। मैं नहीं कहूँगी। मुझे बुरा नहीं बनना।",
+      "narration_hi": "तुम बस गुस्से में हो। मैं नहीं कहूँगी। मुझे बुरा नहीं बनना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 203,
+      "end_sec": 208,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch79_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: तुम बस गुस्से में हो। मैं नहीं कहूँगी। मुझे बुरा नहीं बनना। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch79_s33",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन गुस्से में एक क़दम आगे बढ़ा। फिर मत कहना कि मैंने चेताया नहीं था।",
+      "narration_hi": "शॉन गुस्से में एक क़दम आगे बढ़ा। फिर मत कहना कि मैंने चेताया नहीं था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 208,
+      "end_sec": 215,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: शॉन गुस्से में एक क़दम आगे बढ़ा। फिर मत कहना कि मैंने चेताया नहीं था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch79_s34",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "चिंगश्या की चीख निकली और वो बेहोश हो गई।",
+      "narration_hi": "चिंगश्या की चीख निकली और वो बेहोश हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "lilac sleepwear"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 215,
+      "end_sec": 219,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch79_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'lilac sleepwear'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: चिंगश्या की चीख निकली और वो बेहोश हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch79_s35",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने हिलाकर देखा। अरे, ये तो सच में डर के मारे बेहोश हो गई!",
+      "narration_hi": "शॉन ने हिलाकर देखा। अरे, ये तो सच में डर के मारे बेहोश हो गई!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 219,
+      "end_sec": 226,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: शॉन ने हिलाकर देखा। अरे, ये तो सच में डर के मारे बेहोश हो गई! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch79_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसने रज़ाई वापस खींची और कमरे से निकल गया। चलो, किसी और को आज़माते हैं।",
+      "narration_hi": "उसने रज़ाई वापस खींची और कमरे से निकल गया। चलो, किसी और को आज़माते हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "close reaction",
+      "geography": "green bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "white duvet; reactions only, no physical contact shown",
+      "start_sec": 226,
+      "end_sec": 233,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. green bedroom dawn, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. white duvet; reactions only, no physical contact shown. Wordless expression and gaze for: उसने रज़ाई वापस खींची और कमरे से निकल गया। चलो, किसी और को आज़माते हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch79_s37",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इसी मंज़िल पर शिनरोउ और वानचिंग भी रहती थीं। सबसे पास वानचिंग का कमरा था।",
+      "narration_hi": "इसी मंज़िल पर शिनरोउ और वानचिंग भी रहती थीं। सबसे पास वानचिंग का कमरा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "eye level portrait",
+      "geography": "third floor corridor",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "closed doors",
+      "start_sec": 233,
+      "end_sec": 240,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch79_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. third floor corridor, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. closed doors. Wordless expression and gaze for: इसी मंज़िल पर शिनरोउ और वानचिंग भी रहती थीं। सबसे पास वानचिंग का कमरा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch79_s38",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग रात के कपड़ों में ड्रेसिंग टेबल पर बैठी थी। आहट सुनकर मुड़ी। शॉन, कुछ काम था?",
+      "narration_hi": "वानचिंग रात के कपड़ों में ड्रेसिंग टेबल पर बैठी थी। आहट सुनकर मुड़ी। शॉन, कुछ काम था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium profile",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 240,
+      "end_sec": 248,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch79_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: वानचिंग रात के कपड़ों में ड्रेसिंग टेबल पर बैठी थी। आहट सुनकर मुड़ी। शॉन, कुछ काम था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch79_s39",
+      "cast": [
+        "su_xun",
+        "su_wanqing"
+      ],
+      "action": "बिल्कुल था। शॉन ने पीछे से उसके कंधे पकड़ लिए। वानचिंग अकड़ गई। हाथ हटाओ! और अगर न हटाऊँ तो?",
+      "narration_hi": "बिल्कुल था। शॉन ने पीछे से उसके कंधे पकड़ लिए। वानचिंग अकड़ गई। हाथ हटाओ! और अगर न हटाऊँ तो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855.html",
+      "camera": "medium two shot",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_xun": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye",
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 248,
+      "end_sec": 257,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch79_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. medium two shot, only {'su_xun': 'left', 'su_wanqing': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye', 'su_wanqing': 'slate long sleeve sleepwear'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: बिल्कुल था। शॉन ने पीछे से उसके कंधे पकड़ लिए। वानचिंग अकड़ गई। हाथ हटाओ! और अगर न हटाऊँ तो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch79_s40",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "शॉन, हद मत पार करो! वो बोला, मैं तो बस तुम्हारे क़रीब आना चाहता हूँ। बहुत वक़्त से।",
+      "narration_hi": "शॉन, हद मत पार करो! वो बोला, मैं तो बस तुम्हारे क़रीब आना चाहता हूँ। बहुत वक़्त से।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855_2.html",
+      "camera": "eye level portrait",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 257,
+      "end_sec": 265,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch79_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: शॉन, हद मत पार करो! वो बोला, मैं तो बस तुम्हारे क़रीब आना चाहता हूँ। बहुत वक़्त से। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch79_s41",
+      "cast": [
+        "su_wanqing",
+        "su_xun"
+      ],
+      "action": "सुबह सुबह पागल हो गए हो? मैं तुम्हारी… शॉन ने टोका, मेरी क्या? मैं कभी सू परिवार का था ही नहीं।",
+      "narration_hi": "सुबह सुबह पागल हो गए हो? मैं तुम्हारी… शॉन ने टोका, मेरी क्या? मैं कभी सू परिवार का था ही नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855_2.html",
+      "camera": "medium two shot",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_wanqing": "right",
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear",
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 265,
+      "end_sec": 275,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch79_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. medium two shot, only {'su_wanqing': 'right', 'su_xun': 'left'}, {'su_wanqing': 'slate long sleeve sleepwear', 'su_xun': 'black hoodie, mole under anatomical left eye'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: सुबह सुबह पागल हो गए हो? मैं तुम्हारी… शॉन ने टोका, मेरी क्या? मैं कभी सू परिवार का था ही नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch79_s42",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "ज़्यादा से ज़्यादा तुम्हारे ड्राइवर का गोद लिया हुआ अनाथ हूँ। है ना?",
+      "narration_hi": "ज़्यादा से ज़्यादा तुम्हारे ड्राइवर का गोद लिया हुआ अनाथ हूँ। है ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855_2.html",
+      "camera": "close reaction",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 275,
+      "end_sec": 281,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch79_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: ज़्यादा से ज़्यादा तुम्हारे ड्राइवर का गोद लिया हुआ अनाथ हूँ। है ना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch79_s43",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "तुम्हें पता चल गया? वानचिंग सन्न थी। बीस साल से छिपा राज़ कैसे खुला? क्या इसीलिए आज ये सब कर रहा था?",
+      "narration_hi": "तुम्हें पता चल गया? वानचिंग सन्न थी। बीस साल से छिपा राज़ कैसे खुला? क्या इसीलिए आज ये सब कर रहा था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855_2.html",
+      "camera": "eye level portrait",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate long sleeve sleepwear"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 281,
+      "end_sec": 291,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch79_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate long sleeve sleepwear'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: तुम्हें पता चल गया? वानचिंग सन्न थी। बीस साल से छिपा राज़ कैसे खुला? क्या इसीलिए आज ये सब कर रहा था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch79_s44",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन बोला, अब तो मैं बाहरी हूँ। किसी को पसंद करूँ तो ग़लत क्या है? वो जानता था कि उसकी ये बातें वानचिंग को परेशान करेंगी।",
+      "narration_hi": "शॉन बोला, अब तो मैं बाहरी हूँ। किसी को पसंद करूँ तो ग़लत क्या है? वो जानता था कि उसकी ये बातें वानचिंग को परेशान करेंगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855_2.html",
+      "camera": "medium profile",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 291,
+      "end_sec": 302,
+      "target_duration_sec": 11,
+      "image_path": "scenes/ch79_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: शॉन बोला, अब तो मैं बाहरी हूँ। किसी को पसंद करूँ तो ग़लत क्या है? वो जानता था कि उसकी ये बातें वानचिंग को परेशान करेंगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch79_s45",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसे उम्मीद थी कि वानचिंग ख़ुद उसे घर से निकाल देगी। उसने बनावटी मुस्कान के साथ कहा, वानचिंग, मैं तुम्हें बचपन से पसंद करता हूँ।",
+      "narration_hi": "उसे उम्मीद थी कि वानचिंग ख़ुद उसे घर से निकाल देगी। उसने बनावटी मुस्कान के साथ कहा, वानचिंग, मैं तुम्हें बचपन से पसंद करता हूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414855_2.html",
+      "camera": "close reaction",
+      "geography": "Wanqing bedroom dawn",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye"
+      },
+      "props": "vanity; tense reaction, no romantic framing or contact shown",
+      "start_sec": 302,
+      "end_sec": 312,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch79_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Wanqing bedroom dawn, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye'}. vanity; tense reaction, no romantic framing or contact shown. Wordless expression and gaze for: उसे उम्मीद थी कि वानचिंग ख़ुद उसे घर से निकाल देगी। उसने बनावटी मुस्कान के साथ कहा, वानचिंग, मैं तुम्हें बचपन से पसंद करता हूँ। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}
