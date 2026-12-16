@@ -1,0 +1,143 @@
+{
+  "session": "NakliWaaris-0C8C421168AD",
+  "calls": [
+    {
+      "raw": "google_drive/b34.jpg",
+      "sha": "27ccf86bd3edfbbd182c7648387a499f4609828922ed2665347a3683fa5183e7",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: उधर वेन भी हार मानने वाला नहीं था। इस बार वो ऐसा ख़तरा उठाएगा कि कोई शक ही न करे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Reject purple reversed cheek",
+      "accepted": false,
+      "final": null,
+      "final_sha": null
+    },
+    {
+      "raw": "google_drive/b35.jpg",
+      "sha": "3cfc2efd74dee89476eee89bd5f81bf6beb414527f62e1f429ec3f789c434a29",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97",
+        "google_drive/b19v2.jpg": "38b9b726b65a966870fc60ad902223db412963e5087fda29f97e3f364ade5d3d"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, walnut stairs rising screen right. Only {'su_wen': 'mid stairs', 'su_xun': 'below Wen'}, {'su_wen': 'pale blue shirt blond', 'su_xun': 'black hoodie dark pants'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: नाश्ते के बाद शॉन उठा तो वेन उससे पहले सीढ़ियों की तरफ़ चल दिया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Wen ahead stairs right",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s35.jpg",
+      "final_sha": "d0cf397330cf9542bf661c2e1a318c1c86b235bfee36300c883b9677981a4648"
+    },
+    {
+      "raw": "google_drive/b34v2.jpg",
+      "sha": "cbe656cd769ba92eeee16bb6ca20db8915fc75a068fd2173fd86a2bc2ba5577f",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/ch66_s34.jpg": "a41725deb27db6c0ec7e639850e148a6f625c02c3d176938fad0fe060e233d97"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, breakfast table, rice porridge. Only {'su_wen': 'near right'}, {'su_wen': 'pale blue shirt blond'}. silver watch on table by Xun; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: उधर वेन भी हार मानने वाला नहीं था। इस बार वो ऐसा ख़तरा उठाएगा कि कोई शक ही न करे। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Correct cheek determined",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s34.jpg",
+      "final_sha": "9ab1df0460d44cd4a4b4f7b08c3bcd78475cbd8d6b20e09841f406cc901507b1"
+    },
+    {
+      "raw": "google_drive/b36.jpg",
+      "sha": "6542a3191817afbf56e78e90ede6e31d0bce95f2432011dc40e2a1c2cfcbc7ec",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/stair.jpg": "d19bd0d97035b9730c0149930818fdb0dee89a57d32489bb37c6beae4a96269b"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, walnut stairs rising screen right. Only {'su_wen': 'mid stairs'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वो सोच में डूबने का नाटक करते हुए धीमा पड़ गया। शॉन आगे निकलेगा तो वो गिरने का नाटक करेगा। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Slows down",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s36.jpg",
+      "final_sha": "c7186ca96c2d90b5297c270db7f4c99ab0756946cbf3348d0de2b0e0fbdaf319"
+    },
+    {
+      "raw": "google_drive/b37.jpg",
+      "sha": "93bd6c2584501ed2c34eddc6d0c3928d8b349fed7d39234f5e2affd0f7fcaa21",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/stair.jpg": "d19bd0d97035b9730c0149930818fdb0dee89a57d32489bb37c6beae4a96269b"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, walnut stairs rising screen right. Only {'su_wen': 'mid stairs'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: दर्जन भर से ज़्यादा सीढ़ियाँ चढ़कर नीचे देखा तो उसके होश उड़ गए। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Hold double marks",
+      "accepted": false,
+      "final": null,
+      "final_sha": null
+    },
+    {
+      "raw": "google_drive/b38.jpg",
+      "sha": "324d3a4b150751076bf26658dbd523d40dd07043130c29832fba22c3647028f0",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b35.jpg": "3cfc2efd74dee89476eee89bd5f81bf6beb414527f62e1f429ec3f789c434a29"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, walnut stairs rising screen right. Only {'su_xun': 'passing Wen', 'su_wen': 'mid stairs'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: अब लौटना मुश्किल था। शॉन उसके बगल से निकलकर दो सीढ़ियाँ आगे जा चुका था। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Shaun ahead",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s38.jpg",
+      "final_sha": "f8746846c6b1784eed755594383a51ce2410431f85a325204aac4040fd23b414"
+    },
+    {
+      "raw": "google_drive/b39.jpg",
+      "sha": "e31be13259e905dea24f58364dacfda0ba2286ff26537baa1840c866c4d7aea4",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b36.jpg": "6542a3191817afbf56e78e90ede6e31d0bce95f2432011dc40e2a1c2cfcbc7ec"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. tight reaction, walnut stairs rising screen right. Only {'su_wen': 'mid stairs'}, {'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_wen: वेन पीछे झुका। अब बड़ी दीदी भी शॉन को नहीं बचा पाएँगी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Hold opposite cheek direction",
+      "accepted": false,
+      "final": null,
+      "final_sha": null
+    },
+    {
+      "raw": "google_drive/b40.jpg",
+      "sha": "95f772f2d9adf8eececa1f0f29ba18a093889865794116a6e2a702cb742ca0fe",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "google_drive/b19v2.jpg": "38b9b726b65a966870fc60ad902223db412963e5087fda29f97e3f364ade5d3d"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. medium three quarter, walnut stairs rising screen right. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: तभी शॉन पलटा। उसके चेहरे की मुस्कान देखते ही वेन का दिल बैठ गया। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Turning smile",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s40.jpg",
+      "final_sha": "c83ce9c6e2abe561895fdb7021c338a05c09bb50c3443bcc17062e66b0b44b19"
+    },
+    {
+      "raw": "google_drive/b41.jpg",
+      "sha": "97ce500300826c0de0dee0ab8cc704a60f610b4e25ae3d6efc9b7297d2eb47e5",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "projects/adopted-fake-young-master/characters/anchors/su_wen/v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+        "google_drive/b40.jpg": "95f772f2d9adf8eececa1f0f29ba18a093889865794116a6e2a702cb742ca0fe",
+        "google_drive/b36.jpg": "6542a3191817afbf56e78e90ede6e31d0bce95f2432011dc40e2a1c2cfcbc7ec"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. eye level portrait, walnut stairs rising screen right. Only {'su_xun': 'higher right', 'su_wen': 'mid stairs'}, {'su_xun': 'black hoodie dark pants', 'su_wen': 'pale blue shirt blond'}. ; Wen flushed cheek. Convey through gesture and gaze, no lettering: su_xun: वेन को नाटक करने का मौका ही नहीं मिला। शॉन अचानक उछला। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Leap black socks",
+      "accepted": true,
+      "final": "projects/adopted-fake-young-master/chapters/67/scenes/ch67_s41.jpg",
+      "final_sha": "73f2b4186a5c83ff81fbdfdcdc9077e0e76c1167af724cdac8accdf98d635346"
+    },
+    {
+      "raw": "google_drive/b42.jpg",
+      "sha": "6536ddb583675add599d5490b428180710ba94c6377b43a50b76bdd2be824f05",
+      "refs": {
+        "projects/adopted-fake-young-master/characters/anchors/su_xun/v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+        "google_drive/b40.jpg": "95f772f2d9adf8eececa1f0f29ba18a093889865794116a6e2a702cb742ca0fe"
+      },
+      "planning_prompt": "16:9 Ch64 urban manhua bold clean ink cel shading. Daylight left. low medium, walnut stairs rising screen right. Only {'su_xun': 'higher right'}, {'su_xun': 'black hoodie dark pants'}. . Convey through gesture and gaze, no lettering: su_xun: उसने ज़ोर से कहा, अब जाओ! और सच में वेन को लात मार दी। Keep offscreen people out; no flashback inserts, extras, text, gore, logos or unlisted devices.",
+      "qa": "Hold bare feet toe distortion",
+      "accepted": false,
+      "final": null,
+      "final_sha": null
+    }
+  ],
+  "next": "37 39 42",
+  "uploaded": false,
+  "user_approved": false
+}

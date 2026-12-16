@@ -38,3 +38,7 @@ Reply: Batch 03 18–20 and 23–25 ready. 23/42, redo 21–22 Wen cheek before 
 ### NakliWaaris-0C8C421168AD
 User: Continue
 Reply: Batch 04 S21–22 cheek fixed, S26–33 QA pass. 33/42 ready. Next S34–42, no upload. dad.jpg = east 45% Ch66 S33.
+
+### NakliWaaris-0C8C421168AD
+User: Continue
+Reply: Batch 05 39/42 ready. Retake 37 double mark, 39 opposite cheek, 42 bare feet instead of black socks. stair.jpg east 61% B35. No upload.
