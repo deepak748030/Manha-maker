@@ -235,3 +235,7 @@ Reply: CHAPTER 79 UPLOADED + VERIFIED: all 45 JPGs (ch79_s01-ch79_s45, post-audi
 ### NakliWaaris-B2C576C729EA
 User: ch80 start — folder 1nnnyqGmkeeINsF3aLKS92zPmYz-xnhcb, images banao ab.
 Reply: Ch80 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45, title "Shaun Ka Jhootha Dar" — b01-b32 3F vanity standoff (xun L / wanqing R, props: mirror KEEP PHYSICAL DISTANCE, bluff threats to get kicked out, her refusal + promise, he leaves muttering), b33-b42 3F bed Xinrou arc (props: phone quilt fully-covered faces-only; his repeat-after-me demand, her flip, b42 she is unconscious, he covers and leaves), b43-b45 2F Wen bedroom (door bursts, Wen sleeps, xun slaps him awake — non-graphic staging). Anchors: xun/wanqing(canon brown+star+sage)/xinrou/wen all exist. Batch 1 partial: 8/10 (s01-s08), s09-s10 pending cap. Cast positions locked per beats.
+
+### NakliWaaris-B2C576C729EA
+User: ch80 dubara generate karo, colors bekar ho gaye fix karo.
+Reply: ch80 s01-s10 FULLY REGENERATED with color-fix clause in EVERY prompt ("clean flat cel shading with healthy warm skin tones, vivid balanced colors, no pale greyish or blue-tinted faces, no grey color cast") + light changed dawn-blue -> warm morning. Same beats/positions/canon identities (vanity KEEP PHYSICAL DISTANCE honored). 10/10 outputs. Going forward all ch80 prompts carry the color clause (s33-lesson made standard). Spot QA next.
