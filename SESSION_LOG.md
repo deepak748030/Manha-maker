@@ -199,3 +199,7 @@ Reply: CHAPTER 78 UPLOADED + VERIFIED: all 45 JPGs (ch78_s01-ch78_s45) uploaded 
 ### NakliWaaris-B2C576C729EA
 User: ch79 start — folder 1K1bWG4XwOthJDJyP75YZgeZOc1h2-FkE.
 Reply: Ch79 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45, title "Wanqing, Bachpan Se Tumhe Pasand Karta Hoon" — b01-b12 4th-floor escape-plan banter with bainian, b13-b16 silent dinner (qiming+xinlan), b17-b21 dawn xun vanishes, b22-b36 green bedroom qingxia demand + faint (props: reactions only no contact), b37-b45 Wanqing bedroom: driver's-adopted-orphan secret revealed + fake "bachpan se pasand" confession hoping she casts him out (props: vanity, tense, no romantic framing/contact — honored as staging restriction). Batch 1 partial: 9/10 outputs (s01-s09 done; s06 hit content filter -> rephrased retry OK; s10 pending next turn). Spot QA in progress. Cast: bainian/muyan/xun/qiming/xinlan/qingxia/wanqing — all anchors exist.
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch79 batch 2: 10/10 (s10-s19) — s10 muyan melts, s11-s12 bainian release + promise, s13-s16 silent dinner arc (qiming+xinlan two-shot, muyan suspicious of xun too-willing), s17-s19 dawn xun awake + resolute + one-message intention. TOTAL 19/45 rendered, all QA pass. Next: s20-s34 (doorway vanish + green bedroom qingxia arc).
