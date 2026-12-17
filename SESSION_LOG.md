@@ -159,3 +159,7 @@ Reply: Ch77 batch 2 DONE: 10/10 generated (s11-s20), zero failures. Arc b12-b20 
 ### NakliWaaris-B2C576C729EA
 User: continue; last second image (s19) me hoodie ka hood-lining/caption color alag tha — dubara generate karo.
 Reply: s19 REGENERATED (user QA catch: original had TAN hood lining + tan drawstrings on black hoodie — canon break). Fix prompt added explicit "SOLID BLACK hood lining/interior/drawstrings, NO tan beige brown accents" clause; this clause now added to ALL future xun prompts. Verified: s19 regen all-black + mole OK. Also rendered s21-s29 (batch 3 partial): 10 outputs total this turn, zero failures. Spot QA 3/3 PASS (s19 fix, s22 two-shot positions, s27 close mole). Running total ch77: 29/45. Next: s30 + batch 4 s31-s39 (red certificate arc).
+
+### NakliWaaris-B2C576C729EA
+User: continue.
+Reply: Ch77 batch 4 DONE: 10/10 generated (s30-s39), zero failures, all xun prompts carried the all-black hoodie clause (s19 lesson). Arc = red certificate: exit with one booklet each (s31), bittersweet farewell faces (s32-s34), xun places his booklet on her palm (s35 beat-perfect), two-years-then-divorce advice (s37), promise callback banter (s38-s39). Spot QA 3/3 PASS: s31 dual red booklets + positions OK; s35 gesture OK all-black OK; s36 single mole + all-black OK. Running total ch77: 39/45. Next: final batch s40-s45 (muyan laughter-to-tears + "Su family se nikalti hu" finale).
