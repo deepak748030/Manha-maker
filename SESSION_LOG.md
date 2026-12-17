@@ -119,3 +119,7 @@ Reply: s39 regenerated (v2) + final batch s40-s45 rendered 7/7. CHAPTER 75 RENDE
 ### NakliWaaris-B2C576C729EA
 User: Drive pe upload krdo (explicit approval for ch75 upload).
 Reply: CHAPTER 75 UPLOADED + VERIFIED: all 45 JPGs (ch75_s01-ch75_s45) uploaded to user-supplied folder 1BrdgV-uS5RyfTVuIMctBedNDfFap8LI1 in 12 batches (4/batch + sleep 18, proven ch74 protocol), ZERO rate-limit failures. Final list_files = 49 files total (45 JPGs ordered s01-s45, no gaps no dups + 4 planning files untouched). Never re-upload ch75. Chapter closed: 45/45 rendered, character QA PASS (incl. s39 user-requested retake, s07 bubble retake), mole rule 6/6 xun shots.
+
+### NakliWaaris-B2C576C729EA
+User: Ch76 start — folder link 1q-C_35HTs3EODyI6L4eJZhDv8qSIyc1Y, images banana start karo.
+Reply: Ch76 "Alag Parivar Register" started: Drive folder verified = same 4 planning files as local chapters/76 (never regenerate); 45 beats b01-b45. Arc: b01-b09 xun solo at household registry exit daylight — discovers his name was NEVER in Su family register (registered under qiming's old driver's family instead), emotional collapse; b10-b12 xun confronts muyan on registry entrance steps (she claims she didn't know). xun = black hoodie + mole rule every shot; muyan = ivory blouse straight black hair. Batch 1 (s01-s10) rendering now.
