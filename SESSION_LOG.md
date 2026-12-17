@@ -239,3 +239,7 @@ Reply: Ch80 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45,
 ### NakliWaaris-B2C576C729EA
 User: ch80 dubara generate karo, colors bekar ho gaye fix karo.
 Reply: ch80 s01-s10 FULLY REGENERATED with color-fix clause in EVERY prompt ("clean flat cel shading with healthy warm skin tones, vivid balanced colors, no pale greyish or blue-tinted faces, no grey color cast") + light changed dawn-blue -> warm morning. Same beats/positions/canon identities (vanity KEEP PHYSICAL DISTANCE honored). 10/10 outputs. Going forward all ch80 prompts carry the color clause (s33-lesson made standard). Spot QA next.
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch80 batch 2: 10/10 (s11-s20), all with color-fix clause + warm morning light — s11-s13 fear/staredown two-shot, s14-s16 xun taunts (silence-as-yes provocation), s17 wanqing shouts warning, s18-s19 sharp exchange + Ruko!, s20 halted turn. KEEP PHYSICAL DISTANCE honored everywhere. TOTAL 20/45. Next: s21-s32 (standoff resolution + Xinrou bed entry).
