@@ -183,3 +183,7 @@ Reply: BAINIAN APPROVED by user for b43-b45 (overrides cast.json restriction; an
 ### NakliWaaris-B2C576C729EA
 User: continue.
 Reply: Ch78 batch 3 DONE: 10/10 (s21-s30), zero failures. Arc: alley regret + self-slap-stopped + scheming grin (s21-s23) -> sunny pavement slump (s24) -> muyan catches him, grabs arm both hands (s25 beat-perfect, certs-in-bag visible) -> shy hope (s26-s27) -> tired honest laugh (s28) -> HUG (s29 beat-perfect: eyes-closed embrace + xun surprised-softening) -> casual divorce-proposal mid-hug (s30). Spot QA 2/2 PASS (s25 arm-grab positions, s29 hug mole+all-black OK). Running total ch78: 30/45. Next: batch 4 s31-s40 (muyan refuses divorce -> khana-vs-daftry banter -> restaurant soup).
+
+### NakliWaaris-B2C576C729EA
+User: continue.
+Reply: Ch78 batch 4 DONE: 10/10 (s31-s40), zero failures. Arc: muyan incredulous stare -> firm "shaadi koi khel nahi" refusal -> xun wheedling -> arms-crossed NO vs clasped-hands pleading (s34 beat-perfect) -> "sochne ki mohlat" deflection -> opportunistic office-grin -> food-vs-office bossy banter -> dreamy soup-distracted muyan (s38) -> restaurant brooding with soup bowl (s39-s40, divorce math + suspicion does-she-know). Spot QA 2/2 PASS (s34 positions+acting, s39 soup+all-black+mole). Running total ch78: 40/45. Next: FINAL batch s41-s45 (Su villa return, fourth-floor packing, bainian scene "Tum Dono Bhaag Rahe Ho?").
