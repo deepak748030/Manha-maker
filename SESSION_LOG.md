@@ -115,3 +115,7 @@ Reply: Batch 4 = s30-s39 rendered 10/10 (b30-b38 dining-room climax qiming vs mu
 ### NakliWaaris-B2C576C729EA
 User: Continue, regenerate last image (s39).
 Reply: s39 regenerated (v2) + final batch s40-s45 rendered 7/7. CHAPTER 75 RENDER COMPLETE: 45/45 in chapters/75/scenes/ (qa_tmp cleaned). Character check all PASS; mole rule verified 6/6 xun shots (s39,s40,s41,s43,s44,s45 = exactly ONE mole picture-right); bedroom geography taupe headboard white duvet held; s45 doorway rush good (slippers out of frame, minor note). Awaiting user QA + explicit upload approval for folder 1BrdgV-uS5RyfTVuIMctBedNDfFap8LI1 (4 planning files already there; 45 JPGs NOT uploaded yet).
+
+### NakliWaaris-B2C576C729EA
+User: Drive pe upload krdo (explicit approval for ch75 upload).
+Reply: CHAPTER 75 UPLOADED + VERIFIED: all 45 JPGs (ch75_s01-ch75_s45) uploaded to user-supplied folder 1BrdgV-uS5RyfTVuIMctBedNDfFap8LI1 in 12 batches (4/batch + sleep 18, proven ch74 protocol), ZERO rate-limit failures. Final list_files = 49 files total (45 JPGs ordered s01-s45, no gaps no dups + 4 planning files untouched). Never re-upload ch75. Chapter closed: 45/45 rendered, character QA PASS (incl. s39 user-requested retake, s07 bubble retake), mole rule 6/6 xun shots.
