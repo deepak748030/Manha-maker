@@ -111,3 +111,7 @@ Reply: Batch 3 = s20-s29 rendered 10/10 (b20-b29: muyan vs qiming marriage confr
 ### NakliWaaris-B2C576C729EA
 User: Continue ch75.
 Reply: Batch 4 = s30-s39 rendered 10/10 (b30-b38 dining-room climax qiming vs muyan, b39 bedroom scene shift). Character check PASS: two-shots s32/s35/s37 positions correct, s39 bedroom xun = messy black hair + ONE mole picture-right + muyan ivory blouse + taupe headboard white duvet; s36 qiming menace; s33 verified via pixel-sig (ivory blouse present, attachment had served stale xun image again). Total 39/45 rendered. Final batch s40-s45 next (bedroom + doorway, mole rule on all xun shots).
+
+### NakliWaaris-B2C576C729EA
+User: Continue, regenerate last image (s39).
+Reply: s39 regenerated (v2) + final batch s40-s45 rendered 7/7. CHAPTER 75 RENDER COMPLETE: 45/45 in chapters/75/scenes/ (qa_tmp cleaned). Character check all PASS; mole rule verified 6/6 xun shots (s39,s40,s41,s43,s44,s45 = exactly ONE mole picture-right); bedroom geography taupe headboard white duvet held; s45 doorway rush good (slippers out of frame, minor note). Awaiting user QA + explicit upload approval for folder 1BrdgV-uS5RyfTVuIMctBedNDfFap8LI1 (4 planning files already there; 45 JPGs NOT uploaded yet).
