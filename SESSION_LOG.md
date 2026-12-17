@@ -135,3 +135,7 @@ Reply: Ch76 batch 3 = s20-s29 rendered 10/10 (b20-b29: xun rage at missing regis
 ### NakliWaaris-B2C576C729EA
 User: Continue ch76.
 Reply: Ch76 batch 4 = s30-s39 rendered 10/10 (b30-b39: vengeful promise, muyan offers amends, xun dares her to cast him out, silent eye-contact two-shot s38, final ultimatum s39). Beats b30-b45 dumped in full (no more dumps needed). Total 39/45. Final batch s40-s45 next (registry steps: muyan tearful eyes, xun walks-off-alone ending).
+
+### NakliWaaris-B2C576C729EA
+User: Continue ch76 (final batch).
+Reply: CHAPTER 76 RENDER COMPLETE: s40-s45 rendered 6/6, total 45/45 in chapters/76/scenes/ (disk count 45). Final checks PASS: s42 muyan tearful fear, s44 xun exhausted resolve (mole ONE picture-right), s45 finale two-shot = xun weary calm + muyan eyes brimming tears, positions correct. Chapter arc: registry discovery of missing name -> confrontation -> hug -> ultimatum -> tearful ending. Awaiting user QA + explicit upload approval for folder 1q-C_35HTs3EODyI6L4eJZhDv8qSIyc1Y (4 planning files already there; 45 JPGs NOT uploaded yet).
