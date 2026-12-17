@@ -139,3 +139,7 @@ Reply: Ch76 batch 4 = s30-s39 rendered 10/10 (b30-b39: vengeful promise, muyan o
 ### NakliWaaris-B2C576C729EA
 User: Continue ch76 (final batch).
 Reply: CHAPTER 76 RENDER COMPLETE: s40-s45 rendered 6/6, total 45/45 in chapters/76/scenes/ (disk count 45). Final checks PASS: s42 muyan tearful fear, s44 xun exhausted resolve (mole ONE picture-right), s45 finale two-shot = xun weary calm + muyan eyes brimming tears, positions correct. Chapter arc: registry discovery of missing name -> confrontation -> hug -> ultimatum -> tearful ending. Awaiting user QA + explicit upload approval for folder 1q-C_35HTs3EODyI6L4eJZhDv8qSIyc1Y (4 planning files already there; 45 JPGs NOT uploaded yet).
+
+### NakliWaaris-B2C576C729EA
+User: folder mai upload krdo 76 mai (explicit upload approval).
+Reply: CHAPTER 76 UPLOADED + VERIFIED: all 45 JPGs (ch76_s01-ch76_s45) uploaded to user-supplied folder 1q-C_35HTs3EODyI6L4eJZhDv8qSIyc1Y in 12 batches (4/batch + sleep 18), ZERO rate-limit failures. Final list_files = 49 files total (45 JPGs ordered s01-s45, no gaps no dups + 4 planning files untouched). Never re-upload ch76. Chapter closed: 45/45 rendered, character QA PASS (s14 one transient fail retried), mole rule all xun shots verified.
