@@ -271,3 +271,7 @@ Reply: CHAPTER 80 UPLOADED + VERIFIED: all 45 JPGs (ch80_s01-ch80_s45, post colo
 ### NakliWaaris-B2C576C729EA
 User: ch81 start — folder 11F7BUPC2ose0N9i-vwg594U93fp_haDs.
 Reply: Ch81 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45, title "Wen Ki Saazish Theory" — b01-b14 2F Wen bed xun-vs-Wen confrontation (props: rumpled quilt, BLOWS VIA REACTIONS = no graphic violence), b15-b24 two-shot slaps implied + Wen defiant, b25 Wen wipes nose (faint nose mark onward) + suddenly LAUGHS -> Saazish Theory monologue b26-b41 (Wen's grand conspiracy theory, asli-waris claim), b42 two-shot more blows, b43 muyan-R + bainian-L arrive "ruk jao!", b44 wen crying-face act, b45 muyan-L SLAPS wen-R (shock beat). BATCH1 first attempt: 8x generate FAILED "Source image not found" (style ref wiped by workspace reset, 8 counted to cap) -> RESTORED via download_file 1fveLtIPBKO0YsrlQzHKwk68efwFJmRPR (177413 B exact), s01-s02 retry OK (cap hit, s03+ next turn). Cast: wen(yellow-blond)/xun/muyan/bainian anchors all exist. Color-fix clause permanent.
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch81 batch 1 COMPLETE: 10/10 (s01-s10) — s01 Wen waking in quilt shouting, s02 xun smirk, s03-s04 Wen alarm/pleading, s05 xun cold refusal, s06-s08 Wen bewildered/shrinking + xun menacing lesson, s9 Wen confused-question, xun dark glare. All color-fix + warm light + extra-black clause on solos; blows-by-reactions only (no graphic). 10/45. Next: s11-s20 (slap-exchange two-shots + Wen defiance).
