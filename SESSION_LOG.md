@@ -203,3 +203,7 @@ Reply: Ch79 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45,
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch79 batch 2: 10/10 (s10-s19) — s10 muyan melts, s11-s12 bainian release + promise, s13-s16 silent dinner arc (qiming+xinlan two-shot, muyan suspicious of xun too-willing), s17-s19 dawn xun awake + resolute + one-message intention. TOTAL 19/45 rendered, all QA pass. Next: s20-s34 (doorway vanish + green bedroom qingxia arc).
+
+### NakliWaaris-B2C576C729EA
+User: (arena image deliveries, no new text)
+Reply: Ch79 QA deep-dive: read_file served WRONG content for s13/s16 paths (bainian+muyan bedroom instead of dinner casts) across 4 reads incl fresh-copy — Pillow-crop (512px new pixels) revealed TRUTH: s13 = qiming+xinlan dinner CORRECT, s16 = xun+muyan dinner CORRECT (mole + side-eye). Files never wrong; s33 precedent reinforced — crop-verify before any retake. Retake attempt was blocked by turn cap (10 outputs s10-s19 already used) — lucky, would have been a wasted regen. Scratch verify files deleted, scenes/ clean = 19 (s01-s19). Next turn: s13-independent — continue s20-s34.
