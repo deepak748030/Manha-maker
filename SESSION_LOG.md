@@ -123,3 +123,7 @@ Reply: CHAPTER 75 UPLOADED + VERIFIED: all 45 JPGs (ch75_s01-ch75_s45) uploaded 
 ### NakliWaaris-B2C576C729EA
 User: Ch76 start — folder link 1q-C_35HTs3EODyI6L4eJZhDv8qSIyc1Y, images banana start karo.
 Reply: Ch76 "Alag Parivar Register" started: Drive folder verified = same 4 planning files as local chapters/76 (never regenerate); 45 beats b01-b45. Arc: b01-b09 xun solo at household registry exit daylight — discovers his name was NEVER in Su family register (registered under qiming's old driver's family instead), emotional collapse; b10-b12 xun confronts muyan on registry entrance steps (she claims she didn't know). xun = black hoodie + mole rule every shot; muyan = ivory blouse straight black hair. Batch 1 (s01-s10) rendering now.
+
+### NakliWaaris-B2C576C729EA
+User: Continue ch76.
+Reply: Ch76 batch 2 = s11-s19 rendered (s14 one transient generate fail, retried OK; cap 10/10 incl. fail). Spot-check PASS: s11 xun bitter profile, s17 two-shot xun L cold + muyan R pleading (positions+identity exact), s18 snapping fury — mole ONE picture-right on all. Total 19/45. Registry exterior geography (stone steps + glass doors) consistent across batches. s20 + batch 3 (s21-s29) next.
