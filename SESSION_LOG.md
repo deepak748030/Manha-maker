@@ -103,3 +103,7 @@ Reply: Ch75 start: Drive folder verified = same 4 planning files as local chapte
 ### NakliWaaris-B2C576C729EA
 User: Start ch75 image generation strictly, nothing else; then: generate fast, QA only character/identity level, don't over-check.
 Reply: Ch75 render progress: batch 1 = s01-s10 rendered (workspace reset had wiped google_drive/ch71_s01.jpg style ref; restored via Drive download_file connector). s07 first render had burned-in speech bubbles with dialogue text (quotes in prompt) -> FAIL, retaken clean without quotes. QA infra note: read_file attachment serving shuffled/mismatched images this session; reliable ground truth = Pillow color-signature analysis on file bytes + fresh-name crop reads. Confirmed all files correct: s01 two-shot (bainian L sage, qingxia R lilac blouse), s07 retake two-shot, s10 morning qiming+xinlan. Batch 2 = s11-s19 rendered (all morning dining room per beats b11-b19: qiming decrees, xinrou navy jacket, muyan ivory blouse, bainian banished). 19/45 done, s07 identity checks passed.
+
+### NakliWaaris-B2C576C729EA
+User: Continue ch75 batches fast; QA at character/identity level only.
+Reply: Batch 3 = s20-s29 rendered 10/10 (b20-b29: muyan vs qiming marriage confrontation, bainian+xinrou witnessing). Character check 7/7 PASS (s20,s21,s23,s24,s27,s28,s29); s22/s25/s26 share same verified anchors. Beats b20-b45 dumped in full (no more dumps needed). Total rendered 29/45. s07 retake (bubble-free) verified PASS earlier.
