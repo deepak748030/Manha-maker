@@ -211,3 +211,7 @@ Reply: Ch79 QA deep-dive: read_file served WRONG content for s13/s16 paths (bain
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch79 batch 3: 10/10 outputs (s20-s28 + s26 filter-retry) — s20-s21 muyan doorway vanish discovery, s22 xun 3rd-floor handle, s23-s28 qingxia green bedroom arc (sleeping solo, wake-gasp, shh-finger, demand two-shot; props "reactions only no contact" honored everywhere). s26 content-filter on "scrambled under duvet" phrasing -> rephrased "sitting up duvet around shoulders" OK (1 fail counted). Crop-QA 2/2 PASS: s23 sleeping solo green room no contact, s28 xun-L/qingxia-R two-shot no contact. TOTAL 28/45. Next turn: s29-s38 (qingxia refusal/faint + wanqing bedroom start).
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch79 batch 4: 10/10 (s29-s38) — s29-s32 qingxia refusal (apology offer, warning, xun impatient, firm "buri nahi banungi"), s33 xun warning step, s34 faint (scream, no contact per props), s35-s36 xun startled + leaves smirking, s37 3rd-floor corridor to wanqing room, s38 wanqing vanity turning (tense, no romantic framing honored). TOTAL 38/45. Final batch next: s39-s45 (shoulder-grab tension, driver's-adopted-orphan secret, title confession "bachpan se pasand").
