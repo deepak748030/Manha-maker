@@ -131,3 +131,7 @@ Reply: Ch76 batch 2 = s11-s19 rendered (s14 one transient generate fail, retried
 ### NakliWaaris-B2C576C729EA
 User: Continue ch76.
 Reply: Ch76 batch 3 = s20-s29 rendered 10/10 (b20-b29: xun rage at missing register line, muyan HUG scene s23, everyone-claims-you exchange, xun cuts her off, vengeful promise). Spot-check 3/3 PASS: s23 hug beat-perfect (muyan eyes-closed embrace + xun frozen, mole ONE picture-right), s28 two-shot positions correct, s20 furious fists. Total 29/45. Batch 4 (s30-s39) next.
+
+### NakliWaaris-B2C576C729EA
+User: Continue ch76.
+Reply: Ch76 batch 4 = s30-s39 rendered 10/10 (b30-b39: vengeful promise, muyan offers amends, xun dares her to cast him out, silent eye-contact two-shot s38, final ultimatum s39). Beats b30-b45 dumped in full (no more dumps needed). Total 39/45. Final batch s40-s45 next (registry steps: muyan tearful eyes, xun walks-off-alone ending).
