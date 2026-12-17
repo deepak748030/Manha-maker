@@ -243,3 +243,7 @@ Reply: ch80 s01-s10 FULLY REGENERATED with color-fix clause in EVERY prompt ("cl
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch80 batch 2: 10/10 (s11-s20), all with color-fix clause + warm morning light — s11-s13 fear/staredown two-shot, s14-s16 xun taunts (silence-as-yes provocation), s17 wanqing shouts warning, s18-s19 sharp exchange + Ruko!, s20 halted turn. KEEP PHYSICAL DISTANCE honored everywhere. TOTAL 20/45. Next: s21-s32 (standoff resolution + Xinrou bed entry).
+
+### NakliWaaris-B2C576C729EA
+User: Continue + s20 retry (extra black shape outside MC).
+Reply: Ch80 batch 3: s20 RETAKED with "nothing else dark or black in frame, no extra black shapes" clause + s21-s29 (9 new) = 10/10 — promise/soft-plea beats, dropped-act demand, dark ultimatum two-shot, guilt admission, tearful turn-away. All color-fixed + KEEP PHYSICAL DISTANCE. TOTAL 29/45. Next: s30-s39 (xun exits vanity -> Xinrou bed arc).
