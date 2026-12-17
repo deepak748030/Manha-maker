@@ -231,3 +231,7 @@ Reply: FULL-CHAPTER CHARACTER AUDIT DONE. Method: anchor color-signatures + ASCI
 ### NakliWaaris-B2C576C729EA
 User: Upload krdo drive pe / Continue (after rate-limit).
 Reply: CHAPTER 79 UPLOADED + VERIFIED: all 45 JPGs (ch79_s01-ch79_s45, post-audit final versions incl s13+s33+wanqing x5+qingxia x8 regens) uploaded to folder 1K1bWG4XwOthJDJyP75YZgeZOc1h2-FkE across 12 batches (4/batch + sleep 18). One rate-limit hit at batch 6 (0 files sent, clean abort) -> resumed after user Continue, zero failures thereafter. Final list_files = 49 files (45 JPGs ordered s01-s45 no gaps no dups + 4 planning files untouched). Never re-upload ch79. Session totals: ch75+ch76+ch77+ch78+ch79 all 45/45 uploaded and verified.
+
+### NakliWaaris-B2C576C729EA
+User: ch80 start — folder 1nnnyqGmkeeINsF3aLKS92zPmYz-xnhcb, images banao ab.
+Reply: Ch80 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45, title "Shaun Ka Jhootha Dar" — b01-b32 3F vanity standoff (xun L / wanqing R, props: mirror KEEP PHYSICAL DISTANCE, bluff threats to get kicked out, her refusal + promise, he leaves muttering), b33-b42 3F bed Xinrou arc (props: phone quilt fully-covered faces-only; his repeat-after-me demand, her flip, b42 she is unconscious, he covers and leaves), b43-b45 2F Wen bedroom (door bursts, Wen sleeps, xun slaps him awake — non-graphic staging). Anchors: xun/wanqing(canon brown+star+sage)/xinrou/wen all exist. Batch 1 partial: 8/10 (s01-s08), s09-s10 pending cap. Cast positions locked per beats.
