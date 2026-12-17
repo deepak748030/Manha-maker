@@ -207,3 +207,7 @@ Reply: Ch79 batch 2: 10/10 (s10-s19) — s10 muyan melts, s11-s12 bainian releas
 ### NakliWaaris-B2C576C729EA
 User: (arena image deliveries, no new text)
 Reply: Ch79 QA deep-dive: read_file served WRONG content for s13/s16 paths (bainian+muyan bedroom instead of dinner casts) across 4 reads incl fresh-copy — Pillow-crop (512px new pixels) revealed TRUTH: s13 = qiming+xinlan dinner CORRECT, s16 = xun+muyan dinner CORRECT (mole + side-eye). Files never wrong; s33 precedent reinforced — crop-verify before any retake. Retake attempt was blocked by turn cap (10 outputs s10-s19 already used) — lucky, would have been a wasted regen. Scratch verify files deleted, scenes/ clean = 19 (s01-s19). Next turn: s13-independent — continue s20-s34.
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch79 batch 3: 10/10 outputs (s20-s28 + s26 filter-retry) — s20-s21 muyan doorway vanish discovery, s22 xun 3rd-floor handle, s23-s28 qingxia green bedroom arc (sleeping solo, wake-gasp, shh-finger, demand two-shot; props "reactions only no contact" honored everywhere). s26 content-filter on "scrambled under duvet" phrasing -> rephrased "sitting up duvet around shoulders" OK (1 fail counted). Crop-QA 2/2 PASS: s23 sleeping solo green room no contact, s28 xun-L/qingxia-R two-shot no contact. TOTAL 28/45. Next turn: s29-s38 (qingxia refusal/faint + wanqing bedroom start).
