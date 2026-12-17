@@ -155,3 +155,7 @@ Reply: Ch77 batch 1 DONE: 10/10 generated (s01-s10, zero failures) using ch76-pr
 ### NakliWaaris-B2C576C729EA
 User: continue — 76 ho chuka hai, 77 karo; folder link 1v4Z03LK5o7c8YKzC7xKMfwUi8By7cWoq.
 Reply: Ch77 batch 2 DONE: 10/10 generated (s11-s20), zero failures. Arc b12-b20 = civil affairs marriage registration entrance — fake marriage plan to shield muyan from family pressure; register found in her bag; muyan realizes this is her "vidaai tohfa". Spot QA 3/3 PASS: s12 two-shot xun-LEFT/muyan-RIGHT with register-in-handbag prop OK; s15 two-shot positions OK single mole OK; s16 xun solo mole picture-right + COHESION OK. Running total ch77: 20/45 rendered, QA all pass. Note: prior turn hit the 10-output cap (s11-s18 failed attempts, zero files) — batch redone clean this turn. Next: batch 3 s21-s30.
+
+### NakliWaaris-B2C576C729EA
+User: continue; last second image (s19) me hoodie ka hood-lining/caption color alag tha — dubara generate karo.
+Reply: s19 REGENERATED (user QA catch: original had TAN hood lining + tan drawstrings on black hoodie — canon break). Fix prompt added explicit "SOLID BLACK hood lining/interior/drawstrings, NO tan beige brown accents" clause; this clause now added to ALL future xun prompts. Verified: s19 regen all-black + mole OK. Also rendered s21-s29 (batch 3 partial): 10 outputs total this turn, zero failures. Spot QA 3/3 PASS (s19 fix, s22 two-shot positions, s27 close mole). Running total ch77: 29/45. Next: s30 + batch 4 s31-s39 (red certificate arc).
