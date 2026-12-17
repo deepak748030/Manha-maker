@@ -195,3 +195,7 @@ Reply: CH78 RENDER COMPLETE — 45/45 JPGs in projects/adopted-fake-young-master
 ### NakliWaaris-B2C576C729EA
 User: Upload krdo (explicit upload approval ch78).
 Reply: CHAPTER 78 UPLOADED + VERIFIED: all 45 JPGs (ch78_s01-ch78_s45) uploaded to user-supplied folder 1JKL6WZasZd2rZJIKTewm6M6T1odkaBkp in 12 batches (4/batch + sleep 18), ZERO rate-limit failures. Final list_files = 49 files total (45 JPGs ordered s01-s45, no gaps no dups + 4 planning files untouched). Never re-upload ch78. Chapter closed: 45/45 rendered, QA all pass (bainian title beat user-approved + verified), style-ref restored mid-chapter, git history repaired zero-loss. Session totals: ch75+ch76+ch77+ch78 all 45/45 uploaded and verified.
+
+### NakliWaaris-B2C576C729EA
+User: ch79 start — folder 1K1bWG4XwOthJDJyP75YZgeZOc1h2-FkE.
+Reply: Ch79 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45, title "Wanqing, Bachpan Se Tumhe Pasand Karta Hoon" — b01-b12 4th-floor escape-plan banter with bainian, b13-b16 silent dinner (qiming+xinlan), b17-b21 dawn xun vanishes, b22-b36 green bedroom qingxia demand + faint (props: reactions only no contact), b37-b45 Wanqing bedroom: driver's-adopted-orphan secret revealed + fake "bachpan se pasand" confession hoping she casts him out (props: vanity, tense, no romantic framing/contact — honored as staging restriction). Batch 1 partial: 9/10 outputs (s01-s09 done; s06 hit content filter -> rephrased retry OK; s10 pending next turn). Spot QA in progress. Cast: bainian/muyan/xun/qiming/xinlan/qingxia/wanqing — all anchors exist.
