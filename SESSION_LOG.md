@@ -151,3 +151,7 @@ Reply: Ch77 STARTED. Folder verified = 4 planning files (beats/status/summary/na
 ### NakliWaaris-B2C576C729EA
 User: (implied continue — jaldi karna hai)
 Reply: Ch77 batch 1 DONE: 10/10 generated (s01-s10, zero failures) using ch76-proven skeleton, ZERO changes. Beats b01-b11 = household registry steps farewell arc (muyan lets xun go; xun secretly delighted). Spot QA 3/3 PASS: s01 muyan identity+outfit+handbag OK; s03 two-shot positions xun-LEFT/muyan-RIGHT OK with single mole picture-right; s05 xun solo mole+COHESION OK. Next: batch 2 s11-s20 (civil affairs entrance — fake marriage plan arc).
+
+### NakliWaaris-B2C576C729EA
+User: continue — 76 ho chuka hai, 77 karo; folder link 1v4Z03LK5o7c8YKzC7xKMfwUi8By7cWoq.
+Reply: Ch77 batch 2 DONE: 10/10 generated (s11-s20), zero failures. Arc b12-b20 = civil affairs marriage registration entrance — fake marriage plan to shield muyan from family pressure; register found in her bag; muyan realizes this is her "vidaai tohfa". Spot QA 3/3 PASS: s12 two-shot xun-LEFT/muyan-RIGHT with register-in-handbag prop OK; s15 two-shot positions OK single mole OK; s16 xun solo mole picture-right + COHESION OK. Running total ch77: 20/45 rendered, QA all pass. Note: prior turn hit the 10-output cap (s11-s18 failed attempts, zero files) — batch redone clean this turn. Next: batch 3 s21-s30.
