@@ -163,3 +163,7 @@ Reply: s19 REGENERATED (user QA catch: original had TAN hood lining + tan drawst
 ### NakliWaaris-B2C576C729EA
 User: continue.
 Reply: Ch77 batch 4 DONE: 10/10 generated (s30-s39), zero failures, all xun prompts carried the all-black hoodie clause (s19 lesson). Arc = red certificate: exit with one booklet each (s31), bittersweet farewell faces (s32-s34), xun places his booklet on her palm (s35 beat-perfect), two-years-then-divorce advice (s37), promise callback banter (s38-s39). Spot QA 3/3 PASS: s31 dual red booklets + positions OK; s35 gesture OK all-black OK; s36 single mole + all-black OK. Running total ch77: 39/45. Next: final batch s40-s45 (muyan laughter-to-tears + "Su family se nikalti hu" finale).
+
+### NakliWaaris-B2C576C729EA
+User: continue (final batch).
+Reply: CH77 RENDER COMPLETE — 45/45 JPGs in projects/adopted-fake-young-master/chapters/77/scenes/ (disk count 45). Final batch s40-s45: 6/6, zero failures. Arc finale: muyan feigned-innocence banter (s40) -> xun shocked realization (s41) -> laugh-to-tears (s42) -> hand-on-chest mock relief (s43) -> bittersweet urging (s44) -> tearful "Su parivar se nikalti hu" farewell (s45). Final QA 2/2 PASS (s43 positions+booklets+all-black hoodie; s45 brimming-tears finale). Mole rule verified across all spot checks this chapter; s19 tan-hood lesson applied to every xun prompt after. Beats b01-b45 all rendered. STATUS: 45 JPGs local, NOT uploaded — awaiting explicit user QA + upload approval for folder 1v4Z03LK5o7c8YKzC7xKMfwUi8By7cWoq (4 planning files already there; never create folders).
