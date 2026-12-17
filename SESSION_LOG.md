@@ -319,3 +319,7 @@ Reply: CH82 STARTED "Kisne Kisko Phansaya?" — planning verified (Drive 4 = loc
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch82 batch 2: s11-s20 = 10/10 (20/45) — bainian detective deduction arc: s11 xun dawning-realization two-person, s12 wen panicky disbelief solo, s13 wen-stammering/bainian-cuts-off two-person, s14-s15 bainian sarcastic sneers, s16 xun silent-stare two-person, s17 wen falls into trap eager-nod solo, s18-s20 bainian deduction solos (exposing lie / confidence / triumphant flaw-pointing). All standing rules (empty-room solos, both-visible two-person, eyelines wen-L-right / others gaze-left-at-wen, canon outfits, nose mark continues). Next: s21-s30 (bainian recording-theory + xun stops her).
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch82 batch 3: s21-s30 = 10/10 (30/45) — bainian recording-theory arc: s21 deduction solo, s22 challenge two-person (wen-L/bainian-R), s23 trap-theory accusing finger, s24-s25 vengeful plan + smug, s26 camera-SEARCHING solo (leaning peering corners), s27 wen head-clutching frustration solo, s28 demand two-person, s29 continuing-search solo, s30 XUN STOPS BAINIAN two-shot (xun-L arm raised blocking / bainian-R halted). Standing rules throughout. Next: s31-s40 (bainian insulted + muyan pulls away + departure + xun exhaustion + qiming voice).
