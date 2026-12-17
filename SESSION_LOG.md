@@ -127,3 +127,7 @@ Reply: Ch76 "Alag Parivar Register" started: Drive folder verified = same 4 plan
 ### NakliWaaris-B2C576C729EA
 User: Continue ch76.
 Reply: Ch76 batch 2 = s11-s19 rendered (s14 one transient generate fail, retried OK; cap 10/10 incl. fail). Spot-check PASS: s11 xun bitter profile, s17 two-shot xun L cold + muyan R pleading (positions+identity exact), s18 snapping fury — mole ONE picture-right on all. Total 19/45. Registry exterior geography (stone steps + glass doors) consistent across batches. s20 + batch 3 (s21-s29) next.
+
+### NakliWaaris-B2C576C729EA
+User: Continue ch76.
+Reply: Ch76 batch 3 = s20-s29 rendered 10/10 (b20-b29: xun rage at missing register line, muyan HUG scene s23, everyone-claims-you exchange, xun cuts her off, vengeful promise). Spot-check 3/3 PASS: s23 hug beat-perfect (muyan eyes-closed embrace + xun frozen, mole ONE picture-right), s28 two-shot positions correct, s20 furious fists. Total 29/45. Batch 4 (s30-s39) next.
