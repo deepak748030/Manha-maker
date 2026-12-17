@@ -323,3 +323,7 @@ Reply: Ch82 batch 2: s11-s20 = 10/10 (20/45) — bainian detective deduction arc
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch82 batch 3: s21-s30 = 10/10 (30/45) — bainian recording-theory arc: s21 deduction solo, s22 challenge two-person (wen-L/bainian-R), s23 trap-theory accusing finger, s24-s25 vengeful plan + smug, s26 camera-SEARCHING solo (leaning peering corners), s27 wen head-clutching frustration solo, s28 demand two-person, s29 continuing-search solo, s30 XUN STOPS BAINIAN two-shot (xun-L arm raised blocking / bainian-R halted). Standing rules throughout. Next: s31-s40 (bainian insulted + muyan pulls away + departure + xun exhaustion + qiming voice).
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch82 batch 4: s31-s40 = 10/10 (40/45) — s31 bainian offended solo, s32 xun bitter-thought two-person, s33 muyan pulls bainian away two-shot (bainian-L/muyan-R), s34 xun last-look-at-wen two-person, s35 wen ALONE punching pillow sobbing (revenge vow), s36 departure two-shot suitcases (bainian-L/muyan-R hallway), s37-s39 xun hallway exhaustion/resignation solos (location change = hallway/stairs), s40 QIMING FIRST APPEARANCE (silver swept hair + white moustache/goatee + charcoal suit, baithak, commanding stop). GitHub TLS down since batch3 — push pending (commit 0078f55 local safe). Next: s41-s45 final (muyan+xinlan, qiming+muyan showdown).
