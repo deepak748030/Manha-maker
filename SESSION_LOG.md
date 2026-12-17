@@ -251,3 +251,7 @@ Reply: Ch80 batch 3: s20 RETAKED with "nothing else dark or black in frame, no e
 ### NakliWaaris-B2C576C729EA
 User: (arena delivery, no text)
 Reply: s20 retry VERIFIED via rotate+flip fresh-pixel probe: xun solo, bright warm wall, NO extra black shapes, vanity mirror, mole picture-right — PASS. Note: first probe read served stale (old blue version) but Python stats on file (cool=0%, warm=27%) proved file was already the new warm retake — stats+unique-probe = reliable double-check pattern. 29/45 standing. Cleanup done.
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch80 batch 4: 10/10 (s30-s39) — s30-s32 xun exits + wanqing's soft whisper, s33 landing opposite-doors, s34-s38 Xinrou bed arc (faces-only + fully-covered-quilt modesty clause in every xinrou prompt: s34 phone+pat welcome, s35-xun irritated, s36 quilt-yank-silence no-contact, s37 repeat-after-me demand, s38 her amused laugh), s39 xun stunned at her answer. All color-fixed. TOTAL 39/45. Final batch next: s40-s45 (xinrou flip, unconscious beat, 2F Wen slaps).
