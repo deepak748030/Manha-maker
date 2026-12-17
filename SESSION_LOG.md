@@ -215,3 +215,7 @@ Reply: Ch79 batch 3: 10/10 outputs (s20-s28 + s26 filter-retry) — s20-s21 muya
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch79 batch 4: 10/10 (s29-s38) — s29-s32 qingxia refusal (apology offer, warning, xun impatient, firm "buri nahi banungi"), s33 xun warning step, s34 faint (scream, no contact per props), s35-s36 xun startled + leaves smirking, s37 3rd-floor corridor to wanqing room, s38 wanqing vanity turning (tense, no romantic framing honored). TOTAL 38/45. Final batch next: s39-s45 (shoulder-grab tension, driver's-adopted-orphan secret, title confession "bachpan se pasand").
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: CHAPTER 79 RENDER COMPLETE: 45/45 (s39-s45 final batch 7/7, zero failures) — s39 tense lean two-shot (no contact honored), s40-s41 warning + "never was Su family" bombshell, s42 driver's-adopted-orphan line, s43 wanqing 20-year-secret shock, s44 provocation, s45 TITLE beat artificial-smile confession. Crop-QA 2/2 PASS: s45 (artificial sardonic smile, mole picture-right, black hoodie, vanity dawn) + s39 (xun-L lean / wanqing-R stiff, no contact, no romance). Disk verified ALL 45 PRESENT. Props restrictions (qingxia no-contact, wanqing no-romantic-framing) honored chapter-wide. Chapter QA summary: s01,s05,s13,s16,s23,s28,s34,s39,s45 crop-verified; s06+s26 filter retries. UPLOAD pending user approval — folder 1K1bWG4XwOthJDJyP75YZgeZOc1h2-FkE.
