@@ -87,3 +87,15 @@ Reply: Chapter 72 "Shaun, Aakhir Tum Mil Gaye!" complete: 45 scenes (b01–b45) 
 ### NakliWaaris-B2C576C729EA
 User (standing rule): Regenerate koi image nahi karni — jo images ban chuki hain (ch65–70 samet) unme kuch nahi change hoga. Aage har nayi chapter image ch71/72 jaisi current quality mein generate hogi, ch65–70 wali quality kabhi nahi.
 Reply: Rule recorded. Ch71 (45) + Ch72 (45) delivered to Drive, GitHub push complete (16 commits, union conflict resolution, zero word loss verified).
+
+### NakliWaaris-B2C576C729EA
+User: Ch73 rebuild with ch71 style reference attached, full QA, upload only after approval.
+Reply: Chapter 73 complete: 45/45 rendered and QA PASS (retakes: s01v3 mole formula, s29 waist-up framing, s34 side-swap), uploaded 45 JPGs to Drive folder 1xiB5a98rqgMSmvil_uFt7i7TkOI7XhMN (49 files total incl. 4 planning), rate-limit recovery via probe+small batches, verified 49 files. Never re-upload ch73.
+
+### NakliWaaris-B2C576C729EA
+User: Ch74 start — planning in folder 1ukPhaMO9vIqu_MCVAnvf87-m4EwCNaBm and local chapters/74, render 45, QA every image, upload only after explicit approval, 10 image calls per turn max.
+Reply: Chapter 74 "Aise Maa Baap Nahin Chahiye" complete: 45/45 rendered and QA PASS across 5 turns (retakes: s19 split-panel fix, s27 user-rejected gaunt-face fix, s45 hair-color/cohesion fix). Key correction: su_xun = MC (adopted nakli waaris) has MESSY BLACK hair per anchor front.png; yellow-blond belongs to su_wen only — s45 was the sole outlier, other 8 xun shots verified black. Beats-wins outfit calls held (wanqing slate blazer, qingxia lilac blouse). Flagged cast.json su_bainian restriction "Reference study only" vs her 12 beat scenes; proceeded per beats + sanctioned anchor. Uploaded 45 JPGs after explicit approval to 1ukPhaMO9vIqu_MCVAnvf87-m4EwCNaBm (49 total incl. 4 planning), verified; one Merge rate-limit hit recovered with batches of 4 + 18s pauses.
+
+### NakliWaaris-B2C576C729EA
+User: Continue — ch75 folder link 1BrdgV-uS5RyfTVuIMctBedNDfFap8LI1, start ch75 image generation, keep writing every log to GitHub.
+Reply: Ch75 start: Drive folder verified = same 4 planning files as local chapters/75 (never regenerate planning); 45 beats b01-b45 dumped — night dinner-room fallout (qingxia 4th sister vs bainian, xun comic reactions), next-morning forced decisions (xinrou kick xun out, muyan Han-family marriage, bainian banished), muyan-vs-qiming company war, muyan+xun escape scheme finale in bedroom. Batch 1 (s01-s10) rendering next with ch71 style ref first image, unified-scene clause for two-shots, mole rule on xun.
