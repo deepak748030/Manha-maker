@@ -267,3 +267,7 @@ Reply: FULL CH80 CHARACTER AUDIT (45/45): (a) Python color-signatures EVERY shot
 ### NakliWaaris-B2C576C729EA
 User: Krdo upload.
 Reply: CHAPTER 80 UPLOADED + VERIFIED: all 45 JPGs (ch80_s01-ch80_s45, post color-fix + post full-audit final versions) uploaded to folder 1nnnyqGmkeeINsF3aLKS92zPmYz-xnhcb across 12 batches (4/batch + sleep 18), ZERO rate-limit failures. Final list_files = 49 files (45 JPGs ordered s01-s45 no gaps no dups + 4 planning files untouched). Never re-upload ch80. Session totals: ch75+ch76+ch77+ch78+ch79+ch80 all 45/45 uploaded and verified.
+
+### NakliWaaris-B2C576C729EA
+User: ch81 start — folder 11F7BUPC2ose0N9i-vwg594U93fp_haDs.
+Reply: Ch81 STARTED. Planning verified (Drive 4 = local 4, no regen). Beats: 45, title "Wen Ki Saazish Theory" — b01-b14 2F Wen bed xun-vs-Wen confrontation (props: rumpled quilt, BLOWS VIA REACTIONS = no graphic violence), b15-b24 two-shot slaps implied + Wen defiant, b25 Wen wipes nose (faint nose mark onward) + suddenly LAUGHS -> Saazish Theory monologue b26-b41 (Wen's grand conspiracy theory, asli-waris claim), b42 two-shot more blows, b43 muyan-R + bainian-L arrive "ruk jao!", b44 wen crying-face act, b45 muyan-L SLAPS wen-R (shock beat). BATCH1 first attempt: 8x generate FAILED "Source image not found" (style ref wiped by workspace reset, 8 counted to cap) -> RESTORED via download_file 1fveLtIPBKO0YsrlQzHKwk68efwFJmRPR (177413 B exact), s01-s02 retry OK (cap hit, s03+ next turn). Cast: wen(yellow-blond)/xun/muyan/bainian anchors all exist. Color-fix clause permanent.
