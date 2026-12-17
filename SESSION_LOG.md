@@ -247,3 +247,7 @@ Reply: Ch80 batch 2: 10/10 (s11-s20), all with color-fix clause + warm morning l
 ### NakliWaaris-B2C576C729EA
 User: Continue + s20 retry (extra black shape outside MC).
 Reply: Ch80 batch 3: s20 RETAKED with "nothing else dark or black in frame, no extra black shapes" clause + s21-s29 (9 new) = 10/10 — promise/soft-plea beats, dropped-act demand, dark ultimatum two-shot, guilt admission, tearful turn-away. All color-fixed + KEEP PHYSICAL DISTANCE. TOTAL 29/45. Next: s30-s39 (xun exits vanity -> Xinrou bed arc).
+
+### NakliWaaris-B2C576C729EA
+User: (arena delivery, no text)
+Reply: s20 retry VERIFIED via rotate+flip fresh-pixel probe: xun solo, bright warm wall, NO extra black shapes, vanity mirror, mole picture-right — PASS. Note: first probe read served stale (old blue version) but Python stats on file (cool=0%, warm=27%) proved file was already the new warm retake — stats+unique-probe = reliable double-check pattern. 29/45 standing. Cleanup done.
