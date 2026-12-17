@@ -299,3 +299,7 @@ Reply: CH81 REWORK COMPLETE 23/23: final batch s17-s23 = 7/7 (s17 wen curled sol
 ### NakliWaaris-B2C576C729EA
 User: Continue.
 Reply: Ch81 batch s24-s33 = 10/10 (33/45): Saazish Theory arc start — s24 fearless nose-cover, s25 wipes blood + BURSTS laughing (FAINT NOSE BLOOD MARK begins, non-graphic, kept in all wen shots s25-s33), s26 xun frozen-stare two-person, s27 triumphant realization, s28 two-person threat/refusal, s29 slumped-but-unyielding, s30 xun first-time-serious two-person, s31 corner-of-bed coughing-laughing accusation, s32-s33 theory monologue. All standing rules (empty-room solos / both-visible two-person / eyelines wen-L-right xun-R-left / color-fix / canon outfits). Sig sweep s24-s33 = PASS. Next: s34-s43 (monologue end + slaps + muyan/bainian entry).
+
+### NakliWaaris-B2C576C729EA
+User: Continue.
+Reply: Ch81 batch s34-s43 = 10/10 (43/45): monologue end (s34-s37 counting/pitying/bitter/resolute, s39-s41 smug-scheming/taunt/IKLAUTA-ASLI-WARIS chest-pound), s38 xun torn laugh-or-cry two-person, s42 slap two-person (wen-L bed screaming / xun-R palm contact non-graphic), s43 SISTERS ENTRY two-shot (bainian-LEFT ponytail+yellow hoodie / muyan-RIGHT long black+ivory blouse, both shocked in doorway). Faint nose mark continued on all wen shots. Sig sweep s34-43 = PASS (43 checked for muyan-black + bainian-yellow). Next: s44 (wen fake-cry solo) + s45 (muyan-L slaps wen-R) = chapter render complete.
