@@ -155,9 +155,13 @@
     },
     "su_security": {
       "name": "Villa security",
-      "relation": "eight guards; one spokesman",
+      "relation": "qiming's household guards (eight men, ch83)",
       "status": "provisional",
-      "anchors": {}
+      "look": "Black suit, white shirt, black tie; generic professional faces, no distinctive features. Ch83 spokesman (b39-b44): young man with short messy LIGHT BROWN hair, bruise on cheek, loosened tie.",
+      "anchors": {
+        "v01/close.png": "2ed785d3b5b15dfcb7c4c15b4f9770efb0bd55a1d050328edccb70468bfa6ce8"
+      },
+      "chapter": "83 (Teen Suitcase Aur Aath Guard) — b11 eight guards block entry; b39-b44 spokesman reports Shaun defeated all eight"
     },
     "han_father": {
       "name": "Chairman Han",
