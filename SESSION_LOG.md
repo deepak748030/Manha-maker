@@ -354,3 +354,7 @@ Reply: CH83 UPLOADED+VERIFIED — all 45 JPGs to folder 1b0kbvFK5GpvJkXFmjKAQ6jZ
 
 ### NakliWaaris-B2C576C729EA
 User: car shot direction rule — back se li gayi image me direction flip hoti hai (seat right dikhti hai); FRONT/saamne se shot = seat LEFT dikhana hai. s01 3× regenerate hua (seat side → blazer → front-shot final `d857144`). Bainian yellow OK (uska dress), Muyan ka blouse kabhi yellow nahi — PURE IVORY WHITE.
+
+### NakliWaaris-B2C576C729EA
+User: Upload kardo drive pe.
+Reply: CH84 UPLOADED+VERIFIED — all 45 stills to folder 1vnb52Eh1V7Rgu_VbS-eAWyvsp5BF7dNp in 12 batches (4+sleep18, ZERO rate limits, zero errors). list_files VERIFIED total_count=49 (45 JPG + 4 planning). CH84 "Hamari Beti Bhaag Gayi" CLOSED — render (s01×4 fix: seat side→blazer→front-shot), QA 45/45 (python audit 35 pass + 10 golden-foliage/car-glass FPs all visually cleared), new chars han_father/han_mother/han_mingyu saved to cast+bible for reuse. Never re-upload.
