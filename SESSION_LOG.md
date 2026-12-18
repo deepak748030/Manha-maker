@@ -347,3 +347,7 @@ Reply: CH83 FULL VISUAL QA — 45/45 PASS, ZERO regeneration. Serve bug bypassed
 ### NakliWaaris-B2C576C729EA
 User: s39/41/43/44 ek hi character hai ya alag — check sahi hai ya nhi; jo new character aaye use GitHub character files mein add karo.
 Reply: FOUND+FIXED continuity error: s39 was a BLACK-haired guard vs s41/43/44 BROWN-haired spokesman (same man per beats b39-b44). s39 REGENERATED = light-brown messy hair + black suit/white shirt/loosened black tie + bruised cheek + sweat — now matches; verified visually (python head-region brown 37% vs black 1%). NEW CHARACTER ADDED to GitHub: su_security — anchor anchors/su_security/v01/close.png (sha256 2ed785d3...), cast.json enriched (look/identity/chapter), anchors/README.md row, CHARACTER_BIBLE.md identity-lock line (spokesman = ONE consistent light-brown guard; others anonymous interchangeable black-suit). Committed+pushed.
+
+### NakliWaaris-B2C576C729EA
+User: Upload kardo drive pe.
+Reply: CH83 UPLOADED+VERIFIED — all 45 JPGs to folder 1b0kbvFK5GpvJkXFmjKAQ6jZFNANbLkqI in 12 batches (4+sleep18, ZERO rate-limit failures, zero upload errors) including FIXED s39 (brown-hair spokesman, size 193665). list_files VERIFIED total_count=49 (45 stills + 4 planning files byte-matched earlier). CH83 CLOSED — never re-upload.
