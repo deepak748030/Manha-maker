@@ -358,3 +358,7 @@ User: car shot direction rule — back se li gayi image me direction flip hoti h
 ### NakliWaaris-B2C576C729EA
 User: Upload kardo drive pe.
 Reply: CH84 UPLOADED+VERIFIED — all 45 stills to folder 1vnb52Eh1V7Rgu_VbS-eAWyvsp5BF7dNp in 12 batches (4+sleep18, ZERO rate limits, zero errors). list_files VERIFIED total_count=49 (45 JPG + 4 planning). CH84 "Hamari Beti Bhaag Gayi" CLOSED — render (s01×4 fix: seat side→blazer→front-shot), QA 45/45 (python audit 35 pass + 10 golden-foliage/car-glass FPs all visually cleared), new chars han_father/han_mother/han_mingyu saved to cast+bible for reuse. Never re-upload.
+
+### NakliWaaris-B2C576C729EA
+User: Upload kardo drive pe.
+Reply: CH85 UPLOADED+VERIFIED — all 45 stills to folder 1L1jJiUSKnFdDF75Sb1LhdN9YQt4d59AB in 12 batches (4+sleep18, ZERO rate limits, zero errors). list_files VERIFIED total_count=49 (45 JPG + 4 planning). CH85 "Teen Behnein Aur Ek Sawaal" CLOSED — render 45/45, QA 45/45 PASS (python audit 15 flags: navy evening lounge + gold lamplight + burgundy hair + anger flush = FPs incl s14 red 22.3% lamp-lit blouse, ALL visually cleared), zero regens, no NEW characters (sisters su_qingxia/su_wanqing/su_xinrou from ch63 anchors reused). Never re-upload.
