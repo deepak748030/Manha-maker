@@ -168,26 +168,29 @@
     "han_father": {
       "name": "Chairman Han",
       "relation": "Mingyu father",
-      "status": "provisional",
+      "status": "approved (user ch84: save and reuse in future scenes)",
       "anchors": {},
       "look": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build; dark navy suit + gold tie. Stern wealthy chairman bearing.",
-      "chapter": "84 (Hamari Beti Bhaag Gayi) — first appearance b31/b40/b44/b45"
+      "chapter": "84 (Hamari Beti Bhaag Gayi) — first appearance b31/b40/b44/b45",
+      "identity": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build, warm skin never grey. Wardrobe LOCK: dark navy suit + gold tie. Stern wealthy chairman face. No anchor yet — text identity is canonical."
     },
     "han_mother": {
       "name": "Madam Han",
       "relation": "Mingyu mother",
-      "status": "provisional",
+      "status": "approved (user ch84: save and reuse in future scenes)",
       "anchors": {},
       "look": "Late 50s, black hair in elegant bun, pearl earrings; plum/wine silk blouse + gold jewellery. Refined rich-madam poise.",
-      "chapter": "84 — first appearance b31/b40"
+      "chapter": "84 — first appearance b31/b40",
+      "identity": "Late 50s, black hair in elegant bun, pearl earrings, refined features, warm skin never grey. Wardrobe LOCK: plum/wine silk blouse + gold jewellery. Rich-madam poise. No anchor yet — text identity is canonical."
     },
     "han_mingyu": {
       "name": "Han Mingyu",
       "relation": "Muyan suitor",
-      "status": "provisional",
+      "status": "approved (user ch84: save and reuse in future scenes)",
       "anchors": {},
       "look": "Late 20s, sharp jawline, neat side-parted black hair; charcoal designer suit + white shirt (no tie), polished confident suitor. Face: warm peach skin, never grey.",
-      "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan"
+      "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan",
+      "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet — text identity is canonical."
     },
     "tang_xingjun": {
       "name": "Tang Xingjun",
