@@ -351,3 +351,6 @@ Reply: FOUND+FIXED continuity error: s39 was a BLACK-haired guard vs s41/43/44 B
 ### NakliWaaris-B2C576C729EA
 User: Upload kardo drive pe.
 Reply: CH83 UPLOADED+VERIFIED — all 45 JPGs to folder 1b0kbvFK5GpvJkXFmjKAQ6jZFNANbLkqI in 12 batches (4+sleep18, ZERO rate-limit failures, zero upload errors) including FIXED s39 (brown-hair spokesman, size 193665). list_files VERIFIED total_count=49 (45 stills + 4 planning files byte-matched earlier). CH83 CLOSED — never re-upload.
+
+### NakliWaaris-B2C576C729EA
+User: car shot direction rule — back se li gayi image me direction flip hoti hai (seat right dikhti hai); FRONT/saamne se shot = seat LEFT dikhana hai. s01 3× regenerate hua (seat side → blazer → front-shot final `d857144`). Bainian yellow OK (uska dress), Muyan ka blouse kabhi yellow nahi — PURE IVORY WHITE.
