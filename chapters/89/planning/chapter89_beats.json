@@ -1,0 +1,1681 @@
+{
+  "chapter": 89,
+  "title": "Wanqing Ka Faisla",
+  "source": [
+    "https://www.shuhaige.net/362440/125414874.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 55,
+  "total_target_sec": 334,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch89_s01",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "शॉन, तुम जानते हो ना, मैं तुम्हारी बात नहीं मान सकती?",
+      "narration_hi": "शॉन, तुम जानते हो ना, मैं तुम्हारी बात नहीं मान सकती?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 0,
+      "end_sec": 5,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: शॉन, तुम जानते हो ना, मैं तुम्हारी बात नहीं मान सकती? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch89_s02",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हाँ, इसीलिए अब कोशिश भी छोड़ दी। ऐसे भी ज़िंदगी ठीक ही है।",
+      "narration_hi": "हाँ, इसीलिए अब कोशिश भी छोड़ दी। ऐसे भी ज़िंदगी ठीक ही है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 5,
+      "end_sec": 11,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: हाँ, इसीलिए अब कोशिश भी छोड़ दी। ऐसे भी ज़िंदगी ठीक ही है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch89_s03",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग को गुस्सा आने लगा। एक लड़की के लिए अपना पूरा भविष्य छोड़ देगा?",
+      "narration_hi": "वानचिंग को गुस्सा आने लगा। एक लड़की के लिए अपना पूरा भविष्य छोड़ देगा?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 11,
+      "end_sec": 18,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: वानचिंग को गुस्सा आने लगा। एक लड़की के लिए अपना पूरा भविष्य छोड़ देगा? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch89_s04",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वो लड़की ख़ुद वानचिंग थी। फिर भी शॉन से ऐसी उम्मीद नहीं थी।",
+      "narration_hi": "वो लड़की ख़ुद वानचिंग थी। फिर भी शॉन से ऐसी उम्मीद नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 18,
+      "end_sec": 23,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. tight reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: वो लड़की ख़ुद वानचिंग थी। फिर भी शॉन से ऐसी उम्मीद नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch89_s05",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "उसे तो वो शॉन याद था जो किसी मुश्किल से नहीं डरता था।",
+      "narration_hi": "उसे तो वो शॉन याद था जो किसी मुश्किल से नहीं डरता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 23,
+      "end_sec": 28,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: उसे तो वो शॉन याद था जो किसी मुश्किल से नहीं डरता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch89_s06",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "हाल में हदें ज़रूर पार की थीं, मगर कम से कम लड़ने की हिम्मत तो थी।",
+      "narration_hi": "हाल में हदें ज़रूर पार की थीं, मगर कम से कम लड़ने की हिम्मत तो थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 28,
+      "end_sec": 35,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. tight reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: हाल में हदें ज़रूर पार की थीं, मगर कम से कम लड़ने की हिम्मत तो थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch89_s07",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "ऐसे चलता रहा तो सँभलते सँभलते भी ज़िंदगी के सबसे अच्छे साल निकल जाएँगे।",
+      "narration_hi": "ऐसे चलता रहा तो सँभलते सँभलते भी ज़िंदगी के सबसे अच्छे साल निकल जाएँगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 35,
+      "end_sec": 41,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: ऐसे चलता रहा तो सँभलते सँभलते भी ज़िंदगी के सबसे अच्छे साल निकल जाएँगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch89_s08",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "शॉन, एक बात बताओ। ये ज़िद इतनी ज़रूरी है?",
+      "narration_hi": "शॉन, एक बात बताओ। ये ज़िद इतनी ज़रूरी है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 41,
+      "end_sec": 46,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: शॉन, एक बात बताओ। ये ज़िद इतनी ज़रूरी है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch89_s09",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "मान लो मैंने हाँ कह दी। फिर लोगों के ताने कैसे सहोगे? अपनी इज़्ज़त की फ़िक्र नहीं है?",
+      "narration_hi": "मान लो मैंने हाँ कह दी। फिर लोगों के ताने कैसे सहोगे? अपनी इज़्ज़त की फ़िक्र नहीं है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 46,
+      "end_sec": 54,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: मान लो मैंने हाँ कह दी। फिर लोगों के ताने कैसे सहोगे? अपनी इज़्ज़त की फ़िक्र नहीं है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch89_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इज़्ज़त? शॉन को लगा शायद वो घरवालों के ख़िलाफ़ जाने की बात कर रही है।",
+      "narration_hi": "इज़्ज़त? शॉन को लगा शायद वो घरवालों के ख़िलाफ़ जाने की बात कर रही है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 54,
+      "end_sec": 61,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: इज़्ज़त? शॉन को लगा शायद वो घरवालों के ख़िलाफ़ जाने की बात कर रही है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch89_s11",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "लोगों की परवाह होती तो इतना सब करता?",
+      "narration_hi": "लोगों की परवाह होती तो इतना सब करता?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 61,
+      "end_sec": 65,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch89_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: लोगों की परवाह होती तो इतना सब करता? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch89_s12",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मुझे बस अपने असली घर लौटना था। इसमें ग़लत क्या है?",
+      "narration_hi": "मुझे बस अपने असली घर लौटना था। इसमें ग़लत क्या है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 65,
+      "end_sec": 70,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. tight reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: मुझे बस अपने असली घर लौटना था। इसमें ग़लत क्या है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch89_s13",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग के लिए घर का एक ही मतलब था। सू परिवार का घर।",
+      "narration_hi": "वानचिंग के लिए घर का एक ही मतलब था। सू परिवार का घर।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 70,
+      "end_sec": 76,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: वानचिंग के लिए घर का एक ही मतलब था। सू परिवार का घर। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch89_s14",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "उसे लगा, इस बात की भनक तक घरवालों को लगी तो शॉन वहाँ फिर कभी क़दम नहीं रख पाएगा।",
+      "narration_hi": "उसे लगा, इस बात की भनक तक घरवालों को लगी तो शॉन वहाँ फिर कभी क़दम नहीं रख पाएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 76,
+      "end_sec": 84,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: उसे लगा, इस बात की भनक तक घरवालों को लगी तो शॉन वहाँ फिर कभी क़दम नहीं रख पाएगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch89_s15",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "नहीं शॉन। घर आना है तो हमारे रिश्ते की कुछ हदें हैं। उन्हें पार मत करना। समझे?",
+      "narration_hi": "नहीं शॉन। घर आना है तो हमारे रिश्ते की कुछ हदें हैं। उन्हें पार मत करना। समझे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 84,
+      "end_sec": 92,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: नहीं शॉन। घर आना है तो हमारे रिश्ते की कुछ हदें हैं। उन्हें पार मत करना। समझे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch89_s16",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "नहीं समझा। वैसे भी अब कुछ करने का मन नहीं है। बस आराम करना है।",
+      "narration_hi": "नहीं समझा। वैसे भी अब कुछ करने का मन नहीं है। बस आराम करना है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 92,
+      "end_sec": 99,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: नहीं समझा। वैसे भी अब कुछ करने का मन नहीं है। बस आराम करना है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch89_s17",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन को हँसी आ रही थी। इतना लड़ने झगड़ने के बाद अब हदें याद आईं?",
+      "narration_hi": "शॉन को हँसी आ रही थी। इतना लड़ने झगड़ने के बाद अब हदें याद आईं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 99,
+      "end_sec": 106,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: शॉन को हँसी आ रही थी। इतना लड़ने झगड़ने के बाद अब हदें याद आईं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch89_s18",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हाथ उठाना ग़लत था, मगर हर बार शुरुआत तो उन दोनों ने की थी।",
+      "narration_hi": "हाथ उठाना ग़लत था, मगर हर बार शुरुआत तो उन दोनों ने की थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 106,
+      "end_sec": 112,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: हाथ उठाना ग़लत था, मगर हर बार शुरुआत तो उन दोनों ने की थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch89_s19",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वो तो बस जवाब दे रहा था।",
+      "narration_hi": "वो तो बस जवाब दे रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 112,
+      "end_sec": 115,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch89_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. tight reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: वो तो बस जवाब दे रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch89_s20",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अच्छा, अब मुझे फ़ोन मत करना। तुमसे बात नहीं करनी।",
+      "narration_hi": "अच्छा, अब मुझे फ़ोन मत करना। तुमसे बात नहीं करनी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 115,
+      "end_sec": 120,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: अच्छा, अब मुझे फ़ोन मत करना। तुमसे बात नहीं करनी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch89_s21",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "रुको! वानचिंग ने उसे फिर रोका।",
+      "narration_hi": "रुको! वानचिंग ने उसे फिर रोका।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 120,
+      "end_sec": 123,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch89_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: रुको! वानचिंग ने उसे फिर रोका। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch89_s22",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अब क्या है? शॉन ने करवट ली। जल्दी बोलो।",
+      "narration_hi": "अब क्या है? शॉन ने करवट ली। जल्दी बोलो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 123,
+      "end_sec": 127,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch89_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: अब क्या है? शॉन ने करवट ली। जल्दी बोलो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch89_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आख़िरी बार देख रही हो मुझे। अब तुम्हारे सामने नहीं आऊँगा।",
+      "narration_hi": "आख़िरी बार देख रही हो मुझे। अब तुम्हारे सामने नहीं आऊँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 127,
+      "end_sec": 132,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. tight reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: आख़िरी बार देख रही हो मुझे। अब तुम्हारे सामने नहीं आऊँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch89_s24",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग का दिल धक से रह गया। क्या वो हमेशा के लिए अलविदा कह रहा था?",
+      "narration_hi": "वानचिंग का दिल धक से रह गया। क्या वो हमेशा के लिए अलविदा कह रहा था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 132,
+      "end_sec": 139,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: वानचिंग का दिल धक से रह गया। क्या वो हमेशा के लिए अलविदा कह रहा था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch89_s25",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "जैसे पहले रहते थे वैसे नहीं रह सकते? मैं आगे से उसका ज़्यादा ख़याल रख लूँगी।",
+      "narration_hi": "जैसे पहले रहते थे वैसे नहीं रह सकते? मैं आगे से उसका ज़्यादा ख़याल रख लूँगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 139,
+      "end_sec": 146,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: जैसे पहले रहते थे वैसे नहीं रह सकते? मैं आगे से उसका ज़्यादा ख़याल रख लूँगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch89_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तुमसे बात करके सिर दुखता है। रखता हूँ। अभी दो बोतलें ख़त्म करनी हैं। कल तक स्वाद चला जाएगा।",
+      "narration_hi": "तुमसे बात करके सिर दुखता है। रखता हूँ। अभी दो बोतलें ख़त्म करनी हैं। कल तक स्वाद चला जाएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 146,
+      "end_sec": 154,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: तुमसे बात करके सिर दुखता है। रखता हूँ। अभी दो बोतलें ख़त्म करनी हैं। कल तक स्वाद चला जाएगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch89_s27",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "रुको, मैं तुम्हारी बात मान… कॉल कट गई।",
+      "narration_hi": "रुको, मैं तुम्हारी बात मान… कॉल कट गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 154,
+      "end_sec": 158,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch89_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: रुको, मैं तुम्हारी बात मान… कॉल कट गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch89_s28",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग ने मुँह पर हाथ रख लिया। अभी वो क्या कहने जा रही थी?",
+      "narration_hi": "वानचिंग ने मुँह पर हाथ रख लिया। अभी वो क्या कहने जा रही थी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 158,
+      "end_sec": 164,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: वानचिंग ने मुँह पर हाथ रख लिया। अभी वो क्या कहने जा रही थी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch89_s29",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "एक पल और मिलता तो सच में हाँ कह देती! उसे ख़ुद पर शर्म भी आई और गुस्सा भी।",
+      "narration_hi": "एक पल और मिलता तो सच में हाँ कह देती! उसे ख़ुद पर शर्म भी आई और गुस्सा भी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 164,
+      "end_sec": 172,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: एक पल और मिलता तो सच में हाँ कह देती! उसे ख़ुद पर शर्म भी आई और गुस्सा भी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch89_s30",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "शॉन को तो उसने हमेशा छोटा भाई माना था। उसके लिए ये रिश्ता बदल ही नहीं सकता था।",
+      "narration_hi": "शॉन को तो उसने हमेशा छोटा भाई माना था। उसके लिए ये रिश्ता बदल ही नहीं सकता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 172,
+      "end_sec": 180,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: शॉन को तो उसने हमेशा छोटा भाई माना था। उसके लिए ये रिश्ता बदल ही नहीं सकता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch89_s31",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "मगर इतने अच्छे कॉलेज में पढ़ने वाले लड़के को अपना भविष्य बरबाद करते कैसे देखती?",
+      "narration_hi": "मगर इतने अच्छे कॉलेज में पढ़ने वाले लड़के को अपना भविष्य बरबाद करते कैसे देखती?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 180,
+      "end_sec": 187,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: मगर इतने अच्छे कॉलेज में पढ़ने वाले लड़के को अपना भविष्य बरबाद करते कैसे देखती? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch89_s32",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "जो कभी शराब नहीं पीता था, आज दो बोतलें पीने की बात कर रहा था।",
+      "narration_hi": "जो कभी शराब नहीं पीता था, आज दो बोतलें पीने की बात कर रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 187,
+      "end_sec": 193,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: जो कभी शराब नहीं पीता था, आज दो बोतलें पीने की बात कर रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch89_s33",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "कहीं उसे कुछ हो गया तो?",
+      "narration_hi": "कहीं उसे कुछ हो गया तो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 193,
+      "end_sec": 196,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch89_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. tight reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: कहीं उसे कुछ हो गया तो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch89_s34",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "नहीं, कोई रास्ता निकालना होगा। उसे फिर से अपने पैरों पर खड़ा करना होगा।",
+      "narration_hi": "नहीं, कोई रास्ता निकालना होगा। उसे फिर से अपने पैरों पर खड़ा करना होगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 196,
+      "end_sec": 202,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: नहीं, कोई रास्ता निकालना होगा। उसे फिर से अपने पैरों पर खड़ा करना होगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch89_s35",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "अचानक ख़याल आया। उसे उम्र भर का साथ चाहिए ना? वो तो परिवार भी दे सकता है।",
+      "narration_hi": "अचानक ख़याल आया। उसे उम्र भर का साथ चाहिए ना? वो तो परिवार भी दे सकता है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 202,
+      "end_sec": 210,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: अचानक ख़याल आया। उसे उम्र भर का साथ चाहिए ना? वो तो परिवार भी दे सकता है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch89_s36",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "हम साथ रह सकते हैं। मगर भाई बहन की तरह। इससे ज़्यादा कुछ नहीं।",
+      "narration_hi": "हम साथ रह सकते हैं। मगर भाई बहन की तरह। इससे ज़्यादा कुछ नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 210,
+      "end_sec": 216,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: हम साथ रह सकते हैं। मगर भाई बहन की तरह। इससे ज़्यादा कुछ नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch89_s37",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "उसे भरोसा था कि शॉन उसकी बात रखेगा। कल भी तो आख़िर रुक गया था।",
+      "narration_hi": "उसे भरोसा था कि शॉन उसकी बात रखेगा। कल भी तो आख़िर रुक गया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 216,
+      "end_sec": 223,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: उसे भरोसा था कि शॉन उसकी बात रखेगा। कल भी तो आख़िर रुक गया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch89_s38",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "बचपन से पापा और शॉन के सिवा किसी आदमी के पास वो सहज महसूस नहीं करती थी।",
+      "narration_hi": "बचपन से पापा और शॉन के सिवा किसी आदमी के पास वो सहज महसूस नहीं करती थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 223,
+      "end_sec": 230,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: बचपन से पापा और शॉन के सिवा किसी आदमी के पास वो सहज महसूस नहीं करती थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch89_s39",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "शादी करने का ख़याल भी नहीं आता था। मगर उसे अकेलेपन से डर लगता था।",
+      "narration_hi": "शादी करने का ख़याल भी नहीं आता था। मगर उसे अकेलेपन से डर लगता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 230,
+      "end_sec": 237,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: शादी करने का ख़याल भी नहीं आता था। मगर उसे अकेलेपन से डर लगता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch89_s40",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "माँ पापा बूढ़े हो जाएँगे। बहनों के अपने परिवार होंगे। फिर उसके पास कौन रहेगा?",
+      "narration_hi": "माँ पापा बूढ़े हो जाएँगे। बहनों के अपने परिवार होंगे। फिर उसके पास कौन रहेगा?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 237,
+      "end_sec": 244,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: माँ पापा बूढ़े हो जाएँगे। बहनों के अपने परिवार होंगे। फिर उसके पास कौन रहेगा? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch89_s41",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "अगर शॉन को ये मंज़ूर हो, तो दोनों एक दूसरे का सहारा बन सकते हैं।",
+      "narration_hi": "अगर शॉन को ये मंज़ूर हो, तो दोनों एक दूसरे का सहारा बन सकते हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 244,
+      "end_sec": 250,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: अगर शॉन को ये मंज़ूर हो, तो दोनों एक दूसरे का सहारा बन सकते हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch89_s42",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "जो ख़याल पहले नहीं रखा, अब रखेगी।",
+      "narration_hi": "जो ख़याल पहले नहीं रखा, अब रखेगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 250,
+      "end_sec": 253,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch89_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. tight reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: जो ख़याल पहले नहीं रखा, अब रखेगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch89_s43",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "उसने तुरंत शॉन को फ़ोन लगाया। शॉन, मैं तुम्हारी बात…",
+      "narration_hi": "उसने तुरंत शॉन को फ़ोन लगाया। शॉन, मैं तुम्हारी बात…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 253,
+      "end_sec": 258,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: उसने तुरंत शॉन को फ़ोन लगाया। शॉन, मैं तुम्हारी बात… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch89_s44",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अरे, ग़लती से उठा लिया। काटना था! और शॉन ने फ़ोन रख दिया।",
+      "narration_hi": "अरे, ग़लती से उठा लिया। काटना था! और शॉन ने फ़ोन रख दिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "warm rental sofa night",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "video phone, cola and wrappers",
+      "start_sec": 258,
+      "end_sec": 264,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. warm rental sofa night, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. video phone, cola and wrappers. Wordless expression and gaze for: अरे, ग़लती से उठा लिया। काटना था! और शॉन ने फ़ोन रख दिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch89_s45",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग का हाथ हवा में ही रह गया। क्या अब उसे मुझसे कोई उम्मीद नहीं रही?",
+      "narration_hi": "वानचिंग का हाथ हवा में ही रह गया। क्या अब उसे मुझसे कोई उम्मीद नहीं रही?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "dim villa room night",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "Wanqing phone, remote callers unseen",
+      "start_sec": 264,
+      "end_sec": 271,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch89_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. dim villa room night, key left. medium profile, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. Wanqing phone, remote callers unseen. Wordless expression and gaze for: वानचिंग का हाथ हवा में ही रह गया। क्या अब उसे मुझसे कोई उम्मीद नहीं रही? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b46",
+      "scene_id": "ch89_s46",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "उधर बाइनियन पास आई। कौन थी? किसी लड़की की आवाज़ आई थी।",
+      "narration_hi": "उधर बाइनियन पास आई। कौन थी? किसी लड़की की आवाज़ आई थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "close reaction",
+      "geography": "rental sofa",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "call ended, wrappers",
+      "start_sec": 271,
+      "end_sec": 277,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. call ended, wrappers. Wordless expression and gaze for: उधर बाइनियन पास आई। कौन थी? किसी लड़की की आवाज़ आई थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b47",
+      "scene_id": "ch89_s47",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वानचिंग। शायद फिर भाषण देना था। वैसे दो बार से कह रही है कि मेरी कोई बात मानेगी। कौन सी बात?",
+      "narration_hi": "वानचिंग। शायद फिर भाषण देना था। वैसे दो बार से कह रही है कि मेरी कोई बात मानेगी। कौन सी बात?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "eye level portrait",
+      "geography": "rental sofa",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "call ended, wrappers",
+      "start_sec": 277,
+      "end_sec": 286,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch89_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. call ended, wrappers. Wordless expression and gaze for: वानचिंग। शायद फिर भाषण देना था। वैसे दो बार से कह रही है कि मेरी कोई बात मानेगी। कौन सी बात? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b48",
+      "scene_id": "ch89_s48",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "घर छोड़ दिया फिर भी दूसरी दीदी की आदत नहीं गई। अपनी बड़ी दीदी कितनी अच्छी हैं ना?",
+      "narration_hi": "घर छोड़ दिया फिर भी दूसरी दीदी की आदत नहीं गई। अपनी बड़ी दीदी कितनी अच्छी हैं ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "rental sofa",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "call ended, wrappers",
+      "start_sec": 286,
+      "end_sec": 294,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch89_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. medium profile, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. call ended, wrappers. Wordless expression and gaze for: घर छोड़ दिया फिर भी दूसरी दीदी की आदत नहीं गई। अपनी बड़ी दीदी कितनी अच्छी हैं ना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b49",
+      "scene_id": "ch89_s49",
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "हाँ, बहुत अच्छी हैं। वो पाइनऐपल बियर देना। शॉन ने घूँट लिया।",
+      "narration_hi": "हाँ, बहुत अच्छी हैं। वो पाइनऐपल बियर देना। शॉन ने घूँट लिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium two shot",
+      "geography": "rental sofa",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 294,
+      "end_sec": 299,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. medium two shot, only {'su_xun': 'left', 'su_bainian': 'right'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye', 'su_bainian': 'sage sweater auburn ponytail'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: हाँ, बहुत अच्छी हैं। वो पाइनऐपल बियर देना। शॉन ने घूँट लिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b50",
+      "scene_id": "ch89_s50",
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "छी! न बियर, न जूस। ये दो कैन भी ख़त्म नहीं होने वाले!",
+      "narration_hi": "छी! न बियर, न जूस। ये दो कैन भी ख़त्म नहीं होने वाले!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "closer two shot",
+      "geography": "rental sofa",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 299,
+      "end_sec": 304,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. closer two shot, only {'su_xun': 'left', 'su_bainian': 'right'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye', 'su_bainian': 'sage sweater auburn ponytail'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: छी! न बियर, न जूस। ये दो कैन भी ख़त्म नहीं होने वाले! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b51",
+      "scene_id": "ch89_s51",
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "मुफ़्त में मिली तो नखरे देखो! मुफ़्त? ये मुआवज़ा है!",
+      "narration_hi": "मुफ़्त में मिली तो नखरे देखो! मुफ़्त? ये मुआवज़ा है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium two shot",
+      "geography": "rental sofa",
+      "positions": {
+        "su_bainian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 304,
+      "end_sec": 309,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s51.jpg",
+      "audio_path": "audio/b51.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. medium two shot, only {'su_bainian': 'left', 'su_xun': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: मुफ़्त में मिली तो नखरे देखो! मुफ़्त? ये मुआवज़ा है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b52",
+      "scene_id": "ch89_s52",
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "मेरी टीशर्ट का गला खींच दिया, कंधे पर काटकर छेद कर दिया!",
+      "narration_hi": "मेरी टीशर्ट का गला खींच दिया, कंधे पर काटकर छेद कर दिया!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "closer two shot",
+      "geography": "rental sofa",
+      "positions": {
+        "su_bainian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 309,
+      "end_sec": 314,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s52.jpg",
+      "audio_path": "audio/b52.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. closer two shot, only {'su_bainian': 'left', 'su_xun': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: मेरी टीशर्ट का गला खींच दिया, कंधे पर काटकर छेद कर दिया! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b53",
+      "scene_id": "ch89_s53",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "अरे, तुम्हारी दाढ़ी निकल आई! शॉन बोला, बात मत बदलो। तुम्हारी वजह से है।",
+      "narration_hi": "अरे, तुम्हारी दाढ़ी निकल आई! शॉन बोला, बात मत बदलो। तुम्हारी वजह से है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium profile",
+      "geography": "rental sofa",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 314,
+      "end_sec": 320,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch89_s53.jpg",
+      "audio_path": "audio/b53.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. medium profile, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: अरे, तुम्हारी दाढ़ी निकल आई! शॉन बोला, बात मत बदलो। तुम्हारी वजह से है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b54",
+      "scene_id": "ch89_s54",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "बाइनियन हँसी, बाल देखो, कचरा देखो। शक्ल से ही बदबू आ रही है!",
+      "narration_hi": "बाइनियन हँसी, बाल देखो, कचरा देखो। शक्ल से ही बदबू आ रही है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "tight reaction",
+      "geography": "rental sofa",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 320,
+      "end_sec": 325,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch89_s54.jpg",
+      "audio_path": "audio/b54.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. tight reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: बाइनियन हँसी, बाल देखो, कचरा देखो। शक्ल से ही बदबू आ रही है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b55",
+      "scene_id": "ch89_s55",
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "शॉन ने उसे पास खींचकर हाथ उठाया। कपड़े तुम फाड़ो, कचरा तुम फैलाओ और बदबू मुझसे आती है? अभी बताता हूँ!",
+      "narration_hi": "शॉन ने उसे पास खींचकर हाथ उठाया। कपड़े तुम फाड़ो, कचरा तुम फैलाओ और बदबू मुझसे आती है? अभी बताता हूँ!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414874.html",
+      "camera": "medium two shot",
+      "geography": "rental sofa",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two pineapple drink cans, wrappers; comic reaction before contact",
+      "start_sec": 325,
+      "end_sec": 334,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch89_s55.jpg",
+      "audio_path": "audio/b55.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. rental sofa, key left. medium two shot, only {'su_xun': 'left', 'su_bainian': 'right'}, {'su_xun': 'black rumpled tee stretched collar hole at left shoulder, faint stubble, single mole under anatomical left eye', 'su_bainian': 'sage sweater auburn ponytail'}. two pineapple drink cans, wrappers; comic reaction before contact. Wordless expression and gaze for: शॉन ने उसे पास खींचकर हाथ उठाया। कपड़े तुम फाड़ो, कचरा तुम फैलाओ और बदबू मुझसे आती है? अभी बताता हूँ! No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}
