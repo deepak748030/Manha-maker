@@ -200,16 +200,22 @@
       "anchors": {}
     },
     "pursuit_leader": {
-      "name": "Pursuit leader",
-      "relation": "Hired pursuer",
-      "status": "provisional",
-      "anchors": {}
+      "name": "Pursuit Leader (Saragana)",
+      "relation": "boss of the hit team chasing Sean (ch99 first appearance)",
+      "status": "approved (ch99 first appearance; save and reuse)",
+      "anchors": {},
+      "look": "Mid-30s, stocky bulldog build, short-cropped black hair, heavy stubble, scar-tough hard face; BLACK LEATHER JACKET over charcoal tee, black jeans. Cold ruthless gang boss bearing.",
+      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+      "identity": "Mid-30s stocky man, short-cropped black hair, heavy stubble, hard bulldog face. Wardrobe LOCK: black leather jacket + charcoal tee. Text identity canonical until anchor exists."
     },
     "pursuit_aide": {
-      "name": "Pursuit aide",
-      "relation": "Hired pursuer",
-      "status": "provisional",
-      "anchors": {}
+      "name": "Pursuit Aide",
+      "relation": "pursuit leader's second-in-command, calls him Boss (ch99 first appearance)",
+      "status": "approved (ch99 first appearance; save and reuse)",
+      "anchors": {},
+      "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
+      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+      "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
     }
   },
   "chapter63_keys": {
