@@ -1,0 +1,1552 @@
+{
+  "chapter": 98,
+  "title": "Mingyu Ki Khamoshi",
+  "source": [
+    "https://www.shuhaige.net/362440/125414891.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 328,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch98_s01",
+      "cast": [
+        "han_father"
+      ],
+      "action": "हान बोगे को सबसे ज़्यादा डर इसी बात का था। ये ख़बर फैली तो बिरादरी में क्या इज़्ज़त रह जाएगी?",
+      "narration_hi": "हान बोगे को सबसे ज़्यादा डर इसी बात का था। ये ख़बर फैली तो बिरादरी में क्या इज़्ज़त रह जाएगी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 0,
+      "end_sec": 9,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch98_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table. Wordless expression and gaze for: हान बोगे को सबसे ज़्यादा डर इसी बात का था। ये ख़बर फैली तो बिरादरी में क्या इज़्ज़त रह जाएगी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch98_s02",
+      "cast": [
+        "han_father"
+      ],
+      "action": "काग़ज़ पहले बनवा लिए तो क्या? रिश्ता पहले हमारा तय हुआ था। बीच में तुम आए हो।",
+      "narration_hi": "काग़ज़ पहले बनवा लिए तो क्या? रिश्ता पहले हमारा तय हुआ था। बीच में तुम आए हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 9,
+      "end_sec": 17,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table. Wordless expression and gaze for: काग़ज़ पहले बनवा लिए तो क्या? रिश्ता पहले हमारा तय हुआ था। बीच में तुम आए हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch98_s03",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मेरे पास सर्टिफ़िकेट है।",
+      "narration_hi": "मेरे पास सर्टिफ़िकेट है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 17,
+      "end_sec": 20,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch98_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: मेरे पास सर्टिफ़िकेट है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch98_s04",
+      "cast": [
+        "han_father"
+      ],
+      "action": "दोनों परिवार बराबरी के हैं। तुम्हारी बात पर कोई यक़ीन नहीं करेगा।",
+      "narration_hi": "दोनों परिवार बराबरी के हैं। तुम्हारी बात पर कोई यक़ीन नहीं करेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 20,
+      "end_sec": 25,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table. Wordless expression and gaze for: दोनों परिवार बराबरी के हैं। तुम्हारी बात पर कोई यक़ीन नहीं करेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch98_s05",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मेरे पास सर्टिफ़िकेट है।",
+      "narration_hi": "मेरे पास सर्टिफ़िकेट है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 25,
+      "end_sec": 28,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch98_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: मेरे पास सर्टिफ़िकेट है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch98_s06",
+      "cast": [
+        "han_father"
+      ],
+      "action": "कहाँ तुम और कहाँ सू परिवार की बड़ी बेटी! अपना मज़ाक बनवाने से अच्छा है ख़ुद पीछे हट जाओ।",
+      "narration_hi": "कहाँ तुम और कहाँ सू परिवार की बड़ी बेटी! अपना मज़ाक बनवाने से अच्छा है ख़ुद पीछे हट जाओ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 28,
+      "end_sec": 36,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table. Wordless expression and gaze for: कहाँ तुम और कहाँ सू परिवार की बड़ी बेटी! अपना मज़ाक बनवाने से अच्छा है ख़ुद पीछे हट जाओ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch98_s07",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जी, मगर मेरे पास सर्टिफ़िकेट है!",
+      "narration_hi": "जी, मगर मेरे पास सर्टिफ़िकेट है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 36,
+      "end_sec": 39,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch98_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: जी, मगर मेरे पास सर्टिफ़िकेट है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch98_s08",
+      "cast": [
+        "han_father"
+      ],
+      "action": "बोगे झल्ला उठे। इस एक काग़ज़ के अलावा है क्या तुम्हारे पास?",
+      "narration_hi": "बोगे झल्ला उठे। इस एक काग़ज़ के अलावा है क्या तुम्हारे पास?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 39,
+      "end_sec": 45,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch98_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table. Wordless expression and gaze for: बोगे झल्ला उठे। इस एक काग़ज़ के अलावा है क्या तुम्हारे पास? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch98_s09",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बहुत कुछ! शॉन कुर्सी से उठा और मुयान के पास जाकर खड़ा हो गया।",
+      "narration_hi": "बहुत कुछ! शॉन कुर्सी से उठा और मुयान के पास जाकर खड़ा हो गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 45,
+      "end_sec": 51,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch98_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: बहुत कुछ! शॉन कुर्सी से उठा और मुयान के पास जाकर खड़ा हो गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch98_s10",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "उसने मुयान की कमर में बाँह डाली। अब सुनिए। हमारी जोड़ी जमती है। हम एक दूसरे को चाहते हैं।",
+      "narration_hi": "उसने मुयान की कमर में बाँह डाली। अब सुनिए। हमारी जोड़ी जमती है। हम एक दूसरे को चाहते हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 51,
+      "end_sec": 59,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table. Wordless expression and gaze for: उसने मुयान की कमर में बाँह डाली। अब सुनिए। हमारी जोड़ी जमती है। हम एक दूसरे को चाहते हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch98_s11",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बचपन से जानते हैं। साथ बड़े हुए हैं। कब किसे क्या चाहिए, बिन बोले समझ जाते हैं।",
+      "narration_hi": "बचपन से जानते हैं। साथ बड़े हुए हैं। कब किसे क्या चाहिए, बिन बोले समझ जाते हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 59,
+      "end_sec": 66,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: बचपन से जानते हैं। साथ बड़े हुए हैं। कब किसे क्या चाहिए, बिन बोले समझ जाते हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch98_s12",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आज घर से बाहर हैं तो भी एक छत के नीचे रहते हैं। सुख दुख में साथ हैं।",
+      "narration_hi": "आज घर से बाहर हैं तो भी एक छत के नीचे रहते हैं। सुख दुख में साथ हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 66,
+      "end_sec": 74,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: आज घर से बाहर हैं तो भी एक छत के नीचे रहते हैं। सुख दुख में साथ हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch98_s13",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आपके बेटे के पास इनमें से क्या है? इन दोनों ने तो मुश्किल से दो बातें की होंगी।",
+      "narration_hi": "आपके बेटे के पास इनमें से क्या है? इन दोनों ने तो मुश्किल से दो बातें की होंगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 74,
+      "end_sec": 82,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: आपके बेटे के पास इनमें से क्या है? इन दोनों ने तो मुश्किल से दो बातें की होंगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch98_s14",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "और पैसे की बात मत कीजिएगा। आपको लगता है कि मुयान को भी ख़रीद सकते हैं?",
+      "narration_hi": "और पैसे की बात मत कीजिएगा। आपको लगता है कि मुयान को भी ख़रीद सकते हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 82,
+      "end_sec": 89,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: और पैसे की बात मत कीजिएगा। आपको लगता है कि मुयान को भी ख़रीद सकते हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch98_s15",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "यानयान, देखो तो तुम्हारे माँ पापा ने कैसा घर चुना है। इन्हें लगता है तुम्हें बस पैसे चाहिए।",
+      "narration_hi": "यानयान, देखो तो तुम्हारे माँ पापा ने कैसा घर चुना है। इन्हें लगता है तुम्हें बस पैसे चाहिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 89,
+      "end_sec": 97,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table. Wordless expression and gaze for: यानयान, देखो तो तुम्हारे माँ पापा ने कैसा घर चुना है। इन्हें लगता है तुम्हें बस पैसे चाहिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch98_s16",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "इतना प्यारा नाम सुनकर मुयान के गाल गरम हो गए। मगर अभी शर्माने का वक़्त नहीं था। मुझे वही चाहिए जो मेरा ख़याल रखे और जिसे मैं पसंद करूँ।",
+      "narration_hi": "इतना प्यारा नाम सुनकर मुयान के गाल गरम हो गए। मगर अभी शर्माने का वक़्त नहीं था। मुझे वही चाहिए जो मेरा ख़याल रखे और जिसे मैं पसंद करूँ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 97,
+      "end_sec": 109,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch98_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table. Wordless expression and gaze for: इतना प्यारा नाम सुनकर मुयान के गाल गरम हो गए। मगर अभी शर्माने का वक़्त नहीं था। मुझे वही चाहिए जो मेरा ख़याल रखे और जिसे मैं पसंद करूँ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch98_s17",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "बाक़ी चीज़ों से मुझे फ़र्क़ नहीं पड़ता।",
+      "narration_hi": "बाक़ी चीज़ों से मुझे फ़र्क़ नहीं पड़ता।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "tight reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 109,
+      "end_sec": 112,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch98_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. tight reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table. Wordless expression and gaze for: बाक़ी चीज़ों से मुझे फ़र्क़ नहीं पड़ता। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch98_s18",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "अंकल, आंटी, मैं तो आपके बेटे को जानती तक नहीं। दौलत देखकर हाँ कहने वाली बहू कहीं और ढूँढ़िए।",
+      "narration_hi": "अंकल, आंटी, मैं तो आपके बेटे को जानती तक नहीं। दौलत देखकर हाँ कहने वाली बहू कहीं और ढूँढ़िए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 112,
+      "end_sec": 120,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table. Wordless expression and gaze for: अंकल, आंटी, मैं तो आपके बेटे को जानती तक नहीं। दौलत देखकर हाँ कहने वाली बहू कहीं और ढूँढ़िए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch98_s19",
+      "cast": [
+        "han_father"
+      ],
+      "action": "मैंने ऐसा कब कहा? आप इस लड़के की बात मत सुनिए!",
+      "narration_hi": "मैंने ऐसा कब कहा? आप इस लड़के की बात मत सुनिए!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 120,
+      "end_sec": 125,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table. Wordless expression and gaze for: मैंने ऐसा कब कहा? आप इस लड़के की बात मत सुनिए! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch98_s20",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "शब्द चाहे जो थे, मतलब साफ़ था। ज़बरदस्ती के रिश्ते में कोई ख़ुश नहीं रहेगा। यहीं ख़त्म कीजिए।",
+      "narration_hi": "शब्द चाहे जो थे, मतलब साफ़ था। ज़बरदस्ती के रिश्ते में कोई ख़ुश नहीं रहेगा। यहीं ख़त्म कीजिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 125,
+      "end_sec": 133,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table. Wordless expression and gaze for: शब्द चाहे जो थे, मतलब साफ़ था। ज़बरदस्ती के रिश्ते में कोई ख़ुश नहीं रहेगा। यहीं ख़त्म कीजिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch98_s21",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "चीमिंग और शिनलान के लिए ये बात हज़म करना मुश्किल था। कोई भी और होता, मगर शॉन क्यों?",
+      "narration_hi": "चीमिंग और शिनलान के लिए ये बात हज़म करना मुश्किल था। कोई भी और होता, मगर शॉन क्यों?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 133,
+      "end_sec": 141,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table. Wordless expression and gaze for: चीमिंग और शिनलान के लिए ये बात हज़म करना मुश्किल था। कोई भी और होता, मगर शॉन क्यों? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch98_s22",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "मुयान, जानती भी हो तुमने क्या किया है? तुम दोनों कैसे…",
+      "narration_hi": "मुयान, जानती भी हो तुमने क्या किया है? तुम दोनों कैसे…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 141,
+      "end_sec": 146,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table. Wordless expression and gaze for: मुयान, जानती भी हो तुमने क्या किया है? तुम दोनों कैसे… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch98_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "क्यों, मेरे जैसे मामूली लड़के के साथ है तो शर्म आ रही है?",
+      "narration_hi": "क्यों, मेरे जैसे मामूली लड़के के साथ है तो शर्म आ रही है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 146,
+      "end_sec": 152,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch98_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: क्यों, मेरे जैसे मामूली लड़के के साथ है तो शर्म आ रही है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch98_s24",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "तुम अच्छी तरह जानते हो कि मैं क्या कहना चाहती हूँ!",
+      "narration_hi": "तुम अच्छी तरह जानते हो कि मैं क्या कहना चाहती हूँ!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 152,
+      "end_sec": 157,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table. Wordless expression and gaze for: तुम अच्छी तरह जानते हो कि मैं क्या कहना चाहती हूँ! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch98_s25",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मैं तो आपके ड्राइवर का बेटा हूँ। परिवार के रजिस्टर में भी यही लिखा है।",
+      "narration_hi": "मैं तो आपके ड्राइवर का बेटा हूँ। परिवार के रजिस्टर में भी यही लिखा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 157,
+      "end_sec": 164,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: मैं तो आपके ड्राइवर का बेटा हूँ। परिवार के रजिस्टर में भी यही लिखा है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch98_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "इतने साल साथ रहे तो प्यार हो गया। मिलवाने के लिए आप दोनों का शुक्रिया!",
+      "narration_hi": "इतने साल साथ रहे तो प्यार हो गया। मिलवाने के लिए आप दोनों का शुक्रिया!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 164,
+      "end_sec": 171,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: इतने साल साथ रहे तो प्यार हो गया। मिलवाने के लिए आप दोनों का शुक्रिया! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch98_s27",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग सन्न रह गए। इसे रजिस्टर का भी पता है? फिर सोचा, शादी हो गई तो बात छिपती कैसे?",
+      "narration_hi": "चीमिंग सन्न रह गए। इसे रजिस्टर का भी पता है? फिर सोचा, शादी हो गई तो बात छिपती कैसे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 171,
+      "end_sec": 180,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch98_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table. Wordless expression and gaze for: चीमिंग सन्न रह गए। इसे रजिस्टर का भी पता है? फिर सोचा, शादी हो गई तो बात छिपती कैसे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch98_s28",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "सबको ड्राइवर का बेटा बताकर उन्होंने ख़ुद उसे ये जवाब दे दिया था।",
+      "narration_hi": "सबको ड्राइवर का बेटा बताकर उन्होंने ख़ुद उसे ये जवाब दे दिया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 180,
+      "end_sec": 185,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table. Wordless expression and gaze for: सबको ड्राइवर का बेटा बताकर उन्होंने ख़ुद उसे ये जवाब दे दिया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch98_s29",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "अब बाहरवालों के सामने असल कहानी बताकर अपनी बेइज़्ज़ती कैसे करवाते?",
+      "narration_hi": "अब बाहरवालों के सामने असल कहानी बताकर अपनी बेइज़्ज़ती कैसे करवाते?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "tight reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 185,
+      "end_sec": 190,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. tight reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table. Wordless expression and gaze for: अब बाहरवालों के सामने असल कहानी बताकर अपनी बेइज़्ज़ती कैसे करवाते? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch98_s30",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अच्छा तो हम चलते हैं। जिस लड़की को जानते तक नहीं, उसके लिए अपनी इज़्ज़त मत गँवाइएगा।",
+      "narration_hi": "अच्छा तो हम चलते हैं। जिस लड़की को जानते तक नहीं, उसके लिए अपनी इज़्ज़त मत गँवाइएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table",
+      "start_sec": 190,
+      "end_sec": 197,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table. Wordless expression and gaze for: अच्छा तो हम चलते हैं। जिस लड़की को जानते तक नहीं, उसके लिए अपनी इज़्ज़त मत गँवाइएगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch98_s31",
+      "cast": [
+        "su_xun",
+        "su_muyan"
+      ],
+      "action": "शॉन ने दोनों लाल किताबें जेब में रखीं और मुयान का हाथ पकड़कर निकल गया।",
+      "narration_hi": "शॉन ने दोनों लाल किताबें जेब में रखीं और मुयान का हाथ पकड़कर निकल गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "booklets pocketed",
+      "start_sec": 197,
+      "end_sec": 204,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'su_muyan': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_muyan': 'ivory blouse straight black hair'}. booklets pocketed. Wordless expression and gaze for: शॉन ने दोनों लाल किताबें जेब में रखीं और मुयान का हाथ पकड़कर निकल गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch98_s32",
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "अगले ही पल वो लौट आया। अरे बुद्धू, तुम क्या देख रही हो? चलो! इस बार बाइनियन को भी खींच ले गया।",
+      "narration_hi": "अगले ही पल वो लौट आया। अरे बुद्धू, तुम क्या देख रही हो? चलो! इस बार बाइनियन को भी खींच ले गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "booklets pocketed",
+      "start_sec": 204,
+      "end_sec": 214,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch98_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'su_bainian': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_bainian': 'sage sweater auburn ponytail'}. booklets pocketed. Wordless expression and gaze for: अगले ही पल वो लौट आया। अरे बुद्धू, तुम क्या देख रही हो? चलो! इस बार बाइनियन को भी खींच ले गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch98_s33",
+      "cast": [
+        "han_father",
+        "han_mother"
+      ],
+      "action": "कमरे में सन्नाटा छा गया। बोगे ने गुस्सा पी लिया। एक लड़की के लिए पूरे परिवार की इज़्ज़त दाँव पर नहीं लगा सकते थे।",
+      "narration_hi": "कमरे में सन्नाटा छा गया। बोगे ने गुस्सा पी लिया। एक लड़की के लिए पूरे परिवार की इज़्ज़त दाँव पर नहीं लगा सकते थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "empty chairs, no booklets",
+      "start_sec": 214,
+      "end_sec": 224,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch98_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'han_mother': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mother': 'plum dress, dark updo'}. empty chairs, no booklets. Wordless expression and gaze for: कमरे में सन्नाटा छा गया। बोगे ने गुस्सा पी लिया। एक लड़की के लिए पूरे परिवार की इज़्ज़त दाँव पर नहीं लगा सकते थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch98_s34",
+      "cast": [
+        "han_father"
+      ],
+      "action": "मिंगयू, ये लड़की हमारे घर के लायक नहीं। हम इससे भी सुंदर लड़की ढूँढ़ लेंगे।",
+      "narration_hi": "मिंगयू, ये लड़की हमारे घर के लायक नहीं। हम इससे भी सुंदर लड़की ढूँढ़ लेंगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "empty chairs, no booklets",
+      "start_sec": 224,
+      "end_sec": 231,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. empty chairs, no booklets. Wordless expression and gaze for: मिंगयू, ये लड़की हमारे घर के लायक नहीं। हम इससे भी सुंदर लड़की ढूँढ़ लेंगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch98_s35",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मिंगयू मुस्कुराया। पापा, मैं सिर्फ़ शक्ल देखता हूँ क्या? ख़ैर, मुयान नसीब में नहीं है तो रहने दीजिए।",
+      "narration_hi": "मिंगयू मुस्कुराया। पापा, मैं सिर्फ़ शक्ल देखता हूँ क्या? ख़ैर, मुयान नसीब में नहीं है तो रहने दीजिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "empty chairs, no booklets",
+      "start_sec": 231,
+      "end_sec": 239,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. empty chairs, no booklets. Wordless expression and gaze for: मिंगयू मुस्कुराया। पापा, मैं सिर्फ़ शक्ल देखता हूँ क्या? ख़ैर, मुयान नसीब में नहीं है तो रहने दीजिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch98_s36",
+      "cast": [
+        "han_mother"
+      ],
+      "action": "माँ को तसल्ली भी हुई और दुख भी। उनके इतने क़ाबिल बेटे में आख़िर कमी क्या थी?",
+      "narration_hi": "माँ को तसल्ली भी हुई और दुख भी। उनके इतने क़ाबिल बेटे में आख़िर कमी क्या थी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "empty chairs, no booklets",
+      "start_sec": 239,
+      "end_sec": 247,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch98_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'han_mother': 'right'}, {'han_mother': 'plum dress, dark updo'}. empty chairs, no booklets. Wordless expression and gaze for: माँ को तसल्ली भी हुई और दुख भी। उनके इतने क़ाबिल बेटे में आख़िर कमी क्या थी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch98_s37",
+      "cast": [
+        "su_qiming",
+        "han_father"
+      ],
+      "action": "हान साहब, ज़रा… बोगे ने बात काट दी।",
+      "narration_hi": "हान साहब, ज़रा… बोगे ने बात काट दी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left",
+        "han_father": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "empty chairs, no booklets",
+      "start_sec": 247,
+      "end_sec": 250,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch98_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_qiming': 'left', 'han_father': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'han_father': 'gray suit, silver temples'}. empty chairs, no booklets. Wordless expression and gaze for: हान साहब, ज़रा… बोगे ने बात काट दी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch98_s38",
+      "cast": [
+        "su_qiming",
+        "han_father"
+      ],
+      "action": "बस, दोनों परिवारों की बात यहीं ख़त्म। अब अपनी बेटी को सँभालिए।",
+      "narration_hi": "बस, दोनों परिवारों की बात यहीं ख़त्म। अब अपनी बेटी को सँभालिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "closer two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left",
+        "han_father": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "empty chairs, no booklets",
+      "start_sec": 250,
+      "end_sec": 255,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. closer two shot, only {'su_qiming': 'left', 'han_father': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'han_father': 'gray suit, silver temples'}. empty chairs, no booklets. Wordless expression and gaze for: बस, दोनों परिवारों की बात यहीं ख़त्म। अब अपनी बेटी को सँभालिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch98_s39",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "उधर गाड़ी में बाइनियन अभी तक शादी वाली बात पचा नहीं पाई थी।",
+      "narration_hi": "उधर गाड़ी में बाइनियन अभी तक शादी वाली बात पचा नहीं पाई थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "black Mercedes cabin",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "Muyan driving",
+      "start_sec": 255,
+      "end_sec": 260,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. black Mercedes cabin, key left. eye level portrait, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. Muyan driving. Wordless expression and gaze for: उधर गाड़ी में बाइनियन अभी तक शादी वाली बात पचा नहीं पाई थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch98_s40",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "शॉन कहता था दिखावा है, मगर दीदी सवाल से बच रही थी।",
+      "narration_hi": "शॉन कहता था दिखावा है, मगर दीदी सवाल से बच रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "tight reaction",
+      "geography": "black Mercedes cabin",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "Muyan driving",
+      "start_sec": 260,
+      "end_sec": 265,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. black Mercedes cabin, key left. tight reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. Muyan driving. Wordless expression and gaze for: शॉन कहता था दिखावा है, मगर दीदी सवाल से बच रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch98_s41",
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "सच में बस दिखावा है ना? शॉन झुँझलाया, कितनी बार बताऊँ?",
+      "narration_hi": "सच में बस दिखावा है ना? शॉन झुँझलाया, कितनी बार बताऊँ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "black Mercedes cabin",
+      "positions": {
+        "su_bainian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "Muyan driving",
+      "start_sec": 265,
+      "end_sec": 270,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. black Mercedes cabin, key left. medium two shot, only {'su_bainian': 'left', 'su_xun': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. Muyan driving. Wordless expression and gaze for: सच में बस दिखावा है ना? शॉन झुँझलाया, कितनी बार बताऊँ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch98_s42",
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "मुझे तुम्हारी दीदी पसंद भी हो तो उन्हें मैं क्यों पसंद आऊँगा?",
+      "narration_hi": "मुझे तुम्हारी दीदी पसंद भी हो तो उन्हें मैं क्यों पसंद आऊँगा?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "closer two shot",
+      "geography": "black Mercedes cabin",
+      "positions": {
+        "su_bainian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail",
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "Muyan driving",
+      "start_sec": 270,
+      "end_sec": 276,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch98_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. black Mercedes cabin, key left. closer two shot, only {'su_bainian': 'left', 'su_xun': 'right'}, {'su_bainian': 'sage sweater auburn ponytail', 'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. Muyan driving. Wordless expression and gaze for: मुझे तुम्हारी दीदी पसंद भी हो तो उन्हें मैं क्यों पसंद आऊँगा? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch98_s43",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "ऐसा ज़रूरी तो नहीं… बाइनियन ने धीरे से कहा।",
+      "narration_hi": "ऐसा ज़रूरी तो नहीं… बाइनियन ने धीरे से कहा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "black Mercedes cabin",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "Muyan driving",
+      "start_sec": 276,
+      "end_sec": 280,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch98_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. black Mercedes cabin, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. Muyan driving. Wordless expression and gaze for: ऐसा ज़रूरी तो नहीं… बाइनियन ने धीरे से कहा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch98_s44",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "क्या कहा? रुको… ये पीछे वाली गाड़ी बहुत देर से हमारे साथ चल रही है।",
+      "narration_hi": "क्या कहा? रुको… ये पीछे वाली गाड़ी बहुत देर से हमारे साथ चल रही है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "black Mercedes cabin",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "Muyan driving",
+      "start_sec": 280,
+      "end_sec": 287,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch98_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. black Mercedes cabin, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. Muyan driving. Wordless expression and gaze for: क्या कहा? रुको… ये पीछे वाली गाड़ी बहुत देर से हमारे साथ चल रही है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch98_s45",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मुयान, जल्दी! अगले मोड़ से दाएँ मुड़ो! अभी सवाल मत पूछना।",
+      "narration_hi": "मुयान, जल्दी! अगले मोड़ से दाएँ मुड़ो! अभी सवाल मत पूछना।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium profile",
+      "geography": "outskirts",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two silver SUVs behind black sedan",
+      "start_sec": 287,
+      "end_sec": 292,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch98_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. outskirts, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two silver SUVs behind black sedan. Wordless expression and gaze for: मुयान, जल्दी! अगले मोड़ से दाएँ मुड़ो! अभी सवाल मत पूछना। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b46",
+      "scene_id": "ch98_s46",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "काली कार ने रफ़्तार पकड़ी। पीछे चाँदी के रंग की दो एसयूवी थीं। मुयान ने छोटी सड़क ली और शहर से बाहर निकल आई।",
+      "narration_hi": "काली कार ने रफ़्तार पकड़ी। पीछे चाँदी के रंग की दो एसयूवी थीं। मुयान ने छोटी सड़क ली और शहर से बाहर निकल आई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "close reaction",
+      "geography": "outskirts",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two silver SUVs behind black sedan",
+      "start_sec": 292,
+      "end_sec": 302,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch98_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. outskirts, key left. close reaction, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. two silver SUVs behind black sedan. Wordless expression and gaze for: काली कार ने रफ़्तार पकड़ी। पीछे चाँदी के रंग की दो एसयूवी थीं। मुयान ने छोटी सड़क ली और शहर से बाहर निकल आई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b47",
+      "scene_id": "ch98_s47",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पेड़ों का झुरमुट दिखा तो शॉन ने गाड़ी रुकवाई।",
+      "narration_hi": "पेड़ों का झुरमुट दिखा तो शॉन ने गाड़ी रुकवाई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "eye level portrait",
+      "geography": "grove edge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "black sedan, sisters among trees",
+      "start_sec": 302,
+      "end_sec": 306,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch98_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. grove edge, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. black sedan, sisters among trees. Wordless expression and gaze for: पेड़ों का झुरमुट दिखा तो शॉन ने गाड़ी रुकवाई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b48",
+      "scene_id": "ch98_s48",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "दोनों को उतारकर पेड़ों की तरफ़ भेजा। इसी रास्ते वापस जाना!",
+      "narration_hi": "दोनों को उतारकर पेड़ों की तरफ़ भेजा। इसी रास्ते वापस जाना!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "tight reaction",
+      "geography": "grove edge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "black sedan, sisters among trees",
+      "start_sec": 306,
+      "end_sec": 310,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch98_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. grove edge, key left. tight reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. black sedan, sisters among trees. Wordless expression and gaze for: दोनों को उतारकर पेड़ों की तरफ़ भेजा। इसी रास्ते वापस जाना! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b49",
+      "scene_id": "ch98_s49",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "बहनें कुछ कह पातीं उससे पहले शॉन ख़ुद ड्राइविंग सीट पर बैठकर निकल गया। दोनों पेड़ों के पीछे से देखती रह गईं।",
+      "narration_hi": "बहनें कुछ कह पातीं उससे पहले शॉन ख़ुद ड्राइविंग सीट पर बैठकर निकल गया। दोनों पेड़ों के पीछे से देखती रह गईं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "grove edge",
+      "positions": {
+        "su_muyan": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "black sedan, sisters among trees",
+      "start_sec": 310,
+      "end_sec": 319,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch98_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. grove edge, key left. medium two shot, only {'su_muyan': 'left', 'su_bainian': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. black sedan, sisters among trees. Wordless expression and gaze for: बहनें कुछ कह पातीं उससे पहले शॉन ख़ुद ड्राइविंग सीट पर बैठकर निकल गया। दोनों पेड़ों के पीछे से देखती रह गईं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b50",
+      "scene_id": "ch98_s50",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "कुछ ही देर बाद दूर से एक ज़बरदस्त धमाका सुनाई दिया। उसी तरफ़ आसमान तक आग की लपटें उठ रही थीं।",
+      "narration_hi": "कुछ ही देर बाद दूर से एक ज़बरदस्त धमाका सुनाई दिया। उसी तरफ़ आसमान तक आग की लपटें उठ रही थीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414891.html",
+      "camera": "medium two shot",
+      "geography": "inside grove",
+      "positions": {
+        "su_muyan": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "distant fire only",
+      "start_sec": 319,
+      "end_sec": 328,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch98_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. inside grove, key left. medium two shot, only {'su_muyan': 'left', 'su_bainian': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. distant fire only. Wordless expression and gaze for: कुछ ही देर बाद दूर से एक ज़बरदस्त धमाका सुनाई दिया। उसी तरफ़ आसमान तक आग की लपटें उठ रही थीं। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}
