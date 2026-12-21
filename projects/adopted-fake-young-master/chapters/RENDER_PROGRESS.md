@@ -71,3 +71,16 @@ Card = ch106 v2 realistic premium card (matte deep-navy + gold chip + guilloche 
 ## Remaining (user returns)
 - QA pass by user; regen orders for bad images (his call).
 - ch106 planning save + session close-out formalities if user wants repo-side archival.
+
+---
+# Ch111–115 Render Progress (session NakliWaaris-E8F1E0AE5D2E, started 2026-12-21)
+Workflow: 50 imgs/chapter × 5 = 250, batch of 10, batch-by-batch with user "continue" command.
+RULES: NO Drive upload of generated images | NO manual artistic QA (user reviews personally) | technical-failure recovery only | scene media gitignored (user policy 2026-12-13).
+Sources (Drive planning folders): ch111 `1oxOUCf9EdfEbSQ42UEFO5VyiFJxbbsVq` | ch112 `1aFL4a6hI6wTyETw5aIJxGe62tGby9f71` | ch113 `14OQv0bbF-8BEqY2UU66Ci-Keoq17B9Kw` | ch114 `1oR_3qmMx5IpIdpt_8CCmRHeseTwf3eHU` | ch115 `1DN7IMMJVnIQwB9MYHlnzHiCJ3Ah8tSEj`.
+NOTE: earlier ch107–110 local scene media was wiped from workspace (gitignored); all 216 files remain safe on Drive (54×4 ✓).
+
+## ch111 "Xun, Main Galat Thi!" — new-home living room; ON-SCREEN CAST = su_xun + su_muyan ONLY (Bainian/Su family dialogue-only per preprod gate)
+- [x] BATCH 1 = s01–s10 ✓ GENERATED 2026-12-21 (10/10 technical OK): s01 wide new home; s02 two-shot ease; s03 Muyan close (Bainian ki khushi); s04 OTS freedom; s05 teacups detail; s06 wide resume papers; s07 two-shot job hunt; s08 Muyan close resolve; s09 OTS frustration; s10 phone/papers detail
+- [ ] BATCH 2 = s11–s20 (next: "continue") — b11–b20 beats: Xun ki aamad + kambal aur dil ki baat (blanket, "phir se udas chehra", reassurance)
+- [ ] BATCH 3 = s21–s30 | [ ] BATCH 4 = s31–s40 | [ ] BATCH 5 = s41–s50 (Muyan ka ehsaas + aakhri maafi — "Shon, main galat thi!")
+## ch112–115 — pending (each 50 imgs, source folders listed above)
