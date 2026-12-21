@@ -1,0 +1,1378 @@
+{
+  "chapter": 85,
+  "title": "Teen Behnein Aur Ek Sawaal",
+  "source": [
+    "https://www.shuhaige.net/362440/125414867.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 45,
+  "total_target_sec": 256,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch85_s01",
+      "cast": [
+        "han_father"
+      ],
+      "action": "चीमिंग साहब, हम कुछ दिन जियांगचेंग में हैं। तब तक अपनी बेटी को ढूँढ़ लीजिए।",
+      "narration_hi": "चीमिंग साहब, हम कुछ दिन जियांगचेंग में हैं। तब तक अपनी बेटी को ढूँढ़ लीजिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "guest tea set",
+      "start_sec": 0,
+      "end_sec": 7,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. guest tea set. Wordless expression and gaze for: चीमिंग साहब, हम कुछ दिन जियांगचेंग में हैं। तब तक अपनी बेटी को ढूँढ़ लीजिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch85_s02",
+      "cast": [
+        "han_father",
+        "han_mother"
+      ],
+      "action": "हान साहब उठ खड़े हुए। शादी की बातचीत यहीं ख़त्म हो गई।",
+      "narration_hi": "हान साहब उठ खड़े हुए। शादी की बातचीत यहीं ख़त्म हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge",
+      "positions": {
+        "han_father": "left",
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "guest tea set",
+      "start_sec": 7,
+      "end_sec": 12,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium two shot, only {'han_father': 'left', 'han_mother': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mother': 'plum dress, dark updo'}. guest tea set. Wordless expression and gaze for: हान साहब उठ खड़े हुए। शादी की बातचीत यहीं ख़त्म हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch85_s03",
+      "cast": [
+        "han_mother"
+      ],
+      "action": "जिस घर में जाने का लोग सपना देखते हैं, उससे बचने के लिए लड़की भाग गई?",
+      "narration_hi": "जिस घर में जाने का लोग सपना देखते हैं, उससे बचने के लिए लड़की भाग गई?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "Su lounge",
+      "positions": {
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "guest tea set",
+      "start_sec": 12,
+      "end_sec": 19,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. close reaction, only {'han_mother': 'right'}, {'han_mother': 'plum dress, dark updo'}. guest tea set. Wordless expression and gaze for: जिस घर में जाने का लोग सपना देखते हैं, उससे बचने के लिए लड़की भाग गई? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch85_s04",
+      "cast": [
+        "han_father"
+      ],
+      "action": "हान परिवार को लगा कि उनके मुँह पर तमाचा पड़ा है।",
+      "narration_hi": "हान परिवार को लगा कि उनके मुँह पर तमाचा पड़ा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "guest tea set",
+      "start_sec": 19,
+      "end_sec": 24,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. guest tea set. Wordless expression and gaze for: हान परिवार को लगा कि उनके मुँह पर तमाचा पड़ा है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch85_s05",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग भी परेशान थे। सच बताकर मेहमानों को नाराज़ कर दिया था।",
+      "narration_hi": "चीमिंग भी परेशान थे। सच बताकर मेहमानों को नाराज़ कर दिया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "Su lounge",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 24,
+      "end_sec": 29,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. guest tea set. Wordless expression and gaze for: चीमिंग भी परेशान थे। सच बताकर मेहमानों को नाराज़ कर दिया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch85_s06",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मगर बात छिपाते और मुयान न मिलती तो क्या जवाब देते?",
+      "narration_hi": "मगर बात छिपाते और मुयान न मिलती तो क्या जवाब देते?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "Su lounge",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 29,
+      "end_sec": 34,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. guest tea set. Wordless expression and gaze for: मगर बात छिपाते और मुयान न मिलती तो क्या जवाब देते? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch85_s07",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "एक पल तो लगा, इससे अच्छा अभी रिश्ता तोड़ दें।",
+      "narration_hi": "एक पल तो लगा, इससे अच्छा अभी रिश्ता तोड़ दें।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 34,
+      "end_sec": 39,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. guest tea set. Wordless expression and gaze for: एक पल तो लगा, इससे अच्छा अभी रिश्ता तोड़ दें। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch85_s08",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान इसके लिए बिल्कुल तैयार नहीं थी।",
+      "narration_hi": "शिनलान इसके लिए बिल्कुल तैयार नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 39,
+      "end_sec": 42,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch85_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium profile, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: शिनलान इसके लिए बिल्कुल तैयार नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch85_s09",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उसने तो मिंगयू को मन ही मन दामाद मान लिया था।",
+      "narration_hi": "उसने तो मिंगयू को मन ही मन दामाद मान लिया था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 42,
+      "end_sec": 47,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: उसने तो मिंगयू को मन ही मन दामाद मान लिया था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch85_s10",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "आंटी, आप चिंता मत कीजिए। माँ पापा अभी गुस्से में हैं।",
+      "narration_hi": "आंटी, आप चिंता मत कीजिए। माँ पापा अभी गुस्से में हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 47,
+      "end_sec": 52,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. guest tea set. Wordless expression and gaze for: आंटी, आप चिंता मत कीजिए। माँ पापा अभी गुस्से में हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch85_s11",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "आप आराम से मुयान को ढूँढ़िए। मैं आपकी ख़बर का इंतज़ार करूँगा।",
+      "narration_hi": "आप आराम से मुयान को ढूँढ़िए। मैं आपकी ख़बर का इंतज़ार करूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "Su lounge",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 52,
+      "end_sec": 57,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium profile, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. guest tea set. Wordless expression and gaze for: आप आराम से मुयान को ढूँढ़िए। मैं आपकी ख़बर का इंतज़ार करूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch85_s12",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "इतनी बात होने के बाद भी ये लड़का उसे दिलासा दे रहा था!",
+      "narration_hi": "इतनी बात होने के बाद भी ये लड़का उसे दिलासा दे रहा था!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 57,
+      "end_sec": 63,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: इतनी बात होने के बाद भी ये लड़का उसे दिलासा दे रहा था! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch85_s13",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "काश उसका भी ऐसा ही बेटा होता।",
+      "narration_hi": "काश उसका भी ऐसा ही बेटा होता।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 63,
+      "end_sec": 66,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch85_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: काश उसका भी ऐसा ही बेटा होता। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch85_s14",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "वेन उसकी जान था, मगर उसमें मिंगयू जैसा आत्मविश्वास कहाँ था?",
+      "narration_hi": "वेन उसकी जान था, मगर उसमें मिंगयू जैसा आत्मविश्वास कहाँ था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 66,
+      "end_sec": 71,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium profile, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: वेन उसकी जान था, मगर उसमें मिंगयू जैसा आत्मविश्वास कहाँ था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch85_s15",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "फिर उसने ख़ुद को समझाया। इतने साल गाँव में रहा है। थोड़ा वक़्त तो लगेगा।",
+      "narration_hi": "फिर उसने ख़ुद को समझाया। इतने साल गाँव में रहा है। थोड़ा वक़्त तो लगेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 71,
+      "end_sec": 78,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: फिर उसने ख़ुद को समझाया। इतने साल गाँव में रहा है। थोड़ा वक़्त तो लगेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch85_s16",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "अच्छा समधी जी, समधन जी, फिर मिलेंगे। मिंगयू बेटा, मुयान को मैं ज़रूर ढूँढ़ लूँगी।",
+      "narration_hi": "अच्छा समधी जी, समधन जी, फिर मिलेंगे। मिंगयू बेटा, मुयान को मैं ज़रूर ढूँढ़ लूँगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 78,
+      "end_sec": 85,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: अच्छा समधी जी, समधन जी, फिर मिलेंगे। मिंगयू बेटा, मुयान को मैं ज़रूर ढूँढ़ लूँगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch85_s17",
+      "cast": [
+        "han_father"
+      ],
+      "action": "अभी से समधी? पहले लड़की तो मिले!",
+      "narration_hi": "अभी से समधी? पहले लड़की तो मिले!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "Su lounge",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "guest tea set",
+      "start_sec": 85,
+      "end_sec": 89,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch85_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium profile, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. guest tea set. Wordless expression and gaze for: अभी से समधी? पहले लड़की तो मिले! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch85_s18",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "पापा, मेरी और मुयान की शादी तो होनी ही है।",
+      "narration_hi": "पापा, मेरी और मुयान की शादी तो होनी ही है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "Su lounge",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 89,
+      "end_sec": 94,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. close reaction, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. guest tea set. Wordless expression and gaze for: पापा, मेरी और मुयान की शादी तो होनी ही है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch85_s19",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "वो घर लौटेगी ना, अंकल?",
+      "narration_hi": "वो घर लौटेगी ना, अंकल?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "guest tea set",
+      "start_sec": 94,
+      "end_sec": 97,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch85_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. guest tea set. Wordless expression and gaze for: वो घर लौटेगी ना, अंकल? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch85_s20",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "दोनों ने मुस्कुराकर सिर हिलाया। हाँ बेटा, ज़रूर लौटेगी।",
+      "narration_hi": "दोनों ने मुस्कुराकर सिर हिलाया। हाँ बेटा, ज़रूर लौटेगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "guest tea set",
+      "start_sec": 97,
+      "end_sec": 101,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch85_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. guest tea set. Wordless expression and gaze for: दोनों ने मुस्कुराकर सिर हिलाया। हाँ बेटा, ज़रूर लौटेगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch85_s21",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मिंगयू विदा लेकर मुड़ा ही था कि ऊपर से चीख़ सुनाई दी।",
+      "narration_hi": "मिंगयू विदा लेकर मुड़ा ही था कि ऊपर से चीख़ सुनाई दी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 101,
+      "end_sec": 106,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. walnut stairs. Wordless expression and gaze for: मिंगयू विदा लेकर मुड़ा ही था कि ऊपर से चीख़ सुनाई दी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch85_s22",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "माँ! पापा! शॉन पागल हो गया है! सच में पागल हो गया है!",
+      "narration_hi": "माँ! पापा! शॉन पागल हो गया है! सच में पागल हो गया है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "walnut stairs",
+      "start_sec": 106,
+      "end_sec": 112,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. walnut stairs. Wordless expression and gaze for: माँ! पापा! शॉन पागल हो गया है! सच में पागल हो गया है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch85_s23",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "खुले बालों में चिंगश्या हड़बड़ाकर सीढ़ियाँ उतर रही थी।",
+      "narration_hi": "खुले बालों में चिंगश्या हड़बड़ाकर सीढ़ियाँ उतर रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "walnut stairs",
+      "start_sec": 112,
+      "end_sec": 116,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch85_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. walnut stairs. Wordless expression and gaze for: खुले बालों में चिंगश्या हड़बड़ाकर सीढ़ियाँ उतर रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch85_s24",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "ज़रा धीरे! देख नहीं रही, मेहमान आए हैं?",
+      "narration_hi": "ज़रा धीरे! देख नहीं रही, मेहमान आए हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 116,
+      "end_sec": 120,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch85_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. walnut stairs. Wordless expression and gaze for: ज़रा धीरे! देख नहीं रही, मेहमान आए हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch85_s25",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मिंगयू के क़दम रुक गए। अंकल, ये तो सू चिंगश्या हैं ना?",
+      "narration_hi": "मिंगयू के क़दम रुक गए। अंकल, ये तो सू चिंगश्या हैं ना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 120,
+      "end_sec": 126,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. walnut stairs. Wordless expression and gaze for: मिंगयू के क़दम रुक गए। अंकल, ये तो सू चिंगश्या हैं ना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch85_s26",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "ये भी आपके परिवार से हैं?",
+      "narration_hi": "ये भी आपके परिवार से हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "villa foyer",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 126,
+      "end_sec": 129,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch85_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium profile, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. walnut stairs. Wordless expression and gaze for: ये भी आपके परिवार से हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch85_s27",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान गर्व से बोली, हमारी चौथी बेटी है। छोटी मोटी स्टार है बस।",
+      "narration_hi": "शिनलान गर्व से बोली, हमारी चौथी बेटी है। छोटी मोटी स्टार है बस।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "walnut stairs",
+      "start_sec": 129,
+      "end_sec": 135,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. walnut stairs. Wordless expression and gaze for: शिनलान गर्व से बोली, हमारी चौथी बेटी है। छोटी मोटी स्टार है बस। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch85_s28",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "छोटी मोटी? आजकल हर तरफ़ इनके गाने सुनाई देते हैं!",
+      "narration_hi": "छोटी मोटी? आजकल हर तरफ़ इनके गाने सुनाई देते हैं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 135,
+      "end_sec": 140,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. walnut stairs. Wordless expression and gaze for: छोटी मोटी? आजकल हर तरफ़ इनके गाने सुनाई देते हैं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch85_s29",
+      "cast": [
+        "han_father",
+        "han_mother"
+      ],
+      "action": "उसके माँ बाप भी चौंके। इस मशहूर गायिका का नाम तो उन्होंने भी सुना था।",
+      "narration_hi": "उसके माँ बाप भी चौंके। इस मशहूर गायिका का नाम तो उन्होंने भी सुना था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium two shot",
+      "geography": "villa foyer",
+      "positions": {
+        "han_father": "left",
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "walnut stairs",
+      "start_sec": 140,
+      "end_sec": 147,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium two shot, only {'han_father': 'left', 'han_mother': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mother': 'plum dress, dark updo'}. walnut stairs. Wordless expression and gaze for: उसके माँ बाप भी चौंके। इस मशहूर गायिका का नाम तो उन्होंने भी सुना था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch85_s30",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "माँ, पापा, शॉन कहाँ है? अब वानचिंग भी दफ़्तर के कपड़ों में नीचे आ रही थी।",
+      "narration_hi": "माँ, पापा, शॉन कहाँ है? अब वानचिंग भी दफ़्तर के कपड़ों में नीचे आ रही थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "walnut stairs",
+      "start_sec": 147,
+      "end_sec": 154,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. walnut stairs. Wordless expression and gaze for: माँ, पापा, शॉन कहाँ है? अब वानचिंग भी दफ़्तर के कपड़ों में नीचे आ रही थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch85_s31",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मिंगयू सोचने लगा, इस घर की तो एक से बढ़कर एक बेटियाँ हैं।",
+      "narration_hi": "मिंगयू सोचने लगा, इस घर की तो एक से बढ़कर एक बेटियाँ हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 154,
+      "end_sec": 160,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. walnut stairs. Wordless expression and gaze for: मिंगयू सोचने लगा, इस घर की तो एक से बढ़कर एक बेटियाँ हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch85_s32",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मगर वो न रुका, न परिचय माँगा। फिर मिलेंगे, कहकर माता पिता के साथ चला गया।",
+      "narration_hi": "मगर वो न रुका, न परिचय माँगा। फिर मिलेंगे, कहकर माता पिता के साथ चला गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "villa foyer",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 160,
+      "end_sec": 167,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium profile, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. walnut stairs. Wordless expression and gaze for: मगर वो न रुका, न परिचय माँगा। फिर मिलेंगे, कहकर माता पिता के साथ चला गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch85_s33",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग जानना चाहती थी कि ये कौन थे। मगर पहले शॉन का पता लगाना था।",
+      "narration_hi": "वानचिंग जानना चाहती थी कि ये कौन थे। मगर पहले शॉन का पता लगाना था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "walnut stairs",
+      "start_sec": 167,
+      "end_sec": 174,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. walnut stairs. Wordless expression and gaze for: वानचिंग जानना चाहती थी कि ये कौन थे। मगर पहले शॉन का पता लगाना था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch85_s34",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "पापा, पूरा घर देख लिया। शॉन कहीं नहीं मिला। आपने देखा है?",
+      "narration_hi": "पापा, पूरा घर देख लिया। शॉन कहीं नहीं मिला। आपने देखा है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "walnut stairs",
+      "start_sec": 174,
+      "end_sec": 180,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. walnut stairs. Wordless expression and gaze for: पापा, पूरा घर देख लिया। शॉन कहीं नहीं मिला। आपने देखा है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch85_s35",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मर गया वो! उस नालायक से क्या काम है तुम्हें?",
+      "narration_hi": "मर गया वो! उस नालायक से क्या काम है तुम्हें?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 180,
+      "end_sec": 185,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch85_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. walnut stairs. Wordless expression and gaze for: मर गया वो! उस नालायक से क्या काम है तुम्हें? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch85_s36",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "पापा, सच में ज़रूरी काम है। बताइए ना!",
+      "narration_hi": "पापा, सच में ज़रूरी काम है। बताइए ना!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "walnut stairs",
+      "start_sec": 185,
+      "end_sec": 189,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch85_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. walnut stairs. Wordless expression and gaze for: पापा, सच में ज़रूरी काम है। बताइए ना! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch85_s37",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "हाँ देखा है! वो तो अपनी… चीमिंग की बात फिर अधूरी रह गई।",
+      "narration_hi": "हाँ देखा है! वो तो अपनी… चीमिंग की बात फिर अधूरी रह गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 189,
+      "end_sec": 195,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. walnut stairs. Wordless expression and gaze for: हाँ देखा है! वो तो अपनी… चीमिंग की बात फिर अधूरी रह गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch85_s38",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "माँ, पापा, शॉन कहाँ गया? गर्दन सहलाती शिनरोउ भी आ गई थी।",
+      "narration_hi": "माँ, पापा, शॉन कहाँ गया? गर्दन सहलाती शिनरोउ भी आ गई थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "villa foyer",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "walnut stairs",
+      "start_sec": 195,
+      "end_sec": 201,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium profile, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. walnut stairs. Wordless expression and gaze for: माँ, पापा, शॉन कहाँ गया? गर्दन सहलाती शिनरोउ भी आ गई थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch85_s39",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग भड़क उठे। घर में नहीं है तब भी हर ज़बान पर उसी का नाम!",
+      "narration_hi": "चीमिंग भड़क उठे। घर में नहीं है तब भी हर ज़बान पर उसी का नाम!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 201,
+      "end_sec": 208,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. walnut stairs. Wordless expression and gaze for: चीमिंग भड़क उठे। घर में नहीं है तब भी हर ज़बान पर उसी का नाम! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch85_s40",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मेहमानों के सामने चिल्लाते शर्म नहीं आती? पहले तो उससे बात तक नहीं करती थीं!",
+      "narration_hi": "मेहमानों के सामने चिल्लाते शर्म नहीं आती? पहले तो उससे बात तक नहीं करती थीं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "eye level portrait",
+      "geography": "villa foyer",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 208,
+      "end_sec": 215,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch85_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. walnut stairs. Wordless expression and gaze for: मेहमानों के सामने चिल्लाते शर्म नहीं आती? पहले तो उससे बात तक नहीं करती थीं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch85_s41",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "कौन से मेहमान, पापा? चीमिंग गरजे, चले गए! नाराज़ होकर चले गए!",
+      "narration_hi": "कौन से मेहमान, पापा? चीमिंग गरजे, चले गए! नाराज़ होकर चले गए!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "villa foyer",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "walnut stairs",
+      "start_sec": 215,
+      "end_sec": 221,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch85_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium profile, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. walnut stairs. Wordless expression and gaze for: कौन से मेहमान, पापा? चीमिंग गरजे, चले गए! नाराज़ होकर चले गए! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch85_s42",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ को बहस नहीं करनी थी। बेहोश होने के बाद क्या हुआ था, ये शॉन से ही पूछना था।",
+      "narration_hi": "शिनरोउ को बहस नहीं करनी थी। बेहोश होने के बाद क्या हुआ था, ये शॉन से ही पूछना था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "villa foyer",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "walnut stairs",
+      "start_sec": 221,
+      "end_sec": 229,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch85_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. close reaction, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. walnut stairs. Wordless expression and gaze for: शिनरोउ को बहस नहीं करनी थी। बेहोश होने के बाद क्या हुआ था, ये शॉन से ही पूछना था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch85_s43",
+      "cast": [
+        "su_xinrou",
+        "su_qiming"
+      ],
+      "action": "देखा है तो बता दीजिए। जवाब में फिर वही गुस्सा। शॉन में ऐसा क्या जादू है? शिनरोउ मुड़ गई। पहले आप शांत हो जाइए।",
+      "narration_hi": "देखा है तो बता दीजिए। जवाब में फिर वही गुस्सा। शॉन में ऐसा क्या जादू है? शिनरोउ मुड़ गई। पहले आप शांत हो जाइए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium two shot",
+      "geography": "villa foyer",
+      "positions": {
+        "su_xinrou": "right",
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "walnut stairs",
+      "start_sec": 229,
+      "end_sec": 239,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch85_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. villa foyer, key left. medium two shot, only {'su_xinrou': 'right', 'su_qiming': 'left'}, {'su_xinrou': 'navy full pajamas, chestnut bun', 'su_qiming': 'charcoal vest white shirt silver hair'}. walnut stairs. Wordless expression and gaze for: देखा है तो बता दीजिए। जवाब में फिर वही गुस्सा। शॉन में ऐसा क्या जादू है? शिनरोउ मुड़ गई। पहले आप शांत हो जाइए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch85_s44",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मगर बाक़ी दोनों पूछती रहीं तो चीमिंग ने प्याला पटक दिया। चला गया वो! अब ज़िंदगी भर नहीं लौटेगा!",
+      "narration_hi": "मगर बाक़ी दोनों पूछती रहीं तो चीमिंग ने प्याला पटक दिया। चला गया वो! अब ज़िंदगी भर नहीं लौटेगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "medium profile",
+      "geography": "lounge",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "fallen guest cup",
+      "start_sec": 239,
+      "end_sec": 247,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch85_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. lounge, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. fallen guest cup. Wordless expression and gaze for: मगर बाक़ी दोनों पूछती रहीं तो चीमिंग ने प्याला पटक दिया। चला गया वो! अब ज़िंदगी भर नहीं लौटेगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch85_s45",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ पलटी। आपने उसे निकाल दिया? तय हुआ था ना कि सब शांति से रहेंगे! कम से कम मुझसे तो पूछते!",
+      "narration_hi": "शिनरोउ पलटी। आपने उसे निकाल दिया? तय हुआ था ना कि सब शांति से रहेंगे! कम से कम मुझसे तो पूछते!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414867.html",
+      "camera": "close reaction",
+      "geography": "lounge",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy full pajamas, chestnut bun"
+      },
+      "props": "fallen guest cup",
+      "start_sec": 247,
+      "end_sec": 256,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch85_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. lounge, key left. close reaction, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy full pajamas, chestnut bun'}. fallen guest cup. Wordless expression and gaze for: शिनरोउ पलटी। आपने उसे निकाल दिया? तय हुआ था ना कि सब शांति से रहेंगे! कम से कम मुझसे तो पूछते! No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

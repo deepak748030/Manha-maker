@@ -1,0 +1,1817 @@
+{
+  "chapter": 101,
+  "title": "Rishta Todkar Su Ghar Ka Sab Lautaya",
+  "source": [
+    "https://www.shuhaige.net/362440/125414897_1.html",
+    "https://www.shuhaige.net/362440/125414897_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; unofficial reader text reviewed across both page segments; not independently publisher-verified. Hindi narration is an adaptation, not a translation. Visual blocking and outfits not specified by the text are provisional. Ch101 includes Su Bainian, whose registry entry is reference-study-only and not authorized for chapter scenes: do not render those beats until the reference gate/authorization is resolved. No images or audio generated.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 251,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing"
+      ],
+      "action": "टीवी पर सड़क हादसे की खबर चलते ही वानचिंग ठिठक गई।",
+      "narration_hi": "टीवी पर सड़क हादसे की खबर चलते ही वानचिंग ठिठक गई।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar ka lounge, TV par khabar",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ka lounge, TV par khabar; preserve the listed scene geography. establishing wide; show only qin_xinlan, su_wanqing; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi. Depict this narration wordlessly through expression and gaze: टीवी पर सड़क हादसे की खबर चलते ही वानचिंग ठिठक गई। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch101_s01",
+      "image_path": "scenes/ch101_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 5,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing"
+      ],
+      "action": "खबर में जली कार का धुंधला आकार दिखा।",
+      "narration_hi": "खबर में जली कार का धुंधला आकार दिखा।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar ka lounge, TV par khabar",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ka lounge, TV par khabar; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_wanqing; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi. Depict this narration wordlessly through expression and gaze: खबर में जली कार का धुंधला आकार दिखा। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch101_s02",
+      "image_path": "scenes/ch101_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 5,
+      "end_sec": 9,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing"
+      ],
+      "action": "वह माँ को पास बुलाकर स्क्रीन की ओर इशारा करती है।",
+      "narration_hi": "वह माँ को पास बुलाकर स्क्रीन की ओर इशारा करती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "close reaction",
+      "geography": "Su ghar ka lounge, TV par khabar",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ka lounge, TV par khabar; preserve the listed scene geography. close reaction; show only qin_xinlan, su_wanqing; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi. Depict this narration wordlessly through expression and gaze: वह माँ को पास बुलाकर स्क्रीन की ओर इशारा करती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch101_s03",
+      "image_path": "scenes/ch101_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 9,
+      "end_sec": 14,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing"
+      ],
+      "action": "किसी ने कार के नंबर के आख़िरी अंक पढ़े—छह, छह, आठ, आठ।",
+      "narration_hi": "किसी ने कार के नंबर के आख़िरी अंक पढ़े—छह, छह, आठ, आठ।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar ka lounge, TV par khabar",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ka lounge, TV par khabar; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan, su_wanqing; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi. Depict this narration wordlessly through expression and gaze: किसी ने कार के नंबर के आख़िरी अंक पढ़े—छह, छह, आठ, आठ। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch101_s04",
+      "image_path": "scenes/ch101_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 14,
+      "end_sec": 19,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing"
+      ],
+      "action": "शिनलान बेपरवाही से कहती है, शायद बस नंबर का मेल हो।",
+      "narration_hi": "शिनलान बेपरवाही से कहती है, शायद बस नंबर का मेल हो।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "detail insert",
+      "geography": "Su ghar ka lounge, TV par khabar",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ka lounge, TV par khabar; preserve the listed scene geography. detail insert; show only qin_xinlan, su_wanqing; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: TV ki dhundhli roshni; screen par koi padhne layak text ya number nahi. Depict this narration wordlessly through expression and gaze: शिनलान बेपरवाही से कहती है, शायद बस नंबर का मेल हो। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch101_s05",
+      "image_path": "scenes/ch101_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 19,
+      "end_sec": 24,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "वानचिंग समझाती है कि गाड़ी और समय दोनों पहचान से मेल खाते हैं।",
+      "narration_hi": "वानचिंग समझाती है कि गाड़ी और समय दोनों पहचान से मेल खाते हैं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "establishing wide",
+      "geography": "Su parivaar ka lounge, tension badhti hai",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "center",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "TV glow, sofa, silent phone; no legible broadcast graphics",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su parivaar ka lounge, tension badhti hai; preserve the listed scene geography. establishing wide; show only qin_xinlan, su_wanqing, su_xinrou; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"center\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: TV glow, sofa, silent phone; no legible broadcast graphics. Depict this narration wordlessly through expression and gaze: वानचिंग समझाती है कि गाड़ी और समय दोनों पहचान से मेल खाते हैं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch101_s06",
+      "image_path": "scenes/ch101_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 24,
+      "end_sec": 30,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "माँ फिर भी इसे संयोग मानकर बात टाल देती है।",
+      "narration_hi": "माँ फिर भी इसे संयोग मानकर बात टाल देती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "medium two-shot",
+      "geography": "Su parivaar ka lounge, tension badhti hai",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "center",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "TV glow, sofa, silent phone; no legible broadcast graphics",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su parivaar ka lounge, tension badhti hai; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_wanqing, su_xinrou; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"center\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: TV glow, sofa, silent phone; no legible broadcast graphics. Depict this narration wordlessly through expression and gaze: माँ फिर भी इसे संयोग मानकर बात टाल देती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch101_s07",
+      "image_path": "scenes/ch101_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 30,
+      "end_sec": 35,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "वानचिंग को माँ की ठंडी प्रतिक्रिया भीतर तक चुभती है।",
+      "narration_hi": "वानचिंग को माँ की ठंडी प्रतिक्रिया भीतर तक चुभती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "close reaction",
+      "geography": "Su parivaar ka lounge, tension badhti hai",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "center",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "TV glow, sofa, silent phone; no legible broadcast graphics",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su parivaar ka lounge, tension badhti hai; preserve the listed scene geography. close reaction; show only qin_xinlan, su_wanqing, su_xinrou; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"center\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: TV glow, sofa, silent phone; no legible broadcast graphics. Depict this narration wordlessly through expression and gaze: वानचिंग को माँ की ठंडी प्रतिक्रिया भीतर तक चुभती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch101_s08",
+      "image_path": "scenes/ch101_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 35,
+      "end_sec": 40,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "उसे याद आता है कि माँ को अपनी ही बेटी की कार का पता नहीं।",
+      "narration_hi": "उसे याद आता है कि माँ को अपनी ही बेटी की कार का पता नहीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su parivaar ka lounge, tension badhti hai",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "center",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "TV glow, sofa, silent phone; no legible broadcast graphics",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su parivaar ka lounge, tension badhti hai; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan, su_wanqing, su_xinrou; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"center\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: TV glow, sofa, silent phone; no legible broadcast graphics. Depict this narration wordlessly through expression and gaze: उसे याद आता है कि माँ को अपनी ही बेटी की कार का पता नहीं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch101_s09",
+      "image_path": "scenes/ch101_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 40,
+      "end_sec": 47,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "घबराकर वह बड़ी बहन को फोन मिलाती है, पर जवाब नहीं आता।",
+      "narration_hi": "घबराकर वह बड़ी बहन को फोन मिलाती है, पर जवाब नहीं आता।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "detail insert",
+      "geography": "Su parivaar ka lounge, tension badhti hai",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wanqing": "center",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "TV glow, sofa, silent phone; no legible broadcast graphics",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su parivaar ka lounge, tension badhti hai; preserve the listed scene geography. detail insert; show only qin_xinlan, su_wanqing, su_xinrou; positions {\"qin_xinlan\": \"left\", \"su_wanqing\": \"center\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: TV glow, sofa, silent phone; no legible broadcast graphics. Depict this narration wordlessly through expression and gaze: घबराकर वह बड़ी बहन को फोन मिलाती है, पर जवाब नहीं आता। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch101_s10",
+      "image_path": "scenes/ch101_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 47,
+      "end_sec": 52,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "फोन बंद होने की सूचना से वानचिंग की आशंका और गहरी हो जाती है।",
+      "narration_hi": "फोन बंद होने की सूचना से वानचिंग की आशंका और गहरी हो जाती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "establishing wide",
+      "geography": "Su Qiming ka ghar, darwaze par aahat",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "darwaza, living-room table, muted television; no written text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su Qiming ka ghar, darwaze par aahat; preserve the listed scene geography. establishing wide; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: darwaza, living-room table, muted television; no written text. Depict this narration wordlessly through expression and gaze: फोन बंद होने की सूचना से वानचिंग की आशंका और गहरी हो जाती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch101_s11",
+      "image_path": "scenes/ch101_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 52,
+      "end_sec": 58,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "तभी दरवाज़े पर गुस्से भरी आवाज़ सन्नाटा तोड़ती है।",
+      "narration_hi": "तभी दरवाज़े पर गुस्से भरी आवाज़ सन्नाटा तोड़ती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "medium two-shot",
+      "geography": "Su Qiming ka ghar, darwaze par aahat",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "darwaza, living-room table, muted television; no written text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su Qiming ka ghar, darwaze par aahat; preserve the listed scene geography. medium two-shot; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: darwaza, living-room table, muted television; no written text. Depict this narration wordlessly through expression and gaze: तभी दरवाज़े पर गुस्से भरी आवाज़ सन्नाटा तोड़ती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch101_s12",
+      "image_path": "scenes/ch101_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 58,
+      "end_sec": 62,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "मूयान तेज़ कदमों से कमरे में आकर पिता से जवाब माँगती है।",
+      "narration_hi": "मूयान तेज़ कदमों से कमरे में आकर पिता से जवाब माँगती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "close reaction",
+      "geography": "Su Qiming ka ghar, darwaze par aahat",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "darwaza, living-room table, muted television; no written text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su Qiming ka ghar, darwaze par aahat; preserve the listed scene geography. close reaction; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: darwaza, living-room table, muted television; no written text. Depict this narration wordlessly through expression and gaze: मूयान तेज़ कदमों से कमरे में आकर पिता से जवाब माँगती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch101_s13",
+      "image_path": "scenes/ch101_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 62,
+      "end_sec": 67,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "वानचिंग अपनी बहन को सामने देखकर राहत की साँस लेती है।",
+      "narration_hi": "वानचिंग अपनी बहन को सामने देखकर राहत की साँस लेती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su Qiming ka ghar, darwaze par aahat",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "darwaza, living-room table, muted television; no written text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su Qiming ka ghar, darwaze par aahat; preserve the listed scene geography. over-the-shoulder; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: darwaza, living-room table, muted television; no written text. Depict this narration wordlessly through expression and gaze: वानचिंग अपनी बहन को सामने देखकर राहत की साँस लेती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch101_s14",
+      "image_path": "scenes/ch101_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 67,
+      "end_sec": 72,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "मूयान बताती है कि हादसे की खबर में उसकी गाड़ी का ज़िक्र था।",
+      "narration_hi": "मूयान बताती है कि हादसे की खबर में उसकी गाड़ी का ज़िक्र था।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "detail insert",
+      "geography": "Su Qiming ka ghar, darwaze par aahat",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "darwaza, living-room table, muted television; no written text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su Qiming ka ghar, darwaze par aahat; preserve the listed scene geography. detail insert; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: darwaza, living-room table, muted television; no written text. Depict this narration wordlessly through expression and gaze: मूयान बताती है कि हादसे की खबर में उसकी गाड़ी का ज़िक्र था। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch101_s15",
+      "image_path": "scenes/ch101_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 72,
+      "end_sec": 78,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "मूयान पिता पर शॉन को निशाना बनवाने का आरोप लगाती है।",
+      "narration_hi": "मूयान पिता पर शॉन को निशाना बनवाने का आरोप लगाती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "establishing wide",
+      "geography": "Su family confrontation, living room",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "table, chairs, switched-off TV glow; no injury imagery",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family confrontation, living room; preserve the listed scene geography. establishing wide; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: table, chairs, switched-off TV glow; no injury imagery. Depict this narration wordlessly through expression and gaze: मूयान पिता पर शॉन को निशाना बनवाने का आरोप लगाती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch101_s16",
+      "image_path": "scenes/ch101_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 78,
+      "end_sec": 83,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "वह बताती है कि हादसे की जगह उसने आग और तबाही देखी।",
+      "narration_hi": "वह बताती है कि हादसे की जगह उसने आग और तबाही देखी।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "medium two-shot",
+      "geography": "Su family confrontation, living room",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "table, chairs, switched-off TV glow; no injury imagery",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family confrontation, living room; preserve the listed scene geography. medium two-shot; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: table, chairs, switched-off TV glow; no injury imagery. Depict this narration wordlessly through expression and gaze: वह बताती है कि हादसे की जगह उसने आग और तबाही देखी। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch101_s17",
+      "image_path": "scenes/ch101_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 83,
+      "end_sec": 88,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "पुलिस ने उसे भीतर जाने से रोककर बाहर इंतज़ार कराया था।",
+      "narration_hi": "पुलिस ने उसे भीतर जाने से रोककर बाहर इंतज़ार कराया था।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "close reaction",
+      "geography": "Su family confrontation, living room",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "table, chairs, switched-off TV glow; no injury imagery",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family confrontation, living room; preserve the listed scene geography. close reaction; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: table, chairs, switched-off TV glow; no injury imagery. Depict this narration wordlessly through expression and gaze: पुलिस ने उसे भीतर जाने से रोककर बाहर इंतज़ार कराया था। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch101_s18",
+      "image_path": "scenes/ch101_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 88,
+      "end_sec": 93,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "वह अंतिम नतीजा सुनने से डरकर लौट आई थी।",
+      "narration_hi": "वह अंतिम नतीजा सुनने से डरकर लौट आई थी।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su family confrontation, living room",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "table, chairs, switched-off TV glow; no injury imagery",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family confrontation, living room; preserve the listed scene geography. over-the-shoulder; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: table, chairs, switched-off TV glow; no injury imagery. Depict this narration wordlessly through expression and gaze: वह अंतिम नतीजा सुनने से डरकर लौट आई थी। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch101_s19",
+      "image_path": "scenes/ch101_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 93,
+      "end_sec": 97,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing"
+      ],
+      "action": "अब पिता की चुप्पी उसके पुराने डर को यक़ीन में बदल देती है।",
+      "narration_hi": "अब पिता की चुप्पी उसके पुराने डर को यक़ीन में बदल देती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_1.html",
+      "camera": "detail insert",
+      "geography": "Su family confrontation, living room",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "right group",
+        "su_wanqing": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "table, chairs, switched-off TV glow; no injury imagery",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family confrontation, living room; preserve the listed scene geography. detail insert; show only su_muyan, su_bainian, su_qiming, su_wanqing; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"right group\", \"su_wanqing\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: table, chairs, switched-off TV glow; no injury imagery. Depict this narration wordlessly through expression and gaze: अब पिता की चुप्पी उसके पुराने डर को यक़ीन में बदल देती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch101_s20",
+      "image_path": "scenes/ch101_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 97,
+      "end_sec": 103,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "मूयान कहती है कि अब वह पिता को फिर पिता नहीं कहेगी।",
+      "narration_hi": "मूयान कहती है कि अब वह पिता को फिर पिता नहीं कहेगी।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "establishing wide",
+      "geography": "Su family ka alagav, entry se exit",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "phones, doorway, account-transfer glow without readable text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family ka alagav, entry se exit; preserve the listed scene geography. establishing wide; show only su_muyan, su_bainian, su_qiming, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: phones, doorway, account-transfer glow without readable text. Depict this narration wordlessly through expression and gaze: मूयान कहती है कि अब वह पिता को फिर पिता नहीं कहेगी। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch101_s21",
+      "image_path": "scenes/ch101_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 103,
+      "end_sec": 108,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "वह बहनों को याद दिलाती है कि हादसे से पहले वे कार में थीं।",
+      "narration_hi": "वह बहनों को याद दिलाती है कि हादसे से पहले वे कार में थीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su family ka alagav, entry se exit",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "phones, doorway, account-transfer glow without readable text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family ka alagav, entry se exit; preserve the listed scene geography. medium two-shot; show only su_muyan, su_bainian, su_qiming, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: phones, doorway, account-transfer glow without readable text. Depict this narration wordlessly through expression and gaze: वह बहनों को याद दिलाती है कि हादसे से पहले वे कार में थीं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch101_s22",
+      "image_path": "scenes/ch101_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 108,
+      "end_sec": 114,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "बाइनियन बहन का हाथ थामकर साथ चलने को कहती है।",
+      "narration_hi": "बाइनियन बहन का हाथ थामकर साथ चलने को कहती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "close reaction",
+      "geography": "Su family ka alagav, entry se exit",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "phones, doorway, account-transfer glow without readable text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family ka alagav, entry se exit; preserve the listed scene geography. close reaction; show only su_muyan, su_bainian, su_qiming, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: phones, doorway, account-transfer glow without readable text. Depict this narration wordlessly through expression and gaze: बाइनियन बहन का हाथ थामकर साथ चलने को कहती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch101_s23",
+      "image_path": "scenes/ch101_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 114,
+      "end_sec": 119,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "पिता उन्हें रोकते हैं और परिवार से रिश्ता तोड़ने की बात ठान लेते हैं।",
+      "narration_hi": "पिता उन्हें रोकते हैं और परिवार से रिश्ता तोड़ने की बात ठान लेते हैं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su family ka alagav, entry se exit",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "phones, doorway, account-transfer glow without readable text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family ka alagav, entry se exit; preserve the listed scene geography. over-the-shoulder; show only su_muyan, su_bainian, su_qiming, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: phones, doorway, account-transfer glow without readable text. Depict this narration wordlessly through expression and gaze: पिता उन्हें रोकते हैं और परिवार से रिश्ता तोड़ने की बात ठान लेते हैं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch101_s24",
+      "image_path": "scenes/ch101_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 119,
+      "end_sec": 125,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_qiming",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "मूयान और बाइनियन बाकी सब लौटाकर घर से निकल जाती हैं।",
+      "narration_hi": "मूयान और बाइनियन बाकी सब लौटाकर घर से निकल जाती हैं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "detail insert",
+      "geography": "Su family ka alagav, entry se exit",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "phones, doorway, account-transfer glow without readable text",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su family ka alagav, entry se exit; preserve the listed scene geography. detail insert; show only su_muyan, su_bainian, su_qiming, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: phones, doorway, account-transfer glow without readable text. Depict this narration wordlessly through expression and gaze: मूयान और बाइनियन बाकी सब लौटाकर घर से निकल जाती हैं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch101_s25",
+      "image_path": "scenes/ch101_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 125,
+      "end_sec": 130,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "वानचिंग और शिनरौ जवाब पाने के लिए उनके पीछे आती हैं।",
+      "narration_hi": "वानचिंग और शिनरौ जवाब पाने के लिए उनके पीछे आती हैं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar ke bahar, behno ka alvida",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "doorway, steps, phones; subdued evening light",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ke bahar, behno ka alvida; preserve the listed scene geography. establishing wide; show only su_muyan, su_bainian, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: doorway, steps, phones; subdued evening light. Depict this narration wordlessly through expression and gaze: वानचिंग और शिनरौ जवाब पाने के लिए उनके पीछे आती हैं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch101_s26",
+      "image_path": "scenes/ch101_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 130,
+      "end_sec": 135,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "मूयान ठंडी नज़र से कहती है कि अब वे अलग रास्ते चुनेंगी।",
+      "narration_hi": "मूयान ठंडी नज़र से कहती है कि अब वे अलग रास्ते चुनेंगी।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar ke bahar, behno ka alvida",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "doorway, steps, phones; subdued evening light",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ke bahar, behno ka alvida; preserve the listed scene geography. medium two-shot; show only su_muyan, su_bainian, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: doorway, steps, phones; subdued evening light. Depict this narration wordlessly through expression and gaze: मूयान ठंडी नज़र से कहती है कि अब वे अलग रास्ते चुनेंगी। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch101_s27",
+      "image_path": "scenes/ch101_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 135,
+      "end_sec": 140,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "शिनरौ बार-बार पूछती है कि शॉन सच में गया या नहीं।",
+      "narration_hi": "शिनरौ बार-बार पूछती है कि शॉन सच में गया या नहीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar ke bahar, behno ka alvida",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "doorway, steps, phones; subdued evening light",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ke bahar, behno ka alvida; preserve the listed scene geography. close reaction; show only su_muyan, su_bainian, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: doorway, steps, phones; subdued evening light. Depict this narration wordlessly through expression and gaze: शिनरौ बार-बार पूछती है कि शॉन सच में गया या नहीं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch101_s28",
+      "image_path": "scenes/ch101_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 140,
+      "end_sec": 145,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "मूयान उलटकर पूछती है कि उसे पहले चिंता क्यों नहीं हुई।",
+      "narration_hi": "मूयान उलटकर पूछती है कि उसे पहले चिंता क्यों नहीं हुई।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar ke bahar, behno ka alvida",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "doorway, steps, phones; subdued evening light",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ke bahar, behno ka alvida; preserve the listed scene geography. over-the-shoulder; show only su_muyan, su_bainian, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: doorway, steps, phones; subdued evening light. Depict this narration wordlessly through expression and gaze: मूयान उलटकर पूछती है कि उसे पहले चिंता क्यों नहीं हुई। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch101_s29",
+      "image_path": "scenes/ch101_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 145,
+      "end_sec": 150,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian",
+        "su_wanqing",
+        "su_xinrou"
+      ],
+      "action": "बाइनियन के साथ मूयान घर की चौखट पार कर देती है।",
+      "narration_hi": "बाइनियन के साथ मूयान घर की चौखट पार कर देती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar ke bahar, behno ka alvida",
+      "positions": {
+        "su_muyan": "left group",
+        "su_bainian": "left group",
+        "su_wanqing": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_bainian": "registry is reference-study-only, not approved for chapter scenes; keep future render gated",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "doorway, steps, phones; subdued evening light",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar ke bahar, behno ka alvida; preserve the listed scene geography. detail insert; show only su_muyan, su_bainian, su_wanqing, su_xinrou; positions {\"su_muyan\": \"left group\", \"su_bainian\": \"left group\", \"su_wanqing\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_bainian: registry is reference-study-only, not approved for chapter scenes; keep future render gated; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: doorway, steps, phones; subdued evening light. Depict this narration wordlessly through expression and gaze: बाइनियन के साथ मूयान घर की चौखट पार कर देती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch101_s30",
+      "image_path": "scenes/ch101_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 150,
+      "end_sec": 155,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "उधर, घर की बहनों से अलग शॉन होटल में सवाल लेकर पहुँचता है।",
+      "narration_hi": "उधर, घर की बहनों से अलग शॉन होटल में सवाल लेकर पहुँचता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "establishing wide",
+      "geography": "Dijink hotel suite, Su Xun ki entry",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "hotel door, jacket hook, window-side sofa; no logos",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Dijink hotel suite, Su Xun ki entry; preserve the listed scene geography. establishing wide; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: hotel door, jacket hook, window-side sofa; no logos. Depict this narration wordlessly through expression and gaze: उधर, घर की बहनों से अलग शॉन होटल में सवाल लेकर पहुँचता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch101_s31",
+      "image_path": "scenes/ch101_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 155,
+      "end_sec": 161,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "कमरे का दरवाज़ा खुलता है और एक सूटधारी आकृति भीतर आती है।",
+      "narration_hi": "कमरे का दरवाज़ा खुलता है और एक सूटधारी आकृति भीतर आती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "medium two-shot",
+      "geography": "Dijink hotel suite, Su Xun ki entry",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "hotel door, jacket hook, window-side sofa; no logos",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Dijink hotel suite, Su Xun ki entry; preserve the listed scene geography. medium two-shot; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: hotel door, jacket hook, window-side sofa; no logos. Depict this narration wordlessly through expression and gaze: कमरे का दरवाज़ा खुलता है और एक सूटधारी आकृति भीतर आती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch101_s32",
+      "image_path": "scenes/ch101_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 161,
+      "end_sec": 166,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "वह जैकेट टाँगते हुए कमरे को देखे बिना आगे बढ़ता है।",
+      "narration_hi": "वह जैकेट टाँगते हुए कमरे को देखे बिना आगे बढ़ता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "close reaction",
+      "geography": "Dijink hotel suite, Su Xun ki entry",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "hotel door, jacket hook, window-side sofa; no logos",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Dijink hotel suite, Su Xun ki entry; preserve the listed scene geography. close reaction; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: hotel door, jacket hook, window-side sofa; no logos. Depict this narration wordlessly through expression and gaze: वह जैकेट टाँगते हुए कमरे को देखे बिना आगे बढ़ता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch101_s33",
+      "image_path": "scenes/ch101_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 166,
+      "end_sec": 171,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "खिड़की के पास सोफ़े पर बैठा शॉन चुपचाप इंतज़ार करता है।",
+      "narration_hi": "खिड़की के पास सोफ़े पर बैठा शॉन चुपचाप इंतज़ार करता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Dijink hotel suite, Su Xun ki entry",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "hotel door, jacket hook, window-side sofa; no logos",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Dijink hotel suite, Su Xun ki entry; preserve the listed scene geography. over-the-shoulder; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: hotel door, jacket hook, window-side sofa; no logos. Depict this narration wordlessly through expression and gaze: खिड़की के पास सोफ़े पर बैठा शॉन चुपचाप इंतज़ार करता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch101_s34",
+      "image_path": "scenes/ch101_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 171,
+      "end_sec": 176,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन मुस्कराकर कहता है, नमस्ते, हान साहब।",
+      "narration_hi": "शॉन मुस्कराकर कहता है, नमस्ते, हान साहब।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "detail insert",
+      "geography": "Dijink hotel suite, Su Xun ki entry",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "hotel door, jacket hook, window-side sofa; no logos",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Dijink hotel suite, Su Xun ki entry; preserve the listed scene geography. detail insert; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: hotel door, jacket hook, window-side sofa; no logos. Depict this narration wordlessly through expression and gaze: शॉन मुस्कराकर कहता है, नमस्ते, हान साहब। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch101_s35",
+      "image_path": "scenes/ch101_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 176,
+      "end_sec": 179,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "अचानक आवाज़ सुनकर हान की हरकत रुक जाती है।",
+      "narration_hi": "अचानक आवाज़ सुनकर हान की हरकत रुक जाती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "establishing wide",
+      "geography": "Hotel room, Han ka pehla reaction",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "window, sofa, jacket, warm hotel lighting",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, Han ka pehla reaction; preserve the listed scene geography. establishing wide; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: window, sofa, jacket, warm hotel lighting. Depict this narration wordlessly through expression and gaze: अचानक आवाज़ सुनकर हान की हरकत रुक जाती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch101_s36",
+      "image_path": "scenes/ch101_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 179,
+      "end_sec": 183,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "वह पलटकर अनचाहे मेहमान को पहचानने की कोशिश करता है।",
+      "narration_hi": "वह पलटकर अनचाहे मेहमान को पहचानने की कोशिश करता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel room, Han ka pehla reaction",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "window, sofa, jacket, warm hotel lighting",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, Han ka pehla reaction; preserve the listed scene geography. medium two-shot; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: window, sofa, jacket, warm hotel lighting. Depict this narration wordlessly through expression and gaze: वह पलटकर अनचाहे मेहमान को पहचानने की कोशिश करता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch101_s37",
+      "image_path": "scenes/ch101_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 183,
+      "end_sec": 188,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "एक पल की हैरानी के बाद उसका चेहरा फिर संयत हो जाता है।",
+      "narration_hi": "एक पल की हैरानी के बाद उसका चेहरा फिर संयत हो जाता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "close reaction",
+      "geography": "Hotel room, Han ka pehla reaction",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "window, sofa, jacket, warm hotel lighting",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, Han ka pehla reaction; preserve the listed scene geography. close reaction; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: window, sofa, jacket, warm hotel lighting. Depict this narration wordlessly through expression and gaze: एक पल की हैरानी के बाद उसका चेहरा फिर संयत हो जाता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch101_s38",
+      "image_path": "scenes/ch101_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 188,
+      "end_sec": 194,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन उसकी प्रतिक्रिया ध्यान से पढ़ता है।",
+      "narration_hi": "शॉन उसकी प्रतिक्रिया ध्यान से पढ़ता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel room, Han ka pehla reaction",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "window, sofa, jacket, warm hotel lighting",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, Han ka pehla reaction; preserve the listed scene geography. over-the-shoulder; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: window, sofa, jacket, warm hotel lighting. Depict this narration wordlessly through expression and gaze: शॉन उसकी प्रतिक्रिया ध्यान से पढ़ता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch101_s39",
+      "image_path": "scenes/ch101_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 194,
+      "end_sec": 197,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "हान पूछता है कि वह यहाँ क्यों आया है।",
+      "narration_hi": "हान पूछता है कि वह यहाँ क्यों आया है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "detail insert",
+      "geography": "Hotel room, Han ka pehla reaction",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "window, sofa, jacket, warm hotel lighting",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, Han ka pehla reaction; preserve the listed scene geography. detail insert; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: window, sofa, jacket, warm hotel lighting. Depict this narration wordlessly through expression and gaze: हान पूछता है कि वह यहाँ क्यों आया है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch101_s40",
+      "image_path": "scenes/ch101_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 197,
+      "end_sec": 201,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन बताता है कि उसे एक ज़रूरी बात करनी है।",
+      "narration_hi": "शॉन बताता है कि उसे एक ज़रूरी बात करनी है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "establishing wide",
+      "geography": "Hotel ke andar, sawaal se pehle khamoshi",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, jacket; no readable screens",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke andar, sawaal se pehle khamoshi; preserve the listed scene geography. establishing wide; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, jacket; no readable screens. Depict this narration wordlessly through expression and gaze: शॉन बताता है कि उसे एक ज़रूरी बात करनी है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch101_s41",
+      "image_path": "scenes/ch101_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 201,
+      "end_sec": 206,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "हान कमरे में खड़े रहकर उसकी बात सुनने लगता है।",
+      "narration_hi": "हान कमरे में खड़े रहकर उसकी बात सुनने लगता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel ke andar, sawaal se pehle khamoshi",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, jacket; no readable screens",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke andar, sawaal se pehle khamoshi; preserve the listed scene geography. medium two-shot; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, jacket; no readable screens. Depict this narration wordlessly through expression and gaze: हान कमरे में खड़े रहकर उसकी बात सुनने लगता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch101_s42",
+      "image_path": "scenes/ch101_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 206,
+      "end_sec": 211,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन बिना घुमाए अपनी पिछली मुलाकात का ज़िक्र छेड़ता है।",
+      "narration_hi": "शॉन बिना घुमाए अपनी पिछली मुलाकात का ज़िक्र छेड़ता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "close reaction",
+      "geography": "Hotel ke andar, sawaal se pehle khamoshi",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, jacket; no readable screens",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke andar, sawaal se pehle khamoshi; preserve the listed scene geography. close reaction; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, jacket; no readable screens. Depict this narration wordlessly through expression and gaze: शॉन बिना घुमाए अपनी पिछली मुलाकात का ज़िक्र छेड़ता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch101_s43",
+      "image_path": "scenes/ch101_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 211,
+      "end_sec": 216,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "दोनों के बीच का फासला कमरे की खामोशी को और तीखा करता है।",
+      "narration_hi": "दोनों के बीच का फासला कमरे की खामोशी को और तीखा करता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel ke andar, sawaal se pehle khamoshi",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, jacket; no readable screens",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke andar, sawaal se pehle khamoshi; preserve the listed scene geography. over-the-shoulder; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, jacket; no readable screens. Depict this narration wordlessly through expression and gaze: दोनों के बीच का फासला कमरे की खामोशी को और तीखा करता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch101_s44",
+      "image_path": "scenes/ch101_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 216,
+      "end_sec": 222,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "अगला सवाल आने से पहले हान की आँखें सिकुड़ती हैं।",
+      "narration_hi": "अगला सवाल आने से पहले हान की आँखें सिकुड़ती हैं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "detail insert",
+      "geography": "Hotel ke andar, sawaal se pehle khamoshi",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, jacket; no readable screens",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke andar, sawaal se pehle khamoshi; preserve the listed scene geography. detail insert; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, jacket; no readable screens. Depict this narration wordlessly through expression and gaze: अगला सवाल आने से पहले हान की आँखें सिकुड़ती हैं। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch101_s45",
+      "image_path": "scenes/ch101_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 222,
+      "end_sec": 227,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन कहता है कि मुलाकात के बाद उस पर हमला हुआ।",
+      "narration_hi": "शॉन कहता है कि मुलाकात के बाद उस पर हमला हुआ।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "establishing wide",
+      "geography": "Hotel room, cliffhanger beat",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, dim city lights",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, cliffhanger beat; preserve the listed scene geography. establishing wide; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, dim city lights. Depict this narration wordlessly through expression and gaze: शॉन कहता है कि मुलाकात के बाद उस पर हमला हुआ। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch101_s46",
+      "image_path": "scenes/ch101_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 227,
+      "end_sec": 232,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "वह दस हमलावरों का ज़िक्र करके हल्की-सी मुस्कान देता है।",
+      "narration_hi": "वह दस हमलावरों का ज़िक्र करके हल्की-सी मुस्कान देता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel room, cliffhanger beat",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, dim city lights",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, cliffhanger beat; preserve the listed scene geography. medium two-shot; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, dim city lights. Depict this narration wordlessly through expression and gaze: वह दस हमलावरों का ज़िक्र करके हल्की-सी मुस्कान देता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch101_s47",
+      "image_path": "scenes/ch101_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 232,
+      "end_sec": 237,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "हान का चेहरा सुनते-सुनते गंभीर हो जाता है।",
+      "narration_hi": "हान का चेहरा सुनते-सुनते गंभीर हो जाता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "close reaction",
+      "geography": "Hotel room, cliffhanger beat",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, dim city lights",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, cliffhanger beat; preserve the listed scene geography. close reaction; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, dim city lights. Depict this narration wordlessly through expression and gaze: हान का चेहरा सुनते-सुनते गंभीर हो जाता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch101_s48",
+      "image_path": "scenes/ch101_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 237,
+      "end_sec": 241,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन पूछता है कि क्या हान को इस बारे में कुछ पता है।",
+      "narration_hi": "शॉन पूछता है कि क्या हान को इस बारे में कुछ पता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel room, cliffhanger beat",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, dim city lights",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, cliffhanger beat; preserve the listed scene geography. over-the-shoulder; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, dim city lights. Depict this narration wordlessly through expression and gaze: शॉन पूछता है कि क्या हान को इस बारे में कुछ पता है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch101_s49",
+      "image_path": "scenes/ch101_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 241,
+      "end_sec": 247,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "कमरे में एक लंबी, असहज चुप्पी उतर आती है।",
+      "narration_hi": "कमरे में एक लंबी, असहज चुप्पी उतर आती है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414897_2.html",
+      "camera": "detail insert",
+      "geography": "Hotel room, cliffhanger beat",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "han_mingyu": "registered provisional identity; source says suit at hotel, exact design unspecified"
+      },
+      "props": "sofa, window, dim city lights",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel room, cliffhanger beat; preserve the listed scene geography. detail insert; show only su_xun, han_mingyu; positions {\"su_xun\": \"left\", \"han_mingyu\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; han_mingyu: registered provisional identity; source says suit at hotel, exact design unspecified. Props: sofa, window, dim city lights. Depict this narration wordlessly through expression and gaze: कमरे में एक लंबी, असहज चुप्पी उतर आती है। No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch101_s50",
+      "image_path": "scenes/ch101_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 247,
+      "end_sec": 251,
+      "target_duration_sec": 4
+    }
+  ]
+}

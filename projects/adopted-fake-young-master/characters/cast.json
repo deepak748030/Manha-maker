@@ -4,7 +4,7 @@
     "su_xun": {
       "name": "Su Xun · शॉन",
       "relation": "MC, adopted into Su family",
-      "look": "Young adult, tousled black hair, black hoodie, dark trousers",
+      "look": "Young adult, tousled jet-black hair, ONE solid all-black hoodie (pure black everywhere, NEVER brown, NEVER two-tone) with white drawstrings, dark trousers",
       "status": "approved",
       "approval": "User selected front option 2 of 2, v01 only",
       "anchors": {
@@ -30,7 +30,8 @@
       "anchors": {
         "v01/close.png": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c",
         "v01/mirror.png": "9382fabe156852cfaac0216edf9a4a2739d033024591527593fc25e5cd70b7c6"
-      }
+      },
+      "notes": "ch84 b36-b45: wears gifted STAR NECKLACE replacing her usual pearls (temporary); revert to pearls after ch84."
     },
     "su_muyan": {
       "name": "Su Muyan",
@@ -39,7 +40,8 @@
       "anchors": {
         "v01/close.png": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390",
         "v01/mirror.png": "2395da3d92d113fcb3fe240404638cd77ef97e761240b598db9b153f40bd76ec"
-      }
+      },
+      "notes": "ch84 b01-b05: driving silver Mercedes S-class, luggage stowed in trunk (never visible in cabin)."
     },
     "su_wanqing": {
       "name": "Su Wanqing",
@@ -103,10 +105,13 @@
       }
     },
     "lead_officer": {
-      "name": "Station officer (unnamed)",
-      "relation": "mediates dispute",
-      "look": "Ch63 S18, navy uniform, bareheaded",
-      "status": "provisional"
+      "name": "Lead Officer (Jiangcheng Station)",
+      "relation": "investigating officer, interview lead (ch104 first appearance)",
+      "status": "approved (ch104 first appearance; save and reuse)",
+      "anchors": {},
+      "look": "Registry baseline: middle-aged man, neat short hair, NAVY BLUE POLICE UNIFORM with silver buttons and shoulder boards, BAREHEADED (no cap), clean-shaven, composed professional bearing.",
+      "chapter": "104 (Tum Mujhe Superman Samajhte Ho?) — first appearance b01-b40",
+      "identity": "Middle-aged man, neat short hair, navy police uniform with silver buttons/shoulder boards, bareheaded, clean-shaven. Wardrobe LOCK: navy uniform, no cap. Text identity canonical until anchor exists."
     },
     "gu_tianwei": {
       "name": "Gu Tianwei",
@@ -155,45 +160,65 @@
     },
     "su_security": {
       "name": "Villa security",
-      "relation": "eight guards; one spokesman",
+      "relation": "qiming's household guards (eight men, ch83)",
       "status": "provisional",
-      "anchors": {}
+      "look": "Black suit, white shirt, black tie; generic professional faces, no distinctive features. Ch83 spokesman (b39-b44): young man with short messy LIGHT BROWN hair, bruise on cheek, loosened tie.",
+      "anchors": {
+        "v01/close.png": "2ed785d3b5b15dfcb7c4c15b4f9770efb0bd55a1d050328edccb70468bfa6ce8"
+      },
+      "chapter": "83 (Teen Suitcase Aur Aath Guard) — b11 eight guards block entry; b39-b44 spokesman reports Shaun defeated all eight"
     },
     "han_father": {
-      "name": "Chairman Han",
+      "name": "Han Bogue (Chairman Han)",
       "relation": "Mingyu father",
-      "status": "provisional",
-      "anchors": {}
+      "status": "approved (user ch84: save and reuse in future scenes)",
+      "anchors": {},
+      "look": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build; dark navy suit + gold tie. Stern wealthy chairman bearing.",
+      "chapter": "84 (Hamari Beti Bhaag Gayi) — first appearance b31/b40/b44/b45",
+      "identity": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build, warm skin never grey. Wardrobe LOCK: dark navy suit + gold tie. Stern wealthy chairman face. Name revealed ch96 s34: HAN BOGUE (हान बोगे), chairman of the neighbouring-city HAN GROUP; young rival mocks it as \"Mr Hamburger\". No anchor yet — text identity is canonical."
     },
     "han_mother": {
       "name": "Madam Han",
       "relation": "Mingyu mother",
-      "status": "provisional",
-      "anchors": {}
+      "status": "approved (user ch84: save and reuse in future scenes)",
+      "anchors": {},
+      "look": "Late 50s, black hair in elegant bun, pearl earrings; plum/wine silk blouse + gold jewellery. Refined rich-madam poise.",
+      "chapter": "84 — first appearance b31/b40",
+      "identity": "Late 50s, black hair in elegant bun, pearl earrings, refined features, warm skin never grey. Wardrobe LOCK: plum/wine silk blouse + gold jewellery. Rich-madam poise. No anchor yet — text identity is canonical."
     },
     "han_mingyu": {
       "name": "Han Mingyu",
       "relation": "Muyan suitor",
-      "status": "provisional",
-      "anchors": {}
+      "status": "approved (user ch84: save and reuse in future scenes)",
+      "anchors": {},
+      "look": "Late 20s, sharp jawline, neat side-parted black hair; charcoal designer suit + white shirt (no tie), polished confident suitor. Face: warm peach skin, never grey.",
+      "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan",
+      "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet — text identity is canonical."
     },
     "tang_xingjun": {
       "name": "Tang Xingjun",
-      "relation": "Shanhe grandson, third branch",
-      "status": "provisional",
+      "relation": "Tang Shanhe grandson, third branch; the arrogant neighbour boy at Muyan-Bainian rented flat",
+      "status": "locked",
+      "look": "young man early 20s, glossy jet-black hair slicked back with gel — hair is ALWAYS pure jet-black, NEVER blond, NEVER yellow-toned, NEVER light brown or bleached, narrow sly eyes, pointed chin, smug arrogant face; white polo shirt with thin navy stripe on collar, slim gold chain, black jeans; entitled rich-kid posture",
       "anchors": {}
     },
     "pursuit_leader": {
-      "name": "Pursuit leader",
-      "relation": "Hired pursuer",
-      "status": "provisional",
-      "anchors": {}
+      "name": "Pursuit Leader (Saragana)",
+      "relation": "boss of the hit team chasing Sean (ch99 first appearance)",
+      "status": "approved (ch99 first appearance; save and reuse)",
+      "anchors": {},
+      "look": "Mid-30s, stocky bulldog build, short-cropped black hair, heavy stubble, scar-tough hard face; BLACK LEATHER JACKET over charcoal tee, black jeans. Cold ruthless gang boss bearing.",
+      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+      "identity": "Mid-30s stocky man, short-cropped black hair, heavy stubble, hard bulldog face. Wardrobe LOCK: black leather jacket + charcoal tee. Text identity canonical until anchor exists."
     },
     "pursuit_aide": {
-      "name": "Pursuit aide",
-      "relation": "Hired pursuer",
-      "status": "provisional",
-      "anchors": {}
+      "name": "Pursuit Aide",
+      "relation": "pursuit leader's second-in-command, calls him Boss (ch99 first appearance)",
+      "status": "approved (ch99 first appearance; save and reuse)",
+      "anchors": {},
+      "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
+      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+      "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
     }
   },
   "chapter63_keys": {

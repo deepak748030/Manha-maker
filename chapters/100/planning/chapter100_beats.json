@@ -1,0 +1,1526 @@
+{
+  "chapter": 100,
+  "title": "Gaadi Ka Number",
+  "source": [
+    "https://www.shuhaige.net/362440/125414895.html",
+    "https://www.shuhaige.net/362440/125414895_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 328,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch100_s01",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "सरगना की नज़र अपने साथियों से हट ही नहीं रही थी। उसके समेत दस लोग आए थे। हर एक को ऐसे कामों का बरसों का तजुर्बा था।",
+      "narration_hi": "सरगना की नज़र अपने साथियों से हट ही नहीं रही थी। उसके समेत दस लोग आए थे। हर एक को ऐसे कामों का बरसों का तजुर्बा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 0,
+      "end_sec": 12,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch100_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: सरगना की नज़र अपने साथियों से हट ही नहीं रही थी। उसके समेत दस लोग आए थे। हर एक को ऐसे कामों का बरसों का तजुर्बा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch100_s02",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "और अब वो अकेला खड़ा था।",
+      "narration_hi": "और अब वो अकेला खड़ा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 12,
+      "end_sec": 15,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch100_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: और अब वो अकेला खड़ा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch100_s03",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "ऐसा भी नहीं था कि उसने शुरू से इस काम को हल्के में लिया हो।",
+      "narration_hi": "ऐसा भी नहीं था कि उसने शुरू से इस काम को हल्के में लिया हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 15,
+      "end_sec": 22,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: ऐसा भी नहीं था कि उसने शुरू से इस काम को हल्के में लिया हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch100_s04",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "उसे पूरा यक़ीन था कि शॉन उनके सामने एक पल नहीं टिकेगा। एक पल भी नहीं टिके थे तो उसके अपने चार साथी।",
+      "narration_hi": "उसे पूरा यक़ीन था कि शॉन उनके सामने एक पल नहीं टिकेगा। एक पल भी नहीं टिके थे तो उसके अपने चार साथी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 22,
+      "end_sec": 32,
+      "target_duration_sec": 10,
+      "image_path": "scenes/ch100_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उसे पूरा यक़ीन था कि शॉन उनके सामने एक पल नहीं टिकेगा। एक पल भी नहीं टिके थे तो उसके अपने चार साथी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch100_s05",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "उसके हाथ काँपने लगे। इतने सालों में पहली बार उसे इतना डर लगा था।",
+      "narration_hi": "उसके हाथ काँपने लगे। इतने सालों में पहली बार उसे इतना डर लगा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 32,
+      "end_sec": 38,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उसके हाथ काँपने लगे। इतने सालों में पहली बार उसे इतना डर लगा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch100_s06",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन धीरे धीरे उसके क़रीब आ रहा था।",
+      "narration_hi": "शॉन धीरे धीरे उसके क़रीब आ रहा था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 38,
+      "end_sec": 42,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch100_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: शॉन धीरे धीरे उसके क़रीब आ रहा था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch100_s07",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "और क्या चाहते हो? बदला तो ले लिया। अब मुझे भी मार डालोगे?",
+      "narration_hi": "और क्या चाहते हो? बदला तो ले लिया। अब मुझे भी मार डालोगे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 42,
+      "end_sec": 48,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: और क्या चाहते हो? बदला तो ले लिया। अब मुझे भी मार डालोगे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch100_s08",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "नहीं। बस बता दो तुम्हें भेजा किसने। फिर तुम जा सकते हो।",
+      "narration_hi": "नहीं। बस बता दो तुम्हें भेजा किसने। फिर तुम जा सकते हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 48,
+      "end_sec": 53,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: नहीं। बस बता दो तुम्हें भेजा किसने। फिर तुम जा सकते हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch100_s09",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "सरगना एक पल के लिए झिझका।",
+      "narration_hi": "सरगना एक पल के लिए झिझका।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 53,
+      "end_sec": 56,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch100_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: सरगना एक पल के लिए झिझका। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch100_s10",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन ने आह भरी। समझ गया। तुम लोग ज़बान के पक्के हो। जान दे दोगे मगर नाम नहीं बताओगे।",
+      "narration_hi": "शॉन ने आह भरी। समझ गया। तुम लोग ज़बान के पक्के हो। जान दे दोगे मगर नाम नहीं बताओगे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 56,
+      "end_sec": 64,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: शॉन ने आह भरी। समझ गया। तुम लोग ज़बान के पक्के हो। जान दे दोगे मगर नाम नहीं बताओगे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch100_s11",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "चलो, नहीं पूछता। तुम्हें भी विदा कर देते हैं।",
+      "narration_hi": "चलो, नहीं पूछता। तुम्हें भी विदा कर देते हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 64,
+      "end_sec": 68,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch100_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: चलो, नहीं पूछता। तुम्हें भी विदा कर देते हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch100_s12",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "अरे रुको! बोलता हूँ! उसे तो सोचने तक की मोहलत नहीं मिली थी।",
+      "narration_hi": "अरे रुको! बोलता हूँ! उसे तो सोचने तक की मोहलत नहीं मिली थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 68,
+      "end_sec": 74,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: अरे रुको! बोलता हूँ! उसे तो सोचने तक की मोहलत नहीं मिली थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch100_s13",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "असली मालिक कौन है, ये मुझे नहीं पता।",
+      "narration_hi": "असली मालिक कौन है, ये मुझे नहीं पता।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 74,
+      "end_sec": 78,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch100_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: असली मालिक कौन है, ये मुझे नहीं पता। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch100_s14",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तो फिर अलविदा।",
+      "narration_hi": "तो फिर अलविदा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 78,
+      "end_sec": 81,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch100_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: तो फिर अलविदा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch100_s15",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "रुको! हमसे संपर्क उत्तर वाले इलाक़े के टाइगर भाई ने किया था। वहाँ के अंडरवर्ल्ड पर उन्हीं का राज है।",
+      "narration_hi": "रुको! हमसे संपर्क उत्तर वाले इलाक़े के टाइगर भाई ने किया था। वहाँ के अंडरवर्ल्ड पर उन्हीं का राज है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 81,
+      "end_sec": 89,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: रुको! हमसे संपर्क उत्तर वाले इलाक़े के टाइगर भाई ने किया था। वहाँ के अंडरवर्ल्ड पर उन्हीं का राज है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch100_s16",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "जियांगचेंग के तीन बड़े घरानों में वू परिवार का नाम सुना होगा?",
+      "narration_hi": "जियांगचेंग के तीन बड़े घरानों में वू परिवार का नाम सुना होगा?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 89,
+      "end_sec": 95,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: जियांगचेंग के तीन बड़े घरानों में वू परिवार का नाम सुना होगा? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch100_s17",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "उनकी शुरुआत भी उसी दुनिया से हुई थी।",
+      "narration_hi": "उनकी शुरुआत भी उसी दुनिया से हुई थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "tight reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 95,
+      "end_sec": 98,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch100_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. tight reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उनकी शुरुआत भी उसी दुनिया से हुई थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch100_s18",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "टाइगर भाई वू परिवार के दूसरे बेटे के लिए काम करते हैं। कसम से, इससे ज़्यादा कुछ नहीं जानता!",
+      "narration_hi": "टाइगर भाई वू परिवार के दूसरे बेटे के लिए काम करते हैं। कसम से, इससे ज़्यादा कुछ नहीं जानता!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 98,
+      "end_sec": 106,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: टाइगर भाई वू परिवार के दूसरे बेटे के लिए काम करते हैं। कसम से, इससे ज़्यादा कुछ नहीं जानता! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch100_s19",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "उसके घुटने जवाब दे गए। आज ये काम लेने का जितना पछतावा हो रहा था, उतना पहले कभी नहीं हुआ।",
+      "narration_hi": "उसके घुटने जवाब दे गए। आज ये काम लेने का जितना पछतावा हो रहा था, उतना पहले कभी नहीं हुआ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 106,
+      "end_sec": 114,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उसके घुटने जवाब दे गए। आज ये काम लेने का जितना पछतावा हो रहा था, उतना पहले कभी नहीं हुआ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch100_s20",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "उसने सोचा वू परिवार का नाम सुनकर शॉन ज़रूर उसे छोड़ देगा।",
+      "narration_hi": "उसने सोचा वू परिवार का नाम सुनकर शॉन ज़रूर उसे छोड़ देगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 114,
+      "end_sec": 119,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उसने सोचा वू परिवार का नाम सुनकर शॉन ज़रूर उसे छोड़ देगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch100_s21",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मगर शॉन ने फिर वही लंबी साँस ली। सच बोला, मगर मेरे किसी काम का नहीं।",
+      "narration_hi": "मगर शॉन ने फिर वही लंबी साँस ली। सच बोला, मगर मेरे किसी काम का नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 119,
+      "end_sec": 126,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: मगर शॉन ने फिर वही लंबी साँस ली। सच बोला, मगर मेरे किसी काम का नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch100_s22",
+      "cast": [
+        "pursuit_leader"
+      ],
+      "action": "पास मत आओ! मैं तुम्हें टाइगर भाई के पास ले जा सकता…",
+      "narration_hi": "पास मत आओ! मैं तुम्हें टाइगर भाई के पास ले जा सकता…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "pursuit_leader": "right"
+      },
+      "outfits": {
+        "pursuit_leader": "stocky, cropped hair brown jacket"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 126,
+      "end_sec": 131,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'pursuit_leader': 'right'}, {'pursuit_leader': 'stocky, cropped hair brown jacket'}. one intact silver SUV, distant fire. Wordless expression and gaze for: पास मत आओ! मैं तुम्हें टाइगर भाई के पास ले जा सकता… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch100_s23",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "एक दबी सी आवाज़ आई। दस लोगों के उस दल का आख़िरी आदमी भी मारा गया।",
+      "narration_hi": "एक दबी सी आवाज़ आई। दस लोगों के उस दल का आख़िरी आदमी भी मारा गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 131,
+      "end_sec": 138,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: एक दबी सी आवाज़ आई। दस लोगों के उस दल का आख़िरी आदमी भी मारा गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch100_s24",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "दूर आग अब भी जल रही थी। शॉन को बहुत दिनों बाद अपनी रगों में वही पुराना जोश महसूस हुआ।",
+      "narration_hi": "दूर आग अब भी जल रही थी। शॉन को बहुत दिनों बाद अपनी रगों में वही पुराना जोश महसूस हुआ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 138,
+      "end_sec": 146,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: दूर आग अब भी जल रही थी। शॉन को बहुत दिनों बाद अपनी रगों में वही पुराना जोश महसूस हुआ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch100_s25",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "वू परिवार? दिलचस्प है। मगर असली खेल किसका है? सू परिवार का, तांग का या हान का?",
+      "narration_hi": "वू परिवार? दिलचस्प है। मगर असली खेल किसका है? सू परिवार का, तांग का या हान का?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 146,
+      "end_sec": 154,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: वू परिवार? दिलचस्प है। मगर असली खेल किसका है? सू परिवार का, तांग का या हान का? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch100_s26",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "जो भी हो, तीन दिन के अंदर तुम्हें ढूँढ़ लूँगा।",
+      "narration_hi": "जो भी हो, तीन दिन के अंदर तुम्हें ढूँढ़ लूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 154,
+      "end_sec": 159,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: जो भी हो, तीन दिन के अंदर तुम्हें ढूँढ़ लूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch100_s27",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन वहाँ से निकल गया।",
+      "narration_hi": "शॉन वहाँ से निकल गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 159,
+      "end_sec": 162,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch100_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: शॉन वहाँ से निकल गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch100_s28",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसे यक़ीन था कि जिसने ये सब करवाया है वो इतना बड़ा हादसा कभी नहीं चाहता था।",
+      "narration_hi": "उसे यक़ीन था कि जिसने ये सब करवाया है वो इतना बड़ा हादसा कभी नहीं चाहता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "tight reaction",
+      "geography": "woodland road, daylight, aftermath only; no injuries or weapons visible",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "one intact silver SUV, distant fire",
+      "start_sec": 162,
+      "end_sec": 168,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. woodland road, daylight, aftermath only; no injuries or weapons visible, key left. tight reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. one intact silver SUV, distant fire. Wordless expression and gaze for: उसे यक़ीन था कि जिसने ये सब करवाया है वो इतना बड़ा हादसा कभी नहीं चाहता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch100_s29",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अगला काम उसने उनकी उम्मीद के बिल्कुल उलट किया। वो ख़ुद पुलिस के पास रिपोर्ट लिखवाने पहुँच गया।",
+      "narration_hi": "अगला काम उसने उनकी उम्मीद के बिल्कुल उलट किया। वो ख़ुद पुलिस के पास रिपोर्ट लिखवाने पहुँच गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 168,
+      "end_sec": 176,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: अगला काम उसने उनकी उम्मीद के बिल्कुल उलट किया। वो ख़ुद पुलिस के पास रिपोर्ट लिखवाने पहुँच गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch100_s30",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसके बयान के मुताबिक़ कुछ लोगों ने उसे लूटने की कोशिश की और उसकी जान ख़तरे में पड़ गई।",
+      "narration_hi": "उसके बयान के मुताबिक़ कुछ लोगों ने उसे लूटने की कोशिश की और उसकी जान ख़तरे में पड़ गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 176,
+      "end_sec": 184,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: उसके बयान के मुताबिक़ कुछ लोगों ने उसे लूटने की कोशिश की और उसकी जान ख़तरे में पड़ गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch100_s31",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "उसने कहा कि वो डरकर निकलने की कोशिश कर रहा था और उसी दौरान टक्कर हो गई।",
+      "narration_hi": "उसने कहा कि वो डरकर निकलने की कोशिश कर रहा था और उसी दौरान टक्कर हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 184,
+      "end_sec": 191,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: उसने कहा कि वो डरकर निकलने की कोशिश कर रहा था और उसी दौरान टक्कर हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch100_s32",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बाक़ी मौतों के बारे में उसका दावा था कि हमलावर आपस में ही लड़ पड़े थे।",
+      "narration_hi": "बाक़ी मौतों के बारे में उसका दावा था कि हमलावर आपस में ही लड़ पड़े थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 191,
+      "end_sec": 198,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: बाक़ी मौतों के बारे में उसका दावा था कि हमलावर आपस में ही लड़ पड़े थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch100_s33",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पुलिस को उसकी कहानी पर शक था। मगर दो हमलावर पहले से हत्या के मामलों में फ़रार थे।",
+      "narration_hi": "पुलिस को उसकी कहानी पर शक था। मगर दो हमलावर पहले से हत्या के मामलों में फ़रार थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 198,
+      "end_sec": 206,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: पुलिस को उसकी कहानी पर शक था। मगर दो हमलावर पहले से हत्या के मामलों में फ़रार थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch100_s34",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "फ़िलहाल पुलिस ने शॉन का मामला आत्मरक्षा का माना। बाक़ी मौतों की गुत्थी अभी सुलझी नहीं थी।",
+      "narration_hi": "फ़िलहाल पुलिस ने शॉन का मामला आत्मरक्षा का माना। बाक़ी मौतों की गुत्थी अभी सुलझी नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "eye level portrait",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 206,
+      "end_sec": 213,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: फ़िलहाल पुलिस ने शॉन का मामला आत्मरक्षा का माना। बाक़ी मौतों की गुत्थी अभी सुलझी नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch100_s35",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "सरगना और उसका एक साथी विदेश में भाड़े के लड़ाके रह चुके थे।",
+      "narration_hi": "सरगना और उसका एक साथी विदेश में भाड़े के लड़ाके रह चुके थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "medium profile",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 213,
+      "end_sec": 219,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: सरगना और उसका एक साथी विदेश में भाड़े के लड़ाके रह चुके थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch100_s36",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पुलिस को किसी पेशेवर क़ातिल पर शक था। ऐसे क़ातिल पर, जो था ही नहीं।",
+      "narration_hi": "पुलिस को किसी पेशेवर क़ातिल पर शक था। ऐसे क़ातिल पर, जो था ही नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "tight reaction",
+      "geography": "station interview room",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "statement folder",
+      "start_sec": 219,
+      "end_sec": 225,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station interview room, key left. tight reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. statement folder. Wordless expression and gaze for: पुलिस को किसी पेशेवर क़ातिल पर शक था। ऐसे क़ातिल पर, जो था ही नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch100_s37",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "बयान के बाद शॉन को अगली सूचना का इंतज़ार करने को कहकर भेज दिया गया।",
+      "narration_hi": "बयान के बाद शॉन को अगली सूचना का इंतज़ार करने को कहकर भेज दिया गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895.html",
+      "camera": "close reaction",
+      "geography": "station exit",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "steps",
+      "start_sec": 225,
+      "end_sec": 232,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch100_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. station exit, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. steps. Wordless expression and gaze for: बयान के बाद शॉन को अगली सूचना का इंतज़ार करने को कहकर भेज दिया गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch100_s38",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अब उसे पता लगाना था कि ये किसने करवाया। मगर पहले देखना था कि दोनों बहनें घर पहुँचीं या नहीं।",
+      "narration_hi": "अब उसे पता लगाना था कि ये किसने करवाया। मगर पहले देखना था कि दोनों बहनें घर पहुँचीं या नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "eye level portrait",
+      "geography": "street",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "taxi",
+      "start_sec": 232,
+      "end_sec": 240,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. street, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. taxi. Wordless expression and gaze for: अब उसे पता लगाना था कि ये किसने करवाया। मगर पहले देखना था कि दोनों बहनें घर पहुँचीं या नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch100_s39",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "टैक्सी से फ़्लैट पहुँचा तो घर ख़ाली था। मुयान की गाड़ी थी। हादसे की ख़बर अब तक उसे मिल जानी चाहिए थी।",
+      "narration_hi": "टैक्सी से फ़्लैट पहुँचा तो घर ख़ाली था। मुयान की गाड़ी थी। हादसे की ख़बर अब तक उसे मिल जानी चाहिए थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "medium profile",
+      "geography": "empty rental lounge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "phone",
+      "start_sec": 240,
+      "end_sec": 249,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch100_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. empty rental lounge, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. phone. Wordless expression and gaze for: टैक्सी से फ़्लैट पहुँचा तो घर ख़ाली था। मुयान की गाड़ी थी। हादसे की ख़बर अब तक उसे मिल जानी चाहिए थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch100_s40",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "मुयान का फ़ोन नहीं लगा। बाइनियन से बात हुई तो पता चला, दोनों जवाब माँगने सू परिवार के घर गई हैं।",
+      "narration_hi": "मुयान का फ़ोन नहीं लगा। बाइनियन से बात हुई तो पता चला, दोनों जवाब माँगने सू परिवार के घर गई हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "close reaction",
+      "geography": "empty rental lounge",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "phone",
+      "start_sec": 249,
+      "end_sec": 258,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch100_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. empty rental lounge, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. phone. Wordless expression and gaze for: मुयान का फ़ोन नहीं लगा। बाइनियन से बात हुई तो पता चला, दोनों जवाब माँगने सू परिवार के घर गई हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch100_s41",
+      "cast": [
+        "su_qiming",
+        "su_qingxia"
+      ],
+      "action": "आधा घंटा पहले। सू परिवार के लोग बैठक में साथ बैठे थे।",
+      "narration_hi": "आधा घंटा पहले। सू परिवार के लोग बैठक में साथ बैठे थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_qiming": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 258,
+      "end_sec": 263,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. medium two shot, only {'su_qiming': 'left', 'su_qingxia': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_qingxia': 'loose hair lilac casual dress'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: आधा घंटा पहले। सू परिवार के लोग बैठक में साथ बैठे थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch100_s42",
+      "cast": [
+        "su_qiming",
+        "su_qingxia"
+      ],
+      "action": "सब जानते थे कि माहौल इतना भारी क्यों था, मगर कोई बोलना नहीं चाहता था।",
+      "narration_hi": "सब जानते थे कि माहौल इतना भारी क्यों था, मगर कोई बोलना नहीं चाहता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "closer two shot",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_qiming": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 263,
+      "end_sec": 269,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch100_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. closer two shot, only {'su_qiming': 'left', 'su_qingxia': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_qingxia': 'loose hair lilac casual dress'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: सब जानते थे कि माहौल इतना भारी क्यों था, मगर कोई बोलना नहीं चाहता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch100_s43",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "तभी टीवी पर अचानक ख़बर आई। जीनि फ़ॉरेस्ट पार्क के पास ताइमेई रोड पर एक गंभीर वारदात हुई है।",
+      "narration_hi": "तभी टीवी पर अचानक ख़बर आई। जीनि फ़ॉरेस्ट पार्क के पास ताइमेई रोड पर एक गंभीर वारदात हुई है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "medium profile",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 269,
+      "end_sec": 277,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. medium profile, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy jacket chestnut low bun'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: तभी टीवी पर अचानक ख़बर आई। जीनि फ़ॉरेस्ट पार्क के पास ताइमेई रोड पर एक गंभीर वारदात हुई है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch100_s44",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "दो सिल्वर एसयूवी में सवार लोगों ने लूट के इरादे से एक काली कार का पीछा किया। कार के नंबर के आख़िरी चार अंक थे छह, छह, आठ, आठ।",
+      "narration_hi": "दो सिल्वर एसयूवी में सवार लोगों ने लूट के इरादे से एक काली कार का पीछा किया। कार के नंबर के आख़िरी चार अंक थे छह, छह, आठ, आठ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "close reaction",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 277,
+      "end_sec": 289,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch100_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: दो सिल्वर एसयूवी में सवार लोगों ने लूट के इरादे से एक काली कार का पीछा किया। कार के नंबर के आख़िरी चार अंक थे छह, छह, आठ, आठ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch100_s45",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "हमलावरों में हत्या के दो फ़रार आरोपी भी थे। कार एक एसयूवी से टकराई और धमाका हुआ।",
+      "narration_hi": "हमलावरों में हत्या के दो फ़रार आरोपी भी थे। कार एक एसयूवी से टकराई और धमाका हुआ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "eye level portrait",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 289,
+      "end_sec": 297,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: हमलावरों में हत्या के दो फ़रार आरोपी भी थे। कार एक एसयूवी से टकराई और धमाका हुआ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b46",
+      "scene_id": "ch100_s46",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "कम से कम पाँच लोगों के हताहत होने की ख़बर है।",
+      "narration_hi": "कम से कम पाँच लोगों के हताहत होने की ख़बर है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 297,
+      "end_sec": 301,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch100_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. tight reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: कम से कम पाँच लोगों के हताहत होने की ख़बर है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b47",
+      "scene_id": "ch100_s47",
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "वानचिंग झटके से उठी। शिनलान बोली, क्या हुआ? वेन को डरा दिया!",
+      "narration_hi": "वानचिंग झटके से उठी। शिनलान बोली, क्या हुआ? वेन को डरा दिया!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "medium two shot",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 301,
+      "end_sec": 306,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. medium two shot, only {'qin_xinlan': 'left', 'su_wen': 'right'}, {'qin_xinlan': 'rose blouse star necklace', 'su_wen': 'pale blue shirt blond'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: वानचिंग झटके से उठी। शिनलान बोली, क्या हुआ? वेन को डरा दिया! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b48",
+      "scene_id": "ch100_s48",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "माँ और बेटे को छोड़कर सबके चेहरे का रंग उड़ चुका था।",
+      "narration_hi": "माँ और बेटे को छोड़कर सबके चेहरे का रंग उड़ चुका था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 306,
+      "end_sec": 311,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch100_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. tight reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: माँ और बेटे को छोड़कर सबके चेहरे का रंग उड़ चुका था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b49",
+      "scene_id": "ch100_s49",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "माँ, पता है छह छह आठ आठ किसकी गाड़ी का नंबर है? उधर से जवाब आया, मुझे क्या पता?",
+      "narration_hi": "माँ, पता है छह छह आठ आठ किसकी गाड़ी का नंबर है? उधर से जवाब आया, मुझे क्या पता?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "close reaction",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 311,
+      "end_sec": 319,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch100_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. close reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: माँ, पता है छह छह आठ आठ किसकी गाड़ी का नंबर है? उधर से जवाब आया, मुझे क्या पता? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b50",
+      "scene_id": "ch100_s50",
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "वानचिंग के चेहरे पर एक फीकी हँसी आई। बड़ी दीदी का, माँ… ये बड़ी दीदी की गाड़ी का नंबर है।",
+      "narration_hi": "वानचिंग के चेहरे पर एक फीकी हँसी आई। बड़ी दीदी का, माँ… ये बड़ी दीदी की गाड़ी का नंबर है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414895_2.html",
+      "camera": "tight reaction",
+      "geography": "Su lounge half hour earlier",
+      "positions": {
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_wanqing": "slate office suit"
+      },
+      "props": "news glow, no legible plate; Wen forehead dressing",
+      "start_sec": 319,
+      "end_sec": 328,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch100_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su lounge half hour earlier, key left. tight reaction, only {'su_wanqing': 'right'}, {'su_wanqing': 'slate office suit'}. news glow, no legible plate; Wen forehead dressing. Wordless expression and gaze for: वानचिंग के चेहरे पर एक फीकी हँसी आई। बड़ी दीदी का, माँ… ये बड़ी दीदी की गाड़ी का नंबर है। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

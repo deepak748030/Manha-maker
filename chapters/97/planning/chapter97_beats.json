@@ -1,0 +1,1555 @@
+{
+  "chapter": 97,
+  "title": "Han Parivar Ki Zid",
+  "source": [
+    "https://www.shuhaige.net/362440/125414889.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 290,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch97_s01",
+      "cast": [
+        "han_father"
+      ],
+      "action": "मेरा नाम हान बोगे है!",
+      "narration_hi": "मेरा नाम हान बोगे है!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 0,
+      "end_sec": 3,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch97_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: मेरा नाम हान बोगे है! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch97_s02",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "पता है, हैमबर्गर।",
+      "narration_hi": "पता है, हैमबर्गर।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 3,
+      "end_sec": 6,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch97_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: पता है, हैमबर्गर। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch97_s03",
+      "cast": [
+        "han_father"
+      ],
+      "action": "अरे, अपना चीनी नाम बता रहा हूँ। हान बोगे!",
+      "narration_hi": "अरे, अपना चीनी नाम बता रहा हूँ। हान बोगे!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 6,
+      "end_sec": 10,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: अरे, अपना चीनी नाम बता रहा हूँ। हान बोगे! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch97_s04",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हैमबर्गर का चीनी नाम तो हानबाओबाओ होता है। अच्छे कॉलेज में फ़ाइनेंस पढ़ता हूँ, इतनी अंग्रेज़ी आती है।",
+      "narration_hi": "हैमबर्गर का चीनी नाम तो हानबाओबाओ होता है। अच्छे कॉलेज में फ़ाइनेंस पढ़ता हूँ, इतनी अंग्रेज़ी आती है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 10,
+      "end_sec": 18,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: हैमबर्गर का चीनी नाम तो हानबाओबाओ होता है। अच्छे कॉलेज में फ़ाइनेंस पढ़ता हूँ, इतनी अंग्रेज़ी आती है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch97_s05",
+      "cast": [
+        "han_father"
+      ],
+      "action": "लड़के, जानबूझकर झगड़ा ढूँढ़ रहे हो?",
+      "narration_hi": "लड़के, जानबूझकर झगड़ा ढूँढ़ रहे हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 18,
+      "end_sec": 21,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch97_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: लड़के, जानबूझकर झगड़ा ढूँढ़ रहे हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch97_s06",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "आप लोगों को बस चेयरमैन साहब, मालिक साहब सुनना पसंद है क्या?",
+      "narration_hi": "आप लोगों को बस चेयरमैन साहब, मालिक साहब सुनना पसंद है क्या?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 21,
+      "end_sec": 27,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: आप लोगों को बस चेयरमैन साहब, मालिक साहब सुनना पसंद है क्या? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch97_s07",
+      "cast": [
+        "han_father",
+        "su_xun"
+      ],
+      "action": "ज़बान सँभालो! शॉन भी गरजा, चिल्लाना मुझे भी आता है, अधेड़ हैमबर्गर साहब!",
+      "narration_hi": "ज़बान सँभालो! शॉन भी गरजा, चिल्लाना मुझे भी आता है, अधेड़ हैमबर्गर साहब!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 27,
+      "end_sec": 33,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'su_xun': 'right'}, {'han_father': 'gray suit, silver temples', 'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: ज़बान सँभालो! शॉन भी गरजा, चिल्लाना मुझे भी आता है, अधेड़ हैमबर्गर साहब! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch97_s08",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "शॉन! हान साहब से ऐसे बात करने की हिम्मत कैसे हुई?",
+      "narration_hi": "शॉन! हान साहब से ऐसे बात करने की हिम्मत कैसे हुई?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 33,
+      "end_sec": 38,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: शॉन! हान साहब से ऐसे बात करने की हिम्मत कैसे हुई? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch97_s09",
+      "cast": [
+        "su_xun",
+        "su_qiming"
+      ],
+      "action": "शॉन पलटा और चीमिंग के गाल पर थप्पड़ पड़ा।",
+      "narration_hi": "शॉन पलटा और चीमिंग के गाल पर थप्पड़ पड़ा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 38,
+      "end_sec": 42,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'su_qiming': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: शॉन पलटा और चीमिंग के गाल पर थप्पड़ पड़ा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch97_s10",
+      "cast": [
+        "su_xun",
+        "su_qiming"
+      ],
+      "action": "बड़े बात कर रहे हैं। तुम्हें बीच में किसने बुलाया?",
+      "narration_hi": "बड़े बात कर रहे हैं। तुम्हें बीच में किसने बुलाया?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "closer two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 42,
+      "end_sec": 46,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. closer two shot, only {'su_xun': 'left', 'su_qiming': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: बड़े बात कर रहे हैं। तुम्हें बीच में किसने बुलाया? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch97_s11",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "तुमने मुझे मजबूर किया है। अब मैं तुम्हें नहीं छोड़ूँगा!",
+      "narration_hi": "तुमने मुझे मजबूर किया है। अब मैं तुम्हें नहीं छोड़ूँगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 46,
+      "end_sec": 51,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: तुमने मुझे मजबूर किया है। अब मैं तुम्हें नहीं छोड़ूँगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch97_s12",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अच्छा? पूरा सू ग्रुप मेरे पीछे लगा दोगे?",
+      "narration_hi": "अच्छा? पूरा सू ग्रुप मेरे पीछे लगा दोगे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 51,
+      "end_sec": 55,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: अच्छा? पूरा सू ग्रुप मेरे पीछे लगा दोगे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch97_s13",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "हाँ! और तुम्हारे ही शब्दों में कहूँ तो, इससे क्या हुआ?",
+      "narration_hi": "हाँ! और तुम्हारे ही शब्दों में कहूँ तो, इससे क्या हुआ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 55,
+      "end_sec": 60,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: हाँ! और तुम्हारे ही शब्दों में कहूँ तो, इससे क्या हुआ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch97_s14",
+      "cast": [
+        "su_xun",
+        "su_qiming"
+      ],
+      "action": "एक और थप्पड़ पड़ा। क्या हुआ? अब बोलो, क्या हुआ?",
+      "narration_hi": "एक और थप्पड़ पड़ा। क्या हुआ? अब बोलो, क्या हुआ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 60,
+      "end_sec": 65,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'su_qiming': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: एक और थप्पड़ पड़ा। क्या हुआ? अब बोलो, क्या हुआ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch97_s15",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग फिर भी चिल्लाए, तो क्या हुआ!",
+      "narration_hi": "चीमिंग फिर भी चिल्लाए, तो क्या हुआ!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 65,
+      "end_sec": 68,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch97_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: चीमिंग फिर भी चिल्लाए, तो क्या हुआ! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch97_s16",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "हर बार शॉन वही सवाल दोहराता और एक और थप्पड़ की आवाज़ आती।",
+      "narration_hi": "हर बार शॉन वही सवाल दोहराता और एक और थप्पड़ की आवाज़ आती।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 68,
+      "end_sec": 74,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: हर बार शॉन वही सवाल दोहराता और एक और थप्पड़ की आवाज़ आती। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch97_s17",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान गुस्से में थी मगर अब उसके मुँह से एक शब्द नहीं निकला।",
+      "narration_hi": "शिनलान गुस्से में थी मगर अब उसके मुँह से एक शब्द नहीं निकला।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 74,
+      "end_sec": 80,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: शिनलान गुस्से में थी मगर अब उसके मुँह से एक शब्द नहीं निकला। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch97_s18",
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "action": "दोनों बहनों के लिए अपने पिता को यूँ पिटते देखना आसान नहीं था।",
+      "narration_hi": "दोनों बहनों के लिए अपने पिता को यूँ पिटते देखना आसान नहीं था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair",
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 80,
+      "end_sec": 86,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_muyan': 'left', 'su_bainian': 'right'}, {'su_muyan': 'ivory blouse straight black hair', 'su_bainian': 'sage sweater auburn ponytail'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: दोनों बहनों के लिए अपने पिता को यूँ पिटते देखना आसान नहीं था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch97_s19",
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "दीदी, कहीं हम बुरी बेटियाँ तो नहीं? पापा को मार पड़ रही है और हम खड़े देख रहे हैं।",
+      "narration_hi": "दीदी, कहीं हम बुरी बेटियाँ तो नहीं? पापा को मार पड़ रही है और हम खड़े देख रहे हैं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_bainian": "left"
+      },
+      "outfits": {
+        "su_bainian": "sage sweater auburn ponytail"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 86,
+      "end_sec": 94,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_bainian': 'left'}, {'su_bainian': 'sage sweater auburn ponytail'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: दीदी, कहीं हम बुरी बेटियाँ तो नहीं? पापा को मार पड़ रही है और हम खड़े देख रहे हैं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch97_s20",
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "मुयान कड़वाहट से मुस्कुराई। पहले मुँह किसने मोड़ा था? फिर मदद करके गालियाँ सुननी हैं?",
+      "narration_hi": "मुयान कड़वाहट से मुस्कुराई। पहले मुँह किसने मोड़ा था? फिर मदद करके गालियाँ सुननी हैं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_muyan": "right"
+      },
+      "outfits": {
+        "su_muyan": "ivory blouse straight black hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 94,
+      "end_sec": 101,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_muyan': 'right'}, {'su_muyan': 'ivory blouse straight black hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: मुयान कड़वाहट से मुस्कुराई। पहले मुँह किसने मोड़ा था? फिर मदद करके गालियाँ सुननी हैं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch97_s21",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग ने सुन लिया। मन में चिल्लाए, तुम्हें तो तुम्हारी माँ ने भगाया था। मुझे तो बचाओ!",
+      "narration_hi": "चीमिंग ने सुन लिया। मन में चिल्लाए, तुम्हें तो तुम्हारी माँ ने भगाया था। मुझे तो बचाओ!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 101,
+      "end_sec": 108,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: चीमिंग ने सुन लिया। मन में चिल्लाए, तुम्हें तो तुम्हारी माँ ने भगाया था। मुझे तो बचाओ! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch97_s22",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मगर मन की आवाज़ बेटियों तक नहीं पहुँची। कोई आगे नहीं आया। अब तो उन्हें लगा कि बेहोश हो जाएँ तो अच्छा है।",
+      "narration_hi": "मगर मन की आवाज़ बेटियों तक नहीं पहुँची। कोई आगे नहीं आया। अब तो उन्हें लगा कि बेहोश हो जाएँ तो अच्छा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 108,
+      "end_sec": 117,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch97_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: मगर मन की आवाज़ बेटियों तक नहीं पहुँची। कोई आगे नहीं आया। अब तो उन्हें लगा कि बेहोश हो जाएँ तो अच्छा है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch97_s23",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "कम से कम ये बेइज़्ज़ती महसूस नहीं होगी।",
+      "narration_hi": "कम से कम ये बेइज़्ज़ती महसूस नहीं होगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "tight reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 117,
+      "end_sec": 121,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. tight reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: कम से कम ये बेइज़्ज़ती महसूस नहीं होगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch97_s24",
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "तभी सूट की एक आस्तीन नज़र आई। किसी ने शॉन की कलाई थाम ली थी।",
+      "narration_hi": "तभी सूट की एक आस्तीन नज़र आई। किसी ने शॉन की कलाई थाम ली थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 121,
+      "end_sec": 128,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'han_mingyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: तभी सूट की एक आस्तीन नज़र आई। किसी ने शॉन की कलाई थाम ली थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch97_s25",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "क्यों भाई, तुम्हें भी मेरी ख़ास मालिश चाहिए?",
+      "narration_hi": "क्यों भाई, तुम्हें भी मेरी ख़ास मालिश चाहिए?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 128,
+      "end_sec": 132,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: क्यों भाई, तुम्हें भी मेरी ख़ास मालिश चाहिए? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch97_s26",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "बस करो। अंकल तुमसे बड़े हैं। उनके साथ ये कुछ ज़्यादा ही हो रहा है।",
+      "narration_hi": "बस करो। अंकल तुमसे बड़े हैं। उनके साथ ये कुछ ज़्यादा ही हो रहा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 132,
+      "end_sec": 139,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: बस करो। अंकल तुमसे बड़े हैं। उनके साथ ये कुछ ज़्यादा ही हो रहा है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch97_s27",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "ठीक है। इनकी जगह तुम मार खा लो, मैं इन्हें छोड़ दूँगा।",
+      "narration_hi": "ठीक है। इनकी जगह तुम मार खा लो, मैं इन्हें छोड़ दूँगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 139,
+      "end_sec": 144,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: ठीक है। इनकी जगह तुम मार खा लो, मैं इन्हें छोड़ दूँगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch97_s28",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "हान मिंगयू ने पहले इसे मज़ाक समझा। फिर शॉन की आँखों में देखा।",
+      "narration_hi": "हान मिंगयू ने पहले इसे मज़ाक समझा। फिर शॉन की आँखों में देखा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 144,
+      "end_sec": 150,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: हान मिंगयू ने पहले इसे मज़ाक समझा। फिर शॉन की आँखों में देखा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch97_s29",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "ये तो सच में जवाब का इंतज़ार कर रहा था!",
+      "narration_hi": "ये तो सच में जवाब का इंतज़ार कर रहा था!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "tight reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 150,
+      "end_sec": 154,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. tight reaction, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: ये तो सच में जवाब का इंतज़ार कर रहा था! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch97_s30",
+      "cast": [
+        "su_xun",
+        "han_mingyu"
+      ],
+      "action": "शॉन हँसा। अरे मज़ाक था! उसने मिंगयू का कंधा थपथपाया और कुर्सी खींचकर बैठ गया।",
+      "narration_hi": "शॉन हँसा। अरे मज़ाक था! उसने मिंगयू का कंधा थपथपाया और कुर्सी खींचकर बैठ गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye",
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 154,
+      "end_sec": 161,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_xun': 'left', 'han_mingyu': 'right'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye', 'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: शॉन हँसा। अरे मज़ाक था! उसने मिंगयू का कंधा थपथपाया और कुर्सी खींचकर बैठ गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch97_s31",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मिंगयू की नज़रें गहरी हो गईं।",
+      "narration_hi": "मिंगयू की नज़रें गहरी हो गईं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 161,
+      "end_sec": 164,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch97_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: मिंगयू की नज़रें गहरी हो गईं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch97_s32",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "ये सिर्फ़ ताक़त के भरोसे नहीं उछल रहा था। आख़िर इसे किसका सहारा था?",
+      "narration_hi": "ये सिर्फ़ ताक़त के भरोसे नहीं उछल रहा था। आख़िर इसे किसका सहारा था?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "tight reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 164,
+      "end_sec": 170,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. tight reaction, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: ये सिर्फ़ ताक़त के भरोसे नहीं उछल रहा था। आख़िर इसे किसका सहारा था? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch97_s33",
+      "cast": [
+        "han_mingyu",
+        "han_father"
+      ],
+      "action": "बोगे बोलने ही वाले थे कि बेटे ने हाथ उठाकर उन्हें रोक दिया।",
+      "narration_hi": "बोगे बोलने ही वाले थे कि बेटे ने हाथ उठाकर उन्हें रोक दिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "left",
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair",
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 170,
+      "end_sec": 176,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_mingyu': 'left', 'han_father': 'right'}, {'han_mingyu': 'navy suit, swept brown hair', 'han_father': 'gray suit, silver temples'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: बोगे बोलने ही वाले थे कि बेटे ने हाथ उठाकर उन्हें रोक दिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch97_s34",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "पहले सब शांत हो जाइए। असली बात तो मेज़ पर रखी है। शॉन ने ख़ासा बड़ा सरप्राइज़ दिया है।",
+      "narration_hi": "पहले सब शांत हो जाइए। असली बात तो मेज़ पर रखी है। शॉन ने ख़ासा बड़ा सरप्राइज़ दिया है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Xinlan low beside chair",
+      "start_sec": 176,
+      "end_sec": 184,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Xinlan low beside chair. Wordless expression and gaze for: पहले सब शांत हो जाइए। असली बात तो मेज़ पर रखी है। शॉन ने ख़ासा बड़ा सरप्राइज़ दिया है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch97_s35",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान फ़र्श से उठी और झट से दोनों लाल किताबें उठा लीं। अंदर देखा तो सन्न रह गई।",
+      "narration_hi": "शिनलान फ़र्श से उठी और झट से दोनों लाल किताबें उठा लीं। अंदर देखा तो सन्न रह गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets with Xinlan",
+      "start_sec": 184,
+      "end_sec": 192,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets with Xinlan. Wordless expression and gaze for: शिनलान फ़र्श से उठी और झट से दोनों लाल किताबें उठा लीं। अंदर देखा तो सन्न रह गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch97_s36",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "तुम दोनों की शादी कैसे हो सकती है? ये नक़ली हैं! ज़रूर नक़ली हैं!",
+      "narration_hi": "तुम दोनों की शादी कैसे हो सकती है? ये नक़ली हैं! ज़रूर नक़ली हैं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets with Xinlan",
+      "start_sec": 192,
+      "end_sec": 198,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets with Xinlan. Wordless expression and gaze for: तुम दोनों की शादी कैसे हो सकती है? ये नक़ली हैं! ज़रूर नक़ली हैं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch97_s37",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चीमिंग ने उसके हाथ से लेकर ख़ुद देखा। उनका चेहरा उतर गया।",
+      "narration_hi": "चीमिंग ने उसके हाथ से लेकर ख़ुद देखा। उनका चेहरा उतर गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets with Qiming",
+      "start_sec": 198,
+      "end_sec": 203,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets with Qiming. Wordless expression and gaze for: चीमिंग ने उसके हाथ से लेकर ख़ुद देखा। उनका चेहरा उतर गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch97_s38",
+      "cast": [
+        "han_father",
+        "han_mother"
+      ],
+      "action": "फिर हान दंपती ने देखा। आख़िर में दोनों काग़ज़ मिंगयू के पास पहुँचे।",
+      "narration_hi": "फिर हान दंपती ने देखा। आख़िर में दोनों काग़ज़ मिंगयू के पास पहुँचे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "two red marriage booklets passed to Hans",
+      "start_sec": 203,
+      "end_sec": 209,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'han_mother': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mother': 'plum dress, dark updo'}. two red marriage booklets passed to Hans. Wordless expression and gaze for: फिर हान दंपती ने देखा। आख़िर में दोनों काग़ज़ मिंगयू के पास पहुँचे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch97_s39",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "दोनों चाहते थे कि ये मुयान की शादी टालने की कोई चाल हो।",
+      "narration_hi": "दोनों चाहते थे कि ये मुयान की शादी टालने की कोई चाल हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 209,
+      "end_sec": 214,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch97_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: दोनों चाहते थे कि ये मुयान की शादी टालने की कोई चाल हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch97_s40",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "मगर काग़ज़ बिल्कुल असली लग रहे थे।",
+      "narration_hi": "मगर काग़ज़ बिल्कुल असली लग रहे थे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "closer two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 214,
+      "end_sec": 217,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch97_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. closer two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: मगर काग़ज़ बिल्कुल असली लग रहे थे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch97_s41",
+      "cast": [
+        "han_father"
+      ],
+      "action": "चीमिंग साहब! ये दोनों पहले ही शादी कैसे कर चुके हैं? मुझे जवाब चाहिए!",
+      "narration_hi": "चीमिंग साहब! ये दोनों पहले ही शादी कैसे कर चुके हैं? मुझे जवाब चाहिए!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 217,
+      "end_sec": 223,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: चीमिंग साहब! ये दोनों पहले ही शादी कैसे कर चुके हैं? मुझे जवाब चाहिए! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch97_s42",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मुझे नहीं पता। कोई और होता तो मान लेता। मगर ये दोनों? नामुमकिन!",
+      "narration_hi": "मुझे नहीं पता। कोई और होता तो मान लेता। मगर ये दोनों? नामुमकिन!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 223,
+      "end_sec": 229,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch97_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: मुझे नहीं पता। कोई और होता तो मान लेता। मगर ये दोनों? नामुमकिन! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch97_s43",
+      "cast": [
+        "han_father"
+      ],
+      "action": "नामुमकिन क्या? सबूत सामने है! हान दंपती ने तो अब रिश्ता तोड़ने की सोच ली थी।",
+      "narration_hi": "नामुमकिन क्या? सबूत सामने है! हान दंपती ने तो अब रिश्ता तोड़ने की सोच ली थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 229,
+      "end_sec": 236,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_father': 'right'}, {'han_father': 'gray suit, silver temples'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: नामुमकिन क्या? सबूत सामने है! हान दंपती ने तो अब रिश्ता तोड़ने की सोच ली थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch97_s44",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "मगर मिंगयू बोला, ये सिर्फ़ शादी से बचने का बहाना है। मुझे कोई एतराज़ नहीं।",
+      "narration_hi": "मगर मिंगयू बोला, ये सिर्फ़ शादी से बचने का बहाना है। मुझे कोई एतराज़ नहीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 236,
+      "end_sec": 243,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: मगर मिंगयू बोला, ये सिर्फ़ शादी से बचने का बहाना है। मुझे कोई एतराज़ नहीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch97_s45",
+      "cast": [
+        "han_father",
+        "han_mingyu"
+      ],
+      "action": "किसी शादीशुदा लड़की से कैसे शादी करोगे?",
+      "narration_hi": "किसी शादीशुदा लड़की से कैसे शादी करोगे?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 243,
+      "end_sec": 247,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch97_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium two shot, only {'han_father': 'left', 'han_mingyu': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: किसी शादीशुदा लड़की से कैसे शादी करोगे? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b46",
+      "scene_id": "ch97_s46",
+      "cast": [
+        "han_father",
+        "han_mingyu"
+      ],
+      "action": "पापा, यहाँ से बात बाहर कौन ले जाएगा? और ले भी गया तो हमें अफ़वाहों का क्या डर?",
+      "narration_hi": "पापा, यहाँ से बात बाहर कौन ले जाएगा? और ले भी गया तो हमें अफ़वाहों का क्या डर?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "closer two shot",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_father": "left",
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_father": "gray suit, silver temples",
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 247,
+      "end_sec": 255,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. closer two shot, only {'han_father': 'left', 'han_mingyu': 'right'}, {'han_father': 'gray suit, silver temples', 'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: पापा, यहाँ से बात बाहर कौन ले जाएगा? और ले भी गया तो हमें अफ़वाहों का क्या डर? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b47",
+      "scene_id": "ch97_s47",
+      "cast": [
+        "han_mother"
+      ],
+      "action": "जिस लड़की ने मना करने के लिए इतना कुछ किया, उसे घर लाने का फ़ायदा क्या है?",
+      "narration_hi": "जिस लड़की ने मना करने के लिए इतना कुछ किया, उसे घर लाने का फ़ायदा क्या है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mother": "right"
+      },
+      "outfits": {
+        "han_mother": "plum dress, dark updo"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 255,
+      "end_sec": 263,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'han_mother': 'right'}, {'han_mother': 'plum dress, dark updo'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: जिस लड़की ने मना करने के लिए इतना कुछ किया, उसे घर लाने का फ़ायदा क्या है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b48",
+      "scene_id": "ch97_s48",
+      "cast": [
+        "han_mingyu"
+      ],
+      "action": "प्यार धीरे धीरे हो जाएगा। हाँ, इस बार मुयान हद पार कर गई। जवाब तो माँगना पड़ेगा।",
+      "narration_hi": "प्यार धीरे धीरे हो जाएगा। हाँ, इस बार मुयान हद पार कर गई। जवाब तो माँगना पड़ेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "eye level portrait",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "han_mingyu": "right"
+      },
+      "outfits": {
+        "han_mingyu": "navy suit, swept brown hair"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 263,
+      "end_sec": 270,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch97_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. eye level portrait, only {'han_mingyu': 'right'}, {'han_mingyu': 'navy suit, swept brown hair'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: प्यार धीरे धीरे हो जाएगा। हाँ, इस बार मुयान हद पार कर गई। जवाब तो माँगना पड़ेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b49",
+      "scene_id": "ch97_s49",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन बैठा उनकी फुसफुसाहट देख रहा था। इतनी देर लग रही है, मतलब अभी भी उम्मीद नहीं छोड़ी।",
+      "narration_hi": "शॉन बैठा उनकी फुसफुसाहट देख रहा था। इतनी देर लग रही है, मतलब अभी भी उम्मीद नहीं छोड़ी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "medium profile",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 270,
+      "end_sec": 278,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch97_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. medium profile, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: शॉन बैठा उनकी फुसफुसाहट देख रहा था। इतनी देर लग रही है, मतलब अभी भी उम्मीद नहीं छोड़ी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b50",
+      "scene_id": "ch97_s50",
+      "cast": [
+        "su_xun"
+      ],
+      "action": "तो फ़ैसला हुआ? रिश्ता रद्द कर रहे हैं ना? आप भी तो नहीं चाहेंगे कि लोग कहें, आपका बेटा जानबूझकर किसी का घर तोड़ रहा है।",
+      "narration_hi": "तो फ़ैसला हुआ? रिश्ता रद्द कर रहे हैं ना? आप भी तो नहीं चाहेंगे कि लोग कहें, आपका बेटा जानबूझकर किसी का घर तोड़ रहा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414889.html",
+      "camera": "close reaction",
+      "geography": "private lunch suite, walnut door left, round table right, warm daylight",
+      "positions": {
+        "su_xun": "left"
+      },
+      "outfits": {
+        "su_xun": "black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye"
+      },
+      "props": "two red marriage booklets on table, Qiming flushed",
+      "start_sec": 278,
+      "end_sec": 290,
+      "target_duration_sec": 12,
+      "image_path": "scenes/ch97_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. private lunch suite, walnut door left, round table right, warm daylight, key left. close reaction, only {'su_xun': 'left'}, {'su_xun': 'black hoodie, mole under anatomical left eye, single tiny mole below anatomical left eye'}. two red marriage booklets on table, Qiming flushed. Wordless expression and gaze for: तो फ़ैसला हुआ? रिश्ता रद्द कर रहे हैं ना? आप भी तो नहीं चाहेंगे कि लोग कहें, आपका बेटा जानबूझकर किसी का घर तोड़ रहा है। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}

@@ -18,3 +18,4 @@ Publication authorized for all 15 pairs. This does not confirm provisional names
 |tang_shuyu|provisional|[portrait](tang_shuyu/v01/close.png)|[views](tang_shuyu/v01/mirror.png)|
 |tang_chengye|provisional|[portrait](tang_chengye/v01/close.png)|[views](tang_chengye/v01/mirror.png)|
 |su_qingxia|provisional design|[portrait](su_qingxia/v01/close.png)|[views](su_qingxia/v01/mirror.png)|
+|su_security|ch83 ensemble, provisional|[portrait](su_security/v01/close.png)|spokesman = short messy light-brown hair, black suit + white shirt + loosened black tie, bruised cheek (ch83 s39/s41/s43/s44); other guards = generic black-suit faces, no distinctive look|

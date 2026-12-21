@@ -1,0 +1,1687 @@
+{
+  "chapter": 91,
+  "title": "Teesri Didi Ka Sahara",
+  "source": [
+    "https://www.shuhaige.net/362440/125414878.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "status": "preproduction",
+  "scene_count": 55,
+  "total_target_sec": 306,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "design": "Provisional staging; check anchors and previous final before rendering.",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "scene_id": "ch91_s01",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "चिंगश्या! ये क्या किया? अपने भाई पर कटोरी क्यों फेंकी?",
+      "narration_hi": "चिंगश्या! ये क्या किया? अपने भाई पर कटोरी क्यों फेंकी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "porridge on Wen, napkin",
+      "start_sec": 0,
+      "end_sec": 5,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. porridge on Wen, napkin. Wordless expression and gaze for: चिंगश्या! ये क्या किया? अपने भाई पर कटोरी क्यों फेंकी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b02",
+      "scene_id": "ch91_s02",
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "शिनलान उसके चेहरे से दलिया पोंछने लगी। इसे कुछ हो जाता तो?",
+      "narration_hi": "शिनलान उसके चेहरे से दलिया पोंछने लगी। इसे कुछ हो जाता तो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace",
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "porridge on Wen, napkin",
+      "start_sec": 5,
+      "end_sec": 11,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium two shot, only {'qin_xinlan': 'left', 'su_wen': 'right'}, {'qin_xinlan': 'rose blouse star necklace', 'su_wen': 'pale blue shirt blond'}. porridge on Wen, napkin. Wordless expression and gaze for: शिनलान उसके चेहरे से दलिया पोंछने लगी। इसे कुछ हो जाता तो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b03",
+      "scene_id": "ch91_s03",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "दोनों को वेन के आगे ढाल बनते देख चिंगश्या का गुस्सा और बढ़ गया।",
+      "narration_hi": "दोनों को वेन के आगे ढाल बनते देख चिंगश्या का गुस्सा और बढ़ गया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "porridge on Wen, napkin",
+      "start_sec": 11,
+      "end_sec": 17,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. porridge on Wen, napkin. Wordless expression and gaze for: दोनों को वेन के आगे ढाल बनते देख चिंगश्या का गुस्सा और बढ़ गया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b04",
+      "scene_id": "ch91_s04",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "माँ, पापा, रहने दीजिए। दीदी ने जानबूझकर थोड़े ही मारा होगा।",
+      "narration_hi": "माँ, पापा, रहने दीजिए। दीदी ने जानबूझकर थोड़े ही मारा होगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 17,
+      "end_sec": 22,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: माँ, पापा, रहने दीजिए। दीदी ने जानबूझकर थोड़े ही मारा होगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b05",
+      "scene_id": "ch91_s05",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "ये लहजा चिंगश्या ने कितनी बार सुना था।",
+      "narration_hi": "ये लहजा चिंगश्या ने कितनी बार सुना था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 22,
+      "end_sec": 26,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch91_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: ये लहजा चिंगश्या ने कितनी बार सुना था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b06",
+      "scene_id": "ch91_s06",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "जब भी शॉन पर इल्ज़ाम लगता, वेन ठीक ऐसे ही उसकी तरफ़दारी करता था।",
+      "narration_hi": "जब भी शॉन पर इल्ज़ाम लगता, वेन ठीक ऐसे ही उसकी तरफ़दारी करता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 26,
+      "end_sec": 32,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: जब भी शॉन पर इल्ज़ाम लगता, वेन ठीक ऐसे ही उसकी तरफ़दारी करता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b07",
+      "scene_id": "ch91_s07",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "आज समझ आया कि वो बात शॉन को कितनी चुभती होगी।",
+      "narration_hi": "आज समझ आया कि वो बात शॉन को कितनी चुभती होगी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 32,
+      "end_sec": 37,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: आज समझ आया कि वो बात शॉन को कितनी चुभती होगी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b08",
+      "scene_id": "ch91_s08",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "वेन, मेरी रातों की नींद उड़ी है। एक अच्छा गाना नहीं मिल रहा।",
+      "narration_hi": "वेन, मेरी रातों की नींद उड़ी है। एक अच्छा गाना नहीं मिल रहा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 37,
+      "end_sec": 43,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: वेन, मेरी रातों की नींद उड़ी है। एक अच्छा गाना नहीं मिल रहा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b09",
+      "scene_id": "ch91_s09",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "मेरा एल्बम तुम्हारी वजह से रुका है। फिर तुम्हें हँसी कैसे आ रही है?",
+      "narration_hi": "मेरा एल्बम तुम्हारी वजह से रुका है। फिर तुम्हें हँसी कैसे आ रही है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 43,
+      "end_sec": 49,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मेरा एल्बम तुम्हारी वजह से रुका है। फिर तुम्हें हँसी कैसे आ रही है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b10",
+      "scene_id": "ch91_s10",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "मैं परेशान रहूँ और तुम मज़े करो? अब ऐसा नहीं होगा!",
+      "narration_hi": "मैं परेशान रहूँ और तुम मज़े करो? अब ऐसा नहीं होगा!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 49,
+      "end_sec": 54,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मैं परेशान रहूँ और तुम मज़े करो? अब ऐसा नहीं होगा! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b11",
+      "scene_id": "ch91_s11",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "माँ पापा एक दूसरे को देखने लगे। आज अचानक वो पुरानी बात कहाँ से निकल आई?",
+      "narration_hi": "माँ पापा एक दूसरे को देखने लगे। आज अचानक वो पुरानी बात कहाँ से निकल आई?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 54,
+      "end_sec": 61,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: माँ पापा एक दूसरे को देखने लगे। आज अचानक वो पुरानी बात कहाँ से निकल आई? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b12",
+      "scene_id": "ch91_s12",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन मन ही मन झुँझलाया। कब तक ये बात सुननी पड़ेगी?",
+      "narration_hi": "वेन मन ही मन झुँझलाया। कब तक ये बात सुननी पड़ेगी?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 61,
+      "end_sec": 66,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: वेन मन ही मन झुँझलाया। कब तक ये बात सुननी पड़ेगी? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b13",
+      "scene_id": "ch91_s13",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "उसे लगा दीदी को उसकी ख़ुशी खल रही है। उसने जवाब देने के बजाय चेहरा लटका लिया।",
+      "narration_hi": "उसे लगा दीदी को उसकी ख़ुशी खल रही है। उसने जवाब देने के बजाय चेहरा लटका लिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 66,
+      "end_sec": 73,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: उसे लगा दीदी को उसकी ख़ुशी खल रही है। उसने जवाब देने के बजाय चेहरा लटका लिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b14",
+      "scene_id": "ch91_s14",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "माफ़ कर दो दीदी। बस चाहता था कि आप एक बार मेरी तरफ़ ध्यान दो।",
+      "narration_hi": "माफ़ कर दो दीदी। बस चाहता था कि आप एक बार मेरी तरफ़ ध्यान दो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 73,
+      "end_sec": 80,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: माफ़ कर दो दीदी। बस चाहता था कि आप एक बार मेरी तरफ़ ध्यान दो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b15",
+      "scene_id": "ch91_s15",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "जब मेरे पास कुछ नहीं था, आपके गाने ही मेरा सहारा थे। आप मेरी हीरो थीं।",
+      "narration_hi": "जब मेरे पास कुछ नहीं था, आपके गाने ही मेरा सहारा थे। आप मेरी हीरो थीं।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 80,
+      "end_sec": 87,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: जब मेरे पास कुछ नहीं था, आपके गाने ही मेरा सहारा थे। आप मेरी हीरो थीं। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b16",
+      "scene_id": "ch91_s16",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "उसी चक्कर में मुझसे इतनी बड़ी ग़लती हो गई।",
+      "narration_hi": "उसी चक्कर में मुझसे इतनी बड़ी ग़लती हो गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 87,
+      "end_sec": 91,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch91_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: उसी चक्कर में मुझसे इतनी बड़ी ग़लती हो गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b17",
+      "scene_id": "ch91_s17",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मेरी वजह से आज शॉन भैया आपको नए गाने नहीं दे रहे।",
+      "narration_hi": "मेरी वजह से आज शॉन भैया आपको नए गाने नहीं दे रहे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 91,
+      "end_sec": 96,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मेरी वजह से आज शॉन भैया आपको नए गाने नहीं दे रहे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b18",
+      "scene_id": "ch91_s18",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "आपका गुस्सा जायज़ है। चाहे मार लो, चाहे डाँट लो। बस आपको अच्छा लगना चाहिए।",
+      "narration_hi": "आपका गुस्सा जायज़ है। चाहे मार लो, चाहे डाँट लो। बस आपको अच्छा लगना चाहिए।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 96,
+      "end_sec": 103,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: आपका गुस्सा जायज़ है। चाहे मार लो, चाहे डाँट लो। बस आपको अच्छा लगना चाहिए। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b19",
+      "scene_id": "ch91_s19",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "चिंगश्या को लगा कि शायद वेन को सच में पछतावा है।",
+      "narration_hi": "चिंगश्या को लगा कि शायद वेन को सच में पछतावा है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 103,
+      "end_sec": 108,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: चिंगश्या को लगा कि शायद वेन को सच में पछतावा है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b20",
+      "scene_id": "ch91_s20",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मगर उसके पिता ने उसी माफ़ी का बिल्कुल अलग मतलब निकाला।",
+      "narration_hi": "मगर उसके पिता ने उसी माफ़ी का बिल्कुल अलग मतलब निकाला।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 108,
+      "end_sec": 113,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मगर उसके पिता ने उसी माफ़ी का बिल्कुल अलग मतलब निकाला। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b21",
+      "scene_id": "ch91_s21",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "उन्हें लगा बेटी ख़ुद गाना नहीं लिख पाई।",
+      "narration_hi": "उन्हें लगा बेटी ख़ुद गाना नहीं लिख पाई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 113,
+      "end_sec": 117,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch91_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: उन्हें लगा बेटी ख़ुद गाना नहीं लिख पाई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b22",
+      "scene_id": "ch91_s22",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शॉन से भी नहीं मिला तो भाई पर बरस पड़ी।",
+      "narration_hi": "शॉन से भी नहीं मिला तो भाई पर बरस पड़ी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 117,
+      "end_sec": 121,
+      "target_duration_sec": 4,
+      "image_path": "scenes/ch91_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: शॉन से भी नहीं मिला तो भाई पर बरस पड़ी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b23",
+      "scene_id": "ch91_s23",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "बहुत हो गया। इतनी पुरानी छोटी सी बात का क्या हिसाब रखना?",
+      "narration_hi": "बहुत हो गया। इतनी पुरानी छोटी सी बात का क्या हिसाब रखना?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 121,
+      "end_sec": 127,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: बहुत हो गया। इतनी पुरानी छोटी सी बात का क्या हिसाब रखना? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b24",
+      "scene_id": "ch91_s24",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मैं किसी संगीतकार से कह दूँगा। तुम्हारे गाने का इंतज़ाम हो जाएगा।",
+      "narration_hi": "मैं किसी संगीतकार से कह दूँगा। तुम्हारे गाने का इंतज़ाम हो जाएगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 127,
+      "end_sec": 132,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मैं किसी संगीतकार से कह दूँगा। तुम्हारे गाने का इंतज़ाम हो जाएगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b25",
+      "scene_id": "ch91_s25",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "पापा, छोटी सी बात? अभी वक़्त ही कितना बीता है?",
+      "narration_hi": "पापा, छोटी सी बात? अभी वक़्त ही कितना बीता है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 132,
+      "end_sec": 137,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: पापा, छोटी सी बात? अभी वक़्त ही कितना बीता है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b26",
+      "scene_id": "ch91_s26",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "मेरा पूरा भविष्य दाँव पर लगा था और आप ऐसे कह रहे हैं जैसे कुछ हुआ ही नहीं!",
+      "narration_hi": "मेरा पूरा भविष्य दाँव पर लगा था और आप ऐसे कह रहे हैं जैसे कुछ हुआ ही नहीं!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 137,
+      "end_sec": 145,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch91_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मेरा पूरा भविष्य दाँव पर लगा था और आप ऐसे कह रहे हैं जैसे कुछ हुआ ही नहीं! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b27",
+      "scene_id": "ch91_s27",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "तो आज तक चुप क्यों थीं? अब अचानक हिसाब लेना है?",
+      "narration_hi": "तो आज तक चुप क्यों थीं? अब अचानक हिसाब लेना है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 145,
+      "end_sec": 150,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: तो आज तक चुप क्यों थीं? अब अचानक हिसाब लेना है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b28",
+      "scene_id": "ch91_s28",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "झगड़ा ही करना है ना तुम्हें?",
+      "narration_hi": "झगड़ा ही करना है ना तुम्हें?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 150,
+      "end_sec": 153,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: झगड़ा ही करना है ना तुम्हें? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b29",
+      "scene_id": "ch91_s29",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "आप दोनों ने उसे बचा लिया था!",
+      "narration_hi": "आप दोनों ने उसे बचा लिया था!",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 153,
+      "end_sec": 156,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: आप दोनों ने उसे बचा लिया था! No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b30",
+      "scene_id": "ch91_s30",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "फिर घर में इतना सब हो गया कि बात दब गई।",
+      "narration_hi": "फिर घर में इतना सब हो गया कि बात दब गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 156,
+      "end_sec": 161,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: फिर घर में इतना सब हो गया कि बात दब गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b31",
+      "scene_id": "ch91_s31",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "उसे देखिए। कहीं से लगता है कि उसने अपनी ग़लती की कोई क़ीमत चुकाई है?",
+      "narration_hi": "उसे देखिए। कहीं से लगता है कि उसने अपनी ग़लती की कोई क़ीमत चुकाई है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 161,
+      "end_sec": 168,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: उसे देखिए। कहीं से लगता है कि उसने अपनी ग़लती की कोई क़ीमत चुकाई है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b32",
+      "scene_id": "ch91_s32",
+      "cast": [
+        "su_qiming",
+        "su_qingxia"
+      ],
+      "action": "बस करो! नहीं पापा, क्यों करूँ?",
+      "narration_hi": "बस करो! नहीं पापा, क्यों करूँ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 168,
+      "end_sec": 171,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium two shot, only {'su_qiming': 'left', 'su_qingxia': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: बस करो! नहीं पापा, क्यों करूँ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b33",
+      "scene_id": "ch91_s33",
+      "cast": [
+        "su_qiming",
+        "su_qingxia"
+      ],
+      "action": "फ़ायदे सारे उसके और नुक़सान किसी और का। ये कहाँ का इंसाफ़ है?",
+      "narration_hi": "फ़ायदे सारे उसके और नुक़सान किसी और का। ये कहाँ का इंसाफ़ है?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "closer two shot",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 171,
+      "end_sec": 177,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. closer two shot, only {'su_qiming': 'left', 'su_qingxia': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: फ़ायदे सारे उसके और नुक़सान किसी और का। ये कहाँ का इंसाफ़ है? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b34",
+      "scene_id": "ch91_s34",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "पाँचों बहनों में सबसे जल्दी गुस्सा चिंगश्या को आता था।",
+      "narration_hi": "पाँचों बहनों में सबसे जल्दी गुस्सा चिंगश्या को आता था।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 177,
+      "end_sec": 182,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: पाँचों बहनों में सबसे जल्दी गुस्सा चिंगश्या को आता था। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b35",
+      "scene_id": "ch91_s35",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "मगर आज बात कटोरी पर ही ख़त्म हो जाती।",
+      "narration_hi": "मगर आज बात कटोरी पर ही ख़त्म हो जाती।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 182,
+      "end_sec": 185,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मगर आज बात कटोरी पर ही ख़त्म हो जाती। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b36",
+      "scene_id": "ch91_s36",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "माँ पापा का भेदभाव देखकर अब वो सज़ा चाहती थी।",
+      "narration_hi": "माँ पापा का भेदभाव देखकर अब वो सज़ा चाहती थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 185,
+      "end_sec": 190,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: माँ पापा का भेदभाव देखकर अब वो सज़ा चाहती थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b37",
+      "scene_id": "ch91_s37",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "या तो वेन एक नया गाना दे, या फिर…",
+      "narration_hi": "या तो वेन एक नया गाना दे, या फिर…",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 190,
+      "end_sec": 193,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: या तो वेन एक नया गाना दे, या फिर… No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b38",
+      "scene_id": "ch91_s38",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "कंपनी में इसका पद वापस लीजिए। जेबख़र्च बंद कीजिए। नहीं तो ये कभी नहीं सुधरेगा।",
+      "narration_hi": "कंपनी में इसका पद वापस लीजिए। जेबख़र्च बंद कीजिए। नहीं तो ये कभी नहीं सुधरेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 193,
+      "end_sec": 200,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: कंपनी में इसका पद वापस लीजिए। जेबख़र्च बंद कीजिए। नहीं तो ये कभी नहीं सुधरेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b39",
+      "scene_id": "ch91_s39",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "पल भर के लिए वेन के होंठों पर कड़वाहट दिखी। इस दीदी को भी सबक़ सिखाना पड़ेगा।",
+      "narration_hi": "पल भर के लिए वेन के होंठों पर कड़वाहट दिखी। इस दीदी को भी सबक़ सिखाना पड़ेगा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 200,
+      "end_sec": 207,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: पल भर के लिए वेन के होंठों पर कड़वाहट दिखी। इस दीदी को भी सबक़ सिखाना पड़ेगा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b40",
+      "scene_id": "ch91_s40",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मगर शिनरोउ सामने थी।",
+      "narration_hi": "मगर शिनरोउ सामने थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 207,
+      "end_sec": 210,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: मगर शिनरोउ सामने थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b41",
+      "scene_id": "ch91_s41",
+      "cast": [
+        "su_wen"
+      ],
+      "action": "सबसे ज़्यादा चाहने वाली बहन को शक हो जाए, ये डर था। वो चुप रहा।",
+      "narration_hi": "सबसे ज़्यादा चाहने वाली बहन को शक हो जाए, ये डर था। वो चुप रहा।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_wen": "pale blue shirt blond"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 210,
+      "end_sec": 215,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'su_wen': 'right'}, {'su_wen': 'pale blue shirt blond'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: सबसे ज़्यादा चाहने वाली बहन को शक हो जाए, ये डर था। वो चुप रहा। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b42",
+      "scene_id": "ch91_s42",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान ख़ुद आगे आ गई। शॉन ने गाना नहीं दिया तो उसकी भड़ास अपने भाई पर क्यों निकाल रही हो?",
+      "narration_hi": "शिनलान ख़ुद आगे आ गई। शॉन ने गाना नहीं दिया तो उसकी भड़ास अपने भाई पर क्यों निकाल रही हो?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 215,
+      "end_sec": 224,
+      "target_duration_sec": 9,
+      "image_path": "scenes/ch91_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: शिनलान ख़ुद आगे आ गई। शॉन ने गाना नहीं दिया तो उसकी भड़ास अपने भाई पर क्यों निकाल रही हो? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b43",
+      "scene_id": "ch91_s43",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "माँ, आपको सच में लगता है कि मैं बस गुस्सा उतारने के लिए ऐसा कर रही हूँ?",
+      "narration_hi": "माँ, आपको सच में लगता है कि मैं बस गुस्सा उतारने के लिए ऐसा कर रही हूँ?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 224,
+      "end_sec": 232,
+      "target_duration_sec": 8,
+      "image_path": "scenes/ch91_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: माँ, आपको सच में लगता है कि मैं बस गुस्सा उतारने के लिए ऐसा कर रही हूँ? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b44",
+      "scene_id": "ch91_s44",
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "और नहीं तो क्या? माँ के इन चार शब्दों ने चिंगश्या को तोड़ दिया।",
+      "narration_hi": "और नहीं तो क्या? माँ के इन चार शब्दों ने चिंगश्या को तोड़ दिया।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 232,
+      "end_sec": 238,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'qin_xinlan': 'right'}, {'qin_xinlan': 'rose blouse star necklace'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: और नहीं तो क्या? माँ के इन चार शब्दों ने चिंगश्या को तोड़ दिया। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b45",
+      "scene_id": "ch91_s45",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "उसने कुर्सी उठाकर सिर के ऊपर कर ली। मगर उसमें शॉन जैसी हिम्मत नहीं थी।",
+      "narration_hi": "उसने कुर्सी उठाकर सिर के ऊपर कर ली। मगर उसमें शॉन जैसी हिम्मत नहीं थी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "heavy table, spill, Wen face wiped",
+      "start_sec": 238,
+      "end_sec": 245,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. heavy table, spill, Wen face wiped. Wordless expression and gaze for: उसने कुर्सी उठाकर सिर के ऊपर कर ली। मगर उसमें शॉन जैसी हिम्मत नहीं थी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b46",
+      "scene_id": "ch91_s46",
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "पिता की एक घुड़की पर उसके हाथ ढीले पड़ गए। कुर्सी धड़ाम से नीचे गिरी।",
+      "narration_hi": "पिता की एक घुड़की पर उसके हाथ ढीले पड़ गए। कुर्सी धड़ाम से नीचे गिरी।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair"
+      },
+      "props": "fallen chair and spill",
+      "start_sec": 245,
+      "end_sec": 252,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. close reaction, only {'su_qiming': 'left'}, {'su_qiming': 'charcoal vest white shirt silver hair'}. fallen chair and spill. Wordless expression and gaze for: पिता की एक घुड़की पर उसके हाथ ढीले पड़ गए। कुर्सी धड़ाम से नीचे गिरी। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b47",
+      "scene_id": "ch91_s47",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "चिंगश्या आँसू पोंछती हुई भाग गई।",
+      "narration_hi": "चिंगश्या आँसू पोंछती हुई भाग गई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "fallen chair and spill",
+      "start_sec": 252,
+      "end_sec": 255,
+      "target_duration_sec": 3,
+      "image_path": "scenes/ch91_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. fallen chair and spill. Wordless expression and gaze for: चिंगश्या आँसू पोंछती हुई भाग गई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b48",
+      "scene_id": "ch91_s48",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "आज की बात न वो माँ पापा को भूलने वाली थी, न वेन को।",
+      "narration_hi": "आज की बात न वो माँ पापा को भूलने वाली थी, न वेन को।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "fallen chair and spill",
+      "start_sec": 255,
+      "end_sec": 260,
+      "target_duration_sec": 5,
+      "image_path": "scenes/ch91_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. tight reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. fallen chair and spill. Wordless expression and gaze for: आज की बात न वो माँ पापा को भूलने वाली थी, न वेन को। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b49",
+      "scene_id": "ch91_s49",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "चिंगश्या, सुनो! फिर शिनरोउ बोली, इतनी छोटी बात पर इतना गुस्सा। कितनी नासमझ है।",
+      "narration_hi": "चिंगश्या, सुनो! फिर शिनरोउ बोली, इतनी छोटी बात पर इतना गुस्सा। कितनी नासमझ है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium profile",
+      "geography": "Su dining room",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "fallen chair and spill",
+      "start_sec": 260,
+      "end_sec": 266,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium profile, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy jacket chestnut low bun'}. fallen chair and spill. Wordless expression and gaze for: चिंगश्या, सुनो! फिर शिनरोउ बोली, इतनी छोटी बात पर इतना गुस्सा। कितनी नासमझ है। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b50",
+      "scene_id": "ch91_s50",
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "काश सब तुम्हारी तरह समझदार होतीं। कम से कम तुम तो पूरे घर की सोचती हो।",
+      "narration_hi": "काश सब तुम्हारी तरह समझदार होतीं। कम से कम तुम तो पूरे घर की सोचती हो।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium two shot",
+      "geography": "Su dining room",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "charcoal vest white shirt silver hair",
+        "qin_xinlan": "rose blouse star necklace"
+      },
+      "props": "fallen chair and spill",
+      "start_sec": 266,
+      "end_sec": 273,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. medium two shot, only {'su_qiming': 'left', 'qin_xinlan': 'right'}, {'su_qiming': 'charcoal vest white shirt silver hair', 'qin_xinlan': 'rose blouse star necklace'}. fallen chair and spill. Wordless expression and gaze for: काश सब तुम्हारी तरह समझदार होतीं। कम से कम तुम तो पूरे घर की सोचती हो। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b51",
+      "scene_id": "ch91_s51",
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "शिनरोउ मुस्कुराई। एक दिन समझ जाएँगी। मैं ऊपर देख लूँ, कहीं वो फिर कुछ न कर बैठे।",
+      "narration_hi": "शिनरोउ मुस्कुराई। एक दिन समझ जाएँगी। मैं ऊपर देख लूँ, कहीं वो फिर कुछ न कर बैठे।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "eye level portrait",
+      "geography": "Su dining room",
+      "positions": {
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun"
+      },
+      "props": "fallen chair and spill",
+      "start_sec": 273,
+      "end_sec": 280,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s51.jpg",
+      "audio_path": "audio/b51.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Su dining room, key left. eye level portrait, only {'su_xinrou': 'right'}, {'su_xinrou': 'navy jacket chestnut low bun'}. fallen chair and spill. Wordless expression and gaze for: शिनरोउ मुस्कुराई। एक दिन समझ जाएँगी। मैं ऊपर देख लूँ, कहीं वो फिर कुछ न कर बैठे। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b52",
+      "scene_id": "ch91_s52",
+      "cast": [
+        "su_xinrou",
+        "su_qingxia"
+      ],
+      "action": "कमरे में पहुँचते ही उसने चिंगश्या को गले लगा लिया। तुम्हारे साथ बहुत ग़लत हुआ।",
+      "narration_hi": "कमरे में पहुँचते ही उसने चिंगश्या को गले लगा लिया। तुम्हारे साथ बहुत ग़लत हुआ।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "medium two shot",
+      "geography": "Qingxia bedroom",
+      "positions": {
+        "su_xinrou": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun",
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "lilac bedding",
+      "start_sec": 280,
+      "end_sec": 286,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s52.jpg",
+      "audio_path": "audio/b52.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Qingxia bedroom, key left. medium two shot, only {'su_xinrou': 'left', 'su_qingxia': 'right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_qingxia': 'loose hair lilac casual dress'}. lilac bedding. Wordless expression and gaze for: कमरे में पहुँचते ही उसने चिंगश्या को गले लगा लिया। तुम्हारे साथ बहुत ग़लत हुआ। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b53",
+      "scene_id": "ch91_s53",
+      "cast": [
+        "su_xinrou",
+        "su_qingxia"
+      ],
+      "action": "ग़लती वेन की थी और डाँट तुम्हें पड़ी। मुझे माफ़ करना, बोलने की हिम्मत नहीं हुई।",
+      "narration_hi": "ग़लती वेन की थी और डाँट तुम्हें पड़ी। मुझे माफ़ करना, बोलने की हिम्मत नहीं हुई।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "closer two shot",
+      "geography": "Qingxia bedroom",
+      "positions": {
+        "su_xinrou": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_xinrou": "navy jacket chestnut low bun",
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "lilac bedding",
+      "start_sec": 286,
+      "end_sec": 293,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s53.jpg",
+      "audio_path": "audio/b53.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Qingxia bedroom, key left. closer two shot, only {'su_xinrou': 'left', 'su_qingxia': 'right'}, {'su_xinrou': 'navy jacket chestnut low bun', 'su_qingxia': 'loose hair lilac casual dress'}. lilac bedding. Wordless expression and gaze for: ग़लती वेन की थी और डाँट तुम्हें पड़ी। मुझे माफ़ करना, बोलने की हिम्मत नहीं हुई। No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b54",
+      "scene_id": "ch91_s54",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "दीदी, शुक्र है इस घर में आप हो! आप क्यों मेरे साथ डाँट खातीं?",
+      "narration_hi": "दीदी, शुक्र है इस घर में आप हो! आप क्यों मेरे साथ डाँट खातीं?",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "close reaction",
+      "geography": "Qingxia bedroom",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "lilac bedding",
+      "start_sec": 293,
+      "end_sec": 299,
+      "target_duration_sec": 6,
+      "image_path": "scenes/ch91_s54.jpg",
+      "audio_path": "audio/b54.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Qingxia bedroom, key left. close reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. lilac bedding. Wordless expression and gaze for: दीदी, शुक्र है इस घर में आप हो! आप क्यों मेरे साथ डाँट खातीं? No extra characters, readable writing, logos or flashbacks."
+    },
+    {
+      "beat_id": "b55",
+      "scene_id": "ch91_s55",
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "काश मुझमें भी शॉन जैसी हिम्मत होती। कम से कम वो अपने फ़ैसले ख़ुद लेता है।",
+      "narration_hi": "काश मुझमें भी शॉन जैसी हिम्मत होती। कम से कम वो अपने फ़ैसले ख़ुद लेता है।",
+      "source_status": "Hindi adaptation of public reader; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414878.html",
+      "camera": "tight reaction",
+      "geography": "Qingxia bedroom",
+      "positions": {
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_qingxia": "loose hair lilac casual dress"
+      },
+      "props": "lilac bedding",
+      "start_sec": 299,
+      "end_sec": 306,
+      "target_duration_sec": 7,
+      "image_path": "scenes/ch91_s55.jpg",
+      "audio_path": "audio/b55.wav",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise ink and two-step cel shading. Qingxia bedroom, key left. tight reaction, only {'su_qingxia': 'right'}, {'su_qingxia': 'loose hair lilac casual dress'}. lilac bedding. Wordless expression and gaze for: काश मुझमें भी शॉन जैसी हिम्मत होती। कम से कम वो अपने फ़ैसले ख़ुद लेता है। No extra characters, readable writing, logos or flashbacks."
+    }
+  ]
+}
