@@ -44,6 +44,8 @@ WARDROBE = {
     'han_father': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'han_mother': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'han_mingyu': 'registered provisional identity; source says suit at hotel, exact design unspecified',
+    'liu_zhichuang': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
+    'tang_liye': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'lead_officer': 'registry baseline: navy uniform, bareheaded',
     'wu_qian': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'wu_driver': 'registered provisional identity; suited chauffeur per source staging; exact design unspecified',

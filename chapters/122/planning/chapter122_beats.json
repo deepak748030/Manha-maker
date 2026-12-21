@@ -1,0 +1,1538 @@
+{
+  "chapter": 122,
+  "title": "Tang Buddhe, Ek Baat Se Khoon Nahi Thook Diya Na?",
+  "source": [
+    "https://www.shuhaige.net/362440/125414939.html",
+    "https://www.shuhaige.net/362440/125414939_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page across both pages (unofficial transcription); Hinglish adaptation for planning only.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 505,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_wen",
+        "su_xun"
+      ],
+      "action": "'Su... Shauun!' Vemn dar gaya — kya yeh yahan kab se khada hai? Kya maine jo kuch bhi bola, woh sab sun liya?",
+      "narration_hi": "'Su... Shauun!' Vemn dar gaya — kya yeh yahan kab se khada hai? Kya maine jo kuch bhi bola, woh sab sun liya?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Vemn ke saamne",
+      "positions": {
+        "su_wen": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn, Shauun, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Vemn ke saamne; preserve the listed scene geography. establishing wide; show only su_wen, su_xun; positions {\"su_wen\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn, Shauun, bheed. Depict this narration wordlessly through expression and gaze: 'Su... Shauun!' Vemn dar gaya — kya yeh yahan kab se khada hai? Kya maine jo kuch bhi bola, woh sab sun liya?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch122_s01",
+      "image_path": "scenes/ch122_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 10,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Vemn ne muskurane ki koshish ki — aur saamne se ek thapad aawaz ke saath aaya: 'Normal hai na? Galtiyan clear karni hai na?'",
+      "narration_hi": "Vemn ne muskurane ki koshish ki — aur saamne se ek thapad aawaz ke saath aaya: 'Normal hai na? Galtiyan clear karni hai na?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Vemn ke saamne",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn, Shauun, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Vemn ke saamne; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn, Shauun, bheed. Depict this narration wordlessly through expression and gaze: Vemn ne muskurane ki koshish ki — aur saamne se ek thapad aawaz ke saath aaya: 'Normal hai na? Galtiyan clear karni hai na?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch122_s02",
+      "image_path": "scenes/ch122_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 10,
+      "end_sec": 20,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Toh jab mauka mile, mere saamne hi naatak karta hai? Toh ab yeh abnormal insaan tujhe dikhayega ki clear na hone wali galti kya hoti hai!'",
+      "narration_hi": "'Toh jab mauka mile, mere saamne hi naatak karta hai? Toh ab yeh abnormal insaan tujhe dikhayega ki clear na hone wali galti kya hoti hai!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Vemn ke saamne",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn, Shauun, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Vemn ke saamne; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn, Shauun, bheed. Depict this narration wordlessly through expression and gaze: 'Toh jab mauka mile, mere saamne hi naatak karta hai? Toh ab yeh abnormal insaan tujhe dikhayega ki clear na hone wali galti kya hoti hai!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch122_s03",
+      "image_path": "scenes/ch122_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 20,
+      "end_sec": 31,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "'Nahi! Xun bhai main galti—' *THAP!* 'Aaaah!' — Vemn ka muh tirchha ho gaya.",
+      "narration_hi": "'Nahi! Xun bhai main galti—' *THAP!* 'Aaaah!' — Vemn ka muh tirchha ho gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Vemn ke saamne",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn, Shauun, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Vemn ke saamne; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn, Shauun, bheed. Depict this narration wordlessly through expression and gaze: 'Nahi! Xun bhai main galti—' *THAP!* 'Aaaah!' — Vemn ka muh tirchha ho gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch122_s04",
+      "image_path": "scenes/ch122_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 31,
+      "end_sec": 37,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Main tujhe ugal-pulk ki saza dunga! Chehra theek hua nahi ki dard bhool gaya? Toh yaad dilaata hoon!' — aur thapad ki barsaat.",
+      "narration_hi": "'Main tujhe ugal-pulk ki saza dunga! Chehra theek hua nahi ki dard bhool gaya? Toh yaad dilaata hoon!' — aur thapad ki barsaat.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Vemn ke saamne",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn, Shauun, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Vemn ke saamne; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn, Shauun, bheed. Depict this narration wordlessly through expression and gaze: 'Main tujhe ugal-pulk ki saza dunga! Chehra theek hua nahi ki dard bhool gaya? Toh yaad dilaata hoon!' — aur thapad ki barsaat.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch122_s05",
+      "image_path": "scenes/ch122_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 37,
+      "end_sec": 47,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Poora hall khamosh — sirf thapad ki tez-tez aawaz goonj rahi thi, har shakl jade.",
+      "narration_hi": "Poora hall khamosh — sirf thapad ki tez-tez aawaz goonj rahi thi, har shakl jade.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, thaap ki aawaz",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn ka sujan-bhara chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, thaap ki aawaz; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn ka sujan-bhara chehra. Depict this narration wordlessly through expression and gaze: Poora hall khamosh — sirf thapad ki tez-tez aawaz goonj rahi thi, har shakl jade.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch122_s06",
+      "image_path": "scenes/ch122_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 47,
+      "end_sec": 54,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "'Shauun! Tu... tu toh mar gaya tha?!' — Qiming aur Xinlan ke hosh udd gaye: mare hue ka achanak dikhna aur sabke saamne beta peetna!",
+      "narration_hi": "'Shauun! Tu... tu toh mar gaya tha?!' — Qiming aur Xinlan ke hosh udd gaye: mare hue ka achanak dikhna aur sabke saamne beta peetna!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, thaap ki aawaz",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn ka sujan-bhara chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, thaap ki aawaz; preserve the listed scene geography. medium two-shot; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn ka sujan-bhara chehra. Depict this narration wordlessly through expression and gaze: 'Shauun! Tu... tu toh mar gaya tha?!' — Qiming aur Xinlan ke hosh udd gaye: mare hue ka achanak dikhna aur sabke saamne beta peetna!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch122_s07",
+      "image_path": "scenes/ch122_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 54,
+      "end_sec": 65,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "'Ruk ja tu chhota janwar!' Xinlan chilli — par aawaz abhi poori hui thi ki...",
+      "narration_hi": "'Ruk ja tu chhota janwar!' Xinlan chilli — par aawaz abhi poori hui thi ki...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, thaap ki aawaz",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn ka sujan-bhara chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, thaap ki aawaz; preserve the listed scene geography. close reaction; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn ka sujan-bhara chehra. Depict this narration wordlessly through expression and gaze: 'Ruk ja tu chhota janwar!' Xinlan chilli — par aawaz abhi poori hui thi ki.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch122_s08",
+      "image_path": "scenes/ch122_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 65,
+      "end_sec": 72,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Gaali mat!' — 'Arhat Demon-Shatter Punch — अरहत-शैतान-भंजक मुक्का!' ek mukke mein Xinlan ke do daant toot gaye, woh muh pakad kar zameen par lipat gayi.",
+      "narration_hi": "'Gaali mat!' — 'Arhat Demon-Shatter Punch — अरहत-शैतान-भंजक मुक्का!' ek mukke mein Xinlan ke do daant toot gaye, woh muh pakad kar zameen par lipat gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, thaap ki aawaz",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn ka sujan-bhara chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, thaap ki aawaz; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn ka sujan-bhara chehra. Depict this narration wordlessly through expression and gaze: 'Gaali mat!' — 'Arhat Demon-Shatter Punch — अरहत-शैतान-भंजक मुक्का!' ek mukke mein Xinlan ke do daant toot gaye, woh muh pakad kar zameen par lipat gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch122_s09",
+      "image_path": "scenes/ch122_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 72,
+      "end_sec": 83,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Qiming ko pachtawa hua — pehle hi uski bewakoof biwi ka muh band kar lena chahiye tha. Usne use uthaya, aankhein gusse se laal — par uske bolne se pehle...",
+      "narration_hi": "Qiming ko pachtawa hua — pehle hi uski bewakoof biwi ka muh band kar lena chahiye tha. Usne use uthaya, aankhein gusse se laal — par uske bolne se pehle...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, thaap ki aawaz",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "Vemn ka sujan-bhara chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, thaap ki aawaz; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: Vemn ka sujan-bhara chehra. Depict this narration wordlessly through expression and gaze: Qiming ko pachtawa hua — pehle hi uski bewakoof biwi ka muh band kar lena chahiye tha. Usne use uthaya, aankhein gusse se laal — par uske bolne se pehle.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch122_s10",
+      "image_path": "scenes/ch122_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 83,
+      "end_sec": 95,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "...uski aankhon ke saamne ek barhti hui jooti ki sole nazar aayi! 'युद्ध-क्रूशन वॉर स्टैम्प!' — *Ughaaa!* Qiming ka chehra zameen se mila.",
+      "narration_hi": "...uski aankhon ke saamne ek barhti hui jooti ki sole nazar aayi! 'युद्ध-क्रूशन वॉर स्टैम्प!' — *Ughaaa!* Qiming ka chehra zameen se mila.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Su maata-pita ki taraf",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Qiming, Xinlan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Su maata-pita ki taraf; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Qiming, Xinlan, bheed. Depict this narration wordlessly through expression and gaze: ...uski aankhon ke saamne ek barhti hui jooti ki sole nazar aayi! 'युद्ध-क्रूशन वॉर स्टैम्प!' — *Ughaaa!* Qiming ka chehra zameen se mila.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch122_s11",
+      "image_path": "scenes/ch122_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 95,
+      "end_sec": 105,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "Doos jodi bhi zameen par gir gayi — samaj ke mashhoor logon ke saamne dono ki izzat mitti ke barabar.",
+      "narration_hi": "Doos jodi bhi zameen par gir gayi — samaj ke mashhoor logon ke saamne dono ki izzat mitti ke barabar.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Su maata-pita ki taraf",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Qiming, Xinlan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Su maata-pita ki taraf; preserve the listed scene geography. medium two-shot; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Qiming, Xinlan, bheed. Depict this narration wordlessly through expression and gaze: Doos jodi bhi zameen par gir gayi — samaj ke mashhoor logon ke saamne dono ki izzat mitti ke barabar.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch122_s12",
+      "image_path": "scenes/ch122_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 105,
+      "end_sec": 114,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Qiming ne ek khatarnak sach samjha: Shauun ab evolved ho chuka hai — kabhi-kabhi command ki zaroorat nahi, bas ek nazar kaafi hai.",
+      "narration_hi": "Qiming ne ek khatarnak sach samjha: Shauun ab evolved ho chuka hai — kabhi-kabhi command ki zaroorat nahi, bas ek nazar kaafi hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Su maata-pita ki taraf",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "Qiming, Xinlan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Su maata-pita ki taraf; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: Qiming, Xinlan, bheed. Depict this narration wordlessly through expression and gaze: Qiming ne ek khatarnak sach samjha: Shauun ab evolved ho chuka hai — kabhi-kabhi command ki zaroorat nahi, bas ek nazar kaafi hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch122_s13",
+      "image_path": "scenes/ch122_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 114,
+      "end_sec": 124,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Shauun ne Vemn ka collar pakda aur thapad ki barsaat shuru kar di — Vemn ki suji hui cheekhein bheed mein goonji.",
+      "narration_hi": "Shauun ne Vemn ka collar pakda aur thapad ki barsaat shuru kar di — Vemn ki suji hui cheekhein bheed mein goonji.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Su maata-pita ki taraf",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Qiming, Xinlan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Su maata-pita ki taraf; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Qiming, Xinlan, bheed. Depict this narration wordlessly through expression and gaze: Shauun ne Vemn ka collar pakda aur thapad ki barsaat shuru kar di — Vemn ki suji hui cheekhein bheed mein goonji.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch122_s14",
+      "image_path": "scenes/ch122_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 124,
+      "end_sec": 133,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Bheed ab jaag chuki thi — halla: 'Yeh kaun sa ladka hai? Tang parivar ke chune hue ko hi chhed raha hai!'",
+      "narration_hi": "Bheed ab jaag chuki thi — halla: 'Yeh kaun sa ladka hai? Tang parivar ke chune hue ko hi chhed raha hai!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Su maata-pita ki taraf",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Qiming, Xinlan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Su maata-pita ki taraf; preserve the listed scene geography. detail insert; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Qiming, Xinlan, bheed. Depict this narration wordlessly through expression and gaze: Bheed ab jaag chuki thi — halla: 'Yeh kaun sa ladka hai? Tang parivar ke chune hue ko hi chhed raha hai!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch122_s15",
+      "image_path": "scenes/ch122_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 133,
+      "end_sec": 142,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "'Chhote-chhote ka jhagda apni baat — par yeh buzurgon ko bhi haath uthata hai? Bilkul nayay nahi!'",
+      "narration_hi": "'Chhote-chhote ka jhagda apni baat — par yeh buzurgon ko bhi haath uthata hai? Bilkul nayay nahi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Xinlan par mukka",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Xinlan zameen par, toote daant",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Xinlan par mukka; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Xinlan zameen par, toote daant. Depict this narration wordlessly through expression and gaze: 'Chhote-chhote ka jhagda apni baat — par yeh buzurgon ko bhi haath uthata hai? Bilkul nayay nahi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch122_s16",
+      "image_path": "scenes/ch122_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 142,
+      "end_sec": 149,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "'Par yeh chehra toh jaani-pehchani hai... pichli baar Director Su gaali par pakde gaye the na, yahi toh tha wahi banda!'",
+      "narration_hi": "'Par yeh chehra toh jaani-pehchani hai... pichli baar Director Su gaali par pakde gaye the na, yahi toh tha wahi banda!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Xinlan par mukka",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Xinlan zameen par, toote daant",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Xinlan par mukka; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Xinlan zameen par, toote daant. Depict this narration wordlessly through expression and gaze: 'Par yeh chehra toh jaani-pehchani hai... pichli baar Director Su gaali par pakde gaye the na, yahi toh tha wahi banda!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch122_s17",
+      "image_path": "scenes/ch122_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 149,
+      "end_sec": 158,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Qiming ki purani beizzati yaad aa gayi — kuch log pehchan gaye, par zyadatar ko koi farq nahi pada. Unhe toh Tang ke saamne chaapne ki padi thi.",
+      "narration_hi": "Qiming ki purani beizzati yaad aa gayi — kuch log pehchan gaye, par zyadatar ko koi farq nahi pada. Unhe toh Tang ke saamne chaapne ki padi thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Xinlan par mukka",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "Xinlan zameen par, toote daant",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Xinlan par mukka; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: Xinlan zameen par, toote daant. Depict this narration wordlessly through expression and gaze: Qiming ki purani beizzati yaad aa gayi — kuch log pehchan gaye, par zyadatar ko koi farq nahi pada. Unhe toh Tang ke saamne chaapne ki padi thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch122_s18",
+      "image_path": "scenes/ch122_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 158,
+      "end_sec": 170,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ek mehman beech aane chala — Shauun ne thandi nazar daali aur zameen par ek zor-daar mukka mara.",
+      "narration_hi": "Ek mehman beech aane chala — Shauun ne thandi nazar daali aur zameen par ek zor-daar mukka mara.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Xinlan par mukka",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Xinlan zameen par, toote daant",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Xinlan par mukka; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Xinlan zameen par, toote daant. Depict this narration wordlessly through expression and gaze: Ek mehman beech aane chala — Shauun ne thandi nazar daali aur zameen par ek zor-daar mukka mara.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch122_s19",
+      "image_path": "scenes/ch122_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 170,
+      "end_sec": 178,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Lakdi ki floor mein mutthi bhar ka gadda ban gaya! Bheed dar gayi — hathoda chalane mein bhi mehnat lagti hai, aur usne ek mukke mein chhed bana diya.",
+      "narration_hi": "Lakdi ki floor mein mutthi bhar ka gadda ban gaya! Bheed dar gayi — hathoda chalane mein bhi mehnat lagti hai, aur usne ek mukke mein chhed bana diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Xinlan par mukka",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Xinlan zameen par, toote daant",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Xinlan par mukka; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Xinlan zameen par, toote daant. Depict this narration wordlessly through expression and gaze: Lakdi ki floor mein mutthi bhar ka gadda ban gaya! Bheed dar gayi — hathoda chalane mein bhi mehnat lagti hai, aur usne ek mukke mein chhed bana diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch122_s20",
+      "image_path": "scenes/ch122_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 178,
+      "end_sec": 190,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Yeh kaisi asuri shakti thi? Hinsa hi sabse bada darr hai — uske baad kisi ki himmat nahi hui aage badhne ki.",
+      "narration_hi": "Yeh kaisi asuri shakti thi? Hinsa hi sabse bada darr hai — uske baad kisi ki himmat nahi hui aage badhne ki.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Qiming par laat",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Qiming gir gaya, Xinlan saath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Qiming par laat; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Qiming gir gaya, Xinlan saath. Depict this narration wordlessly through expression and gaze: Yeh kaisi asuri shakti thi? Hinsa hi sabse bada darr hai — uske baad kisi ki himmat nahi hui aage badhne ki.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch122_s21",
+      "image_path": "scenes/ch122_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 190,
+      "end_sec": 199,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Shauun ne thandi aawaz mein kaha: 'Main hi hoon woh driver ka beta jise yeh peeche-peechhe badnaam karta hai — batao, maarna chahiye ya nahi?",
+      "narration_hi": "Shauun ne thandi aawaz mein kaha: 'Main hi hoon woh driver ka beta jise yeh peeche-peechhe badnaam karta hai — batao, maarna chahiye ya nahi?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Qiming par laat",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Qiming gir gaya, Xinlan saath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Qiming par laat; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Qiming gir gaya, Xinlan saath. Depict this narration wordlessly through expression and gaze: Shauun ne thandi aawaz mein kaha: 'Main hi hoon woh driver ka beta jise yeh peeche-peechhe badnaam karta hai — batao, maarna chahiye ya nahi?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch122_s22",
+      "image_path": "scenes/ch122_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 199,
+      "end_sec": 210,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Sach ko tod kar mujh par mob chalata hai — ab batao, maarna chahiye ya nahi?'",
+      "narration_hi": "'Sach ko tod kar mujh par mob chalata hai — ab batao, maarna chahiye ya nahi?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Qiming par laat",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Qiming gir gaya, Xinlan saath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Qiming par laat; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Qiming gir gaya, Xinlan saath. Depict this narration wordlessly through expression and gaze: 'Sach ko tod kar mujh par mob chalata hai — ab batao, maarna chahiye ya nahi?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch122_s23",
+      "image_path": "scenes/ch122_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 210,
+      "end_sec": 217,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Aur kisi ne ek qadam aage rakha — toh meri hisaab se tumhari umr bhar aadhi jism ki laachari badal jaayegi. Dekhte hain kaun jeetega!'",
+      "narration_hi": "'Aur kisi ne ek qadam aage rakha — toh meri hisaab se tumhari umr bhar aadhi jism ki laachari badal jaayegi. Dekhte hain kaun jeetega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Qiming par laat",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Qiming gir gaya, Xinlan saath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Qiming par laat; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Qiming gir gaya, Xinlan saath. Depict this narration wordlessly through expression and gaze: 'Aur kisi ne ek qadam aage rakha — toh meri hisaab se tumhari umr bhar aadhi jism ki laachari badal jaayegi. Dekhte hain kaun jeetega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch122_s24",
+      "image_path": "scenes/ch122_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 217,
+      "end_sec": 228,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Peeche se kuch log hasi-mazaak kar rahe the: 'Sach kya hai pata nahi — par yeh Su parivar toh sach mein badkismat hai, do baar peechhe se saazish, do baar pakde gaye!",
+      "narration_hi": "Peeche se kuch log hasi-mazaak kar rahe the: 'Sach kya hai pata nahi — par yeh Su parivar toh sach mein badkismat hai, do baar peechhe se saazish, do baar pakde gaye!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Qiming par laat",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Qiming gir gaya, Xinlan saath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Qiming par laat; preserve the listed scene geography. detail insert; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Qiming gir gaya, Xinlan saath. Depict this narration wordlessly through expression and gaze: Peeche se kuch log hasi-mazaak kar rahe the: 'Sach kya hai pata nahi — par yeh Su parivar toh sach mein badkismat hai, do baar peechhe se saazish, do baar pakde gaye!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch122_s25",
+      "image_path": "scenes/ch122_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 228,
+      "end_sec": 241,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "'Haan haan! Pichli baar Director Su ne saamne gaali di, roka nahi gaya, peeta bhi gaya — uska beta bhi usi ki copy, aur woh bhi pakda gaya, wah wah!'",
+      "narration_hi": "'Haan haan! Pichli baar Director Su ne saamne gaali di, roka nahi gaya, peeta bhi gaya — uska beta bhi usi ki copy, aur woh bhi pakda gaya, wah wah!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, bheed ka halla",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "mehman chillate hue, Vemn",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, bheed ka halla; preserve the listed scene geography. establishing wide; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: mehman chillate hue, Vemn. Depict this narration wordlessly through expression and gaze: 'Haan haan! Pichli baar Director Su ne saamne gaali di, roka nahi gaya, peeta bhi gaya — uska beta bhi usi ki copy, aur woh bhi pakda gaya, wah wah!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch122_s26",
+      "image_path": "scenes/ch122_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 241,
+      "end_sec": 253,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Qiming kareeb hi zameen pada tha — yeh sun kar sharm se laal ho gaya, behosh hone ko tha. Ek baar huwa tha, ab dobara? Khuda mazaak kya kar raha hai?",
+      "narration_hi": "Qiming kareeb hi zameen pada tha — yeh sun kar sharm se laal ho gaya, behosh hone ko tha. Ek baar huwa tha, ab dobara? Khuda mazaak kya kar raha hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, bheed ka halla",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "mehman chillate hue, Vemn",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, bheed ka halla; preserve the listed scene geography. medium two-shot; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: mehman chillate hue, Vemn. Depict this narration wordlessly through expression and gaze: Qiming kareeb hi zameen pada tha — yeh sun kar sharm se laal ho gaya, behosh hone ko tha. Ek baar huwa tha, ab dobara? Khuda mazaak kya kar raha hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch122_s27",
+      "image_path": "scenes/ch122_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 253,
+      "end_sec": 266,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ab poora hall sirf Shauun ka tha — Vemn ki suji hui cheekhein, koi madad nahi, koi nahi ruk raha.",
+      "narration_hi": "Ab poora hall sirf Shauun ka tha — Vemn ki suji hui cheekhein, koi madad nahi, koi nahi ruk raha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, bheed ka halla",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "mehman chillate hue, Vemn",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, bheed ka halla; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: mehman chillate hue, Vemn. Depict this narration wordlessly through expression and gaze: Ab poora hall sirf Shauun ka tha — Vemn ki suji hui cheekhein, koi madad nahi, koi nahi ruk raha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch122_s28",
+      "image_path": "scenes/ch122_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 266,
+      "end_sec": 275,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Vemn maafi chahta tha — muh khulne ka mauka nahi, sirf thapad ki goonj. Uski aankhon mein aasha ki lau bujh rahi thi: kya aaj yahin mar jaunga?",
+      "narration_hi": "Vemn maafi chahta tha — muh khulne ka mauka nahi, sirf thapad ki goonj. Uski aankhon mein aasha ki lau bujh rahi thi: kya aaj yahin mar jaunga?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, bheed ka halla",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehman chillate hue, Vemn",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, bheed ka halla; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehman chillate hue, Vemn. Depict this narration wordlessly through expression and gaze: Vemn maafi chahta tha — muh khulne ka mauka nahi, sirf thapad ki goonj. Uski aankhon mein aasha ki lau bujh rahi thi: kya aaj yahin mar jaunga?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch122_s29",
+      "image_path": "scenes/ch122_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 275,
+      "end_sec": 287,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_xun"
+      ],
+      "action": "Tabhi ek roshni si shakl aayi — Shuyu! 'Shauun! Tu mujhe—' 'Ja na!' — poori baat bhi khatam nahi hui ki ek thapad mein woh ud kar door gir gayi.",
+      "narration_hi": "Tabhi ek roshni si shakl aayi — Shuyu! 'Shauun! Tu mujhe—' 'Ja na!' — poori baat bhi khatam nahi hui ki ek thapad mein woh ud kar door gir gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, bheed ka halla",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "mehman chillate hue, Vemn",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, bheed ka halla; preserve the listed scene geography. detail insert; show only tang_shuyu, su_xun; positions {\"tang_shuyu\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: mehman chillate hue, Vemn. Depict this narration wordlessly through expression and gaze: Tabhi ek roshni si shakl aayi — Shuyu! 'Shauun! Tu mujhe—' 'Ja na!' — poori baat bhi khatam nahi hui ki ek thapad mein woh ud kar door gir gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch122_s30",
+      "image_path": "scenes/ch122_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 287,
+      "end_sec": 299,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "tang_chengye"
+      ],
+      "action": "'Shuyu/dada-poti!' — Shanhe aur Chengye dare hue: itni door se ek thapad... kahin hamari ladki mar toh nahi gayi?",
+      "narration_hi": "'Shuyu/dada-poti!' — Shanhe aur Chengye dare hue: itni door se ek thapad... kahin hamari ladki mar toh nahi gayi?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Shauun ka rukna",
+      "positions": {
+        "tang_shanhe": "left",
+        "tang_chengye": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun, girawat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka rukna; preserve the listed scene geography. establishing wide; show only tang_shanhe, tang_chengye; positions {\"tang_shanhe\": \"left\", \"tang_chengye\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun, girawat. Depict this narration wordlessly through expression and gaze: 'Shuyu/dada-poti!' — Shanhe aur Chengye dare hue: itni door se ek thapad... kahin hamari ladki mar toh nahi gayi?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch122_s31",
+      "image_path": "scenes/ch122_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 299,
+      "end_sec": 307,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Dono ne saans ki jaanch ki — sirf behosh thi, koi badi kharabi nahi. Par phir bhi Tang walon ka chehra kala ho gaya.",
+      "narration_hi": "Dono ne saans ki jaanch ki — sirf behosh thi, koi badi kharabi nahi. Par phir bhi Tang walon ka chehra kala ho gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Shauun ka rukna",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun, girawat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka rukna; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun, girawat. Depict this narration wordlessly through expression and gaze: Dono ne saans ki jaanch ki — sirf behosh thi, koi badi kharabi nahi. Par phir bhi Tang walon ka chehra kala ho gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch122_s32",
+      "image_path": "scenes/ch122_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 307,
+      "end_sec": 317,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye chillaya: 'Shauun! Tu toot-daad kar aaya, theek hai — Su parivar ka jhagda unka apna! Par itni zor se ek ladki ko marna — Tang parivar ki izzat ka kya!'",
+      "narration_hi": "Chengye chillaya: 'Shauun! Tu toot-daad kar aaya, theek hai — Su parivar ka jhagda unka apna! Par itni zor se ek ladki ko marna — Tang parivar ki izzat ka kya!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Shauun ka rukna",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun, girawat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka rukna; preserve the listed scene geography. close reaction; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun, girawat. Depict this narration wordlessly through expression and gaze: Chengye chillaya: 'Shauun! Tu toot-daad kar aaya, theek hai — Su parivar ka jhagda unka apna! Par itni zor se ek ladki ko marna — Tang parivar ki izzat ka kya!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch122_s33",
+      "image_path": "scenes/ch122_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 317,
+      "end_sec": 330,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Shauun ne seedhi nazar se kaha: 'Mere yahan koi gender nahi hota — sirf wo jo meri jawabdehi ke layak ho!'",
+      "narration_hi": "Shauun ne seedhi nazar se kaha: 'Mere yahan koi gender nahi hota — sirf wo jo meri jawabdehi ke layak ho!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Shauun ka rukna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Shauun, girawat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka rukna; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Shauun, girawat. Depict this narration wordlessly through expression and gaze: Shauun ne seedhi nazar se kaha: 'Mere yahan koi gender nahi hota — sirf wo jo meri jawabdehi ke layak ho!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch122_s34",
+      "image_path": "scenes/ch122_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 330,
+      "end_sec": 339,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Aur kya bolte hain — ladki par itna bhaari haath, Tang ki izzat? Seedha bol do ki maine aapki beti ko chhua — koi aap par tarafdari ka ilzaam nahi lagayega!'",
+      "narration_hi": "'Aur kya bolte hain — ladki par itna bhaari haath, Tang ki izzat? Seedha bol do ki maine aapki beti ko chhua — koi aap par tarafdari ka ilzaam nahi lagayega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Shauun ka rukna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Shauun, girawat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka rukna; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Shauun, girawat. Depict this narration wordlessly through expression and gaze: 'Aur kya bolte hain — ladki par itna bhaari haath, Tang ki izzat? Seedha bol do ki maine aapki beti ko chhua — koi aap par tarafdari ka ilzaam nahi lagayega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch122_s35",
+      "image_path": "scenes/ch122_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 339,
+      "end_sec": 352,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Shauun! Hadh mat kar!' Chengye ka muh bhar aaya — par jawab pehle hi aa chuka tha.",
+      "narration_hi": "'Shauun! Hadh mat kar!' Chengye ka muh bhar aaya — par jawab pehle hi aa chuka tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, zameen par mukka",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mukke ka gadda, lakdi ki floor",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, zameen par mukka; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mukke ka gadda, lakdi ki floor. Depict this narration wordlessly through expression and gaze: 'Shauun! Hadh mat kar!' Chengye ka muh bhar aaya — par jawab pehle hi aa chuka tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch122_s36",
+      "image_path": "scenes/ch122_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 352,
+      "end_sec": 359,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "*Ghirrrr-chhirr!* — khamosh hall mein motor ki zor-daar aawaz: Gu Tianwei apni wheelchair ek sharp drift mein Shauun ke bagal mein ruk gayi, throttle ghoonte hue.",
+      "narration_hi": "*Ghirrrr-chhirr!* — khamosh hall mein motor ki zor-daar aawaz: Gu Tianwei apni wheelchair ek sharp drift mein Shauun ke bagal mein ruk gayi, throttle ghoonte hue.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, zameen par mukka",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "mukke ka gadda, lakdi ki floor",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, zameen par mukka; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: mukke ka gadda, lakdi ki floor. Depict this narration wordlessly through expression and gaze: *Ghirrrr-chhirr!* — khamosh hall mein motor ki zor-daar aawaz: Gu Tianwei apni wheelchair ek sharp drift mein Shauun ke bagal mein ruk gayi, throttle ghoonte hue.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch122_s37",
+      "image_path": "scenes/ch122_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 359,
+      "end_sec": 370,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "'Tang dusre bhai — mere bhai Shauun kyun galat hai? Aapki beti ne PEHLE gaali di thi!",
+      "narration_hi": "'Tang dusre bhai — mere bhai Shauun kyun galat hai? Aapki beti ne PEHLE gaali di thi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, zameen par mukka",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "mukke ka gadda, lakdi ki floor",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, zameen par mukka; preserve the listed scene geography. close reaction; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: mukke ka gadda, lakdi ki floor. Depict this narration wordlessly through expression and gaze: 'Tang dusre bhai — mere bhai Shauun kyun galat hai? Aapki beti ne PEHLE gaali di thi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch122_s38",
+      "image_path": "scenes/ch122_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 370,
+      "end_sec": 377,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "'Bhai ka Su parivar se jhagda unka apna hai — aapki beti ko kya lena-dena? Kis haq se beech mein aa gayi — sahi hui!'",
+      "narration_hi": "'Bhai ka Su parivar se jhagda unka apna hai — aapki beti ko kya lena-dena? Kis haq se beech mein aa gayi — sahi hui!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, zameen par mukka",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "mukke ka gadda, lakdi ki floor",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, zameen par mukka; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: mukke ka gadda, lakdi ki floor. Depict this narration wordlessly through expression and gaze: 'Bhai ka Su parivar se jhagda unka apna hai — aapki beti ko kya lena-dena? Kis haq se beech mein aa gayi — sahi hui!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch122_s39",
+      "image_path": "scenes/ch122_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 377,
+      "end_sec": 388,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_chengye",
+        "gu_tianwei"
+      ],
+      "action": "Chengye gusse se bole: 'Uncle Gu, yeh nayay nahi... Shuyu ko samjhana theek tha, par itna bhaari haath...' 'Kya bhaari? Behosh hui bas — saamne wala kaisa pada hai dekha hai?' 'Uncle Gu!' 'Parwah nahi — mere bhai ko haath lagao, pehle mujhe kursi se kheench lo!'",
+      "narration_hi": "Chengye gusse se bole: 'Uncle Gu, yeh nayay nahi... Shuyu ko samjhana theek tha, par itna bhaari haath...' 'Kya bhaari? Behosh hui bas — saamne wala kaisa pada hai dekha hai?' 'Uncle Gu!' 'Parwah nahi — mere bhai ko haath lagao, pehle mujhe kursi se kheench lo!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, zameen par mukka",
+      "positions": {
+        "tang_chengye": "left",
+        "gu_tianwei": "right"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "mukke ka gadda, lakdi ki floor",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, zameen par mukka; preserve the listed scene geography. detail insert; show only tang_chengye, gu_tianwei; positions {\"tang_chengye\": \"left\", \"gu_tianwei\": \"right\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: mukke ka gadda, lakdi ki floor. Depict this narration wordlessly through expression and gaze: Chengye gusse se bole: 'Uncle Gu, yeh nayay nahi... Shuyu ko samjhana theek tha, par itna bhaari haath...' 'Kya bhaari? Behosh hui bas — saamne wala kaisa pada hai dekha hai?' 'Uncle Gu!' 'Parwah nahi — mere bhai ko haath lagao, pehle mujhe kursi se kheench lo!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch122_s40",
+      "image_path": "scenes/ch122_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 388,
+      "end_sec": 407,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "Qingwan der se aayi, masti bhari nazar se: 'Papa, kuch bhi bol dete ho — log boodha kar dete ho...' — aur wheelchair ko peeche kheencha.",
+      "narration_hi": "Qingwan der se aayi, masti bhari nazar se: 'Papa, kuch bhi bol dete ho — log boodha kar dete ho...' — aur wheelchair ko peeche kheencha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Shauun ka bayan",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bheed ka khamosh hona",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka bayan; preserve the listed scene geography. establishing wide; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bheed ka khamosh hona. Depict this narration wordlessly through expression and gaze: Qingwan der se aayi, masti bhari nazar se: 'Papa, kuch bhi bol dete ho — log boodha kar dete ho...' — aur wheelchair ko peeche kheencha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch122_s41",
+      "image_path": "scenes/ch122_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 407,
+      "end_sec": 418,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "Phir Chengye se boli: 'Doosre bhai Tang — Shauun bhai ne control rakha. Warn aapki Shuyu sirf behosh nahi hoti.'",
+      "narration_hi": "Phir Chengye se boli: 'Doosre bhai Tang — Shauun bhai ne control rakha. Warn aapki Shuyu sirf behosh nahi hoti.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Shauun ka bayan",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bheed ka khamosh hona",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka bayan; preserve the listed scene geography. medium two-shot; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bheed ka khamosh hona. Depict this narration wordlessly through expression and gaze: Phir Chengye se boli: 'Doosre bhai Tang — Shauun bhai ne control rakha. Warn aapki Shuyu sirf behosh nahi hoti.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch122_s42",
+      "image_path": "scenes/ch122_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 418,
+      "end_sec": 427,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "'Aapko dhyan dena chahiye Shuyu ke gusse par — yeh pehli baar nahi jab uski taapat ne badi baat bigadi ho. Is baar Shauun ne chhoda, par aur log nahi chodenge.'",
+      "narration_hi": "'Aapko dhyan dena chahiye Shuyu ke gusse par — yeh pehli baar nahi jab uski taapat ne badi baat bigadi ho. Is baar Shauun ne chhoda, par aur log nahi chodenge.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Shauun ka bayan",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bheed ka khamosh hona",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka bayan; preserve the listed scene geography. close reaction; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bheed ka khamosh hona. Depict this narration wordlessly through expression and gaze: 'Aapko dhyan dena chahiye Shuyu ke gusse par — yeh pehli baar nahi jab uski taapat ne badi baat bigadi ho. Is baar Shauun ne chhoda, par aur log nahi chodenge.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch122_s43",
+      "image_path": "scenes/ch122_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 427,
+      "end_sec": 440,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Tum log... Uff!' Chengye ne bazu jhataka — koi jawab nahi sujha. Phir peechhe murkar Shanhe se bola: 'Papa, main inse nahi jeet sakta — aap apne purane dost se baat karo!'",
+      "narration_hi": "'Tum log... Uff!' Chengye ne bazu jhataka — koi jawab nahi sujha. Phir peechhe murkar Shanhe se bola: 'Papa, main inse nahi jeet sakta — aap apne purane dost se baat karo!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Shauun ka bayan",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bheed ka khamosh hona",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka bayan; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bheed ka khamosh hona. Depict this narration wordlessly through expression and gaze: 'Tum log... Uff!' Chengye ne bazu jhataka — koi jawab nahi sujha. Phir peechhe murkar Shanhe se bola: 'Papa, main inse nahi jeet sakta — aap apne purane dost se baat karo!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch122_s44",
+      "image_path": "scenes/ch122_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 440,
+      "end_sec": 453,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "'Kya, bade se nahi hua toh buzurg ko bula liya? Tang buddhe — mere bhai ko lekar tumhara kya irada hai?",
+      "narration_hi": "'Kya, bade se nahi hua toh buzurg ko bula liya? Tang buddhe — mere bhai ko lekar tumhara kya irada hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Shauun ka bayan",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "bheed ka khamosh hona",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shauun ka bayan; preserve the listed scene geography. detail insert; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: bheed ka khamosh hona. Depict this narration wordlessly through expression and gaze: 'Kya, bade se nahi hua toh buzurg ko bula liya? Tang buddhe — mere bhai ko lekar tumhara kya irada hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch122_s45",
+      "image_path": "scenes/ch122_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 453,
+      "end_sec": 462,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "gu_tianwei"
+      ],
+      "action": "Shanhe ka chehra thanda: 'Purane dost — kya tu sach mein isse mere Tang parivar ki izzat na karne de raha hai?",
+      "narration_hi": "Shanhe ka chehra thanda: 'Purane dost — kya tu sach mein isse mere Tang parivar ki izzat na karne de raha hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "establishing wide",
+      "geography": "Diding banquet hall, Shuyu ka aana",
+      "positions": {
+        "tang_shanhe": "left",
+        "gu_tianwei": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Shuyu udta hui, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shuyu ka aana; preserve the listed scene geography. establishing wide; show only tang_shanhe, gu_tianwei; positions {\"tang_shanhe\": \"left\", \"gu_tianwei\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Shuyu udta hui, bheed. Depict this narration wordlessly through expression and gaze: Shanhe ka chehra thanda: 'Purane dost — kya tu sach mein isse mere Tang parivar ki izzat na karne de raha hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch122_s46",
+      "image_path": "scenes/ch122_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 462,
+      "end_sec": 471,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "'Izzat chhodna? Uske paas wajah hai! Jhuk ke jine se behtar hai ki main use bhi ginta!'",
+      "narration_hi": "'Izzat chhodna? Uske paas wajah hai! Jhuk ke jine se behtar hai ki main use bhi ginta!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "medium two-shot",
+      "geography": "Diding banquet hall, Shuyu ka aana",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Shuyu udta hui, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shuyu ka aana; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Shuyu udta hui, bheed. Depict this narration wordlessly through expression and gaze: 'Izzat chhodna? Uske paas wajah hai! Jhuk ke jine se behtar hai ki main use bhi ginta!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch122_s47",
+      "image_path": "scenes/ch122_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 471,
+      "end_sec": 478,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shanhe"
+      ],
+      "action": "'Theek... theek... theek—' *PHOOOH!* — Shanhe ke muh se ek mitti-bhari boond udi — khoon!",
+      "narration_hi": "'Theek... theek... theek—' *PHOOOH!* — Shanhe ke muh se ek mitti-bhari boond udi — khoon!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "close reaction",
+      "geography": "Diding banquet hall, Shuyu ka aana",
+      "positions": {
+        "tang_shanhe": "center"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu udta hui, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shuyu ka aana; preserve the listed scene geography. close reaction; show only tang_shanhe; positions {\"tang_shanhe\": \"center\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu udta hui, bheed. Depict this narration wordlessly through expression and gaze: 'Theek... theek... theek—' *PHOOOH!* — Shanhe ke muh se ek mitti-bhari boond udi — khoon!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch122_s48",
+      "image_path": "scenes/ch122_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 478,
+      "end_sec": 485,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ka chehra ekdam pale gaya: 'Nahi re Tang buddhe! Tu itni kamzor hai? Do baat par khoon thook diya?!",
+      "narration_hi": "Tianwei ka chehra ekdam pale gaya: 'Nahi re Tang buddhe! Tu itni kamzor hai? Do baat par khoon thook diya?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Diding banquet hall, Shuyu ka aana",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Shuyu udta hui, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shuyu ka aana; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Shuyu udta hui, bheed. Depict this narration wordlessly through expression and gaze: Tianwei ka chehra ekdam pale gaya: 'Nahi re Tang buddhe! Tu itni kamzor hai? Do baat par khoon thook diya?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch122_s49",
+      "image_path": "scenes/ch122_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 485,
+      "end_sec": 494,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_shanhe"
+      ],
+      "action": "'Nahi... nahi... lagta hai... purani bimari... laut aayi...' — Shanhe ka jism dheere se jhuka, labon par laal dhabbe — hall mein cheekhein goonj uthi.",
+      "narration_hi": "'Nahi... nahi... lagta hai... purani bimari... laut aayi...' — Shanhe ka jism dheere se jhuka, labon par laal dhabbe — hall mein cheekhein goonj uthi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414939_2.html",
+      "camera": "detail insert",
+      "geography": "Diding banquet hall, Shuyu ka aana",
+      "positions": {
+        "tang_shanhe": "center"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu udta hui, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Diding banquet hall, Shuyu ka aana; preserve the listed scene geography. detail insert; show only tang_shanhe; positions {\"tang_shanhe\": \"center\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu udta hui, bheed. Depict this narration wordlessly through expression and gaze: 'Nahi... nahi... lagta hai... purani bimari... laut aayi...' — Shanhe ka jism dheere se jhuka, labon par laal dhabbe — hall mein cheekhein goonj uthi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch122_s50",
+      "image_path": "scenes/ch122_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 494,
+      "end_sec": 505,
+      "target_duration_sec": 11
+    }
+  ]
+}
