@@ -105,10 +105,13 @@
       }
     },
     "lead_officer": {
-      "name": "Station officer (unnamed)",
-      "relation": "mediates dispute",
-      "look": "Ch63 S18, navy uniform, bareheaded",
-      "status": "provisional"
+      "name": "Lead Officer (Jiangcheng Station)",
+      "relation": "investigating officer, interview lead (ch104 first appearance)",
+      "status": "approved (ch104 first appearance; save and reuse)",
+      "anchors": {},
+      "look": "Registry baseline: middle-aged man, neat short hair, NAVY BLUE POLICE UNIFORM with silver buttons and shoulder boards, BAREHEADED (no cap), clean-shaven, composed professional bearing.",
+      "chapter": "104 (Tum Mujhe Superman Samajhte Ho?) — first appearance b01-b40",
+      "identity": "Middle-aged man, neat short hair, navy police uniform with silver buttons/shoulder boards, bareheaded, clean-shaven. Wardrobe LOCK: navy uniform, no cap. Text identity canonical until anchor exists."
     },
     "gu_tianwei": {
       "name": "Gu Tianwei",
