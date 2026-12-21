@@ -1,0 +1,68 @@
+# Ch107–110 Render Progress (session NakliWaaris-E8F1E0AE5D2E)
+
+User rule (ch107–110): generate 50/50 per chapter, batches of 10, NO QA, NO Drive upload.
+User returns later to verify + request regens. Friend sends only "continue".
+Continuity rule: refs = recent chapter (ch106+) scenes + recent image + identity masters.
+Card = ch106 v2 realistic premium card (matte deep-navy + gold chip + guilloche + sheen, NO readable text).
+
+## STATUS: ALL 4 CHAPTERS COMPLETE — 200/200 images generated (2026-12-21)
+
+## ch107 "Han Sahab, Phir Mil Rahe Hain" — 50/50 ✓ COMPLETE
+- [x] s01–s05 bedroom, Muyan ka rona (Xun+Muyan, night)
+- [x] s06–s10 card ki peshkash (realistic premium card, Xun+Muyan)
+- [x] s11–s15 Gu family ka zikr ("hum teeno" eyes moist)
+- [x] s16–s20 bedroom doorway, unspoken apology
+- [x] s21–s25 morning departure (Xun+Bainian, hallway daylight)
+- [x] s26–s30 Gu residence treatment (Xun+gu_tianwei wheelchair; s30 fist/jaw gate detail)
+- [x] s31–s35 investigation montage (blank phone/laptop; night bar watch)
+- [x] s36–s40 bar lead (owner/former-associate/elder-"Fu" clues ALL off-screen unidentifiable; s40 bar exit)
+- [x] s41–s45 hospital night arrival (Xun+han_mingyu text-identity, weak non-graphic)
+- [x] s46–s50 window suspense ending (Xun silhouette face-hidden; s50 blanket-grip danger signal)
+
+## ch108 "Han Mingyu Ka Ant" — 50/50 ✓ COMPLETE
+- [x] s01–s05 "Kaun hai kamre me?" voice recognition + trembling hands
+- [x] s06–s10 window warning (no-security dhamki; why-have-me-killed)
+- [x] s11–s15 misunderstanding chain (galatfahmi; bina saboot bacha; manager-secretary link; tension hands)
+- [x] s16–s20 secretary blame (apni marzi se; nirdosh natak; bina pramaan chunauti; phone call detail)
+- [x] s21–s25 phone call (maut ki khabar sirf audio; phone girna; fallen-phone motif)
+- [x] s26–s30 ilzaam (gusse+dar; Xun chup; galat vyakti ko chunauti; gawah nahi bacha)
+- [x] s31–s35 kootaaksh ("dar gaye?"; chup; "ab bahut hua" rail-haath full stop)
+- [x] s36–s40 implied stillness (awaazein thamna; khaali kursi+gira phone; sannata) — NO death/choke/injury/blood ever shown
+- [x] s41–s45 parents arrive (han_father Han Bogue + han_mother Madam Han ONLY; gira phone; dara hui chikh implied)
+- [x] s46–s50 bedside realization + grief (maa ka aansu; farewell OTS; joined-hands ending detail)
+
+## ch109 "Tang Shanhe Ka Su Ghar Dobara Aana" — 50/50 ✓ COMPLETE
+- [x] s01–s05 station poochtaach (Yuncheng; Bainian ka khilona; Gu car; majak+sachchai)
+- [x] s06–s10 hospital reason (bandaged hand; car gadbadi; Han maut ki khabar non-graphic)
+- [x] s11–s15 shocking news (sachmuch mar gaya; dam-ghutna sirf shabd; begunah haath)
+- [x] s16–s18 evidence review (samay ka mel ajeeb; records saaf; CCTV takniki antar)
+- [x] s19–s25 alibi corroboration (gap me aana-jaana mumkin; Gu car documented kharabi; crane driver; cameras me chehra nahi)
+- [x] s26–s30 missing footage (bijli gayab; cameras ka ganit; purana jhootha aarop; rihai ka faisla)
+- [x] s31–s36 station exit + Muyan+Bainian ghar wapas (ghabrahat, raahat, ghar-par-the sawaal)
+- [x] s37–s40 alibi logic + behnein chup + savdhaani
+- [x] s41–s46 Tang mehmaan (Tang Shanhe + Tang Chengye; Sean sawaal; chehre utarna; Su Wen se milna)
+- [x] s47–s50 Su Wen mulaqat (chai; ilaaj sawaal; muskaan phiki)
+
+## ch110 "Raaz Ki Jaanch Aur Su Xun Ka Experiment" — 50/50 ✓ COMPLETE
+- [x] s01–s06 Tangs seek Wen (surprise; swagat; namrata; chai se mann naram)
+- [x] s07–s11 Shanhe sankoch; Shuyu sawaal (su_xinrou saath); "Tang buzurg ka ilaaj?"
+- [x] s12–s16 bebasi (dava Sean se li thi; gyaan nahi; nirasha; jhootha dava nahi; vaikalpik upaay?)
+- [x] s17–s21 "Sean zinda hota..." (shak+nirasha; chhua na gaya cup; thanda vida)
+- [x] s22–s25 Qiming-Wen (thanda vyavahar; madad kyun nahi; bina gyaan khatarnaak; khali kursi)
+- [x] s26–s35 raat ka faisla + experiment (Wen ki purani harkatein; behnein so chuki — Bainian OFF-SCREEN per preproduction gate; abstract illegible marks ONLY, NO legible formula; kuch din intezar)
+- [x] s36–s50 raat ka rahasya (anonymous UNIDENTIFIED silhouette — no new identity, face never visible; "वह मरा नहीं" whisper; shadow sthir; mystery open ending)
+
+## CONSTRAINTS HONORED (ch107–110)
+- NO QA, NO Drive uploads (user verifies on return; regens on his order).
+- 50/50 per chapter, ≤10 generations per batch (failed gens consume slots).
+- Repo character identities + wardrobe locks exact (su_xun mole/hoodie; su_muyan ivory blouse; su_bainian mustard hoodie; gu_tianwei; han trio text identities; tang_shanhe/chengye/shuyu; su_qiming/wen/xinrou from anchors).
+- Anchor paths: ALL use v01/close.png EXCEPT su_xun = v01/front.png.
+- ch108 hard constraint: fatal assault storyboard-only, ALL impact/death implied off-camera; hospital visitors = Han parents only.
+- ch110 constraints: anonymous silhouette (no new cast identity), no legible formula, no medical advice, no fire detail; su_bainian gated (off-screen asleep mention only).
+- No readable text anywhere (cards, phones, monitors, papers = blank/abstract).
+- Bank card = realistic premium style (matte deep-navy + gold EMV chip + guilloché + holo sheen, no readable text).
+- NO PR, NO merge ever; push branch only.
+
+## Remaining (user returns)
+- QA pass by user; regen orders for bad images (his call).
+- ch106 planning save + session close-out formalities if user wants repo-side archival.
