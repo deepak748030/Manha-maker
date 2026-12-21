@@ -445,3 +445,7 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - Packed 111–120 (50 beats each): beats md5s 111=25f55e580421a81a7844e96f68749742, 112=a8c6db6ed6a00735d0aacfcba30b9ee8, 113=506bd182a927ab9699eff408db984c06, 114=7b1a19d08cb79095873a700e6ed0fa42, 115=12cbd005abf3704f9829c5694bf2cc92, 116=4720dd2c3d6eaacf9af8b461a9991594, 117=ac6e918921c4eadb5fd324c78e18a868, 118=425f16cf737414ee99455a012549e01e, 119=b8aebe94e6984f34a533e733d5ca7cfa, 120=99d2bd9a0796d843c2285eba4c5bf7df.
 - Durations (s): 111=384, 112=503, 113=546, 114=424, 115=479, 116=355, 117=288, 118=431, 119=407, 120=475. Drafts kept at `chapters/<N>_draft.json`.
 - Next: 40 × google_drive upload_file (file_path-based) into per-chapter folders under 1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6, verify listings, then CLOSED. Rendering (images/audio) not started — ask user first.
+
+## [NakliWaaris-FEE0DD561915] ch111–120 Drive upload — CLOSED (planning phase)
+- 40 × google_drive upload_file succeeded (4 files × 10 chapters) into chapter folders under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`; descriptions tagged with the session key.
+- Verified via list_files per folder: **111–120 each = 4/4 files** (chapterN_beats.json, chapterN_preproduction_status.json, Chapter_N_BeatSync_Summary.md, Chapter_N_Hindi_Narration.txt). Planning phase for ch111–120 complete; images/audio not generated (later phase, pending user go-ahead).
