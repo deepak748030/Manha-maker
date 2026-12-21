@@ -5,7 +5,7 @@ User rule (ch107–110): generate 50/50 per chapter, batches of 10, NO QA, NO Dr
 DRIVE STATUS (updated 2026-12-21):
 - ch106 54/54 ✓ | ch107 54/54 ✓ | ch108 54/54 ✓ (incl. s30 v3 + s43 v2 regens)
 - ch109 **54/54 ✓ COMPLETE** — s01–s39 uploaded earlier; s40–s50 uploaded 2026-12-21 per user order using the ORIGINAL (old) versions only. The regenerated look-alike fixes (s40/41/42/43/44/46/49) were NOT uploaded — kept as `scenes/_qa_backup/ch109_sNN_v2.jpg`. Zero duplicates verified (54 files = 50 scenes + 4 planning).
-- ch110 upload forbidden until user orders.
+- ch110 **54/54 ✓ COMPLETE** — s01–s50 uploaded 2026-12-21 per user order, including user-approved fixes for s10 (shoulder band artifacts removed) + s15 (jagged lapels → clean suit front); earlier regens kept as `scenes/_qa_backup/ch110_s{10,15}_v{1,2,3}.jpg`. Zero duplicates verified (54 files = 50 scenes + 4 planning).
 User returns later to verify + request regens. Friend sends only "continue".
 Continuity rule: refs = recent chapter (ch106+) scenes + recent image + identity masters.
 Card = ch106 v2 realistic premium card (matte deep-navy + gold chip + guilloche + sheen, NO readable text).
