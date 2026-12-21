@@ -75,7 +75,7 @@ Card = ch106 v2 realistic premium card (matte deep-navy + gold chip + guilloche 
 ---
 # Ch111–115 Render Progress (session NakliWaaris-E8F1E0AE5D2E, started 2026-12-21)
 Workflow: 50 imgs/chapter × 5 = 250, batch of 10, batch-by-batch with user "continue" command.
-RULES: NO Drive upload of generated images | NO manual artistic QA (user reviews personally) | technical-failure recovery only | scene media gitignored (user policy 2026-12-13).
+RULES: NO Drive upload of generated images | NO manual artistic QA (user reviews personally) | technical-failure recovery only | scene media SAVED IN REPO via `git add -f` every batch (user permission 2026-12-21, overrides the 2026-12-13 gitignore policy).
 Sources (Drive planning folders): ch111 `1oxOUCf9EdfEbSQ42UEFO5VyiFJxbbsVq` | ch112 `1aFL4a6hI6wTyETw5aIJxGe62tGby9f71` | ch113 `14OQv0bbF-8BEqY2UU66Ci-Keoq17B9Kw` | ch114 `1oR_3qmMx5IpIdpt_8CCmRHeseTwf3eHU` | ch115 `1DN7IMMJVnIQwB9MYHlnzHiCJ3Ah8tSEj`.
 NOTE: earlier ch107–110 local scene media was wiped from workspace (gitignored); all 216 files remain safe on Drive (54×4 ✓).
 
@@ -88,6 +88,16 @@ NOTE: earlier ch107–110 local scene media was wiped from workspace (gitignored
 **CH111 COMPLETE 50/50 (2026-12-21) — all technical checks passed, zero regens needed, zero Drive uploads (per rules).**
 ## ch112 "Ajay Chikitsa Kala" (503s; scene split: living room b01-b40 Muyan-Xun reconciliation + Bainian doorstep cameo | Tang hall b41-b50 Liao Fengchun day-two treatment + Su Wen technique credit; Gu Tianwei cameo b50) — source `1aFL4a6hI6wTyETw5aIJxGe62tGby9f71`, BeatSync `1TuxXH3wkZLvtKldZh8Ea9hSX55IMe8aM`, narration `1O_-VUI4g4I1RnZApuCf-eeHPu2rvaq9g`, preprod `1xxXLOHhoZ_KrxgDT2IYS0Hk1Gy7o7tR-`
 - [x] BATCH 1 = s01-s10 GENERATED 2026-12-21 (10/10 technical OK): s01 wide Xun surprised "kya galti hui?"; s02 two-shot confession (dooriyan/thukraya); s03 Muyan close realization; s04 OTS "chale mat jao"; s05 embrace-loosening detail; s06 wide cling+standoff; s07 two-shot "bahut der ho chuki"; s08 Muyan close "mauka do"; s09 OTS mock-hurt toota-dil tease; s10 arm-grab detail (besharmi)
-- [ ] BATCH 2 = s11-s20 (next: continue) - b11-b20: zidd aur gussa (Shon ki sikayat) + khamoshi ka daur ("tum hi meri suno")
-- [ ] BATCH 3 = s21-s30 | [ ] BATCH 4 = s31-s40 (Bainian doorstep cameo kahin b01-b40 me) | [ ] BATCH 5 = s41-s50 (Tang hall: Shanhe treatment, NEW char Liao Fengchun to register, Gu Tianwei cameo)
-## ch113-115 — pending (each 50 imgs; folders in assignment above)
+- [x] BATCH 2 = s11-s20 GENERATED 2026-12-21 (10/10 technical OK): zidd aur gussa (Shon ki sikayat) + khamoshi ka daur block
+- [x] BATCH 3 = s21-s30 GENERATED 2026-12-21 (10/10 technical OK) | [x] BATCH 4 = s31-s40 GENERATED 2026-12-21 (10/10 technical OK, incl. Bainian doorstep beat) | [x] BATCH 5 = s41-s50 GENERATED 2026-12-21 (10/10 technical OK): Tang hall day-two treatment, NEW character LIAO FENGCHUN registered (characters/anchors/liao_fengchun) + Su Wen technique credit + Gu Tianwei cameo s50
+**CH112 COMPLETE 50/50 (2026-12-21) — pushed 850731c. Zero Drive uploads (per rules).**
+## ch113 "Su Wen Ka Pehla Ghar" (50 imgs) — source folder `14OQv0bbF-8BEqY2UU66Ci-Keoq17B9Kw`, beats `1y7-ii0B2n9BWv5rJM8EQu9yeTKZ13HE8`, preprod `1mHQgOBsMmWtkulmbUqzyfcCr1MVC6y8l`; story decoded from shuhaige 125414921.html + _2
+- [x] BATCH 1 s01-s10 ✓ `ddf3ec5` | [x] BATCH 2 s11-s20 ✓ `b447a64` | [x] BATCH 3 s21-s30 ✓ `7f66f1a` | [x] BATCH 4 s31-s40 ✓ `5fd9f33` (9/10, s33 blocked by content moderation) | [x] s33 regen + BATCH 5 s41-s49 ✓ `80a58d5` | [x] s50 ✓ `e7a82a8`
+  - s33 fix: raised-hand/sharp-gesture wording BLOCKED -> neutral "stands with grave fatherly displeasure, speaking firmly" = ACCEPTED. s50 = non-graphic cliffhanger (Wen dawning alarm + glowing phone + wine glass).
+**CH113 COMPLETE 50/50 (2026-12-21) — zero duplicates, all technical checks passed.**
+## ch114 "Achanak Museebat — Wen Khud Ilaaj Karne Aaya" (50 stills / 424s) — source folder `1oR_3qmMx5IpIdpt_8CCmRHeseTwf3eHU`, beats `1BAYPb2Wo2V5MyykmCQtw2qF4x3nYlmOr`, preprod `1fSeDOurD4T52KDG6_xEwnfqvo8Us-5tJ`; story decoded from shuhaige 125414923.html (single page)
+Environments: A Su living room DUSK s01-s10 | B Tang mansion gate DAY s11-s13 | C Tang bedroom s14-s50. Cast ALL pre-registered: su_wen, su_qiming, qin_xinlan, tang_shuyu, tang_shanhe, tang_chengye.
+- [x] BATCH 1 s01-s10 ✓ `edc9d7c` (phone call + Su household resolve) | [x] BATCH 2 s11-s20 ✓ `bc22a59` (gate arrival, dramatic diagnosis, decoction poured) | [x] BATCH 3 s21-s30 ✓ `fec4615` (recovery claim, Shuyu feeds, coughing scare, Chengye erupts) | [x] BATCH 4 s31-s40 ✓ `df94cb8` (fury vs disappointment, trust lecture) | [x] BATCH 5 s41-s50 ✓ `9ca6d4c` (ultimatum, Wen walks out, recovery, end two-shot)
+  - HARD CONSTRAINT held: the black-blood beat is rendered as REACTIONS ONLY, off-frame — no blood, no gore, no medical imagery anywhere in the chapter.
+**CH114 COMPLETE 50/50 (2026-12-21) — 0 missing, 0 duplicate md5, all sizes healthy. Zero Drive uploads (per rules).**
+## ch115 — PENDING (50 imgs; folder `1DN7IMMJVnIQwB9MYHlnzHiCJ3Ah8tSEj`, beats `1qjG9d41aeJECBL0K2FeOA5dTA23om09I`, preprod `1zsHxH1rCcPaX4pHC5WaRlWptwJOcggqC`) — B1 = s01-s10 on next "continue"

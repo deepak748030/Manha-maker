@@ -11,3 +11,5 @@
 {"parent": "c5b69d5b6a9137682d3f4ff142e705ace664bd68", "note": "ch111 batch4 s31-s40 generated 10/10 technical OK (40/50 done)", "staged": {}}
 {"parent": "deea5d33cdc0d4ad88a69e1217bcf2b2671cefa7", "note": "CH111 COMPLETE 50/50 (5 batches, 2026-12-21), technical OK, no Drive uploads per rules; next ch112", "staged": {}}
 {"parent": "c93347566b907bbe0cd536deda32e5a1c4336a27", "note": "ch112 batch1 s01-s10 generated 10/10 technical OK (ch112 10/50)", "staged": {}}
+{"parent": "9ca6d4ca1c2580b132ddf94244cdc1b916665c48", "note": "CH114 closed 50/50; ch111-114 = 200 stills in repo; next CH115 B1", "staged": {}}
+{"parent": "9ca6d4ca1c2580b132ddf94244cdc1b916665c48", "note": "CH114 closed 50/50 (edc9d7c..9ca6d4c); ch111-114 = 200 stills committed; next CH115 B1", "staged": {"SESSION_LOG.md": {"status": "M", "before": "a4ddec296d8dfb65b19ce1dc4236e3f6ccdaa804", "after": "919327feb5eb6d54383088929d1e36d0f10aeb0b"}, "projects/adopted-fake-young-master/chapters/RENDER_PROGRESS.md": {"status": "M", "before": "640c50c4fdead893da6de590530296a2584e5b0e", "after": "27bae6b498c415d79fff6547e937ddc25e1aabb1"}}}
