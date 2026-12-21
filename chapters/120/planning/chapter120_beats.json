@@ -1,0 +1,1637 @@
+{
+  "chapter": 120,
+  "title": "Bas Ek Driver Ke Bhai Ne Maara Tha",
+  "source": [
+    "https://www.shuhaige.net/362440/125414936.html",
+    "https://www.shuhaige.net/362440/125414936_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page across both pages (unofficial; publisher not independently verified). Hindi adaptation; visual blocking provisional. Scene split: Tang backstage and hotel entrance b01-b25 (Shuyu's cheer, the parents' failed hunt for Qingxia), Diding stage b26-b40 (Shanhe's speech, the father-son whisper), hall floor b41-b50 (flattery, the face-mark question, ending on the title line). No images or audio generated.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 475,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_wen"
+      ],
+      "action": "तांग शूयू: \"अन्ना भैया, अभी तुम मेरे पापा और दादाजी के साथ मंच पर चढ़ोगे — घबराना मत, मैं हमेशा तुम्हारे पीछे रहूँगी।\"",
+      "narration_hi": "तांग शूयू: \"अन्ना भैया, अभी तुम मेरे पापा और दादाजी के साथ मंच पर चढ़ोगे — घबराना मत, मैं हमेशा तुम्हारे पीछे रहूँगी।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Tang ghar ke peeche, manch ke liye tayyari",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ke peeche, manch ke liye tayyari; preserve the listed scene geography. establishing wide; show only tang_shuyu, su_wen; positions {\"tang_shuyu\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"अन्ना भैया, अभी तुम मेरे पापा और दादाजी के साथ मंच पर चढ़ोगे — घबराना मत, मैं हमेशा तुम्हारे पीछे रहूँगी।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch120_s01",
+      "image_path": "scenes/ch120_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 10,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "सु वेन: \"हाँ, चिंता मत करो — इस रात जियांगचेंग की हस्तियाँ मेरे नाम को याद रखेंगी।\"",
+      "narration_hi": "सु वेन: \"हाँ, चिंता मत करो — इस रात जियांगचेंग की हस्तियाँ मेरे नाम को याद रखेंगी।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Tang ghar ke peeche, manch ke liye tayyari",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ke peeche, manch ke liye tayyari; preserve the listed scene geography. medium two-shot; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: सु वेन: \"हाँ, चिंता मत करो — इस रात जियांगचेंग की हस्तियाँ मेरे नाम को याद रखेंगी।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch120_s02",
+      "image_path": "scenes/ch120_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 10,
+      "end_sec": 17,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_wen"
+      ],
+      "action": "तांग शूयू: \"बढ़िया! हिम्मत है — ठीक वही जिसे मैं, तांग शूयू, पसंद करती हूँ!\"",
+      "narration_hi": "तांग शूयू: \"बढ़िया! हिम्मत है — ठीक वही जिसे मैं, तांग शूयू, पसंद करती हूँ!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Tang ghar ke peeche, manch ke liye tayyari",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ke peeche, manch ke liye tayyari; preserve the listed scene geography. close reaction; show only tang_shuyu, su_wen; positions {\"tang_shuyu\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"बढ़िया! हिम्मत है — ठीक वही जिसे मैं, तांग शूयू, पसंद करती हूँ!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch120_s03",
+      "image_path": "scenes/ch120_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 17,
+      "end_sec": 24,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "वेन की रफ़्तार में मम्मी-पापा के अलावा सबसे ज़्यादा ख़ुश तांग शूयू — एक के बढ़ने पर दूसरे का बढ़ना; वेन तो उसी ने सबकी मुख़ालिफ़त करके चुना था।",
+      "narration_hi": "वेन की रफ़्तार में मम्मी-पापा के अलावा सबसे ज़्यादा ख़ुश तांग शूयू — एक के बढ़ने पर दूसरे का बढ़ना; वेन तो उसी ने सबकी मुख़ालिफ़त करके चुना था।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang ghar ke peeche, manch ke liye tayyari",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ke peeche, manch ke liye tayyari; preserve the listed scene geography. over-the-shoulder; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: वेन की रफ़्तार में मम्मी-पापा के अलावा सबसे ज़्यादा ख़ुश तांग शूयू — एक के बढ़ने पर दूसरे का बढ़ना; वेन तो उसी ने सबकी मुख़ालिफ़त करके चुना था।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch120_s04",
+      "image_path": "scenes/ch120_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 24,
+      "end_sec": 36,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_wen"
+      ],
+      "action": "अब वेन ने दादाजी की अजीब-सी बीमारी ठीक कर दी — अब दादाजी और पापा उसे पहले की ग़लती की वजह से किसी ड्राइवर-बेटे से शादी नहीं करवाएँगे! चाहे शॉन कुछ भी करे — दुनिया में इलाज करनेवाला सिर्फ़ वह नहीं! शूयू की नज़र कभी ग़लत नहीं हो सकती!",
+      "narration_hi": "अब वेन ने दादाजी की अजीब-सी बीमारी ठीक कर दी — अब दादाजी और पापा उसे पहले की ग़लती की वजह से किसी ड्राइवर-बेटे से शादी नहीं करवाएँगे! चाहे शॉन कुछ भी करे — दुनिया में इलाज करनेवाला सिर्फ़ वह नहीं! शूयू की नज़र कभी ग़लत नहीं हो सकती!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Tang ghar ke peeche, manch ke liye tayyari",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ke peeche, manch ke liye tayyari; preserve the listed scene geography. detail insert; show only tang_shuyu, su_wen; positions {\"tang_shuyu\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: अब वेन ने दादाजी की अजीब-सी बीमारी ठीक कर दी — अब दादाजी और पापा उसे पहले की ग़लती की वजह से किसी ड्राइवर-बेटे से शादी नहीं करवाएँगे! चाहे शॉन कुछ भी करे — दुनिया में इलाज करनेवाला सिर्फ़ वह नहीं! शूयू की नज़र कभी ग़लत नहीं हो सकती!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch120_s05",
+      "image_path": "scenes/ch120_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 36,
+      "end_sec": 56,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "बस अपने मूर्ख चचेरे भाई पर तरस आया — उसे साथ लेकर ग़लती सुधारनी थी, पर वह तो वाकांडा भेज दिया गया! तांग शिंगजून... तुम्हारी क़िस्मत ख़राब; मुझसे सीख लेने के बजाय शॉन से फिर उलझने क्यों गए! बेवक़ूफ़!",
+      "narration_hi": "बस अपने मूर्ख चचेरे भाई पर तरस आया — उसे साथ लेकर ग़लती सुधारनी थी, पर वह तो वाकांडा भेज दिया गया! तांग शिंगजून... तुम्हारी क़िस्मत ख़राब; मुझसे सीख लेने के बजाय शॉन से फिर उलझने क्यों गए! बेवक़ूफ़!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Peeche ka area, Xingjun ki baat",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, manch ke peeche",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Peeche ka area, Xingjun ki baat; preserve the listed scene geography. establishing wide; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, manch ke peeche. Depict this narration wordlessly through expression and gaze: बस अपने मूर्ख चचेरे भाई पर तरस आया — उसे साथ लेकर ग़लती सुधारनी थी, पर वह तो वाकांडा भेज दिया गया! तांग शिंगजून... तुम्हारी क़िस्मत ख़राब; मुझसे सीख लेने के बजाय शॉन से फिर उलझने क्यों गए! बेवक़ूफ़!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch120_s06",
+      "image_path": "scenes/ch120_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 56,
+      "end_sec": 72,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "tang_chengye",
+        "tang_shuyu"
+      ],
+      "action": "तांग चेंगये: \"शूयू, एक बार यहाँ आओ।\"",
+      "narration_hi": "तांग चेंगये: \"शूयू, एक बार यहाँ आओ।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Peeche ka area, Xingjun ki baat",
+      "positions": {
+        "tang_chengye": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, manch ke peeche",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Peeche ka area, Xingjun ki baat; preserve the listed scene geography. medium two-shot; show only tang_chengye, tang_shuyu; positions {\"tang_chengye\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, manch ke peeche. Depict this narration wordlessly through expression and gaze: तांग चेंगये: \"शूयू, एक बार यहाँ आओ।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch120_s07",
+      "image_path": "scenes/ch120_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 72,
+      "end_sec": 75,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "tang_chengye"
+      ],
+      "action": "तांग शूयू: \"हाँ पापा, आ रही हूँ...\"",
+      "narration_hi": "तांग शूयू: \"हाँ पापा, आ रही हूँ...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Peeche ka area, Xingjun ki baat",
+      "positions": {
+        "tang_shuyu": "left",
+        "tang_chengye": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, manch ke peeche",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Peeche ka area, Xingjun ki baat; preserve the listed scene geography. close reaction; show only tang_shuyu, tang_chengye; positions {\"tang_shuyu\": \"left\", \"tang_chengye\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, manch ke peeche. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"हाँ पापा, आ रही हूँ...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch120_s08",
+      "image_path": "scenes/ch120_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 75,
+      "end_sec": 78,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "तभी सु पक्ष — सु क़ीमिंग और शिनलान ने वेन का साथ छोड़ा और होटल के दरवाज़े पर किसी का इंतज़ार करने लगे।",
+      "narration_hi": "तभी सु पक्ष — सु क़ीमिंग और शिनलान ने वेन का साथ छोड़ा और होटल के दरवाज़े पर किसी का इंतज़ार करने लगे।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Peeche ka area, Xingjun ki baat",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, manch ke peeche",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Peeche ka area, Xingjun ki baat; preserve the listed scene geography. over-the-shoulder; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, manch ke peeche. Depict this narration wordlessly through expression and gaze: तभी सु पक्ष — सु क़ीमिंग और शिनलान ने वेन का साथ छोड़ा और होटल के दरवाज़े पर किसी का इंतज़ार करने लगे।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch120_s09",
+      "image_path": "scenes/ch120_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 78,
+      "end_sec": 88,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "दोनों की भौंहें तनीं, दरवाज़े के आगे-पीछे चहलक़दमी, बाहर-बाहर नज़र — और हर बार जिसकी सूरत न दिखी, घबराकर आह!",
+      "narration_hi": "दोनों की भौंहें तनीं, दरवाज़े के आगे-पीछे चहलक़दमी, बाहर-बाहर नज़र — और हर बार जिसकी सूरत न दिखी, घबराकर आह!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Peeche ka area, Xingjun ki baat",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, manch ke peeche",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Peeche ka area, Xingjun ki baat; preserve the listed scene geography. detail insert; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, manch ke peeche. Depict this narration wordlessly through expression and gaze: दोनों की भौंहें तनीं, दरवाज़े के आगे-पीछे चहलक़दमी, बाहर-बाहर नज़र — और हर बार जिसकी सूरत न दिखी, घबराकर आह!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch120_s10",
+      "image_path": "scenes/ch120_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 88,
+      "end_sec": 97,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "वैसे तो आज रात सु क़ीमिंग सबसे ज़्यादा ख़ुश होना चाहिए था — पर चेहरा काला!",
+      "narration_hi": "वैसे तो आज रात सु क़ीमिंग सबसे ज़्यादा ख़ुश होना चाहिए था — पर चेहरा काला!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Hotel ke darwaze par maa-baap",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, raat ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke darwaze par maa-baap; preserve the listed scene geography. establishing wide; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, raat ki roshni. Depict this narration wordlessly through expression and gaze: वैसे तो आज रात सु क़ीमिंग सबसे ज़्यादा ख़ुश होना चाहिए था — पर चेहरा काला!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch120_s11",
+      "image_path": "scenes/ch120_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 97,
+      "end_sec": 104,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "बेटियाँ एक से बढ़कर एक उल्टी-पुल्टी — बड़ी और पाँचवीं तो चली गईं, अब तो चौथी भी बाप की बात नहीं मानती!",
+      "narration_hi": "बेटियाँ एक से बढ़कर एक उल्टी-पुल्टी — बड़ी और पाँचवीं तो चली गईं, अब तो चौथी भी बाप की बात नहीं मानती!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel ke darwaze par maa-baap",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "hotel darwaza, raat ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke darwaze par maa-baap; preserve the listed scene geography. medium two-shot; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: hotel darwaza, raat ki roshni. Depict this narration wordlessly through expression and gaze: बेटियाँ एक से बढ़कर एक उल्टी-पुल्टी — बड़ी और पाँचवीं तो चली गईं, अब तो चौथी भी बाप की बात नहीं मानती!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch120_s12",
+      "image_path": "scenes/ch120_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 104,
+      "end_sec": 113,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "सु क़ीमिंग: \"चौथी को फ़ोन करो! मुझे यहाँ बुलाओ!\"",
+      "narration_hi": "सु क़ीमिंग: \"चौथी को फ़ोन करो! मुझे यहाँ बुलाओ!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Hotel ke darwaze par maa-baap",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "hotel darwaza, raat ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke darwaze par maa-baap; preserve the listed scene geography. close reaction; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: hotel darwaza, raat ki roshni. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"चौथी को फ़ोन करो! मुझे यहाँ बुलाओ!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch120_s13",
+      "image_path": "scenes/ch120_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 113,
+      "end_sec": 117,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "शिनलान: \"किया — कई बार, आख़िर में सीधा बंद!\"",
+      "narration_hi": "शिनलान: \"किया — कई बार, आख़िर में सीधा बंद!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel ke darwaze par maa-baap",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, raat ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke darwaze par maa-baap; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, raat ki roshni. Depict this narration wordlessly through expression and gaze: शिनलान: \"किया — कई बार, आख़िर में सीधा बंद!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch120_s14",
+      "image_path": "scenes/ch120_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 117,
+      "end_sec": 121,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "सु क़ीमिंग (आगबबूला): \"यह उल्टी-पुल्टी लड़की! पूरे मामले की परवाह नहीं, छोटी-सी बात का क्या तूल!\"",
+      "narration_hi": "सु क़ीमिंग (आगबबूला): \"यह उल्टी-पुल्टी लड़की! पूरे मामले की परवाह नहीं, छोटी-सी बात का क्या तूल!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Hotel ke darwaze par maa-baap",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, raat ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel ke darwaze par maa-baap; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, raat ki roshni. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग (आगबबूला): \"यह उल्टी-पुल्टी लड़की! पूरे मामले की परवाह नहीं, छोटी-सी बात का क्या तूल!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch120_s15",
+      "image_path": "scenes/ch120_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 121,
+      "end_sec": 128,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "सु परिवार को सु ग्रुप के अलावा सबसे ज़्यादा ग़ुरूर चिंगशिया की मशहूरी पर! सितारे की मशहूरी कितनी भारी!",
+      "narration_hi": "सु परिवार को सु ग्रुप के अलावा सबसे ज़्यादा ग़ुरूर चिंगशिया की मशहूरी पर! सितारे की मशहूरी कितनी भारी!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Hotel darwaze par gussa",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par gussa; preserve the listed scene geography. establishing wide; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: सु परिवार को सु ग्रुप के अलावा सबसे ज़्यादा ग़ुरूर चिंगशिया की मशहूरी पर! सितारे की मशहूरी कितनी भारी!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch120_s16",
+      "image_path": "scenes/ch120_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 128,
+      "end_sec": 136,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "तांग-सु के साथ से वेन जियांगचेंग में टिका रहेगा; और अगर सितारा बहन वेन का स्टैंड ले, तो वेन सिर्फ़ ऊँचे तबक़े की बात नहीं, आम जनता की नज़र में भी! वह वेन को सर्वगुणसंपन्न बनाना चाहता है; कड़वी बात — चिंगशिया के पागल फ़ैन हैं, तो आइंदा वेन जो करे, \"महान विद्वान\" उसकी तरफ़दारी करेंगे!",
+      "narration_hi": "तांग-सु के साथ से वेन जियांगचेंग में टिका रहेगा; और अगर सितारा बहन वेन का स्टैंड ले, तो वेन सिर्फ़ ऊँचे तबक़े की बात नहीं, आम जनता की नज़र में भी! वह वेन को सर्वगुणसंपन्न बनाना चाहता है; कड़वी बात — चिंगशिया के पागल फ़ैन हैं, तो आइंदा वेन जो करे, \"महान विद्वान\" उसकी तरफ़दारी करेंगे!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel darwaze par gussa",
+      "positions": {
+        "su_qiming": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par gussa; preserve the listed scene geography. medium two-shot; show only su_qiming, su_wen; positions {\"su_qiming\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: तांग-सु के साथ से वेन जियांगचेंग में टिका रहेगा; और अगर सितारा बहन वेन का स्टैंड ले, तो वेन सिर्फ़ ऊँचे तबक़े की बात नहीं, आम जनता की नज़र में भी! वह वेन को सर्वगुणसंपन्न बनाना चाहता है; कड़वी बात — चिंगशिया के पागल फ़ैन हैं, तो आइंदा वेन जो करे, \"महान विद्वान\" उसकी तरफ़दारी करेंगे!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch120_s17",
+      "image_path": "scenes/ch120_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 136,
+      "end_sec": 159,
+      "target_duration_sec": 23
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "और चिंगशिया की आज रात की मौजूदगी तांग-सु भविष्य की साझेदारी का जीता-जागता विज्ञापन भी! — यह सब मिलाकर अफ़वाहों की आँच में — कल का सितारा!",
+      "narration_hi": "और चिंगशिया की आज रात की मौजूदगी तांग-सु भविष्य की साझेदारी का जीता-जागता विज्ञापन भी! — यह सब मिलाकर अफ़वाहों की आँच में — कल का सितारा!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Hotel darwaze par gussa",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par gussa; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: और चिंगशिया की आज रात की मौजूदगी तांग-सु भविष्य की साझेदारी का जीता-जागता विज्ञापन भी! — यह सब मिलाकर अफ़वाहों की आँच में — कल का सितारा!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch120_s18",
+      "image_path": "scenes/ch120_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 159,
+      "end_sec": 170,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "मगर बेटी मानती ही नहीं! न आई तो असर आधा — कैसे न भड़के!",
+      "narration_hi": "मगर बेटी मानती ही नहीं! न आई तो असर आधा — कैसे न भड़के!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel darwaze par gussa",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par gussa; preserve the listed scene geography. over-the-shoulder; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: मगर बेटी मानती ही नहीं! न आई तो असर आधा — कैसे न भड़के!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch120_s19",
+      "image_path": "scenes/ch120_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 170,
+      "end_sec": 176,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "शिनलान: \"ओल्ड सु, क्या करें? वानचिंग को बुलाकर घसीट लाऊँ?\"",
+      "narration_hi": "शिनलान: \"ओल्ड सु, क्या करें? वानचिंग को बुलाकर घसीट लाऊँ?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Hotel darwaze par gussa",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par gussa; preserve the listed scene geography. detail insert; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: शिनलान: \"ओल्ड सु, क्या करें? वानचिंग को बुलाकर घसीट लाऊँ?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch120_s20",
+      "image_path": "scenes/ch120_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 176,
+      "end_sec": 181,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "सु क़ीमिंग: \"दूसरी? हम्म! उसमें भी बग़ावत के लक्षण! तीसरी को बुलाओ!\"",
+      "narration_hi": "सु क़ीमिंग: \"दूसरी? हम्म! उसमें भी बग़ावत के लक्षण! तीसरी को बुलाओ!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Hotel darwaze par plan",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par plan; preserve the listed scene geography. establishing wide; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"दूसरी? हम्म! उसमें भी बग़ावत के लक्षण! तीसरी को बुलाओ!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch120_s21",
+      "image_path": "scenes/ch120_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 181,
+      "end_sec": 186,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "शिनलान: \"पर तीसरी का स्वभाव नरम — चौथी उल्टी-पुल्टी को खींच नहीं पाएगी; और... अब वक़्त भी नहीं रहा...\"",
+      "narration_hi": "शिनलान: \"पर तीसरी का स्वभाव नरम — चौथी उल्टी-पुल्टी को खींच नहीं पाएगी; और... अब वक़्त भी नहीं रहा...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel darwaze par plan",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par plan; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: शिनलान: \"पर तीसरी का स्वभाव नरम — चौथी उल्टी-पुल्टी को खींच नहीं पाएगी; और... अब वक़्त भी नहीं रहा...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch120_s22",
+      "image_path": "scenes/ch120_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 186,
+      "end_sec": 194,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wen",
+        "su_qiming"
+      ],
+      "action": "तभी वेन (तांग पक्ष की भीड़ में) मंच की ओर — आज का अंत नज़दीक!",
+      "narration_hi": "तभी वेन (तांग पक्ष की भीड़ में) मंच की ओर — आज का अंत नज़दीक!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Hotel darwaze par plan",
+      "positions": {
+        "su_wen": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par plan; preserve the listed scene geography. close reaction; show only su_wen, su_qiming; positions {\"su_wen\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: तभी वेन (तांग पक्ष की भीड़ में) मंच की ओर — आज का अंत नज़दीक!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch120_s23",
+      "image_path": "scenes/ch120_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 194,
+      "end_sec": 201,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "सु क़ीमिंग: \"चलो, तांग घर भाषण देने वाला है — माता-पिता के तौर पर बेटे का स्टैंड लेने चलें...\"",
+      "narration_hi": "सु क़ीमिंग: \"चलो, तांग घर भाषण देने वाला है — माता-पिता के तौर पर बेटे का स्टैंड लेने चलें...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel darwaze par plan",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par plan; preserve the listed scene geography. over-the-shoulder; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"चलो, तांग घर भाषण देने वाला है — माता-पिता के तौर पर बेटे का स्टैंड लेने चलें...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch120_s24",
+      "image_path": "scenes/ch120_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 201,
+      "end_sec": 209,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "फिर दृश्य — मंच। तांग शानहे की आवाज़ गूँजी: \"मेरे साथ इस नौजवान के बारे में सब जिज्ञासु होंगे? वक़्त आ गया सवाल हल करने का।\"",
+      "narration_hi": "फिर दृश्य — मंच। तांग शानहे की आवाज़ गूँजी: \"मेरे साथ इस नौजवान के बारे में सब जिज्ञासु होंगे? वक़्त आ गया सवाल हल करने का।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Hotel darwaze par plan",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "hotel darwaza, phone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel darwaze par plan; preserve the listed scene geography. detail insert; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: hotel darwaza, phone. Depict this narration wordlessly through expression and gaze: फिर दृश्य — मंच। तांग शानहे की आवाज़ गूँजी: \"मेरे साथ इस नौजवान के बारे में सब जिज्ञासु होंगे? वक़्त आ गया सवाल हल करने का।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch120_s25",
+      "image_path": "scenes/ch120_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 209,
+      "end_sec": 220,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "शानहे: \"मेरे बग़ल का नौजवान — सु वेन, जियांगचेंग सु ग्रुप से; आप सु ग्रुप को जानते हैं... पर यहाँ खड़ा होना उसके सु ग्रुप वारिस होने की वजह से नहीं — वह असली नौजवान प्रतिभा है!\"",
+      "narration_hi": "शानहे: \"मेरे बग़ल का नौजवान — सु वेन, जियांगचेंग सु ग्रुप से; आप सु ग्रुप को जानते हैं... पर यहाँ खड़ा होना उसके सु ग्रुप वारिस होने की वजह से नहीं — वह असली नौजवान प्रतिभा है!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Manch, Shanhe ka bhashan shuru",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, Shanhe ka bhashan shuru; preserve the listed scene geography. establishing wide; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone. Depict this narration wordlessly through expression and gaze: शानहे: \"मेरे बग़ल का नौजवान — सु वेन, जियांगचेंग सु ग्रुप से; आप सु ग्रुप को जानते हैं... पर यहाँ खड़ा होना उसके सु ग्रुप वारिस होने की वजह से नहीं — वह असली नौजवान प्रतिभा है!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch120_s26",
+      "image_path": "scenes/ch120_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 220,
+      "end_sec": 235,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "शानहे: \"सु वेन बचपन में खो गया था; कभी ग़रीबी... कोई ताक़तवर पृष्ठभूमि नहीं, कोई होशियार तालीम नहीं — पर ज़िद्दी मेहनत का दिल और दानशील स्वभाव!\"",
+      "narration_hi": "शानहे: \"सु वेन बचपन में खो गया था; कभी ग़रीबी... कोई ताक़तवर पृष्ठभूमि नहीं, कोई होशियार तालीम नहीं — पर ज़िद्दी मेहनत का दिल और दानशील स्वभाव!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Manch, Shanhe ka bhashan shuru",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, Shanhe ka bhashan shuru; preserve the listed scene geography. medium two-shot; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone. Depict this narration wordlessly through expression and gaze: शानहे: \"सु वेन बचपन में खो गया था; कभी ग़रीबी... कोई ताक़तवर पृष्ठभूमि नहीं, कोई होशियार तालीम नहीं — पर ज़िद्दी मेहनत का दिल और दानशील स्वभाव!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch120_s27",
+      "image_path": "scenes/ch120_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 235,
+      "end_sec": 246,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "शानहे: \"कई लोग पूछते हैं मुझे क्या बीमारी थी? कैसे ठीक हुआ? तो बता दूँ — दशकों तक इलाज नहीं, अनगिनत विशेषज्ञ परेशान — आज सु वेन भाई ने पूरी तरह ठीक किया! सु वेन सिर्फ़ प्रतिभाशाली नौजवान नहीं, तांग घर के उपकारी हैं!\"",
+      "narration_hi": "शानहे: \"कई लोग पूछते हैं मुझे क्या बीमारी थी? कैसे ठीक हुआ? तो बता दूँ — दशकों तक इलाज नहीं, अनगिनत विशेषज्ञ परेशान — आज सु वेन भाई ने पूरी तरह ठीक किया! सु वेन सिर्फ़ प्रतिभाशाली नौजवान नहीं, तांग घर के उपकारी हैं!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Manch, Shanhe ka bhashan shuru",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, Shanhe ka bhashan shuru; preserve the listed scene geography. close reaction; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone. Depict this narration wordlessly through expression and gaze: शानहे: \"कई लोग पूछते हैं मुझे क्या बीमारी थी? कैसे ठीक हुआ? तो बता दूँ — दशकों तक इलाज नहीं, अनगिनत विशेषज्ञ परेशान — आज सु वेन भाई ने पूरी तरह ठीक किया! सु वेन सिर्फ़ प्रतिभाशाली नौजवान नहीं, तांग घर के उपकारी हैं!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch120_s28",
+      "image_path": "scenes/ch120_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 246,
+      "end_sec": 264,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "शानहे: \"सु वेन ने बाहर के सालों में गुरु के साथ ख़ुद को तराशा — शानदार स्वभाव, ग़ैर-मामूली हुनर — जटिल बीमारियाँ हल; साथ ही बेहतरीन कारोबारी ज़िन्दगी — आइंदा तांग-सु दो बड़ी कंपनियों के बीच की कड़ी बनेगा!\"",
+      "narration_hi": "शानहे: \"सु वेन ने बाहर के सालों में गुरु के साथ ख़ुद को तराशा — शानदार स्वभाव, ग़ैर-मामूली हुनर — जटिल बीमारियाँ हल; साथ ही बेहतरीन कारोबारी ज़िन्दगी — आइंदा तांग-सु दो बड़ी कंपनियों के बीच की कड़ी बनेगा!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Manch, Shanhe ka bhashan shuru",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, Shanhe ka bhashan shuru; preserve the listed scene geography. over-the-shoulder; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone. Depict this narration wordlessly through expression and gaze: शानहे: \"सु वेन ने बाहर के सालों में गुरु के साथ ख़ुद को तराशा — शानदार स्वभाव, ग़ैर-मामूली हुनर — जटिल बीमारियाँ हल; साथ ही बेहतरीन कारोबारी ज़िन्दगी — आइंदा तांग-सु दो बड़ी कंपनियों के बीच की कड़ी बनेगा!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch120_s29",
+      "image_path": "scenes/ch120_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 264,
+      "end_sec": 280,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "शानहे: \"मैं ऐलान करता हूँ — सु ग्रुप, तांग ग्रुप का एकमात्र रणनीतिक साझेदार! उसके संसाधनों में प्राथमिकता! तांग-सु गठबंधन आज रात औपचारिक!\"",
+      "narration_hi": "शानहे: \"मैं ऐलान करता हूँ — सु ग्रुप, तांग ग्रुप का एकमात्र रणनीतिक साझेदार! उसके संसाधनों में प्राथमिकता! तांग-सु गठबंधन आज रात औपचारिक!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Manch, Shanhe ka bhashan shuru",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, Shanhe ka bhashan shuru; preserve the listed scene geography. detail insert; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone. Depict this narration wordlessly through expression and gaze: शानहे: \"मैं ऐलान करता हूँ — सु ग्रुप, तांग ग्रुप का एकमात्र रणनीतिक साझेदार! उसके संसाधनों में प्राथमिकता! तांग-सु गठबंधन आज रात औपचारिक!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch120_s30",
+      "image_path": "scenes/ch120_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 280,
+      "end_sec": 290,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shanhe"
+      ],
+      "action": "भाषण से वेन आसमान पर — चेहरे की मुस्कान पिछले हिस्से तक जा पहुँची!",
+      "narration_hi": "भाषण से वेन आसमान पर — चेहरे की मुस्कान पिछले हिस्से तक जा पहुँची!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Manch, bhashan ka bayaan",
+      "positions": {
+        "su_wen": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, bhashan ka bayaan; preserve the listed scene geography. establishing wide; show only su_wen, tang_shanhe; positions {\"su_wen\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone, mehmaan. Depict this narration wordlessly through expression and gaze: भाषण से वेन आसमान पर — चेहरे की मुस्कान पिछले हिस्से तक जा पहुँची!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch120_s31",
+      "image_path": "scenes/ch120_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 290,
+      "end_sec": 296,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "सबकी नज़रों में, हैलो-दमक! — हाँ, यही वह नतीजा है जो वह चाहता था!",
+      "narration_hi": "सबकी नज़रों में, हैलो-दमक! — हाँ, यही वह नतीजा है जो वह चाहता था!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Manch, bhashan ka bayaan",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, bhashan ka bayaan; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone, mehmaan. Depict this narration wordlessly through expression and gaze: सबकी नज़रों में, हैलो-दमक! — हाँ, यही वह नतीजा है जो वह चाहता था!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch120_s32",
+      "image_path": "scenes/ch120_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 296,
+      "end_sec": 302,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "आख़िर वह भी टीवी-नाटकों के उस नायक जैसा — सब पर भारी, अकेले चमचमाता!",
+      "narration_hi": "आख़िर वह भी टीवी-नाटकों के उस नायक जैसा — सब पर भारी, अकेले चमचमाता!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Manch, bhashan ka bayaan",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, bhashan ka bayaan; preserve the listed scene geography. close reaction; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone, mehmaan. Depict this narration wordlessly through expression and gaze: आख़िर वह भी टीवी-नाटकों के उस नायक जैसा — सब पर भारी, अकेले चमचमाता!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch120_s33",
+      "image_path": "scenes/ch120_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 302,
+      "end_sec": 308,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_chengye",
+        "tang_shanhe"
+      ],
+      "action": "मगर उसे क्या पता — ठीक उसी पल मंच के बग़ल में तांग बाप-बेटे फुसफुसा रहे थे:",
+      "narration_hi": "मगर उसे क्या पता — ठीक उसी पल मंच के बग़ल में तांग बाप-बेटे फुसफुसा रहे थे:",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "over-the-shoulder",
+      "geography": "Manch, bhashan ka bayaan",
+      "positions": {
+        "su_wen": "left",
+        "tang_chengye": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, bhashan ka bayaan; preserve the listed scene geography. over-the-shoulder; show only su_wen, tang_chengye, tang_shanhe; positions {\"su_wen\": \"left\", \"tang_chengye\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone, mehmaan. Depict this narration wordlessly through expression and gaze: मगर उसे क्या पता — ठीक उसी पल मंच के बग़ल में तांग बाप-बेटे फुसफुसा रहे थे:. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch120_s34",
+      "image_path": "scenes/ch120_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 308,
+      "end_sec": 315,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_chengye",
+        "tang_shanhe"
+      ],
+      "action": "तांग चेंगये: \"पापा, क्या थोड़ा ज़्यादा नहीं हो गया? तुमने वेन को निखरा दिया — वह स्पष्ट...\"",
+      "narration_hi": "तांग चेंगये: \"पापा, क्या थोड़ा ज़्यादा नहीं हो गया? तुमने वेन को निखरा दिया — वह स्पष्ट...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "detail insert",
+      "geography": "Manch, bhashan ka bayaan",
+      "positions": {
+        "tang_chengye": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, microphone, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch, bhashan ka bayaan; preserve the listed scene geography. detail insert; show only tang_chengye, tang_shanhe; positions {\"tang_chengye\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, microphone, mehmaan. Depict this narration wordlessly through expression and gaze: तांग चेंगये: \"पापा, क्या थोड़ा ज़्यादा नहीं हो गया? तुमने वेन को निखरा दिया — वह स्पष्ट...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch120_s35",
+      "image_path": "scenes/ch120_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 315,
+      "end_sec": 322,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "tang_chengye"
+      ],
+      "action": "तांग शानहे: \"बीती बात दोबारा मत! अब सु वेन हमारे उपकारी हैं — उसके लिए अच्छी बातें तो बनती हैं।\"",
+      "narration_hi": "तांग शानहे: \"बीती बात दोबारा मत! अब सु वेन हमारे उपकारी हैं — उसके लिए अच्छी बातें तो बनती हैं।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "establishing wide",
+      "geography": "Manch ke paas, waar aur raaz",
+      "positions": {
+        "tang_shanhe": "left",
+        "tang_chengye": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke paas, waar aur raaz; preserve the listed scene geography. establishing wide; show only tang_shanhe, tang_chengye; positions {\"tang_shanhe\": \"left\", \"tang_chengye\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, mehmaan. Depict this narration wordlessly through expression and gaze: तांग शानहे: \"बीती बात दोबारा मत! अब सु वेन हमारे उपकारी हैं — उसके लिए अच्छी बातें तो बनती हैं।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch120_s36",
+      "image_path": "scenes/ch120_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 322,
+      "end_sec": 331,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye",
+        "tang_shanhe"
+      ],
+      "action": "तांग चेंगये: \"पर यह तो बहुत नक़ली है? कि बाद में उसकी क़ाबिलियत न मिली, या स्वभाव बेनक़ाब हुआ — दुनिया तांग घर को कैसे देखेगी?\"",
+      "narration_hi": "तांग चेंगये: \"पर यह तो बहुत नक़ली है? कि बाद में उसकी क़ाबिलियत न मिली, या स्वभाव बेनक़ाब हुआ — दुनिया तांग घर को कैसे देखेगी?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "medium two-shot",
+      "geography": "Manch ke paas, waar aur raaz",
+      "positions": {
+        "tang_chengye": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke paas, waar aur raaz; preserve the listed scene geography. medium two-shot; show only tang_chengye, tang_shanhe; positions {\"tang_chengye\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, mehmaan. Depict this narration wordlessly through expression and gaze: तांग चेंगये: \"पर यह तो बहुत नक़ली है? कि बाद में उसकी क़ाबिलियत न मिली, या स्वभाव बेनक़ाब हुआ — दुनिया तांग घर को कैसे देखेगी?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch120_s37",
+      "image_path": "scenes/ch120_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 331,
+      "end_sec": 342,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "tang_chengye"
+      ],
+      "action": "तांग शानहे (गहरे तेवर): \"इसलिए यह तुम्हारी ज़िम्मेदारी है — उसे आगे बढ़ने को कहो, ग़लती न करने दो।\" चेंगये बेबस — आख़िर तालीम यही थोड़ी है कि बाप बेटे का ढेर सँभाले! सु वेन उसके पिता-रक्षक हैं, पर उसका स्वभाव उसे गवारा नहीं; मगर बाप ने कह दिया — अब क्या कहे? बस उम्मीद — वेन भविष्य में योग्यता के साथ चले, कोई नाटक न करे!",
+      "narration_hi": "तांग शानहे (गहरे तेवर): \"इसलिए यह तुम्हारी ज़िम्मेदारी है — उसे आगे बढ़ने को कहो, ग़लती न करने दो।\" चेंगये बेबस — आख़िर तालीम यही थोड़ी है कि बाप बेटे का ढेर सँभाले! सु वेन उसके पिता-रक्षक हैं, पर उसका स्वभाव उसे गवारा नहीं; मगर बाप ने कह दिया — अब क्या कहे? बस उम्मीद — वेन भविष्य में योग्यता के साथ चले, कोई नाटक न करे!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936.html",
+      "camera": "close reaction",
+      "geography": "Manch ke paas, waar aur raaz",
+      "positions": {
+        "tang_shanhe": "left",
+        "tang_chengye": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke paas, waar aur raaz; preserve the listed scene geography. close reaction; show only tang_shanhe, tang_chengye; positions {\"tang_shanhe\": \"left\", \"tang_chengye\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, mehmaan. Depict this narration wordlessly through expression and gaze: तांग शानहे (गहरे तेवर): \"इसलिए यह तुम्हारी ज़िम्मेदारी है — उसे आगे बढ़ने को कहो, ग़लती न करने दो।\" चेंगये बेबस — आख़िर तालीम यही थोड़ी है कि बाप बेटे का ढेर सँभाले! सु वेन उसके पिता-रक्षक हैं, पर उसका स्वभाव उसे गवारा नहीं; मगर बाप ने कह दिया — अब क्या कहे? बस उम्मीद — वेन भविष्य में योग्यता के साथ चले, कोई नाटक न करे!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch120_s38",
+      "image_path": "scenes/ch120_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 342,
+      "end_sec": 369,
+      "target_duration_sec": 27
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "मेहमान (मिमियाते हुए): \"सु शाहब कम उम्र में काबिल, तालीम-ओ-फ़न — जिन डॉक्टरों के हाथ खड़े हो गए छिपी बीमारी ठीक — भविष्य अनुमेय नहीं!\"",
+      "narration_hi": "मेहमान (मिमियाते हुए): \"सु शाहब कम उम्र में काबिल, तालीम-ओ-फ़न — जिन डॉक्टरों के हाथ खड़े हो गए छिपी बीमारी ठीक — भविष्य अनुमेय नहीं!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Manch ke paas, waar aur raaz",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke paas, waar aur raaz; preserve the listed scene geography. over-the-shoulder; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, mehmaan. Depict this narration wordlessly through expression and gaze: मेहमान (मिमियाते हुए): \"सु शाहब कम उम्र में काबिल, तालीम-ओ-फ़न — जिन डॉक्टरों के हाथ खड़े हो गए छिपी बीमारी ठीक — भविष्य अनुमेय नहीं!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch120_s39",
+      "image_path": "scenes/ch120_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 369,
+      "end_sec": 380,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "मेहमान: \"हाँ, इस हुनर के साथ कारोबारी नस्ल — अब जियांगचेंग में मोटी कलम से नाम लिखेगा!\"",
+      "narration_hi": "मेहमान: \"हाँ, इस हुनर के साथ कारोबारी नस्ल — अब जियांगचेंग में मोटी कलम से नाम लिखेगा!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "detail insert",
+      "geography": "Manch ke paas, waar aur raaz",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "manch, mehmaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke paas, waar aur raaz; preserve the listed scene geography. detail insert; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: manch, mehmaan. Depict this narration wordlessly through expression and gaze: मेहमान: \"हाँ, इस हुनर के साथ कारोबारी नस्ल — अब जियांगचेंग में मोटी कलम से नाम लिखेगा!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch120_s40",
+      "image_path": "scenes/ch120_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 380,
+      "end_sec": 387,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "action": "मेहमान: \"नहीं-नहीं, ली डायरेक्टर — सु शाहब ने तो जियांगचेंग की किताब में नाम लिखवा लिया; पहले से सु ग्रुप वारिस, अब तांग घर का साथ — कौन नौजवान टक्कर दे?\"",
+      "narration_hi": "मेहमान: \"नहीं-नहीं, ली डायरेक्टर — सु शाहब ने तो जियांगचेंग की किताब में नाम लिखवा लिया; पहले से सु ग्रुप वारिस, अब तांग घर का साथ — कौन नौजवान टक्कर दे?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "establishing wide",
+      "geography": "Manch ke neeche, taarif ka daur",
+      "positions": {
+        "tang_shanhe": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke neeche, taarif ka daur; preserve the listed scene geography. establishing wide; show only tang_shanhe, su_wen; positions {\"tang_shanhe\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall. Depict this narration wordlessly through expression and gaze: मेहमान: \"नहीं-नहीं, ली डायरेक्टर — सु शाहब ने तो जियांगचेंग की किताब में नाम लिखवा लिया; पहले से सु ग्रुप वारिस, अब तांग घर का साथ — कौन नौजवान टक्कर दे?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch120_s41",
+      "image_path": "scenes/ch120_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 387,
+      "end_sec": 400,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "मंच के नीचे कारोबारी — तारीफ़ कभी कम नहीं; बोलनेवाला ही फ़ायदा उठाता है।",
+      "narration_hi": "मंच के नीचे कारोबारी — तारीफ़ कभी कम नहीं; बोलनेवाला ही फ़ायदा उठाता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "medium two-shot",
+      "geography": "Manch ke neeche, taarif ka daur",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke neeche, taarif ka daur; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall. Depict this narration wordlessly through expression and gaze: मंच के नीचे कारोबारी — तारीफ़ कभी कम नहीं; बोलनेवाला ही फ़ायदा उठाता है।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch120_s42",
+      "image_path": "scenes/ch120_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 400,
+      "end_sec": 406,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "वेन फूला नहीं समा रहा — ज़िंदगी में पहली बार इतना ख़ुश; जो कभी मिलने नहीं देते थे, वही आज चाटने में लगे!",
+      "narration_hi": "वेन फूला नहीं समा रहा — ज़िंदगी में पहली बार इतना ख़ुश; जो कभी मिलने नहीं देते थे, वही आज चाटने में लगे!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "close reaction",
+      "geography": "Manch ke neeche, taarif ka daur",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke neeche, taarif ka daur; preserve the listed scene geography. close reaction; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall. Depict this narration wordlessly through expression and gaze: वेन फूला नहीं समा रहा — ज़िंदगी में पहली बार इतना ख़ुश; जो कभी मिलने नहीं देते थे, वही आज चाटने में लगे!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch120_s43",
+      "image_path": "scenes/ch120_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 406,
+      "end_sec": 416,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "\"यह एहसास... कमाल है!\"",
+      "narration_hi": "\"यह एहसास... कमाल है!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Manch ke neeche, taarif ka daur",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke neeche, taarif ka daur; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall. Depict this narration wordlessly through expression and gaze: \"यह एहसास... कमाल है!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch120_s44",
+      "image_path": "scenes/ch120_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 416,
+      "end_sec": 419,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "एक मेहमान: \"सु शाहब, चेहरा एलर्जी है? हमारी कंपनी का फ़ेस-क्रीम संवेदनशील त्वचा का — आज़माएँ?\" दूसरा: \"नहीं-नहीं, एलर्जी नहीं लगती — मार खाने की चोट जैसी?\"",
+      "narration_hi": "एक मेहमान: \"सु शाहब, चेहरा एलर्जी है? हमारी कंपनी का फ़ेस-क्रीम संवेदनशील त्वचा का — आज़माएँ?\" दूसरा: \"नहीं-नहीं, एलर्जी नहीं लगती — मार खाने की चोट जैसी?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "detail insert",
+      "geography": "Manch ke neeche, taarif ka daur",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Manch ke neeche, taarif ka daur; preserve the listed scene geography. detail insert; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall. Depict this narration wordlessly through expression and gaze: एक मेहमान: \"सु शाहब, चेहरा एलर्जी है? हमारी कंपनी का फ़ेस-क्रीम संवेदनशील त्वचा का — आज़माएँ?\" दूसरा: \"नहीं-नहीं, एलर्जी नहीं लगती — मार खाने की चोट जैसी?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch120_s45",
+      "image_path": "scenes/ch120_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 419,
+      "end_sec": 430,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "तीसरा: \"मज़ाक़! सु शाहब कौन — कैसे मार खा सकते हैं? बेहूदा!\"",
+      "narration_hi": "तीसरा: \"मज़ाक़! सु शाहब कौन — कैसे मार खा सकते हैं? बेहूदा!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "establishing wide",
+      "geography": "Hall, chehre ke nishan",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall, plate",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, chehre ke nishan; preserve the listed scene geography. establishing wide; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall, plate. Depict this narration wordlessly through expression and gaze: तीसरा: \"मज़ाक़! सु शाहब कौन — कैसे मार खा सकते हैं? बेहूदा!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch120_s46",
+      "image_path": "scenes/ch120_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 430,
+      "end_sec": 435,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_wen"
+      ],
+      "action": "नीचे की बातें सुनकर शूयू भी जिज्ञासु हो उठी — वेन के चेहरे पर अनजान निशान, और हाथों-बाँहों पर भी! कब से पूछना चाहती थी, हिम्मत नहीं — आज मौक़ा!",
+      "narration_hi": "नीचे की बातें सुनकर शूयू भी जिज्ञासु हो उठी — वेन के चेहरे पर अनजान निशान, और हाथों-बाँहों पर भी! कब से पूछना चाहती थी, हिम्मत नहीं — आज मौक़ा!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, chehre ke nishan",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall, plate",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, chehre ke nishan; preserve the listed scene geography. medium two-shot; show only tang_shuyu, su_wen; positions {\"tang_shuyu\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall, plate. Depict this narration wordlessly through expression and gaze: नीचे की बातें सुनकर शूयू भी जिज्ञासु हो उठी — वेन के चेहरे पर अनजान निशान, और हाथों-बाँहों पर भी! कब से पूछना चाहती थी, हिम्मत नहीं — आज मौक़ा!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch120_s47",
+      "image_path": "scenes/ch120_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 435,
+      "end_sec": 447,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_wen"
+      ],
+      "action": "तांग शूयू: \"अन्ना भैया, मैं भी जिज्ञासू हूँ — तुम्हारे चेहरे के ये निशान क्या हैं? पर अगर बताना मुश्किल हो तो छोड़ो।\"",
+      "narration_hi": "तांग शूयू: \"अन्ना भैया, मैं भी जिज्ञासू हूँ — तुम्हारे चेहरे के ये निशान क्या हैं? पर अगर बताना मुश्किल हो तो छोड़ो।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "close reaction",
+      "geography": "Hall, chehre ke nishan",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall, plate",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, chehre ke nishan; preserve the listed scene geography. close reaction; show only tang_shuyu, su_wen; positions {\"tang_shuyu\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall, plate. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"अन्ना भैया, मैं भी जिज्ञासू हूँ — तुम्हारे चेहरे के ये निशान क्या हैं? पर अगर बताना मुश्किल हो तो छोड़ो।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch120_s48",
+      "image_path": "scenes/ch120_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 447,
+      "end_sec": 457,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "वेन को बेइज्ज़ती नहीं लगी — उल्टा उदास-सा चेहरा बनाकर एक भारी साँस: सबने समझ लिया कुछ न कुछ है!",
+      "narration_hi": "वेन को बेइज्ज़ती नहीं लगी — उल्टा उदास-सा चेहरा बनाकर एक भारी साँस: सबने समझ लिया कुछ न कुछ है!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, chehre ke nishan",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall, plate",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, chehre ke nishan; preserve the listed scene geography. over-the-shoulder; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall, plate. Depict this narration wordlessly through expression and gaze: वेन को बेइज्ज़ती नहीं लगी — उल्टा उदास-सा चेहरा बनाकर एक भारी साँस: सबने समझ लिया कुछ न कुछ है!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch120_s49",
+      "image_path": "scenes/ch120_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 457,
+      "end_sec": 466,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "सु वेन (नरम, उदास-सा): \"असल में कुछ नहीं — बस एक ड्राइवर के घरवाले भैया ने एक बार मार दिया था...\"",
+      "narration_hi": "सु वेन (नरम, उदास-सा): \"असल में कुछ नहीं — बस एक ड्राइवर के घरवाले भैया ने एक बार मार दिया था...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414936_2.html",
+      "camera": "detail insert",
+      "geography": "Hall, chehre ke nishan",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehmaan, hall, plate",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, chehre ke nishan; preserve the listed scene geography. detail insert; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehmaan, hall, plate. Depict this narration wordlessly through expression and gaze: सु वेन (नरम, उदास-सा): \"असल में कुछ नहीं — बस एक ड्राइवर के घरवाले भैया ने एक बार मार दिया था...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch120_s50",
+      "image_path": "scenes/ch120_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 466,
+      "end_sec": 475,
+      "target_duration_sec": 9
+    }
+  ]
+}

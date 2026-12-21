@@ -1,0 +1,1646 @@
+{
+  "chapter": 117,
+  "title": "Wen, Kal Ka Sitara",
+  "source": [
+    "https://www.shuhaige.net/362440/125414929.html",
+    "https://www.shuhaige.net/362440/125414929_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page across both pages (unofficial; publisher not independently verified). Hindi adaptation; visual blocking provisional. Scene split: phone ultimatum in the car b01-b25 (Gao Li's rage, escalating slaps, the Han-family reveal), Su home b26-b50 (Wen's grooming and parents' pride, the two unbelieving sisters, Qingxia's grief and the brooch box). No images or audio generated.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 288,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "फ़ोन की दूसरी तरफ़ — गाओली की भारी आवाज़: \"तुम...तुमने मेरी बीवी को क्या किया?!\"",
+      "narration_hi": "फ़ोन की दूसरी तरफ़ — गाओली की भारी आवाज़: \"तुम...तुमने मेरी बीवी को क्या किया?!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "establishing wide",
+      "geography": "Chalti kaari, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, phone par jhagda; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior, shaam ki roshni. Depict this narration wordlessly through expression and gaze: फ़ोन की दूसरी तरफ़ — गाओली की भारी आवाज़: \"तुम...तुमने मेरी बीवी को क्या किया?!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch117_s01",
+      "image_path": "scenes/ch117_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 7,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"तुम...तुम मरोगे! मैं तुम्हें ज़िंदा नहीं छोड़ूँगा!\"",
+      "narration_hi": "गाओली: \"तुम...तुम मरोगे! मैं तुम्हें ज़िंदा नहीं छोड़ूँगा!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "medium two-shot",
+      "geography": "Chalti kaari, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, phone par jhagda; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior, shaam ki roshni. Depict this narration wordlessly through expression and gaze: गाओली: \"तुम...तुम मरोगे! मैं तुम्हें ज़िंदा नहीं छोड़ूँगा!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch117_s02",
+      "image_path": "scenes/ch117_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 7,
+      "end_sec": 11,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन (मुस्कान): \"भाई टाइगर, ग़ुस्सा मत करो — मैं तो मज़ाक़ कर रहा था।\"",
+      "narration_hi": "शॉन (मुस्कान): \"भाई टाइगर, ग़ुस्सा मत करो — मैं तो मज़ाक़ कर रहा था।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "close reaction",
+      "geography": "Chalti kaari, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, phone par jhagda; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior, shaam ki roshni. Depict this narration wordlessly through expression and gaze: शॉन (मुस्कान): \"भाई टाइगर, ग़ुस्सा मत करो — मैं तो मज़ाक़ कर रहा था।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch117_s03",
+      "image_path": "scenes/ch117_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 11,
+      "end_sec": 17,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"तुम...तुम्हारी हिम्मत!\"",
+      "narration_hi": "गाओली: \"तुम...तुम्हारी हिम्मत!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "over-the-shoulder",
+      "geography": "Chalti kaari, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, phone par jhagda; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior, shaam ki roshni. Depict this narration wordlessly through expression and gaze: गाओली: \"तुम...तुम्हारी हिम्मत!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch117_s04",
+      "image_path": "scenes/ch117_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 17,
+      "end_sec": 20,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"हाँ, मैं सचमुच मरना चाहता था — इसलिए तुमने मुझे मारने के लिए आदमी भेजे; मगर अफ़सोस, वह दस लोग उस गाड़ी-हादसे में मर गए।\"",
+      "narration_hi": "शॉन: \"हाँ, मैं सचमुच मरना चाहता था — इसलिए तुमने मुझे मारने के लिए आदमी भेजे; मगर अफ़सोस, वह दस लोग उस गाड़ी-हादसे में मर गए।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "detail insert",
+      "geography": "Chalti kaari, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, phone par jhagda; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior, shaam ki roshni. Depict this narration wordlessly through expression and gaze: शॉन: \"हाँ, मैं सचमुच मरना चाहता था — इसलिए तुमने मुझे मारने के लिए आदमी भेजे; मगर अफ़सोस, वह दस लोग उस गाड़ी-हादसे में मर गए।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch117_s05",
+      "image_path": "scenes/ch117_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 20,
+      "end_sec": 31,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"क्या! तुम... तुम कैसे...\"",
+      "narration_hi": "गाओली: \"क्या! तुम... तुम कैसे...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "establishing wide",
+      "geography": "Chalti kaari, Gao Li ka gussa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, Gao Li ka gussa; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली: \"क्या! तुम... तुम कैसे...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch117_s06",
+      "image_path": "scenes/ch117_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 31,
+      "end_sec": 34,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"घबराओ मत — मैं तो बिल्कुल ठीक हूँ। पर एक बात बताओ — तुमने मुझे मारने के लिए क्यों कहा?\"",
+      "narration_hi": "शॉन: \"घबराओ मत — मैं तो बिल्कुल ठीक हूँ। पर एक बात बताओ — तुमने मुझे मारने के लिए क्यों कहा?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "medium two-shot",
+      "geography": "Chalti kaari, Gao Li ka gussa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, Gao Li ka gussa; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"घबराओ मत — मैं तो बिल्कुल ठीक हूँ। पर एक बात बताओ — तुमने मुझे मारने के लिए क्यों कहा?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch117_s07",
+      "image_path": "scenes/ch117_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 34,
+      "end_sec": 43,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"...\"",
+      "narration_hi": "गाओली: \"...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "close reaction",
+      "geography": "Chalti kaari, Gao Li ka gussa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, Gao Li ka gussa; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली: \"...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch117_s08",
+      "image_path": "scenes/ch117_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 43,
+      "end_sec": 46,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"मैं अनुमान लगाऊँ — तुम नहीं चाहते थे; तुम्हारे पीछे का आदमी चाहता था, है न?\"",
+      "narration_hi": "शॉन: \"मैं अनुमान लगाऊँ — तुम नहीं चाहते थे; तुम्हारे पीछे का आदमी चाहता था, है न?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "over-the-shoulder",
+      "geography": "Chalti kaari, Gao Li ka gussa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, Gao Li ka gussa; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"मैं अनुमान लगाऊँ — तुम नहीं चाहते थे; तुम्हारे पीछे का आदमी चाहता था, है न?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch117_s09",
+      "image_path": "scenes/ch117_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 46,
+      "end_sec": 53,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"तुम...\"",
+      "narration_hi": "गाओली: \"तुम...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "detail insert",
+      "geography": "Chalti kaari, Gao Li ka gussa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, Gao Li ka gussa; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली: \"तुम...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch117_s10",
+      "image_path": "scenes/ch117_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 53,
+      "end_sec": 56,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"और... तुम्हारे पीछे वाला भी वह नहीं है जो तुम सोचते हो — क्यों?\"",
+      "narration_hi": "शॉन: \"और... तुम्हारे पीछे वाला भी वह नहीं है जो तुम सोचते हो — क्यों?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "establishing wide",
+      "geography": "Chalti kaari, peechhe ka sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, pichhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, peechhe ka sawaal; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, pichhe ki seat. Depict this narration wordlessly through expression and gaze: शॉन: \"और... तुम्हारे पीछे वाला भी वह नहीं है जो तुम सोचते हो — क्यों?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch117_s11",
+      "image_path": "scenes/ch117_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 56,
+      "end_sec": 63,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"तुम क्या कहना चाहते हो?\"",
+      "narration_hi": "गाओली: \"तुम क्या कहना चाहते हो?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "medium two-shot",
+      "geography": "Chalti kaari, peechhe ka sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, pichhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, peechhe ka sawaal; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, pichhe ki seat. Depict this narration wordlessly through expression and gaze: गाओली: \"तुम क्या कहना चाहते हो?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch117_s12",
+      "image_path": "scenes/ch117_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 63,
+      "end_sec": 66,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"मैं कहना चाहता हूँ — तुम्हारे पीछे आख़िर कौन है?\"",
+      "narration_hi": "शॉन: \"मैं कहना चाहता हूँ — तुम्हारे पीछे आख़िर कौन है?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "close reaction",
+      "geography": "Chalti kaari, peechhe ka sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, pichhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, peechhe ka sawaal; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, pichhe ki seat. Depict this narration wordlessly through expression and gaze: शॉन: \"मैं कहना चाहता हूँ — तुम्हारे पीछे आख़िर कौन है?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch117_s13",
+      "image_path": "scenes/ch117_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 66,
+      "end_sec": 71,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"मैं नहीं बताऊँगा।\"",
+      "narration_hi": "गाओली: \"मैं नहीं बताऊँगा।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "over-the-shoulder",
+      "geography": "Chalti kaari, peechhe ka sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, pichhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, peechhe ka sawaal; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, pichhe ki seat. Depict this narration wordlessly through expression and gaze: गाओली: \"मैं नहीं बताऊँगा।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch117_s14",
+      "image_path": "scenes/ch117_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 71,
+      "end_sec": 74,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन मुस्कुराया — फिर वूचियान को एक चाँटा रसीद किया — \"पैऽ!\"",
+      "narration_hi": "शॉन मुस्कुराया — फिर वूचियान को एक चाँटा रसीद किया — \"पैऽ!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "detail insert",
+      "geography": "Chalti kaari, peechhe ka sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, pichhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, peechhe ka sawaal; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, pichhe ki seat. Depict this narration wordlessly through expression and gaze: शॉन मुस्कुराया — फिर वूचियान को एक चाँटा रसीद किया — \"पैऽ!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch117_s15",
+      "image_path": "scenes/ch117_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 74,
+      "end_sec": 79,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"तुम... तुमने उसे मारा?!\"",
+      "narration_hi": "गाओली: \"तुम... तुमने उसे मारा?!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "establishing wide",
+      "geography": "Chalti kaari, chaante shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, chaante shuru; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली: \"तुम... तुमने उसे मारा?!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch117_s16",
+      "image_path": "scenes/ch117_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 79,
+      "end_sec": 82,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "फिर एक और चाँटा — \"पैऽ!\"",
+      "narration_hi": "फिर एक और चाँटा — \"पैऽ!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "medium two-shot",
+      "geography": "Chalti kaari, chaante shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, chaante shuru; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: फिर एक और चाँटा — \"पैऽ!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch117_s17",
+      "image_path": "scenes/ch117_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 82,
+      "end_sec": 85,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली: \"तुम...तुम्हारी...\"",
+      "narration_hi": "गाओली: \"तुम...तुम्हारी...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "close reaction",
+      "geography": "Chalti kaari, chaante shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, chaante shuru; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली: \"तुम...तुम्हारी...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch117_s18",
+      "image_path": "scenes/ch117_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 85,
+      "end_sec": 88,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "तीसरा चाँटा — \"पैऽ!\" — वूचियान की चीख़ें फ़ोन से गूँज उठीं।",
+      "narration_hi": "तीसरा चाँटा — \"पैऽ!\" — वूचियान की चीख़ें फ़ोन से गूँज उठीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "over-the-shoulder",
+      "geography": "Chalti kaari, chaante shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, chaante shuru; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: तीसरा चाँटा — \"पैऽ!\" — वूचियान की चीख़ें फ़ोन से गूँज उठीं।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch117_s19",
+      "image_path": "scenes/ch117_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 88,
+      "end_sec": 93,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली (हाथ-पैर फेंकते हुए): \"मैं मान गया! मान गया! मत मारो!\"",
+      "narration_hi": "गाओली (हाथ-पैर फेंकते हुए): \"मैं मान गया! मान गया! मत मारो!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "detail insert",
+      "geography": "Chalti kaari, chaante shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, chaante shuru; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली (हाथ-पैर फेंकते हुए): \"मैं मान गया! मान गया! मत मारो!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch117_s20",
+      "image_path": "scenes/ch117_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 93,
+      "end_sec": 98,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"इतनी जल्दी मान जाते तो बात बन जाती!\"",
+      "narration_hi": "शॉन: \"इतनी जल्दी मान जाते तो बात बन जाती!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "establishing wide",
+      "geography": "Chalti kaari, haarta hua Hu Ge",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, haarta hua Hu Ge; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"इतनी जल्दी मान जाते तो बात बन जाती!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch117_s21",
+      "image_path": "scenes/ch117_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 98,
+      "end_sec": 102,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "गाओली (टूटती आवाज़): \"स...सच — यह मेरा फ़ैसला नहीं था; मुझे ऊपर से हुक्म मिला था... पड़ोसी युनचेंग हान परिवार के युवा साहब का!\"",
+      "narration_hi": "गाओली (टूटती आवाज़): \"स...सच — यह मेरा फ़ैसला नहीं था; मुझे ऊपर से हुक्म मिला था... पड़ोसी युनचेंग हान परिवार के युवा साहब का!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "medium two-shot",
+      "geography": "Chalti kaari, haarta hua Hu Ge",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, haarta hua Hu Ge; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: गाओली (टूटती आवाज़): \"स...सच — यह मेरा फ़ैसला नहीं था; मुझे ऊपर से हुक्म मिला था... पड़ोसी युनचेंग हान परिवार के युवा साहब का!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch117_s22",
+      "image_path": "scenes/ch117_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 102,
+      "end_sec": 112,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"हान परिवार... पता चल गया।\" — फ़ोन काटा।",
+      "narration_hi": "शॉन: \"हान परिवार... पता चल गया।\" — फ़ोन काटा।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "close reaction",
+      "geography": "Chalti kaari, haarta hua Hu Ge",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, haarta hua Hu Ge; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"हान परिवार... पता चल गया।\" — फ़ोन काटा।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch117_s23",
+      "image_path": "scenes/ch117_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 112,
+      "end_sec": 116,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "शॉन मुस्कुराया — हान परिवार... दिलचस्प।",
+      "narration_hi": "शॉन मुस्कुराया — हान परिवार... दिलचस्प।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "over-the-shoulder",
+      "geography": "Chalti kaari, haarta hua Hu Ge",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, haarta hua Hu Ge; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन मुस्कुराया — हान परिवार... दिलचस्प।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch117_s24",
+      "image_path": "scenes/ch117_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 116,
+      "end_sec": 119,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "फिर दृश्य कटा — सु घर।",
+      "narration_hi": "फिर दृश्य कटा — सु घर।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929.html",
+      "camera": "detail insert",
+      "geography": "Chalti kaari, haarta hua Hu Ge",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari, haarta hua Hu Ge; preserve the listed scene geography. detail insert; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: फिर दृश्य कटा — सु घर।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch117_s25",
+      "image_path": "scenes/ch117_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 119,
+      "end_sec": 122,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "सु वेन नहा-धोकर, कपड़े बदलकर तैयार हुआ — चेहरे पर चमक, बालों में कंघी के निशान।",
+      "narration_hi": "सु वेन नहा-धोकर, कपड़े बदलकर तैयार हुआ — चेहरे पर चमक, बालों में कंघी के निशान।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar, rawangi aur tayyari",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, rawangi aur tayyari; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: सु वेन नहा-धोकर, कपड़े बदलकर तैयार हुआ — चेहरे पर चमक, बालों में कंघी के निशान।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch117_s26",
+      "image_path": "scenes/ch117_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 122,
+      "end_sec": 129,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "su_wen"
+      ],
+      "action": "तांग शूयू: \"अन्ना भैया, आज रात तुम्हारी बारी है — हिम्मत मत हारना, मैं तुम्हारे पीछे हूँ!\"",
+      "narration_hi": "तांग शूयू: \"अन्ना भैया, आज रात तुम्हारी बारी है — हिम्मत मत हारना, मैं तुम्हारे पीछे हूँ!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar, rawangi aur tayyari",
+      "positions": {
+        "tang_shuyu": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, rawangi aur tayyari; preserve the listed scene geography. medium two-shot; show only tang_shuyu, su_wen; positions {\"tang_shuyu\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"अन्ना भैया, आज रात तुम्हारी बारी है — हिम्मत मत हारना, मैं तुम्हारे पीछे हूँ!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch117_s27",
+      "image_path": "scenes/ch117_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 129,
+      "end_sec": 136,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "action": "सु वेन: \"चिंता मत करो शूयू दीदी — मैं किसी को निराश नहीं करूँगा।\"",
+      "narration_hi": "सु वेन: \"चिंता मत करो शूयू दीदी — मैं किसी को निराश नहीं करूँगा।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar, rawangi aur tayyari",
+      "positions": {
+        "su_wen": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, rawangi aur tayyari; preserve the listed scene geography. close reaction; show only su_wen, tang_shuyu; positions {\"su_wen\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: सु वेन: \"चिंता मत करो शूयू दीदी — मैं किसी को निराश नहीं करूँगा।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch117_s28",
+      "image_path": "scenes/ch117_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 136,
+      "end_sec": 142,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "आज का पल — उसका हाईलाइट!",
+      "narration_hi": "आज का पल — उसका हाईलाइट!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar, rawangi aur tayyari",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, rawangi aur tayyari; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: आज का पल — उसका हाईलाइट!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch117_s29",
+      "image_path": "scenes/ch117_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 142,
+      "end_sec": 145,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "शिनलान: \"मेरा बेटा तो कमाल का है! आज से जियांगचेंग में मेरे बेटे का नाम रोशन होने लगेगा!\"",
+      "narration_hi": "शिनलान: \"मेरा बेटा तो कमाल का है! आज से जियांगचेंग में मेरे बेटे का नाम रोशन होने लगेगा!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar, rawangi aur tayyari",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "darwaza, kapde, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, rawangi aur tayyari; preserve the listed scene geography. detail insert; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: darwaza, kapde, shaam ki roshni. Depict this narration wordlessly through expression and gaze: शिनलान: \"मेरा बेटा तो कमाल का है! आज से जियांगचेंग में मेरे बेटे का नाम रोशन होने लगेगा!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch117_s30",
+      "image_path": "scenes/ch117_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 145,
+      "end_sec": 153,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "सु क़ीमिंग: \"बिल्कुल! अब जियांगचेंग के ऊँचे तबक़े में हमारे सु घर की एक जगह तो पक्की!\"",
+      "narration_hi": "सु क़ीमिंग: \"बिल्कुल! अब जियांगचेंग के ऊँचे तबक़े में हमारे सु घर की एक जगह तो पक्की!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar, maa-baap ka garv",
+      "positions": {
+        "su_qiming": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "sofa, aaina, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, maa-baap ka garv; preserve the listed scene geography. establishing wide; show only su_qiming, su_wen; positions {\"su_qiming\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: sofa, aaina, shaam ki roshni. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"बिल्कुल! अब जियांगचेंग के ऊँचे तबक़े में हमारे सु घर की एक जगह तो पक्की!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch117_s31",
+      "image_path": "scenes/ch117_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 153,
+      "end_sec": 160,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "वसंत-हवा, तेज़ चलते घोड़े — सब कुछ उजला!",
+      "narration_hi": "वसंत-हवा, तेज़ चलते घोड़े — सब कुछ उजला!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar, maa-baap ka garv",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "center",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "sofa, aaina, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, maa-baap ka garv; preserve the listed scene geography. medium two-shot; show only su_wen, qin_xinlan, su_qiming; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"center\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: sofa, aaina, shaam ki roshni. Depict this narration wordlessly through expression and gaze: वसंत-हवा, तेज़ चलते घोड़े — सब कुछ उजला!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch117_s32",
+      "image_path": "scenes/ch117_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 160,
+      "end_sec": 164,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "मगर तभी... उधर — वानचिंग और चिंगशिया एक अलग कोने में बात कर रही थीं।",
+      "narration_hi": "मगर तभी... उधर — वानचिंग और चिंगशिया एक अलग कोने में बात कर रही थीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar, maa-baap ka garv",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "sofa, aaina, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, maa-baap ka garv; preserve the listed scene geography. close reaction; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: sofa, aaina, shaam ki roshni. Depict this narration wordlessly through expression and gaze: मगर तभी... उधर — वानचिंग और चिंगशिया एक अलग कोने में बात कर रही थीं।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch117_s33",
+      "image_path": "scenes/ch117_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 164,
+      "end_sec": 171,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "वानचिंग: \"चौथी बहन, आज रात अन्ना भैया के बारे में तुम्हारा क्या ख़याल है?\"",
+      "narration_hi": "वानचिंग: \"चौथी बहन, आज रात अन्ना भैया के बारे में तुम्हारा क्या ख़याल है?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar, maa-baap ka garv",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "sofa, aaina, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, maa-baap ka garv; preserve the listed scene geography. over-the-shoulder; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: sofa, aaina, shaam ki roshni. Depict this narration wordlessly through expression and gaze: वानचिंग: \"चौथी बहन, आज रात अन्ना भैया के बारे में तुम्हारा क्या ख़याल है?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch117_s34",
+      "image_path": "scenes/ch117_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 171,
+      "end_sec": 177,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_qingxia",
+        "su_wanqing"
+      ],
+      "action": "चिंगशिया: \"दूसरी बहन, तुम्हारा क्या?\"",
+      "narration_hi": "चिंगशिया: \"दूसरी बहन, तुम्हारा क्या?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar, maa-baap ka garv",
+      "positions": {
+        "su_qingxia": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "sofa, aaina, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, maa-baap ka garv; preserve the listed scene geography. detail insert; show only su_qingxia, su_wanqing; positions {\"su_qingxia\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: sofa, aaina, shaam ki roshni. Depict this narration wordlessly through expression and gaze: चिंगशिया: \"दूसरी बहन, तुम्हारा क्या?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch117_s35",
+      "image_path": "scenes/ch117_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 177,
+      "end_sec": 180,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "वानचिंग: \"अन्ना भैया में कुछ हुनर ज़रूर है — पर मेरी नज़र में यह हुनर नहीं,",
+      "narration_hi": "वानचिंग: \"अन्ना भैया में कुछ हुनर ज़रूर है — पर मेरी नज़र में यह हुनर नहीं,",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar, kona aur do behanein",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "kona, sofa, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, kona aur do behanein; preserve the listed scene geography. establishing wide; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: kona, sofa, shaam ki roshni. Depict this narration wordlessly through expression and gaze: वानचिंग: \"अन्ना भैया में कुछ हुनर ज़रूर है — पर मेरी नज़र में यह हुनर नहीं,. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch117_s36",
+      "image_path": "scenes/ch117_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 180,
+      "end_sec": 187,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "बस सड़क-छाप घुमक्कड़पन है!\"",
+      "narration_hi": "बस सड़क-छाप घुमक्कड़पन है!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar, kona aur do behanein",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "kona, sofa, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, kona aur do behanein; preserve the listed scene geography. medium two-shot; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: kona, sofa, shaam ki roshni. Depict this narration wordlessly through expression and gaze: बस सड़क-छाप घुमक्कड़पन है!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch117_s37",
+      "image_path": "scenes/ch117_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 187,
+      "end_sec": 190,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_qingxia",
+        "su_wanqing"
+      ],
+      "action": "चिंगशिया: \"मैं भी यही सोचती थी, पर कहने की हिम्मत नहीं थी — दूसरी बहन ने कह दिया तो अब मैं भी खुलकर!\"",
+      "narration_hi": "चिंगशिया: \"मैं भी यही सोचती थी, पर कहने की हिम्मत नहीं थी — दूसरी बहन ने कह दिया तो अब मैं भी खुलकर!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar, kona aur do behanein",
+      "positions": {
+        "su_qingxia": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "kona, sofa, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, kona aur do behanein; preserve the listed scene geography. close reaction; show only su_qingxia, su_wanqing; positions {\"su_qingxia\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: kona, sofa, shaam ki roshni. Depict this narration wordlessly through expression and gaze: चिंगशिया: \"मैं भी यही सोचती थी, पर कहने की हिम्मत नहीं थी — दूसरी बहन ने कह दिया तो अब मैं भी खुलकर!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch117_s38",
+      "image_path": "scenes/ch117_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 190,
+      "end_sec": 200,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "वानचिंग: \"आज अन्ना भैया के रवैये से मम्मी-पापा बेहद ख़ुश हैं — पर मुझे कुछ नक़ली-सा लगता है; अगर उसे सु घर न निकाला गया होता, तो शायद आज यह सब न होता।\"",
+      "narration_hi": "वानचिंग: \"आज अन्ना भैया के रवैये से मम्मी-पापा बेहद ख़ुश हैं — पर मुझे कुछ नक़ली-सा लगता है; अगर उसे सु घर न निकाला गया होता, तो शायद आज यह सब न होता।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar, kona aur do behanein",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "kona, sofa, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, kona aur do behanein; preserve the listed scene geography. over-the-shoulder; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: kona, sofa, shaam ki roshni. Depict this narration wordlessly through expression and gaze: वानचिंग: \"आज अन्ना भैया के रवैये से मम्मी-पापा बेहद ख़ुश हैं — पर मुझे कुछ नक़ली-सा लगता है; अगर उसे सु घर न निकाला गया होता, तो शायद आज यह सब न होता।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch117_s39",
+      "image_path": "scenes/ch117_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 200,
+      "end_sec": 214,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_qingxia",
+        "su_wanqing"
+      ],
+      "action": "चिंगशिया: \"दूसरी बहन, तुम्हारा क्या मतलब?\"",
+      "narration_hi": "चिंगशिया: \"दूसरी बहन, तुम्हारा क्या मतलब?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar, kona aur do behanein",
+      "positions": {
+        "su_qingxia": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "kona, sofa, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, kona aur do behanein; preserve the listed scene geography. detail insert; show only su_qingxia, su_wanqing; positions {\"su_qingxia\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: kona, sofa, shaam ki roshni. Depict this narration wordlessly through expression and gaze: चिंगशिया: \"दूसरी बहन, तुम्हारा क्या मतलब?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch117_s40",
+      "image_path": "scenes/ch117_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 214,
+      "end_sec": 217,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "वानचिंग: \"मेरा मतलब — अन्ना भैया सु घर से निकाले जाने से पहले भी कुछ ऐसे ही थे... पर अब सचमुच लगता है जैसे कुछ बदल गया हो।\"",
+      "narration_hi": "वानचिंग: \"मेरा मतलब — अन्ना भैया सु घर से निकाले जाने से पहले भी कुछ ऐसे ही थे... पर अब सचमुच लगता है जैसे कुछ बदल गया हो।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar, do behanein ki baat",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "kona, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, do behanein ki baat; preserve the listed scene geography. establishing wide; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: kona, mehman-khaana. Depict this narration wordlessly through expression and gaze: वानचिंग: \"मेरा मतलब — अन्ना भैया सु घर से निकाले जाने से पहले भी कुछ ऐसे ही थे... पर अब सचमुच लगता है जैसे कुछ बदल गया हो।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch117_s41",
+      "image_path": "scenes/ch117_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 217,
+      "end_sec": 229,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_qingxia",
+        "su_wanqing"
+      ],
+      "action": "चिंगशिया: \"मैं सचमुच अन्ना भैया को देखकर हैरान हूँ — उसने सचमुच तांग दादाजी को ठीक कर दिया!\"",
+      "narration_hi": "चिंगशिया: \"मैं सचमुच अन्ना भैया को देखकर हैरान हूँ — उसने सचमुच तांग दादाजी को ठीक कर दिया!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar, do behanein ki baat",
+      "positions": {
+        "su_qingxia": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "kona, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, do behanein ki baat; preserve the listed scene geography. medium two-shot; show only su_qingxia, su_wanqing; positions {\"su_qingxia\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: kona, mehman-khaana. Depict this narration wordlessly through expression and gaze: चिंगशिया: \"मैं सचमुच अन्ना भैया को देखकर हैरान हूँ — उसने सचमुच तांग दादाजी को ठीक कर दिया!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch117_s42",
+      "image_path": "scenes/ch117_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 229,
+      "end_sec": 237,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "वानचिंग: \"मैं भी — पर कुछ अटकता है, कह नहीं पा रही।\"",
+      "narration_hi": "वानचिंग: \"मैं भी — पर कुछ अटकता है, कह नहीं पा रही।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar, do behanein ki baat",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "kona, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, do behanein ki baat; preserve the listed scene geography. close reaction; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: kona, mehman-khaana. Depict this narration wordlessly through expression and gaze: वानचिंग: \"मैं भी — पर कुछ अटकता है, कह नहीं पा रही।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch117_s43",
+      "image_path": "scenes/ch117_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 237,
+      "end_sec": 242,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_qingxia"
+      ],
+      "action": "दोनों बहनें सु घर की वो बातें अच्छी तरह जानती थीं — पर किसी ने मुँह से नहीं कहा।",
+      "narration_hi": "दोनों बहनें सु घर की वो बातें अच्छी तरह जानती थीं — पर किसी ने मुँह से नहीं कहा।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar, do behanein ki baat",
+      "positions": {
+        "su_wanqing": "left",
+        "su_qingxia": "right"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "kona, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, do behanein ki baat; preserve the listed scene geography. over-the-shoulder; show only su_wanqing, su_qingxia; positions {\"su_wanqing\": \"left\", \"su_qingxia\": \"right\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: kona, mehman-khaana. Depict this narration wordlessly through expression and gaze: दोनों बहनें सु घर की वो बातें अच्छी तरह जानती थीं — पर किसी ने मुँह से नहीं कहा।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch117_s44",
+      "image_path": "scenes/ch117_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 242,
+      "end_sec": 250,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qingxia",
+        "su_wanqing"
+      ],
+      "action": "चिंगशिया (उदास): \"अब मैं समझती हूँ कि बड़ी बहन और पाँचवीं बहन क्यों चली गईं...",
+      "narration_hi": "चिंगशिया (उदास): \"अब मैं समझती हूँ कि बड़ी बहन और पाँचवीं बहन क्यों चली गईं...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar, do behanein ki baat",
+      "positions": {
+        "su_qingxia": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "kona, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, do behanein ki baat; preserve the listed scene geography. detail insert; show only su_qingxia, su_wanqing; positions {\"su_qingxia\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: kona, mehman-khaana. Depict this narration wordlessly through expression and gaze: चिंगशिया (उदास): \"अब मैं समझती हूँ कि बड़ी बहन और पाँचवीं बहन क्यों चली गईं.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch117_s45",
+      "image_path": "scenes/ch117_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 250,
+      "end_sec": 257,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qingxia",
+        "su_wanqing"
+      ],
+      "action": "शॉन तो पहले ही इस दुनिया से चला गया... इस घर में इंसानियत ही नहीं बची!\"",
+      "narration_hi": "शॉन तो पहले ही इस दुनिया से चला गया... इस घर में इंसानियत ही नहीं बची!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar, tohfe ka dibba",
+      "positions": {
+        "su_qingxia": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "tohfe ka dibba, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, tohfe ka dibba; preserve the listed scene geography. establishing wide; show only su_qingxia, su_wanqing; positions {\"su_qingxia\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: tohfe ka dibba, mehman-khaana. Depict this narration wordlessly through expression and gaze: शॉन तो पहले ही इस दुनिया से चला गया... इस घर में इंसानियत ही नहीं बची!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch117_s46",
+      "image_path": "scenes/ch117_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 257,
+      "end_sec": 264,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "चिंगशिया के मन में ख़याल — बड़ी बहन से शॉन की क़ब्र का पता पूछना है; कम-से-कम वहाँ फूल रख आए।",
+      "narration_hi": "चिंगशिया के मन में ख़याल — बड़ी बहन से शॉन की क़ब्र का पता पूछना है; कम-से-कम वहाँ फूल रख आए।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar, tohfe ka dibba",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "tohfe ka dibba, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, tohfe ka dibba; preserve the listed scene geography. medium two-shot; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: tohfe ka dibba, mehman-khaana. Depict this narration wordlessly through expression and gaze: चिंगशिया के मन में ख़याल — बड़ी बहन से शॉन की क़ब्र का पता पूछना है; कम-से-कम वहाँ फूल रख आए।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch117_s47",
+      "image_path": "scenes/ch117_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 264,
+      "end_sec": 273,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "तभी उसकी नज़र एक तोहफ़े के डिब्बे पर पड़ी — तीसरी बहन शिनरो का तोहफ़ा...",
+      "narration_hi": "तभी उसकी नज़र एक तोहफ़े के डिब्बे पर पड़ी — तीसरी बहन शिनरो का तोहफ़ा...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar, tohfe ka dibba",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "tohfe ka dibba, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, tohfe ka dibba; preserve the listed scene geography. close reaction; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: tohfe ka dibba, mehman-khaana. Depict this narration wordlessly through expression and gaze: तभी उसकी नज़र एक तोहफ़े के डिब्बे पर पड़ी — तीसरी बहन शिनरो का तोहफ़ा.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch117_s48",
+      "image_path": "scenes/ch117_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 273,
+      "end_sec": 280,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "चिंगशिया: \"यह तो... यह तो मेरी ब्रोच है?!\"",
+      "narration_hi": "चिंगशिया: \"यह तो... यह तो मेरी ब्रोच है?!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar, tohfe ka dibba",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "tohfe ka dibba, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, tohfe ka dibba; preserve the listed scene geography. over-the-shoulder; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: tohfe ka dibba, mehman-khaana. Depict this narration wordlessly through expression and gaze: चिंगशिया: \"यह तो... यह तो मेरी ब्रोच है?!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch117_s49",
+      "image_path": "scenes/ch117_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 280,
+      "end_sec": 284,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "\"मेरी ब्रोच?!\" — चिंगशिया की आँखें फट गईं —",
+      "narration_hi": "\"मेरी ब्रोच?!\" — चिंगशिया की आँखें फट गईं —",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414929_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar, tohfe ka dibba",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "tohfe ka dibba, mehman-khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, tohfe ka dibba; preserve the listed scene geography. detail insert; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: tohfe ka dibba, mehman-khaana. Depict this narration wordlessly through expression and gaze: \"मेरी ब्रोच?!\" — चिंगशिया की आँखें फट गईं —. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch117_s50",
+      "image_path": "scenes/ch117_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 284,
+      "end_sec": 288,
+      "target_duration_sec": 4
+    }
+  ]
+}

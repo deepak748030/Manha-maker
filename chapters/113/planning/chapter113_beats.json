@@ -1,0 +1,1736 @@
+{
+  "chapter": 113,
+  "title": "Su Wen, Kal Ka Sitara",
+  "source": [
+    "https://www.shuhaige.net/362440/125414921.html",
+    "https://www.shuhaige.net/362440/125414921_2.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page across both pages (unofficial; publisher not independently verified). Hindi adaptation; visual blocking provisional. Scene split: Tang bedroom b01-b35 (Liao's prescription questioned, Gu Qingwan exposes Su Wen as the prescription thief and reveals Xun is alive, Tang Shuyu defends Wen, elders smooth it over), Su family dinner b36-b50 (Qiming's celebration of the reinvestment and two city plots, interrupted by the panicked call about Tang Shanhe coughing blood). No images or audio generated.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 546,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई: \"क्या चीज़ है यह 'अजेय उपचार-कला'? नाम ही कुछ बेतुका लगता है?\"",
+      "narration_hi": "गु तियानवेई: \"क्या चीज़ है यह 'अजेय उपचार-कला'? नाम ही कुछ बेतुका लगता है?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, ilaaj ke baad ki baat-cheet",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki pot, needles ka set, Tang room ka saamaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, ilaaj ke baad ki baat-cheet; preserve the listed scene geography. establishing wide; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki pot, needles ka set, Tang room ka saamaan. Depict this narration wordlessly through expression and gaze: गु तियानवेई: \"क्या चीज़ है यह 'अजेय उपचार-कला'? नाम ही कुछ बेतुका लगता है?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch113_s01",
+      "image_path": "scenes/ch113_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे: \"बूढ़े गु, तुम नहीं समझते — असली ख़ज़ाने अक्सर सादे होते हैं! इसमें एक सुई-कला और एक नुस्ख़ा शामिल है; मेरी हालत तुम देख ही रहे हो — असली चमत्कार!\"",
+      "narration_hi": "तांग शानहे: \"बूढ़े गु, तुम नहीं समझते — असली ख़ज़ाने अक्सर सादे होते हैं! इसमें एक सुई-कला और एक नुस्ख़ा शामिल है; मेरी हालत तुम देख ही रहे हो — असली चमत्कार!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, ilaaj ke baad ki baat-cheet",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki pot, needles ka set, Tang room ka saamaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, ilaaj ke baad ki baat-cheet; preserve the listed scene geography. medium two-shot; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki pot, needles ka set, Tang room ka saamaan. Depict this narration wordlessly through expression and gaze: तांग शानहे: \"बूढ़े गु, तुम नहीं समझते — असली ख़ज़ाने अक्सर सादे होते हैं! इसमें एक सुई-कला और एक नुस्ख़ा शामिल है; मेरी हालत तुम देख ही रहे हो — असली चमत्कार!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch113_s02",
+      "image_path": "scenes/ch113_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 6,
+      "end_sec": 19,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई: \"बात तो ठीक है, पर यह 'सु वेन' नाम क्यों जाना-पहचाना लगता है? पिछली बार नुस्ख़ा भी तो इसी युवक ने दिया था न?\"",
+      "narration_hi": "गु तियानवेई: \"बात तो ठीक है, पर यह 'सु वेन' नाम क्यों जाना-पहचाना लगता है? पिछली बार नुस्ख़ा भी तो इसी युवक ने दिया था न?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, ilaaj ke baad ki baat-cheet",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki pot, needles ka set, Tang room ka saamaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, ilaaj ke baad ki baat-cheet; preserve the listed scene geography. close reaction; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki pot, needles ka set, Tang room ka saamaan. Depict this narration wordlessly through expression and gaze: गु तियानवेई: \"बात तो ठीक है, पर यह 'सु वेन' नाम क्यों जाना-पहचाना लगता है? पिछली बार नुस्ख़ा भी तो इसी युवक ने दिया था न?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch113_s03",
+      "image_path": "scenes/ch113_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 19,
+      "end_sec": 30,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे: \"हाँ, इसी ने!\"",
+      "narration_hi": "तांग शानहे: \"हाँ, इसी ने!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, ilaaj ke baad ki baat-cheet",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki pot, needles ka set, Tang room ka saamaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, ilaaj ke baad ki baat-cheet; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki pot, needles ka set, Tang room ka saamaan. Depict this narration wordlessly through expression and gaze: तांग शानहे: \"हाँ, इसी ने!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch113_s04",
+      "image_path": "scenes/ch113_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 30,
+      "end_sec": 33,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई (चिंतित): \"पुराने दोस्त, तुम बहुत जल्दी कर रहे हो — पिछली बार सु वेन का नुस्ख़ा ही ख़राब निकला था, इस बार फिर उसी की चीज़ — इसे सीधे इस्तेमाल कैसे कर लिया?\"",
+      "narration_hi": "गु तियानवेई (चिंतित): \"पुराने दोस्त, तुम बहुत जल्दी कर रहे हो — पिछली बार सु वेन का नुस्ख़ा ही ख़राब निकला था, इस बार फिर उसी की चीज़ — इसे सीधे इस्तेमाल कैसे कर लिया?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, ilaaj ke baad ki baat-cheet",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki pot, needles ka set, Tang room ka saamaan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, ilaaj ke baad ki baat-cheet; preserve the listed scene geography. detail insert; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki pot, needles ka set, Tang room ka saamaan. Depict this narration wordlessly through expression and gaze: गु तियानवेई (चिंतित): \"पुराने दोस्त, तुम बहुत जल्दी कर रहे हो — पिछली बार सु वेन का नुस्ख़ा ही ख़राब निकला था, इस बार फिर उसी की चीज़ — इसे सीधे इस्तेमाल कैसे कर लिया?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch113_s05",
+      "image_path": "scenes/ch113_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 33,
+      "end_sec": 47,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे (हँसते हुए): \"कोई बात नहीं, मैं वेन भाई पर भरोसा करता हूँ — और मेरी यह हालत झूठ तो नहीं बोलती न?\"",
+      "narration_hi": "तांग शानहे (हँसते हुए): \"कोई बात नहीं, मैं वेन भाई पर भरोसा करता हूँ — और मेरी यह हालत झूठ तो नहीं बोलती न?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, bharosa banam shaq",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki cups, bedside table",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, bharosa banam shaq; preserve the listed scene geography. establishing wide; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki cups, bedside table. Depict this narration wordlessly through expression and gaze: तांग शानहे (हँसते हुए): \"कोई बात नहीं, मैं वेन भाई पर भरोसा करता हूँ — और मेरी यह हालत झूठ तो नहीं बोलती न?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch113_s06",
+      "image_path": "scenes/ch113_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 47,
+      "end_sec": 57,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई कुछ कहना चाहता था, पर शानहे की ख़ुशी देखकर हिम्मत नहीं हुई; मन ही मन 'सु वेन' नाम अटका रहा — कहीं और भी सुना है जैसे।",
+      "narration_hi": "गु तियानवेई कुछ कहना चाहता था, पर शानहे की ख़ुशी देखकर हिम्मत नहीं हुई; मन ही मन 'सु वेन' नाम अटका रहा — कहीं और भी सुना है जैसे।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, bharosa banam shaq",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki cups, bedside table",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, bharosa banam shaq; preserve the listed scene geography. medium two-shot; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki cups, bedside table. Depict this narration wordlessly through expression and gaze: गु तियानवेई कुछ कहना चाहता था, पर शानहे की ख़ुशी देखकर हिम्मत नहीं हुई; मन ही मन 'सु वेन' नाम अटका रहा — कहीं और भी सुना है जैसे।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch113_s07",
+      "image_path": "scenes/ch113_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 57,
+      "end_sec": 69,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तभी अब तक ख़ामोश रही गु चिंगवान ने उसकी जिज्ञाशा मोड़ दी: \"तांग चाचा, यह सु वेन कहीं उसी सु वेन तो नहीं जिसने मेरे शॉन भाई का नुस्ख़ा चुराया था?\"",
+      "narration_hi": "तभी अब तक ख़ामोश रही गु चिंगवान ने उसकी जिज्ञाशा मोड़ दी: \"तांग चाचा, यह सु वेन कहीं उसी सु वेन तो नहीं जिसने मेरे शॉन भाई का नुस्ख़ा चुराया था?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, bharosa banam shaq",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki cups, bedside table",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, bharosa banam shaq; preserve the listed scene geography. close reaction; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki cups, bedside table. Depict this narration wordlessly through expression and gaze: तभी अब तक ख़ामोश रही गु चिंगवान ने उसकी जिज्ञाशा मोड़ दी: \"तांग चाचा, यह सु वेन कहीं उसी सु वेन तो नहीं जिसने मेरे शॉन भाई का नुस्ख़ा चुराया था?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch113_s08",
+      "image_path": "scenes/ch113_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 69,
+      "end_sec": 82,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "सुनकर तांग शानहे की मुस्कान जम गई।",
+      "narration_hi": "सुनकर तांग शानहे की मुस्कान जम गई।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, bharosa banam shaq",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki cups, bedside table",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, bharosa banam shaq; preserve the listed scene geography. over-the-shoulder; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki cups, bedside table. Depict this narration wordlessly through expression and gaze: सुनकर तांग शानहे की मुस्कान जम गई।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch113_s09",
+      "image_path": "scenes/ch113_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 82,
+      "end_sec": 85,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु चिंगवान: \"तांग चाचा, सु वेन दूसरों की चीज़ चुराकर अपना श्रेय बनाता है — उसका चरित्र कैसा है, अंदाज़ा लगाया जा सकता है; पिछली बार वह आपको धोखा दे चुका है, इस बार फिर जाने कहाँ से कोई 'बचाने वाला नुस्ख़ा' ले आया — आपको इतनी जल्दी भरोसा नहीं करना चाहिए था।\"",
+      "narration_hi": "गु चिंगवान: \"तांग चाचा, सु वेन दूसरों की चीज़ चुराकर अपना श्रेय बनाता है — उसका चरित्र कैसा है, अंदाज़ा लगाया जा सकता है; पिछली बार वह आपको धोखा दे चुका है, इस बार फिर जाने कहाँ से कोई 'बचाने वाला नुस्ख़ा' ले आया — आपको इतनी जल्दी भरोसा नहीं करना चाहिए था।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, bharosa banam shaq",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "chai ki cups, bedside table",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, bharosa banam shaq; preserve the listed scene geography. detail insert; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: chai ki cups, bedside table. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"तांग चाचा, सु वेन दूसरों की चीज़ चुराकर अपना श्रेय बनाता है — उसका चरित्र कैसा है, अंदाज़ा लगाया जा सकता है; पिछली बार वह आपको धोखा दे चुका है, इस बार फिर जाने कहाँ से कोई 'बचाने वाला नुस्ख़ा' ले आया — आपको इतनी जल्दी भरोसा नहीं करना चाहिए था।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch113_s10",
+      "image_path": "scenes/ch113_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 85,
+      "end_sec": 106,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे को भी यह तर्क पता था — पर सु वेन अब उसकी जान का सहारा है; उसने उसके बचाव में बात कही।",
+      "narration_hi": "तांग शानहे को भी यह तर्क पता था — पर सु वेन अब उसकी जान का सहारा है; उसने उसके बचाव में बात कही।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, sach ka khulasa",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bedside table, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, sach ka khulasa; preserve the listed scene geography. establishing wide; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bedside table, Tang room furniture. Depict this narration wordlessly through expression and gaze: तांग शानहे को भी यह तर्क पता था — पर सु वेन अब उसकी जान का सहारा है; उसने उसके बचाव में बात कही।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch113_s11",
+      "image_path": "scenes/ch113_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 106,
+      "end_sec": 116,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे: \"बात अलग है — इस बार शायद चोरी नहीं की होगी; जो चुराना था वह सु शॉन तो कार-हादसे में मर चुका है, अब चुराने को कुछ बचा नहीं — इस बार असली हुनर है।\"",
+      "narration_hi": "तांग शानहे: \"बात अलग है — इस बार शायद चोरी नहीं की होगी; जो चुराना था वह सु शॉन तो कार-हादसे में मर चुका है, अब चुराने को कुछ बचा नहीं — इस बार असली हुनर है।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, sach ka khulasa",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bedside table, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, sach ka khulasa; preserve the listed scene geography. medium two-shot; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bedside table, Tang room furniture. Depict this narration wordlessly through expression and gaze: तांग शानहे: \"बात अलग है — इस बार शायद चोरी नहीं की होगी; जो चुराना था वह सु शॉन तो कार-हादसे में मर चुका है, अब चुराने को कुछ बचा नहीं — इस बार असली हुनर है।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch113_s12",
+      "image_path": "scenes/ch113_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 116,
+      "end_sec": 131,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "यह सुनकर गु चिंगवान भी उलझन में पड़ी, और बग़ल में गु तियानवेई भी हैरान रह गया।",
+      "narration_hi": "यह सुनकर गु चिंगवान भी उलझन में पड़ी, और बग़ल में गु तियानवेई भी हैरान रह गया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, sach ka khulasa",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bedside table, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, sach ka khulasa; preserve the listed scene geography. close reaction; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bedside table, Tang room furniture. Depict this narration wordlessly through expression and gaze: यह सुनकर गु चिंगवान भी उलझन में पड़ी, और बग़ल में गु तियानवेई भी हैरान रह गया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch113_s13",
+      "image_path": "scenes/ch113_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 131,
+      "end_sec": 138,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई: \"नहीं यार, किसने कहा कि मेरा शॉन भाई कार-हादसे में मर गया? उसने दो-चार दिन पहले मेरे पैरों का इलाज किया था!\"",
+      "narration_hi": "गु तियानवेई: \"नहीं यार, किसने कहा कि मेरा शॉन भाई कार-हादसे में मर गया? उसने दो-चार दिन पहले मेरे पैरों का इलाज किया था!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, sach ka khulasa",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bedside table, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, sach ka khulasa; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bedside table, Tang room furniture. Depict this narration wordlessly through expression and gaze: गु तियानवेई: \"नहीं यार, किसने कहा कि मेरा शॉन भाई कार-हादसे में मर गया? उसने दो-चार दिन पहले मेरे पैरों का इलाज किया था!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch113_s14",
+      "image_path": "scenes/ch113_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 138,
+      "end_sec": 148,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे (चौंककर): \"क्या?! वह ज़िंदा है? तो सु परिवार वालों ने मरने क्यों कहा? और यह इतने दिनों से तुम्हारे घर क्यों नहीं आया?\"",
+      "narration_hi": "तांग शानहे (चौंककर): \"क्या?! वह ज़िंदा है? तो सु परिवार वालों ने मरने क्यों कहा? और यह इतने दिनों से तुम्हारे घर क्यों नहीं आया?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, sach ka khulasa",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bedside table, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, sach ka khulasa; preserve the listed scene geography. detail insert; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bedside table, Tang room furniture. Depict this narration wordlessly through expression and gaze: तांग शानहे (चौंककर): \"क्या?! वह ज़िंदा है? तो सु परिवार वालों ने मरने क्यों कहा? और यह इतने दिनों से तुम्हारे घर क्यों नहीं आया?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch113_s15",
+      "image_path": "scenes/ch113_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 148,
+      "end_sec": 159,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु चिंगवान: \"शॉन भाई को हाल ही में सच में एक कार-हादसा हुआ था, पर क़िस्मत से बच गया। और वह पहले भी हमारे घर आ चुका है — बस काम निपटाकर तुरंत चला जाता है, ज़्यादा नहीं रुकता।\"",
+      "narration_hi": "गु चिंगवान: \"शॉन भाई को हाल ही में सच में एक कार-हादसा हुआ था, पर क़िस्मत से बच गया। और वह पहले भी हमारे घर आ चुका है — बस काम निपटाकर तुरंत चला जाता है, ज़्यादा नहीं रुकता।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, Qingwan ki warning",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Qingwan ki warning; preserve the listed scene geography. establishing wide; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, khidki ki roshni. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"शॉन भाई को हाल ही में सच में एक कार-हादसा हुआ था, पर क़िस्मत से बच गया। और वह पहले भी हमारे घर आ चुका है — बस काम निपटाकर तुरंत चला जाता है, ज़्यादा नहीं रुकता।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch113_s16",
+      "image_path": "scenes/ch113_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 159,
+      "end_sec": 175,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु चिंगवान: \"तांग चाचा, आप सु परिवार गए हैं — शॉन भाई और सु परिवार के रिश्ते के बारे में जानते ही होंगे; बाक़ी बातें मैं नहीं कहूँगी।\"",
+      "narration_hi": "गु चिंगवान: \"तांग चाचा, आप सु परिवार गए हैं — शॉन भाई और सु परिवार के रिश्ते के बारे में जानते ही होंगे; बाक़ी बातें मैं नहीं कहूँगी।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, Qingwan ki warning",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Qingwan ki warning; preserve the listed scene geography. medium two-shot; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, khidki ki roshni. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"तांग चाचा, आप सु परिवार गए हैं — शॉन भाई और सु परिवार के रिश्ते के बारे में जानते ही होंगे; बाक़ी बातें मैं नहीं कहूँगी।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch113_s17",
+      "image_path": "scenes/ch113_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 175,
+      "end_sec": 187,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु चिंगवान: \"चूँकि आप जानते हैं कि सु वेन का चरित्र ख़राब है, तो उसकी दी चीज़ का ठिकाना भी शक़ के घेरे में है — हर कोई शॉन भाई जैसा रहस्यमय और क़ाबिल नहीं होता; इस बार भी शायद पिछली बार जैसा ही हो।\"",
+      "narration_hi": "गु चिंगवान: \"चूँकि आप जानते हैं कि सु वेन का चरित्र ख़राब है, तो उसकी दी चीज़ का ठिकाना भी शक़ के घेरे में है — हर कोई शॉन भाई जैसा रहस्यमय और क़ाबिल नहीं होता; इस बार भी शायद पिछली बार जैसा ही हो।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, Qingwan ki warning",
+      "positions": {
+        "gu_qingwan": "left",
+        "gu_tianwei": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Qingwan ki warning; preserve the listed scene geography. close reaction; show only gu_qingwan, gu_tianwei, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"gu_tianwei\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, khidki ki roshni. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"चूँकि आप जानते हैं कि सु वेन का चरित्र ख़राब है, तो उसकी दी चीज़ का ठिकाना भी शक़ के घेरे में है — हर कोई शॉन भाई जैसा रहस्यमय और क़ाबिल नहीं होता; इस बार भी शायद पिछली बार जैसा ही हो।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch113_s18",
+      "image_path": "scenes/ch113_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 187,
+      "end_sec": 205,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "tang_shanhe"
+      ],
+      "action": "तांग शानहे: \"यह......\"",
+      "narration_hi": "तांग शानहे: \"यह......\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, Qingwan ki warning",
+      "positions": {
+        "gu_qingwan": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Qingwan ki warning; preserve the listed scene geography. over-the-shoulder; show only gu_qingwan, tang_shanhe; positions {\"gu_qingwan\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, khidki ki roshni. Depict this narration wordlessly through expression and gaze: तांग शानहे: \"यह......\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch113_s19",
+      "image_path": "scenes/ch113_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 205,
+      "end_sec": 208,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan",
+        "tang_shanhe"
+      ],
+      "action": "तभी तांग शूयू ने बीच में टोका: \"वान आंटी का क्या मतलब? क्या आप चाहती हैं कि दादाजी का इलाज बंद हो जाए?\" — पिछली बार चिंगवान ने मदद माँगने पर मना कर दिया था; अब दादाजी ठीक होने वाले हैं, उसे कोई रोकना नहीं चाहता।",
+      "narration_hi": "तभी तांग शूयू ने बीच में टोका: \"वान आंटी का क्या मतलब? क्या आप चाहती हैं कि दादाजी का इलाज बंद हो जाए?\" — पिछली बार चिंगवान ने मदद माँगने पर मना कर दिया था; अब दादाजी ठीक होने वाले हैं, उसे कोई रोकना नहीं चाहता।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, Qingwan ki warning",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Qingwan ki warning; preserve the listed scene geography. detail insert; show only tang_shuyu, gu_qingwan, tang_shanhe; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, khidki ki roshni. Depict this narration wordlessly through expression and gaze: तभी तांग शूयू ने बीच में टोका: \"वान आंटी का क्या मतलब? क्या आप चाहती हैं कि दादाजी का इलाज बंद हो जाए?\" — पिछली बार चिंगवान ने मदद माँगने पर मना कर दिया था; अब दादाजी ठीक होने वाले हैं, उसे कोई रोकना नहीं चाहता।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch113_s20",
+      "image_path": "scenes/ch113_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 208,
+      "end_sec": 227,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan",
+        "tang_shanhe"
+      ],
+      "action": "तांग शूयू: \"वान आंटी, सु वेन को तो मैंने ख़ुद दादाजी के इलाज के लिए बुलाया है — दुनिया में इलाज सिर्फ़ आपके बताए बंदे से नहीं होता; सु वेन बचपन से बाहर घूमा है, ऊँचे आदमियों के साथ रहा है — उसमें हुनर है।\"",
+      "narration_hi": "तांग शूयू: \"वान आंटी, सु वेन को तो मैंने ख़ुद दादाजी के इलाज के लिए बुलाया है — दुनिया में इलाज सिर्फ़ आपके बताए बंदे से नहीं होता; सु वेन बचपन से बाहर घूमा है, ऊँचे आदमियों के साथ रहा है — उसमें हुनर है।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, Shuyu ka pusht",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bed, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Shuyu ka pusht; preserve the listed scene geography. establishing wide; show only tang_shuyu, gu_qingwan, tang_shanhe; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bed, Tang room furniture. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"वान आंटी, सु वेन को तो मैंने ख़ुद दादाजी के इलाज के लिए बुलाया है — दुनिया में इलाज सिर्फ़ आपके बताए बंदे से नहीं होता; सु वेन बचपन से बाहर घूमा है, ऊँचे आदमियों के साथ रहा है — उसमें हुनर है।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch113_s21",
+      "image_path": "scenes/ch113_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 227,
+      "end_sec": 245,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan",
+        "tang_shanhe"
+      ],
+      "action": "तांग शूयू: \"मुझे पता है वान आंटी, आपका शॉन से लगाव है — पर कुछ अंदाज़ों पर दादाजी का इलाज रोक देंगी क्या?\"",
+      "narration_hi": "तांग शूयू: \"मुझे पता है वान आंटी, आपका शॉन से लगाव है — पर कुछ अंदाज़ों पर दादाजी का इलाज रोक देंगी क्या?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, Shuyu ka pusht",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "center",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bed, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Shuyu ka pusht; preserve the listed scene geography. medium two-shot; show only tang_shuyu, gu_qingwan, tang_shanhe; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"center\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bed, Tang room furniture. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"मुझे पता है वान आंटी, आपका शॉन से लगाव है — पर कुछ अंदाज़ों पर दादाजी का इलाज रोक देंगी क्या?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch113_s22",
+      "image_path": "scenes/ch113_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 245,
+      "end_sec": 255,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan"
+      ],
+      "action": "गु चिंगवान: \"मेरा ऐसा मतलब नहीं — इलाज हो, पर कुछ चालाक लोगों से सावधान रहना चाहिए, ताकि दादाजी धोखे में न आएँ।\"",
+      "narration_hi": "गु चिंगवान: \"मेरा ऐसा मतलब नहीं — इलाज हो, पर कुछ चालाक लोगों से सावधान रहना चाहिए, ताकि दादाजी धोखे में न आएँ।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, Shuyu ka pusht",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bed, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Shuyu ka pusht; preserve the listed scene geography. close reaction; show only tang_shuyu, gu_qingwan; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bed, Tang room furniture. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"मेरा ऐसा मतलब नहीं — इलाज हो, पर कुछ चालाक लोगों से सावधान रहना चाहिए, ताकि दादाजी धोखे में न आएँ।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch113_s23",
+      "image_path": "scenes/ch113_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 255,
+      "end_sec": 265,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan"
+      ],
+      "action": "तांग शूयू (ठंडे स्वर में तिरस्कार): \"वान आंटी, यह बात हद से ज़्यादा हो गई! हर कोई शॉन जैसा नहीं होता जो मरते को छोड़ दे — जो भी हो, सु वेन ने दादाजी को बचाया, हमारे घर के लिए उपकार है — या कहेंगी कि दादाजी की आँखें कमज़ोर हैं, नज़र छोटी है?\"",
+      "narration_hi": "तांग शूयू (ठंडे स्वर में तिरस्कार): \"वान आंटी, यह बात हद से ज़्यादा हो गई! हर कोई शॉन जैसा नहीं होता जो मरते को छोड़ दे — जो भी हो, सु वेन ने दादाजी को बचाया, हमारे घर के लिए उपकार है — या कहेंगी कि दादाजी की आँखें कमज़ोर हैं, नज़र छोटी है?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, Shuyu ka pusht",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bed, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Shuyu ka pusht; preserve the listed scene geography. over-the-shoulder; show only tang_shuyu, gu_qingwan; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bed, Tang room furniture. Depict this narration wordlessly through expression and gaze: तांग शूयू (ठंडे स्वर में तिरस्कार): \"वान आंटी, यह बात हद से ज़्यादा हो गई! हर कोई शॉन जैसा नहीं होता जो मरते को छोड़ दे — जो भी हो, सु वेन ने दादाजी को बचाया, हमारे घर के लिए उपकार है — या कहेंगी कि दादाजी की आँखें कमज़ोर हैं, नज़र छोटी है?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch113_s24",
+      "image_path": "scenes/ch113_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 265,
+      "end_sec": 287,
+      "target_duration_sec": 22
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan"
+      ],
+      "action": "गु चिंगवान: \"मेरा ऐसा मतलब नहीं।\" — हल्की सिकोड़ीं भौंहें।",
+      "narration_hi": "गु चिंगवान: \"मेरा ऐसा मतलब नहीं।\" — हल्की सिकोड़ीं भौंहें।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, Shuyu ka pusht",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bed, Tang room furniture",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, Shuyu ka pusht; preserve the listed scene geography. detail insert; show only tang_shuyu, gu_qingwan; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bed, Tang room furniture. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"मेरा ऐसा मतलब नहीं।\" — हल्की सिकोड़ीं भौंहें।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch113_s25",
+      "image_path": "scenes/ch113_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 287,
+      "end_sec": 292,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan"
+      ],
+      "action": "तांग शूयू: \"नहीं तो फिर हमारे घर के मामलों में दख़ल न दीजिए — कहीं कोई बुरी बात मेरे अन्ना भैया तक पहुँच गई और उसका दिल टूट गया, तो हमारे घर की नीति पर धब्बा लगेगा।\"",
+      "narration_hi": "तांग शूयू: \"नहीं तो फिर हमारे घर के मामलों में दख़ल न दीजिए — कहीं कोई बुरी बात मेरे अन्ना भैया तक पहुँच गई और उसका दिल टूट गया, तो हमारे घर की नीति पर धब्बा लगेगा।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, takraar badhti hai",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, takraar badhti hai; preserve the listed scene geography. establishing wide; show only tang_shuyu, gu_qingwan; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, shaam ki roshni. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"नहीं तो फिर हमारे घर के मामलों में दख़ल न दीजिए — कहीं कोई बुरी बात मेरे अन्ना भैया तक पहुँच गई और उसका दिल टूट गया, तो हमारे घर की नीति पर धब्बा लगेगा।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch113_s26",
+      "image_path": "scenes/ch113_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 292,
+      "end_sec": 307,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "गु चिंगवान ने सिर हिलाया — उसे शूयू बहुत गहरे ज़हर से भरी लगी: बचपन की ख़ुशमिज़ज लड़की अब कितनी संकीर्ण और ईर्ष्यालु।",
+      "narration_hi": "गु चिंगवान ने सिर हिलाया — उसे शूयू बहुत गहरे ज़हर से भरी लगी: बचपन की ख़ुशमिज़ज लड़की अब कितनी संकीर्ण और ईर्ष्यालु।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, takraar badhti hai",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, takraar badhti hai; preserve the listed scene geography. medium two-shot; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, shaam ki roshni. Depict this narration wordlessly through expression and gaze: गु चिंगवान ने सिर हिलाया — उसे शूयू बहुत गहरे ज़हर से भरी लगी: बचपन की ख़ुशमिज़ज लड़की अब कितनी संकीर्ण और ईर्ष्यालु।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch113_s27",
+      "image_path": "scenes/ch113_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 307,
+      "end_sec": 317,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "gu_qingwan",
+        "tang_shuyu"
+      ],
+      "action": "गु चिंगवान: \"जैसी तुम्हारी मर्ज़ी — मैंने अच्छे इरादे से कहा, नहीं सुनना तो मत सुनो। बस इतना याद रखो — शॉन तांग चाचा का इलाज क्यों नहीं करता, यह बात तुमसे बेहतर समझने वाला कोई नहीं।\"",
+      "narration_hi": "गु चिंगवान: \"जैसी तुम्हारी मर्ज़ी — मैंने अच्छे इरादे से कहा, नहीं सुनना तो मत सुनो। बस इतना याद रखो — शॉन तांग चाचा का इलाज क्यों नहीं करता, यह बात तुमसे बेहतर समझने वाला कोई नहीं।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, takraar badhti hai",
+      "positions": {
+        "gu_qingwan": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, takraar badhti hai; preserve the listed scene geography. close reaction; show only gu_qingwan, tang_shuyu; positions {\"gu_qingwan\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, shaam ki roshni. Depict this narration wordlessly through expression and gaze: गु चिंगवान: \"जैसी तुम्हारी मर्ज़ी — मैंने अच्छे इरादे से कहा, नहीं सुनना तो मत सुनो। बस इतना याद रखो — शॉन तांग चाचा का इलाज क्यों नहीं करता, यह बात तुमसे बेहतर समझने वाला कोई नहीं।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch113_s28",
+      "image_path": "scenes/ch113_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 317,
+      "end_sec": 332,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "tang_shuyu",
+        "gu_qingwan"
+      ],
+      "action": "तांग शूयू (ग़ुस्से में): \"आपने क्या कहा!\"",
+      "narration_hi": "तांग शूयू (ग़ुस्से में): \"आपने क्या कहा!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, takraar badhti hai",
+      "positions": {
+        "tang_shuyu": "left",
+        "gu_qingwan": "right"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, takraar badhti hai; preserve the listed scene geography. over-the-shoulder; show only tang_shuyu, gu_qingwan; positions {\"tang_shuyu\": \"left\", \"gu_qingwan\": \"right\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, shaam ki roshni. Depict this narration wordlessly through expression and gaze: तांग शूयू (ग़ुस्से में): \"आपने क्या कहा!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch113_s29",
+      "image_path": "scenes/ch113_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 332,
+      "end_sec": 335,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shuyu"
+      ],
+      "action": "गु तियानवेई (कड़ाई से): \"शूयू! बड़ों से कैसे बात करती हो?\"",
+      "narration_hi": "गु तियानवेई (कड़ाई से): \"शूयू! बड़ों से कैसे बात करती हो?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, takraar badhti hai",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, takraar badhti hai; preserve the listed scene geography. detail insert; show only gu_tianwei, tang_shuyu; positions {\"gu_tianwei\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, shaam ki roshni. Depict this narration wordlessly through expression and gaze: गु तियानवेई (कड़ाई से): \"शूयू! बड़ों से कैसे बात करती हो?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch113_s30",
+      "image_path": "scenes/ch113_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 335,
+      "end_sec": 340,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shuyu"
+      ],
+      "action": "तांग शूयू: \"पर दादाजी वह...\" — तियानवेई: \"चुप!\" — शूयू युवा थी; समझती थी जीत गई, पर एक वाक्य से ही हार गई — बौखला गई।",
+      "narration_hi": "तांग शूयू: \"पर दादाजी वह...\" — तियानवेई: \"चुप!\" — शूयू युवा थी; समझती थी जीत गई, पर एक वाक्य से ही हार गई — बौखला गई।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Tang room, beech-bachav aur aagman",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shuyu": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, beech-bachav aur aagman; preserve the listed scene geography. establishing wide; show only gu_tianwei, tang_shuyu; positions {\"gu_tianwei\": \"left\", \"tang_shuyu\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, darwaza. Depict this narration wordlessly through expression and gaze: तांग शूयू: \"पर दादाजी वह...\" — तियानवेई: \"चुप!\" — शूयू युवा थी; समझती थी जीत गई, पर एक वाक्य से ही हार गई — बौखला गई।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch113_s31",
+      "image_path": "scenes/ch113_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 340,
+      "end_sec": 351,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई (हँसकर माहौल हल्का करते हुए): \"माफ़ करना पुराने दोस्त, आज मेरी छोटी वन ने बहुत बोला — बुरा न मानना!\" तांग शानहे: \"अरह, कोई बात नहीं — शूयू ने ही बड़ों की मर्यादा नहीं देखी; और हाँ, छोटी वन तो मेरा भला ही चाह रही थी।\"",
+      "narration_hi": "गु तियानवेई (हँसकर माहौल हल्का करते हुए): \"माफ़ करना पुराने दोस्त, आज मेरी छोटी वन ने बहुत बोला — बुरा न मानना!\" तांग शानहे: \"अरह, कोई बात नहीं — शूयू ने ही बड़ों की मर्यादा नहीं देखी; और हाँ, छोटी वन तो मेरा भला ही चाह रही थी।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "medium two-shot",
+      "geography": "Tang room, beech-bachav aur aagman",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, beech-bachav aur aagman; preserve the listed scene geography. medium two-shot; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, darwaza. Depict this narration wordlessly through expression and gaze: गु तियानवेई (हँसकर माहौल हल्का करते हुए): \"माफ़ करना पुराने दोस्त, आज मेरी छोटी वन ने बहुत बोला — बुरा न मानना!\" तांग शानहे: \"अरह, कोई बात नहीं — शूयू ने ही बड़ों की मर्यादा नहीं देखी; और हाँ, छोटी वन तो मेरा भला ही चाह रही थी।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch113_s32",
+      "image_path": "scenes/ch113_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 351,
+      "end_sec": 371,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "gu_tianwei",
+        "tang_shanhe"
+      ],
+      "action": "गु तियानवेई: \"हा हा, बस तुम नाराज़ मत होना — दोनों घरों की मेल-मिलाप ख़राब न हो।\" तांग शानहे: \"नहीं... बिल्कुल नहीं......\"",
+      "narration_hi": "गु तियानवेई: \"हा हा, बस तुम नाराज़ मत होना — दोनों घरों की मेल-मिलाप ख़राब न हो।\" तांग शानहे: \"नहीं... बिल्कुल नहीं......\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "close reaction",
+      "geography": "Tang room, beech-bachav aur aagman",
+      "positions": {
+        "gu_tianwei": "left",
+        "tang_shanhe": "right"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, beech-bachav aur aagman; preserve the listed scene geography. close reaction; show only gu_tianwei, tang_shanhe; positions {\"gu_tianwei\": \"left\", \"tang_shanhe\": \"right\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, darwaza. Depict this narration wordlessly through expression and gaze: गु तियानवेई: \"हा हा, बस तुम नाराज़ मत होना — दोनों घरों की मेल-मिलाप ख़राब न हो।\" तांग शानहे: \"नहीं... बिल्कुल नहीं......\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch113_s33",
+      "image_path": "scenes/ch113_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 371,
+      "end_sec": 380,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_shanhe",
+        "tang_shuyu",
+        "gu_tianwei",
+        "gu_qingwan"
+      ],
+      "action": "तांग घर में ख़ुशी की लहर थी — और उनकी ख़ुशी सु परिवार के लिए भी फ़ायदेमंद रही।",
+      "narration_hi": "तांग घर में ख़ुशी की लहर थी — और उनकी ख़ुशी सु परिवार के लिए भी फ़ायदेमंद रही।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang room, beech-bachav aur aagman",
+      "positions": {
+        "tang_shanhe": "left group",
+        "tang_shuyu": "left group",
+        "gu_tianwei": "right group",
+        "gu_qingwan": "right group"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair",
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Tang room furniture, darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, beech-bachav aur aagman; preserve the listed scene geography. over-the-shoulder; show only tang_shanhe, tang_shuyu, gu_tianwei, gu_qingwan; positions {\"tang_shanhe\": \"left group\", \"tang_shuyu\": \"left group\", \"gu_tianwei\": \"right group\", \"gu_qingwan\": \"right group\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details; gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair; gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Tang room furniture, darwaza. Depict this narration wordlessly through expression and gaze: तांग घर में ख़ुशी की लहर थी — और उनकी ख़ुशी सु परिवार के लिए भी फ़ायदेमंद रही।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch113_s34",
+      "image_path": "scenes/ch113_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 380,
+      "end_sec": 388,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan",
+        "su_qiming",
+        "su_wanqing",
+        "su_qingxia",
+        "su_xinrou"
+      ],
+      "action": "शाम को सु परिवार के लोग रात का खाना खा रहे थे।",
+      "narration_hi": "शाम को सु परिवार के लोग रात का खाना खा रहे थे।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "detail insert",
+      "geography": "Tang room, beech-bachav aur aagman",
+      "positions": {
+        "su_wen": "left group",
+        "qin_xinlan": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_qingxia": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "Tang room furniture, darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang room, beech-bachav aur aagman; preserve the listed scene geography. detail insert; show only su_wen, qin_xinlan, su_qiming, su_wanqing, su_qingxia, su_xinrou; positions {\"su_wen\": \"left group\", \"qin_xinlan\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_qingxia\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: Tang room furniture, darwaza. Depict this narration wordlessly through expression and gaze: शाम को सु परिवार के लोग रात का खाना खा रहे थे।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch113_s35",
+      "image_path": "scenes/ch113_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 388,
+      "end_sec": 393,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan",
+        "su_qiming",
+        "su_wanqing",
+        "su_qingxia",
+        "su_xinrou"
+      ],
+      "action": "मेज़ पर मौत की ख़ामोशी, कोई बात नहीं; पहले जैसी रौनक कहीं नहीं।",
+      "narration_hi": "मेज़ पर मौत की ख़ामोशी, कोई बात नहीं; पहले जैसी रौनक कहीं नहीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921.html",
+      "camera": "establishing wide",
+      "geography": "Su ghar, dining hall, shaam ka khaana",
+      "positions": {
+        "su_wen": "left group",
+        "qin_xinlan": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_qingxia": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "dining table, khaana, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, dining hall, shaam ka khaana; preserve the listed scene geography. establishing wide; show only su_wen, qin_xinlan, su_qiming, su_wanqing, su_qingxia, su_xinrou; positions {\"su_wen\": \"left group\", \"qin_xinlan\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_qingxia\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: dining table, khaana, khidki ki roshni. Depict this narration wordlessly through expression and gaze: मेज़ पर मौत की ख़ामोशी, कोई बात नहीं; पहले जैसी रौनक कहीं नहीं।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch113_s36",
+      "image_path": "scenes/ch113_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 393,
+      "end_sec": 399,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "सिवाय सु वेन और शिनलान के, बाक़ी सब दो अलग दुनिया जैसे लगते थे; शिनलान को यह माहौल और नापसंद था — कुछ लड़कियाँ ऐसी, जैसे किसी पर बक़ाया हों; बेटा ही अच्छा है, माँ को ख़ुश करना जानता है।",
+      "narration_hi": "सिवाय सु वेन और शिनलान के, बाक़ी सब दो अलग दुनिया जैसे लगते थे; शिनलान को यह माहौल और नापसंद था — कुछ लड़कियाँ ऐसी, जैसे किसी पर बक़ाया हों; बेटा ही अच्छा है, माँ को ख़ुश करना जानता है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su ghar, dining hall, shaam ka khaana",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, khaana, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, dining hall, shaam ka khaana; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, khaana, khidki ki roshni. Depict this narration wordlessly through expression and gaze: सिवाय सु वेन और शिनलान के, बाक़ी सब दो अलग दुनिया जैसे लगते थे; शिनलान को यह माहौल और नापसंद था — कुछ लड़कियाँ ऐसी, जैसे किसी पर बक़ाया हों; बेटा ही अच्छा है, माँ को ख़ुश करना जानता है।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch113_s37",
+      "image_path": "scenes/ch113_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 399,
+      "end_sec": 415,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "जब माँ-बेटा गपशप में मस्त थे, तभी बाहर से ठहाके की आवाज़ आई — दूर से आती, नज़दीक आती।",
+      "narration_hi": "जब माँ-बेटा गपशप में मस्त थे, तभी बाहर से ठहाके की आवाज़ आई — दूर से आती, नज़दीक आती।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "close reaction",
+      "geography": "Su ghar, dining hall, shaam ka khaana",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": "dining table, khaana, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, dining hall, shaam ka khaana; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: dining table, khaana, khidki ki roshni. Depict this narration wordlessly through expression and gaze: जब माँ-बेटा गपशप में मस्त थे, तभी बाहर से ठहाके की आवाज़ आई — दूर से आती, नज़दीक आती।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch113_s38",
+      "image_path": "scenes/ch113_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 415,
+      "end_sec": 423,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "सु क़ीमिंग (हँसते हुए): \"हा हा हा! छोटा वेन! तू सच में मेरा बेटा है, मेरे सु क़ीमिंग का बेटा!\" — उसने वेन को मेज़ से उठाकर ज़ोर से गले से लगा लिया; दोनों मर्द होते तो शायद चूम ही लेता।",
+      "narration_hi": "सु क़ीमिंग (हँसते हुए): \"हा हा हा! छोटा वेन! तू सच में मेरा बेटा है, मेरे सु क़ीमिंग का बेटा!\" — उसने वेन को मेज़ से उठाकर ज़ोर से गले से लगा लिया; दोनों मर्द होते तो शायद चूम ही लेता।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su ghar, dining hall, shaam ka khaana",
+      "positions": {
+        "su_qiming": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, khaana, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, dining hall, shaam ka khaana; preserve the listed scene geography. over-the-shoulder; show only su_qiming, su_wen; positions {\"su_qiming\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, khaana, khidki ki roshni. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग (हँसते हुए): \"हा हा हा! छोटा वेन! तू सच में मेरा बेटा है, मेरे सु क़ीमिंग का बेटा!\" — उसने वेन को मेज़ से उठाकर ज़ोर से गले से लगा लिया; दोनों मर्द होते तो शायद चूम ही लेता।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch113_s39",
+      "image_path": "scenes/ch113_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 423,
+      "end_sec": 440,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "शिनलान ने नाक-भौंह सिकोड़कर दोनों को अलग किया: \"सु क़ीमिंग, फिर पागल हो गए? किस बात की इतनी ख़ुशी?\"",
+      "narration_hi": "शिनलान ने नाक-भौंह सिकोड़कर दोनों को अलग किया: \"सु क़ीमिंग, फिर पागल हो गए? किस बात की इतनी ख़ुशी?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "detail insert",
+      "geography": "Su ghar, dining hall, shaam ka khaana",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "center",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, khaana, khidki ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su ghar, dining hall, shaam ka khaana; preserve the listed scene geography. detail insert; show only qin_xinlan, su_qiming, su_wen; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"center\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, khaana, khidki ki roshni. Depict this narration wordlessly through expression and gaze: शिनलान ने नाक-भौंह सिकोड़कर दोनों को अलग किया: \"सु क़ीमिंग, फिर पागल हो गए? किस बात की इतनी ख़ुशी?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch113_s40",
+      "image_path": "scenes/ch113_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 440,
+      "end_sec": 448,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "सु क़ीमिंग (उत्साह से): \"ख़ुशी क्यों न हो! पिछले दिनों तांग घर ने निवेश वापस लिया था — और कल छोटा वेन तांग घर गया, तुम अनुमान लगाओ क्या हुआ?\"",
+      "narration_hi": "सु क़ीमिंग (उत्साह से): \"ख़ुशी क्यों न हो! पिछले दिनों तांग घर ने निवेश वापस लिया था — और कल छोटा वेन तांग घर गया, तुम अनुमान लगाओ क्या हुआ?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "establishing wide",
+      "geography": "Su dining hall, khabar ka toofan",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "center",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, wine glass, khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, khabar ka toofan; preserve the listed scene geography. establishing wide; show only su_qiming, qin_xinlan, su_wen; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"center\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, wine glass, khaana. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग (उत्साह से): \"ख़ुशी क्यों न हो! पिछले दिनों तांग घर ने निवेश वापस लिया था — और कल छोटा वेन तांग घर गया, तुम अनुमान लगाओ क्या हुआ?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch113_s41",
+      "image_path": "scenes/ch113_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 448,
+      "end_sec": 460,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "शिनलान: \"मैं नहीं लगाऊँगी।\"",
+      "narration_hi": "शिनलान: \"मैं नहीं लगाऊँगी।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su dining hall, khabar ka toofan",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, wine glass, khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, khabar ka toofan; preserve the listed scene geography. medium two-shot; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, wine glass, khaana. Depict this narration wordlessly through expression and gaze: शिनलान: \"मैं नहीं लगाऊँगी।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch113_s42",
+      "image_path": "scenes/ch113_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 460,
+      "end_sec": 463,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "सु क़ीमिंग: \"लगाओ न मत — मैं कहता हूँ! आज दोपहर को तांग घर ने न सिर्फ़ निवेश बहाल किया, बल्कि हमें दो ज़मीनें भी दे दीं — शहर के बीचों-बीच की, सुनहरी ज़मीनें! क़ीमत के क़ीमत!\"",
+      "narration_hi": "सु क़ीमिंग: \"लगाओ न मत — मैं कहता हूँ! आज दोपहर को तांग घर ने न सिर्फ़ निवेश बहाल किया, बल्कि हमें दो ज़मीनें भी दे दीं — शहर के बीचों-बीच की, सुनहरी ज़मीनें! क़ीमत के क़ीमत!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "close reaction",
+      "geography": "Su dining hall, khabar ka toofan",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "center",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, wine glass, khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, khabar ka toofan; preserve the listed scene geography. close reaction; show only su_qiming, qin_xinlan, su_wen; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"center\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, wine glass, khaana. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"लगाओ न मत — मैं कहता हूँ! आज दोपहर को तांग घर ने न सिर्फ़ निवेश बहाल किया, बल्कि हमें दो ज़मीनें भी दे दीं — शहर के बीचों-बीच की, सुनहरी ज़मीनें! क़ीमत के क़ीमत!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch113_s43",
+      "image_path": "scenes/ch113_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 463,
+      "end_sec": 478,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "सु क़ीमिंग: \"कल मैं छोटा वेन पर भरोसा नहीं करता था — और उसने बड़ा सरप्राइज़ दे दिया! हा हा, अब सु ग्रुप न सिर्फ़ बचेगा, बल्कि और ऊँचा जाएगा! वह हान परिवार? उसे जाने दो! अब उनकी ज़रूरत नहीं!!\"",
+      "narration_hi": "सु क़ीमिंग: \"कल मैं छोटा वेन पर भरोसा नहीं करता था — और उसने बड़ा सरप्राइज़ दे दिया! हा हा, अब सु ग्रुप न सिर्फ़ बचेगा, बल्कि और ऊँचा जाएगा! वह हान परिवार? उसे जाने दो! अब उनकी ज़रूरत नहीं!!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su dining hall, khabar ka toofan",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "center",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, wine glass, khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, khabar ka toofan; preserve the listed scene geography. over-the-shoulder; show only su_qiming, qin_xinlan, su_wen; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"center\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, wine glass, khaana. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"कल मैं छोटा वेन पर भरोसा नहीं करता था — और उसने बड़ा सरप्राइज़ दे दिया! हा हा, अब सु ग्रुप न सिर्फ़ बचेगा, बल्कि और ऊँचा जाएगा! वह हान परिवार? उसे जाने दो! अब उनकी ज़रूरत नहीं!!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch113_s44",
+      "image_path": "scenes/ch113_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 478,
+      "end_sec": 494,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "सु क़ीमिंग: \"जल्दी बता छोटा वेन — कैसे किया? तांग घर को कैसे मनाया?\"",
+      "narration_hi": "सु क़ीमिंग: \"जल्दी बता छोटा वेन — कैसे किया? तांग घर को कैसे मनाया?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "detail insert",
+      "geography": "Su dining hall, khabar ka toofan",
+      "positions": {
+        "su_qiming": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, wine glass, khaana",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, khabar ka toofan; preserve the listed scene geography. detail insert; show only su_qiming, su_wen; positions {\"su_qiming\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, wine glass, khaana. Depict this narration wordlessly through expression and gaze: सु क़ीमिंग: \"जल्दी बता छोटा वेन — कैसे किया? तांग घर को कैसे मनाया?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch113_s45",
+      "image_path": "scenes/ch113_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 494,
+      "end_sec": 500,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan",
+        "su_qiming",
+        "su_wanqing",
+        "su_qingxia",
+        "su_xinrou"
+      ],
+      "action": "पलक झपकते ही सबकी नज़रें उत्सुक और हैरानी भरी नज़रों से वेन पर टिक गईं।",
+      "narration_hi": "पलक झपकते ही सबकी नज़रें उत्सुक और हैरानी भरी नज़रों से वेन पर टिक गईं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "establishing wide",
+      "geography": "Su dining hall, Wen ka jawaab aur phone",
+      "positions": {
+        "su_wen": "left group",
+        "qin_xinlan": "left group",
+        "su_qiming": "left group",
+        "su_wanqing": "right group",
+        "su_qingxia": "right group",
+        "su_xinrou": "right group"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks",
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": "dining table, phone, wine glass",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, Wen ka jawaab aur phone; preserve the listed scene geography. establishing wide; show only su_wen, qin_xinlan, su_qiming, su_wanqing, su_qingxia, su_xinrou; positions {\"su_wen\": \"left group\", \"qin_xinlan\": \"left group\", \"su_qiming\": \"left group\", \"su_wanqing\": \"right group\", \"su_qingxia\": \"right group\", \"su_xinrou\": \"right group\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks; su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: dining table, phone, wine glass. Depict this narration wordlessly through expression and gaze: पलक झपकते ही सबकी नज़रें उत्सुक और हैरानी भरी नज़रों से वेन पर टिक गईं।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch113_s46",
+      "image_path": "scenes/ch113_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 500,
+      "end_sec": 507,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "सु वेन (मुस्कुराते हुए, आत्मविश्वास से): \"असल में कुछ ख़ास नहीं — पिछली बार पापा ने ही तो कहा था तांग दादाजी का इलाज करने? तो सु परिवार के लिए मैंने पूरी ताक़त लगा दी — और पता चला... उन्हें ठीक कर ही दिया!!\"",
+      "narration_hi": "सु वेन (मुस्कुराते हुए, आत्मविश्वास से): \"असल में कुछ ख़ास नहीं — पिछली बार पापा ने ही तो कहा था तांग दादाजी का इलाज करने? तो सु परिवार के लिए मैंने पूरी ताक़त लगा दी — और पता चला... उन्हें ठीक कर ही दिया!!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su dining hall, Wen ka jawaab aur phone",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, phone, wine glass",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, Wen ka jawaab aur phone; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, phone, wine glass. Depict this narration wordlessly through expression and gaze: सु वेन (मुस्कुराते हुए, आत्मविश्वास से): \"असल में कुछ ख़ास नहीं — पिछली बार पापा ने ही तो कहा था तांग दादाजी का इलाज करने? तो सु परिवार के लिए मैंने पूरी ताक़त लगा दी — और पता चला... उन्हें ठीक कर ही दिया!!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch113_s47",
+      "image_path": "scenes/ch113_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 507,
+      "end_sec": 525,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "तभी अचानक फ़ोन की घंटी बजी — बजाते ही उसका उत्साह कट गया।",
+      "narration_hi": "तभी अचानक फ़ोन की घंटी बजी — बजाते ही उसका उत्साह कट गया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "close reaction",
+      "geography": "Su dining hall, Wen ka jawaab aur phone",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, phone, wine glass",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, Wen ka jawaab aur phone; preserve the listed scene geography. close reaction; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, phone, wine glass. Depict this narration wordlessly through expression and gaze: तभी अचानक फ़ोन की घंटी बजी — बजाते ही उसका उत्साह कट गया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch113_s48",
+      "image_path": "scenes/ch113_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 525,
+      "end_sec": 531,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "तांग घर का कॉल देखकर सु वेन ने स्पीकर चालू किया — तांग परिवार का शुक्रिया सुनने के लिए।",
+      "narration_hi": "तांग घर का कॉल देखकर सु वेन ने स्पीकर चालू किया — तांग परिवार का शुक्रिया सुनने के लिए।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su dining hall, Wen ka jawaab aur phone",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, phone, wine glass",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, Wen ka jawaab aur phone; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, phone, wine glass. Depict this narration wordlessly through expression and gaze: तांग घर का कॉल देखकर सु वेन ने स्पीकर चालू किया — तांग परिवार का शुक्रिया सुनने के लिए।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch113_s49",
+      "image_path": "scenes/ch113_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 531,
+      "end_sec": 539,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "पर उसमें से घबराई हुई आवाज़ निकली — \"अन्ना भैया, मेरे दादाजी ने ख़ून की उल्टी की!!\"",
+      "narration_hi": "पर उसमें से घबराई हुई आवाज़ निकली — \"अन्ना भैया, मेरे दादाजी ने ख़ून की उल्टी की!!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414921_2.html",
+      "camera": "detail insert",
+      "geography": "Su dining hall, Wen ka jawaab aur phone",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "dining table, phone, wine glass",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su dining hall, Wen ka jawaab aur phone; preserve the listed scene geography. detail insert; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: dining table, phone, wine glass. Depict this narration wordlessly through expression and gaze: पर उसमें से घबराई हुई आवाज़ निकली — \"अन्ना भैया, मेरे दादाजी ने ख़ून की उल्टी की!!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch113_s50",
+      "image_path": "scenes/ch113_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 539,
+      "end_sec": 546,
+      "target_duration_sec": 7
+    }
+  ]
+}
