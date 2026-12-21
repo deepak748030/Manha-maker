@@ -81,6 +81,6 @@ NOTE: earlier ch107–110 local scene media was wiped from workspace (gitignored
 
 ## ch111 "Xun, Main Galat Thi!" — new-home living room; ON-SCREEN CAST = su_xun + su_muyan ONLY (Bainian/Su family dialogue-only per preprod gate)
 - [x] BATCH 1 = s01–s10 ✓ GENERATED 2026-12-21 (10/10 technical OK): s01 wide new home; s02 two-shot ease; s03 Muyan close (Bainian ki khushi); s04 OTS freedom; s05 teacups detail; s06 wide resume papers; s07 two-shot job hunt; s08 Muyan close resolve; s09 OTS frustration; s10 phone/papers detail
-- [ ] BATCH 2 = s11–s20 (next: "continue") — b11–b20 beats: Xun ki aamad + kambal aur dil ki baat (blanket, "phir se udas chehra", reassurance)
-- [ ] BATCH 3 = s21–s30 | [ ] BATCH 4 = s31–s40 | [ ] BATCH 5 = s41–s50 (Muyan ka ehsaas + aakhri maafi — "Shon, main galat thi!")
+- [x] BATCH 2 = s11–s20 ✓ GENERATED 2026-12-21 (10/10 technical OK): s11 wide Xun arrival+Su-family realization; s12 two-shot blacklist explanation; s13 Muyan close bebasi; s14 OTS pita ki shaili; s15 Xun baitha bagal me (teasing); s16 wide blanket+AC; s17 two-shot blanket smile; s18 Xun close 'bas itna hi?'; s19 OTS wisdom talk; s20 hands-on-blanket detail
+- [ ] BATCH 3 = s21–s30 (next: "continue") — b21–b30: apni mehnat ka jawaab (Muyan ka resolve, Xun ka saath) | [ ] BATCH 4 = s31–s40 | [ ] BATCH 5 = s41–s50 (Muyan ka ehsaas + aakhri maafi — "Shon, main galat thi!")
 ## ch112–115 — pending (each 50 imgs, source folders listed above)
