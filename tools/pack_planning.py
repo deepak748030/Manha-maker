@@ -49,6 +49,7 @@ WARDROBE = {
     'wushou_daoshi': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'gu_yongnian': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'gu_haibo': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
+    'qin_yue': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'lead_officer': 'registry baseline: navy uniform, bareheaded',
     'wu_qian': 'registered provisional identity only; source wardrobe unspecified; do not invent costume details',
     'wu_driver': 'registered provisional identity; suited chauffeur per source staging; exact design unspecified',

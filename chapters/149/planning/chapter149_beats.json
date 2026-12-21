@@ -1,0 +1,1516 @@
+{
+  "chapter": 149,
+  "title": "Xun Ne Wanqing Ko Choom Liya",
+  "source": [
+    "https://www.shuhaige.net/362440/125414992.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page (unofficial transcription); Hinglish adaptation for planning only.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 304,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ek baat samajh nahi aayi — Muyan aur Wanqing ne beech kyun nahi roka?",
+      "narration_hi": "Ek baat samajh nahi aayi — Muyan aur Wanqing ne beech kyun nahi roka?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, ladai ka nazara",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, ladai ka nazara; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: Ek baat samajh nahi aayi — Muyan aur Wanqing ne beech kyun nahi roka?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch149_s01",
+      "image_path": "scenes/ch149_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ka toh woh samajh gaya — shayad wo chauthi behen se chhoti behen ko sikhana chahti thi.",
+      "narration_hi": "Muyan ka toh woh samajh gaya — shayad wo chauthi behen se chhoti behen ko sikhana chahti thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, ladai ka nazara",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, ladai ka nazara; preserve the listed scene geography. medium two-shot; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: xun. Depict this narration wordlessly through expression and gaze: Muyan ka toh woh samajh gaya — shayad wo chauthi behen se chhoti behen ko sikhana chahti thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch149_s02",
+      "image_path": "scenes/ch149_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 6,
+      "end_sec": 14,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Par Wanqing ko samajh nahi aaya — do chhoti behnein lad rahi hain, badi behen baithe-baithe kaise shaant baith sakti hai?",
+      "narration_hi": "Par Wanqing ko samajh nahi aaya — do chhoti behnein lad rahi hain, badi behen baithe-baithe kaise shaant baith sakti hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, ladai ka nazara",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, ladai ka nazara; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: xun. Depict this narration wordlessly through expression and gaze: Par Wanqing ko samajh nahi aaya — do chhoti behnein lad rahi hain, badi behen baithe-baithe kaise shaant baith sakti hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch149_s03",
+      "image_path": "scenes/ch149_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 14,
+      "end_sec": 23,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Unfair! — Xun ne socha.",
+      "narration_hi": "'Unfair! — Xun ne socha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, ladai ka nazara",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, ladai ka nazara; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: 'Unfair! — Xun ne socha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch149_s04",
+      "image_path": "scenes/ch149_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 23,
+      "end_sec": 26,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Woh dekh nahi paya — aur aage badha.",
+      "narration_hi": "Woh dekh nahi paya — aur aage badha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, ladai ka nazara",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, ladai ka nazara; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: Woh dekh nahi paya — aur aage badha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch149_s05",
+      "image_path": "scenes/ch149_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 26,
+      "end_sec": 30,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'DO BEHENO — ek minute ke liye ruk sakti ho? Pehle acche se kha lo, phir ladna. Pet bhar jayega toh taqat bhi aayegi — theek hai na?",
+      "narration_hi": "'DO BEHENO — ek minute ke liye ruk sakti ho? Pehle acche se kha lo, phir ladna. Pet bhar jayega toh taqat bhi aayegi — theek hai na?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, Muyan ka alag karna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "muyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Muyan ka alag karna; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: muyan. Depict this narration wordlessly through expression and gaze: 'DO BEHENO — ek minute ke liye ruk sakti ho? Pehle acche se kha lo, phir ladna. Pet bhar jayega toh taqat bhi aayegi — theek hai na?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch149_s06",
+      "image_path": "scenes/ch149_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 30,
+      "end_sec": 42,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Par dono behnein 'ladai ke trans mein' the — kisi ne nahi suna.",
+      "narration_hi": "Par dono behnein 'ladai ke trans mein' the — kisi ne nahi suna.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, Muyan ka alag karna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "muyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Muyan ka alag karna; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: muyan. Depict this narration wordlessly through expression and gaze: Par dono behnein 'ladai ke trans mein' the — kisi ne nahi suna.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch149_s07",
+      "image_path": "scenes/ch149_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 42,
+      "end_sec": 48,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Apni izzat par itni der se bhi koi na suna — Xun ko gussa aa gaya.",
+      "narration_hi": "Apni izzat par itni der se bhi koi na suna — Xun ko gussa aa gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, Muyan ka alag karna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "muyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Muyan ka alag karna; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: muyan. Depict this narration wordlessly through expression and gaze: Apni izzat par itni der se bhi koi na suna — Xun ko gussa aa gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch149_s08",
+      "image_path": "scenes/ch149_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 48,
+      "end_sec": 55,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Aaj woh khud MEHMAAN hai — aur ye dono uski hi MEHMAANI kharab kar rahi hain!",
+      "narration_hi": "Aaj woh khud MEHMAAN hai — aur ye dono uski hi MEHMAANI kharab kar rahi hain!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, Muyan ka alag karna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "muyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Muyan ka alag karna; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: muyan. Depict this narration wordlessly through expression and gaze: Aaj woh khud MEHMAAN hai — aur ye dono uski hi MEHMAANI kharab kar rahi hain!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch149_s09",
+      "image_path": "scenes/ch149_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 55,
+      "end_sec": 62,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Itni bezzati? — Xun ka khoon khula.",
+      "narration_hi": "'Itni bezzati? — Xun ka khoon khula.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, Muyan ka alag karna",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "muyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Muyan ka alag karna; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: muyan. Depict this narration wordlessly through expression and gaze: 'Itni bezzati? — Xun ka khoon khula.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch149_s10",
+      "image_path": "scenes/ch149_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 62,
+      "end_sec": 65,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ek aur glass beer bhara — chhote khaane ke saath ek mein pee gaya.",
+      "narration_hi": "Ek aur glass beer bhara — chhote khaane ke saath ek mein pee gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, 'bech doon'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "qingxia",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'bech doon'; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: qingxia. Depict this narration wordlessly through expression and gaze: Ek aur glass beer bhara — chhote khaane ke saath ek mein pee gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch149_s11",
+      "image_path": "scenes/ch149_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 65,
+      "end_sec": 71,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'ZABARDAST! — Xun ne kaha.",
+      "narration_hi": "'ZABARDAST! — Xun ne kaha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, 'bech doon'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "qingxia",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'bech doon'; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: qingxia. Depict this narration wordlessly through expression and gaze: 'ZABARDAST! — Xun ne kaha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch149_s12",
+      "image_path": "scenes/ch149_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 71,
+      "end_sec": 74,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ko lagta woh us par palak jhapka rahi thi — par andar-andar bolti rahi: ye 'saahas' toh chedna hai ya bhadkaana?",
+      "narration_hi": "Muyan ko lagta woh us par palak jhapka rahi thi — par andar-andar bolti rahi: ye 'saahas' toh chedna hai ya bhadkaana?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, 'bech doon'",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "qingxia",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'bech doon'; preserve the listed scene geography. close reaction; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: qingxia. Depict this narration wordlessly through expression and gaze: Muyan ko lagta woh us par palak jhapka rahi thi — par andar-andar bolti rahi: ye 'saahas' toh chedna hai ya bhadkaana?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch149_s13",
+      "image_path": "scenes/ch149_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 74,
+      "end_sec": 83,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Ab lagta hai kaafi ho gaya — usne khud aage badhna chaha.",
+      "narration_hi": "Ab lagta hai kaafi ho gaya — usne khud aage badhna chaha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, 'bech doon'",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "qingxia",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'bech doon'; preserve the listed scene geography. over-the-shoulder; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: qingxia. Depict this narration wordlessly through expression and gaze: Ab lagta hai kaafi ho gaya — usne khud aage badhna chaha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch149_s14",
+      "image_path": "scenes/ch149_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 83,
+      "end_sec": 88,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ne aage badhkar dono ko ek-ek pakad kar alag kiya.",
+      "narration_hi": "Muyan ne aage badhkar dono ko ek-ek pakad kar alag kiya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, 'bech doon'",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "qingxia",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'bech doon'; preserve the listed scene geography. detail insert; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: qingxia. Depict this narration wordlessly through expression and gaze: Muyan ne aage badhkar dono ko ek-ek pakad kar alag kiya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch149_s15",
+      "image_path": "scenes/ch149_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 88,
+      "end_sec": 93,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "'BAS — ab bachche nahi ho! Itni aasani se lad pade! Panchi toh theek hai, par CHAUTHI — tum bhi iske saath pagalpan kar rahi ho?",
+      "narration_hi": "'BAS — ab bachche nahi ho! Itni aasani se lad pade! Panchi toh theek hai, par CHAUTHI — tum bhi iske saath pagalpan kar rahi ho?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, Wanqing ki chuppi",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Wanqing ki chuppi; preserve the listed scene geography. establishing wide; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'BAS — ab bachche nahi ho! Itni aasani se lad pade! Panchi toh theek hai, par CHAUTHI — tum bhi iske saath pagalpan kar rahi ho?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch149_s16",
+      "image_path": "scenes/ch149_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 93,
+      "end_sec": 104,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "'Par didi — usne... usne...",
+      "narration_hi": "'Par didi — usne... usne...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, Wanqing ki chuppi",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Wanqing ki chuppi; preserve the listed scene geography. medium two-shot; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'Par didi — usne... usne.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch149_s17",
+      "image_path": "scenes/ch149_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 104,
+      "end_sec": 107,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ne gehri saans li: 'Chinta mat kar — tera trophy abhi bhi hai, woh BECH nahi sakta.'",
+      "narration_hi": "Muyan ne gehri saans li: 'Chinta mat kar — tera trophy abhi bhi hai, woh BECH nahi sakta.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, Wanqing ki chuppi",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Wanqing ki chuppi; preserve the listed scene geography. close reaction; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wanqing. Depict this narration wordlessly through expression and gaze: Muyan ne gehri saans li: 'Chinta mat kar — tera trophy abhi bhi hai, woh BECH nahi sakta.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch149_s18",
+      "image_path": "scenes/ch149_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 107,
+      "end_sec": 115,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "'Main kyun BECHUNGA? — Bainian chillayi: 'Aaj hi ja kar bech doongi!",
+      "narration_hi": "'Main kyun BECHUNGA? — Bainian chillayi: 'Aaj hi ja kar bech doongi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, Wanqing ki chuppi",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Wanqing ki chuppi; preserve the listed scene geography. over-the-shoulder; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'Main kyun BECHUNGA? — Bainian chillayi: 'Aaj hi ja kar bech doongi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch149_s19",
+      "image_path": "scenes/ch149_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 115,
+      "end_sec": 120,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "'CHUP! Baad mein sabak sikhayungi!",
+      "narration_hi": "'CHUP! Baad mein sabak sikhayungi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, Wanqing ki chuppi",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Wanqing ki chuppi; preserve the listed scene geography. detail insert; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'CHUP! Baad mein sabak sikhayungi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch149_s20",
+      "image_path": "scenes/ch149_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 120,
+      "end_sec": 123,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Phir Muyan ne Qingxia se kaha: 'Chhoti behen — chinta mat kar, agar uske paas bhi kuch nahi hoga toh main bech doongi... par is BEGUNAH (bewakoof) ko kuch nahi doongi!'",
+      "narration_hi": "Phir Muyan ne Qingxia se kaha: 'Chhoti behen — chinta mat kar, agar uske paas bhi kuch nahi hoga toh main bech doongi... par is BEGUNAH (bewakoof) ko kuch nahi doongi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, 'tum theek ho gaye'",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'tum theek ho gaye'; preserve the listed scene geography. establishing wide; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wanqing. Depict this narration wordlessly through expression and gaze: Phir Muyan ne Qingxia se kaha: 'Chhoti behen — chinta mat kar, agar uske paas bhi kuch nahi hoga toh main bech doongi... par is BEGUNAH (bewakoof) ko kuch nahi doongi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch149_s21",
+      "image_path": "scenes/ch149_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 123,
+      "end_sec": 136,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "'Toh... abhi jhooth bol rahi thi? — Qingxia ko vishwas nahi hua.",
+      "narration_hi": "'Toh... abhi jhooth bol rahi thi? — Qingxia ko vishwas nahi hua.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, 'tum theek ho gaye'",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'tum theek ho gaye'; preserve the listed scene geography. medium two-shot; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'Toh... abhi jhooth bol rahi thi? — Qingxia ko vishwas nahi hua.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch149_s22",
+      "image_path": "scenes/ch149_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 136,
+      "end_sec": 141,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "'Haan — jhooth thi. Uski zubaan se kya hi umeed rakhe... TUMNE toh yakeen hi kar liya, uff...",
+      "narration_hi": "'Haan — jhooth thi. Uski zubaan se kya hi umeed rakhe... TUMNE toh yakeen hi kar liya, uff...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, 'tum theek ho gaye'",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'tum theek ho gaye'; preserve the listed scene geography. close reaction; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'Haan — jhooth thi. Uski zubaan se kya hi umeed rakhe... TUMNE toh yakeen hi kar liya, uff.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch149_s23",
+      "image_path": "scenes/ch149_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 141,
+      "end_sec": 149,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Qingxia chup ho gayi — trophy toh bach gayi, par itni khushi nahi hui.",
+      "narration_hi": "Qingxia chup ho gayi — trophy toh bach gayi, par itni khushi nahi hui.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, 'tum theek ho gaye'",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'tum theek ho gaye'; preserve the listed scene geography. over-the-shoulder; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: wanqing. Depict this narration wordlessly through expression and gaze: Qingxia chup ho gayi — trophy toh bach gayi, par itni khushi nahi hui.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch149_s24",
+      "image_path": "scenes/ch149_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 149,
+      "end_sec": 155,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Usse laga bahut accha lagega — par ab sirf yahi laga ki wo CHEEZ ek bahar ka maal hai.",
+      "narration_hi": "Usse laga bahut accha lagega — par ab sirf yahi laga ki wo CHEEZ ek bahar ka maal hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, 'tum theek ho gaye'",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'tum theek ho gaye'; preserve the listed scene geography. detail insert; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: wanqing. Depict this narration wordlessly through expression and gaze: Usse laga bahut accha lagega — par ab sirf yahi laga ki wo CHEEZ ek bahar ka maal hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch149_s25",
+      "image_path": "scenes/ch149_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 155,
+      "end_sec": 163,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan do behno mein uljhi thi — dhyaan nahi diya.",
+      "narration_hi": "Muyan do behno mein uljhi thi — dhyaan nahi diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, Xun ka visphot",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Xun ka visphot; preserve the listed scene geography. establishing wide; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: xun. Depict this narration wordlessly through expression and gaze: Muyan do behno mein uljhi thi — dhyaan nahi diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch149_s26",
+      "image_path": "scenes/ch149_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 163,
+      "end_sec": 168,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Par Xun ne diya — usne is ajeeb si chuppi ko notice kiya.",
+      "narration_hi": "Par Xun ne diya — usne is ajeeb si chuppi ko notice kiya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, Xun ka visphot",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Xun ka visphot; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: Par Xun ne diya — usne is ajeeb si chuppi ko notice kiya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch149_s27",
+      "image_path": "scenes/ch149_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 168,
+      "end_sec": 174,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Kya hua? — Xun ne pucha: 'Kuch sochne mein khoye ho? Kya TUMHE bhi ghar mein koi tang karta hai?",
+      "narration_hi": "'Kya hua? — Xun ne pucha: 'Kuch sochne mein khoye ho? Kya TUMHE bhi ghar mein koi tang karta hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, Xun ka visphot",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Xun ka visphot; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: 'Kya hua? — Xun ne pucha: 'Kuch sochne mein khoye ho? Kya TUMHE bhi ghar mein koi tang karta hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch149_s28",
+      "image_path": "scenes/ch149_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 174,
+      "end_sec": 183,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "'XUN... tum toh... nikal hi gaye ho na...",
+      "narration_hi": "'XUN... tum toh... nikal hi gaye ho na...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, Xun ka visphot",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Xun ka visphot; preserve the listed scene geography. over-the-shoulder; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: xun. Depict this narration wordlessly through expression and gaze: 'XUN... tum toh... nikal hi gaye ho na.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch149_s29",
+      "image_path": "scenes/ch149_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 183,
+      "end_sec": 187,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'KYA CHEEZ?",
+      "narration_hi": "'KYA CHEEZ?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, Xun ka visphot",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, Xun ka visphot; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: 'KYA CHEEZ?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch149_s30",
+      "image_path": "scenes/ch149_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 187,
+      "end_sec": 190,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Wanqing ne jawab nahi diya — bas chup ho gayi.",
+      "narration_hi": "Wanqing ne jawab nahi diya — bas chup ho gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, CHOOMI! sab shocked",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "group",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, CHOOMI! sab shocked; preserve the listed scene geography. establishing wide; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: group. Depict this narration wordlessly through expression and gaze: Wanqing ne jawab nahi diya — bas chup ho gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch149_s31",
+      "image_path": "scenes/ch149_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 190,
+      "end_sec": 195,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Usne Xun ko dekha — kapde sab theek, pehle jaisi haalat nahi. Jaan gayi ki wo us ANDHERE se nikal gaya hai.",
+      "narration_hi": "Usne Xun ko dekha — kapde sab theek, pehle jaisi haalat nahi. Jaan gayi ki wo us ANDHERE se nikal gaya hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, CHOOMI! sab shocked",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "group",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, CHOOMI! sab shocked; preserve the listed scene geography. medium two-shot; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: group. Depict this narration wordlessly through expression and gaze: Usne Xun ko dekha — kapde sab theek, pehle jaisi haalat nahi. Jaan gayi ki wo us ANDHERE se nikal gaya hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch149_s32",
+      "image_path": "scenes/ch149_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 195,
+      "end_sec": 204,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Uski AASHA ko theek hona chahiye tha — par SEENA kyun bhaari hai?",
+      "narration_hi": "Uski AASHA ko theek hona chahiye tha — par SEENA kyun bhaari hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, CHOOMI! sab shocked",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "group",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, CHOOMI! sab shocked; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: group. Depict this narration wordlessly through expression and gaze: Uski AASHA ko theek hona chahiye tha — par SEENA kyun bhaari hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch149_s33",
+      "image_path": "scenes/ch149_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 204,
+      "end_sec": 210,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Ab samajh aaya!",
+      "narration_hi": "Ab samajh aaya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, CHOOMI! sab shocked",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "group",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, CHOOMI! sab shocked; preserve the listed scene geography. over-the-shoulder; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: group. Depict this narration wordlessly through expression and gaze: Ab samajh aaya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch149_s34",
+      "image_path": "scenes/ch149_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 210,
+      "end_sec": 213,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Agar Xun us andhere se nikla — toh itne din ki uski MEGNAT (mehnat), beheno se pooch kar ye milna — ye sab kya tha?",
+      "narration_hi": "Agar Xun us andhere se nikla — toh itne din ki uski MEGNAT (mehnat), beheno se pooch kar ye milna — ye sab kya tha?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, CHOOMI! sab shocked",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "group",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, CHOOMI! sab shocked; preserve the listed scene geography. detail insert; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: group. Depict this narration wordlessly through expression and gaze: Agar Xun us andhere se nikla — toh itne din ki uski MEGNAT (mehnat), beheno se pooch kar ye milna — ye sab kya tha?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch149_s35",
+      "image_path": "scenes/ch149_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 213,
+      "end_sec": 224,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Sirf ek khaana?",
+      "narration_hi": "Sirf ek khaana?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, 'main pagal tha'",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'main pagal tha'; preserve the listed scene geography. establishing wide; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: xun. Depict this narration wordlessly through expression and gaze: Sirf ek khaana?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch149_s36",
+      "image_path": "scenes/ch149_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 224,
+      "end_sec": 227,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Jabki usne raat-din is ek baat ke liye kitni baar apne mann ko toda...",
+      "narration_hi": "Jabki usne raat-din is ek baat ke liye kitni baar apne mann ko toda...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, 'main pagal tha'",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'main pagal tha'; preserve the listed scene geography. medium two-shot; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: xun. Depict this narration wordlessly through expression and gaze: Jabki usne raat-din is ek baat ke liye kitni baar apne mann ko toda.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch149_s37",
+      "image_path": "scenes/ch149_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 227,
+      "end_sec": 233,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Ab wo baat kehni hai ya nahi?",
+      "narration_hi": "Ab wo baat kehni hai ya nahi?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, 'main pagal tha'",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'main pagal tha'; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: xun. Depict this narration wordlessly through expression and gaze: Ab wo baat kehni hai ya nahi?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch149_s38",
+      "image_path": "scenes/ch149_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 233,
+      "end_sec": 236,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "'XUN — agar main abhi kehti hoon ki main tumhe accept karti hoon... toh kya tum abhi bhi mujhe apna sakte ho?",
+      "narration_hi": "'XUN — agar main abhi kehti hoon ki main tumhe accept karti hoon... toh kya tum abhi bhi mujhe apna sakte ho?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, 'main pagal tha'",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'main pagal tha'; preserve the listed scene geography. over-the-shoulder; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: xun. Depict this narration wordlessly through expression and gaze: 'XUN — agar main abhi kehti hoon ki main tumhe accept karti hoon... toh kya tum abhi bhi mujhe apna sakte ho?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch149_s39",
+      "image_path": "scenes/ch149_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 236,
+      "end_sec": 245,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Awaaz itni dheemi thi ki kaano tak hi pahunchi.",
+      "narration_hi": "Awaaz itni dheemi thi ki kaano tak hi pahunchi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, 'main pagal tha'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "xun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'main pagal tha'; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: xun. Depict this narration wordlessly through expression and gaze: Awaaz itni dheemi thi ki kaano tak hi pahunchi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch149_s40",
+      "image_path": "scenes/ch149_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 245,
+      "end_sec": 249,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ke muh mein DAANG (lobster) khaana BEKAR ho gaya — poora badan ruk gaya.",
+      "narration_hi": "Xun ke muh mein DAANG (lobster) khaana BEKAR ho gaya — poora badan ruk gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, 'rehne do'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'rehne do'; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: Xun ke muh mein DAANG (lobster) khaana BEKAR ho gaya — poora badan ruk gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch149_s41",
+      "image_path": "scenes/ch149_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 249,
+      "end_sec": 256,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Wanqing kehna chahti hai? Kya wo wo BAAT keh rahi hai?",
+      "narration_hi": "Wanqing kehna chahti hai? Kya wo wo BAAT keh rahi hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, 'rehne do'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'rehne do'; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: Wanqing kehna chahti hai? Kya wo wo BAAT keh rahi hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch149_s42",
+      "image_path": "scenes/ch149_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 256,
+      "end_sec": 261,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Itna lambe samay se yaad thi — wo usne apni shart maan li thi na?",
+      "narration_hi": "Itna lambe samay se yaad thi — wo usne apni shart maan li thi na?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, 'rehne do'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'rehne do'; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: Itna lambe samay se yaad thi — wo usne apni shart maan li thi na?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch149_s43",
+      "image_path": "scenes/ch149_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 261,
+      "end_sec": 268,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Haan — aaj ka milna toh usi ke liye hi tha.",
+      "narration_hi": "Haan — aaj ka milna toh usi ke liye hi tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, 'rehne do'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'rehne do'; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: Haan — aaj ka milna toh usi ke liye hi tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch149_s44",
+      "image_path": "scenes/ch149_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 268,
+      "end_sec": 273,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Har pal jab wo udas hota tha... ab jo bheja gaya wo laana chahta hai!",
+      "narration_hi": "Har pal jab wo udas hota tha... ab jo bheja gaya wo laana chahta hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, 'rehne do'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'rehne do'; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: Har pal jab wo udas hota tha... ab jo bheja gaya wo laana chahta hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch149_s45",
+      "image_path": "scenes/ch149_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 273,
+      "end_sec": 280,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "HAHAHA!",
+      "narration_hi": "HAHAHA!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "establishing wide",
+      "geography": "Restaurant, 'ghar aao'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'ghar aao'; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: HAHAHA!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch149_s46",
+      "image_path": "scenes/ch149_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 280,
+      "end_sec": 283,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne apni khushi mein Wanqing ko ek BADA SA gale lagaya — aur phir uske GAAL par ZOR SE ek chumma de diya!",
+      "narration_hi": "Xun ne apni khushi mein Wanqing ko ek BADA SA gale lagaya — aur phir uske GAAL par ZOR SE ek chumma de diya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "medium two-shot",
+      "geography": "Restaurant, 'ghar aao'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'ghar aao'; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: Xun ne apni khushi mein Wanqing ko ek BADA SA gale lagaya — aur phir uske GAAL par ZOR SE ek chumma de diya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch149_s47",
+      "image_path": "scenes/ch149_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 283,
+      "end_sec": 293,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'TUMNE MANA LIYA! TUMNE AAKE MANA LIYA!!",
+      "narration_hi": "'TUMNE MANA LIYA! TUMNE AAKE MANA LIYA!!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "close reaction",
+      "geography": "Restaurant, 'ghar aao'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'ghar aao'; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'TUMNE MANA LIYA! TUMNE AAKE MANA LIYA!!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch149_s48",
+      "image_path": "scenes/ch149_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 293,
+      "end_sec": 296,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Ab... yeh sab kahan ja raha hai?",
+      "narration_hi": "'Ab... yeh sab kahan ja raha hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "over-the-shoulder",
+      "geography": "Restaurant, 'ghar aao'",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'ghar aao'; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wanqing. Depict this narration wordlessly through expression and gaze: 'Ab... yeh sab kahan ja raha hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch149_s49",
+      "image_path": "scenes/ch149_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 296,
+      "end_sec": 299,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Wanqing muskurayi — aur uski aankhein kehti thin: ab shuruaat hai.",
+      "narration_hi": "Wanqing muskurayi — aur uski aankhein kehti thin: ab shuruaat hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414992.html",
+      "camera": "detail insert",
+      "geography": "Restaurant, 'ghar aao'",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": "wanqing",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Restaurant, 'ghar aao'; preserve the listed scene geography. detail insert; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: wanqing. Depict this narration wordlessly through expression and gaze: Wanqing muskurayi — aur uski aankhein kehti thin: ab shuruaat hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch149_s50",
+      "image_path": "scenes/ch149_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 299,
+      "end_sec": 304,
+      "target_duration_sec": 5
+    }
+  ]
+}

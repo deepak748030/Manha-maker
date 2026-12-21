@@ -466,3 +466,22 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - QA: all 10 × (4 files, 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json). CJK repairs this run: 131 想象力, 133 唐家 (blocks+beat), 135 庄园, 138 高手, plus 同学/激动 slips caught pre-pack.
 - Drive folders (parent 1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6): ch131=1jAmWUyQ…S8oQYlq, ch132=1jpOphX…Pa3edADWJ, ch133=14ueR-l5…dYJeHquK, ch134=15Oyw_7Z…Vpl51u, ch135=1oKH-Jgk…MfmAaUN, ch136=1nLvBBUf…7cHcG, ch137=1wIljcRc…TYR6j-, ch138=1lPNv_qh…Rju4N, ch139=17e5RcK4…zB94uWY, ch140=1mSxkCVb…Dpuh3f.
 - Uploads: 39/40 OK. **Chapter_140_Hindi_Narration.txt pending** — Merge upload rate-limit hit at file 40; retries at 15s/30s/60s/120s all refused. Verify: ch131–139 total_count=4; ch140 total_count=3. Retry in a later turn (single upload_file call), then ch140 → 4/4.
+
+## 141–150 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 141–150**: 141=…977+_2; 142=…979 single; 143=…981+_2; 144=…983+_2; 145=…984+_2; 146=…986+_2; 147=…988+_2; 148=…990 single; 149=…992 single; 150=…995+_2. Invalid: 976,978,980,982,985,987,989,991,993,994. Canonical URLs recorded in each draft `source[]`.
+- **cast.json +1** `qin_yue` (new ch146 caller: Muyan's Shanghai senior, "distant cousin's-neighbor's son") → 38 entries; packer WARDROBE +qin_yue identity-only.
+- **Drafts** `chapters/141…150_draft.json` → QA ALL OK (files=4, beats=50, blocks=10, CJK=0, badcast=∅) after repairs: 3 JSON control-char fixes (141/148/149), 2 CJK strips (143 韧性, 148 眉头皱/成绩), padding-trim to 50 + blocks→10 for all 10.
+- **Packs**: durations **389/321/279/253/253/253/345/367/304/331**; splits (multi-part): 141,143,144,145,146,147,150; singles: 142,148,149. Post-pack CJK sweep = CLEAN.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 141 `1fro-nws1m_6vAffCp257yhXk9Ciukl5h`
+  - 142 `1qVFUBzWcPGA_F2FLV6E7b51qWunaqkoe`
+  - 143 `1nlbVupGKUPDoarPsXhj18KW-r-qhGidq`
+  - 144 `1WRy5CeC3B6wgKuEGmfSiXyjb0bdvA3Qs`
+  - 145 `14994pcutk86U6z99JJaL0fjfm6V5muGh`
+  - 146 `1RI_ZjsEJhPGjZUQW257QBNxt2xoQxTk6`
+  - 147 `1Ek3w7mqKf8QQ_S3uHSGihyO4mg-qh9Iz`
+  - 148 `16oX3EQtV5Hx9wQ6bx37oMwaKs5XP8YZA`
+  - 149 `1etu-b1fg90q6N5VzUPRoUKseERsr90a-`
+  - 150 `1Ii1qLJLrOOz0F8Ce4PzuSOg-K1kVK1eD`
+- **Uploads** 40/40 in 5 batches of 8 — **zero rate-limits**. Verify list_files ×10 → `total_count: 4` each → **40/40**.
