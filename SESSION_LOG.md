@@ -521,3 +521,7 @@ Reply: CH121 s01-s50 (50 JPEGs) uploaded to Drive chapter-121 folder 1EEkQ7p0v8n
 ### NakliWaaris-ACF9C21B9922
 User: "Continue" (CH122 start)
 Reply: CH122 "Tang Buddhe..." batch 1 = S01-S10 generated (10/10, agent QA skipped per standing instruction). Violence chapter rendered strictly non-graphic. Cast su_qiming + qin_xinlan anchors inspected + crops rebuilt. Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 batch 2 = S11-S19 (9/10; S14 first attempt content-moderation blocked, softened retry passed). S20 pending first next continue. Through S19/50. Committed + pushed.
