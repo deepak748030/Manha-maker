@@ -509,3 +509,7 @@ Reply: S28-S37 generated (10/10, s30 path-typo fixed by move). Agent QA skipped 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: S38-S47 generated (10/10) incl. climax "chehra phat" fall block, strictly non-graphic. CH121 through S47/50. Next: S48-S50 chapter close-out. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue" (CH121 S48-S50 + close)
+Reply: S48-S50 generated; CH121 COMPLETE 50/50. Major reveal: beats name "Shauun" = registered character su_xun (cast.json: Su Xun / शॉन) - first on-screen appearance S49-S50, identity per anchor (spiky black hair, left-eye mole, dark hoodie). Beat's "khoon" overridden to non-graphic per template hard rule. S48 one retry (snapshot wiped ref crops). CH121 done; next ch122 on continue.
