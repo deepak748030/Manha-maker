@@ -517,3 +517,7 @@ Reply: S48-S50 generated; CH121 COMPLETE 50/50. Major reveal: beats name "Shauun
 ### NakliWaaris-ACF9C21B9922
 User: "Upload all in 25-25 batches on drive and then start new chapter" + "Continue"
 Reply: CH121 s01-s50 (50 JPEGs) uploaded to Drive chapter-121 folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9 in 25-25 batches (paced bursts after Merge rate-limit at ~26-29/window; zero permanent failures). Verified list_files: 54 files = 50 images contiguous + 4 source files intact. Folder: https://drive.google.com/drive/folders/1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9. Chapter 122 start follows in same turn.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue" (CH122 start)
+Reply: CH122 "Tang Buddhe..." batch 1 = S01-S10 generated (10/10, agent QA skipped per standing instruction). Violence chapter rendered strictly non-graphic. Cast su_qiming + qin_xinlan anchors inspected + crops rebuilt. Through S10/50. Committed + pushed.
