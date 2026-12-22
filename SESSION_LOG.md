@@ -497,3 +497,7 @@ Reply: CH121 batch 1 = S01-S10 generated (10/10 files, 1376x768 JPEG, QA pass). 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue, 9 and 4 mai same clothes ke 2 chracter dikh rahe hai fix and continue"
 Reply: S04+S09 regenerated single-person (duplicate-clothed pair fixed per user report; S09 needed 2 passes - first lost the face). S03 kept as-is (user did not flag its soft background crowd; beat stages "bheed"). S11-S17 generated (7 new). QA 9/9 pass 1376x768. CH121 through S17/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue next 10, QA na karo mai manually dekh lunga"
+Reply: S18-S27 generated (10/10 files); per operator instruction agent QA skipped - manual review by operator. S28-S37 follow in same turn. CH121 through S27/50.
