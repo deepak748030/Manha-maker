@@ -585,3 +585,7 @@ Reply: S26 regenerated with 2-hand fix (user-directed overwrite). S30 retried (2
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH124 batch 5 = S38-S46 (s41 moderation retry passed). S47 pending first next continue. Through S46/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 6 = S47-S50 (4/4). CHAPTER 124 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
