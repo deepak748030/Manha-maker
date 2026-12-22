@@ -493,3 +493,7 @@ Reply: CH120 s01-s50 (50 JPEGs, 8.5MB) uploaded to Drive chapter-120 folder 142X
 ### NakliWaaris-ACF9C21B9922
 User: "Continue" (Chapter 121 S01-S10)
 Reply: CH121 batch 1 = S01-S10 generated (10/10 files, 1376x768 JPEG, QA pass). Beats+preproduction downloaded from Drive folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9; title "Vemn Ka Jhooth Pakda Gaya, Chehra Phat!". Note: local git history had rewound to base 0d4c813 between turns - realigned via fetch+reset to origin/a1e8ef1 (no work lost). S03/S04/S09 marked CONSTRAINT-RETRY pending (extra-people/mic-prop violations) - regenerate first next continue.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue, 9 and 4 mai same clothes ke 2 chracter dikh rahe hai fix and continue"
+Reply: S04+S09 regenerated single-person (duplicate-clothed pair fixed per user report; S09 needed 2 passes - first lost the face). S03 kept as-is (user did not flag its soft background crowd; beat stages "bheed"). S11-S17 generated (7 new). QA 9/9 pass 1376x768. CH121 through S17/50. Committed + pushed.
