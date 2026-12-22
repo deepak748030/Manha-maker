@@ -1,0 +1,382 @@
+{
+ "chapter": 158,
+ "title": "Char Ghante Ka Intezaar",
+ "source": [
+  "https://www.shuhaige.net/362440/125415012.html",
+  "https://www.shuhaige.net/362440/125415012_2.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415012.html",
+ "design": "Wu courtyard: Wushou is received like a living god — elders bow, tea chases him — while Xun gets stashed in the waiting hall as mere 'backup'. Four hours crawl by: tea trays, snacks and laughter all pass him going the other way; the guard pities him and Xun warns 'five more minutes, then I leave'. Wu Youcai finally bursts out and bows a deep apology; Xun accepts on one condition — from today call yourself sixth brother. Inside the bedroom, before Wushou can start his head-treatment, Xun snatches a steel hairpin and drives it toward Deqiang's forehead, stopping a hair short: 'trust me, or find another'. His diagnosis: not the head — the body; youthful strength, decades of hard labor, one old stroke; Wushou had it wrong all along. Re-checked, the old master's hands shake — seventy years, wrong. And when the family asks him to save him: 'easily… but suddenly I don't want to!'.",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Wu estate main gate; servants lined up, Xun at the edge of the group",
+   "props": [
+    "greeting line",
+    "courtyard gate"
+   ]
+  },
+  {
+   "geography": "Waiting hall; Xun alone by the door, guard blocking the way",
+   "props": [
+    "waiting chair",
+    "cold water glass"
+   ]
+  },
+  {
+   "geography": "The four-hour wait; trays and laughter passing Xun by",
+   "props": [
+    "snack tray",
+    "watch"
+   ]
+  },
+  {
+   "geography": "Waiting hall exit; Youcai bowing low over Xun's untouched seat",
+   "props": [
+    "deep bow"
+   ]
+  },
+  {
+   "geography": "Deqiang's bedroom; Xun slipped in beside the family",
+   "props": [
+    "bed",
+    "side table",
+    "steel hairpin"
+   ]
+  },
+  {
+   "geography": "The hairpin stopped a hair above Deqiang's forehead; everyone frozen",
+   "props": [
+    "raised hairpin"
+   ]
+  },
+  {
+   "geography": "Bedside diagnosis; Xun standing over the bed, Wushou recoiling",
+   "props": [
+    "wrist grip"
+   ]
+  },
+  {
+   "geography": "Wushou's shattered pride in a corner of the bedroom",
+   "props": [
+    "trembling hands"
+   ]
+  },
+  {
+   "geography": "Family clustered before Xun again, hands folded, begging",
+   "props": [
+    "folded hands",
+    "bed edge"
+   ]
+  },
+  {
+   "geography": "Bedroom door; Xun leaving, the family collapsed in shock behind him",
+   "props": [
+    "open door",
+    "faint stir on the bed"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Wu estate ke gate par servants ki lambi katori — Youcai ne Xun aur Wushou ko andar lekar aaya."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ko dekhte hi buzurg jhuk gaye — zinda bheshaq! Chai, aadar, sab unke peeche."
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai aage aage: 'Wushou ji, idhar!' — seedha bhitar waale hall mein."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun waiting hall ke paas ruk gaya — aur guard ne haath jod kar rok liya: 'andar jagah nahi, backup sirf yahin.'"
+  },
+  {
+   "cast": [
+    "wu_bodyguard"
+   ],
+   "hi": "Guard jhijhak gaya — 'aap... yahan baithiye. Zarurat padegi to bulaya jayega.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Pehla ghanta beet gaya — chai ki tray nikli... aur seedha Wushou ke kamre ki taraf gayi."
+  },
+  {
+   "cast": [
+    "wu_bodyguard"
+   ],
+   "hi": "Guard ko taras aaya — 'chai Wushou ji ke kamre ki hai, maafi chahiye.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kandha uchhala — 'koi baat nahi. Bas paani de do.'"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Do ghante: snacks ki tray nikli, aur andar se khelon ki hasi aayi — Wushou ji masti mein."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne ghadi dekhi — do ghante ho gaye, aur uski plate abhi bhi khali."
+  },
+  {
+   "cast": [
+    "wu_bodyguard"
+   ],
+   "hi": "Guard bole — 'Wushou ji ka ilaj... dheere chalta hai. Aap baithe rahiye.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne karwati badli — 'paanch minute aur... phir main chala jaunga.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Chaar ghante — Xun ki kursi darwaze ke paas, chai thandi ho chuki, usne ek baar bhi utna nahi kiya."
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Tabhi Youcai andar se baahar auda — aur Xun ko dekhte hi kaanp gaya: 'Chhote bhaiya! Aap yahan?!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne aankhein uthai — 'chaar ghante. Andar chai, khana, hasi... bahar sirf khamba.'"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai jhuk gaya — 'maafi chhote bhaiya, Wushou ji ki vyavastha mein... main bhool gaya.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun uth khada hua — 'maafi chalegi... par ek shart.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne ungli uthai — 'aaj se apne aap ko chhatha bhai bolo. Doosra nahi!'"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai ke maathe par pasina — phir bhi sar jhuka: 'ji... chhatha bhai.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun muskura — 'chalo. Ab andar chalte hain.'"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Bedroom — Deqiang bistar par pheeka, Antai uske bagal mein, aankhein laal."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou bistar se piche hati, daadhi sehate hue — 'sar ka masla hai. Ilaaj... samay lega.'"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ne haath jode — 'jitna samay chahiye dijiye... bas theek kar dijiye.'"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Poore parivar ne rahat ki saans li — Wushou ne sar hilaaya, matlab ho jayega."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Tabhi Xun andar aaya — chupke se, aur kisi ne notice bhi nahi kiya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne side table se steel ki hairpin cheeni — ek jhatke mein!"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai cheekh uthi — 'kya kar raha hai tu! Ruk!'"
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou aage badhe — 'hat ja! Ye pagalpan hai!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ka haath chala — hairpin seedha Deqiang ke maathe ki taraf... ek baal ki doori par ruk gayi!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ki aankhein shaant theen — 'bharosa hai... ya doosra doctor dhoondho?'"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Poora kamra jam gaya — Antai ka munh khula, koi awaaz nahi nikli."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne hairpin wapas li — 'ye sar ka nahi... jism ka masla hai.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne kaha — 'jawaani mein khub zor, phir kadi mehnat, phir purana daura — jism thak gaya, sar bas cheekh raha hai.'"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai baith gayi — 'toh... aap kya kar rahe hain? Ilaaj... shuru kijiye!'"
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ka munh khula — 'asambhav... 70 saal ki meri practice...'"
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ne khud pulse pakda, zubaan dekhi, aankhein padhi — aur unke haath kaanpne lage."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Unhone dheere se kaha — galat... main poora galat tha. 70 saal... sab bekaar."
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai aage aaya — toh... matlab Papa theek ho sakte hain? Aap dono mil kar...?"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kandha uchhala — theek ho sakta hai? Aasan hai. Bahut aasan."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ki aankhein chamak uthi — toh kijiye! Abhi! Kuchh bhi shart bataiye!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Par Xun ne palat kar muskura — par ab achanak... mujhe nahi karna!"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai jaise bijli ka jhatka kha gayi — kya?! Abhi to kaha aasan hai!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne ungli tadpata hue lehraai — mood... bigad gaya. Aaj ka mood off hai."
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai ghutnon par girne ko taiyaar — chhote bhaiya, shart kuchh bhi! Paisa, maafi, kuchh bhi!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne haath jhuka diya — paisa? Mere paas hai. Maafi? Chahiye nahi."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ki awaaz kaanp gayi — ek pal ruk... batao, kaise bachayenge?"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun darwaze par ruka, peeche mud kar bola — uska jism bacha sakta tha. Ab... mood ka khel hai."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai bistar ke kinare gir baithi — char ghante... isne char ghante bahar khada raha, aur humne..."
+  },
+  {
+   "cast": [
+    "wu_deqiang"
+   ],
+   "hi": "Tabhi bistar par Deqiang ka haath harkat mein aaya — patli si ungli, kaanp ti hui."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne darwaze se aakhri nazar daali — sochiye. Kal tak... mood theek rakhna."
+  }
+ ]
+}

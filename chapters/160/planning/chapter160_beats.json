@@ -1,0 +1,1642 @@
+{
+  "chapter": 160,
+  "title": "Ek Din Ka Waada",
+  "source": [
+    "https://www.shuhaige.net/362440/125415016.html",
+    "https://www.shuhaige.net/362440/125415016_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415016.html",
+  "design": "Deqiang is awake and stubborn: cured means he doesn't need Xun anymore — until Antai screams the one-day deadline for the will and shares, and the panic lands. Antai calls Gu Tianwei, who explodes cursing the Wu family for offending his brother-su. In the Wu garden, grandson Tengfei orders his man to track Gaoli and the car-accident mastermind, then strides off — a sack drops over his head and fists rain; 'who dares!' he roars, swinging back. The sack comes off: it's Xun, who hadn't left the estate yet — jaw kick, spit: 'villains this cocky!' That evening at the Su dinner Xun flatly resists the three sisters' teasing temptation, then winks at Wanqing: 'tonight, don't lock your door' — her chopsticks tremble over the bowl.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 306,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "wu_deqiang"
+      ],
+      "action": "Deqiang bistar par baith chuka tha — thandi aankhein, seedhi reedh. Wo theek tha.",
+      "narration_hi": "Deqiang bistar par baith chuka tha — thandi aankhein, seedhi reedh. Wo theek tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Deqiang's bedroom; the recovered man sitting up, Antai at the bedside",
+      "positions": {
+        "wu_deqiang": "center"
+      },
+      "outfits": {
+        "wu_deqiang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "raised pillow",
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Deqiang's bedroom; the recovered man sitting up, Antai at the bedside; preserve the listed scene geography. establishing wide; show only wu_deqiang; positions {\"wu_deqiang\": \"center\"}. Identity/wardrobe locks: wu_deqiang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['raised pillow', 'bed']. Depict this narration wordlessly through expression and gaze: Deqiang bistar par baith chuka tha — thandi aankhein, seedhi reedh. Wo theek tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch160_s01",
+      "image_path": "scenes/ch160_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Antai ne safai di — theek ho gaye... par us ladka ko aapne chhed diya.",
+      "narration_hi": "Antai ne safai di — theek ho gaye... par us ladka ko aapne chhed diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Deqiang's bedroom; the recovered man sitting up, Antai at the bedside",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "raised pillow",
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Deqiang's bedroom; the recovered man sitting up, Antai at the bedside; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['raised pillow', 'bed']. Depict this narration wordlessly through expression and gaze: Antai ne safai di — theek ho gaye... par us ladka ko aapne chhed diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch160_s02",
+      "image_path": "scenes/ch160_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 6,
+      "end_sec": 13,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_deqiang"
+      ],
+      "action": "Deqiang ne gardan mudi — chhed diya? Theek ho gaya, to ab uski zaroorat hi nahi!",
+      "narration_hi": "Deqiang ne gardan mudi — chhed diya? Theek ho gaya, to ab uski zaroorat hi nahi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Deqiang's bedroom; the recovered man sitting up, Antai at the bedside",
+      "positions": {
+        "wu_deqiang": "center"
+      },
+      "outfits": {
+        "wu_deqiang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "raised pillow",
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Deqiang's bedroom; the recovered man sitting up, Antai at the bedside; preserve the listed scene geography. close reaction; show only wu_deqiang; positions {\"wu_deqiang\": \"center\"}. Identity/wardrobe locks: wu_deqiang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['raised pillow', 'bed']. Depict this narration wordlessly through expression and gaze: Deqiang ne gardan mudi — chhed diya? Theek ho gaya, to ab uski zaroorat hi nahi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch160_s03",
+      "image_path": "scenes/ch160_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 13,
+      "end_sec": 20,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Antai ki aankhein phati — zaroorat nahi?! Aap bhool rahe hain usne kya kaha!",
+      "narration_hi": "Antai ki aankhein phati — zaroorat nahi?! Aap bhool rahe hain usne kya kaha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Deqiang's bedroom; the recovered man sitting up, Antai at the bedside",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "raised pillow",
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Deqiang's bedroom; the recovered man sitting up, Antai at the bedside; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['raised pillow', 'bed']. Depict this narration wordlessly through expression and gaze: Antai ki aankhein phati — zaroorat nahi?! Aap bhool rahe hain usne kya kaha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch160_s04",
+      "image_path": "scenes/ch160_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 20,
+      "end_sec": 26,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Usne chillakar kaha — EK DIN! Aapke will ke liye sirf ek din!",
+      "narration_hi": "Usne chillakar kaha — EK DIN! Aapke will ke liye sirf ek din!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Deqiang's bedroom; the recovered man sitting up, Antai at the bedside",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "raised pillow",
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Deqiang's bedroom; the recovered man sitting up, Antai at the bedside; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['raised pillow', 'bed']. Depict this narration wordlessly through expression and gaze: Usne chillakar kaha — EK DIN! Aapke will ke liye sirf ek din!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch160_s05",
+      "image_path": "scenes/ch160_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 26,
+      "end_sec": 32,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_deqiang"
+      ],
+      "action": "Deqiang ka chehra badal gaya — will? Ek din mein will?",
+      "narration_hi": "Deqiang ka chehra badal gaya — will? Ek din mein will?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Bedroom argument; Antai's one-day deadline landing on Deqiang",
+      "positions": {
+        "wu_deqiang": "center"
+      },
+      "outfits": {
+        "wu_deqiang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "pointing finger"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Bedroom argument; Antai's one-day deadline landing on Deqiang; preserve the listed scene geography. establishing wide; show only wu_deqiang; positions {\"wu_deqiang\": \"center\"}. Identity/wardrobe locks: wu_deqiang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['pointing finger']. Depict this narration wordlessly through expression and gaze: Deqiang ka chehra badal gaya — will? Ek din mein will?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch160_s06",
+      "image_path": "scenes/ch160_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 32,
+      "end_sec": 37,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Antai ka haath kaanpa — haan! Aur wo chala gaya! Mood uska kharab tha!",
+      "narration_hi": "Antai ka haath kaanpa — haan! Aur wo chala gaya! Mood uska kharab tha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Bedroom argument; Antai's one-day deadline landing on Deqiang",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "pointing finger"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Bedroom argument; Antai's one-day deadline landing on Deqiang; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['pointing finger']. Depict this narration wordlessly through expression and gaze: Antai ka haath kaanpa — haan! Aur wo chala gaya! Mood uska kharab tha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch160_s07",
+      "image_path": "scenes/ch160_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 37,
+      "end_sec": 43,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_deqiang"
+      ],
+      "action": "Wo bhari aawaz mein bola — to ab? Ab kya karein, uski pooja karein?",
+      "narration_hi": "Wo bhari aawaz mein bola — to ab? Ab kya karein, uski pooja karein?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Bedroom argument; Antai's one-day deadline landing on Deqiang",
+      "positions": {
+        "wu_deqiang": "center"
+      },
+      "outfits": {
+        "wu_deqiang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "pointing finger"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Bedroom argument; Antai's one-day deadline landing on Deqiang; preserve the listed scene geography. close reaction; show only wu_deqiang; positions {\"wu_deqiang\": \"center\"}. Identity/wardrobe locks: wu_deqiang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['pointing finger']. Depict this narration wordlessly through expression and gaze: Wo bhari aawaz mein bola — to ab? Ab kya karein, uski pooja karein?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch160_s08",
+      "image_path": "scenes/ch160_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 43,
+      "end_sec": 49,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Antai ne sar pakda — pooja nahi... maafi. Aur wo bhi kal subah se pehle.",
+      "narration_hi": "Antai ne sar pakda — pooja nahi... maafi. Aur wo bhi kal subah se pehle.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Bedroom argument; Antai's one-day deadline landing on Deqiang",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "pointing finger"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Bedroom argument; Antai's one-day deadline landing on Deqiang; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['pointing finger']. Depict this narration wordlessly through expression and gaze: Antai ne sar pakda — pooja nahi... maafi. Aur wo bhi kal subah se pehle.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch160_s09",
+      "image_path": "scenes/ch160_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 49,
+      "end_sec": 56,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wo turant phone par lagi — ek hi naam diaalha: Gu Tianwei.",
+      "narration_hi": "Wo turant phone par lagi — ek hi naam diaalha: Gu Tianwei.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Bedroom argument; Antai's one-day deadline landing on Deqiang",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "pointing finger"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Bedroom argument; Antai's one-day deadline landing on Deqiang; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['pointing finger']. Depict this narration wordlessly through expression and gaze: Wo turant phone par lagi — ek hi naam diaalha: Gu Tianwei.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch160_s10",
+      "image_path": "scenes/ch160_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 56,
+      "end_sec": 61,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Dusri taraf se Tianwei ki cheekh gunji — KYA?! Tune usko chhed diya?!",
+      "narration_hi": "Dusri taraf se Tianwei ki cheekh gunji — KYA?! Tune usko chhed diya?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Antai on the phone; Gu Tianwei's fury from the other end",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Antai on the phone; Gu Tianwei's fury from the other end; preserve the listed scene geography. establishing wide; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Dusri taraf se Tianwei ki cheekh gunji — KYA?! Tune usko chhed diya?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch160_s11",
+      "image_path": "scenes/ch160_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 61,
+      "end_sec": 67,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ka poora gussa ek hi jagah gira — meri family ka din kharab kiya tune!",
+      "narration_hi": "Tianwei ka poora gussa ek hi jagah gira — meri family ka din kharab kiya tune!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Antai on the phone; Gu Tianwei's fury from the other end",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Antai on the phone; Gu Tianwei's fury from the other end; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Tianwei ka poora gussa ek hi jagah gira — meri family ka din kharab kiya tune!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch160_s12",
+      "image_path": "scenes/ch160_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 67,
+      "end_sec": 74,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Antai ne phone kaan se door kiya — gussa baad mein! Ab hiye kijiye!",
+      "narration_hi": "Antai ne phone kaan se door kiya — gussa baad mein! Ab hiye kijiye!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Antai on the phone; Gu Tianwei's fury from the other end",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Antai on the phone; Gu Tianwei's fury from the other end; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Antai ne phone kaan se door kiya — gussa baad mein! Ab hiye kijiye!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch160_s13",
+      "image_path": "scenes/ch160_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 74,
+      "end_sec": 80,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne kaha — main kya karun? Uska mood uska hai! Will likhwao, jaldi!",
+      "narration_hi": "Tianwei ne kaha — main kya karun? Uska mood uska hai! Will likhwao, jaldi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Antai on the phone; Gu Tianwei's fury from the other end",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Antai on the phone; Gu Tianwei's fury from the other end; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Tianwei ne kaha — main kya karun? Uska mood uska hai! Will likhwao, jaldi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch160_s14",
+      "image_path": "scenes/ch160_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 80,
+      "end_sec": 86,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Phone kat gaya — aur Antai ki saans phooli reh gayi.",
+      "narration_hi": "Phone kat gaya — aur Antai ki saans phooli reh gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Antai on the phone; Gu Tianwei's fury from the other end",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Antai on the phone; Gu Tianwei's fury from the other end; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Phone kat gaya — aur Antai ki saans phooli reh gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch160_s15",
+      "image_path": "scenes/ch160_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 86,
+      "end_sec": 91,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Wu bagiche mein Tengfei chal raha tha — pathar ke raste par, kadam tez.",
+      "narration_hi": "Wu bagiche mein Tengfei chal raha tha — pathar ke raste par, kadam tez.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu garden path; Tengfei briefing his subordinate",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "garden path",
+        "cypress trees"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu garden path; Tengfei briefing his subordinate; preserve the listed scene geography. establishing wide; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['garden path', 'cypress trees']. Depict this narration wordlessly through expression and gaze: Wu bagiche mein Tengfei chal raha tha — pathar ke raste par, kadam tez.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch160_s16",
+      "image_path": "scenes/ch160_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 91,
+      "end_sec": 97,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Usne apne aadmi ko aage bulaya — Gaoli ko dhoondho. Aur... car accident ka maalik bhi.",
+      "narration_hi": "Usne apne aadmi ko aage bulaya — Gaoli ko dhoondho. Aur... car accident ka maalik bhi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu garden path; Tengfei briefing his subordinate",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "garden path",
+        "cypress trees"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu garden path; Tengfei briefing his subordinate; preserve the listed scene geography. medium two-shot; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['garden path', 'cypress trees']. Depict this narration wordlessly through expression and gaze: Usne apne aadmi ko aage bulaya — Gaoli ko dhoondho. Aur... car accident ka maalik bhi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch160_s17",
+      "image_path": "scenes/ch160_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 97,
+      "end_sec": 104,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Tengfei ki aankhein sakht thi — dono ko pakdo. Khabar mujhe chahiye, bahane nahi.",
+      "narration_hi": "Tengfei ki aankhein sakht thi — dono ko pakdo. Khabar mujhe chahiye, bahane nahi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Wu garden path; Tengfei briefing his subordinate",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "garden path",
+        "cypress trees"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu garden path; Tengfei briefing his subordinate; preserve the listed scene geography. close reaction; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['garden path', 'cypress trees']. Depict this narration wordlessly through expression and gaze: Tengfei ki aankhein sakht thi — dono ko pakdo. Khabar mujhe chahiye, bahane nahi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch160_s18",
+      "image_path": "scenes/ch160_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 104,
+      "end_sec": 110,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_bodyguard"
+      ],
+      "action": "Bodyguard ne sar jhuka — ji, ji! Aaj hi shuruaat karte hain!",
+      "narration_hi": "Bodyguard ne sar jhuka — ji, ji! Aaj hi shuruaat karte hain!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu garden path; Tengfei briefing his subordinate",
+      "positions": {
+        "wu_bodyguard": "center"
+      },
+      "outfits": {
+        "wu_bodyguard": "registered provisional identity; dark suit per source staging; exact design unspecified"
+      },
+      "props": [
+        "garden path",
+        "cypress trees"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu garden path; Tengfei briefing his subordinate; preserve the listed scene geography. over-the-shoulder; show only wu_bodyguard; positions {\"wu_bodyguard\": \"center\"}. Identity/wardrobe locks: wu_bodyguard: registered provisional identity; dark suit per source staging; exact design unspecified. Props: ['garden path', 'cypress trees']. Depict this narration wordlessly through expression and gaze: Bodyguard ne sar jhuka — ji, ji! Aaj hi shuruaat karte hain!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch160_s19",
+      "image_path": "scenes/ch160_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 110,
+      "end_sec": 115,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Tengfei aage badha — aur uske kadam mod ke pal bhar ke liye ruk gaye.",
+      "narration_hi": "Tengfei aage badha — aur uske kadam mod ke pal bhar ke liye ruk gaye.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Wu garden path; Tengfei briefing his subordinate",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "garden path",
+        "cypress trees"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu garden path; Tengfei briefing his subordinate; preserve the listed scene geography. detail insert; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['garden path', 'cypress trees']. Depict this narration wordlessly through expression and gaze: Tengfei aage badha — aur uske kadam mod ke pal bhar ke liye ruk gaye.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch160_s20",
+      "image_path": "scenes/ch160_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 115,
+      "end_sec": 122,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Tabhi hawa khuli — ek mota sa kaala paasa seedha uske sar par aa giraa!",
+      "narration_hi": "Tabhi hawa khuli — ek mota sa kaala paasa seedha uske sar par aa giraa!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Garden turn; the sack mid-air over Tengfei's head",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "cloth sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Garden turn; the sack mid-air over Tengfei's head; preserve the listed scene geography. establishing wide; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['cloth sack']. Depict this narration wordlessly through expression and gaze: Tabhi hawa khuli — ek mota sa kaala paasa seedha uske sar par aa giraa!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch160_s21",
+      "image_path": "scenes/ch160_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 122,
+      "end_sec": 129,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Andhera ghula, aur pehla mukka uske peeth par gira — THUD!",
+      "narration_hi": "Andhera ghula, aur pehla mukka uske peeth par gira — THUD!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Garden turn; the sack mid-air over Tengfei's head",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "cloth sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Garden turn; the sack mid-air over Tengfei's head; preserve the listed scene geography. medium two-shot; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['cloth sack']. Depict this narration wordlessly through expression and gaze: Andhera ghula, aur pehla mukka uske peeth par gira — THUD!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch160_s22",
+      "image_path": "scenes/ch160_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 129,
+      "end_sec": 134,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Wo cheekha, andhere mein — KAUN HAI YE! Bata apna naam!",
+      "narration_hi": "Wo cheekha, andhere mein — KAUN HAI YE! Bata apna naam!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Garden turn; the sack mid-air over Tengfei's head",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "cloth sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Garden turn; the sack mid-air over Tengfei's head; preserve the listed scene geography. close reaction; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['cloth sack']. Depict this narration wordlessly through expression and gaze: Wo cheekha, andhere mein — KAUN HAI YE! Bata apna naam!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch160_s23",
+      "image_path": "scenes/ch160_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 134,
+      "end_sec": 139,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Usne haath aage maara — par andhere mein sirf hawa mili.",
+      "narration_hi": "Usne haath aage maara — par andhere mein sirf hawa mili.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Garden turn; the sack mid-air over Tengfei's head",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "cloth sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Garden turn; the sack mid-air over Tengfei's head; preserve the listed scene geography. over-the-shoulder; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['cloth sack']. Depict this narration wordlessly through expression and gaze: Usne haath aage maara — par andhere mein sirf hawa mili.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch160_s24",
+      "image_path": "scenes/ch160_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 139,
+      "end_sec": 144,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Doosra mukka uske pait par gira — Tengfei ghutnon par girne ko majboor ho gaya.",
+      "narration_hi": "Doosra mukka uske pait par gira — Tengfei ghutnon par girne ko majboor ho gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Garden turn; the sack mid-air over Tengfei's head",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "cloth sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Garden turn; the sack mid-air over Tengfei's head; preserve the listed scene geography. detail insert; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['cloth sack']. Depict this narration wordlessly through expression and gaze: Doosra mukka uske pait par gira — Tengfei ghutnon par girne ko majboor ho gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch160_s25",
+      "image_path": "scenes/ch160_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 144,
+      "end_sec": 151,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Wo zor se bola — main Wu Tengfei hoon! Haath daalo to...",
+      "narration_hi": "Wo zor se bola — main Wu Tengfei hoon! Haath daalo to...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Blind brawl under the sack; fists and staggering feet on gravel",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "gravel",
+        "flailing arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Blind brawl under the sack; fists and staggering feet on gravel; preserve the listed scene geography. establishing wide; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['gravel', 'flailing arms']. Depict this narration wordlessly through expression and gaze: Wo zor se bola — main Wu Tengfei hoon! Haath daalo to.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch160_s26",
+      "image_path": "scenes/ch160_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 151,
+      "end_sec": 156,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Paasa phata — aur andar se ek teer jaisa pair uske jabde par aaya!",
+      "narration_hi": "Paasa phata — aur andar se ek teer jaisa pair uske jabde par aaya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Blind brawl under the sack; fists and staggering feet on gravel",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "gravel",
+        "flailing arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Blind brawl under the sack; fists and staggering feet on gravel; preserve the listed scene geography. medium two-shot; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['gravel', 'flailing arms']. Depict this narration wordlessly through expression and gaze: Paasa phata — aur andar se ek teer jaisa pair uske jabde par aaya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch160_s27",
+      "image_path": "scenes/ch160_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 156,
+      "end_sec": 162,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun saamne khada tha — haath jhaadte hue, chehre par ek hi thuka.",
+      "narration_hi": "Xun saamne khada tha — haath jhaadte hue, chehre par ek hi thuka.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Blind brawl under the sack; fists and staggering feet on gravel",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "gravel",
+        "flailing arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Blind brawl under the sack; fists and staggering feet on gravel; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['gravel', 'flailing arms']. Depict this narration wordlessly through expression and gaze: Xun saamne khada tha — haath jhaadte hue, chehre par ek hi thuka.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch160_s28",
+      "image_path": "scenes/ch160_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 162,
+      "end_sec": 168,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Usne thuka — itne badmash... aur main abhi gaya nahi tha!",
+      "narration_hi": "Usne thuka — itne badmash... aur main abhi gaya nahi tha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Blind brawl under the sack; fists and staggering feet on gravel",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "gravel",
+        "flailing arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Blind brawl under the sack; fists and staggering feet on gravel; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['gravel', 'flailing arms']. Depict this narration wordlessly through expression and gaze: Usne thuka — itne badmash... aur main abhi gaya nahi tha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch160_s29",
+      "image_path": "scenes/ch160_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 168,
+      "end_sec": 173,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Tengfei ki aankhein phati reh gayi — TUM? Yahan abhi tak?!",
+      "narration_hi": "Tengfei ki aankhein phati reh gayi — TUM? Yahan abhi tak?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Blind brawl under the sack; fists and staggering feet on gravel",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "gravel",
+        "flailing arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Blind brawl under the sack; fists and staggering feet on gravel; preserve the listed scene geography. detail insert; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['gravel', 'flailing arms']. Depict this narration wordlessly through expression and gaze: Tengfei ki aankhein phati reh gayi — TUM? Yahan abhi tak?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch160_s30",
+      "image_path": "scenes/ch160_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 173,
+      "end_sec": 178,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne gardan todte hue kaha — haan. Suna tum kya dhoondh rahe ho.",
+      "narration_hi": "Xun ne gardan todte hue kaha — haan. Suna tum kya dhoondh rahe ho.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Sack torn off; Xun standing over Tengfei, dusting his hands",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "torn sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Sack torn off; Xun standing over Tengfei, dusting his hands; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['torn sack']. Depict this narration wordlessly through expression and gaze: Xun ne gardan todte hue kaha — haan. Suna tum kya dhoondh rahe ho.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch160_s31",
+      "image_path": "scenes/ch160_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 178,
+      "end_sec": 184,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Usne kaha — kisi ko dhoondhna ho to pehle dekho, dhoondhne wala khud kahan hai.",
+      "narration_hi": "Usne kaha — kisi ko dhoondhna ho to pehle dekho, dhoondhne wala khud kahan hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Sack torn off; Xun standing over Tengfei, dusting his hands",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "torn sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Sack torn off; Xun standing over Tengfei, dusting his hands; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['torn sack']. Depict this narration wordlessly through expression and gaze: Usne kaha — kisi ko dhoondhna ho to pehle dekho, dhoondhne wala khud kahan hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch160_s32",
+      "image_path": "scenes/ch160_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 184,
+      "end_sec": 191,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Tengfei zameen par leta, khoon se lipa jabda pakad raha tha — kuchh bol nahi saka.",
+      "narration_hi": "Tengfei zameen par leta, khoon se lipa jabda pakad raha tha — kuchh bol nahi saka.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Sack torn off; Xun standing over Tengfei, dusting his hands",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "torn sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Sack torn off; Xun standing over Tengfei, dusting his hands; preserve the listed scene geography. close reaction; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['torn sack']. Depict this narration wordlessly through expression and gaze: Tengfei zameen par leta, khoon se lipa jabda pakad raha tha — kuchh bol nahi saka.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch160_s33",
+      "image_path": "scenes/ch160_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 191,
+      "end_sec": 198,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne apni hoodie theek ki — aur seedhe raste par chal pada, peeche dekhe bina.",
+      "narration_hi": "Xun ne apni hoodie theek ki — aur seedhe raste par chal pada, peeche dekhe bina.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Sack torn off; Xun standing over Tengfei, dusting his hands",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "torn sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Sack torn off; Xun standing over Tengfei, dusting his hands; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['torn sack']. Depict this narration wordlessly through expression and gaze: Xun ne apni hoodie theek ki — aur seedhe raste par chal pada, peeche dekhe bina.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch160_s34",
+      "image_path": "scenes/ch160_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 198,
+      "end_sec": 205,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Tengfei ghutnon par baith gaya — ye ladka... ye ladka sach mein chhod ke gaya nahi tha.",
+      "narration_hi": "Tengfei ghutnon par baith gaya — ye ladka... ye ladka sach mein chhod ke gaya nahi tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Sack torn off; Xun standing over Tengfei, dusting his hands",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "torn sack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Sack torn off; Xun standing over Tengfei, dusting his hands; preserve the listed scene geography. detail insert; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['torn sack']. Depict this narration wordlessly through expression and gaze: Tengfei ghutnon par baith gaya — ye ladka... ye ladka sach mein chhod ke gaya nahi tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch160_s35",
+      "image_path": "scenes/ch160_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 205,
+      "end_sec": 212,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_bodyguard"
+      ],
+      "action": "Bodyguard door se dekh raha tha — aur kadam uthane ki himmat nahi kar paya.",
+      "narration_hi": "Bodyguard door se dekh raha tha — aur kadam uthane ki himmat nahi kar paya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Xun walking off the path; Tengfei flat on the gravel",
+      "positions": {
+        "wu_bodyguard": "center"
+      },
+      "outfits": {
+        "wu_bodyguard": "registered provisional identity; dark suit per source staging; exact design unspecified"
+      },
+      "props": [
+        "long garden shadow"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun walking off the path; Tengfei flat on the gravel; preserve the listed scene geography. establishing wide; show only wu_bodyguard; positions {\"wu_bodyguard\": \"center\"}. Identity/wardrobe locks: wu_bodyguard: registered provisional identity; dark suit per source staging; exact design unspecified. Props: ['long garden shadow']. Depict this narration wordlessly through expression and gaze: Bodyguard door se dekh raha tha — aur kadam uthane ki himmat nahi kar paya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch160_s36",
+      "image_path": "scenes/ch160_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 212,
+      "end_sec": 219,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Raat ko Su ghar ka dinner table — Muyan ne Xun ki plate mein se ek aur roti daali.",
+      "narration_hi": "Raat ko Su ghar ka dinner table — Muyan ne Xun ki plate mein se ek aur roti daali.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Xun walking off the path; Tengfei flat on the gravel",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "long garden shadow"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun walking off the path; Tengfei flat on the gravel; preserve the listed scene geography. medium two-shot; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['long garden shadow']. Depict this narration wordlessly through expression and gaze: Raat ko Su ghar ka dinner table — Muyan ne Xun ki plate mein se ek aur roti daali.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch160_s37",
+      "image_path": "scenes/ch160_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 219,
+      "end_sec": 227,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Bainian muskura — chhote bhaiya, aaj kitna shaant! Matlab... mood accha hai na?",
+      "narration_hi": "Bainian muskura — chhote bhaiya, aaj kitna shaant! Matlab... mood accha hai na?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Xun walking off the path; Tengfei flat on the gravel",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "long garden shadow"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun walking off the path; Tengfei flat on the gravel; preserve the listed scene geography. close reaction; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['long garden shadow']. Depict this narration wordlessly through expression and gaze: Bainian muskura — chhote bhaiya, aaj kitna shaant! Matlab... mood accha hai na?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch160_s38",
+      "image_path": "scenes/ch160_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 227,
+      "end_sec": 233,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne plate dhak li — mood? Mera mood bas dinner ke baad sudhar sakta hai.",
+      "narration_hi": "Xun ne plate dhak li — mood? Mera mood bas dinner ke baad sudhar sakta hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Xun walking off the path; Tengfei flat on the gravel",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "long garden shadow"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun walking off the path; Tengfei flat on the gravel; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['long garden shadow']. Depict this narration wordlessly through expression and gaze: Xun ne plate dhak li — mood? Mera mood bas dinner ke baad sudhar sakta hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch160_s39",
+      "image_path": "scenes/ch160_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 233,
+      "end_sec": 240,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ki aankhein sikudi — matlab... phir se raat ko kahin bahar?",
+      "narration_hi": "Muyan ki aankhein sikudi — matlab... phir se raat ko kahin bahar?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Xun walking off the path; Tengfei flat on the gravel",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "long garden shadow"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun walking off the path; Tengfei flat on the gravel; preserve the listed scene geography. detail insert; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['long garden shadow']. Depict this narration wordlessly through expression and gaze: Muyan ki aankhein sikudi — matlab... phir se raat ko kahin bahar?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch160_s40",
+      "image_path": "scenes/ch160_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 240,
+      "end_sec": 245,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne sar hilaaya — nahi didi. Aaj raat... ghar par hi rehne ka plan hai.",
+      "narration_hi": "Xun ne sar hilaaya — nahi didi. Aaj raat... ghar par hi rehne ka plan hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "Su house dinner table; three sisters flanking Xun with teasing platters",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "dinner table",
+        "chopsticks"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house dinner table; three sisters flanking Xun with teasing platters; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['dinner table', 'chopsticks']. Depict this narration wordlessly through expression and gaze: Xun ne sar hilaaya — nahi didi. Aaj raat... ghar par hi rehne ka plan hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch160_s41",
+      "image_path": "scenes/ch160_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 245,
+      "end_sec": 252,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Bainian uchhli — sach? Toh phir hum sab mil kar...",
+      "narration_hi": "Bainian uchhli — sach? Toh phir hum sab mil kar...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su house dinner table; three sisters flanking Xun with teasing platters",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "dinner table",
+        "chopsticks"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house dinner table; three sisters flanking Xun with teasing platters; preserve the listed scene geography. medium two-shot; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['dinner table', 'chopsticks']. Depict this narration wordlessly through expression and gaze: Bainian uchhli — sach? Toh phir hum sab mil kar.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch160_s42",
+      "image_path": "scenes/ch160_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 252,
+      "end_sec": 257,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne ungli uthai — par shart hai. Koi mujhe tang nahi karega.",
+      "narration_hi": "Xun ne ungli uthai — par shart hai. Koi mujhe tang nahi karega.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "Su house dinner table; three sisters flanking Xun with teasing platters",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "dinner table",
+        "chopsticks"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house dinner table; three sisters flanking Xun with teasing platters; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['dinner table', 'chopsticks']. Depict this narration wordlessly through expression and gaze: Xun ne ungli uthai — par shart hai. Koi mujhe tang nahi karega.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch160_s43",
+      "image_path": "scenes/ch160_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 257,
+      "end_sec": 263,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ne poocha — tang? Hum kabne...",
+      "narration_hi": "Muyan ne poocha — tang? Hum kabne...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house dinner table; three sisters flanking Xun with teasing platters",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "dinner table",
+        "chopsticks"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house dinner table; three sisters flanking Xun with teasing platters; preserve the listed scene geography. over-the-shoulder; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['dinner table', 'chopsticks']. Depict this narration wordlessly through expression and gaze: Muyan ne poocha — tang? Hum kabne.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch160_s44",
+      "image_path": "scenes/ch160_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 263,
+      "end_sec": 266,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne aankh mari — bas. Aur ek baat...",
+      "narration_hi": "Xun ne aankh mari — bas. Aur ek baat...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "Su house dinner table; three sisters flanking Xun with teasing platters",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "dinner table",
+        "chopsticks"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house dinner table; three sisters flanking Xun with teasing platters; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['dinner table', 'chopsticks']. Depict this narration wordlessly through expression and gaze: Xun ne aankh mari — bas. Aur ek baat.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch160_s45",
+      "image_path": "scenes/ch160_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 266,
+      "end_sec": 270,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Wo Wanqing ki taraf dekha, honthon par ek hi halki si muskaan — aaj raat darwaza mat band karna.",
+      "narration_hi": "Wo Wanqing ki taraf dekha, honthon par ek hi halki si muskaan — aaj raat darwaza mat band karna.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "establishing wide",
+      "geography": "The wink under the table line; Wanqing's chopsticks frozen mid-air",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "chopsticks",
+        "rice bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The wink under the table line; Wanqing's chopsticks frozen mid-air; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['chopsticks', 'rice bowl']. Depict this narration wordlessly through expression and gaze: Wo Wanqing ki taraf dekha, honthon par ek hi halki si muskaan — aaj raat darwaza mat band karna.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch160_s46",
+      "image_path": "scenes/ch160_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 270,
+      "end_sec": 278,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Wanqing ki pakad dheeli hui — uske chopsticks kaanp gaye, chawal par se gir gaye.",
+      "narration_hi": "Wanqing ki pakad dheeli hui — uske chopsticks kaanp gaye, chawal par se gir gaye.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "medium two-shot",
+      "geography": "The wink under the table line; Wanqing's chopsticks frozen mid-air",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "chopsticks",
+        "rice bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The wink under the table line; Wanqing's chopsticks frozen mid-air; preserve the listed scene geography. medium two-shot; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['chopsticks', 'rice bowl']. Depict this narration wordlessly through expression and gaze: Wanqing ki pakad dheeli hui — uske chopsticks kaanp gaye, chawal par se gir gaye.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch160_s47",
+      "image_path": "scenes/ch160_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 278,
+      "end_sec": 285,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Bainian ne dono ko dekha — kya ho raha hai? Koi mujhe bhi samjhao!",
+      "narration_hi": "Bainian ne dono ko dekha — kya ho raha hai? Koi mujhe bhi samjhao!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "close reaction",
+      "geography": "The wink under the table line; Wanqing's chopsticks frozen mid-air",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "chopsticks",
+        "rice bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The wink under the table line; Wanqing's chopsticks frozen mid-air; preserve the listed scene geography. close reaction; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['chopsticks', 'rice bowl']. Depict this narration wordlessly through expression and gaze: Bainian ne dono ko dekha — kya ho raha hai? Koi mujhe bhi samjhao!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch160_s48",
+      "image_path": "scenes/ch160_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 285,
+      "end_sec": 291,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ka chehra shaant tha — par uski aankhein dono par tik gayi theen.",
+      "narration_hi": "Muyan ka chehra shaant tha — par uski aankhein dono par tik gayi theen.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "The wink under the table line; Wanqing's chopsticks frozen mid-air",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "chopsticks",
+        "rice bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The wink under the table line; Wanqing's chopsticks frozen mid-air; preserve the listed scene geography. over-the-shoulder; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['chopsticks', 'rice bowl']. Depict this narration wordlessly through expression and gaze: Muyan ka chehra shaant tha — par uski aankhein dono par tik gayi theen.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch160_s49",
+      "image_path": "scenes/ch160_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 291,
+      "end_sec": 297,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Muyan ne chupke se Wanqing ko kuchh ishaara kiya — aur Wanqing ka chehra ek pal ke liye laal ho gaya.",
+      "narration_hi": "Muyan ne chupke se Wanqing ko kuchh ishaara kiya — aur Wanqing ka chehra ek pal ke liye laal ho gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415016_2.html",
+      "camera": "detail insert",
+      "geography": "The wink under the table line; Wanqing's chopsticks frozen mid-air",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "chopsticks",
+        "rice bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The wink under the table line; Wanqing's chopsticks frozen mid-air; preserve the listed scene geography. detail insert; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['chopsticks', 'rice bowl']. Depict this narration wordlessly through expression and gaze: Muyan ne chupke se Wanqing ko kuchh ishaara kiya — aur Wanqing ka chehra ek pal ke liye laal ho gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch160_s50",
+      "image_path": "scenes/ch160_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 297,
+      "end_sec": 306,
+      "target_duration_sec": 9
+    }
+  ]
+}

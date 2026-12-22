@@ -1,0 +1,380 @@
+{
+ "chapter": 154,
+ "title": "Su Wen Ne Dono Buzurg Ko Uda Diya",
+ "source": [
+  "https://www.shuhaige.net/362440/125415002.html",
+  "https://www.shuhaige.net/362440/125415002_2.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415002.html",
+ "design": "Morning at the Su house: Su Wen lounges in his wheelchair listening to opera, his face swollen, saying nothing. His parents argue about the injury until he coldly orders his mother to stop; asked who hit him, he names Su Xun — and both parents fall silent, knowing the reckless adopted son backed by the Gu family is untouchable. When his mother warns him not to fight Xun, Su Wen erupts into absurd immortality-rants and the wheelchair goes berserk, knocking both parents into the hospital — the father's ankle crushed repeatedly. Sister Xinlian calls Wanqing to report it; Wanqing, the caring one, refuses to play nurse this time. At the Tang estate, Wushou finishes Tang Shanhe's treatment and refuses to sell his black pills — offering instead to treat a friend personally.",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Su house living room, morning sunlight; Su Wen's wheelchair by the window with opera radio",
+   "props": [
+    "wheelchair",
+    "opera radio",
+    "morning light"
+   ]
+  },
+  {
+   "geography": "Qin Xinlan's sofa corner watching her son; Su Qiming beside her",
+   "props": [
+    "sofa",
+    "tea cups"
+   ]
+  },
+  {
+   "geography": "The two-meter distance; Xinlan stopped by Su Wen's cold voice",
+   "props": [
+    "two-meter gap"
+   ]
+  },
+  {
+   "geography": "The reveal: Su Wen naming Su Xun; parents freezing",
+   "props": [
+    "swollen face"
+   ]
+  },
+  {
+   "geography": "Su Wen's rage erupting: electricity, tribulation, immortal rants",
+   "props": [
+    "wheelchair controls"
+   ]
+  },
+  {
+   "geography": "The wheelchair rampage across the living room; parents knocked down",
+   "props": [
+    "rampaging wheelchair",
+    "overturned furniture"
+   ]
+  },
+  {
+   "geography": "Su Qiming's ankle crushed under repeated wheel passes; screams",
+   "props": [
+    "wheel over ankle"
+   ]
+  },
+  {
+   "geography": "Noon; Xinlian's phone call to Wanqing at her office",
+   "props": [
+    "phone call"
+   ]
+  },
+  {
+   "geography": "Wanqing's speechless office reaction",
+   "props": [
+    "office desk"
+   ]
+  },
+  {
+   "geography": "Tang estate; Wushou's final treatment session on Tang Shanhe",
+   "props": [
+    "treatment couch",
+    "black pills"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Subah ki dhoop khidki se aayi — Su Wen wheelchair par leta, opera sun raha tha, aankhein band."
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Uska chehra phula hua tha — par uski shakal par koi shikayat nahi thi."
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan pareshan thi — beta kal se kuchh bol hi nahi raha, bas bahar se shaant lag raha hai."
+  },
+  {
+   "cast": [
+    "su_qiming"
+   ],
+   "hi": "Qiming ne kaha — chhodo! Ab wo khud decide kar raha hai ki kya karna hai. Ye hi to asli strong hai!"
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan bhadak gayi — strong? Uska chehra phula pada hai aur wo strong dikh raha hai?"
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan uthi — mujhe pata chalna chahiye ki kal kya hua! Usne kya kiya, kisne usko maara!"
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Wo seedha Su Wen ke paas badh gayi — bas do meter ki doori rahi gayi."
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Tabhi Su Wen ki aankhein khuli — aur ek thandi aawaz aayi — bas karo."
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan ka dil zor se dhadka — beta... beta, tumne pehli baar baat ki!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Su Wen ne kaha — main chup nahi tha. Tum logon ne kabhi pucha hi nahi."
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan boli — humne pucha nahi? Hum to bas dar rahe the ki tumhe tang na karein!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Su Wen ne kaha — koi baat nahi. Wo beet gaya, ab bhool jao. Tum log apne kaam par jao."
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Su Wen muskura — mujhe koi shikayat nahi. Ye to... mazedaar tha."
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan ne kaha — bol do! Maine kaha na, tumhe kisi ne maara... to main uska hisaab loongi!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Su Wen ki aankhein gehri hui — aur usne dheere se kaha — Su Xun."
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Ek pal ke liye poora kamra shaant ho gaya — kisi ne kuchh nahi kaha."
+  },
+  {
+   "cast": [
+    "su_qiming"
+   ],
+   "hi": "Qiming ne bhi apni baat adhoori chhod di — Su Xun... uska naam sunte hi gussa gayab."
+  },
+  {
+   "cast": [
+    "su_qiming"
+   ],
+   "hi": "Usne socha — wo ladka ab Gu Group ke saath hai. Usse panga lena... sochne bhi nahi dena."
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Usne muskura — khel abhi shuru nahi hua. Aur is baar... main pehle khelunga."
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan ka darr badha — beta, usse mat takrao! Wo pagal hai, tumhara kuchh nahi bigadega!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Su Wen ka chehra kaala — kya?! Tum keh rahi ho ki main... usse nahi jeet sakta?!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Wo cheekha — main aath saal ka hui bachpan mein! Dus saal mein bolna seekh liya!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Usne kaha — bees saal ki shiksha poori ki! Aur ab... duniya ka sabse bada...!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Qiming utha — pagal ho gaya! Koi bijli laao, isko bijli se theek karo!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Su Wen cheekha — bijli?! Bijli aa rahi hai! Ye to meri sadhana hai!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Usne kaha — aur meri kursi... meri vimana! Mujhe udne do!"
+  },
+  {
+   "cast": [
+    "su_wen"
+   ],
+   "hi": "Motor ghooma — wheelchair seedha chal pada! Poora kamra uska race ground ban gaya!"
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Xinlan bach nahi payi — wheelchair ne use zameen par gira diya!"
+  },
+  {
+   "cast": [
+    "su_qiming"
+   ],
+   "hi": "Qiming gussa hua — par jaise hi wo utha, wheelchair seedha uski taang par chadh gaya!"
+  },
+  {
+   "cast": [
+    "su_qiming"
+   ],
+   "hi": "Aur phir... baar baar... wheel uski takhni par se guzarta gaya — ahhhh!"
+  },
+  {
+   "cast": [
+    "qin_xinlan"
+   ],
+   "hi": "Poore kamre mein cheekh padi — dono buzurg wheelchair ke neeche pade the."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Dopahar ko, Wanqing ke office mein phone baja — Xinrou ka call."
+  },
+  {
+   "cast": [
+    "su_xinrou"
+   ],
+   "hi": "Xinrou boli — didi! Hospital aao! Mummy papa ko wheelchair ne maar diya!"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ki aankhein phati — kya?! Wo ghar mein the, accident kaise ho gaya?!"
+  },
+  {
+   "cast": [
+    "su_xinrou"
+   ],
+   "hi": "Xinrou ne kaha — accident nahi... chhota bhaiya ne... wheelchair se..."
+  },
+  {
+   "cast": [
+    "su_xinrou"
+   ],
+   "hi": "Xinrou ne kaha — haan! Aur papa ki takhni to baar baar kuchal gayi..."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne phone rakh diya — aur lambe samay tak kuchh nahi keh payi."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Usne socha — pehli baar... mujhe lagta hai ki shabdon ki kami hai."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Usne kaha — theek hai. Main aati hoon... par is baar main nahi sambhaalungi."
+  },
+  {
+   "cast": [
+    "su_qingxia"
+   ],
+   "hi": "Qingxia ne kaha — main bhi nahi aati. Unhone mujhe bhi to... chhoda tha."
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ne kaha — chhodo. Ab unke paas... unka beta hai. Uski wheelchair... unka khayal rakhegi."
+  },
+  {
+   "cast": [
+    "tang_shanhe"
+   ],
+   "hi": "Usi beech, Tang estate mein Wushou Tang Shanhe ka aakhri treatment de raha tha."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Tang Shanhe ab bilkul fit the — na darr, na bechaini, chehra chamak raha tha."
+  },
+  {
+   "cast": [
+    "tang_shanhe"
+   ],
+   "hi": "Usne kaha — Master, aapne mujhe nayi zindagi de di!"
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou muskura — Tang parivar ki madad... meri sabse badi kamai thi."
+  },
+  {
+   "cast": [
+    "tang_shanhe"
+   ],
+   "hi": "Tang Shanhe bola — par mujhe ek aur cheez chahiye... wo kaali goli?"
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ne sar hilaaya — nahi. Wo goli... bechne ke liye nahi hai."
+  },
+  {
+   "cast": [
+    "tang_shanhe"
+   ],
+   "hi": "Tang Shanhe udaas ho gaya — par mera ek dost... uski bimari..."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ne kaha — to theek hai. Main khud jaakar uska ilaj kar doonga."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Usne kaha — par uske liye... mujhe apna samay dena padega. Aur samay... sabse mehnga hai."
+  }
+ ]
+}

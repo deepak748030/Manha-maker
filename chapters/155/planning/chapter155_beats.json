@@ -1,0 +1,1627 @@
+{
+  "chapter": 155,
+  "title": "Meri Object Bhi Chalega",
+  "source": [
+    "https://www.shuhaige.net/362440/125415004.html",
+    "https://www.shuhaige.net/362440/125415004_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415004.html",
+  "design": "At the Gu estate, Xun 'tests' old man Tianwei's healed leg by making him jump down a twenty-step staircase — the old man tumbles, lands kneeling before his children, and a furious chase-and-slap comedy follows when Pingsheng jokes about it. Qingwan tears up watching her father whole again; Tianwei realizes he can run, and repays his son's teasing with a resounding slap mid-hug. Next day's celebration banquet brings Gu Qingyu racing home to the news — she spots Xun at the main table, hears he's the family's future son-in-law, and blushes: 'he's cute... as my object he wouldn't be bad.' Pingsheng sprays his wine.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 299,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Gu estate ki seedhiyan — bees se zyada steps! Xun ne kaha — chacha, ab chalo, test karte hain.",
+      "narration_hi": "Gu estate ki seedhiyan — bees se zyada steps! Xun ne kaha — chacha, ab chalo, test karte hain.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "long staircase",
+        "handrail"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['long staircase', 'handrail']. Depict this narration wordlessly through expression and gaze: Gu estate ki seedhiyan — bees se zyada steps! Xun ne kaha — chacha, ab chalo, test karte hain.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch155_s01",
+      "image_path": "scenes/ch155_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 8,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ghabraya — test? Mera pair abhi bhi narm hai, itni lambi seedhi... gir jaunga!",
+      "narration_hi": "Tianwei ghabraya — test? Mera pair abhi bhi narm hai, itni lambi seedhi... gir jaunga!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "long staircase",
+        "handrail"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['long staircase', 'handrail']. Depict this narration wordlessly through expression and gaze: Tianwei ghabraya — test? Mera pair abhi bhi narm hai, itni lambi seedhi... gir jaunga!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch155_s02",
+      "image_path": "scenes/ch155_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 8,
+      "end_sec": 15,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun hasa — girna hi to test hai! Agar gire nahi... to matlab pair theek hai!",
+      "narration_hi": "Xun hasa — girna hi to test hai! Agar gire nahi... to matlab pair theek hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "long staircase",
+        "handrail"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['long staircase', 'handrail']. Depict this narration wordlessly through expression and gaze: Xun hasa — girna hi to test hai! Agar gire nahi... to matlab pair theek hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch155_s03",
+      "image_path": "scenes/ch155_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 15,
+      "end_sec": 22,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "Qingwan aage aayi — bhaiya! Ye galat hai! Papa gir jayenge!",
+      "narration_hi": "Qingwan aage aayi — bhaiya! Ye galat hai! Papa gir jayenge!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "long staircase",
+        "handrail"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge; preserve the listed scene geography. over-the-shoulder; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['long staircase', 'handrail']. Depict this narration wordlessly through expression and gaze: Qingwan aage aayi — bhaiya! Ye galat hai! Papa gir jayenge!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch155_s04",
+      "image_path": "scenes/ch155_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 22,
+      "end_sec": 27,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne kaha — chhodo didi, is baar... mujhe poora yakeen hai.",
+      "narration_hi": "Xun ne kaha — chhodo didi, is baar... mujhe poora yakeen hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "long staircase",
+        "handrail"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['long staircase', 'handrail']. Depict this narration wordlessly through expression and gaze: Xun ne kaha — chhodo didi, is baar... mujhe poora yakeen hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch155_s05",
+      "image_path": "scenes/ch155_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 27,
+      "end_sec": 32,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne aakhri baar socha — aur phir... khud ko neeche dhakka diya!",
+      "narration_hi": "Tianwei ne aakhri baar socha — aur phir... khud ko neeche dhakka diya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "The tumble: Tianwei stumbling down steps toward his children",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "stumbling old man"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The tumble: Tianwei stumbling down steps toward his children; preserve the listed scene geography. establishing wide; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['stumbling old man']. Depict this narration wordlessly through expression and gaze: Tianwei ne aakhri baar socha — aur phir... khud ko neeche dhakka diya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch155_s06",
+      "image_path": "scenes/ch155_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 32,
+      "end_sec": 38,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Pehle step par pair phisla, doosre par balance bigda, teesre par... wo seedha girne laga!",
+      "narration_hi": "Pehle step par pair phisla, doosre par balance bigda, teesre par... wo seedha girne laga!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "The tumble: Tianwei stumbling down steps toward his children",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "stumbling old man"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The tumble: Tianwei stumbling down steps toward his children; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['stumbling old man']. Depict this narration wordlessly through expression and gaze: Pehle step par pair phisla, doosre par balance bigda, teesre par... wo seedha girne laga!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch155_s07",
+      "image_path": "scenes/ch155_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 38,
+      "end_sec": 45,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "Qingwan cheekha — PAPA!",
+      "narration_hi": "Qingwan cheekha — PAPA!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "The tumble: Tianwei stumbling down steps toward his children",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "stumbling old man"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The tumble: Tianwei stumbling down steps toward his children; preserve the listed scene geography. close reaction; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['stumbling old man']. Depict this narration wordlessly through expression and gaze: Qingwan cheekha — PAPA!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch155_s08",
+      "image_path": "scenes/ch155_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 45,
+      "end_sec": 48,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei seedha... apne donon bachon ke saamne ghutnon par baith gaya!",
+      "narration_hi": "Tianwei seedha... apne donon bachon ke saamne ghutnon par baith gaya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "The tumble: Tianwei stumbling down steps toward his children",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "stumbling old man"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The tumble: Tianwei stumbling down steps toward his children; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['stumbling old man']. Depict this narration wordlessly through expression and gaze: Tianwei seedha... apne donon bachon ke saamne ghutnon par baith gaya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch155_s09",
+      "image_path": "scenes/ch155_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 48,
+      "end_sec": 53,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Ek pal ki shaanti — phir Pingsheng bola — papa... aap humein... aashirvaad de rahe ho?",
+      "narration_hi": "Ek pal ki shaanti — phir Pingsheng bola — papa... aap humein... aashirvaad de rahe ho?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "The tumble: Tianwei stumbling down steps toward his children",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "stumbling old man"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The tumble: Tianwei stumbling down steps toward his children; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['stumbling old man']. Depict this narration wordlessly through expression and gaze: Ek pal ki shaanti — phir Pingsheng bola — papa... aap humein... aashirvaad de rahe ho?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch155_s10",
+      "image_path": "scenes/ch155_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 53,
+      "end_sec": 60,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng hasa — koi baat nahi papa, hum samajh gaye... aap khush ho!",
+      "narration_hi": "Pingsheng hasa — koi baat nahi papa, hum samajh gaye... aap khush ho!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "landing floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence; preserve the listed scene geography. establishing wide; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['landing floor']. Depict this narration wordlessly through expression and gaze: Pingsheng hasa — koi baat nahi papa, hum samajh gaye... aap khush ho!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch155_s11",
+      "image_path": "scenes/ch155_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 60,
+      "end_sec": 66,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Aur tabhi... THAAP! Ek chammat seedha Pingsheng ke gaal par!",
+      "narration_hi": "Aur tabhi... THAAP! Ek chammat seedha Pingsheng ke gaal par!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "landing floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['landing floor']. Depict this narration wordlessly through expression and gaze: Aur tabhi... THAAP! Ek chammat seedha Pingsheng ke gaal par!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch155_s12",
+      "image_path": "scenes/ch155_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 66,
+      "end_sec": 71,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei cheekha — teri maa ki...! Mujhe mazaak uda raha hai?!",
+      "narration_hi": "Tianwei cheekha — teri maa ki...! Mujhe mazaak uda raha hai?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "landing floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence; preserve the listed scene geography. close reaction; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['landing floor']. Depict this narration wordlessly through expression and gaze: Tianwei cheekha — teri maa ki...! Mujhe mazaak uda raha hai?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch155_s13",
+      "image_path": "scenes/ch155_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 71,
+      "end_sec": 76,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Wo dauda! Seedha dauda! Pingsheng ke peeche peeche — ruk teri maa ki...!",
+      "narration_hi": "Wo dauda! Seedha dauda! Pingsheng ke peeche peeche — ruk teri maa ki...!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "landing floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['landing floor']. Depict this narration wordlessly through expression and gaze: Wo dauda! Seedha dauda! Pingsheng ke peeche peeche — ruk teri maa ki...!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch155_s14",
+      "image_path": "scenes/ch155_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 76,
+      "end_sec": 82,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne peeche dekha — papa ab daud rahe the! Saal ho gaye the... aise daudte hue!",
+      "narration_hi": "Pingsheng ne peeche dekha — papa ab daud rahe the! Saal ho gaye the... aise daudte hue!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "landing floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['landing floor']. Depict this narration wordlessly through expression and gaze: Pingsheng ne peeche dekha — papa ab daud rahe the! Saal ho gaye the... aise daudte hue!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch155_s15",
+      "image_path": "scenes/ch155_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 82,
+      "end_sec": 89,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "Qingwan ki aankhein nami se bhar gayi — papa... papa ab bilkul theek hain.",
+      "narration_hi": "Qingwan ki aankhein nami se bhar gayi — papa... papa ab bilkul theek hain.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "chase across hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run; preserve the listed scene geography. establishing wide; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['chase across hall']. Depict this narration wordlessly through expression and gaze: Qingwan ki aankhein nami se bhar gayi — papa... papa ab bilkul theek hain.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch155_s16",
+      "image_path": "scenes/ch155_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 89,
+      "end_sec": 95,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne kaha — possible? Ye to bas shuruaat hai. Ab to daudenge, kudenge, sab karenge!",
+      "narration_hi": "Xun ne kaha — possible? Ye to bas shuruaat hai. Ab to daudenge, kudenge, sab karenge!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "chase across hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['chase across hall']. Depict this narration wordlessly through expression and gaze: Xun ne kaha — possible? Ye to bas shuruaat hai. Ab to daudenge, kudenge, sab karenge!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch155_s17",
+      "image_path": "scenes/ch155_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 95,
+      "end_sec": 102,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Usne kaha — main... main daud raha tha! Maine sach mein dauda!",
+      "narration_hi": "Usne kaha — main... main daud raha tha! Maine sach mein dauda!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "chase across hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run; preserve the listed scene geography. close reaction; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['chase across hall']. Depict this narration wordlessly through expression and gaze: Usne kaha — main... main daud raha tha! Maine sach mein dauda!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch155_s18",
+      "image_path": "scenes/ch155_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 102,
+      "end_sec": 107,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne haath badhaya — chalo papa, gale lagao! Aaj ka din... yaadgaar hai!",
+      "narration_hi": "Pingsheng ne haath badhaya — chalo papa, gale lagao! Aaj ka din... yaadgaar hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "chase across hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['chase across hall']. Depict this narration wordlessly through expression and gaze: Pingsheng ne haath badhaya — chalo papa, gale lagao! Aaj ka din... yaadgaar hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch155_s19",
+      "image_path": "scenes/ch155_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 107,
+      "end_sec": 113,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei bhi aage badha — donon gale lagne wale the...",
+      "narration_hi": "Tianwei bhi aage badha — donon gale lagne wale the...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "chase across hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run; preserve the listed scene geography. detail insert; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['chase across hall']. Depict this narration wordlessly through expression and gaze: Tianwei bhi aage badha — donon gale lagne wale the.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch155_s20",
+      "image_path": "scenes/ch155_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 113,
+      "end_sec": 118,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Par tabhi... PHAT! Ek aur chammat Pingsheng ke gaal par — seedha gale lagte waqt!",
+      "narration_hi": "Par tabhi... PHAT! Ek aur chammat Pingsheng ke gaal par — seedha gale lagte waqt!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "Qingwan's tears; Xun handing her a tissue",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "tissue paper"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingwan's tears; Xun handing her a tissue; preserve the listed scene geography. establishing wide; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['tissue paper']. Depict this narration wordlessly through expression and gaze: Par tabhi... PHAT! Ek aur chammat Pingsheng ke gaal par — seedha gale lagte waqt!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch155_s21",
+      "image_path": "scenes/ch155_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 118,
+      "end_sec": 125,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng pagal ho gaya — PAPA?! Ab kyun?!",
+      "narration_hi": "Pingsheng pagal ho gaya — PAPA?! Ab kyun?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "Qingwan's tears; Xun handing her a tissue",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "tissue paper"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingwan's tears; Xun handing her a tissue; preserve the listed scene geography. medium two-shot; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['tissue paper']. Depict this narration wordlessly through expression and gaze: Pingsheng pagal ho gaya — PAPA?! Ab kyun?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch155_s22",
+      "image_path": "scenes/ch155_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 125,
+      "end_sec": 129,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei hasa — ab tak nahi maara tha... ab maara! Aur dauda bhi!",
+      "narration_hi": "Tianwei hasa — ab tak nahi maara tha... ab maara! Aur dauda bhi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "Qingwan's tears; Xun handing her a tissue",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "tissue paper"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingwan's tears; Xun handing her a tissue; preserve the listed scene geography. close reaction; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['tissue paper']. Depict this narration wordlessly through expression and gaze: Tianwei hasa — ab tak nahi maara tha... ab maara! Aur dauda bhi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch155_s23",
+      "image_path": "scenes/ch155_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 129,
+      "end_sec": 135,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne kaha — main... main 50 saal ka hoon! Mujhe bhi kuchh to izzat do!",
+      "narration_hi": "Pingsheng ne kaha — main... main 50 saal ka hoon! Mujhe bhi kuchh to izzat do!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Qingwan's tears; Xun handing her a tissue",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "tissue paper"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingwan's tears; Xun handing her a tissue; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['tissue paper']. Depict this narration wordlessly through expression and gaze: Pingsheng ne kaha — main... main 50 saal ka hoon! Mujhe bhi kuchh to izzat do!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch155_s24",
+      "image_path": "scenes/ch155_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 135,
+      "end_sec": 142,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne kaha — izzat? Tu abhi tak mere saamne ghutno par tha... izzat wapas chahiye?",
+      "narration_hi": "Tianwei ne kaha — izzat? Tu abhi tak mere saamne ghutno par tha... izzat wapas chahiye?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "Qingwan's tears; Xun handing her a tissue",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "tissue paper"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingwan's tears; Xun handing her a tissue; preserve the listed scene geography. detail insert; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['tissue paper']. Depict this narration wordlessly through expression and gaze: Tianwei ne kaha — izzat? Tu abhi tak mere saamne ghutno par tha... izzat wapas chahiye?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch155_s25",
+      "image_path": "scenes/ch155_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 142,
+      "end_sec": 149,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei muskura — aur pehli baar... uski muskurahat sach mein khush thi.",
+      "narration_hi": "Tianwei muskura — aur pehli baar... uski muskurahat sach mein khush thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "Tianwei discovering he can run — joy turning to a raised hand at Pingsheng",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "running feet"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tianwei discovering he can run — joy turning to a raised hand at Pingsheng; preserve the listed scene geography. establishing wide; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['running feet']. Depict this narration wordlessly through expression and gaze: Tianwei muskura — aur pehli baar... uski muskurahat sach mein khush thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch155_s26",
+      "image_path": "scenes/ch155_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 149,
+      "end_sec": 154,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "Qingwan ne kaha — chhote bhaiya... ye sab... tumhare wajah se hua.",
+      "narration_hi": "Qingwan ne kaha — chhote bhaiya... ye sab... tumhare wajah se hua.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "Tianwei discovering he can run — joy turning to a raised hand at Pingsheng",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "running feet"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tianwei discovering he can run — joy turning to a raised hand at Pingsheng; preserve the listed scene geography. medium two-shot; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['running feet']. Depict this narration wordlessly through expression and gaze: Qingwan ne kaha — chhote bhaiya... ye sab... tumhare wajah se hua.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch155_s27",
+      "image_path": "scenes/ch155_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 154,
+      "end_sec": 159,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne kaha — nahi didi. Ye to... unka apna din tha. Main bas... usse wapas laya.",
+      "narration_hi": "Xun ne kaha — nahi didi. Ye to... unka apna din tha. Main bas... usse wapas laya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "Tianwei discovering he can run — joy turning to a raised hand at Pingsheng",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "running feet"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tianwei discovering he can run — joy turning to a raised hand at Pingsheng; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['running feet']. Depict this narration wordlessly through expression and gaze: Xun ne kaha — nahi didi. Ye to... unka apna din tha. Main bas... usse wapas laya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch155_s28",
+      "image_path": "scenes/ch155_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 159,
+      "end_sec": 166,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Agli subah, Gu estate mein poora parivar jama tha — aaj celebration tha!",
+      "narration_hi": "Agli subah, Gu estate mein poora parivar jama tha — aaj celebration tha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tianwei discovering he can run — joy turning to a raised hand at Pingsheng",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "running feet"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tianwei discovering he can run — joy turning to a raised hand at Pingsheng; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['running feet']. Depict this narration wordlessly through expression and gaze: Agli subah, Gu estate mein poora parivar jama tha — aaj celebration tha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch155_s29",
+      "image_path": "scenes/ch155_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 166,
+      "end_sec": 172,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ka pair bilkul theek tha — wo khud chal kar aaya, bina kisi ke sahare!",
+      "narration_hi": "Tianwei ka pair bilkul theek tha — wo khud chal kar aaya, bina kisi ke sahare!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "Tianwei discovering he can run — joy turning to a raised hand at Pingsheng",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "running feet"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tianwei discovering he can run — joy turning to a raised hand at Pingsheng; preserve the listed scene geography. detail insert; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['running feet']. Depict this narration wordlessly through expression and gaze: Tianwei ka pair bilkul theek tha — wo khud chal kar aaya, bina kisi ke sahare!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch155_s30",
+      "image_path": "scenes/ch155_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 172,
+      "end_sec": 179,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne kaha — aur aaj... ek naya mehmaan bhi aane wala hai.",
+      "narration_hi": "Pingsheng ne kaha — aur aaj... ek naya mehmaan bhi aane wala hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "Next day; the grand celebration banquet hall with dozens of Gu kin",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "banquet table",
+        "wine cups"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Next day; the grand celebration banquet hall with dozens of Gu kin; preserve the listed scene geography. establishing wide; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['banquet table', 'wine cups']. Depict this narration wordlessly through expression and gaze: Pingsheng ne kaha — aur aaj... ek naya mehmaan bhi aane wala hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch155_s31",
+      "image_path": "scenes/ch155_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 179,
+      "end_sec": 185,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei muskura — haan. Wo ladka... jo sab badal gaya.",
+      "narration_hi": "Tianwei muskura — haan. Wo ladka... jo sab badal gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "Next day; the grand celebration banquet hall with dozens of Gu kin",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "banquet table",
+        "wine cups"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Next day; the grand celebration banquet hall with dozens of Gu kin; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['banquet table', 'wine cups']. Depict this narration wordlessly through expression and gaze: Tianwei muskura — haan. Wo ladka... jo sab badal gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch155_s32",
+      "image_path": "scenes/ch155_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 185,
+      "end_sec": 190,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Aur tabhi darwaza khula — ek ladki andar daudi, seedha Tianwei ke paas!",
+      "narration_hi": "Aur tabhi darwaza khula — ek ladki andar daudi, seedha Tianwei ke paas!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "Next day; the grand celebration banquet hall with dozens of Gu kin",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "banquet table",
+        "wine cups"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Next day; the grand celebration banquet hall with dozens of Gu kin; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['banquet table', 'wine cups']. Depict this narration wordlessly through expression and gaze: Aur tabhi darwaza khula — ek ladki andar daudi, seedha Tianwei ke paas!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch155_s33",
+      "image_path": "scenes/ch155_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 190,
+      "end_sec": 196,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Usne kaha — DADADA! Aapka pair... sach mein theek ho gaya?!",
+      "narration_hi": "Usne kaha — DADADA! Aapka pair... sach mein theek ho gaya?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Next day; the grand celebration banquet hall with dozens of Gu kin",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "banquet table",
+        "wine cups"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Next day; the grand celebration banquet hall with dozens of Gu kin; preserve the listed scene geography. over-the-shoulder; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['banquet table', 'wine cups']. Depict this narration wordlessly through expression and gaze: Usne kaha — DADADA! Aapka pair... sach mein theek ho gaya?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch155_s34",
+      "image_path": "scenes/ch155_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 196,
+      "end_sec": 201,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Qingyu boli — aur mujhe bataya bhi nahi?! Main... main last one thi kya?!",
+      "narration_hi": "Qingyu boli — aur mujhe bataya bhi nahi?! Main... main last one thi kya?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "Next day; the grand celebration banquet hall with dozens of Gu kin",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "banquet table",
+        "wine cups"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Next day; the grand celebration banquet hall with dozens of Gu kin; preserve the listed scene geography. detail insert; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['banquet table', 'wine cups']. Depict this narration wordlessly through expression and gaze: Qingyu boli — aur mujhe bataya bhi nahi?! Main... main last one thi kya?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch155_s35",
+      "image_path": "scenes/ch155_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 201,
+      "end_sec": 207,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne kaha — nahi nahi! Tum... tum to pehli thi! Sabse pehle tumhe hi pata chala!",
+      "narration_hi": "Tianwei ne kaha — nahi nahi! Tum... tum to pehli thi! Sabse pehle tumhe hi pata chala!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "Qingyu bursting in; grandfather-granddaughter reunion at the main table",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "Qingyu's arrival"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu bursting in; grandfather-granddaughter reunion at the main table; preserve the listed scene geography. establishing wide; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: [\"Qingyu's arrival\"]. Depict this narration wordlessly through expression and gaze: Tianwei ne kaha — nahi nahi! Tum... tum to pehli thi! Sabse pehle tumhe hi pata chala!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch155_s36",
+      "image_path": "scenes/ch155_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 207,
+      "end_sec": 214,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Phir uski nazar main table par gayi — aur wahan... ek ajeeb sa ladka baitha tha.",
+      "narration_hi": "Phir uski nazar main table par gayi — aur wahan... ek ajeeb sa ladka baitha tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "Qingyu bursting in; grandfather-granddaughter reunion at the main table",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "Qingyu's arrival"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu bursting in; grandfather-granddaughter reunion at the main table; preserve the listed scene geography. medium two-shot; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: [\"Qingyu's arrival\"]. Depict this narration wordlessly through expression and gaze: Phir uski nazar main table par gayi — aur wahan... ek ajeeb sa ladka baitha tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch155_s37",
+      "image_path": "scenes/ch155_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 214,
+      "end_sec": 221,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Usne pucha — dada... wo kaun hai? Hamare saath kyun baitha hai?",
+      "narration_hi": "Usne pucha — dada... wo kaun hai? Hamare saath kyun baitha hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "Qingyu bursting in; grandfather-granddaughter reunion at the main table",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "Qingyu's arrival"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu bursting in; grandfather-granddaughter reunion at the main table; preserve the listed scene geography. close reaction; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: [\"Qingyu's arrival\"]. Depict this narration wordlessly through expression and gaze: Usne pucha — dada... wo kaun hai? Hamare saath kyun baitha hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch155_s38",
+      "image_path": "scenes/ch155_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 221,
+      "end_sec": 226,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne kaha — wo? Wo... Gu parivar ka bhaagya hai.",
+      "narration_hi": "Tianwei ne kaha — wo? Wo... Gu parivar ka bhaagya hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Qingyu bursting in; grandfather-granddaughter reunion at the main table",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "Qingyu's arrival"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu bursting in; grandfather-granddaughter reunion at the main table; preserve the listed scene geography. over-the-shoulder; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: [\"Qingyu's arrival\"]. Depict this narration wordlessly through expression and gaze: Tianwei ne kaha — wo? Wo... Gu parivar ka bhaagya hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch155_s39",
+      "image_path": "scenes/ch155_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 226,
+      "end_sec": 231,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne kaha — wo... hamari bahu... ka bhai hai. Yaani... hamara damaad.",
+      "narration_hi": "Pingsheng ne kaha — wo... hamari bahu... ka bhai hai. Yaani... hamara damaad.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "Qingyu bursting in; grandfather-granddaughter reunion at the main table",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "Qingyu's arrival"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu bursting in; grandfather-granddaughter reunion at the main table; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: [\"Qingyu's arrival\"]. Depict this narration wordlessly through expression and gaze: Pingsheng ne kaha — wo... hamari bahu... ka bhai hai. Yaani... hamara damaad.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch155_s40",
+      "image_path": "scenes/ch155_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 231,
+      "end_sec": 237,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Qingyu cheekha — DAMAAD?! Hamara... damaad?!",
+      "narration_hi": "Qingyu cheekha — DAMAAD?! Hamara... damaad?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "The whispered corner: Pingsheng explaining who Xun really is",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "whispered corner"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The whispered corner: Pingsheng explaining who Xun really is; preserve the listed scene geography. establishing wide; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['whispered corner']. Depict this narration wordlessly through expression and gaze: Qingyu cheekha — DAMAAD?! Hamara... damaad?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch155_s41",
+      "image_path": "scenes/ch155_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 237,
+      "end_sec": 240,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Qingyu ka chehra laal — par... par wo to... mere jaisa hi lagta hai!",
+      "narration_hi": "Qingyu ka chehra laal — par... par wo to... mere jaisa hi lagta hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "The whispered corner: Pingsheng explaining who Xun really is",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "whispered corner"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The whispered corner: Pingsheng explaining who Xun really is; preserve the listed scene geography. medium two-shot; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['whispered corner']. Depict this narration wordlessly through expression and gaze: Qingyu ka chehra laal — par... par wo to... mere jaisa hi lagta hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch155_s42",
+      "image_path": "scenes/ch155_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 240,
+      "end_sec": 246,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Usne dheere se kaha — itna cute... agar wo mera... object hota... to...",
+      "narration_hi": "Usne dheere se kaha — itna cute... agar wo mera... object hota... to...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "The whispered corner: Pingsheng explaining who Xun really is",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "whispered corner"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The whispered corner: Pingsheng explaining who Xun really is; preserve the listed scene geography. close reaction; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['whispered corner']. Depict this narration wordlessly through expression and gaze: Usne dheere se kaha — itna cute... agar wo mera... object hota... to.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch155_s43",
+      "image_path": "scenes/ch155_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 246,
+      "end_sec": 252,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Aur Pingsheng ne jo bhi pi raha tha... wo seedha uske chehre par!",
+      "narration_hi": "Aur Pingsheng ne jo bhi pi raha tha... wo seedha uske chehre par!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "The whispered corner: Pingsheng explaining who Xun really is",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "whispered corner"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The whispered corner: Pingsheng explaining who Xun really is; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['whispered corner']. Depict this narration wordlessly through expression and gaze: Aur Pingsheng ne jo bhi pi raha tha... wo seedha uske chehre par!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch155_s44",
+      "image_path": "scenes/ch155_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 252,
+      "end_sec": 258,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng cheekha — KYA?! TU... USKO... OBJECT?!",
+      "narration_hi": "Pingsheng cheekha — KYA?! TU... USKO... OBJECT?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "The whispered corner: Pingsheng explaining who Xun really is",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "whispered corner"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The whispered corner: Pingsheng explaining who Xun really is; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['whispered corner']. Depict this narration wordlessly through expression and gaze: Pingsheng cheekha — KYA?! TU... USKO... OBJECT?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch155_s45",
+      "image_path": "scenes/ch155_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 258,
+      "end_sec": 261,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Qingyu ne apna munh dhakha — main... main kuchh nahi kaha! Aapne suna galat!",
+      "narration_hi": "Qingyu ne apna munh dhakha — main... main kuchh nahi kaha! Aapne suna galat!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "establishing wide",
+      "geography": "Qingyu's blush and Pingsheng's wine spray; banquet chaos",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sprayed wine"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu's blush and Pingsheng's wine spray; banquet chaos; preserve the listed scene geography. establishing wide; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sprayed wine']. Depict this narration wordlessly through expression and gaze: Qingyu ne apna munh dhakha — main... main kuchh nahi kaha! Aapne suna galat!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch155_s46",
+      "image_path": "scenes/ch155_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 261,
+      "end_sec": 267,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei hasa — aur mujhe laga tha... wo sirf mera damaad hai... par ab... ab to aur bhi mazedaar ho gaya!",
+      "narration_hi": "Tianwei hasa — aur mujhe laga tha... wo sirf mera damaad hai... par ab... ab to aur bhi mazedaar ho gaya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "medium two-shot",
+      "geography": "Qingyu's blush and Pingsheng's wine spray; banquet chaos",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "sprayed wine"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu's blush and Pingsheng's wine spray; banquet chaos; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['sprayed wine']. Depict this narration wordlessly through expression and gaze: Tianwei hasa — aur mujhe laga tha... wo sirf mera damaad hai... par ab... ab to aur bhi mazedaar ho gaya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch155_s47",
+      "image_path": "scenes/ch155_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 267,
+      "end_sec": 276,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "gu_qingyu"
+      ],
+      "action": "Qingyu ne apni aankhein band ki — aur socha... agar ye sach ho... to kya... kya main khush hoongi?",
+      "narration_hi": "Qingyu ne apni aankhein band ki — aur socha... agar ye sach ho... to kya... kya main khush hoongi?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "close reaction",
+      "geography": "Qingyu's blush and Pingsheng's wine spray; banquet chaos",
+      "positions": {
+        "gu_qingyu": "center"
+      },
+      "outfits": {
+        "gu_qingyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sprayed wine"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu's blush and Pingsheng's wine spray; banquet chaos; preserve the listed scene geography. close reaction; show only gu_qingyu; positions {\"gu_qingyu\": \"center\"}. Identity/wardrobe locks: gu_qingyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sprayed wine']. Depict this narration wordlessly through expression and gaze: Qingyu ne apni aankhein band ki — aur socha... agar ye sach ho... to kya... kya main khush hoongi?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch155_s48",
+      "image_path": "scenes/ch155_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 276,
+      "end_sec": 284,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne kaha — bas karo! Aaj ka din... sirf celebration ke liye hai! Object wobject... baad mein!",
+      "narration_hi": "Pingsheng ne kaha — bas karo! Aaj ka din... sirf celebration ke liye hai! Object wobject... baad mein!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Qingyu's blush and Pingsheng's wine spray; banquet chaos",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sprayed wine"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu's blush and Pingsheng's wine spray; banquet chaos; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sprayed wine']. Depict this narration wordlessly through expression and gaze: Pingsheng ne kaha — bas karo! Aaj ka din... sirf celebration ke liye hai! Object wobject... baad mein!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch155_s49",
+      "image_path": "scenes/ch155_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 284,
+      "end_sec": 292,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne kaha — haan haan... baad mein. Abhi... khao, piyo, aur... apna naya pair dikhao!",
+      "narration_hi": "Tianwei ne kaha — haan haan... baad mein. Abhi... khao, piyo, aur... apna naya pair dikhao!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415004_2.html",
+      "camera": "detail insert",
+      "geography": "Qingyu's blush and Pingsheng's wine spray; banquet chaos",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": [
+        "sprayed wine"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Qingyu's blush and Pingsheng's wine spray; banquet chaos; preserve the listed scene geography. detail insert; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: ['sprayed wine']. Depict this narration wordlessly through expression and gaze: Tianwei ne kaha — haan haan... baad mein. Abhi... khao, piyo, aur... apna naya pair dikhao!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch155_s50",
+      "image_path": "scenes/ch155_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 292,
+      "end_sec": 299,
+      "target_duration_sec": 7
+    }
+  ]
+}

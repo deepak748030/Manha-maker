@@ -1,0 +1,1522 @@
+{
+  "chapter": 130,
+  "title": "Zabardasti Shaadi, Nikaal, Shuyu Gir Padi!",
+  "source": [
+    "https://www.shuhaige.net/362440/125414957.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page (unofficial transcription); Hinglish adaptation for planning only.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 387,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Koi hai! Abhi le jaao badli ke liye — chahe behosh karke bhi kapda pehna do, warna tum sab ki naukri khatam!'",
+      "narration_hi": "'Koi hai! Abhi le jaao badli ke liye — chahe behosh karke bhi kapda pehna do, warna tum sab ki naukri khatam!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Tang ghar ka bada hall, shaadi ki tayyari",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "shaadi ka kapda, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ka bada hall, shaadi ki tayyari; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: shaadi ka kapda, kaamwaliyan. Depict this narration wordlessly through expression and gaze: 'Koi hai! Abhi le jaao badli ke liye — chahe behosh karke bhi kapda pehna do, warna tum sab ki naukri khatam!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch130_s01",
+      "image_path": "scenes/ch130_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 9,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Kaamwaliyan ghabraayi —",
+      "narration_hi": "Kaamwaliyan ghabraayi —",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Tang ghar ka bada hall, shaadi ki tayyari",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "shaadi ka kapda, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ka bada hall, shaadi ki tayyari; preserve the listed scene geography. medium two-shot; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: shaadi ka kapda, kaamwaliyan. Depict this narration wordlessly through expression and gaze: Kaamwaliyan ghabraayi —. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch130_s02",
+      "image_path": "scenes/ch130_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 9,
+      "end_sec": 12,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Tang mein jhaadu-broome ka kaam bahar se guna guna tha, aur Chengye Tang ka aadha sarfarosh... is baar baat serious thi.",
+      "narration_hi": "Tang mein jhaadu-broome ka kaam bahar se guna guna tha, aur Chengye Tang ka aadha sarfarosh... is baar baat serious thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Tang ghar ka bada hall, shaadi ki tayyari",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "shaadi ka kapda, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ka bada hall, shaadi ki tayyari; preserve the listed scene geography. close reaction; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: shaadi ka kapda, kaamwaliyan. Depict this narration wordlessly through expression and gaze: Tang mein jhaadu-broome ka kaam bahar se guna guna tha, aur Chengye Tang ka aadha sarfarosh... is baar baat serious thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch130_s03",
+      "image_path": "scenes/ch130_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 12,
+      "end_sec": 21,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Pehle yeh sab Shuyu ki baat maante the — ab ladki ko zor-zor se kamre mein kheencha: 'CHHODO! Maine kaha na nahi pehnungi!'",
+      "narration_hi": "Pehle yeh sab Shuyu ki baat maante the — ab ladki ko zor-zor se kamre mein kheencha: 'CHHODO! Maine kaha na nahi pehnungi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Tang ghar ka bada hall, shaadi ki tayyari",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "shaadi ka kapda, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ka bada hall, shaadi ki tayyari; preserve the listed scene geography. over-the-shoulder; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: shaadi ka kapda, kaamwaliyan. Depict this narration wordlessly through expression and gaze: Pehle yeh sab Shuyu ki baat maante the — ab ladki ko zor-zor se kamre mein kheencha: 'CHHODO! Maine kaha na nahi pehnungi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch130_s04",
+      "image_path": "scenes/ch130_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 21,
+      "end_sec": 31,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "'Miss, zid na karo — warna zabardasti karni padegi. Chup-chaap maan lo, Doosre Mahashay ko gussa mat do.'",
+      "narration_hi": "'Miss, zid na karo — warna zabardasti karni padegi. Chup-chaap maan lo, Doosre Mahashay ko gussa mat do.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Tang ghar ka bada hall, shaadi ki tayyari",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "shaadi ka kapda, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Tang ghar ka bada hall, shaadi ki tayyari; preserve the listed scene geography. detail insert; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: shaadi ka kapda, kaamwaliyan. Depict this narration wordlessly through expression and gaze: 'Miss, zid na karo — warna zabardasti karni padegi. Chup-chaap maan lo, Doosre Mahashay ko gussa mat do.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch130_s05",
+      "image_path": "scenes/ch130_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 31,
+      "end_sec": 39,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Bees minute mein Shuyu ko neeche laaya gaya — laal Xiuhe shaadi ke kapde mein. Maquillage karne ki koshish ki, par zabardasti makeup = bhangar chehra — chhod diya.",
+      "narration_hi": "Bees minute mein Shuyu ko neeche laaya gaya — laal Xiuhe shaadi ke kapde mein. Maquillage karne ki koshish ki, par zabardasti makeup = bhangar chehra — chhod diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, Shuyu ko kheenchna",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ko kheenchna; preserve the listed scene geography. establishing wide; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, kaamwaliyan. Depict this narration wordlessly through expression and gaze: Bees minute mein Shuyu ko neeche laaya gaya — laal Xiuhe shaadi ke kapde mein. Maquillage karne ki koshish ki, par zabardasti makeup = bhangar chehra — chhod diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch130_s06",
+      "image_path": "scenes/ch130_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 39,
+      "end_sec": 51,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Par Shuyu ki khoobsurti itni thi ki bina makeup ke bhi",
+      "narration_hi": "Par Shuyu ki khoobsurti itni thi ki bina makeup ke bhi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, Shuyu ko kheenchna",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ko kheenchna; preserve the listed scene geography. medium two-shot; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, kaamwaliyan. Depict this narration wordlessly through expression and gaze: Par Shuyu ki khoobsurti itni thi ki bina makeup ke bhi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch130_s07",
+      "image_path": "scenes/ch130_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 51,
+      "end_sec": 56,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "laal Xiuhe mein koi alag hi roshni thi.",
+      "narration_hi": "laal Xiuhe mein koi alag hi roshni thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, Shuyu ko kheenchna",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ko kheenchna; preserve the listed scene geography. close reaction; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, kaamwaliyan. Depict this narration wordlessly through expression and gaze: laal Xiuhe mein koi alag hi roshni thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch130_s08",
+      "image_path": "scenes/ch130_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 56,
+      "end_sec": 60,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "liu_zhichuang"
+      ],
+      "action": "Liu ki aankhein phail gayi — tooti hui khoobsurti! Saalon se jo paane ka sapna tha, aaj woh apni biwi ban rahi thi — bheetar excitement udd rahi thi.",
+      "narration_hi": "Liu ki aankhein phail gayi — tooti hui khoobsurti! Saalon se jo paane ka sapna tha, aaj woh apni biwi ban rahi thi — bheetar excitement udd rahi thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, Shuyu ko kheenchna",
+      "positions": {
+        "liu_zhichuang": "center"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ko kheenchna; preserve the listed scene geography. over-the-shoulder; show only liu_zhichuang; positions {\"liu_zhichuang\": \"center\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, kaamwaliyan. Depict this narration wordlessly through expression and gaze: Liu ki aankhein phail gayi — tooti hui khoobsurti! Saalon se jo paane ka sapna tha, aaj woh apni biwi ban rahi thi — bheetar excitement udd rahi thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch130_s09",
+      "image_path": "scenes/ch130_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 60,
+      "end_sec": 72,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Purane Liu, Zhichuang — Tang ki haalat dekh li, shaadi dhang se nahi ho sakti. Ghar jaake jitna chaaho dawat do.",
+      "narration_hi": "'Purane Liu, Zhichuang — Tang ki haalat dekh li, shaadi dhang se nahi ho sakti. Ghar jaake jitna chaaho dawat do.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, Shuyu ko kheenchna",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, kaamwaliyan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ko kheenchna; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, kaamwaliyan. Depict this narration wordlessly through expression and gaze: 'Purane Liu, Zhichuang — Tang ki haalat dekh li, shaadi dhang se nahi ho sakti. Ghar jaake jitna chaaho dawat do.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch130_s10",
+      "image_path": "scenes/ch130_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 72,
+      "end_sec": 81,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "ABHI — DAARU!'",
+      "narration_hi": "ABHI — DAARU!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, laal Xiuhe mein Shuyu",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi ka kapda, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, laal Xiuhe mein Shuyu; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi ka kapda, hall. Depict this narration wordlessly through expression and gaze: ABHI — DAARU!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch130_s11",
+      "image_path": "scenes/ch130_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 81,
+      "end_sec": 84,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Zhichuang! Apni dulhan ko lekar mere saamne pyala bharo!' 'Ji... ji!",
+      "narration_hi": "'Zhichuang! Apni dulhan ko lekar mere saamne pyala bharo!' 'Ji... ji!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, laal Xiuhe mein Shuyu",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi ka kapda, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, laal Xiuhe mein Shuyu; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi ka kapda, hall. Depict this narration wordlessly through expression and gaze: 'Zhichuang! Apni dulhan ko lekar mere saamne pyala bharo!' 'Ji... ji!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch130_s12",
+      "image_path": "scenes/ch130_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 84,
+      "end_sec": 89,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "liu_zhichuang"
+      ],
+      "action": "Liu aage badha Shuyu ka haath pakadne — Shuyu ne zor se chhoda.",
+      "narration_hi": "Liu aage badha Shuyu ka haath pakadne — Shuyu ne zor se chhoda.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, laal Xiuhe mein Shuyu",
+      "positions": {
+        "liu_zhichuang": "center"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi ka kapda, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, laal Xiuhe mein Shuyu; preserve the listed scene geography. close reaction; show only liu_zhichuang; positions {\"liu_zhichuang\": \"center\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi ka kapda, hall. Depict this narration wordlessly through expression and gaze: Liu aage badha Shuyu ka haath pakadne — Shuyu ne zor se chhoda.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch130_s13",
+      "image_path": "scenes/ch130_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 89,
+      "end_sec": 95,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "liu_zhichuang"
+      ],
+      "action": "Chengye ne aankh ishaara ki, aur kaamwaliyan ne dono ko pakad kar toast ke liye khada kar diya.",
+      "narration_hi": "Chengye ne aankh ishaara ki, aur kaamwaliyan ne dono ko pakad kar toast ke liye khada kar diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, laal Xiuhe mein Shuyu",
+      "positions": {
+        "liu_zhichuang": "center"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi ka kapda, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, laal Xiuhe mein Shuyu; preserve the listed scene geography. over-the-shoulder; show only liu_zhichuang; positions {\"liu_zhichuang\": \"center\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi ka kapda, hall. Depict this narration wordlessly through expression and gaze: Chengye ne aankh ishaara ki, aur kaamwaliyan ne dono ko pakad kar toast ke liye khada kar diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch130_s14",
+      "image_path": "scenes/ch130_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 95,
+      "end_sec": 103,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "liu_zhichuang"
+      ],
+      "action": "Liu bhaar se bhola andar se chalaak — jaanta tha woh Tang ka damaad ban chuka hai. Seedha Chengye ko dekh kar bola: 'Papa!'",
+      "narration_hi": "Liu bhaar se bhola andar se chalaak — jaanta tha woh Tang ka damaad ban chuka hai. Seedha Chengye ko dekh kar bola: 'Papa!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, laal Xiuhe mein Shuyu",
+      "positions": {
+        "liu_zhichuang": "center"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi ka kapda, hall",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, laal Xiuhe mein Shuyu; preserve the listed scene geography. detail insert; show only liu_zhichuang; positions {\"liu_zhichuang\": \"center\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi ka kapda, hall. Depict this narration wordlessly through expression and gaze: Liu bhaar se bhola andar se chalaak — jaanta tha woh Tang ka damaad ban chuka hai. Seedha Chengye ko dekh kar bola: 'Papa!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch130_s15",
+      "image_path": "scenes/ch130_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 103,
+      "end_sec": 113,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Par Chengye ne sabke saamne yeh uphaad thukra diya: 'Mujhe Papa mat kaho — iss zindagi mein kabhi nahi!'",
+      "narration_hi": "Par Chengye ne sabke saamne yeh uphaad thukra diya: 'Mujhe Papa mat kaho — iss zindagi mein kabhi nahi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, Liu aur Shuyu ki toast",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peyala, sab log",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu aur Shuyu ki toast; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peyala, sab log. Depict this narration wordlessly through expression and gaze: Par Chengye ne sabke saamne yeh uphaad thukra diya: 'Mujhe Papa mat kaho — iss zindagi mein kabhi nahi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch130_s16",
+      "image_path": "scenes/ch130_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 113,
+      "end_sec": 121,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "liu_zhichuang",
+        "tang_chengye"
+      ],
+      "action": "Liu-parivar ke baap-bete chauk gaye, aur poore Tang log confuse: Shuyu ko neecha dikha rahe ho?",
+      "narration_hi": "Liu-parivar ke baap-bete chauk gaye, aur poore Tang log confuse: Shuyu ko neecha dikha rahe ho?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, Liu aur Shuyu ki toast",
+      "positions": {
+        "liu_zhichuang": "left",
+        "tang_chengye": "right"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peyala, sab log",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu aur Shuyu ki toast; preserve the listed scene geography. medium two-shot; show only liu_zhichuang, tang_chengye; positions {\"liu_zhichuang\": \"left\", \"tang_chengye\": \"right\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peyala, sab log. Depict this narration wordlessly through expression and gaze: Liu-parivar ke baap-bete chauk gaye, aur poore Tang log confuse: Shuyu ko neecha dikha rahe ho?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch130_s17",
+      "image_path": "scenes/ch130_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 121,
+      "end_sec": 128,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "liu_zhichuang",
+        "tang_chengye"
+      ],
+      "action": "Phir shaadi kyun?",
+      "narration_hi": "Phir shaadi kyun?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, Liu aur Shuyu ki toast",
+      "positions": {
+        "liu_zhichuang": "left",
+        "tang_chengye": "right"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peyala, sab log",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu aur Shuyu ki toast; preserve the listed scene geography. close reaction; show only liu_zhichuang, tang_chengye; positions {\"liu_zhichuang\": \"left\", \"tang_chengye\": \"right\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details; tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peyala, sab log. Depict this narration wordlessly through expression and gaze: Phir shaadi kyun?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch130_s18",
+      "image_path": "scenes/ch130_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 128,
+      "end_sec": 131,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye ka asli bomb: 'Zhichuang, main neecha nahi dikha raha. Asli baat — isi pal se main Shuyu se baap-beti ka rishta todta hoon, aur ailaan karta hoon ki woh Tang se hamesha ke liye nikaali gayi!'",
+      "narration_hi": "Chengye ka asli bomb: 'Zhichuang, main neecha nahi dikha raha. Asli baat — isi pal se main Shuyu se baap-beti ka rishta todta hoon, aur ailaan karta hoon ki woh Tang se hamesha ke liye nikaali gayi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, Liu aur Shuyu ki toast",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peyala, sab log",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu aur Shuyu ki toast; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peyala, sab log. Depict this narration wordlessly through expression and gaze: Chengye ka asli bomb: 'Zhichuang, main neecha nahi dikha raha. Asli baat — isi pal se main Shuyu se baap-beti ka rishta todta hoon, aur ailaan karta hoon ki woh Tang se hamesha ke liye nikaali gayi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch130_s19",
+      "image_path": "scenes/ch130_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 131,
+      "end_sec": 146,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Isliye Papa nahi kahne diya — kyunki ab woh meri beti nahi, woh ANATH hai! Aaj se woh TUMHARI Liu parivar ki hai — Tang se koi rishta nahi!'",
+      "narration_hi": "'Isliye Papa nahi kahne diya — kyunki ab woh meri beti nahi, woh ANATH hai! Aaj se woh TUMHARI Liu parivar ki hai — Tang se koi rishta nahi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, Liu aur Shuyu ki toast",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peyala, sab log",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu aur Shuyu ki toast; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peyala, sab log. Depict this narration wordlessly through expression and gaze: 'Isliye Papa nahi kahne diya — kyunki ab woh meri beti nahi, woh ANATH hai! Aaj se woh TUMHARI Liu parivar ki hai — Tang se koi rishta nahi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch130_s20",
+      "image_path": "scenes/ch130_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 146,
+      "end_sec": 158,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Yeh bijli giri — khud Tang walon ko yakeen nahi tha ki itna sakht ho jayenge.",
+      "narration_hi": "Yeh bijli giri — khud Tang walon ko yakeen nahi tha ki itna sakht ho jayenge.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, Chengye ka ailaan",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Chengye kursi par, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Chengye ka ailaan; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Chengye kursi par, bheed. Depict this narration wordlessly through expression and gaze: Yeh bijli giri — khud Tang walon ko yakeen nahi tha ki itna sakht ho jayenge.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch130_s21",
+      "image_path": "scenes/ch130_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 158,
+      "end_sec": 165,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Driver se shaadi kaafi thi, ab rishta bhi khatam? Raasta hi kaat diya!",
+      "narration_hi": "Driver se shaadi kaafi thi, ab rishta bhi khatam? Raasta hi kaat diya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, Chengye ka ailaan",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Chengye kursi par, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Chengye ka ailaan; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Chengye kursi par, bheed. Depict this narration wordlessly through expression and gaze: Driver se shaadi kaafi thi, ab rishta bhi khatam? Raasta hi kaat diya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch130_s22",
+      "image_path": "scenes/ch130_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 165,
+      "end_sec": 171,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Ab samajh aaya — yehi tha wajah: laal kapda aur toast...",
+      "narration_hi": "Ab samajh aaya — yehi tha wajah: laal kapda aur toast...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, Chengye ka ailaan",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Chengye kursi par, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Chengye ka ailaan; preserve the listed scene geography. close reaction; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Chengye kursi par, bheed. Depict this narration wordlessly through expression and gaze: Ab samajh aaya — yehi tha wajah: laal kapda aur toast.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch130_s23",
+      "image_path": "scenes/ch130_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 171,
+      "end_sec": 176,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "aakhri baar parivaar ki taraf se, aur ab rishta todne ki peyala.",
+      "narration_hi": "aakhri baar parivaar ki taraf se, aur ab rishta todne ki peyala.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, Chengye ka ailaan",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Chengye kursi par, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Chengye ka ailaan; preserve the listed scene geography. over-the-shoulder; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Chengye kursi par, bheed. Depict this narration wordlessly through expression and gaze: aakhri baar parivaar ki taraf se, aur ab rishta todne ki peyala.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch130_s24",
+      "image_path": "scenes/ch130_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 176,
+      "end_sec": 181,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Shuyu jade — phir andar se gussa udaya: 'Main Tang ki waris hoon! Shaadi ke baad bhi main TANG hoon!'",
+      "narration_hi": "Shuyu jade — phir andar se gussa udaya: 'Main Tang ki waris hoon! Shaadi ke baad bhi main TANG hoon!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, Chengye ka ailaan",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Chengye kursi par, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Chengye ka ailaan; preserve the listed scene geography. detail insert; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Chengye kursi par, bheed. Depict this narration wordlessly through expression and gaze: Shuyu jade — phir andar se gussa udaya: 'Main Tang ki waris hoon! Shaadi ke baad bhi main TANG hoon!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch130_s25",
+      "image_path": "scenes/ch130_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 181,
+      "end_sec": 190,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Toast ho chuka — ab tum Liu ki ho.' 'Bakwaas! Yeh purana riwaaz hai! Humne certificate nahi liya, pati-patni nahi bane!'",
+      "narration_hi": "'Toast ho chuka — ab tum Liu ki ho.' 'Bakwaas! Yeh purana riwaaz hai! Humne certificate nahi liya, pati-patni nahi bane!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, Shuyu ka virodh",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, laal kapda",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ka virodh; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, laal kapda. Depict this narration wordlessly through expression and gaze: 'Toast ho chuka — ab tum Liu ki ho.' 'Bakwaas! Yeh purana riwaaz hai! Humne certificate nahi liya, pati-patni nahi bane!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch130_s26",
+      "image_path": "scenes/ch130_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 190,
+      "end_sec": 199,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Do laal kitabein uske chehre par phenki gayi — kaanpte hue uthaya: 'SHAADI PATRA?! Yeh kaise?",
+      "narration_hi": "Do laal kitabein uske chehre par phenki gayi — kaanpte hue uthaya: 'SHAADI PATRA?! Yeh kaise?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, Shuyu ka virodh",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, laal kapda",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ka virodh; preserve the listed scene geography. medium two-shot; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, laal kapda. Depict this narration wordlessly through expression and gaze: Do laal kitabein uske chehre par phenki gayi — kaanpte hue uthaya: 'SHAADI PATRA?! Yeh kaise?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch130_s27",
+      "image_path": "scenes/ch130_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 199,
+      "end_sec": 206,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Maine toh kabhi register nahi kiya!'",
+      "narration_hi": "Maine toh kabhi register nahi kiya!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, Shuyu ka virodh",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, laal kapda",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ka virodh; preserve the listed scene geography. close reaction; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, laal kapda. Depict this narration wordlessly through expression and gaze: Maine toh kabhi register nahi kiya!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch130_s28",
+      "image_path": "scenes/ch130_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 206,
+      "end_sec": 209,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye kursi ki armrest par ungli patakta hue: 'Tang Jiangcheng ka number one parivar hai —",
+      "narration_hi": "Chengye kursi ki armrest par ungli patakta hue: 'Tang Jiangcheng ka number one parivar hai —",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, Shuyu ka virodh",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, laal kapda",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ka virodh; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, laal kapda. Depict this narration wordlessly through expression and gaze: Chengye kursi ki armrest par ungli patakta hue: 'Tang Jiangcheng ka number one parivar hai —. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch130_s29",
+      "image_path": "scenes/ch130_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 209,
+      "end_sec": 216,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "ek chhoti si certificate bhi nahi karwa sakta, toh is kursi par baithne ka kya haq?'",
+      "narration_hi": "ek chhoti si certificate bhi nahi karwa sakta, toh is kursi par baithne ka kya haq?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, Shuyu ka virodh",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu, laal kapda",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ka virodh; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu, laal kapda. Depict this narration wordlessly through expression and gaze: ek chhoti si certificate bhi nahi karwa sakta, toh is kursi par baithne ka kya haq?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch130_s30",
+      "image_path": "scenes/ch130_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 216,
+      "end_sec": 223,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Ab sach mein dar gaya — pichhli baar se bhi zyada. Papa is baar serious the! Tang ki beti hone ke bawajood ab raasta band tha.",
+      "narration_hi": "Ab sach mein dar gaya — pichhli baar se bhi zyada. Papa is baar serious the! Tang ki beti hone ke bawajood ab raasta band tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, shahi kitabein",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi patra, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, shahi kitabein; preserve the listed scene geography. establishing wide; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi patra, Shuyu. Depict this narration wordlessly through expression and gaze: Ab sach mein dar gaya — pichhli baar se bhi zyada. Papa is baar serious the! Tang ki beti hone ke bawajood ab raasta band tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch130_s31",
+      "image_path": "scenes/ch130_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 223,
+      "end_sec": 234,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Dono taanp hile — zor se Chengye ke paas gudiya-gudiya aayi, pair pakda: 'Papa, maine galti ki — nikalna mat! NIKALNA MAT!",
+      "narration_hi": "Dono taanp hile — zor se Chengye ke paas gudiya-gudiya aayi, pair pakda: 'Papa, maine galti ki — nikalna mat! NIKALNA MAT!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, shahi kitabein",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi patra, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, shahi kitabein; preserve the listed scene geography. medium two-shot; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi patra, Shuyu. Depict this narration wordlessly through expression and gaze: Dono taanp hile — zor se Chengye ke paas gudiya-gudiya aayi, pair pakda: 'Papa, maine galti ki — nikalna mat! NIKALNA MAT!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch130_s32",
+      "image_path": "scenes/ch130_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 234,
+      "end_sec": 243,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Miss, shobha rakho — ab main tumhara papa nahi, aur tumhari harkat maafi ke layak nahi.'",
+      "narration_hi": "'Miss, shobha rakho — ab main tumhara papa nahi, aur tumhari harkat maafi ke layak nahi.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, shahi kitabein",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi patra, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, shahi kitabein; preserve the listed scene geography. close reaction; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi patra, Shuyu. Depict this narration wordlessly through expression and gaze: 'Miss, shobha rakho — ab main tumhara papa nahi, aur tumhari harkat maafi ke layak nahi.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch130_s33",
+      "image_path": "scenes/ch130_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 243,
+      "end_sec": 250,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "'Nahi Papa! Main maan gayi! Liu parivar mein shaadi kar lungi — bas nikalna mat, main ab bhi TANG hoon! AB BHI TANG!'",
+      "narration_hi": "'Nahi Papa! Main maan gayi! Liu parivar mein shaadi kar lungi — bas nikalna mat, main ab bhi TANG hoon! AB BHI TANG!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, shahi kitabein",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi patra, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, shahi kitabein; preserve the listed scene geography. over-the-shoulder; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi patra, Shuyu. Depict this narration wordlessly through expression and gaze: 'Nahi Papa! Main maan gayi! Liu parivar mein shaadi kar lungi — bas nikalna mat, main ab bhi TANG hoon! AB BHI TANG!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch130_s34",
+      "image_path": "scenes/ch130_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 250,
+      "end_sec": 260,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Liu Zhichuang! Apni biwi ko le jaao, acha jeena. Yaad rakh — apni biwi ko sambhalo, jahan uska aana mana hai wahan mat laana.'",
+      "narration_hi": "'Liu Zhichuang! Apni biwi ko le jaao, acha jeena. Yaad rakh — apni biwi ko sambhalo, jahan uska aana mana hai wahan mat laana.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, shahi kitabein",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "laal shaadi patra, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, shahi kitabein; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: laal shaadi patra, Shuyu. Depict this narration wordlessly through expression and gaze: 'Liu Zhichuang! Apni biwi ko le jaao, acha jeena. Yaad rakh — apni biwi ko sambhalo, jahan uska aana mana hai wahan mat laana.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch130_s35",
+      "image_path": "scenes/ch130_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 260,
+      "end_sec": 270,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "liu_zhichuang"
+      ],
+      "action": "'Ji ji Tang chacha! Main Shuyu ko gaon le jaunga, Jiangcheng mein qadam bhi nahi rakhega!'",
+      "narration_hi": "'Ji ji Tang chacha! Main Shuyu ko gaon le jaunga, Jiangcheng mein qadam bhi nahi rakhega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, Shuyu ki ilteja",
+      "positions": {
+        "liu_zhichuang": "center"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu zameen par, Chengye",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ki ilteja; preserve the listed scene geography. establishing wide; show only liu_zhichuang; positions {\"liu_zhichuang\": \"center\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu zameen par, Chengye. Depict this narration wordlessly through expression and gaze: 'Ji ji Tang chacha! Main Shuyu ko gaon le jaunga, Jiangcheng mein qadam bhi nahi rakhega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch130_s36",
+      "image_path": "scenes/ch130_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 270,
+      "end_sec": 277,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "'Nahi Papa, maine galti ki, galti ki...' — cheekhti rahi par kisi ne nahi suna.",
+      "narration_hi": "'Nahi Papa, maine galti ki, galti ki...' — cheekhti rahi par kisi ne nahi suna.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, Shuyu ki ilteja",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu zameen par, Chengye",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ki ilteja; preserve the listed scene geography. medium two-shot; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu zameen par, Chengye. Depict this narration wordlessly through expression and gaze: 'Nahi Papa, maine galti ki, galti ki...' — cheekhti rahi par kisi ne nahi suna.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch130_s37",
+      "image_path": "scenes/ch130_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 277,
+      "end_sec": 284,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "liu_zhichuang"
+      ],
+      "action": "'Papa... socho mat, jaldi pakdo!' 'Haan haan!' — Liu ke papa ne bhi jaldi se Shuyu ka doosra pakda.",
+      "narration_hi": "'Papa... socho mat, jaldi pakdo!' 'Haan haan!' — Liu ke papa ne bhi jaldi se Shuyu ka doosra pakda.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, Shuyu ki ilteja",
+      "positions": {
+        "liu_zhichuang": "center"
+      },
+      "outfits": {
+        "liu_zhichuang": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu zameen par, Chengye",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ki ilteja; preserve the listed scene geography. close reaction; show only liu_zhichuang; positions {\"liu_zhichuang\": \"center\"}. Identity/wardrobe locks: liu_zhichuang: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu zameen par, Chengye. Depict this narration wordlessly through expression and gaze: 'Papa... socho mat, jaldi pakdo!' 'Haan haan!' — Liu ke papa ne bhi jaldi se Shuyu ka doosra pakda.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch130_s38",
+      "image_path": "scenes/ch130_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 284,
+      "end_sec": 292,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "Jis Shuyu ki ek waqt ka garv tha, usse Liu-parivar le ja raha tha — cheekhein poore hall mein goonj rahi thin.",
+      "narration_hi": "Jis Shuyu ki ek waqt ka garv tha, usse Liu-parivar le ja raha tha — cheekhein poore hall mein goonj rahi thin.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, Shuyu ki ilteja",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu zameen par, Chengye",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ki ilteja; preserve the listed scene geography. over-the-shoulder; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu zameen par, Chengye. Depict this narration wordlessly through expression and gaze: Jis Shuyu ki ek waqt ka garv tha, usse Liu-parivar le ja raha tha — cheekhein poore hall mein goonj rahi thin.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch130_s39",
+      "image_path": "scenes/ch130_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 292,
+      "end_sec": 301,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Tang mein buzurg ke baad doosra number — kai log naraz the par himmat nahi ki poochhein.",
+      "narration_hi": "Tang mein buzurg ke baad doosra number — kai log naraz the par himmat nahi ki poochhein.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, Shuyu ki ilteja",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shuyu zameen par, Chengye",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Shuyu ki ilteja; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shuyu zameen par, Chengye. Depict this narration wordlessly through expression and gaze: Tang mein buzurg ke baad doosra number — kai log naraz the par himmat nahi ki poochhein.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch130_s40",
+      "image_path": "scenes/ch130_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 301,
+      "end_sec": 308,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye ki thandi nazar ab ghusse par —",
+      "narration_hi": "Chengye ki thandi nazar ab ghusse par —",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall, Liu parivar le jaata hua",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Liu aur uske papa, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu parivar le jaata hua; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Liu aur uske papa, Shuyu. Depict this narration wordlessly through expression and gaze: Chengye ki thandi nazar ab ghusse par —. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch130_s41",
+      "image_path": "scenes/ch130_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 308,
+      "end_sec": 312,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Tang ke teesre number par khade Tang Liye couple ka jism kaanp gaya.",
+      "narration_hi": "Tang ke teesre number par khade Tang Liye couple ka jism kaanp gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall, Liu parivar le jaata hua",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Liu aur uske papa, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu parivar le jaata hua; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Liu aur uske papa, Shuyu. Depict this narration wordlessly through expression and gaze: Tang ke teesre number par khade Tang Liye couple ka jism kaanp gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch130_s42",
+      "image_path": "scenes/ch130_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 312,
+      "end_sec": 318,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "tang_liye"
+      ],
+      "action": "Liye aur uski biwi saans mein: achha hua doosre bhai ne kuch nahi kaha... aur achha hua unka beta pehle hi bhaag gaya.",
+      "narration_hi": "Liye aur uski biwi saans mein: achha hua doosre bhai ne kuch nahi kaha... aur achha hua unka beta pehle hi bhaag gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall, Liu parivar le jaata hua",
+      "positions": {
+        "tang_liye": "center"
+      },
+      "outfits": {
+        "tang_liye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Liu aur uske papa, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu parivar le jaata hua; preserve the listed scene geography. close reaction; show only tang_liye; positions {\"tang_liye\": \"center\"}. Identity/wardrobe locks: tang_liye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Liu aur uske papa, Shuyu. Depict this narration wordlessly through expression and gaze: Liye aur uski biwi saans mein: achha hua doosre bhai ne kuch nahi kaha... aur achha hua unka beta pehle hi bhaag gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch130_s43",
+      "image_path": "scenes/ch130_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 318,
+      "end_sec": 328,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "tang_liye"
+      ],
+      "action": "Socha: Liu Zhichuang toh badi university ka graduate hai — agar apna beta bhi kisi aisi ko pakad leta toh...nautanki-wali jaisi bahu! Wakanda mein sher-bagh se ladna isse behtar tha!",
+      "narration_hi": "Socha: Liu Zhichuang toh badi university ka graduate hai — agar apna beta bhi kisi aisi ko pakad leta toh...nautanki-wali jaisi bahu! Wakanda mein sher-bagh se ladna isse behtar tha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall, Liu parivar le jaata hua",
+      "positions": {
+        "tang_liye": "center"
+      },
+      "outfits": {
+        "tang_liye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Liu aur uske papa, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu parivar le jaata hua; preserve the listed scene geography. over-the-shoulder; show only tang_liye; positions {\"tang_liye\": \"center\"}. Identity/wardrobe locks: tang_liye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Liu aur uske papa, Shuyu. Depict this narration wordlessly through expression and gaze: Socha: Liu Zhichuang toh badi university ka graduate hai — agar apna beta bhi kisi aisi ko pakad leta toh...nautanki-wali jaisi bahu! Wakanda mein sher-bagh se ladna isse behtar tha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch130_s44",
+      "image_path": "scenes/ch130_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 328,
+      "end_sec": 340,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "[Gossip] 'Kya? Shuyu sach mein shaadi ho gayi? Aur Tang se nikaali bhi?!",
+      "narration_hi": "[Gossip] 'Kya? Shuyu sach mein shaadi ho gayi? Aur Tang se nikaali bhi?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall, Liu parivar le jaata hua",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Liu aur uske papa, Shuyu",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall, Liu parivar le jaata hua; preserve the listed scene geography. detail insert; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Liu aur uske papa, Shuyu. Depict this narration wordlessly through expression and gaze: [Gossip] 'Kya? Shuyu sach mein shaadi ho gayi? Aur Tang se nikaali bhi?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch130_s45",
+      "image_path": "scenes/ch130_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 340,
+      "end_sec": 346,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Haan — Doosre Tang bhai ne sabke saamne gawahi di aur rishta tod diya. Ladki ke bina wapas Tang...",
+      "narration_hi": "'Haan — Doosre Tang bhai ne sabke saamne gawahi di aur rishta tod diya. Ladki ke bina wapas Tang...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "establishing wide",
+      "geography": "Hall ke bahar, gossip aur Shauun",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehman, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall ke bahar, gossip aur Shauun; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehman, Shauun. Depict this narration wordlessly through expression and gaze: 'Haan — Doosre Tang bhai ne sabke saamne gawahi di aur rishta tod diya. Ladki ke bina wapas Tang.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch130_s46",
+      "image_path": "scenes/ch130_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 346,
+      "end_sec": 354,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "ab zindagi bhar sadhogi.'",
+      "narration_hi": "ab zindagi bhar sadhogi.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "medium two-shot",
+      "geography": "Hall ke bahar, gossip aur Shauun",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehman, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall ke bahar, gossip aur Shauun; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehman, Shauun. Depict this narration wordlessly through expression and gaze: ab zindagi bhar sadhogi.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch130_s47",
+      "image_path": "scenes/ch130_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 354,
+      "end_sec": 357,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "tang_shuyu"
+      ],
+      "action": "'Uff... khud ki galti! Par yeh Tang doosra toh shikander hai — beti ko bhi diya, impress!",
+      "narration_hi": "'Uff... khud ki galti! Par yeh Tang doosra toh shikander hai — beti ko bhi diya, impress!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "close reaction",
+      "geography": "Hall ke bahar, gossip aur Shauun",
+      "positions": {
+        "tang_shuyu": "center"
+      },
+      "outfits": {
+        "tang_shuyu": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehman, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall ke bahar, gossip aur Shauun; preserve the listed scene geography. close reaction; show only tang_shuyu; positions {\"tang_shuyu\": \"center\"}. Identity/wardrobe locks: tang_shuyu: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehman, Shauun. Depict this narration wordlessly through expression and gaze: 'Uff... khud ki galti! Par yeh Tang doosra toh shikander hai — beti ko bhi diya, impress!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch130_s48",
+      "image_path": "scenes/ch130_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 357,
+      "end_sec": 364,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_shanhe"
+      ],
+      "action": "'Majboori thi — baap aur beti, dono taraf se ek galti thi, aur galti wale ko hi chhodna pada. Par chhote Shauun bhai — tum fikar mat karna, yeh tumhare upar koi asar nahi.'",
+      "narration_hi": "'Majboori thi — baap aur beti, dono taraf se ek galti thi, aur galti wale ko hi chhodna pada. Par chhote Shauun bhai — tum fikar mat karna, yeh tumhare upar koi asar nahi.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hall ke bahar, gossip aur Shauun",
+      "positions": {
+        "tang_shanhe": "center"
+      },
+      "outfits": {
+        "tang_shanhe": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "mehman, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall ke bahar, gossip aur Shauun; preserve the listed scene geography. over-the-shoulder; show only tang_shanhe; positions {\"tang_shanhe\": \"center\"}. Identity/wardrobe locks: tang_shanhe: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: mehman, Shauun. Depict this narration wordlessly through expression and gaze: 'Majboori thi — baap aur beti, dono taraf se ek galti thi, aur galti wale ko hi chhodna pada. Par chhote Shauun bhai — tum fikar mat karna, yeh tumhare upar koi asar nahi.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch130_s49",
+      "image_path": "scenes/ch130_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 364,
+      "end_sec": 378,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Shauun ki bhaun uthi: 'Fikar? Yeh toh mujhse koi lena-dena hi nahi! Main khud par arop lene ki aadat nahi rakhta!'",
+      "narration_hi": "Shauun ki bhaun uthi: 'Fikar? Yeh toh mujhse koi lena-dena hi nahi! Main khud par arop lene ki aadat nahi rakhta!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414957.html",
+      "camera": "detail insert",
+      "geography": "Hall ke bahar, gossip aur Shauun",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "mehman, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hall ke bahar, gossip aur Shauun; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: mehman, Shauun. Depict this narration wordlessly through expression and gaze: Shauun ki bhaun uthi: 'Fikar? Yeh toh mujhse koi lena-dena hi nahi! Main khud par arop lene ki aadat nahi rakhta!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch130_s50",
+      "image_path": "scenes/ch130_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 378,
+      "end_sec": 387,
+      "target_duration_sec": 9
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+ "chapter": 156,
+ "title": "Tumhe Usse Uncle Bolna Hai!",
+ "source": [
+  "https://www.shuhaige.net/362440/125415006.html",
+  "https://www.shuhaige.net/362440/125415006_2.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415006.html",
+ "design": "At the Gu banquet, Qingyu keeps misunderstanding Xun as her arranged match until Pingsheng clamps a hand over her mouth: the young man is her aunt's, not hers — and from now on she must call him Uncle. The family jokes that second-uncle Haibo 'went to Africa to wrestle lions over mines.' Xun, watching the nonsense, tells Qingwan he likes a mature, understanding type — exactly like her — leaving her silent. Evening: Xun comes home to the sofa-row of sisters, where Bainian instantly mocks the 'night-raider' and reenacts his midnight entry into Wanqing's room with fake sobs about her ruined innocence.",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Gu banquet main table; Qingyu leaning toward Xun with hopeful eyes",
+   "props": [
+    "banquet table",
+    "wine cups"
+   ]
+  },
+  {
+   "geography": "Pingsheng's hand clamping Qingyu's mouth mid-sentence",
+   "props": [
+    "covering hand"
+   ]
+  },
+  {
+   "geography": "The whisper explanation: aunt's match, not yours",
+   "props": [
+    "hushed voices"
+   ]
+  },
+  {
+   "geography": "Qingyu's shock: aunt marrying someone so young",
+   "props": [
+    "shocked face"
+   ]
+  },
+  {
+   "geography": "The 'call him Uncle' decree; Qingyu's mortification",
+   "props": [
+    "pointing finger"
+   ]
+  },
+  {
+   "geography": "The Haibo joke corner: Africa, lions, mines",
+   "props": [
+    "family laughter"
+   ]
+  },
+  {
+   "geography": "Xun and Qingwan's quiet exchange at table's edge",
+   "props": [
+    "side conversation"
+   ]
+  },
+  {
+   "geography": "Qingwan's silent reaction to Xun's 'type' confession",
+   "props": [
+    "frozen Qingwan"
+   ]
+  },
+  {
+   "geography": "Evening; Su house living room sofa-row of sisters awaiting Xun",
+   "props": [
+    "home sofa",
+    "evening lamp"
+   ]
+  },
+  {
+   "geography": "Bainian's theatrical reenactment of the night raid",
+   "props": [
+    "dramatic gestures"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ki aankhein Xun par thi — ye ladka kya sach mein... uske liye laya gaya hai?"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Uski nazar main table par thi — itna handsome, aur humare saath baitha... pakka mera hi object hoga!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne dekha — aur turant haath badhaya — chup! Kuchh bolna mat!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ki aankhein phati — papa! Aapne mere munh par haath kyun diya?!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne whisper kiya — sun! Jo ladka tu dekh rahi hai... wo tere liye NAHI hai!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu boli — matlab... wo kisi aur ka... object hai?"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — haan. Wo... teri chhoti bua ka hai."
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ki aawaz cheekh uthi — CHHOTI BUAA?! Bua... itne young ke saath?!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — haan. Aur ab se... tujhe use UNCLE bolna hai."
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ka chehra laal — UNCLE? Main use... uncle bolungi? Wo to mere jaisa hi hai!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — haan, Uncle. Har baar jab bhi baat karo... Uncle hi."
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ne apna munh dhakha — meri zubaan ye nahi maan rahi... itni chhoti si umar mein uncle!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei hasa — chalo, ek naya uncle mil gaya! Ab aur bhi mazedaar ho jayega!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — aur yaad rakh: uske saamne tune kuchh galat kiya... to main dekh loonga!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu boli — nahi nahi papa! Main kuchh nahi karungi... bas... bas dekhungi!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tabhi kisi ne pucha — aur chhote bhai Haibo? Aaj kyun nahi aaye?"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne kaha — wo Africa gaya hai. Lion se ladne... aur khadaan lene."
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng hasa — usne kaha usko jungle pasand hai — wahan koi use Uncle nahi bolta!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu hasi — matlab wo ab bhi... wahi ka wahi hai?"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne kaha — haan, par uska pair ab theek hai — to ab wo aur bhi zyada daudega!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun door se sab dekh raha tha — ye Gu parivar... kitna mazedaar hai!"
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan paas aayi — chhote bhaiya... aaj aap bahut shaant lag rahe ho."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun muskura — bas soch raha tha ki... ye sab kitna normal hai. Aur ye normal... mujhe pasand aa raha hai."
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan boli — normal? Ye to hamari zindagi hai... aur aaj ye zindagi... pehli baar poori lag rahi hai."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — pata nahi... par aaj mujhe lagta hai ki main... yahan theek hoon."
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan muskura — chhote bhaiya, jab chaaho tab aa jaana — darwaza hamesha khula hai."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — hamesha? Hamesha bahut lamba samay hai didi... par aaj ke liye... theek hai."
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan muskura — to kam se kam aaj... yahan ruko. Kal ki baat kal karenge."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — theek hai. Par ek baat yaad rakhna: agar kisi ko Uncle bolna ho... to pehle mujhse poochhna."
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan hasi — Uncle? Ye kyun?"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — Uncle bolna bahut mushkil hai... aur main mushkil kaam nahi karta. Main hamesha chhota bhaiya rahunga."
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan ka dil khush — usne socha: agar ye pal hamesha ke liye ruk jaaye... to shayad... uski zindagi bhi ruk jaaye."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Shaam ko Xun ghar aaya — darwaza khola, aur andar ek ajeeb si shaanti mili."
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Sofa par teenon behnein baithi theen — aur teenon ki nazar... seedha uspar thi."
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian muskura — ohho! Hamare raat ke hamle wale... ghar aa gaye!"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian ne taang khinchi — raat ko kisi aur ke kamre mein ghusna... ye to koi aam aadmi nahi karta!"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Usne drama shuru kiya — didi log! Dekho! Ye kal raat... chupke se... mere kamre mein...!"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing cheekha — PAGAL! Tera kamra nahi... MERA kamra tha! Aur wo... galat kamre mein chala gaya tha!"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ne gardan mudi — aur tumne use bheja kyun nahi?"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing boli — bheja! Maine kaha nahi! Par wo... wo nahi maana!"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian phir se rone lagi — aur meri izzat? Main to bas apna bistar theek kar rahi thi... aur usne... meri innocence!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — ruk! Tera 'innocence' kya hai? Aur bistar theek karne ka... matlab?"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian boli — matlab main wahan so gayi thi! Aur subah uthti to sach mein sharm aati!"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ne kaha — to ab se darwaza andar se lock karo. Dono kamron ka."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ka chehra laal — uski nazar Xun par gayi, dono ki nazar mili... aur dono ne alag dekh liya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun muskura — theek hai, lock karo. Par yaad rakhna... lock hamesha ka nahi hota."
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian ne kaha — dekha! Ye abhi se bol raha hai! Kal ko wo seedha tod dega!"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ne kaha — chup! Aur chhote bhai... raat ko kisi ke kamre mein nahi. Ye rule hai."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — theek hai didi... par kal raat... mera plan cancel nahi hoga."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ka dil zor se dhadka — usne socha: ye ladka sach mein kuchh karne wala hai... aur wo chahti bhi hai ki wo kare."
+  }
+ ]
+}

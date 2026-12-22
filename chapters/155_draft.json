@@ -1,0 +1,377 @@
+{
+ "chapter": 155,
+ "title": "Meri Object Bhi Chalega",
+ "source": [
+  "https://www.shuhaige.net/362440/125415004.html",
+  "https://www.shuhaige.net/362440/125415004_2.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415004.html",
+ "design": "At the Gu estate, Xun 'tests' old man Tianwei's healed leg by making him jump down a twenty-step staircase — the old man tumbles, lands kneeling before his children, and a furious chase-and-slap comedy follows when Pingsheng jokes about it. Qingwan tears up watching her father whole again; Tianwei realizes he can run, and repays his son's teasing with a resounding slap mid-hug. Next day's celebration banquet brings Gu Qingyu racing home to the news — she spots Xun at the main table, hears he's the family's future son-in-law, and blushes: 'he's cute... as my object he wouldn't be bad.' Pingsheng sprays his wine.",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Gu estate staircase, twenty-plus steps; Xun standing at top, Tianwei at the edge",
+   "props": [
+    "long staircase",
+    "handrail"
+   ]
+  },
+  {
+   "geography": "The tumble: Tianwei stumbling down steps toward his children",
+   "props": [
+    "stumbling old man"
+   ]
+  },
+  {
+   "geography": "The landing; Tianwei kneeling before Pingsheng and Qingwan; awkward silence",
+   "props": [
+    "landing floor"
+   ]
+  },
+  {
+   "geography": "The chase: Tianwei chasing Pingsheng across the hall, slapping mid-run",
+   "props": [
+    "chase across hall"
+   ]
+  },
+  {
+   "geography": "Qingwan's tears; Xun handing her a tissue",
+   "props": [
+    "tissue paper"
+   ]
+  },
+  {
+   "geography": "Tianwei discovering he can run — joy turning to a raised hand at Pingsheng",
+   "props": [
+    "running feet"
+   ]
+  },
+  {
+   "geography": "Next day; the grand celebration banquet hall with dozens of Gu kin",
+   "props": [
+    "banquet table",
+    "wine cups"
+   ]
+  },
+  {
+   "geography": "Qingyu bursting in; grandfather-granddaughter reunion at the main table",
+   "props": [
+    "Qingyu's arrival"
+   ]
+  },
+  {
+   "geography": "The whispered corner: Pingsheng explaining who Xun really is",
+   "props": [
+    "whispered corner"
+   ]
+  },
+  {
+   "geography": "Qingyu's blush and Pingsheng's wine spray; banquet chaos",
+   "props": [
+    "sprayed wine"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Gu estate ki seedhiyan — bees se zyada steps! Xun ne kaha — chacha, ab chalo, test karte hain."
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ghabraya — test? Mera pair abhi bhi narm hai, itni lambi seedhi... gir jaunga!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun hasa — girna hi to test hai! Agar gire nahi... to matlab pair theek hai!"
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan aage aayi — bhaiya! Ye galat hai! Papa gir jayenge!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — chhodo didi, is baar... mujhe poora yakeen hai."
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne aakhri baar socha — aur phir... khud ko neeche dhakka diya!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Pehle step par pair phisla, doosre par balance bigda, teesre par... wo seedha girne laga!"
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan cheekha — PAPA!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei seedha... apne donon bachon ke saamne ghutnon par baith gaya!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Ek pal ki shaanti — phir Pingsheng bola — papa... aap humein... aashirvaad de rahe ho?"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng hasa — koi baat nahi papa, hum samajh gaye... aap khush ho!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Aur tabhi... THAAP! Ek chammat seedha Pingsheng ke gaal par!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei cheekha — teri maa ki...! Mujhe mazaak uda raha hai?!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Wo dauda! Seedha dauda! Pingsheng ke peeche peeche — ruk teri maa ki...!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne peeche dekha — papa ab daud rahe the! Saal ho gaye the... aise daudte hue!"
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan ki aankhein nami se bhar gayi — papa... papa ab bilkul theek hain."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — possible? Ye to bas shuruaat hai. Ab to daudenge, kudenge, sab karenge!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Usne kaha — main... main daud raha tha! Maine sach mein dauda!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne haath badhaya — chalo papa, gale lagao! Aaj ka din... yaadgaar hai!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei bhi aage badha — donon gale lagne wale the..."
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Par tabhi... PHAT! Ek aur chammat Pingsheng ke gaal par — seedha gale lagte waqt!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng pagal ho gaya — PAPA?! Ab kyun?!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei hasa — ab tak nahi maara tha... ab maara! Aur dauda bhi!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — main... main 50 saal ka hoon! Mujhe bhi kuchh to izzat do!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne kaha — izzat? Tu abhi tak mere saamne ghutno par tha... izzat wapas chahiye?"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei muskura — aur pehli baar... uski muskurahat sach mein khush thi."
+  },
+  {
+   "cast": [
+    "gu_qingwan"
+   ],
+   "hi": "Qingwan ne kaha — chhote bhaiya... ye sab... tumhare wajah se hua."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — nahi didi. Ye to... unka apna din tha. Main bas... usse wapas laya."
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Agli subah, Gu estate mein poora parivar jama tha — aaj celebration tha!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ka pair bilkul theek tha — wo khud chal kar aaya, bina kisi ke sahare!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — aur aaj... ek naya mehmaan bhi aane wala hai."
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei muskura — haan. Wo ladka... jo sab badal gaya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Aur tabhi darwaza khula — ek ladki andar daudi, seedha Tianwei ke paas!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Usne kaha — DADADA! Aapka pair... sach mein theek ho gaya?!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu boli — aur mujhe bataya bhi nahi?! Main... main last one thi kya?!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne kaha — nahi nahi! Tum... tum to pehli thi! Sabse pehle tumhe hi pata chala!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Phir uski nazar main table par gayi — aur wahan... ek ajeeb sa ladka baitha tha."
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Usne pucha — dada... wo kaun hai? Hamare saath kyun baitha hai?"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne kaha — wo? Wo... Gu parivar ka bhaagya hai."
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — wo... hamari bahu... ka bhai hai. Yaani... hamara damaad."
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu cheekha — DAMAAD?! Hamara... damaad?!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ka chehra laal — par... par wo to... mere jaisa hi lagta hai!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Usne dheere se kaha — itna cute... agar wo mera... object hota... to..."
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Aur Pingsheng ne jo bhi pi raha tha... wo seedha uske chehre par!"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng cheekha — KYA?! TU... USKO... OBJECT?!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ne apna munh dhakha — main... main kuchh nahi kaha! Aapne suna galat!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei hasa — aur mujhe laga tha... wo sirf mera damaad hai... par ab... ab to aur bhi mazedaar ho gaya!"
+  },
+  {
+   "cast": [
+    "gu_qingyu"
+   ],
+   "hi": "Qingyu ne apni aankhein band ki — aur socha... agar ye sach ho... to kya... kya main khush hoongi?"
+  },
+  {
+   "cast": [
+    "gu_pingsheng"
+   ],
+   "hi": "Pingsheng ne kaha — bas karo! Aaj ka din... sirf celebration ke liye hai! Object wobject... baad mein!"
+  },
+  {
+   "cast": [
+    "gu_tianwei"
+   ],
+   "hi": "Tianwei ne kaha — haan haan... baad mein. Abhi... khao, piyo, aur... apna naya pair dikhao!"
+  }
+ ]
+}

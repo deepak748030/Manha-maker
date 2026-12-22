@@ -1,0 +1,376 @@
+{
+ "chapter": 159,
+ "title": "Do Suein Aur Ek Shart",
+ "source": [
+  "https://www.shuhaige.net/362440/125415014.html",
+  "https://www.shuhaige.net/362440/125415014_2.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415014.html",
+ "design": "The family begs Xun with any condition he names. Xun's answer: he acts on mood, not on saving — and today the mood is black, because this morning Wushou got tea and bowing in two minutes while Xun stood four hours in the waiting hall; respect has a price and this house never paid it. Antai turns on her sons, both deny responsibility. Xun calls it fate and walks for the door — then stops: one normal day for Deqiang; write the will, transfer the shares, everyone named. Antai swallows the condition instantly. Two silver needles fly — Deqiang snaps upright on the bed, breathing deep, calling to be stood on his feet. Wushou examines the needle mark and his seventy years collapse: that art is beyond anything he learned. At the window stands the grandson Tengfei, memorizing the boy. And the family finally names what Xun did: hope given, then withheld — killing by hope. Antai's disgust turns fully on Wushou.",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Deqiang's bedroom; the family clustered before Xun, hands folded",
+   "props": [
+    "folded hands",
+    "bed edge"
+   ]
+  },
+  {
+   "geography": "Bedroom center; Xun standing calm amid the pleading",
+   "props": [
+    "raised palm"
+   ]
+  },
+  {
+   "geography": "Bedroom corner; Antai wheeling on her two sons",
+   "props": [
+    "accusing finger"
+   ]
+  },
+  {
+   "geography": "Xun counting the morning's math before the family",
+   "props": [
+    "raised hand"
+   ]
+  },
+  {
+   "geography": "Xun walking out; the family frozen behind him",
+   "props": [
+    "open door"
+   ]
+  },
+  {
+   "geography": "The bedroom door; Xun stopped mid-exit, condition set",
+   "props": [
+    "doorframe"
+   ]
+  },
+  {
+   "geography": "The bed; two silver needles mid-air, Deqiang jolting upright",
+   "props": [
+    "two silver needles"
+   ]
+  },
+  {
+   "geography": "Wushou at the bedside, bowing over the needle mark",
+   "props": [
+    "empty palm"
+   ]
+  },
+  {
+   "geography": "The window; Tengfei's silhouette outside, family muttering within",
+   "props": [
+    "window pane"
+   ]
+  },
+  {
+   "geography": "Antai's cold stare pinning Wushou; his bowed head",
+   "props": [
+    "turned back"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ne Xun ke saamne haath jode — kuchh bhi shart... bas bacha dijiye!"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai aage aaya — paisa, izzat, jo chahiye wo le lijiye... bas Papa ko bacha dijiye!"
+  },
+  {
+   "cast": [
+    "wu_er_shao"
+   ],
+   "hi": "Er shao bhi jhuk gaya — haan bhai! Hum haath jod rahe hain, maafi maan rahe hain!"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ka sar jhuka — ghutne toote padenge, bas ek mauka!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kandha uchhala — shart? Mere paas shart nahi... mood hota hai."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne kaha — main mood se kaam leta hoon, dua se nahi."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Aaj mood kharab hai. Mood kharab ho to uparwala bhi nahi bachata."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai: toh kya chahiye? Bata dijiye, sab pura hoga!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun: chahiye kuchh nahi. Bas mann ka saaf hona. Aur mera mann abhi ganda hai."
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai ka gala sookh gaya — chhote bhaiya, Papa marr rahe hain... aapka mood?"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai mud kar gussai — tum dono! Subah hi inko le aate to..."
+  },
+  {
+   "cast": [
+    "wu_er_shao"
+   ],
+   "hi": "Er shao peeche hata — maine kaha tha! Par aapne kaha Wushou ji aa gaye hain!"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai bhadak gaya — mera kya dosh? Aapne khud kaha pehle master ko bulao!"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai cheekhi — chup! Dono! Ek bhi sochti to aaj ye din na dekhna padta!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun dono ko dekh kar hasa — ghar ka jhagda... hamesha mazedaar."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne ungli uthai — aaj subah... Wushou ko gate par aate hi izzat mili."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Do minute mein chai, aadar, aabhushan — poore ghar ne unki taraf jhuka."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Aur mujhe? Waiting hall mein char ghante khada rakha."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Do minute ki izzat... aur char ghante ka intezaar. Fark samajh mein aata hai?"
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai jhijhak gaya — wo... wo humari galti thi, chhote bhaiya!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne sir hilaaya — galti nahi... kadar. Tumne mera kadar nahi kiya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne kaha — naseeb hi nahi hai is ghar mein. Alvida."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ki awaaz toot gayi — jaana nahi! Main aankhein dekh kar keh rahi hoon!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun darwaze ki taraf badha — ruk gaya nahi, kadam aur tez kiye."
+  },
+  {
+   "cast": [
+    "wu_deqiang"
+   ],
+   "hi": "Tabhi bistar par Deqiang ki saans aur patli hui — sabki nazar wahin."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Wo darwaze par ruka — pehle nahi muda, par ruk zaroor gaya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Phir dheere se kaha — ek normal din... sirf ek din chahiye usko."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Uska will likho. Shares transfer karo. Poore parivar ke naam."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai bina soche jhuk gayi — kar denge! Kal subah tak!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne pehli baar peeche mud kar dekha — shart maan li. Ab dekho."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ki ungliyan chali — do chandi ki suein hawa mein tadpate hue chali!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Suein seedha bistar par giri — ek taraf neend, ek taraf jaagran."
+  },
+  {
+   "cast": [
+    "wu_deqiang"
+   ],
+   "hi": "Deqiang ki body ek jhatke mein seedhi hui — aankhein khuli, saans gehri!"
+  },
+  {
+   "cast": [
+    "wu_deqiang"
+   ],
+   "hi": "Wo bistar par baith gaya — main... main yahan kyun hoon? Khada karo mujhe!"
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai cheekh uthi — DEQIANG! Tu... tu jaag gaya! Bina sahare!"
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou aage badhe, suein gin raha — ye kala... mere 70 saal ke agge kuchh nahi."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Do suein, ek jhatke mein... ye to us raaste se bhi pare hai jispe main zindagi bhar chala."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Unka sar jhuka — maine zindagi bhar galat raaste par chala."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kandha uchhala — kala nahi... mood. Mood abhi accha tha."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou ki awaaz kaanp gayi — aap... aap sach mein kaun ho?"
+  },
+  {
+   "cast": [
+    "wu_tengfei"
+   ],
+   "hi": "Khidki ke peeche ek naujawan khada tha — Tengfei, Deqiang ka pota. Uski aankhein Xun par."
+  },
+  {
+   "cast": [
+    "wu_tengfei"
+   ],
+   "hi": "Tengfei ne dheere se kaha — ye wahi ladka hai... yaad rakhunga."
+  },
+  {
+   "cast": [
+    "wu_youcai"
+   ],
+   "hi": "Youcai ne dabayi awaaz mein kaha — pehle umeed di, phir chheen li... umeed se hi to marte hain log."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ka chehra kadwa ho gaya — do din pehle hum khush the, aaj zinda dafna rahe the apne aap ko."
+  },
+  {
+   "cast": [
+    "wu_er_shao"
+   ],
+   "hi": "Er shao ne sar hilaaya — ye ladka jaan bujh kar khel raha hai... umeed ka khel."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ki nazar seedha Wushou par padi — thandi, gandi nazar."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Usne kaha — saath saal ka ilm... aur aapne bhi to sirf umeed hi di. Wo bhi galat."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou jhuk gaya, kuchh nahi keh sake — sach unke muh par tha."
+  },
+  {
+   "cast": [
+    "wu_antai"
+   ],
+   "hi": "Antai ne peeth pheri — ab se ilaj ki baat mat kijiye. Bas... nikal jaaiye."
+  },
+  {
+   "cast": [
+    "wushou_daoshi"
+   ],
+   "hi": "Wushou darwaze ki taraf badhe — saath saal ka garv, aaj ek kadam mein toota hua."
+  }
+ ]
+}

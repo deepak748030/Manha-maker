@@ -1,0 +1,1672 @@
+{
+  "chapter": 116,
+  "title": "Tumhari Biwi Ko Kuch Ho Jaye, Hai Na?",
+  "source": [
+    "https://www.shuhaige.net/362440/125414926.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page (unofficial; publisher not independently verified). Hindi adaptation; visual blocking provisional. Single continuous scene inside the moving black Rolls-Royce: the driver's discovery, Wu Qian's standoff, the three-second takedown, and Xun's phone ultimatum ending on the title line. No images or audio generated.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 355,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian",
+        "wu_driver"
+      ],
+      "action": "दरवाज़ा खुलते ही ड्राइवर ने भीतर झाँका — और पिछली सीट पर बैठे शॉन को देखकर उसका ख़ून खौल उठा।",
+      "narration_hi": "दरवाज़ा खुलते ही ड्राइवर ने भीतर झाँका — और पिछली सीट पर बैठे शॉन को देखकर उसका ख़ून खौल उठा।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Chalti kaari ke andaruni, darwaza khulta hai",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "center",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "kaari ka darwaza, steering, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari ke andaruni, darwaza khulta hai; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian, wu_driver; positions {\"su_xun\": \"left\", \"wu_qian\": \"center\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: kaari ka darwaza, steering, shaam ki roshni. Depict this narration wordlessly through expression and gaze: दरवाज़ा खुलते ही ड्राइवर ने भीतर झाँका — और पिछली सीट पर बैठे शॉन को देखकर उसका ख़ून खौल उठा।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch116_s01",
+      "image_path": "scenes/ch116_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 9,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_driver"
+      ],
+      "action": "ड्राइवर (ग़ुस्से में): \"तू...तुम कैसे भीतर आ गए?!\"",
+      "narration_hi": "ड्राइवर (ग़ुस्से में): \"तू...तुम कैसे भीतर आ गए?!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Chalti kaari ke andaruni, darwaza khulta hai",
+      "positions": {
+        "su_xun": "left",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "kaari ka darwaza, steering, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari ke andaruni, darwaza khulta hai; preserve the listed scene geography. medium two-shot; show only su_xun, wu_driver; positions {\"su_xun\": \"left\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: kaari ka darwaza, steering, shaam ki roshni. Depict this narration wordlessly through expression and gaze: ड्राइवर (ग़ुस्से में): \"तू...तुम कैसे भीतर आ गए?!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch116_s02",
+      "image_path": "scenes/ch116_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 9,
+      "end_sec": 13,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_driver"
+      ],
+      "action": "शॉन (मुस्कान, अपराध-बोध): \"माफ़ करना — बाहर से दरवाज़ा खुला मिला, मैंने सोचा भीतर बैठने का मौक़ा मिल गया।\"",
+      "narration_hi": "शॉन (मुस्कान, अपराध-बोध): \"माफ़ करना — बाहर से दरवाज़ा खुला मिला, मैंने सोचा भीतर बैठने का मौक़ा मिल गया।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Chalti kaari ke andaruni, darwaza khulta hai",
+      "positions": {
+        "su_xun": "left",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "kaari ka darwaza, steering, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari ke andaruni, darwaza khulta hai; preserve the listed scene geography. close reaction; show only su_xun, wu_driver; positions {\"su_xun\": \"left\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: kaari ka darwaza, steering, shaam ki roshni. Depict this narration wordlessly through expression and gaze: शॉन (मुस्कान, अपराध-बोध): \"माफ़ करना — बाहर से दरवाज़ा खुला मिला, मैंने सोचा भीतर बैठने का मौक़ा मिल गया।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch116_s03",
+      "image_path": "scenes/ch116_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 13,
+      "end_sec": 21,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_driver"
+      ],
+      "action": "ड्राइवर ने तैयारी में दरवाज़ा बंद किया — तब पता चला कि पिछली सीट पहले से क़ब्ज़े में है; बाहर से ताला लगा तो भीतर से खुलेगा कैसे? उसका दिमाग़ लड़खड़ा गया।",
+      "narration_hi": "ड्राइवर ने तैयारी में दरवाज़ा बंद किया — तब पता चला कि पिछली सीट पहले से क़ब्ज़े में है; बाहर से ताला लगा तो भीतर से खुलेगा कैसे? उसका दिमाग़ लड़खड़ा गया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Chalti kaari ke andaruni, darwaza khulta hai",
+      "positions": {
+        "su_xun": "left",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "kaari ka darwaza, steering, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari ke andaruni, darwaza khulta hai; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_driver; positions {\"su_xun\": \"left\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: kaari ka darwaza, steering, shaam ki roshni. Depict this narration wordlessly through expression and gaze: ड्राइवर ने तैयारी में दरवाज़ा बंद किया — तब पता चला कि पिछली सीट पहले से क़ब्ज़े में है; बाहर से ताला लगा तो भीतर से खुलेगा कैसे? उसका दिमाग़ लड़खड़ा गया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch116_s04",
+      "image_path": "scenes/ch116_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 21,
+      "end_sec": 34,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"वूचियान... वू डायरेक्टर, बैठिए — बात करते हैं!\"",
+      "narration_hi": "शॉन: \"वूचियान... वू डायरेक्टर, बैठिए — बात करते हैं!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Chalti kaari ke andaruni, darwaza khulta hai",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "kaari ka darwaza, steering, shaam ki roshni",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Chalti kaari ke andaruni, darwaza khulta hai; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: kaari ka darwaza, steering, shaam ki roshni. Depict this narration wordlessly through expression and gaze: शॉन: \"वूचियान... वू डायरेक्टर, बैठिए — बात करते हैं!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch116_s05",
+      "image_path": "scenes/ch116_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 34,
+      "end_sec": 38,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_driver"
+      ],
+      "action": "ड्राइवर: \"हिम्मत कैसे हुई! मालकिन, आप बैठिए — मैं इस बदमाश को उतारता हूँ!\" — कॉलर पकड़कर खींचने ही वाला था।",
+      "narration_hi": "ड्राइवर: \"हिम्मत कैसे हुई! मालकिन, आप बैठिए — मैं इस बदमाश को उतारता हूँ!\" — कॉलर पकड़कर खींचने ही वाला था।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, maalkin ka intezaam",
+      "positions": {
+        "su_xun": "left",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, maalkin ka intezaam; preserve the listed scene geography. establishing wide; show only su_xun, wu_driver; positions {\"su_xun\": \"left\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: ड्राइवर: \"हिम्मत कैसे हुई! मालकिन, आप बैठिए — मैं इस बदमाश को उतारता हूँ!\" — कॉलर पकड़कर खींचने ही वाला था।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch116_s06",
+      "image_path": "scenes/ch116_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 38,
+      "end_sec": 47,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान ने हल्की सी मुस्कान के साथ हाथ उठाकर रोका — \"पहले मुझे बोलने दो।\"",
+      "narration_hi": "वूचियान ने हल्की सी मुस्कान के साथ हाथ उठाकर रोका — \"पहले मुझे बोलने दो।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, maalkin ka intezaam",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, maalkin ka intezaam; preserve the listed scene geography. medium two-shot; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: वूचियान ने हल्की सी मुस्कान के साथ हाथ उठाकर रोका — \"पहले मुझे बोलने दो।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch116_s07",
+      "image_path": "scenes/ch116_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 47,
+      "end_sec": 54,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "wu_driver"
+      ],
+      "action": "ड्राइवर की गर्दन पकड़कर रोकते हुए उसने आँखों से इशारा: तुम चुपचाप बैठे रहो।",
+      "narration_hi": "ड्राइवर की गर्दन पकड़कर रोकते हुए उसने आँखों से इशारा: तुम चुपचाप बैठे रहो।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, maalkin ka intezaam",
+      "positions": {
+        "wu_qian": "left",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, maalkin ka intezaam; preserve the listed scene geography. close reaction; show only wu_qian, wu_driver; positions {\"wu_qian\": \"left\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: ड्राइवर की गर्दन पकड़कर रोकते हुए उसने आँखों से इशारा: तुम चुपचाप बैठे रहो।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch116_s08",
+      "image_path": "scenes/ch116_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 54,
+      "end_sec": 60,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_driver"
+      ],
+      "action": "ड्राइवर समझ गया — चुपचाप खड़ा हो गया।",
+      "narration_hi": "ड्राइवर समझ गया — चुपचाप खड़ा हो गया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, maalkin ka intezaam",
+      "positions": {
+        "wu_driver": "center"
+      },
+      "outfits": {
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, maalkin ka intezaam; preserve the listed scene geography. over-the-shoulder; show only wu_driver; positions {\"wu_driver\": \"center\"}. Identity/wardrobe locks: wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: ड्राइवर समझ गया — चुपचाप खड़ा हो गया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch116_s09",
+      "image_path": "scenes/ch116_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 60,
+      "end_sec": 64,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "wu_bodyguard",
+        "su_xun"
+      ],
+      "action": "बाद में सामने वाली सीट पर एक बदमाश-किस्म का तगड़ा आदमी बैठा — गाड़ी चलने लगी।",
+      "narration_hi": "बाद में सामने वाली सीट पर एक बदमाश-किस्म का तगड़ा आदमी बैठा — गाड़ी चलने लगी।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, maalkin ka intezaam",
+      "positions": {
+        "wu_qian": "left",
+        "wu_bodyguard": "center",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "wu_bodyguard": "registered provisional identity; dark suit per source staging; exact design unspecified",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, maalkin ka intezaam; preserve the listed scene geography. detail insert; show only wu_qian, wu_bodyguard, su_xun; positions {\"wu_qian\": \"left\", \"wu_bodyguard\": \"center\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; wu_bodyguard: registered provisional identity; dark suit per source staging; exact design unspecified; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: बाद में सामने वाली सीट पर एक बदमाश-किस्म का तगड़ा आदमी बैठा — गाड़ी चलने लगी।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch116_s10",
+      "image_path": "scenes/ch116_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 64,
+      "end_sec": 71,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान मुस्कुराई — कितनी दिलचस्प बात! कार लेने आया? कारोबार? नौकरी? या लोन का मामला?",
+      "narration_hi": "वूचियान मुस्कुराई — कितनी दिलचस्प बात! कार लेने आया? कारोबार? नौकरी? या लोन का मामला?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, baatcheet shuru",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, baatcheet shuru; preserve the listed scene geography. establishing wide; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: वूचियान मुस्कुराई — कितनी दिलचस्प बात! कार लेने आया? कारोबार? नौकरी? या लोन का मामला?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch116_s11",
+      "image_path": "scenes/ch116_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 71,
+      "end_sec": 78,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "उसकी नज़र में यह कोई बड़ी बात नहीं — क़र्ज़-कंपनी की मालकिन के तौर पर उसके पास ताक़त है।",
+      "narration_hi": "उसकी नज़र में यह कोई बड़ी बात नहीं — क़र्ज़-कंपनी की मालकिन के तौर पर उसके पास ताक़त है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, baatcheet shuru",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, baatcheet shuru; preserve the listed scene geography. medium two-shot; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: उसकी नज़र में यह कोई बड़ी बात नहीं — क़र्ज़-कंपनी की मालकिन के तौर पर उसके पास ताक़त है।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch116_s12",
+      "image_path": "scenes/ch116_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 78,
+      "end_sec": 86,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "चुनौती देने वाले को सबक़ सिखाने की ताक़त भी — यही उसका अंदाज़ है।",
+      "narration_hi": "चुनौती देने वाले को सबक़ सिखाने की ताक़त भी — यही उसका अंदाज़ है।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, baatcheet shuru",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, baatcheet shuru; preserve the listed scene geography. close reaction; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: चुनौती देने वाले को सबक़ सिखाने की ताक़त भी — यही उसका अंदाज़ है।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch116_s13",
+      "image_path": "scenes/ch116_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 86,
+      "end_sec": 92,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"हँसना बंद करो — मैं जानता हूँ वह शख़्स तुम्हारी कंपनी में काम करता है; चाहे एक पल के लिए ही सही — वह तुम्हारा कर्मचारी हुआ।\"",
+      "narration_hi": "शॉन: \"हँसना बंद करो — मैं जानता हूँ वह शख़्स तुम्हारी कंपनी में काम करता है; चाहे एक पल के लिए ही सही — वह तुम्हारा कर्मचारी हुआ।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, baatcheet shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, baatcheet shuru; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: शॉन: \"हँसना बंद करो — मैं जानता हूँ वह शख़्स तुम्हारी कंपनी में काम करता है; चाहे एक पल के लिए ही सही — वह तुम्हारा कर्मचारी हुआ।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch116_s14",
+      "image_path": "scenes/ch116_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 92,
+      "end_sec": 104,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"मैं चाहता हूँ — तुम उसे यहाँ बुलाओ।\"",
+      "narration_hi": "शॉन: \"मैं चाहता हूँ — तुम उसे यहाँ बुलाओ।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, baatcheet shuru",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, baatcheet shuru; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: शॉन: \"मैं चाहता हूँ — तुम उसे यहाँ बुलाओ।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch116_s15",
+      "image_path": "scenes/ch116_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 104,
+      "end_sec": 108,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान ने उसे उल्टे तरीक़े से तौला — कम समय में जो कुछ पाया है, वह सब छोड़ना मुश्किल; एक नए दुश्मन की ज़रूरत नहीं; और साथ ही... यह शख़्स उसके बारे में कुछ ज़रूर जानता होगा।",
+      "narration_hi": "वूचियान ने उसे उल्टे तरीक़े से तौला — कम समय में जो कुछ पाया है, वह सब छोड़ना मुश्किल; एक नए दुश्मन की ज़रूरत नहीं; और साथ ही... यह शख़्स उसके बारे में कुछ ज़रूर जानता होगा।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, naam ka khulasa",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, naam ka khulasa; preserve the listed scene geography. establishing wide; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: वूचियान ने उसे उल्टे तरीक़े से तौला — कम समय में जो कुछ पाया है, वह सब छोड़ना मुश्किल; एक नए दुश्मन की ज़रूरत नहीं; और साथ ही... यह शख़्स उसके बारे में कुछ ज़रूर जानता होगा।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch116_s16",
+      "image_path": "scenes/ch116_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 108,
+      "end_sec": 123,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"तुम्हारे पास वह सब कुछ है जो चाहिए — पैसा, ऐश — पर यह शख़्स? क्या कुछ ग़लत लग रहा है?\"",
+      "narration_hi": "शॉन: \"तुम्हारे पास वह सब कुछ है जो चाहिए — पैसा, ऐश — पर यह शख़्स? क्या कुछ ग़लत लग रहा है?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, naam ka khulasa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, naam ka khulasa; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: शॉन: \"तुम्हारे पास वह सब कुछ है जो चाहिए — पैसा, ऐश — पर यह शख़्स? क्या कुछ ग़लत लग रहा है?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch116_s17",
+      "image_path": "scenes/ch116_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 123,
+      "end_sec": 132,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान के भीतर शक़ पैदा हुआ — क्या यह सिर्फ़ इसलिए क्योंकि आज दिन अच्छा है, कारोबार लाभ में और वह ख़ुश है? या फिर... कुछ और है?",
+      "narration_hi": "वूचियान के भीतर शक़ पैदा हुआ — क्या यह सिर्फ़ इसलिए क्योंकि आज दिन अच्छा है, कारोबार लाभ में और वह ख़ुश है? या फिर... कुछ और है?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, naam ka khulasa",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, naam ka khulasa; preserve the listed scene geography. close reaction; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: वूचियान के भीतर शक़ पैदा हुआ — क्या यह सिर्फ़ इसलिए क्योंकि आज दिन अच्छा है, कारोबार लाभ में और वह ख़ुश है? या फिर... कुछ और है?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch116_s18",
+      "image_path": "scenes/ch116_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 132,
+      "end_sec": 144,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"मैंनेकहा — उसे बुलाओ।\"",
+      "narration_hi": "शॉन: \"मैंनेकहा — उसे बुलाओ।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, naam ka khulasa",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, naam ka khulasa; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: शॉन: \"मैंनेकहा — उसे बुलाओ।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch116_s19",
+      "image_path": "scenes/ch116_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 144,
+      "end_sec": 147,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान ने सोचा — इस नौजवान की बातों में गहराई है; शायद कोई बड़ा ख़िलाड़ी है; बेवजह उलझना ठीक नहीं।",
+      "narration_hi": "वूचियान ने सोचा — इस नौजवान की बातों में गहराई है; शायद कोई बड़ा ख़िलाड़ी है; बेवजह उलझना ठीक नहीं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, naam ka khulasa",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, naam ka khulasa; preserve the listed scene geography. detail insert; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: वूचियान ने सोचा — इस नौजवान की बातों में गहराई है; शायद कोई बड़ा ख़िलाड़ी है; बेवजह उलझना ठीक नहीं।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch116_s20",
+      "image_path": "scenes/ch116_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 147,
+      "end_sec": 156,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन (गंभीर): \"उसका नाम — गाओली।\"",
+      "narration_hi": "शॉन (गंभीर): \"उसका नाम — गाओली।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, vaar aur badla",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, vaar aur badla; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: शॉन (गंभीर): \"उसका नाम — गाओली।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch116_s21",
+      "image_path": "scenes/ch116_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 156,
+      "end_sec": 159,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "\"गाओली?\" — वूचियान के चेहरे की बनावट बदल गई।",
+      "narration_hi": "\"गाओली?\" — वूचियान के चेहरे की बनावट बदल गई।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, vaar aur badla",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, vaar aur badla; preserve the listed scene geography. medium two-shot; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: \"गाओली?\" — वूचियान के चेहरे की बनावट बदल गई।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch116_s22",
+      "image_path": "scenes/ch116_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 159,
+      "end_sec": 163,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "उसने सोचा — यह शख़्स कैसे जानता है? कंपनी के काग़ज़ों पर तो उसका ही नाम है; गाओली का नाम सिर्फ़ भीतर के लोग जानते हैं।",
+      "narration_hi": "उसने सोचा — यह शख़्स कैसे जानता है? कंपनी के काग़ज़ों पर तो उसका ही नाम है; गाओली का नाम सिर्फ़ भीतर के लोग जानते हैं।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, vaar aur badla",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, vaar aur badla; preserve the listed scene geography. close reaction; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: उसने सोचा — यह शख़्स कैसे जानता है? कंपनी के काग़ज़ों पर तो उसका ही नाम है; गाओली का नाम सिर्फ़ भीतर के लोग जानते हैं।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch116_s23",
+      "image_path": "scenes/ch116_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 163,
+      "end_sec": 174,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"कंपनी के काग़ज़ों पर तुम्हारा नाम है — पर असली मालिक वही है; और साथ ही... वह तुम्हारा पति है — क़ानूनन, शादीशुदा, बिल्कुल वही!\"",
+      "narration_hi": "शॉन: \"कंपनी के काग़ज़ों पर तुम्हारा नाम है — पर असली मालिक वही है; और साथ ही... वह तुम्हारा पति है — क़ानूनन, शादीशुदा, बिल्कुल वही!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, vaar aur badla",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, vaar aur badla; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: शॉन: \"कंपनी के काग़ज़ों पर तुम्हारा नाम है — पर असली मालिक वही है; और साथ ही... वह तुम्हारा पति है — क़ानूनन, शादीशुदा, बिल्कुल वही!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch116_s24",
+      "image_path": "scenes/ch116_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 174,
+      "end_sec": 185,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "यह सुनते ही वूचियान की दोनों उँगलियाँ शॉन की गर्दन की ओर बढ़ चलीं —",
+      "narration_hi": "यह सुनते ही वूचियान की दोनों उँगलियाँ शॉन की गर्दन की ओर बढ़ चलीं —",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, vaar aur badla",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat, kaanch",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, vaar aur badla; preserve the listed scene geography. detail insert; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat, kaanch. Depict this narration wordlessly through expression and gaze: यह सुनते ही वूचियान की दोनों उँगलियाँ शॉन की गर्दन की ओर बढ़ चलीं —. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch116_s25",
+      "image_path": "scenes/ch116_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 185,
+      "end_sec": 192,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन ने तुरंत टेढ़ा मोड़ दिया — दूसरे हाथ से उसका गला पकड़कर ऊपर उठाया और गाड़ी की छत से टकरा दिया!",
+      "narration_hi": "शॉन ने तुरंत टेढ़ा मोड़ दिया — दूसरे हाथ से उसका गला पकड़कर ऊपर उठाया और गाड़ी की छत से टकरा दिया!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, teeno beshosh",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, teeno beshosh; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: शॉन ने तुरंत टेढ़ा मोड़ दिया — दूसरे हाथ से उसका गला पकड़कर ऊपर उठाया और गाड़ी की छत से टकरा दिया!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch116_s26",
+      "image_path": "scenes/ch116_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 192,
+      "end_sec": 201,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "ग़ुस्से में वूचियान ने हाथ मारा — शॉन ने समय रहते झुककर बचाया; मगर उसका हाथ उसकी पीठ को छू गया।",
+      "narration_hi": "ग़ुस्से में वूचियान ने हाथ मारा — शॉन ने समय रहते झुककर बचाया; मगर उसका हाथ उसकी पीठ को छू गया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, teeno beshosh",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, teeno beshosh; preserve the listed scene geography. medium two-shot; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: ग़ुस्से में वूचियान ने हाथ मारा — शॉन ने समय रहते झुककर बचाया; मगर उसका हाथ उसकी पीठ को छू गया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch116_s27",
+      "image_path": "scenes/ch116_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 201,
+      "end_sec": 210,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"सँभल कर — ऐसा मत करो, वरना बात बिगड़ जाएगी!\"",
+      "narration_hi": "शॉन: \"सँभल कर — ऐसा मत करो, वरना बात बिगड़ जाएगी!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, teeno beshosh",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, teeno beshosh; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: शॉन: \"सँभल कर — ऐसा मत करो, वरना बात बिगड़ जाएगी!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch116_s28",
+      "image_path": "scenes/ch116_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 210,
+      "end_sec": 215,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "मगर वूचियान नहीं मानी — फिर से हाथ उठाया!",
+      "narration_hi": "मगर वूचियान नहीं मानी — फिर से हाथ उठाया!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, teeno beshosh",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, teeno beshosh; preserve the listed scene geography. over-the-shoulder; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: मगर वूचियान नहीं मानी — फिर से हाथ उठाया!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch116_s29",
+      "image_path": "scenes/ch116_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 215,
+      "end_sec": 219,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन ने उसकी उँगलियाँ पकड़कर मोड़ दीं, और गला पकड़कर फिर से गाड़ी की छत से टकरा दिया!",
+      "narration_hi": "शॉन ने उसकी उँगलियाँ पकड़कर मोड़ दीं, और गला पकड़कर फिर से गाड़ी की छत से टकरा दिया!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, teeno beshosh",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "aage ki seat, steering",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, teeno beshosh; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: aage ki seat, steering. Depict this narration wordlessly through expression and gaze: शॉन ने उसकी उँगलियाँ पकड़कर मोड़ दीं, और गला पकड़कर फिर से गाड़ी की छत से टकरा दिया!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch116_s30",
+      "image_path": "scenes/ch116_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 219,
+      "end_sec": 227,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_bodyguard"
+      ],
+      "action": "तभी सामने वाली सीट से बदमाश ने भी हाथ आज़माया — शॉन ने समय रहते झुककर बचाया!",
+      "narration_hi": "तभी सामने वाली सीट से बदमाश ने भी हाथ आज़माया — शॉन ने समय रहते झुककर बचाया!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, sawaal-jawaab",
+      "positions": {
+        "su_xun": "left",
+        "wu_bodyguard": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_bodyguard": "registered provisional identity; dark suit per source staging; exact design unspecified"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, sawaal-jawaab; preserve the listed scene geography. establishing wide; show only su_xun, wu_bodyguard; positions {\"su_xun\": \"left\", \"wu_bodyguard\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_bodyguard: registered provisional identity; dark suit per source staging; exact design unspecified. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: तभी सामने वाली सीट से बदमाश ने भी हाथ आज़माया — शॉन ने समय रहते झुककर बचाया!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch116_s31",
+      "image_path": "scenes/ch116_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 227,
+      "end_sec": 234,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_bodyguard"
+      ],
+      "action": "फिर उसने वूचियान को छोड़कर बदमाश की तरफ़ रुख़ किया — गर्दन पकड़कर गाड़ी की छत से टकरा दिया!",
+      "narration_hi": "फिर उसने वूचियान को छोड़कर बदमाश की तरफ़ रुख़ किया — गर्दन पकड़कर गाड़ी की छत से टकरा दिया!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, sawaal-jawaab",
+      "positions": {
+        "su_xun": "left",
+        "wu_bodyguard": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_bodyguard": "registered provisional identity; dark suit per source staging; exact design unspecified"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, sawaal-jawaab; preserve the listed scene geography. medium two-shot; show only su_xun, wu_bodyguard; positions {\"su_xun\": \"left\", \"wu_bodyguard\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_bodyguard: registered provisional identity; dark suit per source staging; exact design unspecified. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: फिर उसने वूचियान को छोड़कर बदमाश की तरफ़ रुख़ किया — गर्दन पकड़कर गाड़ी की छत से टकरा दिया!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch116_s32",
+      "image_path": "scenes/ch116_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 234,
+      "end_sec": 242,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_driver"
+      ],
+      "action": "ड्राइवर ने भी भागने की कोशिश की — शॉन ने उसे भी पकड़कर छत से टकरा दिया!",
+      "narration_hi": "ड्राइवर ने भी भागने की कोशिश की — शॉन ने उसे भी पकड़कर छत से टकरा दिया!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, sawaal-jawaab",
+      "positions": {
+        "su_xun": "left",
+        "wu_driver": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, sawaal-jawaab; preserve the listed scene geography. close reaction; show only su_xun, wu_driver; positions {\"su_xun\": \"left\", \"wu_driver\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: ड्राइवर ने भी भागने की कोशिश की — शॉन ने उसे भी पकड़कर छत से टकरा दिया!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch116_s33",
+      "image_path": "scenes/ch116_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 242,
+      "end_sec": 249,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian",
+        "wu_driver",
+        "wu_bodyguard"
+      ],
+      "action": "लगभग पाँच सेकंड — तीनों बेहोश! शॉन ने इतनी देर में तीनों को हीरोज़ जैसा शिकार बना लिया।",
+      "narration_hi": "लगभग पाँच सेकंड — तीनों बेहोश! शॉन ने इतनी देर में तीनों को हीरोज़ जैसा शिकार बना लिया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, sawaal-jawaab",
+      "positions": {
+        "su_xun": "left group",
+        "wu_qian": "left group",
+        "wu_driver": "right group",
+        "wu_bodyguard": "right group"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "wu_driver": "registered provisional identity; suited chauffeur per source staging; exact design unspecified",
+        "wu_bodyguard": "registered provisional identity; dark suit per source staging; exact design unspecified"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, sawaal-jawaab; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian, wu_driver, wu_bodyguard; positions {\"su_xun\": \"left group\", \"wu_qian\": \"left group\", \"wu_driver\": \"right group\", \"wu_bodyguard\": \"right group\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; wu_driver: registered provisional identity; suited chauffeur per source staging; exact design unspecified; wu_bodyguard: registered provisional identity; dark suit per source staging; exact design unspecified. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: लगभग पाँच सेकंड — तीनों बेहोश! शॉन ने इतनी देर में तीनों को हीरोज़ जैसा शिकार बना लिया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch116_s34",
+      "image_path": "scenes/ch116_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 249,
+      "end_sec": 257,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "अगर तीनों होश में होते, तो शॉन को देखकर डर जाते!",
+      "narration_hi": "अगर तीनों होश में होते, तो शॉन को देखकर डर जाते!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, sawaal-jawaab",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "peechhe ki seat",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, sawaal-jawaab; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: peechhe ki seat. Depict this narration wordlessly through expression and gaze: अगर तीनों होश में होते, तो शॉन को देखकर डर जाते!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch116_s35",
+      "image_path": "scenes/ch116_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 257,
+      "end_sec": 262,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान का गला छूटा — साँस फूँकते हुए: \"तुम...तुम जानते हो कि तुमने क्या किया?!\"",
+      "narration_hi": "वूचियान का गला छूटा — साँस फूँकते हुए: \"तुम...तुम जानते हो कि तुमने क्या किया?!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, phone par jhagda",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, phone par jhagda; preserve the listed scene geography. establishing wide; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: वूचियान का गला छूटा — साँस फूँकते हुए: \"तुम...तुम जानते हो कि तुमने क्या किया?!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch116_s36",
+      "image_path": "scenes/ch116_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 262,
+      "end_sec": 269,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"पहले मेरी बात सुनो — मैं यहाँ तुम्हारे पति से मिलने आया हूँ, झगड़ा करने नहीं।\"",
+      "narration_hi": "शॉन: \"पहले मेरी बात सुनो — मैं यहाँ तुम्हारे पति से मिलने आया हूँ, झगड़ा करने नहीं।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, phone par jhagda; preserve the listed scene geography. medium two-shot; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"पहले मेरी बात सुनो — मैं यहाँ तुम्हारे पति से मिलने आया हूँ, झगड़ा करने नहीं।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch116_s37",
+      "image_path": "scenes/ch116_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 269,
+      "end_sec": 276,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान (दम लेते हुए): \"मेरा पति? किससे बात करनी है — साफ़-साफ़ कहो!\"",
+      "narration_hi": "वूचियान (दम लेते हुए): \"मेरा पति? किससे बात करनी है — साफ़-साफ़ कहो!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, phone par jhagda",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, phone par jhagda; preserve the listed scene geography. close reaction; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: वूचियान (दम लेते हुए): \"मेरा पति? किससे बात करनी है — साफ़-साफ़ कहो!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch116_s38",
+      "image_path": "scenes/ch116_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 276,
+      "end_sec": 282,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"तुम्हारी कंपनी का असली मालिक — गाओली; मुझे उससे बात करनी है।\"",
+      "narration_hi": "शॉन: \"तुम्हारी कंपनी का असली मालिक — गाओली; मुझे उससे बात करनी है।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, phone par jhagda",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, phone par jhagda; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"तुम्हारी कंपनी का असली मालिक — गाओली; मुझे उससे बात करनी है।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch116_s39",
+      "image_path": "scenes/ch116_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 282,
+      "end_sec": 288,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान की आँखें सिकुड़ीं: \"तुम उसे कैसे जानते हो?\"",
+      "narration_hi": "वूचियान की आँखें सिकुड़ीं: \"तुम उसे कैसे जानते हो?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, phone par jhagda",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, phone par jhagda; preserve the listed scene geography. detail insert; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: वूचियान की आँखें सिकुड़ीं: \"तुम उसे कैसे जानते हो?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch116_s40",
+      "image_path": "scenes/ch116_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 288,
+      "end_sec": 292,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"उसके बारे में सब पता है — काले बाघ गिरोह से लेकर उसके किराए के कातिलों तक।\"",
+      "narration_hi": "शॉन: \"उसके बारे में सब पता है — काले बाघ गिरोह से लेकर उसके किराए के कातिलों तक।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, chaante ka silsila",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, chaante ka silsila; preserve the listed scene geography. establishing wide; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"उसके बारे में सब पता है — काले बाघ गिरोह से लेकर उसके किराए के कातिलों तक।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch116_s41",
+      "image_path": "scenes/ch116_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 292,
+      "end_sec": 300,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "\"कातिल?\" — वूचियान की साँस रुक गई।",
+      "narration_hi": "\"कातिल?\" — वूचियान की साँस रुक गई।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, chaante ka silsila",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, chaante ka silsila; preserve the listed scene geography. medium two-shot; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: \"कातिल?\" — वूचियान की साँस रुक गई।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch116_s42",
+      "image_path": "scenes/ch116_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 300,
+      "end_sec": 303,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"हाँ — उसने मुझे मारने के लिए कातिल किराए पर लिए; मगर नाक़ाम रहे।\"",
+      "narration_hi": "शॉन: \"हाँ — उसने मुझे मारने के लिए कातिल किराए पर लिए; मगर नाक़ाम रहे।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, chaante ka silsila",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, chaante ka silsila; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"हाँ — उसने मुझे मारने के लिए कातिल किराए पर लिए; मगर नाक़ाम रहे।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch116_s43",
+      "image_path": "scenes/ch116_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 303,
+      "end_sec": 310,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान को यक़ीन नहीं हुआ — पर शॉन का चेहरा झूठ नहीं बोल रहा था।",
+      "narration_hi": "वूचियान को यक़ीन नहीं हुआ — पर शॉन का चेहरा झूठ नहीं बोल रहा था।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, chaante ka silsila",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, chaante ka silsila; preserve the listed scene geography. over-the-shoulder; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: वूचियान को यक़ीन नहीं हुआ — पर शॉन का चेहरा झूठ नहीं बोल रहा था।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch116_s44",
+      "image_path": "scenes/ch116_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 310,
+      "end_sec": 317,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन: \"अब उसे फ़ोन करो — कहो कि कोई ज़रूरी मामला है; वह बाहर आ जाएगा।\"",
+      "narration_hi": "शॉन: \"अब उसे फ़ोन करो — कहो कि कोई ज़रूरी मामला है; वह बाहर आ जाएगा।\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, chaante ka silsila",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, chaante ka silsila; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन: \"अब उसे फ़ोन करो — कहो कि कोई ज़रूरी मामला है; वह बाहर आ जाएगा।\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch116_s45",
+      "image_path": "scenes/ch116_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 317,
+      "end_sec": 324,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "वूचियान ने एक पल सोचा — फिर फ़ोन निकाला और डायल किया।",
+      "narration_hi": "वूचियान ने एक पल सोचा — फिर फ़ोन निकाला और डायल किया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "establishing wide",
+      "geography": "Kaari ke andaruni, aakhri sawaal",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, aakhri sawaal; preserve the listed scene geography. establishing wide; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: वूचियान ने एक पल सोचा — फिर फ़ोन निकाला और डायल किया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch116_s46",
+      "image_path": "scenes/ch116_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 324,
+      "end_sec": 329,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "wu_qian",
+        "su_xun"
+      ],
+      "action": "फ़ोन की घंटी बजी — दूसरी तरफ़ उठाया गया।",
+      "narration_hi": "फ़ोन की घंटी बजी — दूसरी तरफ़ उठाया गया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "medium two-shot",
+      "geography": "Kaari ke andaruni, aakhri sawaal",
+      "positions": {
+        "wu_qian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, aakhri sawaal; preserve the listed scene geography. medium two-shot; show only wu_qian, su_xun; positions {\"wu_qian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: फ़ोन की घंटी बजी — दूसरी तरफ़ उठाया गया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch116_s47",
+      "image_path": "scenes/ch116_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 329,
+      "end_sec": 333,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "दूसरी तरफ़ कनेक्शन होते ही शॉन ने फ़ोन उसके हाथ से छीन लिया।",
+      "narration_hi": "दूसरी तरफ़ कनेक्शन होते ही शॉन ने फ़ोन उसके हाथ से छीन लिया।",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "close reaction",
+      "geography": "Kaari ke andaruni, aakhri sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, aakhri sawaal; preserve the listed scene geography. close reaction; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: दूसरी तरफ़ कनेक्शन होते ही शॉन ने फ़ोन उसके हाथ से छीन लिया।. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch116_s48",
+      "image_path": "scenes/ch116_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 333,
+      "end_sec": 339,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन (फ़ोन पर): \"हू-गे?\" — दूसरी तरफ़ भारी आवाज़: \"तुम कौन बोल रहे हो? मेरी बीवी को...\"",
+      "narration_hi": "शॉन (फ़ोन पर): \"हू-गे?\" — दूसरी तरफ़ भारी आवाज़: \"तुम कौन बोल रहे हो? मेरी बीवी को...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "over-the-shoulder",
+      "geography": "Kaari ke andaruni, aakhri sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, aakhri sawaal; preserve the listed scene geography. over-the-shoulder; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन (फ़ोन पर): \"हू-गे?\" — दूसरी तरफ़ भारी आवाज़: \"तुम कौन बोल रहे हो? मेरी बीवी को...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch116_s49",
+      "image_path": "scenes/ch116_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 339,
+      "end_sec": 346,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun",
+        "wu_qian"
+      ],
+      "action": "शॉन (ठंडी, मुस्कुराती आवाज़): \"हू-गे भाई — तुम नहीं चाहोगे कि तुम्हारी बीवी को कुछ अनहोनी हो जाए, है न?\"",
+      "narration_hi": "शॉन (ठंडी, मुस्कुराती आवाज़): \"हू-गे भाई — तुम नहीं चाहोगे कि तुम्हारी बीवी को कुछ अनहोनी हो जाए, है न?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414926.html",
+      "camera": "detail insert",
+      "geography": "Kaari ke andaruni, aakhri sawaal",
+      "positions": {
+        "su_xun": "left",
+        "wu_qian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "wu_qian": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "phone, kaari ka interior",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kaari ke andaruni, aakhri sawaal; preserve the listed scene geography. detail insert; show only su_xun, wu_qian; positions {\"su_xun\": \"left\", \"wu_qian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; wu_qian: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: phone, kaari ka interior. Depict this narration wordlessly through expression and gaze: शॉन (ठंडी, मुस्कुराती आवाज़): \"हू-गे भाई — तुम नहीं चाहोगे कि तुम्हारी बीवी को कुछ अनहोनी हो जाए, है न?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch116_s50",
+      "image_path": "scenes/ch116_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 346,
+      "end_sec": 355,
+      "target_duration_sec": 9
+    }
+  ]
+}

@@ -1,0 +1,1666 @@
+{
+  "chapter": 151,
+  "title": "Xun Ne Sabko Sambhaal Liya",
+  "source": [
+    "https://www.shuhaige.net/362440/125414997.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125414997.html",
+  "design": "After Xun smashes the paparazzi gear to save Qingxia, he gets cocky with a smirking reporter and slaps him mid-sentence — the crowd turns hostile again. He calls Gu Pingsheng ('Gu Dong, a beating! Come save me!') and the Gu boardroom freezes: Pingsheng smashes the table and orders every man to Zhenhaochi. Back in the fray, Xun smashes phones too, offering tenfold compensation but zero mercy; the furious mob corners him against the glass doors — which burst open as dozens of black-uniform Gu guards flood in. Pingsheng wades through the crowd looking for the man who hit his brother; fingers point everywhere but at Xun, who calmly points the other way. The paparazzi are arrested, the crowd recognizes Gu Dong, and the bewildered shutterbugs learn they were beaten for filming the wrong girl.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 377,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Hotel ke lobby mein kaher tha — toote camera, kuchhde hue lens, aur zameen par bikhri hui batteries.",
+      "narration_hi": "Hotel ke lobby mein kaher tha — toote camera, kuchhde hue lens, aur zameen par bikhri hui batteries.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "broken cameras",
+        "ruined phones",
+        "smashed lenses",
+        "phone batteries"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['broken cameras', 'ruined phones', 'smashed lenses', 'phone batteries']. Depict this narration wordlessly through expression and gaze: Hotel ke lobby mein kaher tha — toote camera, kuchhde hue lens, aur zameen par bikhri hui batteries.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch151_s01",
+      "image_path": "scenes/ch151_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 8,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Qingxia deewar ke peeche chhupi dhadkane tez kar rahi thi, par uski aankhein Xun par thi — ye ladka sach mein pagal tha.",
+      "narration_hi": "Qingxia deewar ke peeche chhupi dhadkane tez kar rahi thi, par uski aankhein Xun par thi — ye ladka sach mein pagal tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": [
+        "broken cameras",
+        "ruined phones",
+        "smashed lenses",
+        "phone batteries"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors; preserve the listed scene geography. medium two-shot; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: ['broken cameras', 'ruined phones', 'smashed lenses', 'phone batteries']. Depict this narration wordlessly through expression and gaze: Qingxia deewar ke peeche chhupi dhadkane tez kar rahi thi, par uski aankhein Xun par thi — ye ladka sach mein pagal tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch151_s02",
+      "image_path": "scenes/ch151_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 8,
+      "end_sec": 18,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ek reporter ne muskurate hue kaha — bhai sahab, aapne to live footage ka game khatam kar diya!",
+      "narration_hi": "Ek reporter ne muskurate hue kaha — bhai sahab, aapne to live footage ka game khatam kar diya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "broken cameras",
+        "ruined phones",
+        "smashed lenses",
+        "phone batteries"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['broken cameras', 'ruined phones', 'smashed lenses', 'phone batteries']. Depict this narration wordlessly through expression and gaze: Ek reporter ne muskurate hue kaha — bhai sahab, aapne to live footage ka game khatam kar diya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch151_s03",
+      "image_path": "scenes/ch151_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 18,
+      "end_sec": 26,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne gardan mudi — muskurahat? Mujhpe? Abhi bhi muskura rahe ho?",
+      "narration_hi": "Xun ne gardan mudi — muskurahat? Mujhpe? Abhi bhi muskura rahe ho?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "broken cameras",
+        "ruined phones",
+        "smashed lenses",
+        "phone batteries"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['broken cameras', 'ruined phones', 'smashed lenses', 'phone batteries']. Depict this narration wordlessly through expression and gaze: Xun ne gardan mudi — muskurahat? Mujhpe? Abhi bhi muskura rahe ho?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch151_s04",
+      "image_path": "scenes/ch151_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 26,
+      "end_sec": 31,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Aur uske baad reporter ki cheekh poori lobby mein gunji — haath jaisa thapad seedha par!",
+      "narration_hi": "Aur uske baad reporter ki cheekh poori lobby mein gunji — haath jaisa thapad seedha par!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "broken cameras",
+        "ruined phones",
+        "smashed lenses",
+        "phone batteries"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Zhenhaochi Grand Hotel lobby aftermath; smashed camera gear; the angry mob and Qingxia's hiding spot; glass entrance doors; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['broken cameras', 'ruined phones', 'smashed lenses', 'phone batteries']. Depict this narration wordlessly through expression and gaze: Aur uske baad reporter ki cheekh poori lobby mein gunji — haath jaisa thapad seedha par!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch151_s05",
+      "image_path": "scenes/ch151_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 31,
+      "end_sec": 38,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Qingxia ne aankhein band kar li — ab ye ladka usko bhi maar dega, itna to pakka tha.",
+      "narration_hi": "Qingxia ne aankhein band kar li — ab ye ladka usko bhi maar dega, itna to pakka tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "Same lobby as Xun slaps the smirking reporter and the crowd turns on him",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": [
+        "raised hands",
+        "press badges"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Same lobby as Xun slaps the smirking reporter and the crowd turns on him; preserve the listed scene geography. establishing wide; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: ['raised hands', 'press badges']. Depict this narration wordlessly through expression and gaze: Qingxia ne aankhein band kar li — ab ye ladka usko bhi maar dega, itna to pakka tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch151_s06",
+      "image_path": "scenes/ch151_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 38,
+      "end_sec": 46,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Baaki reporters peeche hat gaye, par unki aankhein ab gusse se laal thi — camera toote, izzat chhin gayi.",
+      "narration_hi": "Baaki reporters peeche hat gaye, par unki aankhein ab gusse se laal thi — camera toote, izzat chhin gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "Same lobby as Xun slaps the smirking reporter and the crowd turns on him",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "raised hands",
+        "press badges"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Same lobby as Xun slaps the smirking reporter and the crowd turns on him; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['raised hands', 'press badges']. Depict this narration wordlessly through expression and gaze: Baaki reporters peeche hat gaye, par unki aankhein ab gusse se laal thi — camera toote, izzat chhin gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch151_s07",
+      "image_path": "scenes/ch151_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 46,
+      "end_sec": 54,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ab crowd ne Xun ko gher liya — isne camera tode, ab iska phone bhi todenge!",
+      "narration_hi": "Ab crowd ne Xun ko gher liya — isne camera tode, ab iska phone bhi todenge!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "Same lobby as Xun slaps the smirking reporter and the crowd turns on him",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "raised hands",
+        "press badges"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Same lobby as Xun slaps the smirking reporter and the crowd turns on him; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['raised hands', 'press badges']. Depict this narration wordlessly through expression and gaze: Ab crowd ne Xun ko gher liya — isne camera tode, ab iska phone bhi todenge!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch151_s08",
+      "image_path": "scenes/ch151_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 54,
+      "end_sec": 61,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne haath jodkar kaha — bhai log, camera ke paise Gu Dong denge, das guna! Bas mujhe mat maaro!",
+      "narration_hi": "Xun ne haath jodkar kaha — bhai log, camera ke paise Gu Dong denge, das guna! Bas mujhe mat maaro!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "Same lobby as Xun slaps the smirking reporter and the crowd turns on him",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "raised hands",
+        "press badges"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Same lobby as Xun slaps the smirking reporter and the crowd turns on him; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['raised hands', 'press badges']. Depict this narration wordlessly through expression and gaze: Xun ne haath jodkar kaha — bhai log, camera ke paise Gu Dong denge, das guna! Bas mujhe mat maaro!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch151_s09",
+      "image_path": "scenes/ch151_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 61,
+      "end_sec": 70,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Kisi ne na sune — ek ne phone uthaya shoot karne ke liye, Xun ne use bhi gira diya.",
+      "narration_hi": "Kisi ne na sune — ek ne phone uthaya shoot karne ke liye, Xun ne use bhi gira diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "Same lobby as Xun slaps the smirking reporter and the crowd turns on him",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "raised hands",
+        "press badges"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Same lobby as Xun slaps the smirking reporter and the crowd turns on him; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['raised hands', 'press badges']. Depict this narration wordlessly through expression and gaze: Kisi ne na sune — ek ne phone uthaya shoot karne ke liye, Xun ne use bhi gira diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch151_s10",
+      "image_path": "scenes/ch151_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 70,
+      "end_sec": 78,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ab tak sirf cameras toote the, ab phones bhi tootne lage — floor par kachre ka dher badh raha tha.",
+      "narration_hi": "Ab tak sirf cameras toote the, ab phones bhi tootne lage — floor par kachre ka dher badh raha tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "Xun's corner near the glass doors; the mob closing in",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "phone in Xun's hand"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun's corner near the glass doors; the mob closing in; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: [\"phone in Xun's hand\"]. Depict this narration wordlessly through expression and gaze: Ab tak sirf cameras toote the, ab phones bhi tootne lage — floor par kachre ka dher badh raha tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch151_s11",
+      "image_path": "scenes/ch151_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 78,
+      "end_sec": 87,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun bola — compensate kar denge, data restore kar denge, par shooting band! Aur kisi ne saans bhi nahi li!",
+      "narration_hi": "Xun bola — compensate kar denge, data restore kar denge, par shooting band! Aur kisi ne saans bhi nahi li!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "Xun's corner near the glass doors; the mob closing in",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "phone in Xun's hand"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun's corner near the glass doors; the mob closing in; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: [\"phone in Xun's hand\"]. Depict this narration wordlessly through expression and gaze: Xun bola — compensate kar denge, data restore kar denge, par shooting band! Aur kisi ne saans bhi nahi li!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch151_s12",
+      "image_path": "scenes/ch151_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 87,
+      "end_sec": 96,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Log cheekhne lage — ye pagal hai! Ise pakdo! Aur aage badhne lage.",
+      "narration_hi": "Log cheekhne lage — ye pagal hai! Ise pakdo! Aur aage badhne lage.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "Xun's corner near the glass doors; the mob closing in",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "phone in Xun's hand"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun's corner near the glass doors; the mob closing in; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: [\"phone in Xun's hand\"]. Depict this narration wordlessly through expression and gaze: Log cheekhne lage — ye pagal hai! Ise pakdo! Aur aage badhne lage.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch151_s13",
+      "image_path": "scenes/ch151_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 96,
+      "end_sec": 102,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun peeche hat-ta hat-ta glass doors ke paas aa gaya — ab koi raasta nahi bacha tha.",
+      "narration_hi": "Xun peeche hat-ta hat-ta glass doors ke paas aa gaya — ab koi raasta nahi bacha tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "Xun's corner near the glass doors; the mob closing in",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "phone in Xun's hand"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun's corner near the glass doors; the mob closing in; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: [\"phone in Xun's hand\"]. Depict this narration wordlessly through expression and gaze: Xun peeche hat-ta hat-ta glass doors ke paas aa gaya — ab koi raasta nahi bacha tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch151_s14",
+      "image_path": "scenes/ch151_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 102,
+      "end_sec": 109,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Boardroom mein Gu Dong ka phone baja — Xun ne seedha kaha — Gu Dong, main Zhenhaochi Grand Hotel mein hoon, aapka property? Mujhe peeta ja raha hai! Bachao!",
+      "narration_hi": "Boardroom mein Gu Dong ka phone baja — Xun ne seedha kaha — Gu Dong, main Zhenhaochi Grand Hotel mein hoon, aapka property? Mujhe peeta ja raha hai! Bachao!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "Xun's corner near the glass doors; the mob closing in",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "phone in Xun's hand"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Xun's corner near the glass doors; the mob closing in; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: [\"phone in Xun's hand\"]. Depict this narration wordlessly through expression and gaze: Boardroom mein Gu Dong ka phone baja — Xun ne seedha kaha — Gu Dong, main Zhenhaochi Grand Hotel mein hoon, aapka property? Mujhe peeta ja raha hai! Bachao!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch151_s15",
+      "image_path": "scenes/ch151_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 109,
+      "end_sec": 121,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ka chehra badal gaya — Gu Group ke board mein sabki saansein ruk gayi.",
+      "narration_hi": "Pingsheng ka chehra badal gaya — Gu Group ke board mein sabki saansein ruk gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "Gu Group boardroom; Pingsheng's seat at the head table",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "boardroom table",
+        "Pingsheng's phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu Group boardroom; Pingsheng's seat at the head table; preserve the listed scene geography. establishing wide; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['boardroom table', \"Pingsheng's phone\"]. Depict this narration wordlessly through expression and gaze: Pingsheng ka chehra badal gaya — Gu Group ke board mein sabki saansein ruk gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch151_s16",
+      "image_path": "scenes/ch151_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 121,
+      "end_sec": 128,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne table par kaunsa thapa maara — kisi ne mere Bhai Su ko haath lagaya?!",
+      "narration_hi": "Pingsheng ne table par kaunsa thapa maara — kisi ne mere Bhai Su ko haath lagaya?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "Gu Group boardroom; Pingsheng's seat at the head table",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "boardroom table",
+        "Pingsheng's phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu Group boardroom; Pingsheng's seat at the head table; preserve the listed scene geography. medium two-shot; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['boardroom table', \"Pingsheng's phone\"]. Depict this narration wordlessly through expression and gaze: Pingsheng ne table par kaunsa thapa maara — kisi ne mere Bhai Su ko haath lagaya?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch151_s17",
+      "image_path": "scenes/ch151_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 128,
+      "end_sec": 135,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Aankh ladka — saare logon ko aaj hi Zhenhaochi! Kaam chhodo, apne apne aadmi lekar aao!",
+      "narration_hi": "Aankh ladka — saare logon ko aaj hi Zhenhaochi! Kaam chhodo, apne apne aadmi lekar aao!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "Gu Group boardroom; Pingsheng's seat at the head table",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "boardroom table",
+        "Pingsheng's phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu Group boardroom; Pingsheng's seat at the head table; preserve the listed scene geography. close reaction; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['boardroom table', \"Pingsheng's phone\"]. Depict this narration wordlessly through expression and gaze: Aankh ladka — saare logon ko aaj hi Zhenhaochi! Kaam chhodo, apne apne aadmi lekar aao!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch151_s18",
+      "image_path": "scenes/ch151_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 135,
+      "end_sec": 142,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Boardroom se nikalte hi poora Gu Group dara hua tha — aisi raftar pehle kabhi nahi dekhi thi.",
+      "narration_hi": "Boardroom se nikalte hi poora Gu Group dara hua tha — aisi raftar pehle kabhi nahi dekhi thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "Gu Group boardroom; Pingsheng's seat at the head table",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "boardroom table",
+        "Pingsheng's phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu Group boardroom; Pingsheng's seat at the head table; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['boardroom table', \"Pingsheng's phone\"]. Depict this narration wordlessly through expression and gaze: Boardroom se nikalte hi poora Gu Group dara hua tha — aisi raftar pehle kabhi nahi dekhi thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch151_s19",
+      "image_path": "scenes/ch151_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 142,
+      "end_sec": 150,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Hotel mein ab tak Xun akela lad raha tha — phone tood raha tha, camera tod raha tha, khud bhi thokar kha raha tha.",
+      "narration_hi": "Hotel mein ab tak Xun akela lad raha tha — phone tood raha tha, camera tod raha tha, khud bhi thokar kha raha tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "Gu Group boardroom; Pingsheng's seat at the head table",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "boardroom table",
+        "Pingsheng's phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Gu Group boardroom; Pingsheng's seat at the head table; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['boardroom table', \"Pingsheng's phone\"]. Depict this narration wordlessly through expression and gaze: Hotel mein ab tak Xun akela lad raha tha — phone tood raha tha, camera tod raha tha, khud bhi thokar kha raha tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch151_s20",
+      "image_path": "scenes/ch151_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 150,
+      "end_sec": 160,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Uski shirt phat chuki thi, par hasi ab bhi thi — maza aa raha tha!",
+      "narration_hi": "Uski shirt phat chuki thi, par hasi ab bhi thi — maza aa raha tha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "Back to the hotel entrance; the siege around the glass doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "glass doors",
+        "phones held high"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Back to the hotel entrance; the siege around the glass doors; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['glass doors', 'phones held high']. Depict this narration wordlessly through expression and gaze: Uski shirt phat chuki thi, par hasi ab bhi thi — maza aa raha tha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch151_s21",
+      "image_path": "scenes/ch151_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 160,
+      "end_sec": 167,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Aakhri phone tootne ke baad crowd cheekha — ab iske paas kuchh nahi bacha! Maaro ise!",
+      "narration_hi": "Aakhri phone tootne ke baad crowd cheekha — ab iske paas kuchh nahi bacha! Maaro ise!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "Back to the hotel entrance; the siege around the glass doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "glass doors",
+        "phones held high"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Back to the hotel entrance; the siege around the glass doors; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['glass doors', 'phones held high']. Depict this narration wordlessly through expression and gaze: Aakhri phone tootne ke baad crowd cheekha — ab iske paas kuchh nahi bacha! Maaro ise!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch151_s22",
+      "image_path": "scenes/ch151_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 167,
+      "end_sec": 174,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne glass door par peeth tikai — theek hai, aao! Akela sabke saamne khada hoon!",
+      "narration_hi": "Xun ne glass door par peeth tikai — theek hai, aao! Akela sabke saamne khada hoon!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "Back to the hotel entrance; the siege around the glass doors",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "glass doors",
+        "phones held high"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Back to the hotel entrance; the siege around the glass doors; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['glass doors', 'phones held high']. Depict this narration wordlessly through expression and gaze: Xun ne glass door par peeth tikai — theek hai, aao! Akela sabke saamne khada hoon!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch151_s23",
+      "image_path": "scenes/ch151_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 174,
+      "end_sec": 181,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Tabhi glass doors chaunkar khul gaye — sau se zyada kaale suit wale andar ghus aaye!",
+      "narration_hi": "Tabhi glass doors chaunkar khul gaye — sau se zyada kaale suit wale andar ghus aaye!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "Back to the hotel entrance; the siege around the glass doors",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "glass doors",
+        "phones held high"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Back to the hotel entrance; the siege around the glass doors; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['glass doors', 'phones held high']. Depict this narration wordlessly through expression and gaze: Tabhi glass doors chaunkar khul gaye — sau se zyada kaale suit wale andar ghus aaye!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch151_s24",
+      "image_path": "scenes/ch151_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 181,
+      "end_sec": 188,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Gu guards ne ek line banai — aage badhne ki himmat kisi mein nahi thi.",
+      "narration_hi": "Gu guards ne ek line banai — aage badhne ki himmat kisi mein nahi thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "Back to the hotel entrance; the siege around the glass doors",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "glass doors",
+        "phones held high"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Back to the hotel entrance; the siege around the glass doors; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['glass doors', 'phones held high']. Depict this narration wordlessly through expression and gaze: Gu guards ne ek line banai — aage badhne ki himmat kisi mein nahi thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch151_s25",
+      "image_path": "scenes/ch151_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 188,
+      "end_sec": 195,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Beech se Gu Pingsheng nikle — overcoat, chehra patthar jaisa — kisne yahan logon ko maara?",
+      "narration_hi": "Beech se Gu Pingsheng nikle — overcoat, chehra patthar jaisa — kisne yahan logon ko maara?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "The lobby crush as Xun smashes a reporter's phone on the floor",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "shattered phone",
+        "floor tiles"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The lobby crush as Xun smashes a reporter's phone on the floor; preserve the listed scene geography. establishing wide; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['shattered phone', 'floor tiles']. Depict this narration wordlessly through expression and gaze: Beech se Gu Pingsheng nikle — overcoat, chehra patthar jaisa — kisne yahan logon ko maara?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch151_s26",
+      "image_path": "scenes/ch151_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 195,
+      "end_sec": 202,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Pura crowd ek saath ungli uthake Xun ki taraf dikha diya.",
+      "narration_hi": "Pura crowd ek saath ungli uthake Xun ki taraf dikha diya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "The lobby crush as Xun smashes a reporter's phone on the floor",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "shattered phone",
+        "floor tiles"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The lobby crush as Xun smashes a reporter's phone on the floor; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['shattered phone', 'floor tiles']. Depict this narration wordlessly through expression and gaze: Pura crowd ek saath ungli uthake Xun ki taraf dikha diya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch151_s27",
+      "image_path": "scenes/ch151_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 202,
+      "end_sec": 207,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne bhi ungli uthai — Gu Dong, inhone mujhe maara! Sab camera mere chehre par the!",
+      "narration_hi": "Xun ne bhi ungli uthai — Gu Dong, inhone mujhe maara! Sab camera mere chehre par the!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "The lobby crush as Xun smashes a reporter's phone on the floor",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "shattered phone",
+        "floor tiles"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The lobby crush as Xun smashes a reporter's phone on the floor; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['shattered phone', 'floor tiles']. Depict this narration wordlessly through expression and gaze: Xun ne bhi ungli uthai — Gu Dong, inhone mujhe maara! Sab camera mere chehre par the!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch151_s28",
+      "image_path": "scenes/ch151_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 207,
+      "end_sec": 214,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ke kaan khol — matlab ye log mere Bhai Su ko chhed rahe the?",
+      "narration_hi": "Pingsheng ke kaan khol — matlab ye log mere Bhai Su ko chhed rahe the?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "The lobby crush as Xun smashes a reporter's phone on the floor",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "shattered phone",
+        "floor tiles"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The lobby crush as Xun smashes a reporter's phone on the floor; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['shattered phone', 'floor tiles']. Depict this narration wordlessly through expression and gaze: Pingsheng ke kaan khol — matlab ye log mere Bhai Su ko chhed rahe the?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch151_s29",
+      "image_path": "scenes/ch151_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 214,
+      "end_sec": 221,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Ek line mein aagya — sabko pakad lo! In paparazzion ko andar daalo!",
+      "narration_hi": "Ek line mein aagya — sabko pakad lo! In paparazzion ko andar daalo!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "The lobby crush as Xun smashes a reporter's phone on the floor",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "shattered phone",
+        "floor tiles"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The lobby crush as Xun smashes a reporter's phone on the floor; preserve the listed scene geography. detail insert; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['shattered phone', 'floor tiles']. Depict this narration wordlessly through expression and gaze: Ek line mein aagya — sabko pakad lo! In paparazzion ko andar daalo!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch151_s30",
+      "image_path": "scenes/ch151_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 221,
+      "end_sec": 227,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Gu guards aage badhe, reporters bhaagne lage — par koi bach nahi saka.",
+      "narration_hi": "Gu guards aage badhe, reporters bhaagne lage — par koi bach nahi saka.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "Hotel entrance doors bursting open; Gu guards pouring in black-uniform",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "smashed door frames",
+        "black uniforms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel entrance doors bursting open; Gu guards pouring in black-uniform; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['smashed door frames', 'black uniforms']. Depict this narration wordlessly through expression and gaze: Gu guards aage badhe, reporters bhaagne lage — par koi bach nahi saka.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch151_s31",
+      "image_path": "scenes/ch151_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 227,
+      "end_sec": 233,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Do minute mein poora maidan shaant — sirf haath jode hue cameraman aur Gu Dong ka thaand bhara chehra bacha.",
+      "narration_hi": "Do minute mein poora maidan shaant — sirf haath jode hue cameraman aur Gu Dong ka thaand bhara chehra bacha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "Hotel entrance doors bursting open; Gu guards pouring in black-uniform",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "smashed door frames",
+        "black uniforms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel entrance doors bursting open; Gu guards pouring in black-uniform; preserve the listed scene geography. medium two-shot; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['smashed door frames', 'black uniforms']. Depict this narration wordlessly through expression and gaze: Do minute mein poora maidan shaant — sirf haath jode hue cameraman aur Gu Dong ka thaand bhara chehra bacha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch151_s32",
+      "image_path": "scenes/ch151_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 233,
+      "end_sec": 242,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Bheed mein kisi ne pehchana — ye to Gu Pingsheng hain! Gu Group wale Gu Dong!",
+      "narration_hi": "Bheed mein kisi ne pehchana — ye to Gu Pingsheng hain! Gu Group wale Gu Dong!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "Hotel entrance doors bursting open; Gu guards pouring in black-uniform",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "smashed door frames",
+        "black uniforms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel entrance doors bursting open; Gu guards pouring in black-uniform; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['smashed door frames', 'black uniforms']. Depict this narration wordlessly through expression and gaze: Bheed mein kisi ne pehchana — ye to Gu Pingsheng hain! Gu Group wale Gu Dong!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch151_s33",
+      "image_path": "scenes/ch151_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 242,
+      "end_sec": 249,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Log ghabra gaye — Gu Dong khud aa gaye, matlab ye ladka itna bada aadmi hai?",
+      "narration_hi": "Log ghabra gaye — Gu Dong khud aa gaye, matlab ye ladka itna bada aadmi hai?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "Hotel entrance doors bursting open; Gu guards pouring in black-uniform",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "smashed door frames",
+        "black uniforms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel entrance doors bursting open; Gu guards pouring in black-uniform; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['smashed door frames', 'black uniforms']. Depict this narration wordlessly through expression and gaze: Log ghabra gaye — Gu Dong khud aa gaye, matlab ye ladka itna bada aadmi hai?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch151_s34",
+      "image_path": "scenes/ch151_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 249,
+      "end_sec": 256,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Ek reporter ne bhadak kar kaha — hum to sirf Su Qingxia ki photo khinch rahe the!",
+      "narration_hi": "Ek reporter ne bhadak kar kaha — hum to sirf Su Qingxia ki photo khinch rahe the!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "Hotel entrance doors bursting open; Gu guards pouring in black-uniform",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "smashed door frames",
+        "black uniforms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hotel entrance doors bursting open; Gu guards pouring in black-uniform; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['smashed door frames', 'black uniforms']. Depict this narration wordlessly through expression and gaze: Ek reporter ne bhadak kar kaha — hum to sirf Su Qingxia ki photo khinch rahe the!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch151_s35",
+      "image_path": "scenes/ch151_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 256,
+      "end_sec": 263,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Qingxia ka chehra laal ho gaya — phir se uska naam beech mein aa gaya.",
+      "narration_hi": "Qingxia ka chehra laal ho gaya — phir se uska naam beech mein aa gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "The crowd parting as Pingsheng storms through in a black overcoat",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": [
+        "Pingsheng's overcoat",
+        "guard formation"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The crowd parting as Pingsheng storms through in a black overcoat; preserve the listed scene geography. establishing wide; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: [\"Pingsheng's overcoat\", 'guard formation']. Depict this narration wordlessly through expression and gaze: Qingxia ka chehra laal ho gaya — phir se uska naam beech mein aa gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch151_s36",
+      "image_path": "scenes/ch151_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 263,
+      "end_sec": 270,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne taali bajai — to ye pakka! Camera meri behen par tha, to maine self-defense kiya!",
+      "narration_hi": "Xun ne taali bajai — to ye pakka! Camera meri behen par tha, to maine self-defense kiya!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "The crowd parting as Pingsheng storms through in a black overcoat",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "Pingsheng's overcoat",
+        "guard formation"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The crowd parting as Pingsheng storms through in a black overcoat; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: [\"Pingsheng's overcoat\", 'guard formation']. Depict this narration wordlessly through expression and gaze: Xun ne taali bajai — to ye pakka! Camera meri behen par tha, to maine self-defense kiya!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch151_s37",
+      "image_path": "scenes/ch151_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 270,
+      "end_sec": 277,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne ek nazar maari — Bhai Su ne self-defense kiya, aap logon ne uski behen ko pareshan kiya.",
+      "narration_hi": "Pingsheng ne ek nazar maari — Bhai Su ne self-defense kiya, aap logon ne uski behen ko pareshan kiya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "The crowd parting as Pingsheng storms through in a black overcoat",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "Pingsheng's overcoat",
+        "guard formation"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The crowd parting as Pingsheng storms through in a black overcoat; preserve the listed scene geography. close reaction; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: [\"Pingsheng's overcoat\", 'guard formation']. Depict this narration wordlessly through expression and gaze: Pingsheng ne ek nazar maari — Bhai Su ne self-defense kiya, aap logon ne uski behen ko pareshan kiya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch151_s38",
+      "image_path": "scenes/ch151_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 277,
+      "end_sec": 285,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Unka faisla suna gaya — reporters station bheje gaye, unke saare footage seize kar liye gaye.",
+      "narration_hi": "Unka faisla suna gaya — reporters station bheje gaye, unke saare footage seize kar liye gaye.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "The crowd parting as Pingsheng storms through in a black overcoat",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "Pingsheng's overcoat",
+        "guard formation"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The crowd parting as Pingsheng storms through in a black overcoat; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: [\"Pingsheng's overcoat\", 'guard formation']. Depict this narration wordlessly through expression and gaze: Unka faisla suna gaya — reporters station bheje gaye, unke saare footage seize kar liye gaye.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch151_s39",
+      "image_path": "scenes/ch151_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 285,
+      "end_sec": 292,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne aaram se gardan mudi — Gu Dong aaye, aur khel khatam!",
+      "narration_hi": "Xun ne aaram se gardan mudi — Gu Dong aaye, aur khel khatam!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "The crowd parting as Pingsheng storms through in a black overcoat",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "Pingsheng's overcoat",
+        "guard formation"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The crowd parting as Pingsheng storms through in a black overcoat; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: [\"Pingsheng's overcoat\", 'guard formation']. Depict this narration wordlessly through expression and gaze: Xun ne aaram se gardan mudi — Gu Dong aaye, aur khel khatam!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch151_s40",
+      "image_path": "scenes/ch151_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 292,
+      "end_sec": 298,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Qingxia bahar nikli, dhoop mein khadi rahi — uska chhupa hua chehra ab dikhne laga tha.",
+      "narration_hi": "Qingxia bahar nikli, dhoop mein khadi rahi — uska chhupa hua chehra ab dikhne laga tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "The standoff: Pingsheng demanding the culprit, fingers pointing every which way",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": [
+        "pointing hands"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The standoff: Pingsheng demanding the culprit, fingers pointing every which way; preserve the listed scene geography. establishing wide; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: ['pointing hands']. Depict this narration wordlessly through expression and gaze: Qingxia bahar nikli, dhoop mein khadi rahi — uska chhupa hua chehra ab dikhne laga tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch151_s41",
+      "image_path": "scenes/ch151_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 298,
+      "end_sec": 305,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Usne kaha — bhaiya, aapne sach mein sab kuchh tod diya...",
+      "narration_hi": "Usne kaha — bhaiya, aapne sach mein sab kuchh tod diya...",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "The standoff: Pingsheng demanding the culprit, fingers pointing every which way",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": [
+        "pointing hands"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The standoff: Pingsheng demanding the culprit, fingers pointing every which way; preserve the listed scene geography. medium two-shot; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: ['pointing hands']. Depict this narration wordlessly through expression and gaze: Usne kaha — bhaiya, aapne sach mein sab kuchh tod diya.... No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch151_s42",
+      "image_path": "scenes/ch151_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 305,
+      "end_sec": 310,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun hasa — behen, media wale hote hain hi aise — jab tak todoge nahi, tab tak chodte nahi.",
+      "narration_hi": "Xun hasa — behen, media wale hote hain hi aise — jab tak todoge nahi, tab tak chodte nahi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "The standoff: Pingsheng demanding the culprit, fingers pointing every which way",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "pointing hands"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The standoff: Pingsheng demanding the culprit, fingers pointing every which way; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['pointing hands']. Depict this narration wordlessly through expression and gaze: Xun hasa — behen, media wale hote hain hi aise — jab tak todoge nahi, tab tak chodte nahi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch151_s43",
+      "image_path": "scenes/ch151_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 310,
+      "end_sec": 318,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qingxia"
+      ],
+      "action": "Qingxia ne pehli baar socha — ye bhaiya pagal zaroor hai, par pagalpan mein bhi koi to himmat hoti hai.",
+      "narration_hi": "Qingxia ne pehli baar socha — ye bhaiya pagal zaroor hai, par pagalpan mein bhi koi to himmat hoti hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "The standoff: Pingsheng demanding the culprit, fingers pointing every which way",
+      "positions": {
+        "su_qingxia": "center"
+      },
+      "outfits": {
+        "su_qingxia": "registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks"
+      },
+      "props": [
+        "pointing hands"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The standoff: Pingsheng demanding the culprit, fingers pointing every which way; preserve the listed scene geography. over-the-shoulder; show only su_qingxia; positions {\"su_qingxia\": \"center\"}. Identity/wardrobe locks: su_qingxia: registry baseline: burgundy side-part waves, silver star drops, lavender blazer, white top and trousers; preserve these locks. Props: ['pointing hands']. Depict this narration wordlessly through expression and gaze: Qingxia ne pehli baar socha — ye bhaiya pagal zaroor hai, par pagalpan mein bhi koi to himmat hoti hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch151_s44",
+      "image_path": "scenes/ch151_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 318,
+      "end_sec": 327,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Xun ne kaha — ab chalo, ghar! Aaj ka drama kaafi tha, kal ka episode kal dekhenge.",
+      "narration_hi": "Xun ne kaha — ab chalo, ghar! Aaj ka drama kaafi tha, kal ka episode kal dekhenge.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "The standoff: Pingsheng demanding the culprit, fingers pointing every which way",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "pointing hands"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The standoff: Pingsheng demanding the culprit, fingers pointing every which way; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['pointing hands']. Depict this narration wordlessly through expression and gaze: Xun ne kaha — ab chalo, ghar! Aaj ka drama kaafi tha, kal ka episode kal dekhenge.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch151_s45",
+      "image_path": "scenes/ch151_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 327,
+      "end_sec": 334,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng ne bola — Gu Dong bolna band! Mujhe Bhai Su bolna pasand hai!",
+      "narration_hi": "Pingsheng ne bola — Gu Dong bolna band! Mujhe Bhai Su bolna pasand hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "establishing wide",
+      "geography": "The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "handcuffs",
+        "waiting black cars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd; preserve the listed scene geography. establishing wide; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['handcuffs', 'waiting black cars']. Depict this narration wordlessly through expression and gaze: Pingsheng ne bola — Gu Dong bolna band! Mujhe Bhai Su bolna pasand hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch151_s46",
+      "image_path": "scenes/ch151_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 334,
+      "end_sec": 340,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Gu guards ne raasta khola — aur dono bhai bahar nikal gaye, peeche toota hua lobby reh gaya.",
+      "narration_hi": "Gu guards ne raasta khola — aur dono bhai bahar nikal gaye, peeche toota hua lobby reh gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "medium two-shot",
+      "geography": "The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "handcuffs",
+        "waiting black cars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd; preserve the listed scene geography. medium two-shot; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['handcuffs', 'waiting black cars']. Depict this narration wordlessly through expression and gaze: Gu guards ne raasta khola — aur dono bhai bahar nikal gaye, peeche toota hua lobby reh gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch151_s47",
+      "image_path": "scenes/ch151_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 340,
+      "end_sec": 348,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Gaadi mein Xun ne aankhein band ki — aur uski neend mein ek hi khayal tha: ab agla kisne toda jaaye.",
+      "narration_hi": "Gaadi mein Xun ne aankhein band ki — aur uski neend mein ek hi khayal tha: ab agla kisne toda jaaye.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "close reaction",
+      "geography": "The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "handcuffs",
+        "waiting black cars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['handcuffs', 'waiting black cars']. Depict this narration wordlessly through expression and gaze: Gaadi mein Xun ne aankhein band ki — aur uski neend mein ek hi khayal tha: ab agla kisne toda jaaye.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch151_s48",
+      "image_path": "scenes/ch151_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 348,
+      "end_sec": 357,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "gu_pingsheng"
+      ],
+      "action": "Pingsheng muskura rahe the — Bhai Su ko kisi ne haath lagaya, aur Gu Group ne aaj poori duniya ko dikha diya ki uska matlab kya hai.",
+      "narration_hi": "Pingsheng muskura rahe the — Bhai Su ko kisi ne haath lagaya, aur Gu Group ne aaj poori duniya ko dikha diya ki uska matlab kya hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "over-the-shoulder",
+      "geography": "The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd",
+      "positions": {
+        "gu_pingsheng": "center"
+      },
+      "outfits": {
+        "gu_pingsheng": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "handcuffs",
+        "waiting black cars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd; preserve the listed scene geography. over-the-shoulder; show only gu_pingsheng; positions {\"gu_pingsheng\": \"center\"}. Identity/wardrobe locks: gu_pingsheng: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['handcuffs', 'waiting black cars']. Depict this narration wordlessly through expression and gaze: Pingsheng muskura rahe the — Bhai Su ko kisi ne haath lagaya, aur Gu Group ne aaj poori duniya ko dikha diya ki uska matlab kya hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch151_s49",
+      "image_path": "scenes/ch151_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 357,
+      "end_sec": 368,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Aur Zhenhaochi Grand Hotel ka naam ab hamesha ke liye — Gu Dong ke Bhai Su wale incident ke saath jud gaya.",
+      "narration_hi": "Aur Zhenhaochi Grand Hotel ka naam ab hamesha ke liye — Gu Dong ke Bhai Su wale incident ke saath jud gaya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414997.html",
+      "camera": "detail insert",
+      "geography": "The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "handcuffs",
+        "waiting black cars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. The arrest line: paparazzi dragged toward waiting vehicles; the awestruck crowd; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['handcuffs', 'waiting black cars']. Depict this narration wordlessly through expression and gaze: Aur Zhenhaochi Grand Hotel ka naam ab hamesha ke liye — Gu Dong ke Bhai Su wale incident ke saath jud gaya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch151_s50",
+      "image_path": "scenes/ch151_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 368,
+      "end_sec": 377,
+      "target_duration_sec": 9
+    }
+  ]
+}

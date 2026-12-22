@@ -1,0 +1,1525 @@
+{
+  "chapter": 125,
+  "title": "Vemn Pakda Gaya, Tang Parivar Ka Badla!",
+  "source": [
+    "https://www.shuhaige.net/362440/125414945.html"
+  ],
+  "listing": "https://fanqienovel.com/page/7410614643342724121",
+  "design": "50 planned stills; full chapter text reviewed on the public-reader page (unofficial transcription); Hinglish adaptation for planning only.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 454,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "'Aaaahhh!' — cheekh poori ward mein goonji. Ek pal ke liye har shakl jam gayi.",
+      "narration_hi": "'Aaaahhh!' — cheekh poori ward mein goonji. Ek pal ke liye har shakl jam gayi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, cheekh ke baad",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "ward ka samaan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, cheekh ke baad; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ward ka samaan, bheed. Depict this narration wordlessly through expression and gaze: 'Aaaahhh!' — cheekh poori ward mein goonji. Ek pal ke liye har shakl jam gayi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch125_s01",
+      "image_path": "scenes/ch125_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 7,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Sabko aashcharya tha — Shauun achanak kahan se aa gaya? Wahi toh tha jo sabki samajh se bahar tha.",
+      "narration_hi": "Sabko aashcharya tha — Shauun achanak kahan se aa gaya? Wahi toh tha jo sabki samajh se bahar tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, cheekh ke baad",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "ward ka samaan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, cheekh ke baad; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ward ka samaan, bheed. Depict this narration wordlessly through expression and gaze: Sabko aashcharya tha — Shauun achanak kahan se aa gaya? Wahi toh tha jo sabki samajh se bahar tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch125_s02",
+      "image_path": "scenes/ch125_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 7,
+      "end_sec": 15,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "Qingmi ka dil bhi dhadka — gussa aur dar dono. Xinlan chakkar kha kar gir gayi, uth kar dekha: 'Su... SHAUUN?!",
+      "narration_hi": "Qingmi ka dil bhi dhadka — gussa aur dar dono. Xinlan chakkar kha kar gir gayi, uth kar dekha: 'Su... SHAUUN?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, cheekh ke baad",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "ward ka samaan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, cheekh ke baad; preserve the listed scene geography. close reaction; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ward ka samaan, bheed. Depict this narration wordlessly through expression and gaze: Qingmi ka dil bhi dhadka — gussa aur dar dono. Xinlan chakkar kha kar gir gayi, uth kar dekha: 'Su... SHAUUN?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch125_s03",
+      "image_path": "scenes/ch125_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 15,
+      "end_sec": 24,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "'Yeh chhota janwar har baar waqt par kaise aa jaata hai? Jaise hi main gaali dene wali hoti hoon...'",
+      "narration_hi": "'Yeh chhota janwar har baar waqt par kaise aa jaata hai? Jaise hi main gaali dene wali hoti hoon...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, cheekh ke baad",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "ward ka samaan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, cheekh ke baad; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ward ka samaan, bheed. Depict this narration wordlessly through expression and gaze: 'Yeh chhota janwar har baar waqt par kaise aa jaata hai? Jaise hi main gaali dene wali hoti hoon...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch125_s04",
+      "image_path": "scenes/ch125_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 24,
+      "end_sec": 32,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Ghabra mat, maine sab sun liya.' Shauun ne kandha jhatak kar kaha: 'Ab bata — teri maa ne mujhe gaali di, ab main kya karun?'",
+      "narration_hi": "'Ghabra mat, maine sab sun liya.' Shauun ne kandha jhatak kar kaha: 'Ab bata — teri maa ne mujhe gaali di, ab main kya karun?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, cheekh ke baad",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "ward ka samaan, bheed",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, cheekh ke baad; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ward ka samaan, bheed. Depict this narration wordlessly through expression and gaze: 'Ghabra mat, maine sab sun liya.' Shauun ne kandha jhatak kar kaha: 'Ab bata — teri maa ne mujhe gaali di, ab main kya karun?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch125_s05",
+      "image_path": "scenes/ch125_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 32,
+      "end_sec": 43,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "'Tujhe... tu ruk! Main police ko bulaaungi, adalat le jaungi! Teri zindagi kharab kar doongi!' Xinlan cheekh rahi thi.",
+      "narration_hi": "'Tujhe... tu ruk! Main police ko bulaaungi, adalat le jaungi! Teri zindagi kharab kar doongi!' Xinlan cheekh rahi thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Shauun ka achanak aana",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun khada, sab chauke",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Shauun ka achanak aana; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun khada, sab chauke. Depict this narration wordlessly through expression and gaze: 'Tujhe... tu ruk! Main police ko bulaaungi, adalat le jaungi! Teri zindagi kharab kar doongi!' Xinlan cheekh rahi thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch125_s06",
+      "image_path": "scenes/ch125_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 43,
+      "end_sec": 51,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Toh dekhte hain — mera haath utarna zyada bhaari hai, ya tumhari ugal-pulk aur badnaami.' Shauun ki nazar thandi thi.",
+      "narration_hi": "'Toh dekhte hain — mera haath utarna zyada bhaari hai, ya tumhari ugal-pulk aur badnaami.' Shauun ki nazar thandi thi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Shauun ka achanak aana",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Shauun khada, sab chauke",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Shauun ka achanak aana; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Shauun khada, sab chauke. Depict this narration wordlessly through expression and gaze: 'Toh dekhte hain — mera haath utarna zyada bhaari hai, ya tumhari ugal-pulk aur badnaami.' Shauun ki nazar thandi thi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch125_s07",
+      "image_path": "scenes/ch125_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 51,
+      "end_sec": 60,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Aur uske saath-saath Vemn ke gaal par THAP-THAP — kuch bade thappad! Vemn: 'Maine kuch nahi kiya, maarta kyun ho?!' 'Maaf karna, aadat hai.'",
+      "narration_hi": "Aur uske saath-saath Vemn ke gaal par THAP-THAP — kuch bade thappad! Vemn: 'Maine kuch nahi kiya, maarta kyun ho?!' 'Maaf karna, aadat hai.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Shauun ka achanak aana",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Shauun khada, sab chauke",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Shauun ka achanak aana; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Shauun khada, sab chauke. Depict this narration wordlessly through expression and gaze: Aur uske saath-saath Vemn ke gaal par THAP-THAP — kuch bade thappad! Vemn: 'Maine kuch nahi kiya, maarta kyun ho?!' 'Maaf karna, aadat hai.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch125_s08",
+      "image_path": "scenes/ch125_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 60,
+      "end_sec": 70,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Paanch shabd mein Vemn ko jaise jaan nikalne wali thi — agar Xinlan na sambhalti toh seedha gir jaata.",
+      "narration_hi": "Paanch shabd mein Vemn ko jaise jaan nikalne wali thi — agar Xinlan na sambhalti toh seedha gir jaata.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Shauun ka achanak aana",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun khada, sab chauke",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Shauun ka achanak aana; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun khada, sab chauke. Depict this narration wordlessly through expression and gaze: Paanch shabd mein Vemn ko jaise jaan nikalne wali thi — agar Xinlan na sambhalti toh seedha gir jaata.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch125_s09",
+      "image_path": "scenes/ch125_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 70,
+      "end_sec": 78,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Ab Vemn darr gaya — kya Shauun ne sun liya? Agar sun liya toh shak ho jayega; agar nahi suna toh jo kaha uska kya?",
+      "narration_hi": "Ab Vemn darr gaya — kya Shauun ne sun liya? Agar sun liya toh shak ho jayega; agar nahi suna toh jo kaha uska kya?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Shauun ka achanak aana",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun khada, sab chauke",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Shauun ka achanak aana; preserve the listed scene geography. detail insert; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun khada, sab chauke. Depict this narration wordlessly through expression and gaze: Ab Vemn darr gaya — kya Shauun ne sun liya? Agar sun liya toh shak ho jayega; agar nahi suna toh jo kaha uska kya?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch125_s10",
+      "image_path": "scenes/ch125_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 78,
+      "end_sec": 89,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_qingwan"
+      ],
+      "action": "'Gu Chacha! Qingwan behen, tum log bhi?' — Chengye ne gussa thoda karke shishtata se poocha.",
+      "narration_hi": "'Gu Chacha! Qingwan behen, tum log bhi?' — Chengye ne gussa thoda karke shishtata se poocha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Xinlan par thappad",
+      "positions": {
+        "gu_qingwan": "center"
+      },
+      "outfits": {
+        "gu_qingwan": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Xinlan zameen par, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Xinlan par thappad; preserve the listed scene geography. establishing wide; show only gu_qingwan; positions {\"gu_qingwan\": \"center\"}. Identity/wardrobe locks: gu_qingwan: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Xinlan zameen par, Shauun. Depict this narration wordlessly through expression and gaze: 'Gu Chacha! Qingwan behen, tum log bhi?' — Chengye ne gussa thoda karke shishtata se poocha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch125_s11",
+      "image_path": "scenes/ch125_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 89,
+      "end_sec": 96,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ne saans li: 'Humne abhi aapke baap se mila, suna aap yahan ho toh dekhne aa gaye.",
+      "narration_hi": "Tianwei ne saans li: 'Humne abhi aapke baap se mila, suna aap yahan ho toh dekhne aa gaye.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Xinlan par thappad",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Xinlan zameen par, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Xinlan par thappad; preserve the listed scene geography. medium two-shot; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Xinlan zameen par, Shauun. Depict this narration wordlessly through expression and gaze: Tianwei ne saans li: 'Humne abhi aapke baap se mila, suna aap yahan ho toh dekhne aa gaye.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch125_s12",
+      "image_path": "scenes/ch125_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 96,
+      "end_sec": 104,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Chengye ah — yahan tak aana aasan nahi tha, faislon se pehle socho, kisi an-laayak ke liye apni barbaadi mat karo.'",
+      "narration_hi": "Chengye ah — yahan tak aana aasan nahi tha, faislon se pehle socho, kisi an-laayak ke liye apni barbaadi mat karo.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Xinlan par thappad",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Xinlan zameen par, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Xinlan par thappad; preserve the listed scene geography. close reaction; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Xinlan zameen par, Shauun. Depict this narration wordlessly through expression and gaze: Chengye ah — yahan tak aana aasan nahi tha, faislon se pehle socho, kisi an-laayak ke liye apni barbaadi mat karo.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch125_s13",
+      "image_path": "scenes/ch125_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 104,
+      "end_sec": 113,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Shukriya Gu Chacha — par mujhe apne faislon ka pata hai.' 'Theek hai, phir apne aap sambhal lo.'",
+      "narration_hi": "'Shukriya Gu Chacha — par mujhe apne faislon ka pata hai.' 'Theek hai, phir apne aap sambhal lo.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Xinlan par thappad",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Xinlan zameen par, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Xinlan par thappad; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Xinlan zameen par, Shauun. Depict this narration wordlessly through expression and gaze: 'Shukriya Gu Chacha — par mujhe apne faislon ka pata hai.' 'Theek hai, phir apne aap sambhal lo.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch125_s14",
+      "image_path": "scenes/ch125_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 113,
+      "end_sec": 121,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "Tianwei ki maujoodagi ne Chengye ka pradarshan rok diya — par andar ka gussa abhi bhi jal raha tha.",
+      "narration_hi": "Tianwei ki maujoodagi ne Chengye ka pradarshan rok diya — par andar ka gussa abhi bhi jal raha tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Xinlan par thappad",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Xinlan zameen par, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Xinlan par thappad; preserve the listed scene geography. detail insert; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Xinlan zameen par, Shauun. Depict this narration wordlessly through expression and gaze: Tianwei ki maujoodagi ne Chengye ka pradarshan rok diya — par andar ka gussa abhi bhi jal raha tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch125_s15",
+      "image_path": "scenes/ch125_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 121,
+      "end_sec": 129,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Vemn ki baatein abhi bhi kaanon mein goonj rahi thin, aur Shauun saamne — ab poochna hi padega.",
+      "narration_hi": "Vemn ki baatein abhi bhi kaanon mein goonj rahi thin, aur Shauun saamne — ab poochna hi padega.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Vemn ki taraf",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn ke gaal, Shauun ka haath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki taraf; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn ke gaal, Shauun ka haath. Depict this narration wordlessly through expression and gaze: Vemn ki baatein abhi bhi kaanon mein goonj rahi thin, aur Shauun saamne — ab poochna hi padega.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch125_s16",
+      "image_path": "scenes/ch125_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 129,
+      "end_sec": 137,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_chengye",
+        "su_xun"
+      ],
+      "action": "'Shauun chhote dost, kuch poochna hai.' Shauun ne bhaun chadhayi: 'Kya? In logon ka pichha karne aaye ho? Pehle wahi buzurg ne gaali di thi!'",
+      "narration_hi": "'Shauun chhote dost, kuch poochna hai.' Shauun ne bhaun chadhayi: 'Kya? In logon ka pichha karne aaye ho? Pehle wahi buzurg ne gaali di thi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Vemn ki taraf",
+      "positions": {
+        "tang_chengye": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn ke gaal, Shauun ka haath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki taraf; preserve the listed scene geography. medium two-shot; show only tang_chengye, su_xun; positions {\"tang_chengye\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn ke gaal, Shauun ka haath. Depict this narration wordlessly through expression and gaze: 'Shauun chhote dost, kuch poochna hai.' Shauun ne bhaun chadhayi: 'Kya? In logon ka pichha karne aaye ho? Pehle wahi buzurg ne gaali di thi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch125_s17",
+      "image_path": "scenes/ch125_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 137,
+      "end_sec": 148,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "gu_tianwei"
+      ],
+      "action": "'Haan haan haan! Budha main gawahi de sakta hoon — gali ka ek-shabd bahar aane hi wala tha, tabhi mere Shauun dost ne faisla kar diya — gandagi ko jad se khatam!'",
+      "narration_hi": "'Haan haan haan! Budha main gawahi de sakta hoon — gali ka ek-shabd bahar aane hi wala tha, tabhi mere Shauun dost ne faisla kar diya — gandagi ko jad se khatam!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Vemn ki taraf",
+      "positions": {
+        "gu_tianwei": "center"
+      },
+      "outfits": {
+        "gu_tianwei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair"
+      },
+      "props": "Vemn ke gaal, Shauun ka haath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki taraf; preserve the listed scene geography. close reaction; show only gu_tianwei; positions {\"gu_tianwei\": \"center\"}. Identity/wardrobe locks: gu_tianwei: registered provisional identity only; source wardrobe unspecified; do not invent costume details; seated in wheelchair. Props: Vemn ke gaal, Shauun ka haath. Depict this narration wordlessly through expression and gaze: 'Haan haan haan! Budha main gawahi de sakta hoon — gali ka ek-shabd bahar aane hi wala tha, tabhi mere Shauun dost ne faisla kar diya — gandagi ko jad se khatam!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch125_s18",
+      "image_path": "scenes/ch125_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 148,
+      "end_sec": 161,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Xinlan ka chehra hareela ho gaya — mann mein bola 'budhe amangal' — par woh Gu parivar ke mukhiya hain, chup rehne ke siva koi chhaara nahi.",
+      "narration_hi": "Xinlan ka chehra hareela ho gaya — mann mein bola 'budhe amangal' — par woh Gu parivar ke mukhiya hain, chup rehne ke siva koi chhaara nahi.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Vemn ki taraf",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn ke gaal, Shauun ka haath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki taraf; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn ke gaal, Shauun ka haath. Depict this narration wordlessly through expression and gaze: Xinlan ka chehra hareela ho gaya — mann mein bola 'budhe amangal' — par woh Gu parivar ke mukhiya hain, chup rehne ke siva koi chhaara nahi.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch125_s19",
+      "image_path": "scenes/ch125_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 161,
+      "end_sec": 172,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye ko dono ka jhagda se koi matlab nahi — usse sach chahiye: '",
+      "narration_hi": "Chengye ko dono ka jhagda se koi matlab nahi — usse sach chahiye: '",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Vemn ki taraf",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn ke gaal, Shauun ka haath",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki taraf; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn ke gaal, Shauun ka haath. Depict this narration wordlessly through expression and gaze: Chengye ko dono ka jhagda se koi matlab nahi — usse sach chahiye: '. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch125_s20",
+      "image_path": "scenes/ch125_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 172,
+      "end_sec": 178,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Shauun chhote dost, bas ek sawaal — Vemn ke haath mein woh parchi tumse judi hai ya nahi?'",
+      "narration_hi": "Shauun chhote dost, bas ek sawaal — Vemn ke haath mein woh parchi tumse judi hai ya nahi?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Gu log aate hue",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wheelchair, Qingwan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Gu log aate hue; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wheelchair, Qingwan. Depict this narration wordlessly through expression and gaze: Shauun chhote dost, bas ek sawaal — Vemn ke haath mein woh parchi tumse judi hai ya nahi?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch125_s21",
+      "image_path": "scenes/ch125_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 178,
+      "end_sec": 186,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Kaun si parchi?' Shauun ne aashcharya se kaha — 'Kya Vemn ne phir se kuch utha kar tumhare buzurg ko theek karne ki koshish ki? Ek hi chhal se Tang parivar do baar?'",
+      "narration_hi": "'Kaun si parchi?' Shauun ne aashcharya se kaha — 'Kya Vemn ne phir se kuch utha kar tumhare buzurg ko theek karne ki koshish ki? Ek hi chhal se Tang parivar do baar?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Gu log aate hue",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wheelchair, Qingwan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Gu log aate hue; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wheelchair, Qingwan. Depict this narration wordlessly through expression and gaze: 'Kaun si parchi?' Shauun ne aashcharya se kaha — 'Kya Vemn ne phir se kuch utha kar tumhare buzurg ko theek karne ki koshish ki? Ek hi chhal se Tang parivar do baar?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch125_s22",
+      "image_path": "scenes/ch125_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 186,
+      "end_sec": 200,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye ka muh khula ki gaali nikle — par usne dabaya aur dheere se kaha: 'Vemn kehta hai woh ilaaj tumse churaaya gaya; kehta hai tumne jaan-boojh kar churaaya, taaki gadbad ho aur Tang parivar uspe badla le.'",
+      "narration_hi": "Chengye ka muh khula ki gaali nikle — par usne dabaya aur dheere se kaha: 'Vemn kehta hai woh ilaaj tumse churaaya gaya; kehta hai tumne jaan-boojh kar churaaya, taaki gadbad ho aur Tang parivar uspe badla le.'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Gu log aate hue",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wheelchair, Qingwan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Gu log aate hue; preserve the listed scene geography. close reaction; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wheelchair, Qingwan. Depict this narration wordlessly through expression and gaze: Chengye ka muh khula ki gaali nikle — par usne dabaya aur dheere se kaha: 'Vemn kehta hai woh ilaaj tumse churaaya gaya; kehta hai tumne jaan-boojh kar churaaya, taaki gadbad ho aur Tang parivar uspe badla le.'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch125_s23",
+      "image_path": "scenes/ch125_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 200,
+      "end_sec": 216,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Tumhari dushmani mujhe nahi padni — par main janta hoon tumhare paas mera baap bachane ka tareeka zaroor hai. Main tumse vinti karta hoon — Tang parivar tumhara ehsaan maanega...'",
+      "narration_hi": "'Tumhari dushmani mujhe nahi padni — par main janta hoon tumhare paas mera baap bachane ka tareeka zaroor hai. Main tumse vinti karta hoon — Tang parivar tumhara ehsaan maanega...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Gu log aate hue",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "wheelchair, Qingwan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Gu log aate hue; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: wheelchair, Qingwan. Depict this narration wordlessly through expression and gaze: 'Tumhari dushmani mujhe nahi padni — par main janta hoon tumhare paas mera baap bachane ka tareeka zaroor hai. Main tumse vinti karta hoon — Tang parivar tumhara ehsaan maanega...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch125_s24",
+      "image_path": "scenes/ch125_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 216,
+      "end_sec": 228,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'RUKO ruko ruko! Pehle yahin ruko!' Shauun ne saans li, chehra gambheer: 'Woh kehta hai maine usse apni parchi churaane di? Asli baat — meri bahut si parchiyan hain, par woh chura hi nahi sakta tha!'",
+      "narration_hi": "'RUKO ruko ruko! Pehle yahin ruko!' Shauun ne saans li, chehra gambheer: 'Woh kehta hai maine usse apni parchi churaane di? Asli baat — meri bahut si parchiyan hain, par woh chura hi nahi sakta tha!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Gu log aate hue",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "wheelchair, Qingwan",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Gu log aate hue; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: wheelchair, Qingwan. Depict this narration wordlessly through expression and gaze: 'RUKO ruko ruko! Pehle yahin ruko!' Shauun ne saans li, chehra gambheer: 'Woh kehta hai maine usse apni parchi churaane di? Asli baat — meri bahut si parchiyan hain, par woh chura hi nahi sakta tha!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch125_s25",
+      "image_path": "scenes/ch125_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 228,
+      "end_sec": 243,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Pehla — main Su parivar ko chhode bohot din ho gaye.",
+      "narration_hi": "'Pehla — main Su parivar ko chhode bohot din ho gaye.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Chengye aur Shauun",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "beech ki jagah, sab",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Chengye aur Shauun; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: beech ki jagah, sab. Depict this narration wordlessly through expression and gaze: 'Pehla — main Su parivar ko chhode bohot din ho gaye.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch125_s26",
+      "image_path": "scenes/ch125_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 243,
+      "end_sec": 248,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Doosra — Su parivar ko lagta tha main mar gaya hoon! Dawat par unka reaction dekha tha tumne, bhool gaye? Woh dono mera zinda dekh kar chaunk gaye!'",
+      "narration_hi": "Doosra — Su parivar ko lagta tha main mar gaya hoon! Dawat par unka reaction dekha tha tumne, bhool gaye? Woh dono mera zinda dekh kar chaunk gaye!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Chengye aur Shauun",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "beech ki jagah, sab",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Chengye aur Shauun; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: beech ki jagah, sab. Depict this narration wordlessly through expression and gaze: Doosra — Su parivar ko lagta tha main mar gaya hoon! Dawat par unka reaction dekha tha tumne, bhool gaye? Woh dono mera zinda dekh kar chaunk gaye!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch125_s27",
+      "image_path": "scenes/ch125_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 248,
+      "end_sec": 260,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Socho — woh mujhe mare hue samajhte the, toh meri cheezein kaise chura sakte the? Tang chairman, aisi kahani par bharosa kar rahe ho? Aaj agar main na hota, toh yeh bojh meri gardan par tha!'",
+      "narration_hi": "'Socho — woh mujhe mare hue samajhte the, toh meri cheezein kaise chura sakte the? Tang chairman, aisi kahani par bharosa kar rahe ho? Aaj agar main na hota, toh yeh bojh meri gardan par tha!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Chengye aur Shauun",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "beech ki jagah, sab",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Chengye aur Shauun; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: beech ki jagah, sab. Depict this narration wordlessly through expression and gaze: 'Socho — woh mujhe mare hue samajhte the, toh meri cheezein kaise chura sakte the? Tang chairman, aisi kahani par bharosa kar rahe ho? Aaj agar main na hota, toh yeh bojh meri gardan par tha!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch125_s28",
+      "image_path": "scenes/ch125_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 260,
+      "end_sec": 275,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "'Tu jhoot bol raha hai!' Vemn ki aankhein phaili: 'Woh sach mein tera tha — kyun nahi maan raha?!",
+      "narration_hi": "'Tu jhoot bol raha hai!' Vemn ki aankhein phaili: 'Woh sach mein tera tha — kyun nahi maan raha?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Chengye aur Shauun",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "beech ki jagah, sab",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Chengye aur Shauun; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: beech ki jagah, sab. Depict this narration wordlessly through expression and gaze: 'Tu jhoot bol raha hai!' Vemn ki aankhein phaili: 'Woh sach mein tera tha — kyun nahi maan raha?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch125_s29",
+      "image_path": "scenes/ch125_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 275,
+      "end_sec": 283,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Maanun kya? Haan, ek baar daya mein ek parchi likhi thi tumhare buzurg ko bachane ke liye — par likhne ke baad usme bahut kami nikli, toh faur jala di. Kya tu jali hui cheez chura sakta hai?'",
+      "narration_hi": "'Maanun kya? Haan, ek baar daya mein ek parchi likhi thi tumhare buzurg ko bachane ke liye — par likhne ke baad usme bahut kami nikli, toh faur jala di. Kya tu jali hui cheez chura sakta hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Chengye aur Shauun",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "beech ki jagah, sab",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Chengye aur Shauun; preserve the listed scene geography. detail insert; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: beech ki jagah, sab. Depict this narration wordlessly through expression and gaze: 'Maanun kya? Haan, ek baar daya mein ek parchi likhi thi tumhare buzurg ko bachane ke liye — par likhne ke baad usme bahut kami nikli, toh faur jala di. Kya tu jali hui cheez chura sakta hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch125_s30",
+      "image_path": "scenes/ch125_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 283,
+      "end_sec": 299,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Vemn ka muh ekdam band. Ab Vemn fas gaya — Shauun par ilzaam lagaye toh parchi ka jawab nahi, aur na lagaye toh Tang chhodega nahi. Usne apna extra chaal par pachtawa kiya.",
+      "narration_hi": "Vemn ka muh ekdam band. Ab Vemn fas gaya — Shauun par ilzaam lagaye toh parchi ka jawab nahi, aur na lagaye toh Tang chhodega nahi. Usne apna extra chaal par pachtawa kiya.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, sawaal-jawaab",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun ka chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, sawaal-jawaab; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun ka chehra. Depict this narration wordlessly through expression and gaze: Vemn ka muh ekdam band. Ab Vemn fas gaya — Shauun par ilzaam lagaye toh parchi ka jawab nahi, aur na lagaye toh Tang chhodega nahi. Usne apna extra chaal par pachtawa kiya.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch125_s31",
+      "image_path": "scenes/ch125_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 299,
+      "end_sec": 313,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Tang chairman, Vemn kaisa hai itne din mein aapko nahi pata? Jhooth bolne ki aadat uski nas-nas mein hai — aise insaan par bharosa kar liya?'",
+      "narration_hi": "'Tang chairman, Vemn kaisa hai itne din mein aapko nahi pata? Jhooth bolne ki aadat uski nas-nas mein hai — aise insaan par bharosa kar liya?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, sawaal-jawaab",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun ka chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, sawaal-jawaab; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun ka chehra. Depict this narration wordlessly through expression and gaze: 'Tang chairman, Vemn kaisa hai itne din mein aapko nahi pata? Jhooth bolne ki aadat uski nas-nas mein hai — aise insaan par bharosa kar liya?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch125_s32",
+      "image_path": "scenes/ch125_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 313,
+      "end_sec": 324,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "'Mujhe badnaam banane ki himmat ki — toh ek aur thappad!' —",
+      "narration_hi": "'Mujhe badnaam banane ki himmat ki — toh ek aur thappad!' —",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, sawaal-jawaab",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Shauun ka chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, sawaal-jawaab; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Shauun ka chehra. Depict this narration wordlessly through expression and gaze: 'Mujhe badnaam banane ki himmat ki — toh ek aur thappad!' —. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch125_s33",
+      "image_path": "scenes/ch125_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 324,
+      "end_sec": 329,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "aur Vemn ko bistar par daba kar THAP-THAP! 'Aaaah, aatma bahar aa rahi hai!'",
+      "narration_hi": "aur Vemn ko bistar par daba kar THAP-THAP! 'Aaaah, aatma bahar aa rahi hai!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, sawaal-jawaab",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Shauun ka chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, sawaal-jawaab; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Shauun ka chehra. Depict this narration wordlessly through expression and gaze: aur Vemn ko bistar par daba kar THAP-THAP! 'Aaaah, aatma bahar aa rahi hai!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch125_s34",
+      "image_path": "scenes/ch125_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 329,
+      "end_sec": 335,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "Maata-pita ko dekh kar rona aa raha tha — par wahan koi unki sunne wala nahi tha.",
+      "narration_hi": "Maata-pita ko dekh kar rona aa raha tha — par wahan koi unki sunne wala nahi tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, sawaal-jawaab",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Shauun ka chehra",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, sawaal-jawaab; preserve the listed scene geography. detail insert; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Shauun ka chehra. Depict this narration wordlessly through expression and gaze: Maata-pita ko dekh kar rona aa raha tha — par wahan koi unki sunne wala nahi tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch125_s35",
+      "image_path": "scenes/ch125_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 335,
+      "end_sec": 342,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "'SHAUUN! Main tumhe nahi chhodoongi! Adalat le jaungi!' '",
+      "narration_hi": "'SHAUUN! Main tumhe nahi chhodoongi! Adalat le jaungi!' '",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Vemn ka jhoot",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn, kursi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ka jhoot; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn, kursi. Depict this narration wordlessly through expression and gaze: 'SHAUUN! Main tumhe nahi chhodoongi! Adalat le jaungi!' '. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch125_s36",
+      "image_path": "scenes/ch125_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 342,
+      "end_sec": 346,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Tch — tumhare paas itna time hai? Pehle socho tumhare bete ka bhaandaari kaise sudharega!'",
+      "narration_hi": "Tch — tumhare paas itna time hai? Pehle socho tumhare bete ka bhaandaari kaise sudharega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Vemn ka jhoot",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn, kursi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ka jhoot; preserve the listed scene geography. medium two-shot; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn, kursi. Depict this narration wordlessly through expression and gaze: Tch — tumhare paas itna time hai? Pehle socho tumhare bete ka bhaandaari kaise sudharega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch125_s37",
+      "image_path": "scenes/ch125_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 346,
+      "end_sec": 353,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Shauun achanak aaya, haath chalaya, aur shaan se bahar — jaise kuch hua hi na ho.",
+      "narration_hi": "Shauun achanak aaya, haath chalaya, aur shaan se bahar — jaise kuch hua hi na ho.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Vemn ka jhoot",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": "Vemn, kursi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ka jhoot; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: Vemn, kursi. Depict this narration wordlessly through expression and gaze: Shauun achanak aaya, haath chalaya, aur shaan se bahar — jaise kuch hua hi na ho.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch125_s38",
+      "image_path": "scenes/ch125_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 353,
+      "end_sec": 360,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Xinlan ko laga khaali dhamki hai — zakhm dikha kar jail bhejna chahti thi. Par woh bhool gayi thi: Chengye ka gussa abhi baaki tha.",
+      "narration_hi": "Xinlan ko laga khaali dhamki hai — zakhm dikha kar jail bhejna chahti thi. Par woh bhool gayi thi: Chengye ka gussa abhi baaki tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Vemn ka jhoot",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn, kursi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ka jhoot; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn, kursi. Depict this narration wordlessly through expression and gaze: Xinlan ko laga khaali dhamki hai — zakhm dikha kar jail bhejna chahti thi. Par woh bhool gayi thi: Chengye ka gussa abhi baaki tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch125_s39",
+      "image_path": "scenes/ch125_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 360,
+      "end_sec": 371,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye ne kadwa hasa: 'MatlabHook-Soul Death-Seizing Needle — Rooh-cheen-ne wala sui? Woh rooh cheenna nahi, rooh ko hook karna tha!",
+      "narration_hi": "Chengye ne kadwa hasa: 'MatlabHook-Soul Death-Seizing Needle — Rooh-cheen-ne wala sui? Woh rooh cheenna nahi, rooh ko hook karna tha!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Vemn ka jhoot",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "Vemn, kursi",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ka jhoot; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: Vemn, kursi. Depict this narration wordlessly through expression and gaze: Chengye ne kadwa hasa: 'MatlabHook-Soul Death-Seizing Needle — Rooh-cheen-ne wala sui? Woh rooh cheenna nahi, rooh ko hook karna tha!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch125_s40",
+      "image_path": "scenes/ch125_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 371,
+      "end_sec": 380,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Yellow Spring Great Tonic ka matlab bhaari naahin — Yellow Spring ka matlab hai PAATAL — mrityu lok! Aur",
+      "narration_hi": "'Yellow Spring Great Tonic ka matlab bhaari naahin — Yellow Spring ka matlab hai PAATAL — mrityu lok! Aur",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, Vemn ki pitai",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bistar par Vemn, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki pitai; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bistar par Vemn, Shauun. Depict this narration wordlessly through expression and gaze: 'Yellow Spring Great Tonic ka matlab bhaari naahin — Yellow Spring ka matlab hai PAATAL — mrityu lok! Aur. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch125_s41",
+      "image_path": "scenes/ch125_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 380,
+      "end_sec": 388,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Return-Gleam Spirit Grass toh seedha kehta hai — aakhri chamak...'",
+      "narration_hi": "Return-Gleam Spirit Grass toh seedha kehta hai — aakhri chamak...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, Vemn ki pitai",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bistar par Vemn, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki pitai; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bistar par Vemn, Shauun. Depict this narration wordlessly through expression and gaze: Return-Gleam Spirit Grass toh seedha kehta hai — aakhri chamak...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch125_s42",
+      "image_path": "scenes/ch125_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 388,
+      "end_sec": 393,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Sab pehle se hi izhaare the... main bewakoof tha!' Chengye ko badi pachtawa hui — Shauun ke jawaab aur Vemn ke reactions ke baad usne sab samajh liya tha.",
+      "narration_hi": "'Sab pehle se hi izhaare the... main bewakoof tha!' Chengye ko badi pachtawa hui — Shauun ke jawaab aur Vemn ke reactions ke baad usne sab samajh liya tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, Vemn ki pitai",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bistar par Vemn, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki pitai; preserve the listed scene geography. close reaction; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bistar par Vemn, Shauun. Depict this narration wordlessly through expression and gaze: 'Sab pehle se hi izhaare the... main bewakoof tha!' Chengye ko badi pachtawa hui — Shauun ke jawaab aur Vemn ke reactions ke baad usne sab samajh liya tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch125_s43",
+      "image_path": "scenes/ch125_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 393,
+      "end_sec": 405,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Woh shabd abhi bhi kaanon mein ghoom rahe the: marte hua buzurg jaandaar ho gaya — jhooti takat ki khaatir.",
+      "narration_hi": "Woh shabd abhi bhi kaanon mein ghoom rahe the: marte hua buzurg jaandaar ho gaya — jhooti takat ki khaatir.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, Vemn ki pitai",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bistar par Vemn, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki pitai; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bistar par Vemn, Shauun. Depict this narration wordlessly through expression and gaze: Woh shabd abhi bhi kaanon mein ghoom rahe the: marte hua buzurg jaandaar ho gaya — jhooti takat ki khaatir.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch125_s44",
+      "image_path": "scenes/ch125_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 405,
+      "end_sec": 414,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "'Main... aakhir kar gaya... itni chhoti ummeed par jhootha insaan par bharosa kar liya!'",
+      "narration_hi": "'Main... aakhir kar gaya... itni chhoti ummeed par jhootha insaan par bharosa kar liya!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, Vemn ki pitai",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "bistar par Vemn, Shauun",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, Vemn ki pitai; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: bistar par Vemn, Shauun. Depict this narration wordlessly through expression and gaze: 'Main... aakhir kar gaya... itni chhoti ummeed par jhootha insaan par bharosa kar liya!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch125_s45",
+      "image_path": "scenes/ch125_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 414,
+      "end_sec": 420,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Usne apna sar pakda: 'Vemn... Vemn ek dhongi tha — maine khud jaanta tha, phir bhi kyun sun liya?!",
+      "narration_hi": "Usne apna sar pakda: 'Vemn... Vemn ek dhongi tha — maine khud jaanta tha, phir bhi kyun sun liya?!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "establishing wide",
+      "geography": "Aspatal ka ward, kala posh bodyguards",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "kale kapde, ward ka darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, kala posh bodyguards; preserve the listed scene geography. establishing wide; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: kale kapde, ward ka darwaza. Depict this narration wordlessly through expression and gaze: Usne apna sar pakda: 'Vemn... Vemn ek dhongi tha — maine khud jaanta tha, phir bhi kyun sun liya?!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch125_s46",
+      "image_path": "scenes/ch125_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 420,
+      "end_sec": 428,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Khaali corridor mein ek gussa-bhari cheekh goonji: 'VEMN! Main tumhe nahi chhodunga!'",
+      "narration_hi": "Khaali corridor mein ek gussa-bhari cheekh goonji: 'VEMN! Main tumhe nahi chhodunga!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "medium two-shot",
+      "geography": "Aspatal ka ward, kala posh bodyguards",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "kale kapde, ward ka darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, kala posh bodyguards; preserve the listed scene geography. medium two-shot; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: kale kapde, ward ka darwaza. Depict this narration wordlessly through expression and gaze: Khaali corridor mein ek gussa-bhari cheekh goonji: 'VEMN! Main tumhe nahi chhodunga!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch125_s47",
+      "image_path": "scenes/ch125_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 428,
+      "end_sec": 433,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Ab woh sirf gussa nahi tha — ek thanda faisla jo abhi banna shuru hua tha.",
+      "narration_hi": "Ab woh sirf gussa nahi tha — ek thanda faisla jo abhi banna shuru hua tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "close reaction",
+      "geography": "Aspatal ka ward, kala posh bodyguards",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "kale kapde, ward ka darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, kala posh bodyguards; preserve the listed scene geography. close reaction; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: kale kapde, ward ka darwaza. Depict this narration wordlessly through expression and gaze: Ab woh sirf gussa nahi tha — ek thanda faisla jo abhi banna shuru hua tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch125_s48",
+      "image_path": "scenes/ch125_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 433,
+      "end_sec": 440,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Ward ke darwaze par kuch kale-posh shaklein aa pahunchi — bodyguards!",
+      "narration_hi": "Ward ke darwaze par kuch kale-posh shaklein aa pahunchi — bodyguards!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "over-the-shoulder",
+      "geography": "Aspatal ka ward, kala posh bodyguards",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "kale kapde, ward ka darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, kala posh bodyguards; preserve the listed scene geography. over-the-shoulder; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: kale kapde, ward ka darwaza. Depict this narration wordlessly through expression and gaze: Ward ke darwaze par kuch kale-posh shaklein aa pahunchi — bodyguards!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch125_s49",
+      "image_path": "scenes/ch125_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 440,
+      "end_sec": 445,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "tang_chengye"
+      ],
+      "action": "Chengye peechhe mudkar gehri saans li, thandi aawaz mein: 'Chhote ko le jao... par usse pehle... uski haalat kharab kar do!'",
+      "narration_hi": "Chengye peechhe mudkar gehri saans li, thandi aawaz mein: 'Chhote ko le jao... par usse pehle... uski haalat kharab kar do!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125414945.html",
+      "camera": "detail insert",
+      "geography": "Aspatal ka ward, kala posh bodyguards",
+      "positions": {
+        "tang_chengye": "center"
+      },
+      "outfits": {
+        "tang_chengye": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": "kale kapde, ward ka darwaza",
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Aspatal ka ward, kala posh bodyguards; preserve the listed scene geography. detail insert; show only tang_chengye; positions {\"tang_chengye\": \"center\"}. Identity/wardrobe locks: tang_chengye: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: kale kapde, ward ka darwaza. Depict this narration wordlessly through expression and gaze: Chengye peechhe mudkar gehri saans li, thandi aawaz mein: 'Chhote ko le jao... par usse pehle... uski haalat kharab kar do!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch125_s50",
+      "image_path": "scenes/ch125_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 445,
+      "end_sec": 454,
+      "target_duration_sec": 9
+    }
+  ]
+}

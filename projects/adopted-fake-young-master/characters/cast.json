@@ -195,6 +195,61 @@
       "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan",
       "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet — text identity is canonical."
     },
+    "liao_fengchun": {
+      "name": "Liao Fengchun · लियाओ",
+      "relation": "Tang household visiting healer ('divine hands'); follows Su Wen's prescription (first seen ch112)",
+      "status": "provisional"
+    },
+    "wu_qian": {
+      "name": "Wu Qian · वूचियान",
+      "relation": "Front boss of Wuqian Lending; Gao Li's wife; Black Tiger Gang-linked (first seen ch115-116)",
+      "status": "provisional"
+    },
+    "wu_driver": {
+      "name": "Suited driver · ड्राइवर",
+      "relation": "Suited driver of the black Rolls-Royce (first seen ch115-116)",
+      "status": "provisional"
+    },
+    "wu_bodyguard": {
+      "name": "Car bodyguard · बॉडीगार्ड",
+      "relation": "Suited front-seat bodyguard in Wuqian's car (first seen ch116)",
+      "status": "provisional"
+    },
+    "gaoli": {
+      "name": "Gao Li 'Hu Ge' · गाओली",
+      "relation": "Real boss of Wuqian Lending; Wu Qian's husband; Black Tiger Gang chief; ordered the hit on Xun for the Yuncheng Han young master (first seen ch117)",
+      "status": "provisional"
+    },
+    "baoge": {
+      "name": "Bao Ge · बाओगे",
+      "relation": "Coat-wearing rival gang leader (Leopard crew) who corners Gao Li at the tavern (first seen ch119)",
+      "status": "provisional"
+    },
+    "baoge_thug": {
+      "name": "Leopard crew underling · गुंडा",
+      "relation": "Iron-bar-wielding underling of Bao Ge (first seen ch119)",
+      "status": "provisional"
+    },
+    "wu_er_shao": {
+      "name": "Wu family second young master · वू एरशाओ",
+      "relation": "Addressed only as 'young master' in the ch119 report on Gao Li's death; Xun's ch118 deduction names Wu Er Shao as the power behind Gao Li (text not yet fully confirmed)",
+      "status": "provisional"
+    },
+    "gang_reporter": {
+      "name": "Gang messenger · गुंडा-ख़बरसाज",
+      "relation": "Subordinate who reports Gao Li's death to the young master (first seen ch119)",
+      "status": "provisional"
+    },
+    "liu_zhichuang": {
+      "name": "Liu Zhichuang · लियू झिचुआंग",
+      "relation": "Son of the Tang family driver; Shuyu's forced groom (first seen ch129-130)",
+      "status": "provisional"
+    },
+    "tang_liye": {
+      "name": "Tang Liye · तांग लिये",
+      "relation": "Tang Shanhe's third son; Tang Chengye's younger brother; Xingjun's father (first seen ch130)",
+      "status": "provisional"
+    },
     "tang_xingjun": {
       "name": "Tang Xingjun",
       "relation": "Tang Shanhe grandson, third branch; the arrogant neighbour boy at Muyan-Bainian rented flat",
@@ -219,6 +274,51 @@
       "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
       "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
       "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
+    },
+    "wushou_daoshi": {
+      "name": "Wushou Daoshi · मास्टर वूशोउ",
+      "relation": "white-beard old Daoist; Su Wen's master; fate-swap planner (first seen ch132)",
+      "status": "provisional"
+    },
+    "gu_yongnian": {
+      "name": "Gu Yongnian",
+      "relation": "Gu Tianwei's second son; Gu Pingsheng's younger brother; Gu Haibo's father (first seen ch136)",
+      "status": "provisional"
+    },
+    "gu_haibo": {
+      "name": "Gu Haibo",
+      "relation": "Jiangda student; Gu Yongnian's son; Xun's former bully classmate (first seen ch136)",
+      "status": "provisional"
+    },
+    "qin_yue": {
+      "name": "Qin Yue",
+      "relation": "Muyan's distant cousin's-neighbor's son; Shanghai senior; called Muyan (first seen ch145)",
+      "status": "provisional"
+    },
+    "gu_qingyu": {
+      "name": "Gu Qingyu",
+      "relation": "Gu Pingsheng's daughter; Gu Tianwei's granddaughter; studies away; returns ch155",
+      "status": "provisional"
+    },
+    "wu_antai": {
+      "name": "Wu Antai",
+      "relation": "Wu family old master (Wu Ye); father of Deqiang/Youcai; grandfather of Tengfei; wants Xun to treat son ch157+",
+      "status": "provisional"
+    },
+    "wu_deqiang": {
+      "name": "Wu Deqiang",
+      "relation": "Wu family second son; chronic headaches/vomiting patient; Tengfei's father; cured for one day ch159",
+      "status": "provisional"
+    },
+    "wu_youcai": {
+      "name": "Wu Youcai",
+      "relation": "Wu family fourth son; greets Xun ch158",
+      "status": "provisional"
+    },
+    "wu_tengfei": {
+      "name": "Wu Tengfei",
+      "relation": "Wu Deqiang's son; Wu Er Shao; window observer ch159; bagged & beaten by Xun ch160",
+      "status": "provisional"
     }
   },
   "chapter63_keys": {

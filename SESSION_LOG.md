@@ -437,3 +437,71 @@ Reply: CH103 "Han Mingyu Ka Hosh Ud Gaya" — PLANNING+RENDER+QA+UPLOAD complete
 ### NakliWaaris-B2C576C729EA
 User: Start chapter 104 [folder 1G1Ki9GbccAMwkISHqNo0gx9qtIi8gTVF] + new character add + read ch103 for continuity ... delete ch<100 scene images from workspace ... Continue x N (s30 regen, no-sleep uploads) ... Pr create karke main mai merge kardo
 Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR complete. 50 scenes/231s. Folder 1G1Ki9GbccAMwkISHqNo0gx9qtIi8gTVF; 4 planning md5-verified (532d4d80/d4a7f3b8/a67b3651/f9b51b07), pushed 88e97a9 (rebase). NEW CHARACTER SAVED: lead_officer (Jiangcheng station, navy police uniform silver buttons, BAREHEADED) → cast.json + CHARACTER_BIBLE (before render, per user). WORKSPACE CLEANUP (user request): deleted ALL scene jpgs for chapters 1-99 (901 files), planning kept, ch100-103 untouched, pushed 4cffa7f. REFERENCE: ch103_s50.jpg read for xun continuity + su_xun anchor in every prompt. Blocks: station interview s01-05 (xun+lead_officer) → Han family anger s06-10 (4-person incl han_mother) → CCTV review/injury/force/marriage-claim/story s11-35 (xun+officer+han_father, +han_mother s26-30) → verdict s36-40 → station exit s41-45 (xun+han_father) → exterior s46-50 (xun solo). CCTV/monitors = BLANK no readable text; force = dialogue only, no medical imagery. Rendered 50/50: 93225f4 (s01-10), a2f783b (s11-20), 1413c7e (s21-30), 365b17d (s30 user QA regen + s31-39), 9c4701f (s40-49), a6fedbf (s50 FINAL, 0 dup md5). UPLOAD: NO-SLEEP mode per user (18s gaps dropped) — all 50 uploaded in 13 batches with ZERO rate limits, dedupe first (4 planning, 0 images). Final list_files = 54 exactly (4 planning + ch104_s01-s50.jpg, zero duplicates, total_count 54). CH104 CLOSED. CH85-CH104 ALL CLOSED.
+
+## [NakliWaaris-FEE0DD561915] ch111–120 source→draft→pack (planning phase complete)
+- Sources (m.shuhaige, title-verified): 111=918; 112=919+_2; 113=921+_2; 114=923; 115=925+_2; 116=926; 117=929+_2; 118=932; 119=933; 120=936+_2. Invalid probes (catalog redirect): 920/922/924/927/928/930/931/934/935. www host dead (500); fanqienovel obfuscated.
+- New packer `tools/pack_planning.py`: draft JSON → `chapters/<N>/planning/` 4 files; hard-fails unless exactly 50 beats/10 blocks; cast⊆cast.json; camera cycle, auto positions, timing `max(3, round(words/2.55+0.7))`, PROMPT_HEAD identical to ch101–104, WARDROBE locks (incl. gu_tianwei wheelchair + 9 provisional entries added this session), Chinese-free output, prints md5.
+- cast.json +9 provisional (liao_fengchun, wu_qian, wu_driver, wu_bodyguard, gaoli, baoge, baoge_thug, wu_er_shao, gang_reporter) → 37 entries. Text-based edit only (JSON round-trip unsafe: mixed escapes).
+- Packed 111–120 (50 beats each): beats md5s 111=25f55e580421a81a7844e96f68749742, 112=a8c6db6ed6a00735d0aacfcba30b9ee8, 113=506bd182a927ab9699eff408db984c06, 114=7b1a19d08cb79095873a700e6ed0fa42, 115=12cbd005abf3704f9829c5694bf2cc92, 116=4720dd2c3d6eaacf9af8b461a9991594, 117=ac6e918921c4eadb5fd324c78e18a868, 118=425f16cf737414ee99455a012549e01e, 119=b8aebe94e6984f34a533e733d5ca7cfa, 120=99d2bd9a0796d843c2285eba4c5bf7df.
+- Durations (s): 111=384, 112=503, 113=546, 114=424, 115=479, 116=355, 117=288, 118=431, 119=407, 120=475. Drafts kept at `chapters/<N>_draft.json`.
+- Next: 40 × google_drive upload_file (file_path-based) into per-chapter folders under 1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6, verify listings, then CLOSED. Rendering (images/audio) not started — ask user first.
+
+## [NakliWaaris-FEE0DD561915] ch111–120 Drive upload — CLOSED (planning phase)
+- 40 × google_drive upload_file succeeded (4 files × 10 chapters) into chapter folders under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`; descriptions tagged with the session key.
+- Verified via list_files per folder: **111–120 each = 4/4 files** (chapterN_beats.json, chapterN_preproduction_status.json, Chapter_N_BeatSync_Summary.md, Chapter_N_Hindi_Narration.txt). Planning phase for ch111–120 complete; images/audio not generated (later phase, pending user go-ahead).
+
+## [NakliWaaris-FEE0DD561915] ch121–130 planning + folders + Drive upload — CLOSED
+- Sources (m.shuhaige, title-verified): 121=125414937; 122=…939+_2; 123=…941+_2; 124=…943+_2; 125=…945; 126=…948+_2; 127=…950; 128=…953+_2; 129=…955+_2; 130=…957. Invalid probes: 938/940/942/944/946/947/949/951/952/954/956/959.
+- cast.json +liu_zhichuang, +tang_liye (34→ verified against packer); pack_planning.py wardrobe +2 identity-only entries.
+- Packed 121–130 (50 beats/10 blocks, CJK=0, cast⊆cast.json): durations (s) 121=479, 122=505, 123=462, 124=465, 125=454, 126=452, 127=368, 128=385, 129=388, 130=387. Splits: 122=31, 123=33, 124=31, 126=31, 128=33, 129=43; 121/125/127/130 single-page. Drafts at `chapters/<N>_draft.json`.
+- QA fixes: 122 Chinese martial move 罗汉碎魔拳 → "Arhat Demon-Shatter Punch" + repack; 130 mixed-script "puराचार"/精神小妹 replaced (purana riwaaz / nautanki-wali); count repairs via content-anchored splits only (no filler beats).
+- Created 10 Drive folders under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6` (create_file, mime folder, description=key): 121=1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9, 122=1gWpDX8Hm0SwsSahEwNe5A5de4XPD3x6c, 123=1b5iZXMpdarIbqgyNdDqRZQRi_Glo70Gx, 124=1K0WsBpA-H6TLgVOOlPo5IGOIo2yDsIgS, 125=15Ncyc65k6Ynkz8Hlju-D1FbjRpA8OMw6, 126=1PJN8bf-r8hFUfyVGQ085sS7ShUIoBdRD, 127=1-aHFlg9ZxaInUYaftfzUoj30GSNpcOdM, 128=1WlT_IyhPSJHjL7uav_PMJ-d63GYRiEIJ, 129=11KwIPeEtc7ArIy3089zT9U1YCz0blfEK, 130=18mW7yEgPpwBSOq_JXVVf8DdrWZXsK7M1.
+- 40 × upload_file succeeded (5 batches of 8); list_files verified **121–130 each = 4/4** (chapterN_beats.json, chapterN_preproduction_status.json, Chapter_N_BeatSync_Summary.md, Chapter_N_Hindi_Narration.txt), total 40 files, descriptions tagged with session key. Images/audio NOT generated (later phase, pending user go-ahead).
+
+## Chapters 131–140 · COMPLETE (planning) · key NakliWaaris-FEE0DD561915 · 2026-12-21
+
+- Sources (m-host, full text fetched; invalid IDs 959/961/964/966/968/971/972/974 skipped): 131=…958+_2, 132=…960+_2, 133=…962, 134=…963, 135=…965, 136=…967+_2, 137=…969+_2, 138=…970+_2, 139=…973, 140=…975+_2. Canonical `https://www.shuhaige.net/362440/<id>.html`.
+- Drafts 131–140 → packer → 40 files. Durations (s): 345/402/397/332/423/426/420/502/449/446. Splits: 131=39, 132=30, 133–135 single, 136=35, 137=41, 138=27, 139 single, 140=38.
+- cast.json 34→37: +wushou_daoshi, +gu_yongnian, +gu_haibo (identity-only wardrobe lines added in pack_planning.py). gu_pingsheng/gu_qingwan/gu_tianwei/tang_liye already present.
+- QA: all 10 × (4 files, 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json). CJK repairs this run: 131 想象力, 133 唐家 (blocks+beat), 135 庄园, 138 高手, plus 同学/激动 slips caught pre-pack.
+- Drive folders (parent 1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6): ch131=1jAmWUyQ…S8oQYlq, ch132=1jpOphX…Pa3edADWJ, ch133=14ueR-l5…dYJeHquK, ch134=15Oyw_7Z…Vpl51u, ch135=1oKH-Jgk…MfmAaUN, ch136=1nLvBBUf…7cHcG, ch137=1wIljcRc…TYR6j-, ch138=1lPNv_qh…Rju4N, ch139=17e5RcK4…zB94uWY, ch140=1mSxkCVb…Dpuh3f.
+- Uploads: 39/40 OK. **Chapter_140_Hindi_Narration.txt pending** — Merge upload rate-limit hit at file 40; retries at 15s/30s/60s/120s all refused. Verify: ch131–139 total_count=4; ch140 total_count=3. Retry in a later turn (single upload_file call), then ch140 → 4/4.
+
+## 141–150 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 141–150**: 141=…977+_2; 142=…979 single; 143=…981+_2; 144=…983+_2; 145=…984+_2; 146=…986+_2; 147=…988+_2; 148=…990 single; 149=…992 single; 150=…995+_2. Invalid: 976,978,980,982,985,987,989,991,993,994. Canonical URLs recorded in each draft `source[]`.
+- **cast.json +1** `qin_yue` (new ch146 caller: Muyan's Shanghai senior, "distant cousin's-neighbor's son") → 38 entries; packer WARDROBE +qin_yue identity-only.
+- **Drafts** `chapters/141…150_draft.json` → QA ALL OK (files=4, beats=50, blocks=10, CJK=0, badcast=∅) after repairs: 3 JSON control-char fixes (141/148/149), 2 CJK strips (143 韧性, 148 眉头皱/成绩), padding-trim to 50 + blocks→10 for all 10.
+- **Packs**: durations **389/321/279/253/253/253/345/367/304/331**; splits (multi-part): 141,143,144,145,146,147,150; singles: 142,148,149. Post-pack CJK sweep = CLEAN.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 141 `1fro-nws1m_6vAffCp257yhXk9Ciukl5h`
+  - 142 `1qVFUBzWcPGA_F2FLV6E7b51qWunaqkoe`
+  - 143 `1nlbVupGKUPDoarPsXhj18KW-r-qhGidq`
+  - 144 `1WRy5CeC3B6wgKuEGmfSiXyjb0bdvA3Qs`
+  - 145 `14994pcutk86U6z99JJaL0fjfm6V5muGh`
+  - 146 `1RI_ZjsEJhPGjZUQW257QBNxt2xoQxTk6`
+  - 147 `1Ek3w7mqKf8QQ_S3uHSGihyO4mg-qh9Iz`
+  - 148 `16oX3EQtV5Hx9wQ6bx37oMwaKs5XP8YZA`
+  - 149 `1etu-b1fg90q6N5VzUPRoUKseERsr90a-`
+  - 150 `1Ii1qLJLrOOz0F8Ce4PzuSOg-K1kVK1eD`
+- **Uploads** 40/40 in 5 batches of 8 — **zero rate-limits**. Verify list_files ×10 → `total_count: 4` each → **40/40**.
+
+## 151–160 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 151–160**: 151=…997 single; 152=…999+_2; 153=…1001+_2; 154=…1002+_2; 155=…1004+_2; 156=…1006+_2; 157=…1008 single; 158=…1012+_2; 159=…1014+_2; 160=…1016+_2 (long IDs 125414997/125414999/125415001/125415002/125415004/125415006/125415008/125415012/125415014/125415016). Invalid: 996,998,1000,1003,1005,1007,1009,1010,1011,1013,1015. Canonical URLs in each draft `source[]`.
+- **cast.json +5** (38→43): `gu_qingyu`, `wu_antai`, `wu_deqiang`, `wu_youcai`, `wu_tengfei` (all provisional identity-only); packer WARDROBE +5 matching lines. `wu_er_shao`, `wu_bodyguard`, `gaoli`, `wushou_daoshi` already present.
+- **Drafts** `chapters/151…160_draft.json` → QA ALL OK (50 beats, 10 blocks, CJK=0, cast ⊆ cast.json, no meta, no >0.7 near-dups, no cross-draft overlap) after repairs: 151 −1 beat; 153 listing-URL typo fixed + −2; 154 Xinlian/Xinron→Xinrou (6 slips) + −5; 155 Pingshene→Pingsheng (2) + source[0] m→www + −22; 156 near-dup reword (idx25); 158 rewritten from scratch after degenerate-loop write failure (389KB unterminated JSON) — fresh 50-beat draft, blocks reordered to match beat geography; 159 fresh write (+1 typo fix mere70); 160 fresh write (+1 beat to reach 50). `split:null` key removed from all 10 — packer `.get('split', default)` returns None when key present, crashing `i <= split`; older drafts omit the key.
+- **Packs**: durations **377/344/334/323/299/347/321/317/301/306**; all single-source (no splits). Post-pack CJK sweep = CLEAN.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 151 `16VjW-FEIBstjzEu3y9AGjDp7DY6J0PoV`
+  - 152 `1c3_WHVwwWUtENjn73CaIDbs3pYkY_nby`
+  - 153 `13wrKr5Aaos8J99HuXKkRBLM3imlQfuSl`
+  - 154 `1p6tcRm6yW5wUXIMe5FrS_q0xkJ-_4ntV`
+  - 155 `10qWml-lBDdbg67jAfx2d_UconWIwsf2S`
+  - 156 `1ubjDJBrUvFwHjL7yE4aNRzFNWn8NYz1R`
+  - 157 `1KppkbJOV-o5E_u9DP1SgfK4_jbFH-RZ9`
+  - 158 `1vn9RvBqlKfqm0d8rJyQ-7CLOOu-EAUiH`
+  - 159 `1bB4mU5lhv5lXowirUqTGCc3JaPdSX0UK`
+  - 160 `1MGWe8nyKtuykHDw3dBoOHYb648BemmEK`
+- **Uploads** 40/40 in 5 batches of 8 — zero rate-limits. Verify list_files ×10 → `total_count: 4` each → **40/40**.
+- Images/audio for 151–160 NOT generated (separate pending phase, ask user first).
