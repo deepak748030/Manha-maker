@@ -11,18 +11,22 @@
   main { max-width: 1100px; margin: 0 auto; padding: 16px; }
   h1 { font-size: 20px; margin: 4px 0; }
   p.sub { margin: 4px 0 12px; color: #a9abb8; }
+  label { display: block; font-weight: 600; margin-bottom: 4px; }
+  select, input { width: 100%; font: 15px system-ui, sans-serif; padding: 11px; border-radius: 10px;
+                  border: 1px solid #3a3d4a; background: #1d1f27; color: #ececf1; margin-bottom: 8px; }
+  .info { color: #a9abb8; font-size: 13px; min-height: 1.4em; margin-bottom: 8px; }
   .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
-  button { border: 0; border-radius: 10px; padding: 12px 16px; font: 600 15px system-ui, sans-serif; cursor: pointer; }
-  button.free { background: #4f8cff; color: #fff; }
-  button.puter { background: #f0b429; color: #1a1300; }
-  button:disabled { opacity: .5; cursor: default; }
+  button { border: 0; border-radius: 10px; padding: 12px 18px; font: 600 15px system-ui, sans-serif; cursor: pointer; }
+  #start { background: #4f8cff; color: #fff; }
+  #stop { background: #3a3d4a; color: #fff; }
+  button:disabled { opacity: .45; cursor: default; }
   a { color: #8ab4ff; }
+  progress { width: 100%; height: 10px; }
   #total { font-weight: 600; }
-  #message { color: #ffd166; min-height: 1.4em; }
-  section { background: #1d1f27; border-radius: 14px; padding: 12px; margin: 12px 0; }
-  h2 { font-size: 16px; margin: 0; }
-  .note { color: #a9abb8; font-size: 13px; margin: 2px 0 10px; }
-  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  #message { color: #ffd166; min-height: 1.4em; margin: 4px 0; }
+  #others { display: flex; flex-wrap: wrap; gap: 6px; }
+  #others button { padding: 6px 10px; font-size: 13px; background: #262936; color: #ececf1; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
   @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
   figure { margin: 0; }
   .box { aspect-ratio: 16 / 9; background: #101116; border-radius: 8px; display: flex; align-items: center;
@@ -36,18 +40,22 @@
 <body>
 <main>
   <h1 id="title">Manha Image Lab</h1>
-  <p class="sub">Yeh page aapke browser se free image websites chalata hai aur har image seedha workspace mein save karta hai.
-    Jab tak chal raha hai, tab band mat karna aur phone/laptop ko sleep mein mat jaane dena.</p>
+  <p class="sub">Neeche se koi bhi AI chuno aur <b>▶ Start</b> dabao: usi se saari images banengi (bina login) aur seedha
+    workspace mein save hongi. Chalte waqt tab khula rakho, screen sleep mat hone do.
+    <a href="" target="_blank" rel="noopener">Naye tab mein kholo ↗</a></p>
+  <label for="search" id="searchLabel">AI dhundo</label>
+  <input id="search" type="search" placeholder="jaise: anima, nova, comic, ink…" autocomplete="off">
+  <select id="model" aria-label="AI model chuno"></select>
+  <div class="info" id="info"></div>
   <div class="bar">
-    <button class="free" id="runFree">▶ Images banana shuru karo (free, bina login)</button>
-    <button class="puter" id="runPuter" hidden>▶ Puter wale shuru karo (free account)</button>
-    <a href="" target="_blank" rel="noopener">Naye tab mein kholo ↗</a>
+    <button id="start">▶ Start</button>
+    <button id="stop" disabled>⏹ Roko</button>
+    <span id="total"></span>
   </div>
-  <p class="note" id="puterNote" hidden>Puter button pe Puter login ka popup aayega (page naye tab mein kholna behtar). Popup mein free account
-    banao: uske $0.50/mahina allowance mein se lagbhag $0.25 lagega. Guest login ko sirf $0.25 milta hai, aakhri image reh sakti hai.</p>
-  <div id="total"></div>
+  <progress id="progress" max="50" value="0"></progress>
   <div id="message"></div>
-  <div id="routes"></div>
+  <div id="others"></div>
+  <div class="grid" id="grid"></div>
 </main>
 
 <script>
@@ -55,19 +63,25 @@
 const HORDE = 'https://aihorde.net/api/v2';
 const HORDE_AGENT = 'manha-maker-web-gen:1.0:github.com/deepak748030/Manha-maker';
 const GRADIO = 'https://cdn.jsdelivr.net/npm/@gradio/client@2.9.0/dist/index.min.js';
+const STOPPED = Symbol('stopped');
 const NOTES = {
-  puter: r => `Reference: ${r.refs === 'composite' ? 'ek jodi hui portrait sheet' : 'har character ka anchor'} · lagbhag ${r.cents}¢ per image (free allowance se)`,
-  hf: () => 'Reference: har character ka anchor · bina login ka GPU quota chhota hai, jaldi khatam ho sakta hai',
-  horde: () => 'Reference nahi (sirf text) · volunteer GPUs, queue lambi ho sakti hai',
-  pollinations: () => 'Reference nahi (sirf text) · chhoti image, 45 sec mein ek'
+  puter: r => `Reference photo ke saath · Puter free account chahiye · lagbhag ${r.cents}¢ per image`,
+  hf: () => 'Reference photo ke saath · bina login ka quota bahut chhota (3-4 image)',
+  horde: r => (r.width < 1000 ? 'Purana model: chhoti image (896×512), do logon ke baal/kapde mix ho sakte hain. ' : '') +
+    'Sirf text se banata hai · free volunteer GPUs',
+  pollinations: () => 'Sirf text se · 45 sec mein ek image (50 ≈ 40 min) · aapke test mein photo jaisi, galat aayi thi'
 };
 let state = null;
-const running = new Set();
+let live = {};  // AI Horde model name -> {count, eta}
+const runs = new Map();  // route id -> run of that option
+let selected = null;
 let lastPollinations = 0;
+let offlineKey = '';
 
 const $ = sel => document.querySelector(sel);
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const secondsSince = start => Math.round((Date.now() - start) / 1000);
+const route = id => state.routes.find(r => r.id === id);
 
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
@@ -75,46 +89,135 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-function setSlot(task, text, image, bad) {
+function errorText(error) {
+  if (typeof error === 'string') return error;
+  return error?.message || error?.error?.message || error?.error || JSON.stringify(error);
+}
+
+function remember(id) { try { localStorage.setItem('manha-model', id); } catch { /* private mode */ } }
+function remembered() { try { return localStorage.getItem('manha-model'); } catch { return null; } }
+
+/* ---------- picker ---------- */
+const offline = r => r.kind === 'horde' && Object.keys(live).length > 0 && !live[r.model]?.count;
+const OFFLINE = 'Abhi offline (koi worker nahi)';
+
+function queueText(r) {
+  if (r.kind !== 'horde' || !Object.keys(live).length) return '';
+  const info = live[r.model];
+  if (!info || !info.count) return 'abhi koi worker nahi';
+  return info.eta ? `queue ~${info.eta < 90 ? info.eta + ' sec' : Math.round(info.eta / 60) + ' min'}` : 'queue khali';
+}
+
+const optionText = r => [r.label, r.done ? `${r.done}/${r.total} ✓` : '', runs.get(r.id)?.active ? '⏳' : '', queueText(r)]
+  .filter(Boolean).join(' · ');
+
+function fillPicker() {
+  const needle = $('#search').value.trim().toLowerCase();
+  const groups = new Map();
+  for (const r of [...state.routes].sort((a, b) => offline(a) - offline(b))) {
+    if (needle && !`${r.label} ${r.model} ${r.group || ''}`.toLowerCase().includes(needle)) continue;
+    const name = offline(r) ? OFFLINE : r.group || 'AI';
+    if (!groups.has(name)) groups.set(name, el('optgroup', { label: name }));
+    groups.get(name).append(el('option', { value: r.id, textContent: optionText(r) }));
+  }
+  $('#model').replaceChildren(...groups.values());
+  const shown = [...$('#model').options].map(o => o.value);
+  if (shown.includes(selected)) $('#model').value = selected;
+  else if (shown.length) select(shown[0]);
+}
+
+function relabel() {
+  for (const option of $('#model').options) option.textContent = optionText(route(option.value));
+}
+
+async function refreshLive() {
+  try {
+    const models = await (await fetch(`${HORDE}/status/models?type=image`, { headers: { 'Client-Agent': HORDE_AGENT } })).json();
+    live = Object.fromEntries(models.map(m => [m.name, m]));
+    const gone = state.routes.filter(offline);
+    $('#searchLabel').textContent = `AI dhundo — ${state.routes.length} mein se ${state.routes.length - gone.length} abhi online`;
+    const key = gone.map(r => r.id).join();
+    if (key !== offlineKey) fillPicker();  // rebuild the list only when something went on/offline
+    else relabel();
+    offlineKey = key;
+    showControls();
+  } catch { /* queue info is a nicety; generation still works without it */ }
+}
+
+/* ---------- one run per option ---------- */
+async function select(id) {
+  selected = id;
+  remember(id);
+  $('#model').value = id;
+  $('#grid').replaceChildren();
+  $('#message').textContent = '';
+  showControls();
+  try {
+    const run = await loadRun(id);
+    if (selected === id) drawGrid(run);
+  } catch (error) {
+    $('#message').textContent = 'List load nahi hui: ' + errorText(error);
+  }
+}
+
+async function loadRun(id) {
+  if (!runs.has(id)) {
+    const data = await (await fetch('api/tasks?route=' + encodeURIComponent(id))).json();
+    if (!runs.has(id)) {
+      for (const task of data.tasks) task.text = task.error ? 'fail: ' + task.error : 'baaki';
+      runs.set(id, { route: route(id), tasks: data.tasks, inflight: new Set(), active: false, stop: false, streak: 0 });
+    }
+  }
+  return runs.get(id);
+}
+
+function drawGrid(run) {
+  $('#grid').replaceChildren(...run.tasks.map(task => el('figure', {},
+    el('div', { className: 'box', id: 'box-' + task.key }),
+    el('figcaption', { textContent: task.scene.replace('ch120_s', 'Image ') }))));
+  run.tasks.forEach(paint);
+  showControls();
+}
+
+function paint(task) {
   const box = document.getElementById('box-' + task.key);
   if (!box) return;
-  box.className = 'box' + (image ? ' ok' : bad ? ' bad' : '');
-  if (image) {
-    const link = el('a', { href: image, target: '_blank' }, el('img', { src: image, alt: task.scene }));
+  box.className = 'box' + (task.done ? ' ok' : task.error ? ' bad' : '');
+  if (task.done) {
+    const link = el('a', { href: task.image, target: '_blank' }, el('img', { src: task.image, alt: task.scene, loading: 'lazy' }));
     link.style.cssText = 'display:block;width:100%;height:100%';
     box.replaceChildren(link);
   } else {
-    box.textContent = text;
+    box.textContent = task.text;
   }
 }
 
-function updateTotal() {
-  const tasks = state.routes.flatMap(r => r.tasks);
-  $('#total').textContent = `${tasks.filter(t => t.done).length} / ${tasks.length} images ban chuki`;
+function setTask(task, text, bad = false) {
+  task.text = text;
+  task.error = bad ? text : null;
+  paint(task);
 }
 
-function render() {
-  $('#routes').replaceChildren(...state.routes.map(route => el('section', {},
-    el('h2', { textContent: route.label }),
-    el('div', { className: 'note', textContent: NOTES[route.kind](route) }),
-    el('div', { className: 'grid' }, ...route.tasks.map(task => el('figure', {},
-      el('div', { className: 'box', id: 'box-' + task.key }),
-      el('figcaption', { textContent: task.scene.replace(/^\w_/, '').replaceAll('_', ' ') })))))));
-  for (const task of state.routes.flatMap(r => r.tasks)) {
-    if (task.done) setSlot(task, '', task.image);
-    else setSlot(task, task.error ? 'fail: ' + task.error : 'baaki', null, Boolean(task.error));
-  }
-  updateTotal();
-}
-
-async function load() {
-  state = await (await fetch('api/state')).json();
-  if (state.title) document.title = $('#title').textContent = state.title;
-  if (state.routes.some(r => r.kind === 'puter')) {  // load Puter only for jobs that ask for it
-    document.head.append(el('script', { src: 'https://js.puter.com/v2/' }));
-    $('#runPuter').hidden = $('#puterNote').hidden = false;
-  }
-  render();
+function showControls() {
+  if (!state || !selected) return;
+  const r = route(selected);
+  const run = runs.get(selected);
+  const total = r.total, done = run ? run.tasks.filter(t => t.done).length : r.done;
+  const busyCount = run?.inflight.size || 0;
+  const failed = run ? run.tasks.filter(t => t.error && !t.done).length : 0;
+  $('#info').textContent = [NOTES[r.kind](r), queueText(r)].filter(Boolean).join(' · ');
+  $('#total').textContent = `${done} / ${total} ban chuki` + (busyCount ? ` · ${busyCount} chal rahi` : '') +
+    (failed ? ` · ${failed} fail` : '');
+  $('#progress').max = total;
+  $('#progress').value = done;
+  $('#start').textContent = done >= total ? '✓ Saari ban gayi' : run?.active ? '⏳ Chal raha hai…' : `▶ Start — ${total - done} images`;
+  $('#start').disabled = !run || run.active || done >= total;
+  $('#stop').disabled = !run?.active;
+  $('#others').replaceChildren(...[...runs.values()].filter(x => x.active && x.route.id !== selected).map(x => {
+    const chip = el('button', { textContent: `⏳ ${x.route.label}: ${x.tasks.filter(t => t.done).length}/${total}` });
+    chip.onclick = () => { $('#search').value = ''; selected = x.route.id; fillPicker(); select(x.route.id); };
+    return chip;
+  }));
 }
 
 async function blobFrom(url) {
@@ -123,47 +226,57 @@ async function blobFrom(url) {
   return response.blob();
 }
 
-async function save(route, task, blob, started, extra = {}) {
-  const query = new URLSearchParams({ route: route.id, scene: task.scene, seconds: secondsSince(started), ...extra });
+async function save(run, task, blob, started, extra = {}) {
+  const query = new URLSearchParams({ route: run.route.id, scene: task.scene, seconds: secondsSince(started), ...extra });
   const response = await fetch('save?' + query, { method: 'POST', body: blob });
   const out = await response.json();
   if (!response.ok) throw new Error('save: ' + out.error);
   task.done = true;
-  setSlot(task, '', out.image + '?t=' + Date.now());
-  updateTotal();
+  task.image = out.image + '?t=' + Date.now();
+  setTask(task, '');
+  run.route.done = run.tasks.filter(t => t.done).length;
 }
 
-function errorText(error) {
-  if (typeof error === 'string') return error;
-  return error?.message || error?.error?.message || error?.error || JSON.stringify(error);
-}
-
-async function fail(route, task, error) {
+async function fail(run, task, error) {
   const text = String(errorText(error)).slice(0, 500);
-  setSlot(task, 'fail: ' + text, null, true);
-  const query = new URLSearchParams({ route: route.id, scene: task.scene });
+  setTask(task, 'fail: ' + text, true);
+  const query = new URLSearchParams({ route: run.route.id, scene: task.scene });
   await fetch('fail?' + query, { method: 'POST', body: text });
   return text;
 }
 
-const pending = route => route.tasks.filter(t => !t.done && !running.has(t.key));
+const pending = run => run.tasks.filter(t => !t.done && !run.inflight.has(t.key));
+const stopIfAsked = run => { if (run.stop) throw STOPPED; };
 
-async function guarded(route, task, work) {
-  running.add(task.key);
-  try { await work(); return null; }
-  catch (error) { return await fail(route, task, error); }
-  finally { running.delete(task.key); }
+async function guarded(run, task, work) {
+  run.inflight.add(task.key);
+  showControls();
+  try {
+    await work();
+    run.streak = 0;
+    return null;
+  } catch (error) {
+    if (error === STOPPED) { setTask(task, 'roki gayi'); return null; }
+    run.streak++;
+    run.lastError = await fail(run, task, error);
+    return run.lastError;
+  } finally {
+    run.inflight.delete(task.key);
+    relabel();
+    showControls();
+  }
 }
 
 /* ---------- AI Horde ---------- */
 const busy = response => response.status === 429 || response.status >= 500;
 
-async function horde(route, task) {
+async function horde(run, task) {
   const started = Date.now();
   const headers = { apikey: '0000000000', 'Client-Agent': HORDE_AGENT, 'Content-Type': 'application/json' };
   let response, body;
   for (let attempt = 0; attempt < 30; attempt++) {
-    setSlot(task, 'bhej rahe hain…');
+    stopIfAsked(run);
+    setTask(task, 'bhej rahe hain…');
     try {
       response = await fetch(`${HORDE}/generate/async`, { method: 'POST', headers, body: JSON.stringify(task.payload) });
       body = await response.json();
@@ -173,14 +286,16 @@ async function horde(route, task) {
       continue;
     }
     if (!busy(response)) break;
-    setSlot(task, 'Horde busy, 30 sec baad dobara…');
+    setTask(task, 'Horde busy, 30 sec baad dobara…');
     await sleep(30000);
   }
   if (response.status !== 202) throw new Error(`HTTP ${response.status} ${body.rc || ''} ${body.message || ''}`);
   const id = body.id;
-  let misses = 0;
+  const cancel = () => fetch(`${HORDE}/generate/status/${id}`, { method: 'DELETE', headers }).catch(() => {});
+  let misses = 0, noWorkerSince = null;
   for (;;) {
     await sleep(10000);
+    if (run.stop) { await cancel(); throw STOPPED; }
     let poll, check;
     try {
       poll = await fetch(`${HORDE}/generate/check/${id}`, { headers });
@@ -196,10 +311,15 @@ async function horde(route, task) {
     if (check.faulted) throw new Error('Horde worker fail ho gaya');
     if (check.done) break;
     if (check.done === undefined) throw new Error(check.message || 'request kho gayi');
-    setSlot(task, check.processing ? 'ban rahi hai…' : `queue #${check.queue_position ?? '?'} · ~${check.wait_time ?? '?'} sec`);
-    if (secondsSince(started) > 45 * 60) {
-      await fetch(`${HORDE}/generate/status/${id}`, { method: 'DELETE', headers });
-      throw new Error('45 minute mein nahi bani');
+    noWorkerSince = check.is_possible === false ? noWorkerSince || Date.now() : null;
+    if (noWorkerSince && secondsSince(noWorkerSince) > 180) {
+      await cancel();
+      throw new Error('abhi koi worker yeh model nahi chala raha — doosra chuno');
+    }
+    setTask(task, check.processing ? 'ban rahi hai…' : `queue #${check.queue_position ?? '?'} · ~${check.wait_time ?? '?'} sec`);
+    if (secondsSince(started) > 90 * 60) {
+      await cancel();
+      throw new Error('90 minute mein nahi bani');
     }
   }
   let status;
@@ -213,68 +333,78 @@ async function horde(route, task) {
   if (!generation) throw new Error(status.message || 'koi image nahi mili');
   if (generation.censored) throw new Error('Horde safety filter ne image roki');
   const url = generation.img.startsWith('http') ? generation.img : 'data:image/webp;base64,' + generation.img;
-  await save(route, task, await blobFrom(url), started,
+  await save(run, task, await blobFrom(url), started,
     { worker: generation.worker_name || '', seed: task.payload.params.seed });
 }
 
-async function runHorde(route, offset) {
-  for (let round = 0; round < 2; round++) {  // second round: retry failures once with a new seed
-    const queue = pending(route);
+async function runHorde(run) {
+  for (let round = 0; round < 2 && !run.stop; round++) {  // second round retries failures with a new seed
+    const queue = pending(run);
     const worker = async n => {
-      await sleep((offset + n) * 1500);
-      for (let task = queue.shift(); task; task = queue.shift()) {
+      await sleep(n * 1500);
+      while (queue.length && !run.stop && run.streak < 6) {
+        const task = queue.shift();
         if (round) task.payload.params.seed = String(task.seed + 10000);
-        await guarded(route, task, () => horde(route, task));
+        await guarded(run, task, () => horde(run, task));
       }
     };
-    await Promise.all(Array.from({ length: Math.min(route.parallel || 4, queue.length) }, (_, n) => worker(n)));
+    await Promise.all(Array.from({ length: Math.min(run.route.parallel || 4, queue.length) }, (_, n) => worker(n)));
+    if (run.streak >= 6) return;  // this option is broken right now; do not hammer the service
   }
 }
 
 /* ---------- Pollinations ---------- */
-async function pollinations(route, task) {
+async function pollinations(run, task) {
   const started = Date.now();
   const url = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(task.prompt) +
     `?width=1024&height=576&seed=${task.seed}&nologo=true&safe=true`;
   let last = '';
   for (let attempt = 0; attempt < 4; attempt++) {
-    const wait = lastPollinations + 47000 - Date.now();
-    if (wait > 0) { setSlot(task, `limit: ${Math.ceil(wait / 1000)} sec ruk rahe hain…`); await sleep(wait); }
-    setSlot(task, 'ban rahi hai…');
+    while (lastPollinations + 47000 > Date.now()) {
+      stopIfAsked(run);
+      setTask(task, `limit: ${Math.ceil((lastPollinations + 47000 - Date.now()) / 1000)} sec ruk rahe hain…`);
+      await sleep(1000);
+    }
+    stopIfAsked(run);
+    setTask(task, 'ban rahi hai…');
+    lastPollinations = Date.now();
     const response = await fetch(url);
     lastPollinations = Date.now();
     if (response.ok && (response.headers.get('content-type') || '').startsWith('image/')) {
-      return save(route, task, await response.blob(), started);
+      return save(run, task, await response.blob(), started, { seed: task.seed });
     }
     last = `HTTP ${response.status} ${(await response.text()).slice(0, 160)}`;
     if (![402, 429, 500, 502, 503, 504].includes(response.status)) break;
-    await sleep(1000 * (Number(response.headers.get('retry-after')) || 60));
   }
   throw new Error(last);
 }
 
-async function runPollinations(route) {
-  for (const task of pending(route)) await guarded(route, task, () => pollinations(route, task));
+async function runPollinations(run) {
+  for (const task of pending(run)) {
+    if (run.stop || run.streak >= 6) break;
+    await guarded(run, task, () => pollinations(run, task));
+  }
 }
 
 /* ---------- Hugging Face Space ---------- */
-async function runHuggingFace(route) {
-  const tasks = pending(route);
+async function runHuggingFace(run) {
+  const tasks = pending(run);
   if (!tasks.length) return;
   let app, handleFile;
   try {
-    setSlot(tasks[0], 'Hugging Face se jud rahe hain…');
+    setTask(tasks[0], 'Hugging Face se jud rahe hain…');
     const library = await import(GRADIO);
     handleFile = library.handle_file;
-    app = await library.Client.connect(route.space);
+    app = await library.Client.connect(run.route.space);
   } catch (error) {
-    for (const task of tasks) await fail(route, task, 'connect: ' + errorText(error));
+    for (const task of tasks) await fail(run, task, 'connect: ' + errorText(error));
     return;
   }
   for (const task of tasks) {
-    const problem = await guarded(route, task, async () => {
+    if (run.stop) break;
+    const problem = await guarded(run, task, async () => {
       const started = Date.now();
-      setSlot(task, 'GPU queue / ban rahi hai…');
+      setTask(task, 'GPU queue / ban rahi hai…');
       const refs = await Promise.all(task.refs.map(blobFrom));
       const result = await app.predict('/infer', {
         prompt: task.prompt,
@@ -282,78 +412,90 @@ async function runHuggingFace(route) {
         mode_choice: 'Distilled (4 steps)', seed: task.seed, randomize_seed: false,
         width: 1024, height: 576, num_inference_steps: 4, guidance_scale: 1, prompt_upsampling: false
       });
-      await save(route, task, await blobFrom(result.data[0].url), started);
+      await save(run, task, await blobFrom(result.data[0].url), started);
     });
     if (problem && /quota/i.test(problem)) break;
   }
 }
 
-/* ---------- Puter ---------- */
-async function puterImage(route, task) {
+/* ---------- Puter (only for jobs that list it) ---------- */
+async function puterImage(run, task) {
   const started = Date.now();
-  setSlot(task, 'ban rahi hai…');
+  setTask(task, 'ban rahi hai…');
   const refs = await Promise.all(task.refs.map(blobFrom));
-  const options = { model: route.model, provider: route.provider, input_images: refs };
-  if (route.provider === 'cloudflare') Object.assign(options, { width: state.width, height: state.height, seed: task.seed });
-  else Object.assign(options, { ratio: { w: 16, h: 9 }, quality: route.provider === 'gemini' ? '1K' : '1k' });
+  const options = { model: run.route.model, provider: run.route.provider, input_images: refs };
+  if (run.route.provider === 'cloudflare') Object.assign(options, { width: state.width, height: state.height, seed: task.seed });
+  else Object.assign(options, { ratio: { w: 16, h: 9 }, quality: run.route.provider === 'gemini' ? '1K' : '1k' });
   const image = await puter.ai.txt2img(task.prompt, options);
   let blob;
   try { blob = await blobFrom(image.src); }
   catch { blob = await (await puter.net.fetch(image.src)).blob(); }
-  await save(route, task, blob, started);
+  await save(run, task, blob, started);
 }
 
-async function runPuter() {
-  if (!window.puter) { $('#message').textContent = 'Puter load nahi hua — internet/ad-blocker check karke page reload karo.'; return; }
-  try {
-    if (!puter.auth.isSignedIn()) await puter.auth.signIn();
-  } catch (error) {
-    $('#message').textContent = 'Puter login nahi hua (popup block?). Page ko naye tab mein kholo aur dobara dabao. ' + errorText(error);
-    return;
-  }
-  const order = ['puter-flux2-klein', 'puter-seedream', 'puter-nano-banana'];  // cheapest first
-  for (const id of order) {
-    const route = state.routes.find(r => r.id === id);
-    if (!route) continue;
-    for (const task of pending(route)) {
-      const problem = await guarded(route, task, () => puterImage(route, task));
-      if (problem && /insufficient|funds|402/i.test(problem)) {
-        $('#message').textContent = 'Puter ka free allowance khatam ho gaya. Jo ban gayi, save hain.';
-        return;
-      }
-    }
+async function runPuter(run) {
+  if (!window.puter) throw new Error('Puter load nahi hua — page reload karo');
+  if (!puter.auth.isSignedIn()) await puter.auth.signIn();
+  for (const task of pending(run)) {
+    if (run.stop) break;
+    const problem = await guarded(run, task, () => puterImage(run, task));
+    if (problem && /insufficient|funds|402/i.test(problem)) break;
   }
 }
+
+const RUNNERS = { horde: runHorde, pollinations: runPollinations, hf: runHuggingFace, puter: runPuter };
 
 /* ---------- buttons ---------- */
-async function start(button, job) {
-  button.disabled = true;
+async function start(id) {
+  const run = await loadRun(id);
+  if (run.active) return;
+  Object.assign(run, { active: true, stop: false, streak: 0 });
+  let message = '';
   $('#message').textContent = '';
+  relabel();
+  showControls();
   try {
-    await job();
-    if (!$('#message').textContent) {
-      const left = state.routes.flatMap(r => r.tasks).filter(t => !t.done).length;
-      $('#message').textContent = left
-        ? `${left} image abhi baaki hain — button dobara dabao, ya chat mein "ho gaya" likh do.`
-        : 'Saari images ban gayi. Chat mein "ho gaya" likh do — main check karunga.';
-    }
+    await RUNNERS[run.route.kind](run);
+    const left = run.tasks.filter(t => !t.done).length;
+    if (run.stop) message = `${run.route.label}: roki gayi. Bani hui images save hain.`;
+    else if (!left) message = `${run.route.label}: saari ${run.tasks.length} images ban gayi ✓ Chat mein "ho gaya" likh do.`;
+    else if (run.streak >= 6) message = `${run.route.label} abhi kaam nahi kar raha (${run.lastError}). Doosra AI chuno.`;
+    else message = `${run.route.label}: ${left} images reh gayi — Start dobara dabao, ya doosra AI chuno.`;
   } catch (error) {
-    $('#message').textContent = 'Error: ' + errorText(error);
+    message = 'Error: ' + errorText(error);
   } finally {
-    button.disabled = false;
+    run.active = false;
+    relabel();
+    showControls();
+  }
+  if (selected === id) $('#message').textContent = message;
+}
+
+$('#start').addEventListener('click', () => start(selected));
+$('#stop').addEventListener('click', () => {
+  const run = runs.get(selected);
+  if (!run?.active) return;
+  run.stop = true;
+  $('#message').textContent = 'Rok rahe hain…';
+});
+$('#model').addEventListener('change', () => select($('#model').value));
+$('#search').addEventListener('input', fillPicker);
+window.addEventListener('beforeunload', event => { if ([...runs.values()].some(r => r.active)) event.preventDefault(); });
+
+async function load() {
+  state = await (await fetch('api/state')).json();
+  if (state.title) document.title = $('#title').textContent = state.title;
+  if (state.routes.some(r => r.kind === 'puter')) document.head.append(el('script', { src: 'https://js.puter.com/v2/' }));
+  const first = remembered();
+  selected = state.routes.some(r => r.id === first) ? first : state.routes[0].id;
+  fillPicker();
+  select(selected);
+  if (state.routes.some(r => r.kind === 'horde')) {
+    refreshLive();
+    setInterval(refreshLive, 60000);
   }
 }
 
-$('#runFree').addEventListener('click', () => start($('#runFree'), async () => {
-  const routes = kind => state.routes.filter(r => r.kind === kind);
-  await Promise.all([
-    ...routes('horde').map((route, i) => runHorde(route, i * 4)),
-    ...routes('hf').map(runHuggingFace),
-    ...routes('pollinations').map(runPollinations)
-  ]);
-}));
-$('#runPuter').addEventListener('click', () => start($('#runPuter'), runPuter));
-window.addEventListener('beforeunload', event => { if (running.size) event.preventDefault(); });
 load().catch(error => { $('#message').textContent = 'State load nahi hua: ' + errorText(error); });
 </script>
 </body>

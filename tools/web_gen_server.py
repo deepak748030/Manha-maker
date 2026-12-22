@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Local page that generates comparison stills from the *user's browser* and saves them here.
+"""Local page that generates stills from the *user's browser* and saves them here.
 
 The sandbox cannot reach image services, but the browser viewing the preview can: the page
-(tools/web_gen_page.html) calls each service directly and POSTs finished images back.
+(tools/web_gen_page.html) calls the chosen service directly and POSTs finished images back.
+The job file lists the selectable options ("browser") and the scenes.
 
-  python tools/web_gen_server.py --port 8000 --job jobs/compare01.json
+  python tools/web_gen_server.py --port 8000 --job jobs/ch120.json
 """
 import argparse
 import json
@@ -48,11 +49,11 @@ def task_for(j, route, index, scene):
                 refs=[f"ref/{c}.png" for c in scene['chars']])
     kind = route['kind']
     if kind == 'horde':
-        payload = W.horde_payload(j, dict(model=route['model'], scene=scene, seed=task['seed']))
+        payload = W.horde_payload(j, dict(model=route['model'], scene=scene, seed=task['seed']), route)
         payload['r2'] = False  # base64 in the status reply, so no cross-origin image download
         task.update(payload=payload, refs=[])
     elif kind == 'pollinations':
-        task.update(prompt=W.prompt_for(j, scene, 'nl')[:1900], refs=[])
+        task.update(prompt=W.scene_prompt(j, scene, route.get('style', 'nl'))[:1900], refs=[])
     elif route.get('refs') == 'composite':
         names = ', '.join(j['characters'][c]['name'] for c in scene['chars'])
         task.update(refs=[f"composite/{scene['id']}.png"], prompt=(
@@ -65,22 +66,26 @@ def task_for(j, route, index, scene):
 
 
 def state():
+    """Every option with its progress; tasks are built only for the option the page opens."""
     j = job()
     routes = []
     for route in j['browser']:
-        results = W.load_results(j, route['id'])
-        tasks = []
-        for index, scene in enumerate(j['scenes']):
-            task = task_for(j, route, index, scene)
-            done = out_path(j, route['id'], scene['id']).exists()
-            last = results.get(task['key'], {})
-            task['done'] = done
-            task['image'] = f"img/{route['id']}/{scene['id']}.jpg" if done else None
-            task['error'] = None if done else last.get('error')
-            tasks.append(task)
-        routes.append(dict(route, tasks=tasks))
-    return dict(job=j['job'], title=j.get('title'), width=j['width'], height=j['height'],
-                scenes=[s['id'] for s in j['scenes']], routes=routes)
+        done = sum(out_path(j, route['id'], scene['id']).exists() for scene in j['scenes'])
+        routes.append(dict({k: v for k, v in route.items() if k != 'params'}, done=done, total=len(j['scenes'])))
+    return dict(job=j['job'], title=j.get('title'), width=j['width'], height=j['height'], routes=routes)
+
+
+def route_tasks(j, route):
+    results = W.load_results(j, route['id'])
+    tasks = []
+    for index, scene in enumerate(j['scenes']):
+        task = task_for(j, route, index, scene)
+        done = out_path(j, route['id'], scene['id']).exists()
+        task['done'] = done
+        task['image'] = f"img/{route['id']}/{scene['id']}.jpg" if done else None
+        task['error'] = None if done else results.get(task['key'], {}).get('error')
+        tasks.append(task)
+    return tasks
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -115,6 +120,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(200, PAGE.read_bytes(), 'text/html; charset=utf-8')
         if path == 'api/state':
             return self.reply(200, state())
+        if path == 'api/tasks':
+            wanted = parse_qs(urlparse(self.path).query).get('route', [''])[0]
+            route = next((r for r in j['browser'] if r['id'] == wanted), None)
+            if route:
+                return self.reply(200, {'tasks': route_tasks(j, route)})
         if len(parts) == 2 and parts[0] == 'ref' and parts[1][:-4] in j['characters']:
             return self.reply(200, W.reference_png(j, parts[1][:-4]), 'image/png')
         if len(parts) == 2 and parts[0] == 'composite':
@@ -159,14 +169,18 @@ class Handler(BaseHTTPRequestHandler):
         return self.reply(404, {'error': 'not found'})
 
 
+class Server(ThreadingHTTPServer):
+    request_queue_size = 128  # a grid of 50 thumbnails arrives as a burst
+
+
 def main():
     global ARGS
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--port', type=int, default=8000)
-    parser.add_argument('--job', default='jobs/compare01.json')
+    parser.add_argument('--job', default='jobs/ch120.json')
     ARGS = parser.parse_args()
     print(f'serving {ARGS.job} on 0.0.0.0:{ARGS.port}', flush=True)
-    ThreadingHTTPServer(('0.0.0.0', ARGS.port), Handler).serve_forever()
+    Server(('0.0.0.0', ARGS.port), Handler).serve_forever()
 
 
 if __name__ == '__main__':

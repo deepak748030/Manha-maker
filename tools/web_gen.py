@@ -124,11 +124,21 @@ def prompt_for(job, scene, style, with_refs=False):
     return text
 
 
-def written_prompt(job, scene):
-    """Hand-written scene prompt: tag prefix, then sentences; {char_id} expands to that character's look."""
-    looks = {key: char['nl'] for key, char in job['characters'].items()}
-    return (f"{job['prompt_prefix']}, {scene['count']}. {scene['prompt'].format(**looks)} "
-            f"{job['style_nl']} ### {job['negative']}")
+def scene_prompt(job, scene, style):
+    """Prompt in the dialect of one model family. Jobs with hand-written scene prompts expand
+    {char_id} placeholders into that character's look; other jobs build the prompt from parts."""
+    if 'prompt' not in scene:
+        return prompt_for(job, scene, style)
+    chars = job['characters']
+    if style == 'tags':  # booru tags for CLIP models (SD 1.5 / SDXL)
+        body = scene['tags'].format(**{key: char['tags'] for key, char in chars.items()})
+        return f"{job['tags_prefix']}, {scene['count']}, {body}, {job['tags_suffix']} ### {job['negative']}"
+    body = scene['prompt'].format(**{key: char['nl'] for key, char in chars.items()})
+    if style == 'anima':  # quality tags, then sentences
+        return f"{job['prompt_prefix']}, {scene['count']}. {body} {job['style_nl']} ### {job['negative']}"
+    if style == 'sana':  # keep the art style first, otherwise Sana drifts to photos
+        return f"{job['style_nl']} {body}"
+    return f"{body} {job['style_nl']}"  # sentences only: FLUX, Z-Image, Krea2
 
 
 def build_tasks(job, provider, cfg):
@@ -176,18 +186,20 @@ def horde_headers():
             'Client-Agent': 'manha-maker-web-gen:1.0:github.com/deepak748030/Manha-maker'}
 
 
-def horde_payload(job, task):
-    settings = dict(HORDE_MODELS[task['model']])
-    style, extra = settings.pop('style'), settings.pop('extra', '')
-    if 'prompt' in task['scene']:  # binds each look to a position, so attributes do not bleed
-        prompt = written_prompt(job, task['scene'])
+def horde_payload(job, task, route=None):
+    route = route or {}
+    if 'params' in route:  # catalogue entry with its own settings
+        settings, style, extra = dict(route['params']), route['style'], ''
     else:
-        prompt = prompt_for(job, task['scene'], style)
-        if extra:
-            prompt = f'{extra}, {prompt}'
+        settings = dict(HORDE_MODELS[task['model']])
+        style, extra = settings.pop('style'), settings.pop('extra', '')
+    prompt = scene_prompt(job, task['scene'], style)
+    if extra and 'prompt' not in task['scene']:
+        prompt = f'{extra}, {prompt}'
     payload = dict(
         prompt=prompt,
-        params=dict(width=int(job['width']), height=int(job['height']), n=1, seed=str(task['seed']), **settings),
+        params=dict(width=int(route.get('width', job['width'])), height=int(route.get('height', job['height'])),
+                    n=1, seed=str(task['seed']), **settings),
         models=[task['model']], nsfw=False, censor_nsfw=True, trusted_workers=False,
         slow_workers=True, r2=True, shared=True,
         allow_downgrade=True)  # anonymous users have no kudos: let the Horde fit the size instead of refusing

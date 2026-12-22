@@ -465,3 +465,7 @@ Reply: compare test ready, abhi koi image nahi bani. 4 ch120 beats (b01, b15, b2
 ### NakliWaaris-22838E0130D5
 User: compare images ban gayi ("ho gaya"), phir: "AI Horde: Anima Turbo ye wala use karke sirf wahi ki 50 images generate karo" (free, bina login, Puter nahi).
 Reply: Ch120 b01-b50 ka job `web_gen/jobs/ch120_anima.json` (50 likhe hue prompts, character ke kapde/baal position ke saath bandhe; sirf horde-anima-turbo). Page: Puter hata, 4 parallel, fail par 1 auto-retry. Headless test (fake Horde) 50/50. Asli images abhi user ke browser se banni baaki; output `web_gen/ch120_anima/horde-anima-turbo/` (gitignored). Text-only model, chehre/kapde drift ho sakte hain.
+
+### NakliWaaris-22838E0130D5
+User: "Sirf iss AI se use na karo, kam se kam 50 nayi website/model add karo; jo select karke Start dabau usse hi ch120 ki 50 images bane, bina login".
+Reply: `web_gen/jobs/ch120.json` (ch120_anima.json ka naya naam) mein 59 options: 58 AI Horde models (2026-12-22 live status mein sab par worker tha) + Pollinations. Bina login 50 alag websites nahi mili; 50+ yahan models hain. NSFW-focused/furry/inpainting models bahar. SD1.5 896x512 (booru tags), XL/naye 1344x768. Page: model dropdown + search + Start/Roko, resume, offline group. Har model ka output alag folder `web_gen/ch120/<model>/`. Headless fake-service test pass; asli images abhi user ke browser se banni baaki. Sirf Anima Turbo compare test mein dekha gaya tha, baaki models ka output untested.
