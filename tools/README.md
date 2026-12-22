@@ -14,3 +14,13 @@
 - **A/V sync:** pin total video frames to `round(audio_seconds * fps)` with cumulative per-shot rounding; give each clip +0.5 s of input-time margin before `-frames:v`; target A/V duration delta ≤ one frame (0.04 s at 25 fps) and report the measured value honestly.
 - **Commit policy (user rule):** generated scene images, audio, rendered video and QA frames are NOT committed — only each character's anchor/reference images. Keep checksum manifests in the project instead.
 - **Delivery:** masters over the upload cap go out as verified chunks at shot boundaries (`split_episode_for_delivery.py`), each independently playable; concatenating them in order reproduces the episode.
+
+
+## Image Lab (browser image generation)
+
+`python tools/web_gen_server.py --port 8000 --job jobs/ch120.json` (needs Pillow), then open the preview.
+
+- `/` — APIs that work without a login (AI Horde models, Pollinations). **Start** fills every missing scene from the viewer's browser.
+- `/sites` — websites with no API. The page hands out each scene's prompt (800 characters or less) and reference art; the image made on the site is dropped back in and saved as `web_gen/<out>/websites/<scene>.jpg`.
+- `tools/image_sites.psv` — the site list. `volume` and `limit` are what each site (or a third party) claims; only `checked=tested` rows were used to make an image. `opened` means the page was loaded and read, `own` a search snippet, `listing` someone else's claim.
+- `web_gen/site_status.json` — the user's ✅/❌ verdict per site.

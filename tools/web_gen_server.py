@@ -6,6 +6,9 @@ The sandbox cannot reach image services, but the browser viewing the preview can
 The job file lists the selectable options ("browser") and the scenes.
 
   python tools/web_gen_server.py --port 8000 --job jobs/ch120.json
+
+/sites is the manual mode for websites that have no API: the page hands out each scene's prompt
+and reference art, the user generates on the site, then drops the image back into the scene.
 """
 import argparse
 import json
@@ -18,6 +21,12 @@ from PIL import Image
 import web_gen as W
 
 PAGE = W.ROOT / 'tools/web_gen_page.html'
+SITE_PAGE = W.ROOT / 'tools/web_sites_page.html'
+SITES = W.ROOT / 'tools/image_sites.psv'
+SITE_STATUS = W.WG / 'site_status.json'  # which websites worked for the user
+SITE_FIELDS = ('domain', 'url', 'login', 'volume', 'limit', 'models', 'ref', 'per_prompt', 'checked', 'note', 'queue')
+MANUAL = 'websites'  # results folder for images made on websites
+SHORT_STYLES = ('Anime manhua style, clean line art, cel shading, one single full-frame scene.', 'Anime style.')
 MAX_UPLOAD = 20 * 1024 * 1024
 ARGS = None
 
@@ -30,10 +39,11 @@ def out_path(j, route_id, scene_id):
     return W.WG / j['out'] / route_id / f'{scene_id}.jpg'
 
 
-def composite_png(j, scene):
-    """One reference sheet for services that take a single image (kept under 512x512 for FLUX.2 klein)."""
+def composite_png(j, scene, px=0):
+    """One reference sheet for services that take a single image (kept under 512x512 for FLUX.2 klein
+    unless a bigger tile size `px` is asked for)."""
     chars = scene['chars'][:4]
-    size = 511 if len(chars) == 1 else 255
+    size = min(max(px, 128), 1024) if px else (511 if len(chars) == 1 else 255)
     tiles = [W.portrait(j, c, size) for c in chars]
     columns = min(2, len(tiles))
     rows = (len(tiles) + 1) // 2
@@ -63,6 +73,48 @@ def task_for(j, route, index, scene):
     else:
         task.update(prompt=W.prompt_for(j, scene, 'nl', with_refs=True))
     return task
+
+
+def sites():
+    rows = (line.split('|') for line in SITES.read_text().splitlines() if line and not line.startswith('#'))
+    return [dict(zip(SITE_FIELDS, row)) for row in rows]
+
+
+def site_status():
+    return json.loads(SITE_STATUS.read_text()) if SITE_STATUS.exists() else {}
+
+
+def site_prompts(j, scene):
+    """Plain sentences for a website prompt box, with and without the reference-image preface.
+    Several sites cap the box at 800 characters, so long ones get the short style line."""
+    names = [j['characters'][c]['name'] for c in scene['chars']]
+    roles = ' '.join(f'Reference image {i} shows {name}.' for i, name in enumerate(names, 1))
+    preface = f'{roles} Keep faces, hair and clothes exactly as in the reference; draw a new scene. '
+    out = []
+    for head in ('', preface):
+        full = text = head + W.scene_prompt(j, scene, 'nl')
+        for style in SHORT_STYLES:
+            if len(text) > 800 and j.get('style_nl'):
+                text = full.replace(j['style_nl'], style)
+        out.append(text)
+    return out
+
+
+def sites_state():
+    j = job()
+    results = W.load_results(j, MANUAL)
+    scenes = []
+    for scene in j['scenes']:
+        done = out_path(j, MANUAL, scene['id']).exists()
+        saved = results.get(f"{scene['id']}__{MANUAL}", {}) if done else {}
+        prompt, ref_prompt = site_prompts(j, scene)
+        scenes.append(dict(id=scene['id'], prompt=prompt, ref_prompt=ref_prompt,
+                           chars=[dict(id=c, name=j['characters'][c]['name']) for c in scene['chars']],
+                           image=f"img/{MANUAL}/{scene['id']}.jpg" if done else None,
+                           site=saved.get('site'), size=saved.get('size')))
+    status = site_status()
+    return dict(job=j['job'], negative=j.get('negative', ''), scenes=scenes,
+                sites=[dict(s, status=status.get(s['domain'], '')) for s in sites()])
 
 
 def state():
@@ -118,6 +170,10 @@ class Handler(BaseHTTPRequestHandler):
         j = job()
         if path in ('', 'index.html'):
             return self.reply(200, PAGE.read_bytes(), 'text/html; charset=utf-8')
+        if path == 'sites':
+            return self.reply(200, SITE_PAGE.read_bytes(), 'text/html; charset=utf-8')
+        if path == 'api/sites':
+            return self.reply(200, sites_state())
         if path == 'api/state':
             return self.reply(200, state())
         if path == 'api/tasks':
@@ -130,16 +186,51 @@ class Handler(BaseHTTPRequestHandler):
         if len(parts) == 2 and parts[0] == 'composite':
             scene = next((s for s in j['scenes'] if s['id'] == parts[1][:-4]), None)
             if scene:
-                return self.reply(200, composite_png(j, scene), 'image/png')
+                px = parse_qs(urlparse(self.path).query).get('px', ['0'])[0]
+                return self.reply(200, composite_png(j, scene, int(px) if px.isdigit() else 0), 'image/png')
         if len(parts) == 3 and parts[0] == 'img':
             j, route, scene = self.lookup(parts[1], parts[2][:-4])
-            if route and scene and out_path(j, route['id'], scene['id']).exists():
-                return self.reply(200, out_path(j, route['id'], scene['id']).read_bytes(), 'image/jpeg')
+            folder = MANUAL if parts[1] == MANUAL else route and route['id']
+            if folder and scene and out_path(j, folder, scene['id']).exists():
+                return self.reply(200, out_path(j, folder, scene['id']).read_bytes(), 'image/jpeg')
         return self.reply(404, {'error': 'not found'})
+
+    def post_site(self, action, query):
+        """Manual mode: an image made on a website, or the user's verdict on a website."""
+        domain = query.get('site')
+        if domain != 'other' and domain not in {s['domain'] for s in sites()}:
+            return self.reply(400, {'error': 'unknown site'})
+        if action == 'site-status':
+            verdict = query.get('status', '')
+            if verdict not in ('ok', 'bad', ''):
+                return self.reply(400, {'error': 'bad status'})
+            with W.LOCK:
+                status = site_status()
+                status[domain] = verdict
+                status = {k: v for k, v in sorted(status.items()) if v}
+                SITE_STATUS.write_text(json.dumps(status, indent=1) + '\n')
+            return self.reply(200, {'ok': True})
+        j, _, scene = self.lookup(None, query.get('scene'))
+        length = int(self.headers.get('Content-Length') or 0)
+        if not scene or not 0 < length <= MAX_UPLOAD:
+            return self.reply(400, {'error': 'unknown scene, or the file is empty or over 20 MB'})
+        body = self.rfile.read(length)
+        key = f"{scene['id']}__{MANUAL}"
+        with W.LOCK:
+            target = out_path(j, MANUAL, scene['id'])
+            try:
+                size = W.save_jpeg(body, target)
+            except Exception as error:
+                return self.reply(400, {'error': f'not an image: {error}'})
+            W.record(j, MANUAL, W.load_results(j, MANUAL), key, status='ok', site=domain, size=size,
+                     file=str(target.relative_to(W.ROOT)))
+        return self.reply(200, {'ok': True, 'image': f"img/{MANUAL}/{scene['id']}.jpg", 'size': size})
 
     def do_POST(self):
         url = urlparse(self.path)
         query = {k: v[0] for k, v in parse_qs(url.query).items()}
+        if url.path.strip('/') in ('save-site', 'site-status'):
+            return self.post_site(url.path.strip('/'), query)
         j, route, scene = self.lookup(query.get('route'), query.get('scene'))
         length = int(self.headers.get('Content-Length') or 0)
         if not route or not scene or not 0 < length <= MAX_UPLOAD:

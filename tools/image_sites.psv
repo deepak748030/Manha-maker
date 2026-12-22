@@ -1,0 +1,112 @@
+# domain|url|login(no/optional)|volume(unlimited/high/medium/low/unknown)|limit (site's own words)|models (choice)|ref upload(y/n/?)|images per prompt|checked(opened/own/listing/tested)|note|queue(yes/maybe/-)
+# opened = page loaded and read on 2026-12-22; own = site's wording seen in a search result only; listing = third party says so. None was generation-tested except the two marked tested.
+craiyon.com|https://www.craiyon.com/|no|medium|"Free, no account needed"; free is limited + watermark|one (style choice)|?|9|opened|public images, ads|maybe
+deepai.org|https://deepai.org/machine-learning-model/text2img|no|unknown|"no sign-up required"; free credits, amount not published|Standard free; HD/Genius paid|y|1|opened|100+ styles|-
+giz.ai|https://www.giz.ai/ai-image-generator/|no|low|per-model free allowance (e.g. 4 per 2h, 6 per 12h)|many: FLUX.3 klein, KREA 2 Turbo, Z-Image, MiniMax H3, Ming-Image...|y|1|opened|per-model caps (FLUX Schnell 4 per 2h, Z-Image 2 per hour); up to 16 reference images|-
+freegen.app|https://freegen.app/|no|unlimited|"Unlimited free generations", no signup, <10s|Z-Image Turbo only|y|1|opened|1024x768; image prompt upload|-
+imagefree.net|https://imagefree.net/|no|unlimited|"No credits, tokens, or daily allowance"|one|n|1|opened|captcha; 1024px PNG|-
+artbot.site|https://artbot.site/create|no|unlimited|free, no registration (AI Horde)|all AI Horde models|y|many|opened|same AI Horde backend, so there IS a queue|yes
+hotpot.ai|https://hotpot.ai/ai-art-generator/create|no|unknown|"Try free, no account needed"; cap not published|many art styles|y|1|opened|style-reference upload|-
+decopy.ai|https://decopy.ai/ai-image-generator/|no|unknown|"no sign-up needed"; cap not published|GPT Image, Nano Banana, Seedream|y|1-4|opened||-
+aiease.ai|https://www.aiease.ai/ai-image-generator/|no|unknown|free; "Log in to save your history" (guest works); cap not published|Nano Banana, Seedream 4.0, FLUX Kontext|y|1|opened||-
+raphael.app|https://raphael.app/|no|unlimited|"unlimited free generations in basic mode"; free = watermark, non-commercial|free basic (Seedream 3.5 routing); Nano Banana etc. need credits|y|4|opened|up to 4 per run; guest image-to-image only 2 per 24h|maybe
+perchance.org|https://perchance.org/ai-text-to-image-generator|no|unlimited|"free, no sign-up, unlimited"|many art styles|n|many|opened|terms forbid automation; use by hand|-
+creen.ai|https://www.creen.ai/ai-image-generator|no|unknown|says unlimited, but it is a daily free quota on select models (size not published); no sign up|Z-Image Turbo, Seedream, Nano Banana, Grok Imagine, GPT Image 2|y|4|opened|up to 5 reference images; SFW|-
+freeimagemaker.com|https://freeimagemaker.com/stable-diffusion-online|no|unlimited|"no credits or daily cap"|Animagine XL 4.0 (anime) + photoreal|n|1|opened|photo upload paused (Nov 2026)|-
+vheer.com|https://vheer.com/ai-text-to-image|no|unknown|"no signup"; pricing page says 50 credits/month free|Vheer Quality, Nano Banana Pro, FLUX Klein, Seedream V4|y|1|opened|home and pricing pages disagree on limit; page: "free without an account"|-
+dezgo.com|https://dezgo.com/|no|medium|free without account; rate limits, capped size/steps|FLUX 1, SDXL, SDXL Lightning, SD 1.x|y|1|opened|free tier rate-limited, capped quality, can wait 2-5 min|yes
+freeartgen.com|https://www.freeartgen.com/|no|medium|5 per hour per IP (about 120/day)|one|y|1|opened|5 per hour per IP; automation prohibited; 16:9 is 1344x768; prompt-only images are public|-
+hoodgen.com|https://hoodgen.com/tools/free-ai-image-generator|no|unlimited|no daily counter; about 10/min and 90/hour, shared daily capacity|FLUX Schnell, FLUX.2 Klein, Z-Image Turbo, DreamShaper 8, SDXL Lightning, FLUX.2 Dev|n|1|opened|7 free models incl FLUX.2 Klein, Z-Image Turbo; 800-character prompt box; text only|-
+imageka.com|https://imageka.com/|no|high|100 per person per day|auto-picked open models; 11 styles|n|4|opened|captcha code|-
+siestart.com|https://siestart.com/|no|unlimited|no daily limit; ad-funded|about 80 open models|?|1|opened|WAIT QUEUE (idle GPUs)|yes
+aiartgen.net|https://www.aiartgen.net/free-ai-image-generator-no-signup|no|unlimited|no sign-up ever; ad after each render|FLUX Dev, SDXL, HiDream|?|1|opened|FLUX Dev, SDXL, HiDream; ad after each render|-
+freeimgen.com|https://freeimgen.com/|no|unlimited|"free, unlimited", no registration|FLUX, Janus Pro|y|1|opened|human check / queue possible|maybe
+aifreeforever.com|https://aifreeforever.com/image-generators/gpt-image-2|no|unlimited|no daily cap; short cooldown|GPT Image 2 and other generator pages|y|1|opened||-
+hunyuanvideo.org|https://www.hunyuanvideo.org/en/hidream-ai|no|unknown|"No registration needed... no limitations"|HiDream|y|1|opened|embeds a Hugging Face Space, so HF anonymous GPU quota applies despite "unlimited"|-
+clipart-library.com|https://clipart-library.com/image-create.php|no|unknown|no sign-up, no watermark; cap not stated|one|n|4|opened|1-4 images per run; galleries are shown publicly|-
+free-ai-image-generator.com|https://www.free-ai-image-generator.com/|no|unlimited|"no daily, weekly or monthly limits"|styles only|n|1|opened|shows a queue, typical wait 30-90 s|yes
+aitextgenerator.io|https://aitextgenerator.io/t/storyscene-659a32|no|unlimited|"no account required, generate as many as you like"|one|n|1|opened|story-scene tool|-
+flux-2-ai.net|https://www.flux-2-ai.net/en/flux-2-klein|no|unknown|"no registration, unlimited"|FLUX.2 Klein|?|1|opened|embeds a Hugging Face Space, so HF anonymous GPU quota applies despite "unlimited"|-
+techgrapple.com|https://www.techgrapple.com/online-tools/free-ai-text-to-image-generation-with-flux-1-1/|no|unlimited|fair-use queue, one request at a time|FLUX.1 schnell/dev, FLUX.2, SD|?|1|opened|19 models; fair-use queue (20-450 s per model)|yes
+kaze.ai|https://kaze.ai/ai-fantasy-art|no|unknown|"100% free, no signup"|one|y|1|opened||-
+live3d.io|https://live3d.io/ai-comic-generator|no|unknown|no sign-up needed for core features|basic and pro|?|1|opened|comic page generator|-
+aipicturegenerator.in|https://aipicturegenerator.in/en|no|unlimited|"unlimited images", no login; Hindi prompts|one (claims Gemini 2.5 Flash)|y|1|opened|model claim unverified|-
+banananano.net|https://banananano.net/|no|unknown|no sign-up for Nano Banana 2 Lite (human check)|Nano Banana 2 Lite free; others paid|y|1|opened|guest human verification; free 1K model only; upload 2 photos|-
+banana3edit.com|https://banana3edit.com/|no|unknown|no sign-up; "fair-use daily availability"|Nano Banana 3|y|1|opened|fair-use daily availability and a cooldown; upload up to 4 MB|-
+zimage.run|https://zimage.run/ernie-Image|no|unknown|no login; multiple images need sign-in|ERNIE-Image, Z-Image Turbo, LoRAs|y|1|opened|invite-points system; sign-in unlocks more sizes|-
+artguru.ai|https://www.artguru.ai/ai-text-to-image-generator/|no|unknown|no signup; cap not stated|styles|y|1|opened|free = personal use|-
+magichour.ai|https://magichour.ai/models/flux-2-klein|no|medium|10 free images a day without sign-up|FLUX.2 Klein and others|y|1|listing|free 640px|-
+flatai.org|https://flatai.org/ai-image-generator-free-no-signup/|no|medium|10 images a day without account|styles / LoRAs|y|1|own||-
+nokeep.ai|https://nokeep.ai/best-free-ai-image-generator|no|medium|10 images a day, no account|one|y|1|own||-
+gradually.ai|https://www.gradually.ai/en/flux-ai-image-generator/|no|low|10 per UTC day (shared)|FLUX.1 schnell|n|1|own|attribution required|-
+huggingface.co|https://huggingface.co/spaces/black-forest-labs/FLUX.2-klein-4B|no|medium|anonymous ZeroGPU about 2 GPU-min a day|any public Space (FLUX, SDXL, Qwen...)|y|1|own|public Gradio API|-
+pollinations.ai|https://image.pollinations.ai/prompt/test|no|unlimited|keyless legacy endpoint; about 1 image per 45s|sana only (keyless)|n|1|tested|already connected in Image Lab|-
+aihorde.net|https://aihorde.net/|no|unlimited|anonymous key, lowest priority|58+ live models|n|1|tested|already connected; WAIT QUEUE|yes
+freeimggen.com|https://freeimggen.com/|no|unlimited|"free with no daily cap", rate-limited when busy|Z-Image Turbo (text), Qwen Image Edit (edit)|y|1|opened|Z-Image Turbo; may queue briefly at busy times; 16:9 is 1280x720 JPG|maybe
+ezmaker.ai|https://ezmaker.ai/image-to-image/|no|unlimited|"Free, unlimited", no sign-up|image-to-image|y|1|opened|multi-image reference, several references|-
+gazouya.com|https://gazouya.com/|no|medium|daily free quota; no registration (terms)|styles 100+; text, img2img, manga|y|1|own|Japanese UI|-
+z-image.app|https://z-image.app/|no|unlimited|"No login required, 100% free"|Z-Image Turbo, Z-Image Base, Qwen-Image Layered|n|1|own|Turnstile captcha|-
+coffeecatai.com|https://www.coffeecatai.com/ai-image|no|unlimited|"No login required, without limits"|Z-Image Turbo, Nano Banana (Pro needs credits)|y|1|opened|"No Waiting Line"; Z-Image Turbo and Nano Banana free; Nano Banana 2 costs credits|-
+chat.qwen.ai|https://chat.qwen.ai/|no|medium|about 8-10 images a day without login|Qwen models|y|1|listing|image edit with upload|-
+vidnoz.com|https://www.vidnoz.com/ai-image-generator.html|no|unknown|"online free, no sign up"; cap not published|free: FLUX Dev, Z-Image, Qwen; Nano Banana/Seedream/Kling cost credits|y|1|opened|reference image for character consistency|-
+peplio.com|https://peplio.com/image-to-image-ai-free-no-login/|no|unlimited|"no login, unlimited" (owner's claim)|FLUX.1 schnell|y|1|opened|image-to-image|-
+quillbot.com|https://quillbot.com/ai-image-generator|no|low|"No account is needed to generate"; help page says 3 a day when logged in|styles|n|1|listing|daily limit|-
+tinywow.com|https://tinywow.com/tools/image|no|unknown|free, no account; captcha, queue at busy times|one|?|1|listing|AI Image Generator tool; captcha possible|maybe
+aifreebox.com|https://aifreebox.com/image-category/ai-character-generation|no|unknown|"Free AI Tools. No Sign-Up Required"|many topic generators|?|1|opened|Ultra tools are paid|-
+pixelbin.io|https://www.pixelbin.io/ai-tools/ai-art-generator|no|low|3 free credits a month without sign-up|art styles|n|1|own||-
+wallpapersafari.com|https://wallpapersafari.com/tools/ai-wallpaper-generator/|no|unlimited|"100% free, no sign-up, unlimited"|one|n|1|opened|wallpaper sizes|-
+fimg.app|https://fimg.app/|no|unknown|free daily allowance, refills 00:00 UTC, no sign-up|FLUX.2 Klein 4B (FAI Fast)|y|1|opened|was freeaiimage.io; edits up to 2 reference images; 1 image per request|-
+mixgen.io|https://mixgen.io/|no|unlimited|"No login required, Unlimited free mode"|MixGen Image 1.0 free; others paid|y|1|opened|personal use on free|-
+pixmind.io|https://www.pixmind.io/ai-image/pixmind|no|unlimited|"no-login unlimited relaxed mode" (own blog)|PixMind image|?|1|own|relaxed mode may queue|maybe
+entangledtext.com|https://www.entangledtext.com/tools/ai-manga-generator|no|low|6 images for a visitor without account|one|y|1|own|manga/webtoon layout tool|-
+dream.ai|https://dream.ai/create|no|unknown|guest generation reported|many art styles|y|1|opened|WOMBO Dream|-
+imagefree.org|https://imagefree.org/|no|unlimited|"Truly unlimited... no sign-up"; no daily caps|styles, aspect ratios|n|1|opened|looks similar to imagefree.net|-
+writecream.com|https://www.writecream.com/ai-image-generator-free-no-sign-up/|no|unlimited|"No login required, unlimited tries"|styles|n|1|opened||-
+toolbaz.com|https://toolbaz.com/image/ai-image-generator|no|unknown|no login text; cap not published|Z-Img, Seedream 4.5|n|1|own|history kept only in browser memory|-
+upsampler.com|https://upsampler.com/|no|low|no account; daily limit|several open models|y|1|listing||-
+ilikeimg.com|https://ilikeimg.com/|no|low|small daily free allowance|several|?|1|listing||-
+pixlr.com|https://pixlr.com/image-generator/|no|low|small free allowance|one|y|1|listing||-
+duck.ai|https://duck.ai/|no|low|no account; daily limit|OpenAI image model|y|1|listing|DuckDuckGo|-
+nanobanana.tools|https://nanobanana.tools/|no|low|a few free without account|Nano Banana|y|1|listing||-
+seedream5-5.net|https://seedream5-5.net/|no|low|a few free without account|Seedream|y|1|listing||-
+seedream5-ai.com|https://seedream5-ai.com/|no|low|a few free without account|Seedream|y|1|listing||-
+free.ai|https://free.ai/|no|medium|about 6000 tokens a day without account|several open models|?|1|listing||-
+freegpt.im|https://freegpt.im/|no|low|5 a day|one|?|1|listing||-
+stablediffusion.online|https://stablediffusion.online/|no|low|3 a day|SD/FLUX|n|1|listing||-
+magicstudio.com|https://magicstudio.com/ai-art-generator/|no|low|40 free generations, watermarked|one|n|1|listing||-
+fotor.com|https://www.fotor.com/ai-image-generator/|no|low|a few free, watermarked|several|y|1|listing||-
+flux2.cloud|https://flux2.cloud/|no|low|2 a day|FLUX.2|?|1|listing||-
+notegpt.io|https://notegpt.io/ai-image-generator|no|low|no sign-up; 2 a day (site page says free usage)|GPT Image and others|y|multiple|own|blog test 3 Dec 2026: 1672x941 without account|-
+invideoai.net|https://invideoai.net/|no|unknown|no sign-up claim; cap not published|one|y|1|opened|home page is a video tool (1 free per day); image tool claims no limit|-
+creazilla.com|https://creazilla.com/|no|unlimited|"no sign up and no limits" (abuse limits only)|Z-Image Turbo, FLUX.1 schnell, SD 3.5 Large Turbo, Qwen, HiDream|y|1|opened|Z-Image Turbo, FLUX schnell, SD3.5, Qwen, HiDream; reference upload; 7-day history|-
+whisper-ai.org|https://www.whisper-ai.org/en/qwen-image|no|unknown|"no sign-up, no credits, no limits"|Qwen Image|y|1|opened|embeds a Hugging Face Space, so HF anonymous GPU quota applies despite "unlimited"|-
+ghibli.best|https://ghibli.best/|no|unlimited|"no registration or login required, unlimited"|one (Ghibli style)|y|1|opened||-
+nanobananaimage.ai|https://nanobananaimage.ai/ghibli-ai|no|unknown|"no sign-up required" but also mentions credits|Nano Banana|y|1|opened|page contradicts itself|-
+flux-kontext.org|https://flux-kontext.org/|no|low|free trial without registration|FLUX Kontext dev/pro/max|y|multiple|own||-
+drawany.art|https://drawany.art/|no|unlimited|"No registration, no limits"|FLUX 2, Qwen-Image, Z-Image, Nano Banana Pro, Jimeng, Kling|y|1|opened|same page template as ghibli.best / freeforai.com (maybe one operator)|-
+freeforai.com|https://www.freeforai.com/|optional|unlimited|"without any registration or usage limits"; HD download needs login|FLUX.1 Kontext/Dev|y|1|opened|HD download asks for login; same template as ghibli.best / drawany.art (maybe one operator)|-
+imggen.ai|https://imggen.ai/en/|no|low|listing says unlimited, own page says 50 one-time free credits|120+ styles|y|1|own|sources disagree|-
+stabledifffusion.com|https://stabledifffusion.com/features/ai-image-generator|no|unknown|third party: free, unlimited, no sign-up|many models and LoRA (claimed)|y|1|opened|guest limit (number not stated); free account gives more|-
+bestphoto.ai|https://bestphoto.ai/free-tools/image-generation-sdxl|no|low|free tool page says 3 a day|FLUX, SDXL, Z-Image|?|1|own|blog claims no account|-
+familypro.io|https://familypro.io/en/nano-banana-ai-editor/|no|low|no sign-up; daily free trial|Nano Banana, Seedream, FLUX 2 Pro, Qwen|y|1|own|up to 4 pictures in|-
+piclumen.com|https://www.piclumen.com/ai-art-generator/|no|low|no registration on this page; few a day|one (styles by prompt)|n|1|listing|image-to-image needs account|-
+arting.ai|https://arting.ai/free-image-to-anime|no|low|"8 / 8 free today" (title says no limits)|FLUX.2 Klein free|y|1|opened|contradicts itself|-
+pxz.ai|https://pxz.ai/tools/image-generator|no|low|try anonymously; free credits come with registration|FLUX, Nano Banana, Seedream and others|y|1|listing||-
+createvision.ai|https://createvision.ai/|no|medium|no daily limit for Z-Image Turbo, queued, 512px drafts; sign-up optional|Z-Image Turbo free|y|1|own|WAIT QUEUE|yes
+anifun.ai|https://anifun.ai/anime-character-generator/|no|unlimited|"no signup or limitations"|anime; manga maker, colorizer, photo-to-anime|y|4|opened|manga tools|-
+imagegeneratorai.io|https://imagegeneratorai.io/|no|unknown|"No sign-up, no limits"; FAQ says limits may apply|several models and styles|y|1|opened|says no waiting queue; free usage limits may apply|-
+smallseotools.co.uk|https://smallseotools.co.uk/|no|low|no account; AI tools have a daily limit|one|n|1|own||-
+aitubo.ai|https://aitubo.ai/free-ai-image-generator/|no|unknown|"No Login Required, Unlimited Generations" (a third party says account and 50 tokens a day)|Nano Banana Pro page claim; Z-Image, Flux 2, Qwen|y|1|opened|page says no login/unlimited; a third party says account + 50 tokens a day|-
+rugpt.io|https://rugpt.io/|no|low|free plan up to 5 images|FLUX, DALL-E|?|1|listing|Russian|-
+fluxaiimagegenerator.com|https://fluxaiimagegenerator.com/|no|unknown|free tier for personal use; login need not stated|FLUX Schnell/Dev/Pro|y|1|opened|has account pages|-
+krock.io|https://krock.io/blog/free-storyboard-creator/|no|unknown|storyboard: no account to start; AI limit not stated|storyboard frames|?|multiple|own|storyboard tool|-
+image-ai.pro|https://image-ai.pro/|no|unknown|"No account needed"; cap not stated; VIP paid|img-v2 (claims Nano Banana Pro)|?|1|opened||-
+image-generator.com|https://image-generator.com/|no|medium|10 a day, no registration|styles, ratios|n|1|opened||-
+fetra.ai|https://fetra.ai/image-to-image|no|medium|10 a day without sign-up|GPT Image 2|y|1|own||-
+ai-image-to-image.io|https://ai-image-to-image.io/|no|low|1 free a day as guest|Standard model|y|1|own||-
+inkfox.app|https://inkfox.app/|no|unlimited|"unlimited watermarked drafts" without account; regional limits|Inkfox Basic free; premium use credits|y|1|opened|free drafts are watermarked and region-limited; up to 5 references|-
+pixpark.ai|https://pixpark.ai/|no|unlimited|launch listing: no sign-up, free unlimited|PixPark AI and Nano Banana 2 free in Studio|y|1|opened|up to 4 references|-
+creartai.com|https://creartai.com/sketch-to-image|no|medium|10 free tries a day, no sign-up|own open-model engine|y|1|opened|sketch to image|-
+freemaker.net|https://freemaker.net/ai-image-generator|no|unknown|"unlimited... without credits or daily limits"; a tester saw account prompts after about 10|not named|y|1|opened|text-to-image and photo editor|-
+topvsbest.com|https://topvsbest.com/aiimagecreator|no|unlimited|tester: free, no account, seems unlimited|SD (likely)|n|1|opened||-
+generativeinfo365.com|https://generativeinfo365.com/|no|high|no login; one source says 50 a day|Stable Diffusion (Ainova AI)|n|1|listing|Japanese; image-to-image switched off|-

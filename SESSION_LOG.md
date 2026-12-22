@@ -469,3 +469,7 @@ Reply: Ch120 b01-b50 ka job `web_gen/jobs/ch120_anima.json` (50 likhe hue prompt
 ### NakliWaaris-22838E0130D5
 User: "Sirf iss AI se use na karo, kam se kam 50 nayi website/model add karo; jo select karke Start dabau usse hi ch120 ki 50 images bane, bina login".
 Reply: `web_gen/jobs/ch120.json` (ch120_anima.json ka naya naam) mein 59 options: 58 AI Horde models (2026-12-22 live status mein sab par worker tha) + Pollinations. Bina login 50 alag websites nahi mili; 50+ yahan models hain. NSFW-focused/furry/inpainting models bahar. SD1.5 896x512 (booru tags), XL/naye 1344x768. Page: model dropdown + search + Start/Roko, resume, offline group. Har model ka output alag folder `web_gen/ch120/<model>/`. Headless fake-service test pass; asli images abhi user ke browser se banni baaki. Sirf Anima Turbo compare test mein dekha gaya tha, baaki models ka output untested.
+
+### NakliWaaris-22838E0130D5
+User: "100 aisi websites jo bina login, bina queue, unlimited ya high-volume image banati hon, sab connect karke sahi se banao".
+Reply: `tools/image_sites.psv` mein 110 alag no-login sites; inmein sirf 26 aisi jinka page padha gaya aur jo unlimited/high bina queue ka dawa karti hain (28 dawe wali; 100 nahi milin). Image banakar test sirf Pollinations aur AI Horde par (Horde mein queue hai). Sites ke paas API nahi, isliye naya page `/sites` (prompt copy + site kholo + bani image drop karke save, reference art, filters, chali/nahi chali marks). Image Lab (`/`) waisa hi. Headless test pass; asli image kisi website par abhi nahi bani.

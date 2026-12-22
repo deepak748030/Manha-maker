@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manha websites</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #14151a; color: #ececf1; }
+  main { max-width: 1200px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; margin: 4px 0; }
+  h2 { font-size: 16px; margin: 14px 0 8px; }
+  p { margin: 4px 0 8px; }
+  .muted, figcaption { color: #a9abb8; font-size: 13px; }
+  a { color: #8ab4ff; }
+  input[type=search], select, textarea { width: 100%; font: 14px system-ui, sans-serif; padding: 9px; border-radius: 10px;
+    border: 1px solid #3a3d4a; background: #1d1f27; color: #ececf1; }
+  button, .btn { border: 0; border-radius: 9px; padding: 8px 12px; font: 600 13px system-ui, sans-serif; cursor: pointer;
+    background: #3a3d4a; color: #ececf1; text-decoration: none; display: inline-block; }
+  .primary { background: #4f8cff; color: #fff; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+  .cols { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px; align-items: start; }
+  .left { position: sticky; top: 8px; max-height: calc(100vh - 16px); overflow: auto; padding-right: 4px; }
+  @media (max-width: 860px) { .cols { grid-template-columns: 1fr; } .left { position: static; max-height: none; } }
+  #scenes { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
+  #scenes button { padding: 6px 0; font-weight: 500; }
+  #scenes button.done { background: #1f6f43; }
+  #scenes button.current { outline: 2px solid #ffd166; }
+  .refs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+  .refs a { text-align: center; font-size: 12px; text-decoration: none; }
+  .refs img { display: block; height: 96px; border-radius: 8px; }
+  #drop { display: block; border: 2px dashed #4a4e60; border-radius: 12px; padding: 14px; text-align: center;
+    cursor: pointer; color: #a9abb8; }
+  #drop.over, body.over #drop { border-color: #4f8cff; color: #ececf1; }
+  figure { margin: 8px 0 0; }
+  figure img { width: 100%; border-radius: 8px; }
+  .warn, #message { color: #ffd166; }
+  #message { min-height: 1.4em; margin: 6px 0; }
+  .filters label { font-size: 13px; margin-right: 12px; white-space: nowrap; }
+  #sites { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
+  .site { background: #1d1f27; border: 1px solid #2c2f3b; border-radius: 12px; padding: 10px; }
+  .site.ok { border-color: #2e8b57; }
+  .site.bad { opacity: .55; }
+  .site b { display: block; margin-bottom: 4px; overflow-wrap: anywhere; }
+  .badges span { display: inline-block; font-size: 11px; border-radius: 6px; padding: 1px 6px; margin: 0 4px 4px 0;
+    background: #2c2f3b; }
+  .badges .good { background: #1f6f43; }
+  .badges .wait { background: #7a5a12; }
+  .site .note { font-size: 12px; color: #a9abb8; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Websites mode · Chapter 120</h1>
+  <p class="muted"><a href="./">← Image Lab (jo AI ▶ Start se khud banate hain)</a> ·
+    <a href="" target="_blank" rel="noopener">Naye tab mein kholo ↗</a></p>
+  <p class="muted" id="summary"></p>
+  <div class="cols">
+    <section class="left">
+      <h2>1. Scene chuno <span class="muted" id="progress"></span></h2>
+      <div id="scenes"></div>
+      <div class="refs" id="refs"></div>
+      <label class="muted"><input type="checkbox" id="useRef"> Main reference image bhi site par upload karunga
+        (prompt mein wo line jud jayegi)</label>
+      <textarea id="prompt" rows="6" readonly aria-label="Scene prompt"></textarea>
+      <div class="row">
+        <button id="copy" class="primary">Prompt copy</button>
+        <button id="copyNegative">Negative copy</button>
+        <span class="muted" id="length"></span>
+      </div>
+      <h2>3. Bani hui image yahan do</h2>
+      <label id="drop">Click karke file chuno, drag karke chhodo, ya copy karke <b>Ctrl+V</b>
+        <input type="file" id="file" accept="image/*" hidden></label>
+      <div class="row"><span>Kis site se bani?</span><select id="source" style="width:auto"></select></div>
+      <div id="message"></div>
+      <figure id="preview" hidden><img id="previewImage" alt="saved image"><figcaption id="previewText"></figcaption></figure>
+    </section>
+    <section>
+      <h2>2. Site chuno <span class="muted" id="count"></span></h2>
+      <input id="search" type="search" placeholder="site ya model dhundo: flux, z-image, anime…" aria-label="Site dhundo">
+      <div class="row filters">
+        <label><input type="checkbox" id="onlyBig" checked> sirf unlimited / high</label>
+        <label><input type="checkbox" id="noQueue" checked> queue wale chhupao</label>
+        <label><input type="checkbox" id="onlyRef"> reference upload wale</label>
+        <label><input type="checkbox" id="noBad" checked> "nahi chali" chhupao</label>
+      </div>
+      <p class="muted">Site khulne par: prompt paste karo, shape <b>16:9</b> chuno, generate, download. Phir yahan drop karo.
+        Har site ke neeche ✅ / ❌ mark karo, list usi hisaab se saaf hoti jayegi.</p>
+      <div id="sites"></div>
+    </section>
+  </div>
+</main>
+
+<script>
+'use strict';
+const AUTO = new Set(['pollinations.ai', 'aihorde.net', 'huggingface.co']);  // also runnable in Image Lab
+const VOLUME = { unlimited: 'unlimited*', high: 'high limit*', medium: 'medium limit', low: 'kam limit', unknown: 'limit pata nahi' };
+const CHECKED = { opened: 'page padha', own: 'sirf search snippet', listing: 'doosri site ka dawa', tested: 'test kiya' };
+const RANK = { unlimited: 0, high: 1, medium: 2, unknown: 3, low: 4 };
+const SEEN = { tested: 0, opened: 1, own: 2, listing: 3 };
+
+let data = null;
+let current = 0;
+
+const $ = sel => document.querySelector(sel);
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+function stored(key, value) {
+  try {
+    if (value === undefined) return localStorage.getItem('manha-sites-' + key);
+    localStorage.setItem('manha-sites-' + key, value);
+  } catch { /* private mode */ }
+  return null;
+}
+
+const scene = () => data.scenes[current];
+const short = id => id.replace(/^.*_s/, 's');
+const promptText = () => ($('#useRef').checked ? scene().ref_prompt : scene().prompt);
+const say = text => { $('#message').textContent = text; };
+
+/* execCommand first: it works inside the click that is also opening a new tab. */
+function copy(text) {
+  const box = el('textarea', { value: text });
+  Object.assign(box.style, { position: 'fixed', opacity: '0' });
+  document.body.append(box);
+  box.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch { /* fall through */ }
+  box.remove();
+  if (!ok) navigator.clipboard?.writeText(text).catch(() => say('Copy nahi hua: prompt box se haath se copy karo.'));
+}
+
+function showScene() {
+  const s = scene();
+  stored('scene', s.id);
+  $('#prompt').value = promptText();
+  $('#length').textContent = `${promptText().length} characters`;
+  const refs = s.chars.map(c => el('a', { href: `ref/${c.id}.png`, download: `${c.id}.png` },
+    el('img', { src: `ref/${c.id}.png`, alt: c.name }), `⬇ ${c.name}`));
+  if (s.chars.length > 1) {
+    refs.push(el('a', { href: `composite/${s.id}.png?px=768`, download: `${s.id}_refs.png` },
+      el('img', { src: `composite/${s.id}.png`, alt: 'sab ek image mein' }), '⬇ sab ek image mein'));
+  }
+  $('#refs').replaceChildren(...refs);
+  $('#preview').hidden = !s.image;
+  if (s.image) {
+    $('#previewImage').src = s.image;
+    const [w, h] = (s.size || '').split('x').map(Number);
+    const odd = w && h && Math.abs(w / h - 16 / 9) > 0.25;
+    $('#previewText').replaceChildren(`${short(s.id)} · ${s.size || ''} · ${s.site || ''}`,
+      odd ? el('span', { className: 'warn', textContent: ' · ⚠ 16:9 nahi hai' }) : '');
+  }
+  [...$('#scenes').children].forEach((button, i) => {
+    button.classList.toggle('current', i === current);
+    button.classList.toggle('done', Boolean(data.scenes[i].image));
+  });
+  const done = data.scenes.filter(x => x.image).length;
+  $('#progress').textContent = `${done} / ${data.scenes.length} ban chuki`;
+}
+
+function select(index) {
+  current = index;
+  say('');
+  showScene();
+}
+
+async function upload(file) {
+  if (!file) return;
+  const target = scene();
+  say(`${short(target.id)} save ho rahi hai…`);
+  try {
+    const query = new URLSearchParams({ scene: target.id, site: $('#source').value });
+    const response = await fetch('save-site?' + query, { method: 'POST', body: file });
+    const out = await response.json();
+    if (!response.ok) throw new Error(out.error);
+    Object.assign(target, { image: `${out.image}?t=${Date.now()}`, size: out.size, site: $('#source').value });
+    const next = data.scenes.findIndex(x => !x.image);
+    if (next >= 0 && target === scene()) current = next;
+    showScene();
+    say(next >= 0 ? `${short(target.id)} save ho gayi ✓ Ab ${short(data.scenes[next].id)}.`
+      : `${short(target.id)} save ho gayi ✓ Saari ban gayi! Chat mein "ho gaya" likh do.`);
+  } catch (error) {
+    say(`Save nahi hui: ${error.message}`);
+  }
+}
+
+async function mark(site, verdict) {
+  const status = site.status === verdict ? '' : verdict;
+  const response = await fetch('site-status?' + new URLSearchParams({ site: site.domain, status }), { method: 'POST' });
+  if (!response.ok) return say('Mark save nahi hua.');
+  site.status = status;
+  showSites();
+}
+
+function card(site) {
+  const badge = (text, kind = '') => el('span', { textContent: text, className: kind });
+  const badges = [badge(VOLUME[site.volume] || site.volume, RANK[site.volume] < 2 ? 'good' : '')];
+  if (site.queue !== '-') badges.push(badge(site.queue === 'yes' ? 'queue hai' : 'queue ho sakti hai', 'wait'));
+  if (site.ref === 'y') badges.push(badge('reference upload'));
+  badges.push(badge(CHECKED[site.checked] || site.checked));
+
+  const open = el('a', { className: 'btn primary', href: site.url, target: '_blank', rel: 'noopener noreferrer',
+    textContent: 'Prompt copy + kholo ↗' });
+  open.addEventListener('click', () => {
+    // Pollinations has no prompt box without a key, but its old image URL still takes the prompt itself.
+    if (site.domain === 'pollinations.ai') {
+      open.href = `https://image.pollinations.ai/prompt/${encodeURIComponent(scene().prompt)}?width=1344&height=768&nologo=true`;
+    }
+    copy(promptText());
+    $('#source').value = site.domain;
+    say(site.domain === 'pollinations.ai' ? `${short(scene().id)} seedha naye tab mein ban rahi hai (45 sec mein ek).`
+      : `${short(scene().id)} ka prompt copy ho gaya. ${site.domain} par paste karo, 16:9 chuno.`);
+  });
+  const actions = [open];
+  if (AUTO.has(site.domain)) actions.push(el('a', { className: 'btn', href: './', textContent: '⚡ Start se auto' }));
+
+  const verdicts = [['ok', '✅ chali'], ['bad', '❌ nahi chali']].map(([value, label]) => {
+    const button = el('button', { textContent: label, className: site.status === value ? 'primary' : '' });
+    button.addEventListener('click', () => mark(site, value));
+    return button;
+  });
+
+  return el('div', { className: `site ${site.status}` },
+    el('b', { textContent: site.domain }),
+    el('div', { className: 'badges' }, ...badges),
+    el('div', { className: 'note', textContent: [site.limit, site.note].filter(Boolean).join(' · ') }),
+    el('div', { className: 'row' }, ...actions),
+    el('div', { className: 'row' }, ...verdicts));
+}
+
+function showSites() {
+  const needle = $('#search').value.trim().toLowerCase();
+  const list = data.sites.filter(s =>
+    (!needle || `${s.domain} ${s.models} ${s.note} ${s.limit}`.toLowerCase().includes(needle)) &&
+    (!$('#onlyBig').checked || s.volume === 'unlimited' || s.volume === 'high' || s.status === 'ok') &&
+    (!$('#noQueue').checked || s.queue === '-' || s.status === 'ok') &&
+    (!$('#onlyRef').checked || s.ref === 'y') &&
+    (!$('#noBad').checked || s.status !== 'bad'));
+  list.sort((a, b) => (b.status === 'ok') - (a.status === 'ok') || RANK[a.volume] - RANK[b.volume] ||
+    SEEN[a.checked] - SEEN[b.checked] || a.domain.localeCompare(b.domain));
+  $('#count').textContent = `${list.length} / ${data.sites.length} dikh rahi`;
+  $('#sites').replaceChildren(...list.map(card));
+}
+
+async function load() {
+  data = await (await fetch('api/sites')).json();
+  const big = data.sites.filter(s => (s.volume === 'unlimited' || s.volume === 'high') && s.queue === '-');
+  const read = big.filter(s => s.checked === 'opened' || s.checked === 'tested');
+  $('#summary').textContent = `${data.sites.length} no-login sites · inmein ${big.length} "unlimited/high, koi queue nahi likhi" wali ` +
+    `(${read.length} ka page padha hua). * = site ka apna dawa; in par image banakar test nahi hua (sirf Pollinations par hua).`;
+  $('#scenes').replaceChildren(...data.scenes.map((s, i) => {
+    const button = el('button', { textContent: short(s.id).slice(1), title: s.id });
+    button.addEventListener('click', () => select(i));
+    return button;
+  }));
+  $('#source').replaceChildren(...[...data.sites.map(s => s.domain).sort(), 'other'].map(d => el('option', { value: d, textContent: d })));
+  $('#source').value = 'other';
+  const remembered = data.scenes.findIndex(s => s.id === stored('scene'));
+  current = remembered >= 0 ? remembered : Math.max(0, data.scenes.findIndex(s => !s.image));
+  $('#useRef').checked = stored('ref') === '1';
+  showScene();
+  showSites();
+}
+
+$('#copy').addEventListener('click', () => { copy(promptText()); say(`${short(scene().id)} ka prompt copy ho gaya.`); });
+$('#copyNegative').addEventListener('click', () => { copy(data.negative); say('Negative prompt copy ho gaya.'); });
+$('#useRef').addEventListener('change', () => { stored('ref', $('#useRef').checked ? '1' : '0'); showScene(); });
+$('#file').addEventListener('change', () => { upload($('#file').files[0]); $('#file').value = ''; });
+for (const id of ['search', 'onlyBig', 'noQueue', 'onlyRef', 'noBad']) $('#' + id).addEventListener('input', showSites);
+
+const imageIn = list => [...(list || [])].find(f => f.type.startsWith('image/'));
+document.addEventListener('paste', event => {
+  const file = imageIn(event.clipboardData?.files);
+  if (file) { event.preventDefault(); upload(file); }
+});
+document.addEventListener('dragover', event => { event.preventDefault(); document.body.classList.add('over'); });
+document.addEventListener('dragleave', event => { if (!event.relatedTarget) document.body.classList.remove('over'); });
+document.addEventListener('drop', event => {
+  event.preventDefault();
+  document.body.classList.remove('over');
+  const file = imageIn(event.dataTransfer?.files);
+  if (file) upload(file); else say('Image file chhodo (pehle download karo, phir yahan drag karo).');
+});
+
+load().catch(error => say('Load nahi hua: ' + error.message));
+</script>
+</body>
+</html>
