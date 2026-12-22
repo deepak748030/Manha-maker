@@ -513,3 +513,7 @@ Reply: S38-S47 generated (10/10) incl. climax "chehra phat" fall block, strictly
 ### NakliWaaris-ACF9C21B9922
 User: "Continue" (CH121 S48-S50 + close)
 Reply: S48-S50 generated; CH121 COMPLETE 50/50. Major reveal: beats name "Shauun" = registered character su_xun (cast.json: Su Xun / शॉन) - first on-screen appearance S49-S50, identity per anchor (spiky black hair, left-eye mole, dark hoodie). Beat's "khoon" overridden to non-graphic per template hard rule. S48 one retry (snapshot wiped ref crops). CH121 done; next ch122 on continue.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload all in 25-25 batches on drive and then start new chapter" + "Continue"
+Reply: CH121 s01-s50 (50 JPEGs) uploaded to Drive chapter-121 folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9 in 25-25 batches (paced bursts after Merge rate-limit at ~26-29/window; zero permanent failures). Verified list_files: 54 files = 50 images contiguous + 4 source files intact. Folder: https://drive.google.com/drive/folders/1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9. Chapter 122 start follows in same turn.
