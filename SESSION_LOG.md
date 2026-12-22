@@ -629,3 +629,7 @@ Reply: CH126 batch 3 = S21-S30 (sisters arc: wanqing/qingxia registered entries)
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH126 batch 4 = S31-S40 (sisters clash + bankruptcy warning). Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 5 = S41-S50. CHAPTER 126 COMPLETE 50/50 (title scream finale). Committed + pushed. Awaiting upload instruction.
