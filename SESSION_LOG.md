@@ -561,3 +561,7 @@ Reply: CH123 batch 3 = S21-S30 (10/10). Through S30/50. Committed + pushed.
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH123 batch 4 = S31-S40 (10/10). Hospital OT location established. Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH123 batch 5 = S41-S50 (10/10). CHAPTER 123 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
