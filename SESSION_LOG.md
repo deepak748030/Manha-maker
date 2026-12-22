@@ -593,3 +593,7 @@ Reply: CH124 batch 6 = S47-S50 (4/4). CHAPTER 124 COMPLETE 50/50. Committed + pu
 ### NakliWaaris-ACF9C21B9922
 User: "Upload on drive in batch"
 Reply: CH124 upload verified 54/54 (50 scenes + 4 sources). CH124 fully done. Next: CH125.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 1 = S01-S10 (ward aftermath, Xun entrance arc). Through S10/50. Committed + pushed.
