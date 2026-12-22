@@ -589,3 +589,7 @@ Reply: CH124 batch 5 = S38-S46 (s41 moderation retry passed). S47 pending first 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH124 batch 6 = S47-S50 (4/4). CHAPTER 124 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload on drive in batch"
+Reply: CH124 upload verified 54/54 (50 scenes + 4 sources). CH124 fully done. Next: CH125.
