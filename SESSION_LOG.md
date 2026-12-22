@@ -605,3 +605,7 @@ Reply: CH125 batch 2 = S11-S20 (Gu family arc). Through S20/50. Committed + push
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH125 batch 3 = S21-S30 (Xun parchi demolition arc). Through S30/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 4 = S31-S40 (Hook-Soul Needle reveal). Through S40/50. Committed + pushed.
