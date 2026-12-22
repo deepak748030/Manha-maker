@@ -621,3 +621,7 @@ Reply: CH125 upload verified 54/54 (50+4). CH126 batch 1 = S01-S10 (new location
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH126 batch 2 = S11-S20 (mystery-man arc + su_xinrou registered entry). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 3 = S21-S30 (sisters arc: wanqing/qingxia registered entries). Through S30/50. Committed + pushed.
