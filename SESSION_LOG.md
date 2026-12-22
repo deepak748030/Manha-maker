@@ -477,3 +477,7 @@ Reply: `tools/image_sites.psv` mein 110 alag no-login sites; inmein sirf 26 aisi
 ### NakliWaaris-22838E0130D5
 User: "Nhi isi mai integrate krdo new tab pe nhi" (websites naye tab mein nahi, isi page ke andar).
 Reply: Image Lab mein ab do tab hain: Auto (Start) aur Websites. Har website page ke andar frame mein khulti hai (popup aur top-redirect blocked); prompt copy, reference art aur image-drop usi screen par; chali/nahi chali marks. Purana `/sites` page hata diya (`tools/web_sites.js`). Kaun si site frame mein khulne deti hai ye sandbox se check nahi ho saka. Nakli sites aur mocked Auto services ke saath headless tests pass; asli website ya image abhi test nahi hui.
+
+### NakliWaaris-22838E0130D5
+User: "Copy paste nhi Krna ... sb kuch khud ho jaaye ... prompt jitni bhi website hai saari pe chala jaaye ... bs image dekhu ... iframe mai mt dikhna".
+Reply: Websites tab, frames aur paste hata diye (`tools/web_sites.js` delete). Image Lab ab page khulte hi khud chalta hai: 59 options (58 AI Horde models + Pollinations) x 50 ch120 scenes; pehle har option ki 2, phir naye/XL ki poori, phir baaki; fail par naye seed se 3 koshish. Gallery scene/AI ke hisaab se, ★ pasand + zip. Jin websites ke paas API nahi unhe apne aap nahi chalaya ja sakta; `tools/image_sites.psv` sirf reference list hai. Fake-service headless tests pass; asli image abhi nahi bani (user ke browser se banegi).

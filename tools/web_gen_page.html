@@ -7,200 +7,100 @@
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #14151a; color: #ececf1; }
-  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
-  h1 { font-size: 20px; margin: 4px 0; }
-  p.sub { margin: 4px 0 12px; color: #a9abb8; }
-  label { display: block; font-weight: 600; margin-bottom: 4px; }
-  select, input { width: 100%; font: 15px system-ui, sans-serif; padding: 11px; border-radius: 10px;
-                  border: 1px solid #3a3d4a; background: #1d1f27; color: #ececf1; margin-bottom: 8px; }
-  .info { color: #a9abb8; font-size: 13px; min-height: 1.4em; margin-bottom: 8px; }
-  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
-  button { border: 0; border-radius: 10px; padding: 12px 18px; font: 600 15px system-ui, sans-serif; cursor: pointer; }
-  #start { background: #4f8cff; color: #fff; }
-  #stop { background: #3a3d4a; color: #fff; }
-  button:disabled { opacity: .45; cursor: default; }
-  a { color: #8ab4ff; }
-  progress { width: 100%; height: 10px; }
-  #total { font-weight: 600; }
-  #message { color: #ffd166; min-height: 1.4em; margin: 4px 0; }
-  #others { display: flex; flex-wrap: wrap; gap: 6px; }
-  #others button { padding: 6px 10px; font-size: 13px; background: #262936; color: #ececf1; }
-  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
-  @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-  figure { margin: 0; }
-  .box { aspect-ratio: 16 / 9; background: #101116; border-radius: 8px; display: flex; align-items: center;
-         justify-content: center; text-align: center; padding: 6px; font-size: 12px; color: #a9abb8; overflow: auto; }
-  .box img { width: 100%; height: 100%; object-fit: contain; }
-  .box.ok { padding: 0; }
-  .box.bad { color: #ff9b9b; }
-  figcaption { font-size: 12px; color: #a9abb8; margin-top: 3px; }
   [hidden] { display: none !important; }
-  nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
-  nav button { background: #262936; color: #a9abb8; }
-  nav button[aria-selected=true] { background: #4f8cff; color: #fff; }
-  /* websites tab */
-  main.wide { max-width: none; }
-  .ws-cols { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 14px; align-items: start; }
-  @media (max-width: 999px) { .ws-cols { grid-template-columns: minmax(0, 1fr); } }
-  #sitesView button { padding: 8px 11px; font-size: 13px; background: #3a3d4a; color: #ececf1; }
-  #sitesView button.primary { background: #4f8cff; color: #fff; }
-  #sitesView label { display: inline-block; font-weight: 400; font-size: 13px; margin: 0 10px 6px 0; }
-  #sitesView input[type=checkbox] { width: auto; margin: 0 4px 0 0; padding: 0; }
-  .ws-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
-  .ws-small { color: #a9abb8; font-size: 12px; margin-bottom: 6px; }
-  .warn { color: #ffd166; }
-  #ws-scenes { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; margin-bottom: 8px; }
-  @media (max-width: 999px) { #ws-scenes { grid-template-columns: repeat(auto-fill, minmax(27px, 1fr)); } }
-  #sitesView #ws-scenes button { padding: 4px 0; font-weight: 500; font-size: 12px; }
-  #sitesView #ws-scenes button.done { background: #1f6f43; }
-  #sitesView #ws-scenes button.current { outline: 2px solid #ffd166; }
-  #ws-refs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
-  #ws-refs a { font-size: 11px; text-align: center; text-decoration: none; }
-  #ws-refs img { display: block; height: 72px; border-radius: 8px; }
-  #ws-prompt { width: 100%; font: 13px/1.4 system-ui, sans-serif; padding: 8px; border-radius: 10px;
-               border: 1px solid #3a3d4a; background: #1d1f27; color: #ececf1; margin-bottom: 6px; }
-  #ws-drop { border: 2px dashed #4a4e60; border-radius: 12px; padding: 10px; text-align: center; color: #a9abb8;
-             font-size: 13px; }
-  #ws-drop:focus, body.over #ws-drop { border-color: #4f8cff; color: #ececf1; outline: none; }
-  #ws-message { color: #ffd166; font-size: 13px; min-height: 1.4em; margin: 4px 0; }
-  #ws-preview img { display: block; max-width: 100%; max-height: 180px; border-radius: 8px; }
-  #ws-site { flex: 1 1 220px; width: auto; min-width: 0; margin: 0; padding: 8px; }
-  #ws-frame, #ws-auto { width: 100%; height: calc(100vh - 170px); min-height: 540px; border: 1px solid #3a3d4a;
-                        border-radius: 10px; }
-  #ws-frame { display: block; background: #fff; }
-  #ws-auto { display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center;
-             text-align: center; padding: 16px; }
-  summary { cursor: pointer; font-size: 13px; margin-bottom: 6px; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #14151a; color: #ececf1; }
+  main { max-width: 1200px; margin: 0 auto; padding: 14px; }
+  h1 { font-size: 19px; margin: 4px 0 8px; }
+  a { color: #8ab4ff; }
+  .muted, figcaption { color: #a9abb8; font-size: 13px; }
+  button, .btn, select { border: 0; border-radius: 9px; padding: 9px 13px; font: 600 14px system-ui, sans-serif;
+    background: #2c2f3b; color: #ececf1; cursor: pointer; text-decoration: none; max-width: 100%; }
+  button.primary, .btn.primary, nav button[aria-selected=true] { background: #4f8cff; color: #fff; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+  #status { font-weight: 600; }
+  progress { width: 100%; height: 10px; }
+  #message { color: #ffd166; min-height: 1.3em; font-size: 13px; overflow-wrap: anywhere; }
+  #activity { font-size: 13px; color: #a9abb8; }
+  #activity summary { cursor: pointer; }
+  #scenes { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 4px; margin: 8px 0; }
+  #scenes button { padding: 4px 0; font-size: 12px; line-height: 1.2; }
+  #scenes button small { display: block; font-weight: 400; color: #a9abb8; }
+  #scenes button.current { outline: 2px solid #ffd166; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #0d0e12;
+    border-radius: 9px; cursor: zoom-in; }
+  figure.picked img { outline: 3px solid #ffd166; }
+  figcaption { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 2px; }
+  .star { padding: 3px 10px; }
+  figure.picked .star, #viewerStar.on { background: #ffd166; color: #1b1b1b; }
+  dialog { border: 0; border-radius: 12px; padding: 10px; width: min(1300px, 96vw); background: #14151a; color: #ececf1; }
+  dialog::backdrop { background: rgba(0, 0, 0, .85); }
+  dialog img { display: block; width: 100%; max-height: 78vh; object-fit: contain; }
 </style>
 </head>
 <body>
 <main>
   <h1 id="title">Manha Image Lab</h1>
-  <nav>
-    <button id="tab-auto" aria-selected="true">⚡ Auto (Start)</button>
-    <button id="tab-sites" aria-selected="false">🌐 Websites (isi page mein)</button>
-  </nav>
-  <section id="autoView">
-  <p class="sub">Neeche se koi bhi AI chuno aur <b>▶ Start</b> dabao: usi se saari images banengi (bina login) aur seedha
-    workspace mein save hongi. Chalte waqt tab khula rakho, screen sleep mat hone do.
-    <a href="" target="_blank" rel="noopener">Poora lab alag tab mein ↗</a></p>
-  <label for="search" id="searchLabel">AI dhundo</label>
-  <input id="search" type="search" placeholder="jaise: anima, nova, comic, ink…" autocomplete="off">
-  <select id="model" aria-label="AI model chuno"></select>
-  <div class="info" id="info"></div>
-  <div class="bar">
-    <button id="start">▶ Start</button>
-    <button id="stop" disabled>⏹ Roko</button>
-    <span id="total"></span>
+  <div class="row">
+    <button id="toggle" class="primary">…</button>
+    <span id="status"></span>
+    <button id="retry" hidden>Fail wali dobara</button>
   </div>
-  <progress id="progress" max="50" value="0"></progress>
+  <progress id="progress" max="1" value="0"></progress>
+  <p class="muted">Images apne aap banti aur save hoti hain, kuch paste nahi karna. Bas ye page khula rakho
+    (<a href="" target="_blank" rel="noopener">alag tab</a> mein behtar). Pehle har AI ki 2 images aati hain taaki
+    compare kar sako, phir naye aur XL AI ki poori, phir baaki. Jo achhi lage us par ★ dabao.</p>
   <div id="message"></div>
-  <div id="others"></div>
-  <div class="grid" id="grid"></div>
+  <details id="activity"><summary id="activityTitle">Abhi kya ban raha hai</summary><div id="activityList"></div></details>
+  <nav class="row">
+    <button id="tab-scene">Scene ke hisaab se</button>
+    <button id="tab-model">AI ke hisaab se</button>
+    <button id="tab-picked">★ Pasand</button>
+  </nav>
+
+  <section id="view-scene">
+    <div id="scenes"></div>
+    <div class="muted" id="sceneInfo"></div>
+    <div class="grid" id="sceneGrid"></div>
   </section>
 
-  <section id="sitesView" hidden>
-    <div class="ws-small" id="ws-summary"></div>
-    <div class="ws-cols">
-      <div>
-        <div class="ws-row">
-          <button id="ws-prevScene" aria-label="pichla scene">◀</button>
-          <b id="ws-title">Scene</b>
-          <button id="ws-nextScene" aria-label="agla scene">▶</button>
-          <span class="ws-small" id="ws-progress"></span>
-        </div>
-        <div id="ws-scenes"></div>
-        <div id="ws-refs"></div>
-        <label><input type="checkbox" id="ws-useRef">Main reference image site par upload karunga</label>
-        <textarea id="ws-prompt" rows="4" readonly aria-label="Scene prompt"></textarea>
-        <div class="ws-row">
-          <button id="ws-copy" class="primary">📋 Prompt copy</button>
-          <button id="ws-copyNegative">Negative copy</button>
-          <span class="ws-small" id="ws-length"></span>
-        </div>
-        <div id="ws-drop" tabindex="0">Bani image yahan do: drag karke chhodo, ya yahan click karke <b>Ctrl+V</b>, ya
-          <button id="ws-pick">file chuno</button>
-          <input type="file" id="ws-file" accept="image/*" hidden></div>
-        <div id="ws-message"></div>
-        <figure id="ws-preview" hidden><img id="ws-previewImage" alt="saved image"><figcaption id="ws-previewText"></figcaption></figure>
-      </div>
-      <div>
-        <div class="ws-row">
-          <select id="ws-site" aria-label="website chuno"></select>
-          <button id="ws-prev" aria-label="pichli site">◀</button>
-          <button id="ws-next">Agli site ▶</button>
-          <button id="ws-ok">✅ chali</button>
-          <button id="ws-bad">❌ nahi chali</button>
-          <button id="ws-copy2" class="primary">📋 Prompt copy</button>
-        </div>
-        <details>
-          <summary>Filter aur search · <span id="ws-count"></span></summary>
-          <input id="ws-search" type="search" placeholder="site ya model: flux, z-image, anime…" aria-label="site dhundo">
-          <label><input type="checkbox" id="ws-onlyBig" checked>sirf unlimited / high</label>
-          <label><input type="checkbox" id="ws-noQueue" checked>queue wale chhupao</label>
-          <label><input type="checkbox" id="ws-onlyRef">reference upload wale</label>
-          <label><input type="checkbox" id="ws-noBad" checked>"nahi chali" chhupao</label>
-        </details>
-        <div class="ws-small" id="ws-info"></div>
-        <iframe id="ws-frame" title="chuni hui website" referrerpolicy="no-referrer" allow="clipboard-write"
-          sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-modals"></iframe>
-        <div id="ws-auto" hidden>
-          <div>Ye service seedha judi hui hai: isse <b>▶ Start</b> dabane par saari images khud banti hain.</div>
-          <button id="ws-openAuto" class="primary">⚡ Auto tab mein kholo</button>
-        </div>
-        <div class="ws-small" id="ws-fallback">Upar box khali hai ya "refused to connect" likha hai? Us site ne kisi bhi page
-          ke andar khulna band kiya hai: <b>❌ nahi chali</b> dabao, agli aa jayegi.
-          (<a id="ws-external" href="" target="_blank" rel="noopener noreferrer">sirf zaroorat ho to alag tab mein ↗</a>)</div>
-      </div>
+  <section id="view-model" hidden>
+    <div class="row">
+      <select id="model" aria-label="AI chuno"></select>
+      <button id="first"></button>
+      <a class="btn" id="modelZip">⬇ Zip</a>
     </div>
+    <div class="muted" id="modelInfo"></div>
+    <div class="grid" id="modelGrid"></div>
   </section>
+
+  <section id="view-picked" hidden>
+    <div class="row"><a class="btn primary" id="pickedZip" href="zip?picked=1">⬇ Pasand wali saari (zip)</a>
+      <span class="muted" id="pickedInfo"></span></div>
+    <div class="grid" id="pickedGrid"></div>
+  </section>
+
+  <dialog id="viewer">
+    <img id="viewerImage" alt="">
+    <div class="row">
+      <button id="viewerPrev" aria-label="pichli">◀</button>
+      <button id="viewerNext" aria-label="agli">▶</button>
+      <button id="viewerStar">★ Pasand</button>
+      <span class="muted" id="viewerText"></span>
+      <button id="viewerClose">✕ Band</button>
+    </div>
+  </dialog>
 </main>
 
 <script>
 'use strict';
 const HORDE = 'https://aihorde.net/api/v2';
 const HORDE_AGENT = 'manha-maker-web-gen:1.0:github.com/deepak748030/Manha-maker';
-const GRADIO = 'https://cdn.jsdelivr.net/npm/@gradio/client@2.9.0/dist/index.min.js';
+const PARALLEL = { horde: 6, pollinations: 1 };  // pictures made at the same time
 const STOPPED = Symbol('stopped');
-const NOTES = {
-  puter: r => `Reference photo ke saath · Puter free account chahiye · lagbhag ${r.cents}¢ per image`,
-  hf: () => 'Reference photo ke saath · bina login ka quota bahut chhota (3-4 image)',
-  horde: r => (r.width < 1000 ? 'Purana model: chhoti image (896×512), do logon ke baal/kapde mix ho sakte hain. ' : '') +
-    'Sirf text se banata hai · free volunteer GPUs',
-  pollinations: () => 'Sirf text se · 45 sec mein ek image (50 ≈ 40 min) · aapke test mein photo jaisi, galat aayi thi'
-};
-let state = null;
-let live = {};  // AI Horde model name -> {count, eta}
-const runs = new Map();  // route id -> run of that option
-let selected = null;
-let lastPollinations = 0;
-let offlineKey = '';
 
-const $ = sel => document.querySelector(sel);
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-const secondsSince = start => Math.round((Date.now() - start) / 1000);
-const route = id => state.routes.find(r => r.id === id);
-
-/* ---------- tabs: Auto (Start) and Websites (web_sites.js) ---------- */
-function showTab(name) {
-  for (const tab of ['auto', 'sites']) {
-    $(`#${tab}View`).hidden = tab !== name;
-    $(`#tab-${tab}`).setAttribute('aria-selected', String(tab === name));
-  }
-  $('main').classList.toggle('wide', name === 'sites');
-  try { localStorage.setItem('manha-tab', name); } catch { /* private mode */ }
-  window.dispatchEvent(new CustomEvent('manha-tab', { detail: name }));
-}
-
-window.openAuto = id => {  // the Websites tab hands services with an API back to Start
-  showTab('auto');
-  if (!state?.routes.some(r => r.id === id)) return;
-  $('#search').value = '';
-  selected = id;
-  fillPicker();
-  select(id);
-};
+const $ = selector => document.querySelector(selector);
 
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
@@ -208,136 +108,57 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-function errorText(error) {
-  if (typeof error === 'string') return error;
-  return error?.message || error?.error?.message || error?.error || JSON.stringify(error);
-}
-
-function remember(id) { try { localStorage.setItem('manha-model', id); } catch { /* private mode */ } }
-function remembered() { try { return localStorage.getItem('manha-model'); } catch { return null; } }
-
-/* ---------- picker ---------- */
-const offline = r => r.kind === 'horde' && Object.keys(live).length > 0 && !live[r.model]?.count;
-const OFFLINE = 'Abhi offline (koi worker nahi)';
-
-function queueText(r) {
-  if (r.kind !== 'horde' || !Object.keys(live).length) return '';
-  const info = live[r.model];
-  if (!info || !info.count) return 'abhi koi worker nahi';
-  return info.eta ? `queue ~${info.eta < 90 ? info.eta + ' sec' : Math.round(info.eta / 60) + ' min'}` : 'queue khali';
-}
-
-const optionText = r => [r.label, r.done ? `${r.done}/${r.total} ✓` : '', runs.get(r.id)?.active ? '⏳' : '', queueText(r)]
-  .filter(Boolean).join(' · ');
-
-function fillPicker() {
-  const needle = $('#search').value.trim().toLowerCase();
-  const groups = new Map();
-  for (const r of [...state.routes].sort((a, b) => offline(a) - offline(b))) {
-    if (needle && !`${r.label} ${r.model} ${r.group || ''}`.toLowerCase().includes(needle)) continue;
-    const name = offline(r) ? OFFLINE : r.group || 'AI';
-    if (!groups.has(name)) groups.set(name, el('optgroup', { label: name }));
-    groups.get(name).append(el('option', { value: r.id, textContent: optionText(r) }));
-  }
-  $('#model').replaceChildren(...groups.values());
-  const shown = [...$('#model').options].map(o => o.value);
-  if (shown.includes(selected)) $('#model').value = selected;
-  else if (shown.length) select(shown[0]);
-}
-
-function relabel() {
-  for (const option of $('#model').options) option.textContent = optionText(route(option.value));
-}
-
-async function refreshLive() {
+function stored(store, key, value) {
   try {
-    const models = await (await fetch(`${HORDE}/status/models?type=image`, { headers: { 'Client-Agent': HORDE_AGENT } })).json();
-    live = Object.fromEntries(models.map(m => [m.name, m]));
-    const gone = state.routes.filter(offline);
-    $('#searchLabel').textContent = `AI dhundo — ${state.routes.length} mein se ${state.routes.length - gone.length} abhi online`;
-    const key = gone.map(r => r.id).join();
-    if (key !== offlineKey) fillPicker();  // rebuild the list only when something went on/offline
-    else relabel();
-    offlineKey = key;
-    showControls();
-  } catch { /* queue info is a nicety; generation still works without it */ }
+    if (value === undefined) return window[store].getItem('manha-' + key);
+    window[store].setItem('manha-' + key, value);
+  } catch { /* private mode */ }
+  return null;
 }
 
-/* ---------- one run per option ---------- */
-async function select(id) {
-  selected = id;
-  remember(id);
-  $('#model').value = id;
-  $('#grid').replaceChildren();
-  $('#message').textContent = '';
-  showControls();
-  try {
-    const run = await loadRun(id);
-    if (selected === id) drawGrid(run);
-  } catch (error) {
-    $('#message').textContent = 'List load nahi hui: ' + errorText(error);
-  }
-}
+/* Browsers slow the timers of a background tab down to one a minute; worker timers keep their pace. */
+const clock = new Worker(URL.createObjectURL(new Blob(
+  ['onmessage = e => setTimeout(() => postMessage(e.data[0]), e.data[1]);'], { type: 'text/javascript' })));
+const waiting = new Map();
+let ticket = 0;
+clock.onmessage = event => { waiting.get(event.data)?.(); waiting.delete(event.data); };
+const sleep = ms => new Promise(resolve => {
+  if (!document.hidden) return setTimeout(resolve, ms);
+  waiting.set(++ticket, resolve);
+  clock.postMessage([ticket, ms]);
+});
 
-async function loadRun(id) {
-  if (!runs.has(id)) {
-    const data = await (await fetch('api/tasks?route=' + encodeURIComponent(id))).json();
-    if (!runs.has(id)) {
-      for (const task of data.tasks) task.text = task.error ? 'fail: ' + task.error : 'baaki';
-      runs.set(id, { route: route(id), tasks: data.tasks, inflight: new Set(), active: false, stop: false, streak: 0 });
-    }
-  }
-  return runs.get(id);
-}
+const TAB = stored('sessionStorage', 'tab') || Math.random().toString(36).slice(2);  // one id per tab, kept on reload
+stored('sessionStorage', 'tab', TAB);
 
-function drawGrid(run) {
-  $('#grid').replaceChildren(...run.tasks.map(task => el('figure', {},
-    el('div', { className: 'box', id: 'box-' + task.key }),
-    el('figcaption', { textContent: task.scene.replace('ch120_s', 'Image ') }))));
-  run.tasks.forEach(paint);
-  showControls();
-}
+let board = null;    // what the server knows: routes, finished pictures, picks
+let round = 0;       // bumped by stop and start, so older workers end
+let running = false;
+let live = {};       // AI Horde model -> {count, eta}
+let view = 'scene';
+let sceneId = null;
+let modelId = null;
+let lastPollinations = 0;
+let shown = [];      // pictures the viewer pages through
+let at = 0;
+const active = new Map();   // task key -> what is being made right now
+const queued = new Map();   // AI Horde request id -> headers, to cancel them if the page closes
+const blocked = new Map();  // route id -> time until which it is left alone after repeated failures
+const streaks = new Map();
+const cards = new Map();    // figure nodes are reused so pictures do not reload
+const sceneButtons = new Map();
 
-function paint(task) {
-  const box = document.getElementById('box-' + task.key);
-  if (!box) return;
-  box.className = 'box' + (task.done ? ' ok' : task.error ? ' bad' : '');
-  if (task.done) {
-    const link = el('a', { href: task.image, target: '_blank' }, el('img', { src: task.image, alt: task.scene, loading: 'lazy' }));
-    link.style.cssText = 'display:block;width:100%;height:100%';
-    box.replaceChildren(link);
-  } else {
-    box.textContent = task.text;
-  }
-}
+const secondsSince = start => Math.round((Date.now() - start) / 1000);
+const number = scene => scene.replace(/^.*_s/, '');
+const route = id => board.routes.find(r => r.id === id);
+const madeBy = id => board.done[id] || [];
+const say = text => { $('#message').textContent = text; };
+const post = (url, body) => fetch(url, { method: 'POST', headers: { 'X-Manha': '1' }, body });
+const errorText = error => typeof error === 'string' ? error : error?.message || JSON.stringify(error);
 
-function setTask(task, text, bad = false) {
-  task.text = text;
-  task.error = bad ? text : null;
-  paint(task);
-}
-
-function showControls() {
-  if (!state || !selected) return;
-  const r = route(selected);
-  const run = runs.get(selected);
-  const total = r.total, done = run ? run.tasks.filter(t => t.done).length : r.done;
-  const busyCount = run?.inflight.size || 0;
-  const failed = run ? run.tasks.filter(t => t.error && !t.done).length : 0;
-  $('#info').textContent = [NOTES[r.kind](r), queueText(r)].filter(Boolean).join(' · ');
-  $('#total').textContent = `${done} / ${total} ban chuki` + (busyCount ? ` · ${busyCount} chal rahi` : '') +
-    (failed ? ` · ${failed} fail` : '');
-  $('#progress').max = total;
-  $('#progress').value = done;
-  $('#start').textContent = done >= total ? '✓ Saari ban gayi' : run?.active ? '⏳ Chal raha hai…' : `▶ Start — ${total - done} images`;
-  $('#start').disabled = !run || run.active || done >= total;
-  $('#stop').disabled = !run?.active;
-  $('#others').replaceChildren(...[...runs.values()].filter(x => x.active && x.route.id !== selected).map(x => {
-    const chip = el('button', { textContent: `⏳ ${x.route.label}: ${x.tasks.filter(t => t.done).length}/${total}` });
-    chip.onclick = () => { $('#search').value = ''; selected = x.route.id; fillPicker(); select(x.route.id); };
-    return chip;
-  }));
-}
+/* ---------- services ---------- */
+const busy = response => response.status === 429 || response.status >= 500;
+const stopIfAsked = run => { if (run.stop) throw STOPPED; };
 
 async function blobFrom(url) {
   const response = await fetch(url);
@@ -347,47 +168,24 @@ async function blobFrom(url) {
 
 async function save(run, task, blob, started, extra = {}) {
   const query = new URLSearchParams({ route: run.route.id, scene: task.scene, seconds: secondsSince(started), ...extra });
-  const response = await fetch('save?' + query, { method: 'POST', headers: { 'X-Manha': '1' }, body: blob });
-  const out = await response.json();
-  if (!response.ok) throw new Error('save: ' + out.error);
-  task.done = true;
-  task.image = out.image + '?t=' + Date.now();
-  setTask(task, '');
-  run.route.done = run.tasks.filter(t => t.done).length;
-}
-
-async function fail(run, task, error) {
-  const text = String(errorText(error)).slice(0, 500);
-  setTask(task, 'fail: ' + text, true);
-  const query = new URLSearchParams({ route: run.route.id, scene: task.scene });
-  await fetch('fail?' + query, { method: 'POST', headers: { 'X-Manha': '1' }, body: text });
-  return text;
-}
-
-const pending = run => run.tasks.filter(t => !t.done && !run.inflight.has(t.key));
-const stopIfAsked = run => { if (run.stop) throw STOPPED; };
-
-async function guarded(run, task, work) {
-  run.inflight.add(task.key);
-  showControls();
-  try {
-    await work();
-    run.streak = 0;
-    return null;
-  } catch (error) {
-    if (error === STOPPED) { setTask(task, 'roki gayi'); return null; }
-    run.streak++;
-    run.lastError = await fail(run, task, error);
-    return run.lastError;
-  } finally {
-    run.inflight.delete(task.key);
-    relabel();
-    showControls();
+  let response;
+  for (let attempt = 0; ; attempt++) {  // the server may be restarting: keep the picture and try again
+    try {
+      response = await post('save?' + query, blob);
+      if (response.status < 500) break;
+    } catch (error) {
+      if (attempt >= 30) throw error;
+    }
+    if (attempt >= 30) break;
+    setTask(task, 'save nahi ho rahi, dobara koshish…');
+    await sleep(20000);
   }
+  if (!response.ok) throw new Error(`save: HTTP ${response.status}`);
+  const made = board.done[run.route.id] || (board.done[run.route.id] = []);
+  if (!made.includes(task.scene)) made.push(task.scene);
+  made.sort();
+  render();
 }
-
-/* ---------- AI Horde ---------- */
-const busy = response => response.status === 429 || response.status >= 500;
 
 async function horde(run, task) {
   const started = Date.now();
@@ -410,6 +208,7 @@ async function horde(run, task) {
   }
   if (response.status !== 202) throw new Error(`HTTP ${response.status} ${body.rc || ''} ${body.message || ''}`);
   const id = body.id;
+  queued.set((run.request = id), headers);
   const cancel = () => fetch(`${HORDE}/generate/status/${id}`, { method: 'DELETE', headers }).catch(() => {});
   let misses = 0, noWorkerSince = null;
   for (;;) {
@@ -433,7 +232,7 @@ async function horde(run, task) {
     noWorkerSince = check.is_possible === false ? noWorkerSince || Date.now() : null;
     if (noWorkerSince && secondsSince(noWorkerSince) > 180) {
       await cancel();
-      throw new Error('abhi koi worker yeh model nahi chala raha — doosra chuno');
+      throw new Error('abhi koi worker yeh model nahi chala raha');
     }
     setTask(task, check.processing ? 'ban rahi hai…' : `queue #${check.queue_position ?? '?'} · ~${check.wait_time ?? '?'} sec`);
     if (secondsSince(started) > 90 * 60) {
@@ -456,30 +255,13 @@ async function horde(run, task) {
     { worker: generation.worker_name || '', seed: task.payload.params.seed });
 }
 
-async function runHorde(run) {
-  for (let round = 0; round < 2 && !run.stop; round++) {  // second round retries failures with a new seed
-    const queue = pending(run);
-    const worker = async n => {
-      await sleep(n * 1500);
-      while (queue.length && !run.stop && run.streak < 6) {
-        const task = queue.shift();
-        if (round) task.payload.params.seed = String(task.seed + 10000);
-        await guarded(run, task, () => horde(run, task));
-      }
-    };
-    await Promise.all(Array.from({ length: Math.min(run.route.parallel || 4, queue.length) }, (_, n) => worker(n)));
-    if (run.streak >= 6) return;  // this option is broken right now; do not hammer the service
-  }
-}
-
-/* ---------- Pollinations ---------- */
 async function pollinations(run, task) {
   const started = Date.now();
   const url = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(task.prompt) +
     `?width=1024&height=576&seed=${task.seed}&nologo=true&safe=true`;
   let last = '';
   for (let attempt = 0; attempt < 4; attempt++) {
-    while (lastPollinations + 47000 > Date.now()) {
+    while (lastPollinations + 47000 > Date.now()) {  // the service allows about one picture per 45 s
       stopIfAsked(run);
       setTask(task, `limit: ${Math.ceil((lastPollinations + 47000 - Date.now()) / 1000)} sec ruk rahe hain…`);
       await sleep(1000);
@@ -498,131 +280,297 @@ async function pollinations(run, task) {
   throw new Error(last);
 }
 
-async function runPollinations(run) {
-  for (const task of pending(run)) {
-    if (run.stop || run.streak >= 6) break;
-    await guarded(run, task, () => pollinations(run, task));
-  }
-}
+const SERVICES = { horde, pollinations };
 
-/* ---------- Hugging Face Space ---------- */
-async function runHuggingFace(run) {
-  const tasks = pending(run);
-  if (!tasks.length) return;
-  let app, handleFile;
+/* ---------- the queue: workers ask the server for the next missing picture ---------- */
+const offline = r => r.kind === 'horde' && Object.keys(live).length > 0 && !live[r.model]?.count;
+const skipped = () => board.routes.filter(r => offline(r) || blocked.get(r.id) > Date.now()).map(r => r.id);
+
+async function make(option, task, mine) {
+  const run = { route: option, get stop() { return mine !== round; } };
+  active.set(task.key, { option, task, text: 'shuru ho rahi hai…' });
+  showStatus();
   try {
-    setTask(tasks[0], 'Hugging Face se jud rahe hain…');
-    const library = await import(GRADIO);
-    handleFile = library.handle_file;
-    app = await library.Client.connect(run.route.space);
+    await SERVICES[option.kind](run, task);
+    streaks.set(option.id, 0);
   } catch (error) {
-    for (const task of tasks) await fail(run, task, 'connect: ' + errorText(error));
-    return;
-  }
-  for (const task of tasks) {
-    if (run.stop) break;
-    const problem = await guarded(run, task, async () => {
-      const started = Date.now();
-      setTask(task, 'GPU queue / ban rahi hai…');
-      const refs = await Promise.all(task.refs.map(blobFrom));
-      const result = await app.predict('/infer', {
-        prompt: task.prompt,
-        input_images: refs.map(blob => ({ image: handleFile(blob), caption: null })),
-        mode_choice: 'Distilled (4 steps)', seed: task.seed, randomize_seed: false,
-        width: 1024, height: 576, num_inference_steps: 4, guidance_scale: 1, prompt_upsampling: false
-      });
-      await save(run, task, await blobFrom(result.data[0].url), started);
-    });
-    if (problem && /quota/i.test(problem)) break;
-  }
-}
-
-/* ---------- Puter (only for jobs that list it) ---------- */
-async function puterImage(run, task) {
-  const started = Date.now();
-  setTask(task, 'ban rahi hai…');
-  const refs = await Promise.all(task.refs.map(blobFrom));
-  const options = { model: run.route.model, provider: run.route.provider, input_images: refs };
-  if (run.route.provider === 'cloudflare') Object.assign(options, { width: state.width, height: state.height, seed: task.seed });
-  else Object.assign(options, { ratio: { w: 16, h: 9 }, quality: run.route.provider === 'gemini' ? '1K' : '1k' });
-  const image = await puter.ai.txt2img(task.prompt, options);
-  let blob;
-  try { blob = await blobFrom(image.src); }
-  catch { blob = await (await puter.net.fetch(image.src)).blob(); }
-  await save(run, task, blob, started);
-}
-
-async function runPuter(run) {
-  if (!window.puter) throw new Error('Puter load nahi hua — page reload karo');
-  if (!puter.auth.isSignedIn()) await puter.auth.signIn();
-  for (const task of pending(run)) {
-    if (run.stop) break;
-    const problem = await guarded(run, task, () => puterImage(run, task));
-    if (problem && /insufficient|funds|402/i.test(problem)) break;
-  }
-}
-
-const RUNNERS = { horde: runHorde, pollinations: runPollinations, hf: runHuggingFace, puter: runPuter };
-
-/* ---------- buttons ---------- */
-async function start(id) {
-  const run = await loadRun(id);
-  if (run.active) return;
-  Object.assign(run, { active: true, stop: false, streak: 0 });
-  let message = '';
-  $('#message').textContent = '';
-  relabel();
-  showControls();
-  try {
-    await RUNNERS[run.route.kind](run);
-    const left = run.tasks.filter(t => !t.done).length;
-    if (run.stop) message = `${run.route.label}: roki gayi. Bani hui images save hain.`;
-    else if (!left) message = `${run.route.label}: saari ${run.tasks.length} images ban gayi ✓ Chat mein "ho gaya" likh do.`;
-    else if (run.streak >= 6) message = `${run.route.label} abhi kaam nahi kar raha (${run.lastError}). Doosra AI chuno.`;
-    else message = `${run.route.label}: ${left} images reh gayi — Start dobara dabao, ya doosra AI chuno.`;
-  } catch (error) {
-    message = 'Error: ' + errorText(error);
+    if (error !== STOPPED) {
+      const text = errorText(error).slice(0, 500);
+      await post('fail?' + new URLSearchParams({ route: option.id, scene: task.scene }), text).catch(() => {});
+      streaks.set(option.id, (streaks.get(option.id) || 0) + 1);
+      if (streaks.get(option.id) >= 3) {  // broken right now: leave it for a while instead of hammering it
+        streaks.set(option.id, 0);
+        blocked.set(option.id, Date.now() + 30 * 60000);
+      }
+      say(`${option.label}: ${text}`);
+    }
   } finally {
-    run.active = false;
-    relabel();
-    showControls();
+    queued.delete(run.request);
+    active.delete(task.key);
+    showStatus();
   }
-  if (selected === id) $('#message').textContent = message;
 }
 
-$('#tab-auto').addEventListener('click', () => showTab('auto'));
-$('#tab-sites').addEventListener('click', () => showTab('sites'));
-$('#start').addEventListener('click', () => start(selected));
-$('#stop').addEventListener('click', () => {
-  const run = runs.get(selected);
-  if (!run?.active) return;
-  run.stop = true;
-  $('#message').textContent = 'Rok rahe hain…';
+async function worker(kind, place, mine) {
+  await sleep(place * 1500);
+  while (mine === round) {
+    let next;
+    try {
+      next = await (await post('api/next?' + new URLSearchParams({ tab: TAB, kind, skip: skipped().join() }))).json();
+    } catch {
+      await sleep(15000);
+      continue;
+    }
+    if (mine !== round) break;
+    if (next.task) await make(next.route, next.task, mine);
+    else await sleep(30000);
+  }
+}
+
+function start() {
+  if (running) return;
+  running = true;
+  round++;
+  stored('localStorage', 'stopped', '0');
+  for (const [kind, count] of Object.entries(PARALLEL)) {
+    for (let place = 0; place < count; place++) worker(kind, place, round);
+  }
+  keepAwake();
+  showStatus();
+}
+
+async function stop() {
+  running = false;
+  round++;
+  stored('localStorage', 'stopped', '1');
+  showStatus();
+  await post('api/release?tab=' + TAB).catch(() => {});
+}
+
+async function keepAwake() {  // stops the screen from sleeping while pictures are being made
+  try {
+    if (running && !document.hidden) await navigator.wakeLock?.request('screen');
+  } catch { /* not allowed inside a frame: the text above asks to keep the page open */ }
+}
+
+async function refreshLive() {
+  try {
+    const response = await fetch(`${HORDE}/status/models?type=image`,
+      { headers: { 'Client-Agent': HORDE_AGENT }, signal: AbortSignal.timeout(10000) });
+    live = Object.fromEntries((await response.json()).map(m => [m.name, m]));
+    showStatus();
+  } catch { /* queue info is a nicety; generation still works without it */ }
+}
+
+async function refresh() {
+  try {
+    board = await (await fetch('api/board')).json();
+    render();
+  } catch {
+    say('Server se baat nahi ho pa rahi, dobara koshish karenge…');
+  }
+}
+
+/* ---------- gallery ---------- */
+/* Only moves what changed, so a tap is never lost while new pictures arrive. */
+function place(container, nodes) {
+  nodes.forEach((node, i) => { if (container.children[i] !== node) container.insertBefore(node, container.children[i] || null); });
+  while (container.children.length > nodes.length) container.lastElementChild.remove();
+}
+
+function sceneButton(scene) {
+  let button = sceneButtons.get(scene);
+  if (!button) {
+    button = el('button', { title: `scene ${number(scene)}` }, number(scene), el('small'));
+    button.addEventListener('click', () => { sceneId = scene; render(); });
+    sceneButtons.set(scene, button);
+  }
+  return button;
+}
+
+function showStatus() {
+  if (!board) return;
+  const done = board.routes.reduce((sum, r) => sum + madeBy(r.id).length, 0);
+  const total = board.routes.length * board.scenes.length;
+  const failed = Object.values(board.failed).reduce((sum, f) => sum + f.count, 0);
+  const off = board.routes.filter(offline).length;
+  $('#toggle').textContent = running ? '⏸ Roko' : '▶ Chalu karo';
+  $('#status').textContent = `Bani: ${done} / ${total}` + (running ? ` · ${active.size} abhi ban rahi` : ' · ruka hua hai') +
+    (failed ? ` · ${failed} fail` : '') + (off ? ` · ${off} AI offline` : '');
+  $('#retry').hidden = !failed;
+  $('#progress').max = total || 1;
+  $('#progress').value = done;
+  $('#activityTitle').textContent = `Abhi kya ban raha hai (${active.size})`;
+  $('#activityList').replaceChildren(...[...active.values()].map(a =>
+    el('div', { textContent: `${a.option.label} · scene ${number(a.task.scene)} · ${a.text}` })));
+}
+
+function setTask(task, text) {
+  const item = active.get(task.key);
+  if (!item) return;
+  item.text = text;
+  showStatus();
+}
+
+function card(routeId, scene, caption) {
+  const key = `${caption}|${routeId}/${scene}`;
+  let node = cards.get(key);
+  if (!node) {
+    const image = el('img', { src: `thumb/${routeId}/${scene}.jpg`, loading: 'lazy', alt: caption });
+    const star = el('button', { className: 'star', textContent: '★', title: 'pasand' });
+    node = el('figure', {}, image, el('figcaption', {}, el('span', { textContent: caption }), star));
+    Object.assign(node.dataset, { route: routeId, scene, caption });
+    image.addEventListener('click', () => openViewer(node));
+    star.addEventListener('click', () => pick(routeId, scene));
+    cards.set(key, node);
+  }
+  node.classList.toggle('picked', board.picks[scene] === routeId);
+  return node;
+}
+
+function renderScene() {
+  const counts = Object.fromEntries(board.scenes.map(s => [s, board.routes.filter(r => madeBy(r.id).includes(s)).length]));
+  if (!sceneId) sceneId = board.scenes.find(s => counts[s]) || board.scenes[0];
+  place($('#scenes'), board.scenes.map(s => {
+    const button = sceneButton(s);
+    button.className = s === sceneId ? 'current' : '';
+    const mark = String(board.picks[s] ? '★' : counts[s] || '·');
+    if (button.lastChild.textContent !== mark) button.lastChild.textContent = mark;
+    return button;
+  }));
+  const made = board.routes.filter(r => madeBy(r.id).includes(sceneId));
+  made.sort((a, b) => (board.picks[sceneId] === b.id) - (board.picks[sceneId] === a.id));
+  $('#sceneInfo').textContent = made.length ? `Scene ${number(sceneId)}: ${made.length} AI ki image bani hai.`
+    : `Scene ${number(sceneId)} ki abhi koi image nahi bani. Bante hi yahan dikhegi.`;
+  place($('#sceneGrid'), made.map(r => card(r.id, sceneId, r.label)));
+}
+
+function renderModel() {
+  if (!modelId) modelId = [...board.routes].sort((a, b) => madeBy(b.id).length - madeBy(a.id).length)[0].id;
+  const select = $('#model');
+  if (document.activeElement !== select) {
+    const groups = new Map();
+    for (const r of board.routes) {
+      const name = r.group || 'AI';
+      if (!groups.has(name)) groups.set(name, el('optgroup', { label: name }));
+      groups.get(name).append(el('option', { value: r.id,
+        textContent: `${r.label} · ${madeBy(r.id).length}/${board.scenes.length}${offline(r) ? ' · offline' : ''}` }));
+    }
+    select.replaceChildren(...groups.values());
+    select.value = modelId;
+  }
+  const made = madeBy(modelId), failed = board.failed[modelId], away = offline(route(modelId));
+  $('#first').textContent = board.first === modelId ? '✓ Ye AI pehle ban rahi hai (hatao)' : '⏫ Iski saari 50 pehle banao';
+  $('#first').className = board.first === modelId ? 'primary' : '';
+  $('#modelZip').hidden = !made.length;
+  $('#modelZip').href = 'zip?route=' + encodeURIComponent(modelId);
+  $('#modelInfo').textContent = `${made.length} / ${board.scenes.length} bani` +
+    (failed ? ` · ${failed.count} fail (${failed.last})` : '') +
+    (away ? ' · abhi offline (koi worker nahi), online aate hi banegi' : '');
+  place($('#modelGrid'), made.map(s => card(modelId, s, `Scene ${number(s)}`)));
+}
+
+function renderPicked() {
+  const picks = board.scenes.filter(s => board.picks[s]);
+  $('#pickedInfo').textContent = picks.length ? `${picks.length} / ${board.scenes.length} scene chune`
+    : 'Kisi image par ★ dabao, wo yahan aa jayegi.';
+  $('#pickedZip').hidden = !picks.length;
+  place($('#pickedGrid'), picks.map(s =>
+    card(board.picks[s], s, `Scene ${number(s)} · ${route(board.picks[s])?.label || board.picks[s]}`)));
+}
+
+function render() {
+  if (!board) return;
+  $('#title').textContent = document.title = board.title;
+  for (const tab of ['scene', 'model', 'picked']) {
+    $(`#view-${tab}`).hidden = tab !== view;
+    $(`#tab-${tab}`).setAttribute('aria-selected', String(tab === view));
+  }
+  $('#tab-picked').textContent = `★ Pasand (${Object.keys(board.picks).length})`;
+  ({ scene: renderScene, model: renderModel, picked: renderPicked })[view]();
+  showStatus();
+  if ($('#viewer').open) showViewed();
+}
+
+async function pick(routeId, scene) {
+  try {
+    const response = await post('pick?' + new URLSearchParams({ route: routeId, scene }));
+    board.picks = (await response.json()).picks;
+    render();
+  } catch {
+    say('Pasand save nahi hui.');
+  }
+}
+
+function showViewed() {
+  const item = shown[at];
+  const image = $('#viewerImage');
+  const src = `img/${item.route}/${item.scene}.jpg`;
+  if (image.getAttribute('src') !== src) image.src = src;
+  $('#viewerText').textContent = `${at + 1} / ${shown.length} · scene ${number(item.scene)} · ${route(item.route)?.label || ''}`;
+  $('#viewerStar').classList.toggle('on', board.picks[item.scene] === item.route);
+}
+
+function openViewer(node) {
+  const nodes = [...node.parentElement.children];
+  shown = nodes.map(n => ({ route: n.dataset.route, scene: n.dataset.scene }));
+  at = nodes.indexOf(node);
+  showViewed();
+  $('#viewer').showModal();
+}
+
+function page(delta) {
+  at = (at + delta + shown.length) % shown.length;
+  showViewed();
+}
+
+$('#viewerPrev').addEventListener('click', () => page(-1));
+$('#viewerNext').addEventListener('click', () => page(1));
+$('#viewerClose').addEventListener('click', () => $('#viewer').close());
+$('#viewerStar').addEventListener('click', () => pick(shown[at].route, shown[at].scene));
+$('#viewer').addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') page(-1);
+  if (event.key === 'ArrowRight') page(1);
 });
-$('#model').addEventListener('change', () => select($('#model').value));
-$('#search').addEventListener('input', fillPicker);
-window.addEventListener('beforeunload', event => { if ([...runs.values()].some(r => r.active)) event.preventDefault(); });
+for (const tab of ['scene', 'model', 'picked']) $(`#tab-${tab}`).addEventListener('click', () => { view = tab; render(); });
+$('#model').addEventListener('change', () => { modelId = $('#model').value; $('#model').blur(); render(); });
+$('#first').addEventListener('click', async () => {
+  const wanted = board.first === modelId ? '' : modelId;
+  const response = await post('first?route=' + encodeURIComponent(wanted));
+  board.first = (await response.json()).first;
+  blocked.delete(wanted);
+  render();
+  if (wanted) start();
+});
+$('#toggle').addEventListener('click', () => (running ? stop() : start()));
+$('#retry').addEventListener('click', async () => {
+  await post('retry');
+  blocked.clear();
+  streaks.clear();
+  say('');
+  await refresh();
+});
+document.addEventListener('visibilitychange', keepAwake);
+window.addEventListener('pagehide', event => {
+  fetch('api/release?tab=' + TAB, { method: 'POST', headers: { 'X-Manha': '1' }, keepalive: true }).catch(() => {});
+  if (event.persisted) return;  // the page may come back as it was
+  for (const [id, headers] of queued) {
+    fetch(`${HORDE}/generate/status/${id}`, { method: 'DELETE', headers, keepalive: true }).catch(() => {});
+  }
+});
 
 async function load() {
-  state = await (await fetch('api/state')).json();
-  if (state.title) document.title = $('#title').textContent = state.title;
-  if (state.routes.some(r => r.kind === 'puter')) document.head.append(el('script', { src: 'https://js.puter.com/v2/' }));
-  const first = remembered();
-  selected = state.routes.some(r => r.id === first) ? first : state.routes[0].id;
-  fillPicker();
-  select(selected);
-  if (state.routes.some(r => r.kind === 'horde')) {
-    refreshLive();
-    setInterval(refreshLive, 60000);
-  }
+  await post('api/release?tab=' + TAB).catch(() => {});  // reservations left over from before a reload
+  await refresh();
+  if (!board) { await sleep(5000); return load(); }
+  await refreshLive();
+  if (stored('localStorage', 'stopped') !== '1') start();  // runs by itself unless the user stopped it
+  setInterval(refresh, 15000);
+  setInterval(refreshLive, 60000);
+  setInterval(() => { if (running) post('api/beat?tab=' + TAB).catch(() => {}); }, 30000);
 }
 
-load().catch(error => { $('#message').textContent = 'State load nahi hua: ' + errorText(error); });
-
-let firstTab = null;
-try { firstTab = localStorage.getItem('manha-tab'); } catch { /* private mode */ }
-showTab(location.pathname.endsWith('/sites') || firstTab === 'sites' ? 'sites' : 'auto');
+load();
 </script>
-<script type="module" src="sites.js"></script>
 </body>
 </html>

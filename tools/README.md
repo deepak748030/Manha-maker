@@ -18,9 +18,8 @@
 
 ## Image Lab (browser image generation)
 
-`python tools/web_gen_server.py --port 8000 --job jobs/ch120.json` (needs Pillow), then open the preview.
+`python tools/web_gen_server.py --port 8000 --job jobs/ch120.json` (needs Pillow), then open the preview and leave the page open.
 
-- `/` — APIs that work without a login (AI Horde models, Pollinations). **Start** fills every missing scene from the viewer's browser.
-- **Websites** tab (`/sites`, `web_sites.js`) — websites with no API, opened in a frame inside the same page. The page hands out each scene's prompt (800 characters or less) and reference art; the image made on the site is given back (drop, Ctrl+V or file) and saved as `web_gen/<out>/websites/<scene>.jpg`. Some sites refuse to be framed; nothing here can override that.
-- `tools/image_sites.psv` — the site list. `volume` and `limit` are what each site (or a third party) claims; only `checked=tested` rows were used to make an image. `opened` means the page was loaded and read, `own` a search snippet, `listing` someone else's claim.
-- `web_gen/site_status.json` — the user's ✅/❌ verdict per site.
+- The viewer's browser does the generating, with services that have a keyless API (AI Horde models, Pollinations). It starts by itself: two scenes from every option first, then all scenes from the job's first three model groups, then the rest. Failed pictures are retried up to three times with a new seed.
+- The page is the gallery: by scene, by model, or starred. Starred pictures are copied to `web_gen/<out>/picked/`; the choices are in `web_gen/<out>/choices.json`. Images stay out of Git, so download the zips you want to keep.
+- `tools/image_sites.psv` is a reference list of no-login image websites (claims, mostly untested). The page does not drive them: they have no API.
