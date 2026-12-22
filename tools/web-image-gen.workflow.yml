@@ -1,0 +1,59 @@
+name: web-image-gen
+
+# Optional unattended route. Copy this file to .github/workflows/web-image-gen.yml on the working branch
+# (the agent's GitHub App may not create workflow files). It generates manhua stills with free external
+# image services (tools/web_gen.py) when this file or the queue file changes on that branch.
+on:
+  push:
+    branches: ['arena/ca447ed0-manha-maker']
+    paths:
+      - 'projects/adopted-fake-young-master/web_gen/queue.txt'
+      - '.github/workflows/web-image-gen.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: web-image-gen-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: ${{ matrix.provider }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: [aihorde, pollinations, hfspace, cloudflare]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+          sparse-checkout: |
+            tools
+            projects/adopted-fake-young-master/web_gen
+            projects/adopted-fake-young-master/characters/anchors
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet requests pillow gradio_client
+      - name: Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Generate
+        timeout-minutes: 80
+        env:
+          BRANCH: ${{ github.ref_name }}
+          WEB_GEN_MAX_MINUTES: '70'
+          HORDE_API_KEY: ${{ secrets.HORDE_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python tools/web_gen.py --provider "${{ matrix.provider }}"
+      - name: Commit results
+        if: always()
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: python tools/web_gen.py --provider "${{ matrix.provider }}" --commit-only

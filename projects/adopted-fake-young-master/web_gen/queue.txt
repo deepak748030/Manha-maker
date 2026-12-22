@@ -1,0 +1,2 @@
+# Job files (relative to web_gen/) that the web-image-gen workflow runs. Editing this file triggers it.
+jobs/compare01.json

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manha Image Lab — Chapter 120 compare</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #14151a; color: #ececf1; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; margin: 4px 0; }
+  p.sub { margin: 4px 0 12px; color: #a9abb8; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
+  button { border: 0; border-radius: 10px; padding: 12px 16px; font: 600 15px system-ui, sans-serif; cursor: pointer; }
+  button.free { background: #4f8cff; color: #fff; }
+  button.puter { background: #f0b429; color: #1a1300; }
+  button:disabled { opacity: .5; cursor: default; }
+  a { color: #8ab4ff; }
+  #total { font-weight: 600; }
+  #message { color: #ffd166; min-height: 1.4em; }
+  section { background: #1d1f27; border-radius: 14px; padding: 12px; margin: 12px 0; }
+  h2 { font-size: 16px; margin: 0; }
+  .note { color: #a9abb8; font-size: 13px; margin: 2px 0 10px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  figure { margin: 0; }
+  .box { aspect-ratio: 16 / 9; background: #101116; border-radius: 8px; display: flex; align-items: center;
+         justify-content: center; text-align: center; padding: 6px; font-size: 12px; color: #a9abb8; overflow: auto; }
+  .box img { width: 100%; height: 100%; object-fit: contain; }
+  .box.ok { padding: 0; }
+  .box.bad { color: #ff9b9b; }
+  figcaption { font-size: 12px; color: #a9abb8; margin-top: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Manha Image Lab — Chapter 120 compare</h1>
+  <p class="sub">Yeh page aapke browser se free image websites chalata hai aur har image seedha workspace mein save karta hai.
+    Jab tak chal raha hai, tab band mat karna.</p>
+  <div class="bar">
+    <button class="free" id="runFree">▶ 1. Free wale shuru karo (bina login)</button>
+    <button class="puter" id="runPuter">▶ 2. Puter wale shuru karo (free account)</button>
+    <a href="" target="_blank" rel="noopener">Naye tab mein kholo ↗</a>
+  </div>
+  <p class="note">Button 2 pe Puter login ka popup aayega (page naye tab mein kholna behtar). Popup mein free account
+    banao: uske $0.50/mahina allowance mein se lagbhag $0.25 lagega. Guest login ko sirf $0.25 milta hai, aakhri image reh sakti hai.</p>
+  <div id="total"></div>
+  <div id="message"></div>
+  <div id="routes"></div>
+</main>
+
+<script src="https://js.puter.com/v2/"></script>
+<script>
+'use strict';
+const HORDE = 'https://aihorde.net/api/v2';
+const HORDE_AGENT = 'manha-maker-web-gen:1.0:github.com/deepak748030/Manha-maker';
+const GRADIO = 'https://cdn.jsdelivr.net/npm/@gradio/client@2.9.0/dist/index.min.js';
+const NOTES = {
+  puter: r => `Reference: ${r.refs === 'composite' ? 'ek jodi hui portrait sheet' : 'har character ka anchor'} · lagbhag ${r.cents}¢ per image (free allowance se)`,
+  hf: () => 'Reference: har character ka anchor · anonymous GPU quota chhota hai, 1–2 ke baad ruk sakta hai',
+  horde: () => 'Reference nahi (sirf text) · volunteer GPUs, queue lambi ho sakti hai',
+  pollinations: () => 'Reference nahi (sirf text) · chhoti image, 45 sec mein ek'
+};
+let state = null;
+const running = new Set();
+let lastPollinations = 0;
+
+const $ = sel => document.querySelector(sel);
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const secondsSince = start => Math.round((Date.now() - start) / 1000);
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+function setSlot(task, text, image, bad) {
+  const box = document.getElementById('box-' + task.key);
+  if (!box) return;
+  box.className = 'box' + (image ? ' ok' : bad ? ' bad' : '');
+  if (image) {
+    const link = el('a', { href: image, target: '_blank' }, el('img', { src: image, alt: task.scene }));
+    link.style.cssText = 'display:block;width:100%;height:100%';
+    box.replaceChildren(link);
+  } else {
+    box.textContent = text;
+  }
+}
+
+function updateTotal() {
+  const tasks = state.routes.flatMap(r => r.tasks);
+  $('#total').textContent = `${tasks.filter(t => t.done).length} / ${tasks.length} images ban chuki`;
+}
+
+function render() {
+  $('#routes').replaceChildren(...state.routes.map(route => el('section', {},
+    el('h2', { textContent: route.label }),
+    el('div', { className: 'note', textContent: NOTES[route.kind](route) }),
+    el('div', { className: 'grid' }, ...route.tasks.map(task => el('figure', {},
+      el('div', { className: 'box', id: 'box-' + task.key }),
+      el('figcaption', { textContent: task.scene.replace(/^\w_/, '').replaceAll('_', ' ') })))))));
+  for (const task of state.routes.flatMap(r => r.tasks)) {
+    if (task.done) setSlot(task, '', task.image);
+    else setSlot(task, task.error ? 'fail: ' + task.error : 'baaki', null, Boolean(task.error));
+  }
+  updateTotal();
+}
+
+async function load() {
+  state = await (await fetch('api/state')).json();
+  render();
+}
+
+async function blobFrom(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`download HTTP ${response.status}`);
+  return response.blob();
+}
+
+async function save(route, task, blob, started, extra = {}) {
+  const query = new URLSearchParams({ route: route.id, scene: task.scene, seconds: secondsSince(started), ...extra });
+  const response = await fetch('save?' + query, { method: 'POST', body: blob });
+  const out = await response.json();
+  if (!response.ok) throw new Error('save: ' + out.error);
+  task.done = true;
+  setSlot(task, '', out.image + '?t=' + Date.now());
+  updateTotal();
+}
+
+function errorText(error) {
+  if (typeof error === 'string') return error;
+  return error?.message || error?.error?.message || error?.error || JSON.stringify(error);
+}
+
+async function fail(route, task, error) {
+  const text = String(errorText(error)).slice(0, 500);
+  setSlot(task, 'fail: ' + text, null, true);
+  const query = new URLSearchParams({ route: route.id, scene: task.scene });
+  await fetch('fail?' + query, { method: 'POST', body: text });
+  return text;
+}
+
+const pending = route => route.tasks.filter(t => !t.done && !running.has(t.key));
+
+async function guarded(route, task, work) {
+  running.add(task.key);
+  try { await work(); return null; }
+  catch (error) { return await fail(route, task, error); }
+  finally { running.delete(task.key); }
+}
+
+/* ---------- AI Horde ---------- */
+async function horde(route, task, delay) {
+  await sleep(delay);
+  const started = Date.now();
+  const headers = { apikey: '0000000000', 'Client-Agent': HORDE_AGENT, 'Content-Type': 'application/json' };
+  let response, body;
+  for (let attempt = 0; attempt < 20; attempt++) {
+    setSlot(task, 'bhej rahe hain…');
+    response = await fetch(`${HORDE}/generate/async`, { method: 'POST', headers, body: JSON.stringify(task.payload) });
+    body = await response.json();
+    if (response.status !== 429) break;
+    setSlot(task, 'Horde busy, 30 sec baad dobara…');
+    await sleep(30000);
+  }
+  if (response.status !== 202) throw new Error(`HTTP ${response.status} ${body.rc || ''} ${body.message || ''}`);
+  const id = body.id;
+  let misses = 0;
+  for (;;) {
+    await sleep(15000);
+    let check;
+    try {
+      check = await (await fetch(`${HORDE}/generate/check/${id}`, { headers })).json();
+    } catch (error) {
+      if (++misses > 8) throw error;
+      continue;
+    }
+    if (check.faulted) throw new Error('Horde worker fail ho gaya');
+    if (check.done) break;
+    if (check.done === undefined) throw new Error(check.message || 'request kho gayi');
+    setSlot(task, check.processing ? 'ban rahi hai…' : `queue #${check.queue_position ?? '?'} · ~${check.wait_time ?? '?'} sec`);
+    if (secondsSince(started) > 45 * 60) {
+      await fetch(`${HORDE}/generate/status/${id}`, { method: 'DELETE', headers });
+      throw new Error('45 minute mein nahi bani');
+    }
+  }
+  const status = await (await fetch(`${HORDE}/generate/status/${id}`, { headers })).json();
+  const generation = status.generations?.[0];
+  if (!generation) throw new Error(status.message || 'koi image nahi mili');
+  if (generation.censored) throw new Error('Horde safety filter ne image roki');
+  const url = generation.img.startsWith('http') ? generation.img : 'data:image/webp;base64,' + generation.img;
+  await save(route, task, await blobFrom(url), started, { worker: generation.worker_name || '' });
+}
+
+const runHorde = (route, offset) =>
+  Promise.all(pending(route).map((task, i) => guarded(route, task, () => horde(route, task, (offset + i) * 1500))));
+
+/* ---------- Pollinations ---------- */
+async function pollinations(route, task) {
+  const started = Date.now();
+  const url = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(task.prompt) +
+    `?width=1024&height=576&seed=${task.seed}&nologo=true&safe=true`;
+  let last = '';
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const wait = lastPollinations + 47000 - Date.now();
+    if (wait > 0) { setSlot(task, `limit: ${Math.ceil(wait / 1000)} sec ruk rahe hain…`); await sleep(wait); }
+    setSlot(task, 'ban rahi hai…');
+    const response = await fetch(url);
+    lastPollinations = Date.now();
+    if (response.ok && (response.headers.get('content-type') || '').startsWith('image/')) {
+      return save(route, task, await response.blob(), started);
+    }
+    last = `HTTP ${response.status} ${(await response.text()).slice(0, 160)}`;
+    if (![402, 429, 500, 502, 503, 504].includes(response.status)) break;
+    await sleep(1000 * (Number(response.headers.get('retry-after')) || 60));
+  }
+  throw new Error(last);
+}
+
+async function runPollinations(route) {
+  for (const task of pending(route)) await guarded(route, task, () => pollinations(route, task));
+}
+
+/* ---------- Hugging Face Space ---------- */
+async function runHuggingFace(route) {
+  const tasks = pending(route);
+  if (!tasks.length) return;
+  let app, handleFile;
+  try {
+    setSlot(tasks[0], 'Hugging Face se jud rahe hain…');
+    const library = await import(GRADIO);
+    handleFile = library.handle_file;
+    app = await library.Client.connect(route.space);
+  } catch (error) {
+    for (const task of tasks) await fail(route, task, 'connect: ' + errorText(error));
+    return;
+  }
+  for (const task of tasks) {
+    const problem = await guarded(route, task, async () => {
+      const started = Date.now();
+      setSlot(task, 'GPU queue / ban rahi hai…');
+      const refs = await Promise.all(task.refs.map(blobFrom));
+      const result = await app.predict('/infer', {
+        prompt: task.prompt,
+        input_images: refs.map(blob => ({ image: handleFile(blob), caption: null })),
+        mode_choice: 'Distilled (4 steps)', seed: task.seed, randomize_seed: false,
+        width: 1024, height: 576, num_inference_steps: 4, guidance_scale: 1, prompt_upsampling: false
+      });
+      await save(route, task, await blobFrom(result.data[0].url), started);
+    });
+    if (problem && /quota/i.test(problem)) break;
+  }
+}
+
+/* ---------- Puter ---------- */
+async function puterImage(route, task) {
+  const started = Date.now();
+  setSlot(task, 'ban rahi hai…');
+  const refs = await Promise.all(task.refs.map(blobFrom));
+  const options = { model: route.model, provider: route.provider, input_images: refs };
+  if (route.provider === 'cloudflare') Object.assign(options, { width: state.width, height: state.height, seed: task.seed });
+  else Object.assign(options, { ratio: { w: 16, h: 9 }, quality: route.provider === 'gemini' ? '1K' : '1k' });
+  const image = await puter.ai.txt2img(task.prompt, options);
+  let blob;
+  try { blob = await blobFrom(image.src); }
+  catch { blob = await (await puter.net.fetch(image.src)).blob(); }
+  await save(route, task, blob, started);
+}
+
+async function runPuter() {
+  if (!window.puter) { $('#message').textContent = 'Puter load nahi hua — internet/ad-blocker check karke page reload karo.'; return; }
+  try {
+    if (!puter.auth.isSignedIn()) await puter.auth.signIn();
+  } catch (error) {
+    $('#message').textContent = 'Puter login nahi hua (popup block?). Page ko naye tab mein kholo aur dobara dabao. ' + errorText(error);
+    return;
+  }
+  const order = ['puter-flux2-klein', 'puter-seedream', 'puter-nano-banana'];  // cheapest first
+  for (const id of order) {
+    const route = state.routes.find(r => r.id === id);
+    if (!route) continue;
+    for (const task of pending(route)) {
+      const problem = await guarded(route, task, () => puterImage(route, task));
+      if (problem && /insufficient|funds|402/i.test(problem)) {
+        $('#message').textContent = 'Puter ka free allowance khatam ho gaya. Jo ban gayi, save hain.';
+        return;
+      }
+    }
+  }
+}
+
+/* ---------- buttons ---------- */
+async function start(button, job) {
+  button.disabled = true;
+  $('#message').textContent = '';
+  try {
+    await job();
+    if (!$('#message').textContent) {
+      $('#message').textContent = 'Yeh batch khatam. Chat mein "ho gaya" likh do — main images compare karunga.';
+    }
+  } catch (error) {
+    $('#message').textContent = 'Error: ' + errorText(error);
+  } finally {
+    button.disabled = false;
+  }
+}
+
+$('#runFree').addEventListener('click', () => start($('#runFree'), async () => {
+  const routes = kind => state.routes.filter(r => r.kind === kind);
+  await Promise.all([
+    ...routes('horde').map((route, i) => runHorde(route, i * 4)),
+    ...routes('hf').map(runHuggingFace),
+    ...routes('pollinations').map(runPollinations)
+  ]);
+}));
+$('#runPuter').addEventListener('click', () => start($('#runPuter'), runPuter));
+window.addEventListener('beforeunload', event => { if (running.size) event.preventDefault(); });
+load().catch(error => { $('#message').textContent = 'State load nahi hua: ' + errorText(error); });
+</script>
+</body>
+</html>

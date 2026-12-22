@@ -1,0 +1,161 @@
+{
+  "job": "compare01",
+  "session_key": "NakliWaaris-22838E0130D5",
+  "out": "compare01",
+  "seed": 1200,
+  "width": 1344,
+  "height": 768,
+  "style_nl": "Modern Chinese urban manhua illustration: one full-frame cinematic 16:9 still, clean tapered near-black ink line art, crisp two-step cel shading, semi-realistic adult anatomy, natural warm colours. No text, letters, speech bubbles, logos, watermarks, panel borders or extra main characters.",
+  "style_tags": "manhua, chinese comic style, clean lineart, cel shading, anime coloring, semi-realistic, cinematic lighting, detailed background",
+  "negative": "lowres, bad anatomy, bad hands, extra fingers, missing fingers, deformed, blurry, jpeg artifacts, text, letters, speech bubble, watermark, signature, logo, border, multiple views, comic panels, nsfw, nude",
+  "characters": {
+    "su_wen": {
+      "name": "Su Wen",
+      "ref": "characters/anchors/su_wen/v01/close.png",
+      "desc": "a slim young man in his early twenties with messy light golden-blond hair falling over his forehead, pale grey-blue eyes and fair skin, wearing a cream-ivory tailored suit jacket, white shirt and slate-blue necktie",
+      "tags": "1boy, young man, blonde hair, messy hair, bangs, grey-blue eyes, cream suit jacket, white collared shirt, blue necktie"
+    },
+    "tang_shuyu": {
+      "name": "Tang Shuyu",
+      "ref": "characters/anchors/tang_shuyu/v01/close.png",
+      "desc": "a young woman in her early twenties with very long wavy dark-brown hair, a braided half-crown and a black velvet headband, large brown eyes, wearing a cream tweed jacket with gold buttons over a collared blouse",
+      "tags": "1girl, young woman, very long hair, wavy hair, dark brown hair, braided hair, black hairband, brown eyes, cream tweed jacket, gold buttons"
+    },
+    "su_qiming": {
+      "name": "Su Qiming",
+      "ref": "characters/anchors/su_qiming/v01/close.png",
+      "desc": "a stern man of about sixty with swept-back silver-grey hair, a white moustache and short white goatee and a lined face, wearing a black waistcoat over a white open-collar shirt",
+      "tags": "old man, grey hair, swept back hair, white mustache, goatee, wrinkles, black waistcoat, white collared shirt"
+    },
+    "qin_xinlan": {
+      "name": "Qin Xinlan",
+      "ref": "characters/anchors/qin_xinlan/v01/close.png",
+      "desc": "a gentle woman of about fifty with shoulder-length curly caramel-brown hair, pearl earrings and a pearl necklace, wearing a soft pink cardigan over a cream top",
+      "tags": "mature female, shoulder-length hair, curly hair, light brown hair, pearl earrings, pearl necklace, pink cardigan"
+    },
+    "tang_shanhe": {
+      "name": "Tang Shanhe",
+      "ref": "characters/anchors/tang_shanhe/v01/close.png",
+      "desc": "a dignified man in his seventies with swept-back white hair, a white moustache and short white beard, wearing a navy-blue suit jacket over a light-blue collared shirt",
+      "tags": "old man, white hair, swept back hair, white mustache, white beard, navy blue suit, light blue collared shirt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "a_b01_backstage",
+      "chars": [
+        "su_wen",
+        "tang_shuyu"
+      ],
+      "nl": "Backstage of a banquet hall at dusk, just before a ceremony: Tang Shuyu smiles brightly and encourages Su Wen, resting one hand on his shoulder, while Su Wen stands calm and confident. Clothing racks, a wooden stage door, warm sunset light. Medium-wide two-shot, waist up.",
+      "tags": "backstage, clothing rack, wooden door, dusk, warm light, medium shot, girl smiling and encouraging, hand on shoulder, boy calm confident"
+    },
+    {
+      "id": "b_b15_hotel_door",
+      "chars": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "nl": "Outside a luxury hotel entrance at night: Su Qiming is furious, brows knitted, shouting and clenching his fist, while his wife Qin Xinlan beside him looks worried and holds a smartphone to her ear. Glass doors, warm lobby light, city bokeh. Medium two-shot.",
+      "tags": "hotel entrance, night, glass doors, city lights, bokeh, medium shot, man angry shouting, clenched fist, woman worried, holding phone to ear"
+    },
+    {
+      "id": "c_b27_stage_speech",
+      "chars": [
+        "tang_shanhe",
+        "su_wen"
+      ],
+      "nl": "On the stage of a grand banquet hall: elderly Tang Shanhe speaks proudly into a standing microphone and gestures toward Su Wen, who stands beside him smiling modestly. Warm stage lights and chandeliers, blurred guests seated in the foreground. Wide shot.",
+      "tags": "banquet hall, stage, chandelier, microphone, audience in foreground, wide shot, old man speaking, gesturing, young man standing beside, modest smile"
+    },
+    {
+      "id": "d_b50_wen_close",
+      "chars": [
+        "su_wen"
+      ],
+      "nl": "Close-up of Su Wen in the banquet hall, looking slightly down with a soft, wistful, hurt expression as he lets out a long sigh; a few faint reddish bruise-like marks show on his cheek; chandeliers and guests blurred behind him. Chest-up close-up.",
+      "tags": "solo, close-up, upper body, looking down, sad, wistful, sigh, faint bruise on cheek, banquet hall, chandelier, bokeh"
+    }
+  ],
+  "providers": {
+    "aihorde": {
+      "parallel": 4,
+      "models": [
+        "Nova Flat XL",
+        "Anima-Turbo-v1.1",
+        "Z-Image-Turbo",
+        "Krea2-Turbo_fp8"
+      ]
+    },
+    "pollinations": {},
+    "hfspace": {
+      "space": "black-forest-labs/FLUX.2-klein-4B"
+    },
+    "cloudflare": {}
+  },
+  "browser": [
+    {
+      "id": "puter-nano-banana",
+      "kind": "puter",
+      "label": "Nano Banana 3 (Puter)",
+      "model": "gemini-nano-banana-3",
+      "provider": "gemini",
+      "refs": "multi",
+      "cents": 3.5
+    },
+    {
+      "id": "puter-seedream",
+      "kind": "puter",
+      "label": "Seedream 5 Flash (Puter)",
+      "model": "dola-seedream-5-0-flash-260915",
+      "provider": "byteplus",
+      "refs": "multi",
+      "cents": 1.8
+    },
+    {
+      "id": "puter-flux2-klein",
+      "kind": "puter",
+      "label": "FLUX.2 klein, Cloudflare wala model (Puter)",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "provider": "cloudflare",
+      "refs": "composite",
+      "cents": 0.12
+    },
+    {
+      "id": "hf-flux2-klein",
+      "kind": "hf",
+      "label": "FLUX.2 klein (Hugging Face)",
+      "space": "https://black-forest-labs-flux-2-klein-4b.hf.space",
+      "refs": "multi"
+    },
+    {
+      "id": "horde-nova-flat-xl",
+      "kind": "horde",
+      "label": "AI Horde: Nova Flat XL",
+      "model": "Nova Flat XL"
+    },
+    {
+      "id": "horde-anima-turbo",
+      "kind": "horde",
+      "label": "AI Horde: Anima Turbo",
+      "model": "Anima-Turbo-v1.1"
+    },
+    {
+      "id": "horde-z-image-turbo",
+      "kind": "horde",
+      "label": "AI Horde: Z-Image Turbo",
+      "model": "Z-Image-Turbo"
+    },
+    {
+      "id": "horde-krea2-turbo",
+      "kind": "horde",
+      "label": "AI Horde: Krea2 Turbo",
+      "model": "Krea2-Turbo_fp8"
+    },
+    {
+      "id": "pollinations",
+      "kind": "pollinations",
+      "label": "Pollinations (bina key)"
+    }
+  ]
+}
