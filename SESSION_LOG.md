@@ -489,3 +489,7 @@ Reply: CH119 s01-s50 (50 JPEGs, 7.3MB) uploaded to Drive chapter-119 folder 1Czm
 ### NakliWaaris-ACF9C21B9922
 User: "120 bhi krdo upload" + "Retry failed"
 Reply: CH120 s01-s50 (50 JPEGs, 8.5MB) uploaded to Drive chapter-120 folder 142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO, 50/50 success. Merge upload rate-limit hit mid-way (S30-S36 block) - retried after cooldowns with paced 6-8 file bursts, all succeeded. Verified via list_files: 54 files = 50 images ch120_s01-s50.jpg (contiguous, image/jpeg) + 4 original source files untouched. Folder: https://drive.google.com/drive/folders/142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue" (Chapter 121 S01-S10)
+Reply: CH121 batch 1 = S01-S10 generated (10/10 files, 1376x768 JPEG, QA pass). Beats+preproduction downloaded from Drive folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9; title "Vemn Ka Jhooth Pakda Gaya, Chehra Phat!". Note: local git history had rewound to base 0d4c813 between turns - realigned via fetch+reset to origin/a1e8ef1 (no work lost). S03/S04/S09 marked CONSTRAINT-RETRY pending (extra-people/mic-prop violations) - regenerate first next continue.
