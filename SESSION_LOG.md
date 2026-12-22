@@ -581,3 +581,7 @@ Reply: CH124 batch 3 = S21-S29 (9/10; s25 moderation retry passed). S30 pending 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue, 26 mai 3 hands dikh rahe hai retry kro fix"
 Reply: S26 regenerated with 2-hand fix (user-directed overwrite). S30 retried (2 moderation blocks, soft wording passed). S31-S37 done. S38 pending first next continue. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 5 = S38-S46 (s41 moderation retry passed). S47 pending first next continue. Through S46/50. Committed + pushed.
