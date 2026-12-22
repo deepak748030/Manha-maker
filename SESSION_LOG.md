@@ -609,3 +609,7 @@ Reply: CH125 batch 3 = S21-S30 (Xun parchi demolition arc). Through S30/50. Comm
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH125 batch 4 = S31-S40 (Hook-Soul Needle reveal). Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 5 = S41-S50 (4/4... 10/10). CHAPTER 125 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
