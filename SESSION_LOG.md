@@ -549,3 +549,7 @@ Reply: CH122 Drive upload verified COMPLETE — 54 files (50 scenes + 4 sources)
 ### NakliWaaris-ACF9C21B9922
 User: "Start chapters 123"
 Reply: CH123 batch 1 = S01-S10 (10/10). Accidental ch122_s01 dup upload trashed. Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH123 batch 2 = S11-S20 (10/10). Through S20/50. Committed + pushed.
