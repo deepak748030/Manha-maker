@@ -613,3 +613,7 @@ Reply: CH125 batch 4 = S31-S40 (Hook-Soul Needle reveal). Through S40/50. Commit
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH125 batch 5 = S41-S50 (4/4... 10/10). CHAPTER 125 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue and upload on drive"
+Reply: CH125 upload verified 54/54 (50+4). CH126 batch 1 = S01-S10 (new location: Su drawing room, shaam; parents fight arc). Committed + pushed.
