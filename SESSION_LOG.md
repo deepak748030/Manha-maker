@@ -537,3 +537,7 @@ Reply: CH122 batch 4 = S30-S39 (10/10). gu_tianwei first appearance (registered,
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH122 batch 5 = S40-S49 (10/10). gu_qingwan first appearance (registered). Title moment S48 (minimal blood-speck override). Through S49/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue and upload on drive 25-25 batches chapter 122"
+Reply: S50 generated → CH122 COMPLETE 50/50. Drive upload batch 1 (s01-s25) started. Commits + push done.
