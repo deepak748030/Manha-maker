@@ -533,3 +533,7 @@ Reply: CH122 batch 3 = S20 retry + S21-S29 (10/10). Through S29/50. Committed + 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH122 batch 4 = S30-S39 (10/10). gu_tianwei first appearance (registered, anchors inspected). Through S39/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 batch 5 = S40-S49 (10/10). gu_qingwan first appearance (registered). Title moment S48 (minimal blood-speck override). Through S49/50. Committed + pushed.
