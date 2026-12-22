@@ -35,14 +35,56 @@
   .box.ok { padding: 0; }
   .box.bad { color: #ff9b9b; }
   figcaption { font-size: 12px; color: #a9abb8; margin-top: 3px; }
+  [hidden] { display: none !important; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+  nav button { background: #262936; color: #a9abb8; }
+  nav button[aria-selected=true] { background: #4f8cff; color: #fff; }
+  /* websites tab */
+  main.wide { max-width: none; }
+  .ws-cols { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 14px; align-items: start; }
+  @media (max-width: 999px) { .ws-cols { grid-template-columns: minmax(0, 1fr); } }
+  #sitesView button { padding: 8px 11px; font-size: 13px; background: #3a3d4a; color: #ececf1; }
+  #sitesView button.primary { background: #4f8cff; color: #fff; }
+  #sitesView label { display: inline-block; font-weight: 400; font-size: 13px; margin: 0 10px 6px 0; }
+  #sitesView input[type=checkbox] { width: auto; margin: 0 4px 0 0; padding: 0; }
+  .ws-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .ws-small { color: #a9abb8; font-size: 12px; margin-bottom: 6px; }
+  .warn { color: #ffd166; }
+  #ws-scenes { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; margin-bottom: 8px; }
+  @media (max-width: 999px) { #ws-scenes { grid-template-columns: repeat(auto-fill, minmax(27px, 1fr)); } }
+  #sitesView #ws-scenes button { padding: 4px 0; font-weight: 500; font-size: 12px; }
+  #sitesView #ws-scenes button.done { background: #1f6f43; }
+  #sitesView #ws-scenes button.current { outline: 2px solid #ffd166; }
+  #ws-refs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  #ws-refs a { font-size: 11px; text-align: center; text-decoration: none; }
+  #ws-refs img { display: block; height: 72px; border-radius: 8px; }
+  #ws-prompt { width: 100%; font: 13px/1.4 system-ui, sans-serif; padding: 8px; border-radius: 10px;
+               border: 1px solid #3a3d4a; background: #1d1f27; color: #ececf1; margin-bottom: 6px; }
+  #ws-drop { border: 2px dashed #4a4e60; border-radius: 12px; padding: 10px; text-align: center; color: #a9abb8;
+             font-size: 13px; }
+  #ws-drop:focus, body.over #ws-drop { border-color: #4f8cff; color: #ececf1; outline: none; }
+  #ws-message { color: #ffd166; font-size: 13px; min-height: 1.4em; margin: 4px 0; }
+  #ws-preview img { display: block; max-width: 100%; max-height: 180px; border-radius: 8px; }
+  #ws-site { flex: 1 1 220px; width: auto; min-width: 0; margin: 0; padding: 8px; }
+  #ws-frame, #ws-auto { width: 100%; height: calc(100vh - 170px); min-height: 540px; border: 1px solid #3a3d4a;
+                        border-radius: 10px; }
+  #ws-frame { display: block; background: #fff; }
+  #ws-auto { display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center;
+             text-align: center; padding: 16px; }
+  summary { cursor: pointer; font-size: 13px; margin-bottom: 6px; }
 </style>
 </head>
 <body>
 <main>
   <h1 id="title">Manha Image Lab</h1>
+  <nav>
+    <button id="tab-auto" aria-selected="true">⚡ Auto (Start)</button>
+    <button id="tab-sites" aria-selected="false">🌐 Websites (isi page mein)</button>
+  </nav>
+  <section id="autoView">
   <p class="sub">Neeche se koi bhi AI chuno aur <b>▶ Start</b> dabao: usi se saari images banengi (bina login) aur seedha
     workspace mein save hongi. Chalte waqt tab khula rakho, screen sleep mat hone do.
-    <a href="" target="_blank" rel="noopener">Naye tab mein kholo ↗</a><br><a href="sites">🌐 Websites mode (110 no-login sites: prompt copy karke site par banao) →</a></p>
+    <a href="" target="_blank" rel="noopener">Poora lab alag tab mein ↗</a></p>
   <label for="search" id="searchLabel">AI dhundo</label>
   <input id="search" type="search" placeholder="jaise: anima, nova, comic, ink…" autocomplete="off">
   <select id="model" aria-label="AI model chuno"></select>
@@ -56,6 +98,63 @@
   <div id="message"></div>
   <div id="others"></div>
   <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="sitesView" hidden>
+    <div class="ws-small" id="ws-summary"></div>
+    <div class="ws-cols">
+      <div>
+        <div class="ws-row">
+          <button id="ws-prevScene" aria-label="pichla scene">◀</button>
+          <b id="ws-title">Scene</b>
+          <button id="ws-nextScene" aria-label="agla scene">▶</button>
+          <span class="ws-small" id="ws-progress"></span>
+        </div>
+        <div id="ws-scenes"></div>
+        <div id="ws-refs"></div>
+        <label><input type="checkbox" id="ws-useRef">Main reference image site par upload karunga</label>
+        <textarea id="ws-prompt" rows="4" readonly aria-label="Scene prompt"></textarea>
+        <div class="ws-row">
+          <button id="ws-copy" class="primary">📋 Prompt copy</button>
+          <button id="ws-copyNegative">Negative copy</button>
+          <span class="ws-small" id="ws-length"></span>
+        </div>
+        <div id="ws-drop" tabindex="0">Bani image yahan do: drag karke chhodo, ya yahan click karke <b>Ctrl+V</b>, ya
+          <button id="ws-pick">file chuno</button>
+          <input type="file" id="ws-file" accept="image/*" hidden></div>
+        <div id="ws-message"></div>
+        <figure id="ws-preview" hidden><img id="ws-previewImage" alt="saved image"><figcaption id="ws-previewText"></figcaption></figure>
+      </div>
+      <div>
+        <div class="ws-row">
+          <select id="ws-site" aria-label="website chuno"></select>
+          <button id="ws-prev" aria-label="pichli site">◀</button>
+          <button id="ws-next">Agli site ▶</button>
+          <button id="ws-ok">✅ chali</button>
+          <button id="ws-bad">❌ nahi chali</button>
+          <button id="ws-copy2" class="primary">📋 Prompt copy</button>
+        </div>
+        <details>
+          <summary>Filter aur search · <span id="ws-count"></span></summary>
+          <input id="ws-search" type="search" placeholder="site ya model: flux, z-image, anime…" aria-label="site dhundo">
+          <label><input type="checkbox" id="ws-onlyBig" checked>sirf unlimited / high</label>
+          <label><input type="checkbox" id="ws-noQueue" checked>queue wale chhupao</label>
+          <label><input type="checkbox" id="ws-onlyRef">reference upload wale</label>
+          <label><input type="checkbox" id="ws-noBad" checked>"nahi chali" chhupao</label>
+        </details>
+        <div class="ws-small" id="ws-info"></div>
+        <iframe id="ws-frame" title="chuni hui website" referrerpolicy="no-referrer" allow="clipboard-write"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-modals"></iframe>
+        <div id="ws-auto" hidden>
+          <div>Ye service seedha judi hui hai: isse <b>▶ Start</b> dabane par saari images khud banti hain.</div>
+          <button id="ws-openAuto" class="primary">⚡ Auto tab mein kholo</button>
+        </div>
+        <div class="ws-small" id="ws-fallback">Upar box khali hai ya "refused to connect" likha hai? Us site ne kisi bhi page
+          ke andar khulna band kiya hai: <b>❌ nahi chali</b> dabao, agli aa jayegi.
+          (<a id="ws-external" href="" target="_blank" rel="noopener noreferrer">sirf zaroorat ho to alag tab mein ↗</a>)</div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <script>
@@ -82,6 +181,26 @@ const $ = sel => document.querySelector(sel);
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const secondsSince = start => Math.round((Date.now() - start) / 1000);
 const route = id => state.routes.find(r => r.id === id);
+
+/* ---------- tabs: Auto (Start) and Websites (web_sites.js) ---------- */
+function showTab(name) {
+  for (const tab of ['auto', 'sites']) {
+    $(`#${tab}View`).hidden = tab !== name;
+    $(`#tab-${tab}`).setAttribute('aria-selected', String(tab === name));
+  }
+  $('main').classList.toggle('wide', name === 'sites');
+  try { localStorage.setItem('manha-tab', name); } catch { /* private mode */ }
+  window.dispatchEvent(new CustomEvent('manha-tab', { detail: name }));
+}
+
+window.openAuto = id => {  // the Websites tab hands services with an API back to Start
+  showTab('auto');
+  if (!state?.routes.some(r => r.id === id)) return;
+  $('#search').value = '';
+  selected = id;
+  fillPicker();
+  select(id);
+};
 
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
@@ -228,7 +347,7 @@ async function blobFrom(url) {
 
 async function save(run, task, blob, started, extra = {}) {
   const query = new URLSearchParams({ route: run.route.id, scene: task.scene, seconds: secondsSince(started), ...extra });
-  const response = await fetch('save?' + query, { method: 'POST', body: blob });
+  const response = await fetch('save?' + query, { method: 'POST', headers: { 'X-Manha': '1' }, body: blob });
   const out = await response.json();
   if (!response.ok) throw new Error('save: ' + out.error);
   task.done = true;
@@ -241,7 +360,7 @@ async function fail(run, task, error) {
   const text = String(errorText(error)).slice(0, 500);
   setTask(task, 'fail: ' + text, true);
   const query = new URLSearchParams({ route: run.route.id, scene: task.scene });
-  await fetch('fail?' + query, { method: 'POST', body: text });
+  await fetch('fail?' + query, { method: 'POST', headers: { 'X-Manha': '1' }, body: text });
   return text;
 }
 
@@ -471,6 +590,8 @@ async function start(id) {
   if (selected === id) $('#message').textContent = message;
 }
 
+$('#tab-auto').addEventListener('click', () => showTab('auto'));
+$('#tab-sites').addEventListener('click', () => showTab('sites'));
 $('#start').addEventListener('click', () => start(selected));
 $('#stop').addEventListener('click', () => {
   const run = runs.get(selected);
@@ -497,6 +618,11 @@ async function load() {
 }
 
 load().catch(error => { $('#message').textContent = 'State load nahi hua: ' + errorText(error); });
+
+let firstTab = null;
+try { firstTab = localStorage.getItem('manha-tab'); } catch { /* private mode */ }
+showTab(location.pathname.endsWith('/sites') || firstTab === 'sites' ? 'sites' : 'auto');
 </script>
+<script type="module" src="sites.js"></script>
 </body>
 </html>

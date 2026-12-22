@@ -7,8 +7,9 @@ The job file lists the selectable options ("browser") and the scenes.
 
   python tools/web_gen_server.py --port 8000 --job jobs/ch120.json
 
-/sites is the manual mode for websites that have no API: the page hands out each scene's prompt
-and reference art, the user generates on the site, then drops the image back into the scene.
+The Websites tab (/sites, tools/web_sites.js) is for websites that have no API: each one opens in a
+frame inside the page with the scene's prompt and reference art; the user generates there and drops
+the image back into the scene.
 """
 import argparse
 import json
@@ -21,7 +22,7 @@ from PIL import Image
 import web_gen as W
 
 PAGE = W.ROOT / 'tools/web_gen_page.html'
-SITE_PAGE = W.ROOT / 'tools/web_sites_page.html'
+SITE_SCRIPT = W.ROOT / 'tools/web_sites.js'
 SITES = W.ROOT / 'tools/image_sites.psv'
 SITE_STATUS = W.WG / 'site_status.json'  # which websites worked for the user
 SITE_FIELDS = ('domain', 'url', 'login', 'volume', 'limit', 'models', 'ref', 'per_prompt', 'checked', 'note', 'queue')
@@ -168,10 +169,10 @@ class Handler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path.strip('/')
         parts = path.split('/')
         j = job()
-        if path in ('', 'index.html'):
+        if path in ('', 'index.html', 'sites'):
             return self.reply(200, PAGE.read_bytes(), 'text/html; charset=utf-8')
-        if path == 'sites':
-            return self.reply(200, SITE_PAGE.read_bytes(), 'text/html; charset=utf-8')
+        if path == 'sites.js':
+            return self.reply(200, SITE_SCRIPT.read_bytes(), 'text/javascript; charset=utf-8')
         if path == 'api/sites':
             return self.reply(200, sites_state())
         if path == 'api/state':
@@ -227,6 +228,10 @@ class Handler(BaseHTTPRequestHandler):
         return self.reply(200, {'ok': True, 'image': f"img/{MANUAL}/{scene['id']}.jpg", 'size': size})
 
     def do_POST(self):
+        # The Websites tab frames third-party pages. A custom header cannot be sent cross-site without a
+        # CORS preflight (which this server never approves), so they cannot post images or marks here.
+        if self.headers.get('X-Manha') != '1':
+            return self.reply(403, {'error': 'missing X-Manha header'})
         url = urlparse(self.path)
         query = {k: v[0] for k, v in parse_qs(url.query).items()}
         if url.path.strip('/') in ('save-site', 'site-status'):

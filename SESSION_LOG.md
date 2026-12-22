@@ -473,3 +473,7 @@ Reply: `web_gen/jobs/ch120.json` (ch120_anima.json ka naya naam) mein 59 options
 ### NakliWaaris-22838E0130D5
 User: "100 aisi websites jo bina login, bina queue, unlimited ya high-volume image banati hon, sab connect karke sahi se banao".
 Reply: `tools/image_sites.psv` mein 110 alag no-login sites; inmein sirf 26 aisi jinka page padha gaya aur jo unlimited/high bina queue ka dawa karti hain (28 dawe wali; 100 nahi milin). Image banakar test sirf Pollinations aur AI Horde par (Horde mein queue hai). Sites ke paas API nahi, isliye naya page `/sites` (prompt copy + site kholo + bani image drop karke save, reference art, filters, chali/nahi chali marks). Image Lab (`/`) waisa hi. Headless test pass; asli image kisi website par abhi nahi bani.
+
+### NakliWaaris-22838E0130D5
+User: "Nhi isi mai integrate krdo new tab pe nhi" (websites naye tab mein nahi, isi page ke andar).
+Reply: Image Lab mein ab do tab hain: Auto (Start) aur Websites. Har website page ke andar frame mein khulti hai (popup aur top-redirect blocked); prompt copy, reference art aur image-drop usi screen par; chali/nahi chali marks. Purana `/sites` page hata diya (`tools/web_sites.js`). Kaun si site frame mein khulne deti hai ye sandbox se check nahi ho saka. Nakli sites aur mocked Auto services ke saath headless tests pass; asli website ya image abhi test nahi hui.
