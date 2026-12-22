@@ -545,3 +545,7 @@ Reply: S50 generated → CH122 COMPLETE 50/50. Drive upload batch 1 (s01-s25) st
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH122 Drive upload verified COMPLETE — 54 files (50 scenes + 4 sources) in folder 1gWpDX8Hm0SwsSahEwNe5A5de4XPD3x6c. CH122 fully done (render 50/50 + upload). Next: CH123.
+
+### NakliWaaris-ACF9C21B9922
+User: "Start chapters 123"
+Reply: CH123 batch 1 = S01-S10 (10/10). Accidental ch122_s01 dup upload trashed. Through S10/50. Committed + pushed.
