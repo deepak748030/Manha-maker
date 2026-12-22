@@ -617,3 +617,7 @@ Reply: CH125 batch 5 = S41-S50 (4/4... 10/10). CHAPTER 125 COMPLETE 50/50. Commi
 ### NakliWaaris-ACF9C21B9922
 User: "Continue and upload on drive"
 Reply: CH125 upload verified 54/54 (50+4). CH126 batch 1 = S01-S10 (new location: Su drawing room, shaam; parents fight arc). Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 2 = S11-S20 (mystery-man arc + su_xinrou registered entry). Through S20/50. Committed + pushed.
