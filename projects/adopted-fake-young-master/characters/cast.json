@@ -1,6 +1,33 @@
 {
   "basis": "Working continuity, not verified genealogy. Chapter 63 reader https://www.shuhaige.net/362440/125414819.html and chapter 56 https://www.shuhaige.net/362440/125414807_2.html. Visual matches provisional until user confirms. No biological relationship implied by adoptive titles.",
   "cast": {
+    "ch119_office_master": {
+      "name": "Young Master (119 office)",
+      "relation": "Chapter 119 office report; personal name not confirmed in scene",
+      "look": "Late twenties; slim, fair cool skin, oval face, dark almond eyes, clean shaven, black hair brushed back, navy suit and pale blue open-collar shirt, no accessories.",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "621e425075a24ff6a5402d24c5aeef7f767a1e1da5a9775f941622062929807f"
+      }
+    },
+    "ch119_messenger": {
+      "name": "Messenger (119 office)",
+      "relation": "Chapter 119 office report; personal name not confirmed in scene",
+      "look": "Mid-thirties; average build, warm medium skin, soft square clean-shaven face, dark eyes, short black fringe, dark gray suit, cream shirt and muted burgundy tie.",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "77bbc8a5260b3f02db0a8e7437da27cfa78f8d8aa114cab64fbee7a25af80347"
+      }
+    },
+    "bao_ge": {
+      "name": "Bao Ge (豹哥)",
+      "relation": "Leader of the crew that enters the Chapter 119 tavern",
+      "look": "Stern adult East Asian man, early forties in the production design; angular clean-shaven face, deep-set dark eyes, straight strong brows, short side-parted black hair, warm medium complexion, lean broad shoulders, long charcoal coat over a black stand-collar shirt, no accessories.",
+      "status": "provisional",
+      "anchors": {
+        "v01/close.png": "632c5ee3ce3d2a212110e63f9c0f32ede2e9f7c70411ee8539e344ce763f48c0"
+      }
+    },
     "su_xun": {
       "name": "Su Xun · शॉन",
       "relation": "MC, adopted into Su family",
