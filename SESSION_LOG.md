@@ -505,3 +505,7 @@ Reply: S18-S27 generated (10/10 files); per operator instruction agent QA skippe
 ### NakliWaaris-ACF9C21B9922
 User: "Continue next 10, QA na karo mai manually dekh lunga"
 Reply: S28-S37 generated (10/10, s30 path-typo fixed by move). Agent QA skipped per operator. CH121 through S37/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: S38-S47 generated (10/10) incl. climax "chehra phat" fall block, strictly non-graphic. CH121 through S47/50. Next: S48-S50 chapter close-out. Committed + pushed.
