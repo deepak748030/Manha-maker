@@ -597,3 +597,7 @@ Reply: CH124 upload verified 54/54 (50 scenes + 4 sources). CH124 fully done. Ne
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH125 batch 1 = S01-S10 (ward aftermath, Xun entrance arc). Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 2 = S11-S20 (Gu family arc). Through S20/50. Committed + pushed.
