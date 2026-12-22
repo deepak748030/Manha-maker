@@ -1,0 +1,32 @@
+{
+ "a_b01_backstage__hf-flux2-klein": {
+  "status": "ok",
+  "model": "hf-flux2-klein",
+  "size": "1024x576",
+  "seconds": 33,
+  "worker": null,
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/hf-flux2-klein/a_b01_backstage.jpg"
+ },
+ "b_b15_hotel_door__hf-flux2-klein": {
+  "status": "ok",
+  "model": "hf-flux2-klein",
+  "size": "1024x576",
+  "seconds": 23,
+  "worker": null,
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/hf-flux2-klein/b_b15_hotel_door.jpg"
+ },
+ "c_b27_stage_speech__hf-flux2-klein": {
+  "status": "ok",
+  "model": "hf-flux2-klein",
+  "size": "1024x576",
+  "seconds": 19,
+  "worker": null,
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/hf-flux2-klein/c_b27_stage_speech.jpg"
+ },
+ "d_b50_wen_close__hf-flux2-klein": {
+  "status": "error",
+  "model": "hf-flux2-klein",
+  "error": "You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens",
+  "at": "2026-12-22 09:38:36"
+ }
+}

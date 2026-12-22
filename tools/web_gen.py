@@ -124,6 +124,13 @@ def prompt_for(job, scene, style, with_refs=False):
     return text
 
 
+def written_prompt(job, scene):
+    """Hand-written scene prompt: tag prefix, then sentences; {char_id} expands to that character's look."""
+    looks = {key: char['nl'] for key, char in job['characters'].items()}
+    return (f"{job['prompt_prefix']}, {scene['count']}. {scene['prompt'].format(**looks)} "
+            f"{job['style_nl']} ### {job['negative']}")
+
+
 def build_tasks(job, provider, cfg):
     tasks = []
     models = cfg.get('models') or [provider]
@@ -172,9 +179,12 @@ def horde_headers():
 def horde_payload(job, task):
     settings = dict(HORDE_MODELS[task['model']])
     style, extra = settings.pop('style'), settings.pop('extra', '')
-    prompt = prompt_for(job, task['scene'], style)
-    if extra:
-        prompt = f'{extra}, {prompt}'
+    if 'prompt' in task['scene']:  # binds each look to a position, so attributes do not bleed
+        prompt = written_prompt(job, task['scene'])
+    else:
+        prompt = prompt_for(job, task['scene'], style)
+        if extra:
+            prompt = f'{extra}, {prompt}'
     payload = dict(
         prompt=prompt,
         params=dict(width=int(job['width']), height=int(job['height']), n=1, seed=str(task['seed']), **settings),

@@ -1,0 +1,34 @@
+{
+ "a_b01_backstage__horde-anima-turbo": {
+  "status": "ok",
+  "model": "Anima-Turbo-v1.1",
+  "size": "1344x768",
+  "seconds": 20,
+  "worker": "Wanabeelee 4090N",
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/horde-anima-turbo/a_b01_backstage.jpg"
+ },
+ "b_b15_hotel_door__horde-anima-turbo": {
+  "status": "ok",
+  "model": "Anima-Turbo-v1.1",
+  "size": "1344x768",
+  "seconds": 21,
+  "worker": "Wanabeelee 4090N",
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/horde-anima-turbo/b_b15_hotel_door.jpg"
+ },
+ "c_b27_stage_speech__horde-anima-turbo": {
+  "status": "ok",
+  "model": "Anima-Turbo-v1.1",
+  "size": "1344x768",
+  "seconds": 21,
+  "worker": "Wanabeelee 4090N",
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/horde-anima-turbo/c_b27_stage_speech.jpg"
+ },
+ "d_b50_wen_close__horde-anima-turbo": {
+  "status": "ok",
+  "model": "Anima-Turbo-v1.1",
+  "size": "1344x768",
+  "seconds": 22,
+  "worker": "Wanabeelee 4090N",
+  "file": "projects/adopted-fake-young-master/web_gen/compare01/horde-anima-turbo/d_b50_wen_close.jpg"
+ }
+}

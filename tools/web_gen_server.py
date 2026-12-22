@@ -43,7 +43,8 @@ def composite_png(j, scene):
 
 
 def task_for(j, route, index, scene):
-    task = dict(key=f"{scene['id']}__{route['id']}", scene=scene['id'], seed=int(j.get('seed', 1)) + index,
+    seed = int(scene.get('seed') or int(j.get('seed', 1)) + index)  # per-scene seed = re-roll
+    task = dict(key=f"{scene['id']}__{route['id']}", scene=scene['id'], seed=seed,
                 refs=[f"ref/{c}.png" for c in scene['chars']])
     kind = route['kind']
     if kind == 'horde':
@@ -78,7 +79,7 @@ def state():
             task['error'] = None if done else last.get('error')
             tasks.append(task)
         routes.append(dict(route, tasks=tasks))
-    return dict(job=j['job'], width=j['width'], height=j['height'],
+    return dict(job=j['job'], title=j.get('title'), width=j['width'], height=j['height'],
                 scenes=[s['id'] for s in j['scenes']], routes=routes)
 
 
@@ -147,6 +148,7 @@ class Handler(BaseHTTPRequestHandler):
                 results.pop(key, None)
                 W.record(j, route['id'], results, key, status='ok', model=route.get('model', route['id']),
                          size=size, seconds=int(query.get('seconds') or 0), worker=query.get('worker') or None,
+                         seed=query.get('seed'),
                          file=str(target.relative_to(W.ROOT)))
                 return self.reply(200, {'ok': True, 'image': f"img/{route['id']}/{scene['id']}.jpg"})
             if action == 'fail':

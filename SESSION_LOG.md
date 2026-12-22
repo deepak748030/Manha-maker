@@ -461,3 +461,7 @@ Reply: CH116 "Tumhari Biwi Ko Kuch Ho Jaye, Hai Na?" CLOSED 50/50 (anchors+plan 
 ### NakliWaaris-22838E0130D5
 User: Arena generator ke bajaye image websites se manhua images banao (ch120, kam se kam 30-40) ... "Saari se banbaao fir campare Krna kiska best hai"
 Reply: compare test ready, abhi koi image nahi bani. 4 ch120 beats (b01, b15, b27, b50) x 9 routes (Puter: Nano Banana 3 / Seedream 5 Flash / FLUX.2 klein; HF FLUX.2 klein; AI Horde x4; Pollinations) browser page se: tools/web_gen_server.py + web_gen_page.html (preview "Manha Image Lab"). Outputs web_gen/compare01/<route>/ (gitignored). GitHub App ke paas `workflows` permission nahi, isliye Actions workflow push nahi hua; optional template tools/web-image-gen.workflow.yml. Cloudflare direct (4 refs) pending: workflow file + CF secrets chahiye.
+
+### NakliWaaris-22838E0130D5
+User: compare images ban gayi ("ho gaya"), phir: "AI Horde: Anima Turbo ye wala use karke sirf wahi ki 50 images generate karo" (free, bina login, Puter nahi).
+Reply: Ch120 b01-b50 ka job `web_gen/jobs/ch120_anima.json` (50 likhe hue prompts, character ke kapde/baal position ke saath bandhe; sirf horde-anima-turbo). Page: Puter hata, 4 parallel, fail par 1 auto-retry. Headless test (fake Horde) 50/50. Asli images abhi user ke browser se banni baaki; output `web_gen/ch120_anima/horde-anima-turbo/` (gitignored). Text-only model, chehre/kapde drift ho sakte hain.
