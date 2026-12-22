@@ -485,3 +485,7 @@ Reply: CH118 s01-s50 (50 JPEGs, 7.7MB) uploaded to Drive chapter-118 folder 18LE
 ### NakliWaaris-ACF9C21B9922
 User: "119 bhi krdo upload"
 Reply: CH119 s01-s50 (50 JPEGs, 7.3MB) uploaded to Drive chapter-119 folder 1CzmD3-yZm0gbpJbuTnl-B9bq905WjwUc in 25-25 batches via upload_file, 50/50 success, zero failures. Verified via list_files: 54 files = 50 images ch119_s01-s50.jpg (contiguous, image/jpeg) + 4 original source files untouched. Same operator override of the no-Drive-upload note rule as ch118. Folder: https://drive.google.com/drive/folders/1CzmD3-yZm0gbpJbuTnl-B9bq905WjwUc.
+
+### NakliWaaris-ACF9C21B9922
+User: "120 bhi krdo upload" + "Retry failed"
+Reply: CH120 s01-s50 (50 JPEGs, 8.5MB) uploaded to Drive chapter-120 folder 142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO, 50/50 success. Merge upload rate-limit hit mid-way (S30-S36 block) - retried after cooldowns with paced 6-8 file bursts, all succeeded. Verified via list_files: 54 files = 50 images ch120_s01-s50.jpg (contiguous, image/jpeg) + 4 original source files untouched. Folder: https://drive.google.com/drive/folders/142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO
