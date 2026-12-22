@@ -573,3 +573,7 @@ Reply: CH123 upload verified 50/50 (sources pre-existing = 54 total). CH124 batc
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH124 batch 2 = S11-S20 (10/10). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 3 = S21-S29 (9/10; s25 moderation retry passed). S30 pending first next continue. Through S29/50. Committed + pushed.
