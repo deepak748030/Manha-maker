@@ -665,3 +665,7 @@ Reply: S50 generated -> CH127 COMPLETE (50/50). Upload pending user ask. Bainian
 ### NakliWaaris-ACF9C21B9922
 User: "Upload kardo ye chapter on drive"
 Reply: CH127 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 127 fully delivered.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH128 batch 1 = S01-S10 (Bainian-Muyan morning interrogation). Through S10/50. Committed + pushed.
