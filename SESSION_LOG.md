@@ -729,3 +729,7 @@ Reply: liu_zhichuang registered in cast.json. CH129 upload started. Rate-limit -
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "Upload kardo derive pe aur jo mota chracter aaya hai usko character mai add kar dena repo mai upload mai agr rate limit aa jaaye to question puch lena continue karna hai yes or no"
 Reply: liu_zhichuang registered (cast.json + originals). CH129 uploaded 50/50, verified 54/54, zero rate limits. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — CH130 start karo"
+Reply: CH130 batch 1 = S01-S10 generated (red Xiuhe wedding arc). Through S10/50. Question asked.
