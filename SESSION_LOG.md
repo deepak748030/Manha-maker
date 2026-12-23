@@ -756,3 +756,7 @@ Reply: S48-S50 generated -> CH130 + SERIES 121-130 RENDER COMPLETE (500/500). Ru
 
 ### NakliWaaris-ACF9C21B9922
 CH130 uploaded 50/50 + verified 54/54 (zero rate limits). SERIES 121-130 FULLY DELIVERED (500 scenes). Asked user for new chapter Drive link.
+
+### NakliWaaris-ACF9C21B9922
+User: new chapter links CH131-135 + rules reaffirmed (continuity, register-always, repo-char-check, push-always, end-question always)
+Reply: CH131 b1 = S01-S10 (Xun x Muyan night arc). Through S10/50. Question asked.
