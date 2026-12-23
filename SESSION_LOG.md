@@ -661,3 +661,7 @@ Reply: ch127_s40 regenerated (borderless+direction). CH127 batch 5 = S41-S49 (ne
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: S50 generated -> CH127 COMPLETE (50/50). Upload pending user ask. Bainian restriction verdict still awaited.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload kardo ye chapter on drive"
+Reply: CH127 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 127 fully delivered.
