@@ -709,3 +709,7 @@ Reply: CH129 batch 2 = S11-S20 (dusty temple hall, Vemn=wen mentioned-only). Thr
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "S06,and yes"
 Reply: s06 regenerated (anatomy fix). S21-S29 (godown arc — su_wen on-screen). CH129 through S29/50. s30 pending first. Asked question.
+
+### NakliWaaris-ACF9C21B9922
+User: "S06,s24 regenerate kro and 6 mai hand e dikh rahe hai and 24 mai jo 2 character dikh rahe hai same hair and body clothes lag rahe hai 2 same kaise hai fix karo and yes aage generate karo and all images prorly sahi se blend karo scene and background scene ke hisaab se kyoki abhi aisa lag raha scene and chacter alag alag ho / Question bhi bhejte rehna aage se same"
+Reply: NEW BLEND RULE logged. s06 (hand fix) + s24 (dup-char fix) regenerated. S30-S37 generated (andhera-bol-pada twist). Through S37/50. Question asked.
