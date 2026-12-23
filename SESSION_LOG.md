@@ -669,3 +669,7 @@ Reply: CH127 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH128 batch 1 = S01-S10 (Bainian-Muyan morning interrogation). Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue ,3,9,5, regenerate karo fix karo"
+Reply: s03/s05/s09 regenerated (borderless+identity fix); S11-S17 generated. CH128 through S17/50. Committed + pushed.
