@@ -246,6 +246,14 @@
       "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
       "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
       "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
+    },
+    "liu_zhichuang": {
+      "name": "Liu Zhichuang",
+      "relation": "Tang family driver's son; Shuyu's forced groom (ch129+)",
+      "status": "scene-specific, beats-derived look (no anchors yet)",
+      "look": "Young man, VERY fat/chubby build, enormously round fleshy face, tiny squinting eyes, double chin, bulbous nose, huge soft body; plain simple dark clothes (driver's-son household). Nicknamed 'moti suar' by Shuyu.",
+      "restriction": "No approved anchor images; describe from this look only. First appearance ch129 b42/b47-b50.",
+      "anchors": {}
     }
   },
   "chapter63_keys": {
