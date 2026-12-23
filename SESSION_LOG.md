@@ -681,3 +681,7 @@ Reply: s17 regenerated (two-shot). S18-S26 with NEW RULES (multi-person mandator
 ### NakliWaaris-ACF9C21B9922
 User: "Continue , last image regenerate"
 Reply: s26 regenerated. S27-S30 (xun on-screen per beats; front.png anchor path fix). S31-S35 pending first next continue (5 cap slots lost to path errors).
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue,s26 again Regenerate  sahi se fix karo chracter and failed retry krna"
+Reply: s26 regenerated with explicit identity block; S31-S35 failed-retries done; S36-S39 generated. CH128 through S39/50. s40 pending first.
