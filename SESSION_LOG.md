@@ -772,3 +772,7 @@ Reply: CH131 b3 = S20-S27 (slapstick fight). s28+s29 pending (moderation+cap). T
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user) "Haan — generate karo"
 Reply: CH131 b4 = S28-S33+S35-S37 (mountains arc started). s34 pending (moderation+cap). Through S37/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Last ki 2 images mai background dekho fix kro and haaa"
+Reply: s36+s37 shadow-fix regens done (natural cast shadows). s38-s41 galat content (parse miss) — overwrite pending. s42-s44 real beats (qiming+xinlan wait arc). s34 pending. Question asked.
