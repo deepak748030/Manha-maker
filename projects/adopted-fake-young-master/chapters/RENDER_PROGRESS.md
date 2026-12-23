@@ -359,3 +359,7 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - Batch-1 regen prompts: morning s01 s02 s13 s14 s16 (2-char refs: xun front + muyan close + ch133_s50); evening s23 s24 s36 (3-char + ch133_s50); Tang s45 (5-ref proven set + "exactly 6 people, ONE master only, never duplicated").
 - **Fix batch-2 (user "haan") = s26 s27 s28 s29 s30 s31 s32 s33 s34 s35 ALL ✅ 10/10** — evening CANON SET-LOCK (plaid sofa+plaid blanket+limited background+night window). Note: workspace snapshot reset #3 hit mid-turn → recovered via git reset --hard origin (HEAD 2ccb60a), "Source image not found" errors did NOT consume gen cap.
 - Regenerated so far = 19 files (s01 s02 s13 s14 s16 s23 s24 s36 s45 + s26–s35). REMAINING regens: batch-3 = s05 s06 s09 s10 s15 s17 s19 s20 s21 s22; batch-4 = minor Tang s38 s41 s46 + re-read confirm ALL regenerated.
+## ✅ CH134 "Natak Se Bani Kareebi" FULLY DELIVERED (2026-12-23)
+- User: "Sb sahi hai drive pe upload krdo is chapter ko" → fix loop stopped (19 scenes improved: s01 s02 s13 s14 s16 s23 s24 s26–s36 s45), remaining minor set-drift scenes accepted by user.
+- **DRIVE UPLOAD COMPLETE: 50/50 scenes (ch134_s01–s50.jpg) → folder 15Oyw_7ZfWMypmV9_P8EWYwOJctVpl51u, VERIFIED 54 files (50 scenes + 4 docs), 7 bursts, 0 errors.**
+- CH131 ✅54, CH132 ✅54, CH133 ✅54 VERIFIED, **CH134 ✅54 DELIVERED**. Next: CH135 (Drive 1oKH-JgkBHPjqCsvw47yePTrS4MfmAaUN).
