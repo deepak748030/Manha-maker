@@ -741,3 +741,7 @@ Reply: Chengye anchor verified CLEAN-SHAVEN — s01+s10 regenerated (no moustach
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "Haa and more character ke clothes bar bar change nhi hone chahiye ye bhi yaad rakhna kisi ke bhi"
 Reply: WARDROBE CONTINUITY rule logged + active. S19-S27 generated (disownment bomb + shaadi-patra twist); s28 pending-first (tool fail + cap). Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH130 b4 = S28-S37 (begging arc). Through S37/50. Question asked.
