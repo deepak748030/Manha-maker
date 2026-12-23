@@ -649,3 +649,7 @@ Reply: CH127 batch 2 = S11-S20 (move-name terror, Qingxia tears, Wanqing memory)
 ### NakliWaaris-ACF9C21B9922
 User: "Continue, aur ye fix karo character face and body according to scene sahi angle and direction me dekhna chahiye na ki only saamne"
 Reply: Direction fix applied from CH127 batch 3 (poses/gaze angled per scene). S21-S30 done. Through S30/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH127 batch 4 = S31-S40 (direction-fix maintained). Through S40/50. Committed + pushed.
