@@ -254,6 +254,13 @@
       "look": "Young man, VERY fat/chubby build, enormously round fleshy face, tiny squinting eyes, double chin, bulbous nose, huge soft body; plain simple dark clothes (driver's-son household). Nicknamed 'moti suar' by Shuyu.",
       "restriction": "No approved anchor images; describe from this look only. First appearance ch129 b42/b47-b50.",
       "anchors": {}
+    },
+    "wushou_daoshi": {
+      "name": "wushou_daoshi",
+      "registered_in": "CH132",
+      "look": "elderly man 70s, long white beard+moustache, bushy white eyebrows, grey-white topknot, simple dark grey hanfu robe with white cloth belt, stern weathered face",
+      "wardrobe_lock": "dark grey hanfu robe + white belt (same always)",
+      "notes": "The true Master; mastermind of Su family rise plan; scolds qiming+xinlan"
     }
   },
   "chapter63_keys": {
