@@ -737,3 +737,7 @@ Reply: CH130 batch 1 = S01-S10 generated (red Xiuhe wedding arc). Through S10/50
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "Haa and 1-10 tk saari images check karo, 1st image mai jo character hai repo mai dekho fir match karo I think mustache nhi thi saari images verify karo and continue karo"
 Reply: Chengye anchor verified CLEAN-SHAVEN — s01+s10 regenerated (no moustache). All other S01-S10 chars match anchors. S11-S18 generated (toast/disownment). S19-S20 pending first. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Haa and more character ke clothes bar bar change nhi hone chahiye ye bhi yaad rakhna kisi ke bhi"
+Reply: WARDROBE CONTINUITY rule logged + active. S19-S27 generated (disownment bomb + shaadi-patra twist); s28 pending-first (tool fail + cap). Question asked.
