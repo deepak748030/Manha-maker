@@ -673,3 +673,7 @@ Reply: CH128 batch 1 = S01-S10 (Bainian-Muyan morning interrogation). Through S1
 ### NakliWaaris-ACF9C21B9922
 User: "Continue ,3,9,5, regenerate karo fix karo"
 Reply: s03/s05/s09 regenerated (borderless+identity fix); S11-S17 generated. CH128 through S17/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue ,last image regenerate krdo, aur ye bhi fix karo jyadatar images mai ik chacter hi kyo dikhta hai fix karo jaise do ya jitne bhi log baat kar rahe hai to wo bhi dikhne chahiye agr jb jarurt pade tb hi ik character dikhao and unwanted background blur bhi na karo agr need hai tabhi karna"
+Reply: s17 regenerated (two-shot). S18-S26 with NEW RULES (multi-person mandatory, no unwanted blur). CH128 through S26/50.
