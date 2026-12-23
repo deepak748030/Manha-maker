@@ -745,3 +745,7 @@ Reply: WARDROBE CONTINUITY rule logged + active. S19-S27 generated (disownment b
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user) "Haan — generate karo"
 Reply: CH130 b4 = S28-S37 (begging arc). Through S37/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH130 b5 = S38-S47 (drag-off + gossip + Shauun scene; tang_liye + liu_father registered). Through S47/50. Question asked.
