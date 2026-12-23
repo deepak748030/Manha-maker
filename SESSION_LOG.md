@@ -780,3 +780,7 @@ Reply: s36+s37 shadow-fix regens done (natural cast shadows). s38-s41 galat cont
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user) "Haan — generate karo"
 Reply: s34 done (4th try), s38-s41 real overwrite, S45-S49 (dog twist!). S50 pending-first. Through S49/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: "Ye btaao saari images check karo is chapter se match hai sahi ye bhi dekhna mc and uski sisters room mai the mgr next scene mai wo mountain mai kaise pahuch jaate sahi sarri images dekho remains generate and verify karo sahi se then haa bala kaam kro"
+Reply: Narration audit = b01-b40 ROOM night, b41+ mountains. s36+s37 regen as room (teleport fixed). S50 dog cliffhanger done. CH131 COMPLETE 50/50. Question asked.
