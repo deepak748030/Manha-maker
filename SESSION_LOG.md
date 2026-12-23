@@ -697,3 +697,11 @@ Reply: S49-S50 generated -> CH128 COMPLETE (50/50). Upload pending user ask.
 ### NakliWaaris-ACF9C21B9922
 User: "Drive pe upload krdo"
 Reply: CH128 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 128 fully delivered.
+
+### NakliWaaris-A30C049C82AF
+User: "Is pdf ko dekh ke properly chapter 129 ki images generate karo saari and ikbaar mai and don't use arena ai ka image generater strictly, jaldi fast koi bhi"
+Reply: CH129 s01-s50 built as local composites from existing CH100-128 art (no image generator used). Liu Zhichuang is a stand-in (no anchor). Not uploaded to Drive.
+
+### NakliWaaris-A30C049C82AF
+User: "Mujhe to images dikh nhi Rahi repo mai"
+Reply: CH129 scenes were gitignored and had not been force-added. Added the 50 scenes and contact sheet with `git add -f` (permission 2026-12-21), committed and pushed to the current branch.
