@@ -657,3 +657,7 @@ Reply: CH127 batch 4 = S31-S40 (direction-fix maintained). Through S40/50. Commi
 ### NakliWaaris-ACF9C21B9922
 User: "Continue ,last image regenerate"
 Reply: ch127_s40 regenerated (borderless+direction). CH127 batch 5 = S41-S49 (new chars su_bainian/su_muyan; morning courtyard). S50 pending first next continue. FLAGGED: bainian cast.json restriction vs beats conflict - operator review.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: S50 generated -> CH127 COMPLETE (50/50). Upload pending user ask. Bainian restriction verdict still awaited.
