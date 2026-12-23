@@ -725,3 +725,7 @@ Reply: s40/s44/s47 regenerated (fixes). S48-S50 generated -> CH129 COMPLETE (50/
 ### NakliWaaris-ACF9C21B9922
 User: "Upload kardo derive pe aur jo mota chracter aaya hai usko character mai add kar dena repo mai upload mai agr rate limit aa jaaye to questionnpuch lena continue karna hai yes or no"
 Reply: liu_zhichuang registered in cast.json. CH129 upload started. Rate-limit -> ask yes/no.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Upload kardo derive pe aur jo mota chracter aaya hai usko character mai add kar dena repo mai upload mai agr rate limit aa jaaye to question puch lena continue karna hai yes or no"
+Reply: liu_zhichuang registered (cast.json + originals). CH129 uploaded 50/50, verified 54/54, zero rate limits. Question asked.
