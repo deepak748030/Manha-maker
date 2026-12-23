@@ -713,3 +713,7 @@ Reply: s06 regenerated (anatomy fix). S21-S29 (godown arc — su_wen on-screen).
 ### NakliWaaris-ACF9C21B9922
 User: "S06,s24 regenerate kro and 6 mai hand e dikh rahe hai and 24 mai jo 2 character dikh rahe hai same hair and body clothes lag rahe hai 2 same kaise hai fix karo and yes aage generate karo and all images prorly sahi se blend karo scene and background scene ke hisaab se kyoki abhi aisa lag raha scene and chacter alag alag ho / Question bhi bhejte rehna aage se same"
 Reply: NEW BLEND RULE logged. s06 (hand fix) + s24 (dup-char fix) regenerated. S30-S37 generated (andhera-bol-pada twist). Through S37/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: S38-S47 generated (godown deal + Tang wedding-tyrant arc, liu_zhichuang created). Through S47/50. s48-s50 pending first. Question asked.
