@@ -685,3 +685,7 @@ Reply: s26 regenerated. S27-S30 (xun on-screen per beats; front.png anchor path 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue,s26 again Regenerate  sahi se fix karo chracter and failed retry krna"
 Reply: s26 regenerated with explicit identity block; S31-S35 failed-retries done; S36-S39 generated. CH128 through S39/50. s40 pending first.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue,s26 again fix chracter chracter distorted hai isme"
+Reply: s26 regenerated (medium shot + anatomy guards). S40-S48 generated (stranger + Dian temple arc). CH128 through S48/50. s49-s50 pending first.
