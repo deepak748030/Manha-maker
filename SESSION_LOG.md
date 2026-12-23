@@ -717,3 +717,7 @@ Reply: NEW BLEND RULE logged. s06 (hand fix) + s24 (dup-char fix) regenerated. S
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user) "Haan — generate karo"
 Reply: S38-S47 generated (godown deal + Tang wedding-tyrant arc, liu_zhichuang created). Through S47/50. s48-s50 pending first. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "40,44,47 regenerate and  yes"
+Reply: s40/s44/s47 regenerated (fixes). S48-S50 generated -> CH129 COMPLETE (50/50). Question asked.
