@@ -12,10 +12,10 @@ Har `generate_image` call me `prompt` me ye skeleton use hota hai (ch71 style re
 
 ```text
 16:9 modern urban manhua, precise ink cel shading, key light from the left. Same art style, line weight and shading as the attached chapter 71 reference image. <SETTING — beat ke geography se>, bright daylight, stone entrance steps, official glass doors. <CAMERA VARIANT>, <ONE single unified continuous scene, no panel divider, no split screen, no speech bubbles — two-shots ke liye>.
-<solo: Only the one character — EXACT identity string from CHARACTER_BIBLE/anchors + EXACT same person as the attached identity reference, one single continuous full-bleed image>
-<two-shot: X on LEFT HALF facing right, Y on RIGHT HALF facing left — dono EXACT same person as their attached identity references>
-<ACTING — beat ka action, NO quoted dialogue (quotes speech bubbles banate hain), NO name-plates>
-no devices, no lettering, no text, no captions, no subtitles, no speech bubbles, no extra people, no flashback, no thought inserts.
+<solo only when the beat is genuinely solo: EXACT identity string from CHARACTER_BIBLE/anchors + EXACT same person as the attached identity reference, one single continuous full-bleed image>
+<shared scene: show every present speaker/interlocutor from the beat on-screen; X on LEFT facing right, Y on RIGHT facing left, both EXACT same people as their attached identity references. For an intentional close-up/OTS, keep the listener visibly recognizable in-frame; do not remove a conversation partner just to make a solo portrait>
+<ACTING — scene-specific action, posture, expression and gaze for EVERY visible person; explicitly name each torso direction, head angle and exact gaze target; match eyelines across the correct screen direction, no default frontal stare unless intended; no quoted dialogue, NO name-plates>
+no devices, no lettering, no text, no captions, no subtitles, no speech bubbles, no unlisted people, no flashback, no thought inserts. Keep the entire environment and background geography crisply legible; no default bokeh, shallow-DOF, portrait-mode or arbitrary background blur. Blur only a localized moving effect when explicitly required by the beat.
 ```
 
 **images arrays:**

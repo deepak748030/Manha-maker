@@ -697,3 +697,8 @@ Reply: S49-S50 generated -> CH128 COMPLETE (50/50). Upload pending user ask.
 ### NakliWaaris-ACF9C21B9922
 User: "Drive pe upload krdo"
 Reply: CH128 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 128 fully delivered.
+
+### Arena/7cb3b7d6-manha-maker — 2026-12-23
+User: Shared Drive note and asked to read/understand references, start Chapter 129, fix dialogue images showing only one character, and avoid unnecessary background blur.
+User: "Continue , har chacter ka dekhne ka angle bhi sahi rakhna chracter and scene ke hisaab se always"
+Reply: Read the note and Chapter129 Drive folder/materials; inspected Ch128 S41–S50, Qiming/Xinlan identity anchors, and applicable style/continuity docs. Added standing rules for full visible dialogue cast, sharp environments, and per-character torso/head/gaze targets to production prompt, style and legacy prompt. Started Chapter129 first temple batch; S01 v1/v2 rejected for wrong eyeline; S01 v3 internally accepted. S02–S09 generated but left pending correction for possible top-edge partial-figure artifacts (S03 also has gaze drift). All are technically valid 1376×768 JPEGs with checksums recorded in `chapters/129/review.md`. Ten image calls used this turn; S10 pending. No scene images committed or uploaded. Next: fix flagged frames first, then continue at S10.

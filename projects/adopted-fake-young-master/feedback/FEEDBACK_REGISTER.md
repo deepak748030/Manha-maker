@@ -1,1 +1,8 @@
 Use only necessary inspected character references. Match Chapters 61–63 by scene context. Two assets per requested character design, not separate angles. See corrections/ and chapter reviews. Record future decisions with scope and superseded state.
+
+## Standing user correction — multi-person dialogue + clear backgrounds (reconfirmed 2026-12-23)
+**User request:** “jyadatar images mai ik chacter hi kyo dikhta hai fix karo jaise do ya jitne bhi log baat kar rahe hai to wo bhi dikhne chahhiye agr jb jarurat pade tb hi ik chacter dikhaao and unwanted background blur bhi na karo agr need hai tabhi karna.”
+
+**Rule:** In shared dialogue/confrontation/interaction, include every present interlocutor in-frame; solo shots remain only for an intentional solo beat or a purposeful isolated reaction/detail. Close/OTS shots retain the listener recognizably. Keep the environment and important background geography sharp; no arbitrary bokeh/shallow-DOF/portrait blur. Use localized blur only when explicitly required by the action. For each person, specify torso direction, head turn, and gaze target from the beat; align partner eyelines and screen direction, with no default frontal stare unless intended. Do not add people who are merely mentioned/off-screen.
+
+**Applied:** Production prompt, STYLE scene template, and legacy image-generation skeleton now carry these rules. Chapter 129 first batch overrides source-plan cast/camera mismatches for S01–S10 so Qiming and Xinlan are both visible through their shared temple exchange, with per-character gaze direction. Chapter 128 was the prior explicit adoption point; this entry preserves the exact scope and prevents later prompt templates from reverting it.
