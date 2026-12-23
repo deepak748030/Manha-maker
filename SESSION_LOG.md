@@ -760,3 +760,7 @@ CH130 uploaded 50/50 + verified 54/54 (zero rate limits). SERIES 121-130 FULLY D
 ### NakliWaaris-ACF9C21B9922
 User: new chapter links CH131-135 + rules reaffirmed (continuity, register-always, repo-char-check, push-always, end-question always)
 Reply: CH131 b1 = S01-S10 (Xun x Muyan night arc). Through S10/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "4 regenerate and haa"
+Reply: s04 regenerated + S11-S19 generated (jealousy + Bainian eruption). S20 pending-first. Through S19/50. Question asked.
