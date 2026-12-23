@@ -697,3 +697,7 @@ Reply: S49-S50 generated -> CH128 COMPLETE (50/50). Upload pending user ask.
 ### NakliWaaris-ACF9C21B9922
 User: "Drive pe upload krdo"
 Reply: CH128 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 128 fully delivered.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue , ab ye aur add karo hamesha abse image generate ho jaaye GitHub pe push ho jaaye sb ho jaaye to instead of stop ki jahan question puchha karo next 10 generate kare yes and no 2 option rahenge and niche likhne ka option bhi rahega aisa hi hoga always stop ki jagah hamesha question puchhna hai strictly"
+Reply: NEW RULE logged (always ask "Next 10 generate karein?" Y/N + free-text instead of stopping). CH129 batch 1 = S01-S10. Through S10/50. Committed + pushed. Then asked the question.
