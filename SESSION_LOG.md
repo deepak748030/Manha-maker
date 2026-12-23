@@ -637,3 +637,7 @@ Reply: CH126 batch 5 = S41-S50. CHAPTER 126 COMPLETE 50/50 (title scream finale)
 ### NakliWaaris-ACF9C21B9922
 User: "Last image regenerate border hta do Upload on drive"
 Reply: ch126_s50 regenerated borderless (user fix). CH126 upload verified 54/54 (rate-limit at s34, resumed). CH126 fully done. Next: CH127.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH127 "Wanqing Ka Nimantran" batch 1 = S01-S10 (TV-room chaos). Through S10/50. Committed + pushed.
