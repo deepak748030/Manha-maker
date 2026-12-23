@@ -753,3 +753,6 @@ Reply: CH130 b5 = S38-S47 (drag-off + gossip + Shauun scene; tang_liye + liu_fat
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "Haa and new chracter ko always register ka diya karo and also ye saare chapter complete ke baad upload karna uske baad mujhse new chapter ki drive link maangna mai de dunga ye series abhi continue chalegi rate limit ps always question puchhna continue karna hai ya nhi"
 Reply: S48-S50 generated -> CH130 + SERIES 121-130 RENDER COMPLETE (500/500). Rules locked (register always, upload-then-ask-for-new-link, rate-limit question). Upload starting.
+
+### NakliWaaris-ACF9C21B9922
+CH130 uploaded 50/50 + verified 54/54 (zero rate limits). SERIES 121-130 FULLY DELIVERED (500 scenes). Asked user for new chapter Drive link.
