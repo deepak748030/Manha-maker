@@ -653,3 +653,7 @@ Reply: Direction fix applied from CH127 batch 3 (poses/gaze angled per scene). S
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH127 batch 4 = S31-S40 (direction-fix maintained). Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue ,last image regenerate"
+Reply: ch127_s40 regenerated (borderless+direction). CH127 batch 5 = S41-S49 (new chars su_bainian/su_muyan; morning courtyard). S50 pending first next continue. FLAGGED: bainian cast.json restriction vs beats conflict - operator review.
