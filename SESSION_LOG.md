@@ -645,3 +645,7 @@ Reply: CH127 "Wanqing Ka Nimantran" batch 1 = S01-S10 (TV-room chaos). Through S
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH127 batch 2 = S11-S20 (move-name terror, Qingxia tears, Wanqing memory). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue, aur ye fix karo character face and body according to scene sahi angle and direction me dekhna chahiye na ki only saamne"
+Reply: Direction fix applied from CH127 batch 3 (poses/gaze angled per scene). S21-S30 done. Through S30/50. Committed + pushed.
