@@ -641,3 +641,7 @@ Reply: ch126_s50 regenerated borderless (user fix). CH126 upload verified 54/54 
 ### NakliWaaris-ACF9C21B9922
 User: "Continue"
 Reply: CH127 "Wanqing Ka Nimantran" batch 1 = S01-S10 (TV-room chaos). Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH127 batch 2 = S11-S20 (move-name terror, Qingxia tears, Wanqing memory). Through S20/50. Committed + pushed.
