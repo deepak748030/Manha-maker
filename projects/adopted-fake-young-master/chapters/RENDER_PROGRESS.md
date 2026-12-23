@@ -363,3 +363,8 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - User: "Sb sahi hai drive pe upload krdo is chapter ko" → fix loop stopped (19 scenes improved: s01 s02 s13 s14 s16 s23 s24 s26–s36 s45), remaining minor set-drift scenes accepted by user.
 - **DRIVE UPLOAD COMPLETE: 50/50 scenes (ch134_s01–s50.jpg) → folder 15Oyw_7ZfWMypmV9_P8EWYwOJctVpl51u, VERIFIED 54 files (50 scenes + 4 docs), 7 bursts, 0 errors.**
 - CH131 ✅54, CH132 ✅54, CH133 ✅54 VERIFIED, **CH134 ✅54 DELIVERED**. Next: CH135 (Drive 1oKH-JgkBHPjqCsvw47yePTrS4MfmAaUN).
+## CH135 "Tang Parivar Ka Faisla" — STARTED (2026-12-23)
+- Prep: Drive docs read (BeatSync 50-beat map, source shuhaige 125414965.html, 423s). Structure: b01-18 Tang GATE (Liye+2guards+qiming+xinlan, master fleeing distant b01-05); b19-21 Tang GARDEN (wushou+NEW tang_servants); b22-50 Tang VILLA (wushou x TANG CHENGYE 2-handers).
+- **SOURCE CLARIFICATION: Chengye (2nd son, Shuyu's father, villa) and Liye (youngest bro LI, gate) are TWO DIFFERENT PEOPLE** — delivered continuity kept: LIYE=gate scenes w/ anchor face + charcoal jacket+white piping (CH134 exact); CHENGYE=villa scenes w/ same anchor base + MORE grey temples + weary dignified + slate blue-grey home jacket. They never share a frame in CH135. Registered: tang_servants (new) + tang_chengye villa-look note (cast.json, 31 entries).
+- Never depict off-screen mentions: Tang Shanhe (ill father), bro JIAN, daughter TANG SHUYU — mentioned in dialogue only, reaction shots only.
+- **Batch-1 b01-b10 = ALL ✅ 10/10 (Tang gate, proven 5-ref set + safe "nobody touches anyone, everyone safe" wording).**
