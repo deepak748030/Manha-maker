@@ -721,3 +721,7 @@ Reply: S38-S47 generated (godown deal + Tang wedding-tyrant arc, liu_zhichuang c
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "40,44,47 regenerate and  yes"
 Reply: s40/s44/s47 regenerated (fixes). S48-S50 generated -> CH129 COMPLETE (50/50). Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload kardo derive pe aur jo mota chracter aaya hai usko character mai add kar dena repo mai upload mai agr rate limit aa jaaye to questionnpuch lena continue karna hai yes or no"
+Reply: liu_zhichuang registered in cast.json. CH129 upload started. Rate-limit -> ask yes/no.
