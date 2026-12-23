@@ -1,276 +1,291 @@
 {
-  "basis": "Working continuity, not verified genealogy. Chapter 63 reader https://www.shuhaige.net/362440/125414819.html and chapter 56 https://www.shuhaige.net/362440/125414807_2.html. Visual matches provisional until user confirms. No biological relationship implied by adoptive titles.",
-  "cast": {
-    "ch119_office_master": {
-      "name": "Young Master (119 office)",
-      "relation": "Chapter 119 office report; personal name not confirmed in scene",
-      "look": "Late twenties; slim, fair cool skin, oval face, dark almond eyes, clean shaven, black hair brushed back, navy suit and pale blue open-collar shirt, no accessories.",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "621e425075a24ff6a5402d24c5aeef7f767a1e1da5a9775f941622062929807f"
-      }
-    },
-    "ch119_messenger": {
-      "name": "Messenger (119 office)",
-      "relation": "Chapter 119 office report; personal name not confirmed in scene",
-      "look": "Mid-thirties; average build, warm medium skin, soft square clean-shaven face, dark eyes, short black fringe, dark gray suit, cream shirt and muted burgundy tie.",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "77bbc8a5260b3f02db0a8e7437da27cfa78f8d8aa114cab64fbee7a25af80347"
-      }
-    },
-    "bao_ge": {
-      "name": "Bao Ge (豹哥)",
-      "relation": "Leader of the crew that enters the Chapter 119 tavern",
-      "look": "Stern adult East Asian man, early forties in the production design; angular clean-shaven face, deep-set dark eyes, straight strong brows, short side-parted black hair, warm medium complexion, lean broad shoulders, long charcoal coat over a black stand-collar shirt, no accessories.",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "632c5ee3ce3d2a212110e63f9c0f32ede2e9f7c70411ee8539e344ce763f48c0"
-      }
-    },
-    "su_xun": {
-      "name": "Su Xun · शॉन",
-      "relation": "MC, adopted into Su family",
-      "look": "Young adult, tousled jet-black hair, ONE solid all-black hoodie (pure black everywhere, NEVER brown, NEVER two-tone) with white drawstrings, dark trousers",
-      "status": "approved",
-      "approval": "User selected front option 2 of 2, v01 only",
-      "anchors": {
-        "v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
-        "v01/Su-Xun-9.jpg": "b28bca7de5f61b0bf06a0adafaa836fec1a05b9f2cd8a6e29f60db0eb2c8c22f"
-      },
-      "identity": "Warm peach skin, tapered jaw, almond dark brown eyes, thick straight brows, voluminous asymmetric black fringe, one tiny mole below his LEFT outer eye (viewer right in front view). Never mirror."
-    },
-    "su_qiming": {
-      "name": "Su Qiming",
-      "relation": "adoptive father",
-      "look": "Swept silver hair, white moustache and goatee; charcoal suit, white shirt and black tie at station. No visible injury.",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9",
-        "v01/mirror.png": "8cedea11cb2ff8c7e305f279958fe49498875db0f7a90fab3fa4e3ae75a9fdb6"
-      }
-    },
-    "qin_xinlan": {
-      "name": "Qin Xinlan",
-      "relation": "adoptive mother",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c",
-        "v01/mirror.png": "9382fabe156852cfaac0216edf9a4a2739d033024591527593fc25e5cd70b7c6"
-      },
-      "notes": "ch84 b36-b45: wears gifted STAR NECKLACE replacing her usual pearls (temporary); revert to pearls after ch84."
-    },
-    "su_muyan": {
-      "name": "Su Muyan",
-      "relation": "eldest adoptive sister",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390",
-        "v01/mirror.png": "2395da3d92d113fcb3fe240404638cd77ef97e761240b598db9b153f40bd76ec"
-      },
-      "notes": "ch84 b01-b05: driving silver Mercedes S-class, luggage stowed in trunk (never visible in cabin)."
-    },
-    "su_wanqing": {
-      "name": "Su Wanqing",
-      "relation": "second adoptive sister",
-      "look": "Ch63 S32: warm brown waves, star earrings, sage cardigan; no black ponytail",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "a2e4610d911408608d0aeac8756b1dc5cce3bbff58dcabbaff1e334b9e04540d",
-        "v01/mirror.png": "27be06de33a36ee6b1d74b619e663e6b53e69acf08b045da25b551f17cb47c01"
-      }
-    },
-    "su_xinrou": {
-      "name": "Su Xinrou",
-      "relation": "third adoptive sister",
-      "look": "Ch63 S37: chestnut low pearl bun, navy blazer, ivory blouse",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574",
-        "v01/mirror.png": "6690a2cf698e79a0de1a7f826ddf59ad57ecb5f18f344f1465943ea968afec76"
-      }
-    },
-    "su_qingxia": {
-      "name": "Su Qingxia",
-      "relation": "Fourth adoptive sister, pop singer (Xia Xia)",
-      "status": "provisional",
-      "source": "https://www.shuhaige.net/362440/125414754_2.html",
-      "look": "Original adaptation, not novel-confirmed appearance: burgundy side-part waves, silver star drops, lavender blazer and pumps, white square neck top and white trousers.",
-      "anchors": {
-        "v01/close.png": "3f308ad38123bdc46b73cf526912c8446c3f39409e3706eb573d9e8ff74e1248",
-        "v01/mirror.png": "ec8a865c23f0d40dcaead8142a56338eae4554812155a1bb65174354c0e94c26"
-      }
-    },
-    "su_bainian": {
-      "name": "Su Bainian",
-      "relation": "fifth adoptive sister",
-      "status": "provisional",
-      "restriction": "Reference study only; not authorized for chapter scenes.",
-      "anchors": {
-        "v01/close.png": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c",
-        "v01/mirror.png": "1584e3b685faab81acff4759a3bc551acc672d4fca3b855955d152ea4ac3e60f"
-      }
-    },
-    "su_wen": {
-      "name": "Su Wen",
-      "relation": "Su family's biological son, adoptive brother",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
-        "v01/mirror.png": "12756f6034b273fc6715a3d0956bfbd91f3bc86c959c66b209330d780c69f5bf"
-      }
-    },
-    "gu_qingwan": {
-      "name": "Gu Qingwan",
-      "relation": "ally, not a sister",
-      "look": "Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.",
-      "status": "user-mapped",
-      "reference_scope": "Visit look: dark low bun, cream blazer, teal blouse. For station wardrobe and hair use corrected Ch63 S11/S12.",
-      "anchors": {
-        "v01/close.png": "afc2d79aeb457bfd2ea189dbcb176a4f2820ec6ce6d3a0c5c3b820ded96d722c",
-        "v01/mirror.png": "34ba0ac42a4f1b54e42580da4aee64ff2d5824053bb905af410a6750fe005474"
-      }
-    },
-    "lead_officer": {
-      "name": "Lead Officer (Jiangcheng Station)",
-      "relation": "investigating officer, interview lead (ch104 first appearance)",
-      "status": "approved (ch104 first appearance; save and reuse)",
-      "anchors": {},
-      "look": "Registry baseline: middle-aged man, neat short hair, NAVY BLUE POLICE UNIFORM with silver buttons and shoulder boards, BAREHEADED (no cap), clean-shaven, composed professional bearing.",
-      "chapter": "104 (Tum Mujhe Superman Samajhte Ho?) — first appearance b01-b40",
-      "identity": "Middle-aged man, neat short hair, navy police uniform with silver buttons/shoulder boards, bareheaded, clean-shaven. Wardrobe LOCK: navy uniform, no cap. Text identity canonical until anchor exists."
-    },
-    "gu_tianwei": {
-      "name": "Gu Tianwei",
-      "relation": "Wheelchair elder treated by Xun; Qingwan’s father",
-      "status": "user-mapped",
-      "anchors": {
-        "v01/close.png": "2d3478f0925135894bdc16b438b9cef2c0497b21f3653d9be4bb68236ca8d231",
-        "v01/mirror.png": "701daffcc9a15e8b4b8d066e1f5b62018db14f0cefa7e17bf06a0418a2485f1b"
-      }
-    },
-    "gu_pingsheng": {
-      "name": "Gu Pingsheng",
-      "relation": "Qingwan’s brother; thanks Xun for treating their father",
-      "status": "user-mapped",
-      "anchors": {
-        "v01/close.png": "bd45f890f99906e26f825b9cdc5633da76bfe9cb1833f9b4fd343d76254d9282",
-        "v01/mirror.png": "9366dbb3073b9b3b3c710088b4c1bcc936ece12692f79b3927e6ebc1116dee2e"
-      }
-    },
-    "tang_shanhe": {
-      "name": "Tang Shanhe",
-      "relation": "Elder whose treatment Xun refused; name tentative",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "8a1a094b40c8e40fd47f06a068796c2d1c229d0c0c0853b35e9675816eb5c252",
-        "v01/mirror.png": "08d678a5d3af172a0ceac3a158660c5c2019ad48d0b6ff39ca34aaff90519dc9"
-      }
-    },
-    "tang_shuyu": {
-      "name": "Tang Shuyu",
-      "relation": "Tang treatment dispute; headband woman, attribution tentative",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "4a46f88d36045908161413c22812db2b6af0a230e9070ce8a0715924b09ebbf8",
-        "v01/mirror.png": "1559351d40069338ef32af793e9c9d5256adbe7a2c9916be9196da9e5e22a43c"
-      }
-    },
-    "tang_chengye": {
-      "name": "Tang Chengye",
-      "relation": "Tang treatment dispute; Mandarin collar man, attribution tentative",
-      "status": "provisional",
-      "anchors": {
-        "v01/close.png": "c81520dbb4c9d9de914969188e0df3275ee7c2207523dfcc0897c1199aa39775",
-        "v01/mirror.png": "42d80edb60e7694d9f8e19c714ef83a62f7d459ab1b70a1cd8e48ba9b8597cc2"
-      }
-    },
-    "su_security": {
-      "name": "Villa security",
-      "relation": "qiming's household guards (eight men, ch83)",
-      "status": "provisional",
-      "look": "Black suit, white shirt, black tie; generic professional faces, no distinctive features. Ch83 spokesman (b39-b44): young man with short messy LIGHT BROWN hair, bruise on cheek, loosened tie.",
-      "anchors": {
-        "v01/close.png": "2ed785d3b5b15dfcb7c4c15b4f9770efb0bd55a1d050328edccb70468bfa6ce8"
-      },
-      "chapter": "83 (Teen Suitcase Aur Aath Guard) — b11 eight guards block entry; b39-b44 spokesman reports Shaun defeated all eight"
-    },
-    "han_father": {
-      "name": "Han Bogue (Chairman Han)",
-      "relation": "Mingyu father",
-      "status": "approved (user ch84: save and reuse in future scenes)",
-      "anchors": {},
-      "look": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build; dark navy suit + gold tie. Stern wealthy chairman bearing.",
-      "chapter": "84 (Hamari Beti Bhaag Gayi) — first appearance b31/b40/b44/b45",
-      "identity": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build, warm skin never grey. Wardrobe LOCK: dark navy suit + gold tie. Stern wealthy chairman face. Name revealed ch96 s34: HAN BOGUE (हान बोगे), chairman of the neighbouring-city HAN GROUP; young rival mocks it as \"Mr Hamburger\". No anchor yet — text identity is canonical."
-    },
-    "han_mother": {
-      "name": "Madam Han",
-      "relation": "Mingyu mother",
-      "status": "approved (user ch84: save and reuse in future scenes)",
-      "anchors": {},
-      "look": "Late 50s, black hair in elegant bun, pearl earrings; plum/wine silk blouse + gold jewellery. Refined rich-madam poise.",
-      "chapter": "84 — first appearance b31/b40",
-      "identity": "Late 50s, black hair in elegant bun, pearl earrings, refined features, warm skin never grey. Wardrobe LOCK: plum/wine silk blouse + gold jewellery. Rich-madam poise. No anchor yet — text identity is canonical."
-    },
-    "han_mingyu": {
-      "name": "Han Mingyu",
-      "relation": "Muyan suitor",
-      "status": "approved (user ch84: save and reuse in future scenes)",
-      "anchors": {},
-      "look": "Late 20s, sharp jawline, neat side-parted black hair; charcoal designer suit + white shirt (no tie), polished confident suitor. Face: warm peach skin, never grey.",
-      "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan",
-      "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet — text identity is canonical."
-    },
-    "tang_xingjun": {
-      "name": "Tang Xingjun",
-      "relation": "Tang Shanhe grandson, third branch; the arrogant neighbour boy at Muyan-Bainian rented flat",
-      "status": "locked",
-      "look": "young man early 20s, glossy jet-black hair slicked back with gel — hair is ALWAYS pure jet-black, NEVER blond, NEVER yellow-toned, NEVER light brown or bleached, narrow sly eyes, pointed chin, smug arrogant face; white polo shirt with thin navy stripe on collar, slim gold chain, black jeans; entitled rich-kid posture",
-      "anchors": {}
-    },
-    "pursuit_leader": {
-      "name": "Pursuit Leader (Saragana)",
-      "relation": "boss of the hit team chasing Sean (ch99 first appearance)",
-      "status": "approved (ch99 first appearance; save and reuse)",
-      "anchors": {},
-      "look": "Mid-30s, stocky bulldog build, short-cropped black hair, heavy stubble, scar-tough hard face; BLACK LEATHER JACKET over charcoal tee, black jeans. Cold ruthless gang boss bearing.",
-      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
-      "identity": "Mid-30s stocky man, short-cropped black hair, heavy stubble, hard bulldog face. Wardrobe LOCK: black leather jacket + charcoal tee. Text identity canonical until anchor exists."
-    },
-    "pursuit_aide": {
-      "name": "Pursuit Aide",
-      "relation": "pursuit leader's second-in-command, calls him Boss (ch99 first appearance)",
-      "status": "approved (ch99 first appearance; save and reuse)",
-      "anchors": {},
-      "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
-      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
-      "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
-    },
-    "liu_zhichuang": {
-      "name": "Liu Zhichuang",
-      "relation": "Tang family driver's son; Shuyu's forced groom (ch129+)",
-      "status": "scene-specific, beats-derived look (no anchors yet)",
-      "look": "Young man, VERY fat/chubby build, enormously round fleshy face, tiny squinting eyes, double chin, bulbous nose, huge soft body; plain simple dark clothes (driver's-son household). Nicknamed 'moti suar' by Shuyu.",
-      "restriction": "No approved anchor images; describe from this look only. First appearance ch129 b42/b47-b50.",
-      "anchors": {}
-    },
-    "wushou_daoshi": {
-      "name": "wushou_daoshi",
-      "registered_in": "CH132",
-      "look": "elderly man 70s, long white beard+moustache, bushy white eyebrows, grey-white topknot, simple dark grey hanfu robe with white cloth belt, stern weathered face",
-      "wardrobe_lock": "dark grey hanfu robe + white belt (same always)",
-      "notes": "The true Master; mastermind of Su family rise plan; scolds qiming+xinlan",
-      "prop": "white horsehair fly-whisk (拂尘) — carries it always; comic scolding gesture",
-      "source_note": "ch132 source: 白胡子老道 (white-bearded old daoist); hit couple heads with fly-whisk handle (comic); kicked husky away; arranged 15-yr Su family fortune plan via Su Xun kismat -> Su Wen"
-    }
+ "basis": "Working continuity, not verified genealogy. Chapter 63 reader https://www.shuhaige.net/362440/125414819.html and chapter 56 https://www.shuhaige.net/362440/125414807_2.html. Visual matches provisional until user confirms. No biological relationship implied by adoptive titles.",
+ "cast": {
+  "ch119_office_master": {
+   "name": "Young Master (119 office)",
+   "relation": "Chapter 119 office report; personal name not confirmed in scene",
+   "look": "Late twenties; slim, fair cool skin, oval face, dark almond eyes, clean shaven, black hair brushed back, navy suit and pale blue open-collar shirt, no accessories.",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "621e425075a24ff6a5402d24c5aeef7f767a1e1da5a9775f941622062929807f"
+   }
   },
-  "chapter63_keys": {
-    "S": "su_xun",
-    "Q": "su_qiming",
-    "G": "gu_qingwan",
-    "P": "lead_officer",
-    "W": "su_wanqing",
-    "R": "su_xinrou"
+  "ch119_messenger": {
+   "name": "Messenger (119 office)",
+   "relation": "Chapter 119 office report; personal name not confirmed in scene",
+   "look": "Mid-thirties; average build, warm medium skin, soft square clean-shaven face, dark eyes, short black fringe, dark gray suit, cream shirt and muted burgundy tie.",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "77bbc8a5260b3f02db0a8e7437da27cfa78f8d8aa114cab64fbee7a25af80347"
+   }
+  },
+  "bao_ge": {
+   "name": "Bao Ge (豹哥)",
+   "relation": "Leader of the crew that enters the Chapter 119 tavern",
+   "look": "Stern adult East Asian man, early forties in the production design; angular clean-shaven face, deep-set dark eyes, straight strong brows, short side-parted black hair, warm medium complexion, lean broad shoulders, long charcoal coat over a black stand-collar shirt, no accessories.",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "632c5ee3ce3d2a212110e63f9c0f32ede2e9f7c70411ee8539e344ce763f48c0"
+   }
+  },
+  "su_xun": {
+   "name": "Su Xun · शॉन",
+   "relation": "MC, adopted into Su family",
+   "look": "Young adult, tousled jet-black hair, ONE solid all-black hoodie (pure black everywhere, NEVER brown, NEVER two-tone) with white drawstrings, dark trousers",
+   "status": "approved",
+   "approval": "User selected front option 2 of 2, v01 only",
+   "anchors": {
+    "v01/front.png": "99cbd5e24450395b3631a5aabf3c3edcd9595250d1a6a285fdbcf9fb8ea51029",
+    "v01/Su-Xun-9.jpg": "b28bca7de5f61b0bf06a0adafaa836fec1a05b9f2cd8a6e29f60db0eb2c8c22f"
+   },
+   "identity": "Warm peach skin, tapered jaw, almond dark brown eyes, thick straight brows, voluminous asymmetric black fringe, one tiny mole below his LEFT outer eye (viewer right in front view). Never mirror."
+  },
+  "su_qiming": {
+   "name": "Su Qiming",
+   "relation": "adoptive father",
+   "look": "Swept silver hair, white moustache and goatee; charcoal suit, white shirt and black tie at station. No visible injury.",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "ed86d037bf5d87b172a7192ef42aaf5529b95f80c6b14e07d56227f4735539e9",
+    "v01/mirror.png": "8cedea11cb2ff8c7e305f279958fe49498875db0f7a90fab3fa4e3ae75a9fdb6"
+   }
+  },
+  "qin_xinlan": {
+   "name": "Qin Xinlan",
+   "relation": "adoptive mother",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "678be74ae3d4b0019d644ac960dac39a2158587a25c631f187202ec5af963b7c",
+    "v01/mirror.png": "9382fabe156852cfaac0216edf9a4a2739d033024591527593fc25e5cd70b7c6"
+   },
+   "notes": "ch84 b36-b45: wears gifted STAR NECKLACE replacing her usual pearls (temporary); revert to pearls after ch84."
+  },
+  "su_muyan": {
+   "name": "Su Muyan",
+   "relation": "eldest adoptive sister",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "658a6aabf6abe9dff4177c80e73f298c5ae6d3705ba88af60d9c8b1c5b668390",
+    "v01/mirror.png": "2395da3d92d113fcb3fe240404638cd77ef97e761240b598db9b153f40bd76ec"
+   },
+   "notes": "ch84 b01-b05: driving silver Mercedes S-class, luggage stowed in trunk (never visible in cabin)."
+  },
+  "su_wanqing": {
+   "name": "Su Wanqing",
+   "relation": "second adoptive sister",
+   "look": "Ch63 S32: warm brown waves, star earrings, sage cardigan; no black ponytail",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "a2e4610d911408608d0aeac8756b1dc5cce3bbff58dcabbaff1e334b9e04540d",
+    "v01/mirror.png": "27be06de33a36ee6b1d74b619e663e6b53e69acf08b045da25b551f17cb47c01"
+   }
+  },
+  "su_xinrou": {
+   "name": "Su Xinrou",
+   "relation": "third adoptive sister",
+   "look": "Ch63 S37: chestnut low pearl bun, navy blazer, ivory blouse",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "1a5930bbc898ddaacaa51190ffa3699723c846867fdca97ffd8c303d3e0fb574",
+    "v01/mirror.png": "6690a2cf698e79a0de1a7f826ddf59ad57ecb5f18f344f1465943ea968afec76"
+   }
+  },
+  "su_qingxia": {
+   "name": "Su Qingxia",
+   "relation": "Fourth adoptive sister, pop singer (Xia Xia)",
+   "status": "provisional",
+   "source": "https://www.shuhaige.net/362440/125414754_2.html",
+   "look": "Original adaptation, not novel-confirmed appearance: burgundy side-part waves, silver star drops, lavender blazer and pumps, white square neck top and white trousers.",
+   "anchors": {
+    "v01/close.png": "3f308ad38123bdc46b73cf526912c8446c3f39409e3706eb573d9e8ff74e1248",
+    "v01/mirror.png": "ec8a865c23f0d40dcaead8142a56338eae4554812155a1bb65174354c0e94c26"
+   }
+  },
+  "su_bainian": {
+   "name": "Su Bainian",
+   "relation": "fifth adoptive sister",
+   "status": "authorized for chapter scenes (user-ordered CH134 features Bainian s18-s35)",
+   "restriction": "RESTRICTION LIFTED for CH134: user work order (chapter134_beats.json + narration) explicitly features Bainian; registered anchor v01/close.png is the canon face (chestnut high ponytail, bangs, amber eyes, mustard-yellow hoodie, youthful round face)",
+   "anchors": {
+    "v01/close.png": "6a3edb690ec20679eb4db77aa79ceb64a7380423a7cea5e2a684961f2adc108c",
+    "v01/mirror.png": "1584e3b685faab81acff4759a3bc551acc672d4fca3b855955d152ea4ac3e60f"
+   },
+   "look": "Young woman, late teens/early twenties; chestnut-brown hair in a HIGH PONYTAIL with soft bangs, large amber-brown eyes, round youthful expressive face, light blush; mustard-yellow hoodie; lively, slightly pouty expression"
+  },
+  "su_wen": {
+   "name": "Su Wen",
+   "relation": "Su family's biological son, adoptive brother",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "296d818bc505e2571732a7acff3f29236f812afe9467ac7ac745bcebf64f93d8",
+    "v01/mirror.png": "12756f6034b273fc6715a3d0956bfbd91f3bc86c959c66b209330d780c69f5bf"
+   }
+  },
+  "gu_qingwan": {
+   "name": "Gu Qingwan",
+   "relation": "ally, not a sister",
+   "look": "Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.",
+   "status": "user-mapped",
+   "reference_scope": "Visit look: dark low bun, cream blazer, teal blouse. For station wardrobe and hair use corrected Ch63 S11/S12.",
+   "anchors": {
+    "v01/close.png": "afc2d79aeb457bfd2ea189dbcb176a4f2820ec6ce6d3a0c5c3b820ded96d722c",
+    "v01/mirror.png": "34ba0ac42a4f1b54e42580da4aee64ff2d5824053bb905af410a6750fe005474"
+   }
+  },
+  "lead_officer": {
+   "name": "Lead Officer (Jiangcheng Station)",
+   "relation": "investigating officer, interview lead (ch104 first appearance)",
+   "status": "approved (ch104 first appearance; save and reuse)",
+   "anchors": {},
+   "look": "Registry baseline: middle-aged man, neat short hair, NAVY BLUE POLICE UNIFORM with silver buttons and shoulder boards, BAREHEADED (no cap), clean-shaven, composed professional bearing.",
+   "chapter": "104 (Tum Mujhe Superman Samajhte Ho?) — first appearance b01-b40",
+   "identity": "Middle-aged man, neat short hair, navy police uniform with silver buttons/shoulder boards, bareheaded, clean-shaven. Wardrobe LOCK: navy uniform, no cap. Text identity canonical until anchor exists."
+  },
+  "gu_tianwei": {
+   "name": "Gu Tianwei",
+   "relation": "Wheelchair elder treated by Xun; Qingwan’s father",
+   "status": "user-mapped",
+   "anchors": {
+    "v01/close.png": "2d3478f0925135894bdc16b438b9cef2c0497b21f3653d9be4bb68236ca8d231",
+    "v01/mirror.png": "701daffcc9a15e8b4b8d066e1f5b62018db14f0cefa7e17bf06a0418a2485f1b"
+   }
+  },
+  "gu_pingsheng": {
+   "name": "Gu Pingsheng",
+   "relation": "Qingwan’s brother; thanks Xun for treating their father",
+   "status": "user-mapped",
+   "anchors": {
+    "v01/close.png": "bd45f890f99906e26f825b9cdc5633da76bfe9cb1833f9b4fd343d76254d9282",
+    "v01/mirror.png": "9366dbb3073b9b3b3c710088b4c1bcc936ece12692f79b3927e6ebc1116dee2e"
+   }
+  },
+  "tang_shanhe": {
+   "name": "Tang Shanhe",
+   "relation": "Elder whose treatment Xun refused; name tentative",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "8a1a094b40c8e40fd47f06a068796c2d1c229d0c0c0853b35e9675816eb5c252",
+    "v01/mirror.png": "08d678a5d3af172a0ceac3a158660c5c2019ad48d0b6ff39ca34aaff90519dc9"
+   }
+  },
+  "tang_shuyu": {
+   "name": "Tang Shuyu",
+   "relation": "Tang treatment dispute; headband woman, attribution tentative",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "4a46f88d36045908161413c22812db2b6af0a230e9070ce8a0715924b09ebbf8",
+    "v01/mirror.png": "1559351d40069338ef32af793e9c9d5256adbe7a2c9916be9196da9e5e22a43c"
+   }
+  },
+  "tang_chengye": {
+   "name": "Tang Chengye",
+   "relation": "Tang treatment dispute; Mandarin collar man, attribution tentative",
+   "status": "provisional",
+   "anchors": {
+    "v01/close.png": "c81520dbb4c9d9de914969188e0df3275ee7c2207523dfcc0897c1199aa39775",
+    "v01/mirror.png": "42d80edb60e7694d9f8e19c714ef83a62f7d459ab1b70a1cd8e48ba9b8597cc2"
+   }
+  },
+  "su_security": {
+   "name": "Villa security",
+   "relation": "qiming's household guards (eight men, ch83)",
+   "status": "provisional",
+   "look": "Black suit, white shirt, black tie; generic professional faces, no distinctive features. Ch83 spokesman (b39-b44): young man with short messy LIGHT BROWN hair, bruise on cheek, loosened tie.",
+   "anchors": {
+    "v01/close.png": "2ed785d3b5b15dfcb7c4c15b4f9770efb0bd55a1d050328edccb70468bfa6ce8"
+   },
+   "chapter": "83 (Teen Suitcase Aur Aath Guard) — b11 eight guards block entry; b39-b44 spokesman reports Shaun defeated all eight"
+  },
+  "han_father": {
+   "name": "Han Bogue (Chairman Han)",
+   "relation": "Mingyu father",
+   "status": "approved (user ch84: save and reuse in future scenes)",
+   "anchors": {},
+   "look": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build; dark navy suit + gold tie. Stern wealthy chairman bearing.",
+   "chapter": "84 (Hamari Beti Bhaag Gayi) — first appearance b31/b40/b44/b45",
+   "identity": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build, warm skin never grey. Wardrobe LOCK: dark navy suit + gold tie. Stern wealthy chairman face. Name revealed ch96 s34: HAN BOGUE (हान बोगे), chairman of the neighbouring-city HAN GROUP; young rival mocks it as \"Mr Hamburger\". No anchor yet — text identity is canonical."
+  },
+  "han_mother": {
+   "name": "Madam Han",
+   "relation": "Mingyu mother",
+   "status": "approved (user ch84: save and reuse in future scenes)",
+   "anchors": {},
+   "look": "Late 50s, black hair in elegant bun, pearl earrings; plum/wine silk blouse + gold jewellery. Refined rich-madam poise.",
+   "chapter": "84 — first appearance b31/b40",
+   "identity": "Late 50s, black hair in elegant bun, pearl earrings, refined features, warm skin never grey. Wardrobe LOCK: plum/wine silk blouse + gold jewellery. Rich-madam poise. No anchor yet — text identity is canonical."
+  },
+  "han_mingyu": {
+   "name": "Han Mingyu",
+   "relation": "Muyan suitor",
+   "status": "approved (user ch84: save and reuse in future scenes)",
+   "anchors": {},
+   "look": "Late 20s, sharp jawline, neat side-parted black hair; charcoal designer suit + white shirt (no tie), polished confident suitor. Face: warm peach skin, never grey.",
+   "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan",
+   "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet — text identity is canonical."
+  },
+  "tang_xingjun": {
+   "name": "Tang Xingjun",
+   "relation": "Tang Shanhe grandson, third branch; the arrogant neighbour boy at Muyan-Bainian rented flat",
+   "status": "locked",
+   "look": "young man early 20s, glossy jet-black hair slicked back with gel — hair is ALWAYS pure jet-black, NEVER blond, NEVER yellow-toned, NEVER light brown or bleached, narrow sly eyes, pointed chin, smug arrogant face; white polo shirt with thin navy stripe on collar, slim gold chain, black jeans; entitled rich-kid posture",
+   "anchors": {}
+  },
+  "pursuit_leader": {
+   "name": "Pursuit Leader (Saragana)",
+   "relation": "boss of the hit team chasing Sean (ch99 first appearance)",
+   "status": "approved (ch99 first appearance; save and reuse)",
+   "anchors": {},
+   "look": "Mid-30s, stocky bulldog build, short-cropped black hair, heavy stubble, scar-tough hard face; BLACK LEATHER JACKET over charcoal tee, black jeans. Cold ruthless gang boss bearing.",
+   "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+   "identity": "Mid-30s stocky man, short-cropped black hair, heavy stubble, hard bulldog face. Wardrobe LOCK: black leather jacket + charcoal tee. Text identity canonical until anchor exists."
+  },
+  "pursuit_aide": {
+   "name": "Pursuit Aide",
+   "relation": "pursuit leader's second-in-command, calls him Boss (ch99 first appearance)",
+   "status": "approved (ch99 first appearance; save and reuse)",
+   "anchors": {},
+   "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
+   "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+   "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
+  },
+  "liu_zhichuang": {
+   "name": "Liu Zhichuang",
+   "relation": "Tang family driver's son; Shuyu's forced groom (ch129+)",
+   "status": "scene-specific, beats-derived look (no anchors yet)",
+   "look": "Young man, VERY fat/chubby build, enormously round fleshy face, tiny squinting eyes, double chin, bulbous nose, huge soft body; plain simple dark clothes (driver's-son household). Nicknamed 'moti suar' by Shuyu.",
+   "restriction": "No approved anchor images; describe from this look only. First appearance ch129 b42/b47-b50.",
+   "anchors": {}
+  },
+  "wushou_daoshi": {
+   "name": "Wushou Daoshi (拂尘道人)",
+   "relation": "Itinerant Daoist master; shifu figure to Su Xun/Su Wen; ch132 first appearance, ch133-134 alongside Qiming+Xinlan",
+   "look": "Elderly East Asian Daoist master; grey-white hair in a high topknot, long full white beard and long white moustache, very bushy white eyebrows, stern expressive weathered face; dark grey hanfu robe with white sash belt; ALWAYS carries a white horsehair fly-whisk (拂尘)",
+   "props": "white horsehair fly-whisk (拂尘)",
+   "status": "locked (canon render ch132_s09.jpg; CH133 s01-s22 approved)"
+  },
+  "tang_liye": {
+   "name": "Tang Liye (narration name, ch134)",
+   "relation": "Tang Shanhe's son; gatekeeper at Tang estate door ('Buzurg MERE papa hain!'); SAME PERSON as tang_chengye (ch134 narration name variant) — face = tang_chengye anchor",
+   "look": "Stern middle-aged East Asian man; swept-back black hair greying at temples, sharp angular face, grey-green eyes, CLEAN-SHAVEN, hard arrogant scowl; dark charcoal Mandarin-collar jacket with white piping (Tang family style)",
+   "anchors": {
+    "v01/close.png": "c81520dbb4c9d9de914969188e0df3275ee7c2207523dfcc0897c1199aa39775",
+    "v01/mirror.png": "42d80edb60e7694d9f8e19c714ef83a62f7d459ab1b70a1cd8e48ba9b8597cc2"
+   },
+   "status": "provisional alias (ch134 narration 'Liye' = tang_chengye; user to confirm)"
+  },
+  "tang_guards": {
+   "name": "Tang estate guards (generic extras)",
+   "relation": "Tang family household guards at the estate door (ch134 b45-b48)",
+   "look": "Two broad uniformed estate guards in dark charcoal uniforms, stern faces, no individual features",
+   "status": "background extras (ch134)"
   }
+ },
+ "chapter63_keys": {
+  "S": "su_xun",
+  "Q": "su_qiming",
+  "G": "gu_qingwan",
+  "P": "lead_officer",
+  "W": "su_wanqing",
+  "R": "su_xinrou"
+ }
 }
