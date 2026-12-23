@@ -749,3 +749,7 @@ Reply: CH130 b4 = S28-S37 (begging arc). Through S37/50. Question asked.
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user) "Haan — generate karo"
 Reply: CH130 b5 = S38-S47 (drag-off + gossip + Shauun scene; tang_liye + liu_father registered). Through S47/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Haa and new chracter ko always register ka diya karo and also ye saare chapter complete ke baad upload karna uske baad mujhse new chapter ki drive link maangna mai de dunga ye series abhi continue chalegi rate limit ps always question puchhna continue karna hai ya nhi"
+Reply: S48-S50 generated -> CH130 + SERIES 121-130 RENDER COMPLETE (500/500). Rules locked (register always, upload-then-ask-for-new-link, rate-limit question). Upload starting.
