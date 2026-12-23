@@ -705,3 +705,7 @@ Reply: NEW RULE logged (always ask "Next 10 generate karein?" Y/N + free-text in
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user) "Haan — generate karo"
 Reply: CH129 batch 2 = S11-S20 (dusty temple hall, Vemn=wen mentioned-only). Through S20/50. Committed + pushed. Asked next-batch question.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "S06,and yes"
+Reply: s06 regenerated (anatomy fix). S21-S29 (godown arc — su_wen on-screen). CH129 through S29/50. s30 pending first. Asked question.
