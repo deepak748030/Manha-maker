@@ -677,3 +677,7 @@ Reply: s03/s05/s09 regenerated (borderless+identity fix); S11-S17 generated. CH1
 ### NakliWaaris-ACF9C21B9922
 User: "Continue ,last image regenerate krdo, aur ye bhi fix karo jyadatar images mai ik chacter hi kyo dikhta hai fix karo jaise do ya jitne bhi log baat kar rahe hai to wo bhi dikhne chahiye agr jb jarurt pade tb hi ik character dikhao and unwanted background blur bhi na karo agr need hai tabhi karna"
 Reply: s17 regenerated (two-shot). S18-S26 with NEW RULES (multi-person mandatory, no unwanted blur). CH128 through S26/50.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue , last image regenerate"
+Reply: s26 regenerated. S27-S30 (xun on-screen per beats; front.png anchor path fix). S31-S35 pending first next continue (5 cap slots lost to path errors).
