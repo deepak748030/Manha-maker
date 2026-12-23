@@ -764,3 +764,7 @@ Reply: CH131 b1 = S01-S10 (Xun x Muyan night arc). Through S10/50. Question aske
 ### NakliWaaris-ACF9C21B9922
 User: (ask_user custom) "4 regenerate and haa"
 Reply: s04 regenerated + S11-S19 generated (jealousy + Bainian eruption). S20 pending-first. Through S19/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH131 b3 = S20-S27 (slapstick fight). s28+s29 pending (moderation+cap). Through S27/50. Question asked.
