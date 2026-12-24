@@ -34,3 +34,8 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 ## 2026-12-24 — fresh CH02 GATE B COMPLETE (31/31 ALL PASS)
 - Batch 3 (11 images) individually inspected: ALL PASS. Highlights: pen-cap-in-teeth story beat exact (SC013); jihan tomato-red blush registry-exact (SC013B); shitai teacher attire verified in SC011B/SC011C/SC012/SC014/SC014B (5 more — now 8/8 teacher images perfect); SC014C jihan sparkle ending shot with large dark brown pupils.
 - Full tally: 31/31 PASS, 1 rejected+fixed+preserved (SC007 violet iris -> dark brown v2).
+
+## 2026-12-24 — fresh CH03 batch 1 Gate B
+- 10/10 individually inspected: ALL PASS, 0 rejects.
+- DONG DEBUT (SC005 + SC005B) — USER RULES 100% VERIFIED: formal teacher attire (white shirt buttoned to collar + pen in chest pocket + navy tie + charcoal suit jacket + dark trousers + black belt) in BOTH images; LARGE dark pupils + natural eyelids (no zombie, no pinprick); sly look conveyed via thin arched sly brows + sour smirk (NOT narrow eyes). The user's two standing corrections are now fully implemented.
+- Shitai attire perfect in SC001/SC003/SC003B/SC004/SC004B (5/5); jihan state A perfect (SC002/SC002B/SC003); shaoyi locked hoodie everywhere.

@@ -196,7 +196,7 @@
           "SC005",
           "SC005B"
         ],
-        "status": "GENERATED 10/10, Drive-backed-up, Gate B PENDING (next turn \u2014 DONG debut special check!)"
+        "status": "COMPLETE \u2014 10/10 generated, Gate B 10/10 ALL PASS (DONG corrected debut: formal attire + large dark pupils VERIFIED)"
       },
       {
         "id": "CH03-IMG-B2",
@@ -212,7 +212,7 @@
           "SC009",
           "SC009B"
         ],
-        "status": "PENDING"
+        "status": "GENERATED 10/10, Drive-backed-up, Gate B PENDING (next turn)"
       },
       {
         "id": "CH03-IMG-B3",
@@ -229,13 +229,12 @@
           "SC013B",
           "SC013C"
         ],
-        "status": "PENDING"
+        "status": "PENDING (11 images SC010..SC013C)"
       }
     ],
-    "generated": 10,
+    "generated": 20,
     "rejected": 0,
-    "gate_b_inspected": [],
-    "gate_b_pending": [
+    "gate_b_inspected": [
       "SC001",
       "SC001B",
       "SC002",
@@ -247,6 +246,18 @@
       "SC005",
       "SC005B"
     ],
-    "status": "pre-production COMPLETE; Dong prompts CORRECTED to registry-locked formal core (old prompts had user-REJECTED descriptions); batch 1 generated+uploaded"
+    "gate_b_pending": [
+      "SC005C",
+      "SC006",
+      "SC006B",
+      "SC007",
+      "SC007B",
+      "SC008",
+      "SC008B",
+      "SC008C",
+      "SC009",
+      "SC009B"
+    ],
+    "status": "20/31 generated; batch1 Gate B 10/10 PASS (DONG rules verified); batch2 generated+uploaded, Gate B next turn"
   }
 }

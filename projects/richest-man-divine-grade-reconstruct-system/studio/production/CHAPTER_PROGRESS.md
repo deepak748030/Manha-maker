@@ -39,3 +39,6 @@
 - Established narration verbatim (13 beats); old archive (20 PNG + 13 mp3 + beats JSON) untouched.
 - CRITICAL: old ch03 Dong prompts contained user-REJECTED attributes (small sly narrow eyes; gray short-sleeve shirt + loosened tie). Fresh 31 prompts use registry-LOCKED Dong core (LARGE dark pupils, natural eyelids, thin arched sly brows, formal white shirt+pen+navy tie+charcoal suit). Old 20 PNGs archived, fresh images regenerated under locked system.
 - Tree + Drive CHAPTER_03 (13 subfolders) + 6 docs uploaded; batch 1 (10 images incl. DONG DEBUT SC005/SC005B) generated + Drive-backed-up.
+
+## NEW PRODUCTION — CHAPTER_03: IMAGES 20/31 (2026-12-24)
+- Batch 1 Gate B 10/10 ALL PASS — DONG corrected debut VERIFIED (user attire + eye rules 100%). Batch 2 (dong challenge scenes incl. flee scene) generated + Drive-backed-up, Gate B next turn.
