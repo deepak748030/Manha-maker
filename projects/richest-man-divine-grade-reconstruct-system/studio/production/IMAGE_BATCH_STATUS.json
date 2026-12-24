@@ -3,9 +3,9 @@
   "production": "new (Master V2.0)",
   "chapter_01_fresh": {
     "planned": 18,
-    "generated": 10,
+    "generated": 18,
     "approved": 0,
-    "rejected": 1,
+    "rejected": 2,
     "batches": [
       {
         "id": "CH01-IMG-B1",
@@ -21,7 +21,7 @@
           "s05b",
           "s05c"
         ],
-        "status": "GENERATED 10/10 \u2014 Gate B in progress (4 inspected: s01 PASS, s02 PASS, s04 PASS, s05 REJECTED); s05 regen PENDING",
+        "status": "COMPLETE \u2014 10 generated; s05 regenerated (background people removed) PASS; s04b regenerated (blue-white glow continuity) PASS",
         "inspected": [
           "CH01_SC001_FINAL.png PASS",
           "CH01_SC002_FINAL.png PASS (shock eyes OK \u2014 large dark pupils)",
@@ -49,7 +49,7 @@
           "s10",
           "s11"
         ],
-        "status": "PENDING"
+        "status": "COMPLETE \u2014 8 generated (s06,s07,s07b,s08,s08b,s09,s10,s11)"
       },
       {
         "id": "CH01-IMG-B3",
@@ -58,6 +58,33 @@
         ],
         "status": "PENDING"
       }
-    ]
+    ],
+    "gate_b_inspected_pass": [
+      "SC001",
+      "SC001B",
+      "SC001C",
+      "SC002",
+      "SC003",
+      "SC004",
+      "SC004B (regen blue)",
+      "SC005 (regen no-people)",
+      "SC005B",
+      "SC009 (4 chars OK)",
+      "SC011 (jihan reveal hero shot)"
+    ],
+    "gate_b_pending_inspection": [
+      "SC005C",
+      "SC006",
+      "SC007",
+      "SC007B",
+      "SC008",
+      "SC008B",
+      "SC010"
+    ],
+    "gate_b_rejected_preserved": [
+      "SC005 v1 background people (07_REJECTED_IMAGES)",
+      "SC004B v1 golden capsules (07_REJECTED_IMAGES)"
+    ],
+    "status": "18/18 images generated; Gate B 11/18 inspected ALL PASS; 7 pending inspection; 2 rejected preserved + regenerated"
   }
 }

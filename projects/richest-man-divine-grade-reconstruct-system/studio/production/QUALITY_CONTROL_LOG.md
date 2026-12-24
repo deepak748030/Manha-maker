@@ -10,3 +10,9 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 ## 2026-12-24 — fresh CH01 batch 01 Gate B
 - s01/s02/s04 PASS: locked shaoyi design, large dark pupils incl. shocked face (eye rule verified), palette frozen OK, anatomy OK.
 - s05 (mom window) REJECTED: model added prominent background people on the street (startled boy in white tee + 2 men) — violates doc §6 (no unnecessary background people) and risks confusion with MC. Rejected copy preserved at production/CHAPTER_01/07_REJECTED_IMAGES/CH01_SC005_REJECTED_v1_background_people.png. Regen with 'street below empty of people, no other people' next turn.
+
+## 2026-12-24 — fresh CH01 batch 02 + regens (Gate B)
+- s05 regen (empty street) PASS; s04b REJECTED v1 (golden capsules vs blue-white in s04 — glow-color continuity defect, same beat) -> regenerated blue-white PASS; golden v1 preserved from git dff7b3e in 07_REJECTED_IMAGES.
+- s09 classroom PASS: teacher = maroon blazer+bun+glasses (role-perfect), jihan glasses-on coughing, li huichun grinning, shaoyi entering — 4 registry characters correct.
+- s11 REVEAL PASS (hero shot): jihan lotus face+blush+glasses on desk, both large dark pupils, warm glow.
+- PROCESS NOTE: rejected s04b v1 was overwritten at regen time before copy; recovered from git history — rule strengthened: ALWAYS copy to 07_REJECTED_IMAGES BEFORE regenerating.
