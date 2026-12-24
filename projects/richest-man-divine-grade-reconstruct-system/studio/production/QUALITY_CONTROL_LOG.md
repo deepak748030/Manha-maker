@@ -24,3 +24,9 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 
 ## 2026-12-24 — fresh CH02 batch 1 Gate B
 - 10/10 individually inspected: ALL PASS, 0 rejects. Locked prompts worked first try: blue-white pill glow (SC001/SC001B), jihan state A registry-perfect (SC005/SC005B/SC006B), shaoyi locked hoodie everywhere, large dark pupils everywhere, no readable text (abstract math scribbles only, story-supported), anatomy clean.
+
+## 2026-12-24 — fresh CH02 batch 2 Gate B + batch 3 start
+- Batch 2: 9/10 PASS. SC007 REJECTED v1: jihan's iris rendered VIOLET in the ECU (registry = dark brown; user eye-color strictness) -> preserved in 07_REJECTED_IMAGES BEFORE regenerating -> v2 with explicit 'DARK BROWN IRIS (never violet, never purple)' -> PASS (verified).
+- Shitai teacher attire rule VERIFIED in 3/3 batch-2 images (SC009 entry, SC009B close, SC010B lion roar) — maroon blazer + bun + glasses every time.
+- Lingling debut registry-perfect (SC007B, SC008). Lihuichun tousled+uniform perfect (SC010).
+- Batch 3 first 9 generated (SC011..SC014); Gate B pending; SC014B/SC014C remaining.

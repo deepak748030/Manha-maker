@@ -22,3 +22,6 @@
 
 ## NEW PRODUCTION — CHAPTER_02: IMAGES 20/31 (2026-12-24)
 - Batch 1 Gate B 10/10 ALL PASS (0 rejects); batch 2 (SC006C..SC010B incl. lingling debut + shitai locked teacher attire) generated + Drive-backed-up, Gate B next turn.
+
+## NEW PRODUCTION — CHAPTER_02: IMAGES 29/31 (2026-12-24)
+- Batch 2 Gate B: 9 PASS + SC007 violet-iris rejected->preserved->regenerated->PASS. Shitai attire 3/3 perfect. Batch 3: 9/11 generated.
