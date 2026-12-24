@@ -162,3 +162,4 @@
 {"parent": "6dd6f60ba64248a7d6ab36a2939d2bfe113a0928", "note": "CH140 batch-4 s30-s39 done 10/10, torn-seam modest formula passed; 39/50", "staged": {}}
 {"parent": "725ac3b14d8df4a101a92cd8f1fc77c11fbee586", "note": "CH140 batch-5 s40-s49 done 10/10, Muyan/Bainian locks set; 49/50, s50 left", "staged": {}}
 {"parent": "4506ea3b2b1b2d4c9eef31c160fe4eaa0713b77f", "note": "CH140 COMPLETE 50/50 zero blocks; awaiting Drive upload instruction", "staged": {}}
+{"parent": "c5d6226643722891df092dc40877f4efdbeb784d", "note": "CH140 upload partial s01-s15/50, rate-limit stop, resume s16 next", "staged": {}}
