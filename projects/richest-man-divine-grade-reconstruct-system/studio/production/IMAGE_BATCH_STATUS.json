@@ -179,5 +179,74 @@
     "gate_b_rejected_preserved": [
       "SC007 v1 violet iris (07_REJECTED_IMAGES)"
     ]
+  },
+  "chapter_03_fresh": {
+    "batches": [
+      {
+        "id": "CH03-IMG-B1",
+        "planned": [
+          "SC001",
+          "SC001B",
+          "SC002",
+          "SC002B",
+          "SC003",
+          "SC003B",
+          "SC004",
+          "SC004B",
+          "SC005",
+          "SC005B"
+        ],
+        "status": "GENERATED 10/10, Drive-backed-up, Gate B PENDING (next turn \u2014 DONG debut special check!)"
+      },
+      {
+        "id": "CH03-IMG-B2",
+        "planned": [
+          "SC005C",
+          "SC006",
+          "SC006B",
+          "SC007",
+          "SC007B",
+          "SC008",
+          "SC008B",
+          "SC008C",
+          "SC009",
+          "SC009B"
+        ],
+        "status": "PENDING"
+      },
+      {
+        "id": "CH03-IMG-B3",
+        "planned": [
+          "SC010",
+          "SC010B",
+          "SC010C",
+          "SC011",
+          "SC011B",
+          "SC011C",
+          "SC012",
+          "SC012B",
+          "SC013",
+          "SC013B",
+          "SC013C"
+        ],
+        "status": "PENDING"
+      }
+    ],
+    "generated": 10,
+    "rejected": 0,
+    "gate_b_inspected": [],
+    "gate_b_pending": [
+      "SC001",
+      "SC001B",
+      "SC002",
+      "SC002B",
+      "SC003",
+      "SC003B",
+      "SC004",
+      "SC004B",
+      "SC005",
+      "SC005B"
+    ],
+    "status": "pre-production COMPLETE; Dong prompts CORRECTED to registry-locked formal core (old prompts had user-REJECTED descriptions); batch 1 generated+uploaded"
   }
 }

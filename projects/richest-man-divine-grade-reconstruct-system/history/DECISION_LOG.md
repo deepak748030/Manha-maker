@@ -70,3 +70,7 @@
 - Build passed QA FIRST TRY: 37 shots, max dwell 13.66s, A/V delta 0.0 (no mp3-padding issue — no concat padding was needed this time), 10232 frames, decode clean.
 - Runtime 409.28s = 6 min 49.3 sec >= ch01 floor 6:48.84.
 - Master 99,588,383 B < 100MB cap -> uploaded as ONE untouched file to Drive (no chunk split needed — best-case delivery).
+
+## 2026-12-24 — FRESH CHAPTER_03 launched (Master V2.0)
+- CRITICAL FIX at prompt stage: old archived ch03 prompts described teacher Dong with user-REJECTED attributes ('small sly narrow eyes' = zombie pupils; 'cheap gray short-sleeve shirt + loosened tie' = student-like clothes). Fresh prompts corrected to registry-LOCKED core: LARGE dark pupils + natural eyelids + thin arched sly brows (sly look without tiny pupils) + formal teacher attire (white shirt buttoned to collar, pen in chest pocket, navy tie, charcoal suit jacket, dark trousers) in EVERY Dong image. Documented in source notes + prompts file.
+- Established 13-beat narration verbatim; proven ch03 sub-shot plan (31 images). Old archive untouched (20 PNG + 13 mp3 kept; nothing deleted).

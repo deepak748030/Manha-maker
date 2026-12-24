@@ -16,4 +16,9 @@
 | CH02-AUD | 02 | 13 narration clips voice-00 | 1 | COMPLETED | 13/13 generated+measured (410.04s) |
 | CH02-VID | 02 | Build + Gate C + Drive delivery | 1 | COMPLETED | 6:49.28, QA PASS delta 0.0, ONE master file on Drive |
 
-| CH03-PRE | 03 | Fresh ch03 pre-production (same system) | 1 | PENDING | old ch03 archived: chapters/03/ 20 PNG + 13 mp3 + chapter03_beats.json — reuse verbatim |
+| CH03-PRE | 03 | Fresh ch03 pre-production | 1 | COMPLETED | Dong prompts CORRECTED to locked core |
+| CH03-IMG-B1 | 03 | ch03 image batch 1 (SC001..SC005B) | 1 | GENERATED | 10/10 + Drive backup; Gate B next turn (DONG debut!) |
+| CH03-IMG-B2 | 03 | ch03 image batch 2 (SC005C..SC009B) | 1 | PENDING | prompts ready |
+| CH03-IMG-B3 | 03 | ch03 image batch 3 (SC010..SC013C) | 1 | PENDING | prompts ready |
+| CH03-AUD | 03 | 13 narration clips voice-00 | 1 | PENDING | established narration verbatim |
+| CH03-VID | 03 | Build + Gate C + Drive delivery | 1 | PENDING | floor 408.84s, runtime in minutes |

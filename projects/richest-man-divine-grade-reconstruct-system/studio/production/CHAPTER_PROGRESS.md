@@ -34,3 +34,8 @@
 - Build FIRST TRY: 37 sub-shots 1920x1080 25fps crf19, max dwell 13.66s, A/V delta 0.0, decode clean, 10232 frames.
 - RUNTIME 409.28s = 6 min 49.3 sec (floor 6:48.84 MET, no tail-hold needed).
 - Drive: master 99,588,383 B uploaded as ONE untouched file (under 100MB!) + narration wav in CHAPTER_02/11_FINAL_VIDEO/.
+
+## NEW PRODUCTION — CHAPTER_03 (fresh): PRE-PRODUCTION COMPLETE, IMAGES 10/31 (2026-12-24)
+- Established narration verbatim (13 beats); old archive (20 PNG + 13 mp3 + beats JSON) untouched.
+- CRITICAL: old ch03 Dong prompts contained user-REJECTED attributes (small sly narrow eyes; gray short-sleeve shirt + loosened tie). Fresh 31 prompts use registry-LOCKED Dong core (LARGE dark pupils, natural eyelids, thin arched sly brows, formal white shirt+pen+navy tie+charcoal suit). Old 20 PNGs archived, fresh images regenerated under locked system.
+- Tree + Drive CHAPTER_03 (13 subfolders) + 6 docs uploaded; batch 1 (10 images incl. DONG DEBUT SC005/SC005B) generated + Drive-backed-up.

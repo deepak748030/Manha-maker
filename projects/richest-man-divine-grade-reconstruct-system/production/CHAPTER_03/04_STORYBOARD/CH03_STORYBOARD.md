@@ -1,0 +1,4 @@
+# CH03_STORYBOARD.md (doc §9) — 13 beats -> 31 images -> sub-shots (proven ch03 plan, auto-split if dwell >14.5s)
+Naming: s0x->SC00x, s0xb->SC00xB, s0xc->SC00xC (CH03_SCxxx_FINAL.png).
+- b01 teacher disbelief over paper -> s01, s01b | b02 pen returned to jihan -> s02, s02b | b03 jihan writes essay + speed-reading -> s03, s03b | b04 office English question -> s04, s04b | b05 dong challenge + wager -> s05, s05b, s05c | b06 1-second glance + timer -> s06, s06b | b07 reciting, dong pales -> s07, s07b | b08 118 elements, dong frozen -> s08, s08b, s08c | b09 dong flees stumbling -> s09, s09b | b10 live test with random book -> s10, s10b, s10c | b11 mountain of books -> s11, s11b, s11c | b12 dong sings + mom on phone -> s12, s12b | b13 antique shards box -> s13, s13b, s13c.
+- Sub-shot fx/fy/zoom0/motion/weights = proven chapter03_beats.json plan; auto virtual-cut split if any hold >14.5s. 180-deg classroom/office axis maintained.
