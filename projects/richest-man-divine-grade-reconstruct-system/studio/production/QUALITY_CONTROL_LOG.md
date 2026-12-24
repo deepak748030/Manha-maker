@@ -30,3 +30,7 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - Shitai teacher attire rule VERIFIED in 3/3 batch-2 images (SC009 entry, SC009B close, SC010B lion roar) — maroon blazer + bun + glasses every time.
 - Lingling debut registry-perfect (SC007B, SC008). Lihuichun tousled+uniform perfect (SC010).
 - Batch 3 first 9 generated (SC011..SC014); Gate B pending; SC014B/SC014C remaining.
+
+## 2026-12-24 — fresh CH02 GATE B COMPLETE (31/31 ALL PASS)
+- Batch 3 (11 images) individually inspected: ALL PASS. Highlights: pen-cap-in-teeth story beat exact (SC013); jihan tomato-red blush registry-exact (SC013B); shitai teacher attire verified in SC011B/SC011C/SC012/SC014/SC014B (5 more — now 8/8 teacher images perfect); SC014C jihan sparkle ending shot with large dark brown pupils.
+- Full tally: 31/31 PASS, 1 rejected+fixed+preserved (SC007 violet iris -> dark brown v2).

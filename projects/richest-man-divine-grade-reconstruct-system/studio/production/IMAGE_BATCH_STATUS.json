@@ -136,10 +136,10 @@
           "SC014B",
           "SC014C"
         ],
-        "status": "GENERATED 9/11 (SC011..SC014), Gate B PENDING; remaining SC014B + SC014C next turn"
+        "status": "COMPLETE \u2014 11/11 generated, Gate B 11/11 ALL PASS"
       }
     ],
-    "generated": 29,
+    "generated": 31,
     "rejected": 1,
     "gate_b_inspected": [
       "SC001",
@@ -161,9 +161,7 @@
       "SC009B",
       "SC009C",
       "SC010",
-      "SC010B"
-    ],
-    "gate_b_pending": [
+      "SC010B",
       "SC011",
       "SC011B",
       "SC011C",
@@ -172,9 +170,12 @@
       "SC012C",
       "SC013",
       "SC013B",
-      "SC014"
+      "SC014",
+      "SC014B",
+      "SC014C"
     ],
-    "status": "29/31 generated; Gate B 20/29 inspected ALL PASS; 1 rejected+fixed+preserved; last 2 images + batch-3 Gate B next turn",
+    "gate_b_pending": [],
+    "status": "COMPLETE \u2014 31/31 generated, Gate B 31/31 individually inspected ALL PASS, 1 rejected+fixed+preserved, all Drive-backed-up",
     "gate_b_rejected_preserved": [
       "SC007 v1 violet iris (07_REJECTED_IMAGES)"
     ]
