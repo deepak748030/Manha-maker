@@ -3,7 +3,7 @@
   "method": "NEW_METHOD_V3 (sentence-level exact sync, zero image repeats, seamless chapter chaining, combined video)",
   "ch01": {
     "sentences": 77,
-    "images_generated": 36,
+    "images_generated": 46,
     "images_gate_b_pass": [
       "S001",
       "S002",
@@ -45,7 +45,7 @@
       "S036"
     ],
     "rejected": 4,
-    "next": "Generate 40 missing sentence-images (S017,S018,S019,S023,S030,S039,S042,S043,S046-S077) over next turns; then ch01 narration TTS + sentence-synced build",
+    "next": "Gate B on S046-S055 filenames + generate remaining 30 sentence images (S048-S077) over 3 turns",
     "rejected_preserved": [
       "S027 v1 unregistered robe character",
       "S028 v1 unregistered robe character",
@@ -55,7 +55,10 @@
     "root_cause_note": "Abstract hologram prompts WITHOUT explicit 'no people, no person, no character, no human figure, empty scene' caused the model to add an unregistered character in wrong clothes (S027-S030). FIX MANDATORY for all abstract prompts: 'no people, no person, no character, no human figure, empty scene, only the glowing holographic elements'.",
     "rejected_status": "ALL 4 REJECTED v1 PRESERVED + REGENERATED with no-people fix -> 4/4 REGENS GATE B PASS",
     "sentence_map": "production/V3_COMBINED/02_SENTENCE_PLAN/ch01_sentence_image_map.json (CORRECTED after self-caught drift: 37 sentences covered by 41 unique images; 40 sentences NEED new images: S017,S018,S019,S023,S030,S039,S042,S043,S046-S077)",
-    "gate_b_pass": "ALL 36 GENERATED IMAGES GATE B PASS (S001-S026, S027-S030 v2, S031-S036)"
+    "gate_b_pass": "ALL 36 GENERATED IMAGES GATE B PASS (S001-S026, S027-S030 v2, S031-S036)",
+    "sentences_covered": 47,
+    "need_images": 30,
+    "need_list": "S048-S077 (jihan reveal block + exam + notebook + brand gold + midnight)"
   },
   "ch02": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch01 midnight line; last line bridges into ch03 paper-check; 74 sentences (74 unique images planned)"
