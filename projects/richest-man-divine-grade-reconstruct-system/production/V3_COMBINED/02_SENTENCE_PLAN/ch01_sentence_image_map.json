@@ -147,31 +147,31 @@
    "CH01V3_S055"
   ],
   "S048": [
-   "NEED"
+   "CH01V3_S056"
   ],
   "S049": [
-   "NEED"
+   "CH01V3_S057"
   ],
   "S050": [
-   "NEED"
+   "CH01V3_S058"
   ],
   "S051": [
-   "NEED"
+   "CH01V3_S059"
   ],
   "S052": [
-   "NEED"
+   "CH01V3_S060"
   ],
   "S053": [
-   "NEED"
+   "CH01V3_S061"
   ],
   "S054": [
-   "NEED"
+   "CH01V3_S062"
   ],
   "S055": [
-   "NEED"
+   "CH01V3_S063"
   ],
   "S056": [
-   "NEED"
+   "CH01V3_S064"
   ],
   "S057": [
    "NEED"
@@ -240,18 +240,9 @@
  "updated": "2026-12-24",
  "stats": {
   "sentences_total": 77,
-  "sentences_covered": 47,
-  "need_images": 30,
+  "sentences_covered": 56,
+  "need_images": 21,
   "need_list": [
-   "S048",
-   "S049",
-   "S050",
-   "S051",
-   "S052",
-   "S053",
-   "S054",
-   "S055",
-   "S056",
    "S057",
    "S058",
    "S059",
