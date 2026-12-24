@@ -149,3 +149,4 @@
 {"parent": "eca8c6138876bfb3a2180b7ad24e914bafe6809f", "note": "CH138 DRIVE-DELIVERED 54/54 verified; next CH139+CH140 remain in batch", "staged": {}}
 {"parent": "e83c21c5f734dae1f99ae418346cb2d91909865d", "note": "CH139 started, batch-1 s01-s09 done (s04 block->reframe pass), s10 pending, cleanup 286M->163M", "staged": {}}
 {"parent": "588de29559c32ff08cf69cf8854b0b8c27fa1c35", "note": "CH139 batch-2 s10-s19 (9/10, s15 retry pending turn limit); 18/50", "staged": {}}
+{"parent": "6a9d4f0da2cd2c5f92489a33cd25ed12f63bf4c0", "note": "CH139 batch-3 s15regen+s20-s28 done 10/10, Su Wen arrival anchor-perfect; 27/50", "staged": {}}
