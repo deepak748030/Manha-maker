@@ -124,7 +124,7 @@
     "gu_qingwan": {
       "name": "Gu Qingwan",
       "relation": "ally, not a sister",
-      "look": "Ch63 corrected S11: soft oval face, long dark straight hair, tailored taupe trouser suit and structured ivory collar. No robe or sash.",
+      "look": "Ch136 lock (home daily): soft oval face, long dark straight hair loose, tailored taupe trouser suit and structured ivory collar (Ch63 corrected station look — NOT the visit bun/blazer look); 'Wan' is Tianwei's pet name for her",
       "status": "user-mapped",
       "reference_scope": "Visit look: dark low bun, cream blazer, teal blouse. For station wardrobe and hair use corrected Ch63 S11/S12.",
       "anchors": {
@@ -148,7 +148,8 @@
       "anchors": {
         "v01/close.png": "2d3478f0925135894bdc16b438b9cef2c0497b21f3653d9be4bb68236ca8d231",
         "v01/mirror.png": "701daffcc9a15e8b4b8d066e1f5b62018db14f0cefa7e17bf06a0418a2485f1b"
-      }
+      },
+      "look": "CH136 lock: elderly patriarch, thin white hair, deeply lined kind-but-grumpy face (anchor defines); home outfit = dark knit cardigan over white shirt, grey trousers; wheelchair in treatment scenes s01-05, standing/walking from s04 onward per beats"
     },
     "gu_pingsheng": {
       "name": "Gu Pingsheng",
@@ -157,7 +158,8 @@
       "anchors": {
         "v01/close.png": "bd45f890f99906e26f825b9cdc5633da76bfe9cb1833f9b4fd343d76254d9282",
         "v01/mirror.png": "9366dbb3073b9b3b3c710088b4c1bcc936ece12692f79b3927e6ebc1116dee2e"
-      }
+      },
+      "look": "CH136 lock: 50+ son (anchor defines face); slate-grey casual collared shirt with rolled sleeves, dark trousers, leather slippers at home; cheerful teasing demeanor"
     },
     "tang_shanhe": {
       "name": "Tang Shanhe",
@@ -281,6 +283,18 @@
       "role": "Tang household gardeners/servants, background characters (CH135 b19-b22)",
       "look": "plain grey-blue servant tunics and trousers, simple cloth shoes, caps or tied hair, ordinary middle-aged men and women, respectful wary expressions",
       "notes": "CH135 registration per standing rule 'new character aaye to register'. Generic background cast — no single anchor needed."
+    },
+    "gu_yongnian": {
+      "name": "Gu Yongnian",
+      "role": "Gu Tianwei's son (Pingsheng's younger brother), Haibo's father; returns home in CH136 Part 2 (b36+)",
+      "look": "healthy middle-aged man around 50, short neat black hair with slight grey at temples, broad honest face, warm easy smile; homecoming outfit = navy-blue casual jacket over white shirt, dark trousers (CH136 lock)",
+      "status": "CH136 registration per standing rule; no anchor yet — described in prompts"
+    },
+    "gu_haibo": {
+      "name": "Gu Haibo",
+      "role": "Yongnian's son, Tianwei's grandson ('dada'), Pingsheng's 'bada bhatija'; recognizes Xun on sight — CH136 cliffhanger (b48-50); has sister Gu Chingyu (OFF-SCREEN mention, never depict)",
+      "look": "young adult around 20, lively bright eyes, short trendy black hair swept up, youthful round-ish cheerful face, slight dimple when grinning; homecoming outfit = light beige bomber jacket over white tee, jeans (CH136 lock)",
+      "status": "CH136 registration per standing rule; no anchor yet — described in prompts"
     }
   },
   "chapter63_keys": {
