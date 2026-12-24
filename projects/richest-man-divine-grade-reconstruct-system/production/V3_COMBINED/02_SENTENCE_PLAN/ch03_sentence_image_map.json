@@ -239,27 +239,24 @@
    "CH03V3_S079"
   ],
   "S080": [
-   "NEED"
+   "CH03V3_S080"
   ],
   "S081": [
-   "NEED"
+   "CH03V3_S081"
   ],
   "S082": [
-   "NEED"
+   "CH03V3_S082"
   ],
   "S083": [
-   "NEED"
+   "CH03V3_S083"
   ]
  },
  "updated": "2026-12-24",
  "stats": {
-  "covered": 79,
-  "need": 4,
-  "need_list": [
-   "S080",
-   "S081",
-   "S082",
-   "S083"
-  ]
+  "sentences_total": 83,
+  "covered": 83,
+  "need": 0,
+  "unique_images": 82,
+  "status": "COMPLETE"
  }
 }
