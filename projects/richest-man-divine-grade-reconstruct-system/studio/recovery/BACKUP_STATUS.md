@@ -84,3 +84,9 @@ V3 sentence-images S066-S075 (sentences S062-S071): S066 1IGvYObmSshmAuJDcG4nSOV
 V3 sentence-images S076-S081 (sentences S072-S077 ENDING BLOCK — CH01 IMAGE SET COMPLETE): S076 13Et36E2BHg6_SIxnwy2pclQuhCILZdxD | S077 1iA_jE9ys4QiWVBXyC8Bl4iuiyImtpuBy | S078 1cMWOt0oqYmw4eTXpXosnkuvX2bfOGAmd | S079 1uUZY5wI51VR1EWrCVZKBQvcFTj6i_c9N | S080 1Y5shry9fMTWI0LT5fx3T1D3tlYuWttR9 | S081 1FQ0vAtsluPC0cPhje-2V965vAHIiZual
 
 V3_AUDIO folder 1-vGucOaJ2exGvAeC0mmGbGrq8cJsHL_P: B01 1qqrZcFXpUCz73LS6wzFvdW-K_pWnpG1u | B02 1dFUVOTzhnPp7tVaiYWqGm7aozCP6PL2O | B03 1D90oR74mVVG_lioA_J8EzBcUremJLC2E | B04 1lh_IzmOT7oz35OS2CdXbhPCBRu8q4oWF | B05 16f2hHoS4zgBZqHfSVsnDESr0ySJAqrIt | B06 1uRK4PBhcG5q6cBLmQJtpofCoPkz5SYRw | B07 1XJGVLxXQj2ae57XbtD8HmlB5m4Yvp_Of | B08 1LwrDty99nQ47Nbd5pAWhF2segjIgtEdd | B09 1W7x29iD1lDEQ5nNFI1dB3AmQ8-Bl7cLp | B10 1EiNPE5jH0DhJKwFqngV6lHqyzEDFk-QV
+
+## CH01 V3 FINAL DELIVERY (2026-12-24, Drive V3_COMBINED_PRODUCTION)
+- chunk1of2 59,690,191 B id 1XmY5tskke6WbwNpWmbp7gUrmciwWmWxW (204s, delta 0.033, pass)
+- chunk2of2 51,355,011 B id 1yblsni82mad5bDxP92rd2l1itckiAZi3 (205s, delta 0.033, pass)
+- narration wav 78,597,198 B id 1fmqUIsGgsuBYAgWoLD4bSE6Vf8TmstHA
+- rejoin: concat demuxer -c copy -> ch01_v3_hindi_sentence_sync.mp4 (110,207,329 B local)

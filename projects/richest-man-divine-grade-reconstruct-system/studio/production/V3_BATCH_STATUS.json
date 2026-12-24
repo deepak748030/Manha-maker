@@ -45,7 +45,7 @@
       "S036"
     ],
     "rejected": 4,
-    "next": "b11-b13 TTS + sentence-boundary detection (silencedetect) + CH01 V3 sentence-synced BUILD",
+    "next": "Gate B remaining images + ch02 V3 production (74 sentence images) + ch03 V3 (83 images) + combined 20-chapter video",
     "rejected_preserved": [
       "S027 v1 unregistered robe character",
       "S028 v1 unregistered robe character",
@@ -68,7 +68,8 @@
       "S078 love notebook",
       "S080 brand gold"
     ],
-    "gate_b_remaining": "S037-S045, S046-S057, S060-S064, S066-S077 pending individual inspection \u2014 inspect before/at build"
+    "gate_b_remaining": "S037-S045, S046-S057, S060-S064, S066-S077 pending individual inspection \u2014 inspect before/at build",
+    "status": "COMPLETE \u2014 CH01 V3 SENTENCE-SYNCED: 6 min 49.4 sec, QA PASS (delta 0.0), 82 shots / 80 unique images / 0 repeats, delivered to Drive (2 chunks + wav)"
   },
   "ch02": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch01 midnight line; last line bridges into ch03 paper-check; 74 sentences (74 unique images planned)"
