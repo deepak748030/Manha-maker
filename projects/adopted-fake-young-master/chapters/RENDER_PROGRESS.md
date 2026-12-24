@@ -407,3 +407,4 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - **CH138 Batch-1 b01-b10 = ALL ✅ 10/10** (Tang villa: muni ka haal-puchna → "SU WEN KO CHHOD DO!" → Chengye inkaar → "MERA SHISHYA HAI!" triple freeze). 10/50.
 - **CH138 Batch-2 b11-b20 = ALL ✅ 10/10** (Tang villa: Chengye ka guilt-doubt → Wushou ka Hasya + sharton ka aadaan-paadan → sau-crore sach ka penny-drop → Shanhe ka shoulder-hand + izzat ki appeal). 20/50.
 - **CH138 Batch-3 b21-b30 = ALL ✅ 10/10** (Shanhe ka final order "HAAN bol do — KAAYAR hai!" → SU GHAR opened w/ plaid-sofa canon: Xinlan↔Wanqing lawyer-beti ladaai "Tang ke khilaf case kar!"). Su-ghar refs set: qin_xinlan+su_wanqing+su_qiming closes + ch133_s50 + ch136_s44 style anchor. 30/50.
+- **CH138 Batch-4 b31-b40 = ALL ✅ 10/10** (ladaai peak: Wanqing ka logic → "palan-poshan ka paisa wapas, ABHI alag!" → "XINROU kahan hai?!" → Xinlan cornered "kyunki... kyunki..."). 40/50. Off-screen kept: Xinrou (never depicted).
