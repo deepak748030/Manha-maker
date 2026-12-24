@@ -103,3 +103,7 @@ Executed: NEW_METHOD_V3.md written (sentence-level exact sync, zero image repeat
 - Sentence plans created from disk files: ch02 = 74 sentences, ch03 = 83 sentences.
 - CH02 V3 images S001-S009 generated (exact sentence prompts, locked cores + eye rule + blue-white glow rule + no-people-for-abstract rule) + Drive-backed-up. S001 = midnight pill creation — DIRECTLY CONTINUES ch01's last frame (midnight blue light) — seamless visual chain proven at image level.
 - CH02 sentence->image map created (disk file = source of truth). 65 ch02 images remain; ch03 (83) queued after.
+
+## 2026-12-24 — NEW USER RULE: MINIMUM 4 SECONDS PER IMAGE (V3)
+- User watched CH01 V3: "kai jagah image bahut fast change ho rahi hai minimum per image change time is 4 second kar do chalo continue karo ye bhi yaad rakhna".
+- Rule recorded in NEW_METHOD_V3.md §7: every image shot >=4.0s; short sentences grouped into >=4s visual units at sentence boundaries; long segments use multiple images (each >=4s) to maximize image count; CH01 V3 to be REBUILT under this rule; all future builds comply.

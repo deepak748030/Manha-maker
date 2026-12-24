@@ -28,3 +28,10 @@ User states this uploaded 408 MB and 1,124 MB files successfully (overrides earl
 - Step 1: Drive connector `initiate_resumable_upload` with file_name, mime_type, parent_id, file_size (exact bytes via stat -c '%s'), description -> returns session URI (7-day valid, pre-authorized).
 - Step 2: bash + curl PUT in 100MB chunks (104857600, multiple of 256KiB; last chunk smaller) to the session URI with Content-Range headers.
 - Step 3: complete only on `X-Goog-Upload-Status: final`; never print the session URI in chat; verify Drive-side size + link afterwards. Never compress/re-encode. Deliverable stays ONE untouched file.
+
+## 7. MINIMUM IMAGE HOLD = 4 SECONDS (user rule, 2026-12-24 — "yaad rakhna")
+User: "kai jagah image bahut fast change ho rahi hai minimum per image change time is 4 second kar do"
+- EVERY image shot in ANY video must hold >= 4.0 seconds. No rapid image flashing.
+- Sentence-sync adaptation: short sentences (<4s) are GROUPED into visual units (>=4s, starting at sentence boundaries); within a unit, its unique images are distributed equally, each holding >=4s. Images that cannot fit without dropping below 4s are unused (more images remain available for long segments).
+- Long segments (one image would hold >8s) split across their sentences' images (each >=4s) — maximizing image count while respecting the 4s minimum.
+- CH01 V3 (delivered earlier with sub-4s sentence cuts) MUST be rebuilt under this rule and redelivered. CH02/CH03 builds apply it from the start.

@@ -26,3 +26,7 @@ Append user feedback, what changed, which scenes/assets were affected, verificat
 - Feedback: "arena qusstion puchhna ye nhi qyestion jisme option milte hai... mainly mai 1 hi select karunga to choly quastion bna ke puchho jo abhi option diye aise end na karna then continue jab mai skectt karunga"
 - Change: all questions (incl. session-end "What should I do next?") must use the Arena ask_user tool with tappable options; user mostly picks 1 = Continue; after selection, continue immediately. Recorded in PRODUCTION_RULES.md §5.
 - Prevention: never end a turn with plain-text numbered options; always ask_user.
+
+## 2026-12-24 — User: minimum per-image change time 4 seconds
+- Feedback: "abse next mai kai jagah image bahut fast change ho rahi hai minimum per image change time is 4 second kar do chalo continue karo ye bhi yaad rakhna"
+- Action: standing rule added (NEW_METHOD_V3.md §7); CH01 V3 rebuild queued under 4s rule; CH02/CH03 builds will enforce >=4s per image.
