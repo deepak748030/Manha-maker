@@ -27,3 +27,8 @@ B01 1sjHvIWT-lLJOK10cYxje8n4r3G0cqZEx | B02 1d_0ieFfS6KUGln04zjh-aEMG9bwngBar | 
 - chunk2of2 46,666,021 B id 1ETrDAKVA0eeLJUGAxS7vSywluepygUty (204.6s, delta 0.0)
 - narration wav 78,753,990 B id 1RVhFJ9XB9Ujht8NIOQ-lOxhA8x5RslGC
 - rejoin: ffmpeg -f concat -safe 0 -i list.txt -c copy chapter01_fresh_hindi_v1.mp4
+
+## CH02 FRESH (2026-12-24): Drive CHAPTER_02 id 1loAttLNkBgy9GT-vybmJaf8k5rjPVX0- + 13 subfolders
+subfolders: 01 1BM5e9ZRKa1QgPAUUrnWRbG_kVUC1l7Ab | 02 1qjvl1_pDCP8Fc-MqNHo04XTH1O82-4ES | 03 17HUAiElqHRN5P2bDi3iz2ihETwd_CrC8 | 04 1wDQ103ODpFlLwc53i7IDkXmajNd5bqRn | 05 1Uylv4n7f9dq_mPS1Z7l1h3cRpbclUXRl | 06 1LvaZUVy2W2VlXmycz8Wu4MiL7jF3sTth | 07 1S4JTPqwBMNVfjdp75S3PtHdnHXKOtfiv | 08 1Waf_R7ud-9U_muTRuykbgUx8rOcEE1uB | 09 1BbQ8lTSHcdjw24Cbi1NSTv0r3yPb9yoU | 10 1iD-iDQlgQokzsUIS5jYAbcFa8aEHCiyz | 11 1ZDwEKmBhDyc6xTSmfYvyOnxNqm28JI6D | 12 17eahhvHRYiLhZPm9jmhCrdcCQ_QpWJjH | 13 19cm-Xxmw0_k9Xzok_r9C2gOR0Uw6iNBD
+docs: source 15khZATsrPaiFoWqd1D0MAA9LNl01wdOM | analysis 1o_6hlhyvbx72Hbf17aWO8qnYSnmO1HDy | storyboard 1HlnzwLMrhb-LwATWqywqiftDq11BIeZr | prompts 1FA3DV2HhGsfKz9uls1Zs0hMC_Ep2iAcl | voiceover 1Fv1y2vA5KyZ5yasL7ZJH7b8QrzXCLX03 | manifest 1JbuOW5bbOzuLPhxwf4LGkaHRiZ2Qt1Sz
+images B1: SC001 1wkbvL3CgFdYf6Kdh7ODYVXuOsyTx-vMD | SC001B 1GgC6Q50Vf6NfM2gfnsULavd_fsIZ99rH | SC002 1VAvzoZ3uRNc557h31aXH9qUTo5uw8PXW | SC003 14GvzJviVYOuZHPxMZaybB61UaqUqi0O6 | SC004 1iIRxmyaBIqmp_K4S0l9id4KP0O4y48_z | SC004B 1EfMT-Bs2t1_Div6gOckIxSF5RveQF5us | SC005 1nliachgpZXD5Y3GUgCoINLZpg1HWx3Rn | SC005B 1oScqTSf-d7LF05zEF2DozjOT7Ld9ehY9 | SC006 1N_hxMCEnfG3cQA2OGROm9w7jwdPSx13n | SC006B 1WQOtFFfXKW16IpPTqm0EJfCwK8TzA6as

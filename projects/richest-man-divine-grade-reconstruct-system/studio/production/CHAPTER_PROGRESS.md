@@ -14,3 +14,8 @@
 - RUNTIME 410.12s = 6 min 50.1 sec (ch01 floor 6:48.84 - NOT shorter; tail-hold 14.58s silence pad on b13, speech archived).
 - Drive verified: chunks + narration wav in CHAPTER_01/11_FINAL_VIDEO/; images in 06_FINAL_IMAGES/; audio in 09_AUDIO/; rejected preserved in 07_REJECTED_IMAGES/.
 - Git commit+push verified (video never committed).
+
+## NEW PRODUCTION — CHAPTER_02 (fresh): PRE-PRODUCTION COMPLETE, IMAGES 10/31 (2026-12-24)
+- Established source reused verbatim: 13-beat narration (chapters/02/Chapter_02_Hindi_Narration.txt) + proven 31-image/37-sub-shot plan (archive untouched).
+- Tree production/CHAPTER_02/ + Drive CHAPTER_02 (13 subfolders) + 6 docs uploaded. 31 locked prompts (eye rule + role clothing + blue-white glow rule). CHAR_008 wang lingling registered.
+- Batch 1 (10 images) generated + Drive-backed-up; Gate B next turn.

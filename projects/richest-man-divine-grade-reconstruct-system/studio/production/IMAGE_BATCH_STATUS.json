@@ -86,5 +86,74 @@
       "SC004B v1 golden capsules (07_REJECTED_IMAGES)"
     ],
     "status": "18/18 images generated; Gate B 11/18 inspected ALL PASS; 7 pending inspection; 2 rejected preserved + regenerated"
+  },
+  "chapter_02_fresh": {
+    "batches": [
+      {
+        "id": "CH02-IMG-B1",
+        "planned": [
+          "SC001",
+          "SC001B",
+          "SC002",
+          "SC003",
+          "SC004",
+          "SC004B",
+          "SC005",
+          "SC005B",
+          "SC006",
+          "SC006B"
+        ],
+        "status": "GENERATED 10/10, Drive-backed-up, Gate B PENDING (next turn)"
+      },
+      {
+        "id": "CH02-IMG-B2",
+        "planned": [
+          "SC006C",
+          "SC007",
+          "SC007B",
+          "SC008",
+          "SC008B",
+          "SC009",
+          "SC009B",
+          "SC009C",
+          "SC010",
+          "SC010B"
+        ],
+        "status": "PENDING"
+      },
+      {
+        "id": "CH02-IMG-B3",
+        "planned": [
+          "SC011",
+          "SC011B",
+          "SC011C",
+          "SC012",
+          "SC012B",
+          "SC012C",
+          "SC013",
+          "SC013B",
+          "SC014",
+          "SC014B",
+          "SC014C"
+        ],
+        "status": "PENDING"
+      }
+    ],
+    "generated": 10,
+    "rejected": 0,
+    "gate_b_inspected": [],
+    "gate_b_pending": [
+      "SC001",
+      "SC001B",
+      "SC002",
+      "SC003",
+      "SC004",
+      "SC004B",
+      "SC005",
+      "SC005B",
+      "SC006",
+      "SC006B"
+    ],
+    "status": "pre-production COMPLETE (tree+docs+31 prompts+CHAR_008 lingling registered+Drive tree 13 subfolders); batch 1 generated+uploaded"
   }
 }

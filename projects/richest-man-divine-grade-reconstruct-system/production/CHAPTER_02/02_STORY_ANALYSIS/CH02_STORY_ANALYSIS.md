@@ -1,0 +1,5 @@
+# CH02_STORY_ANALYSIS.md (doc §7)
+- Cast: shaoyi (CHAR_001), jihan (CHAR_002, state A glasses-on shy), shitai teacher (CHAR_004, LOCKED formal maroon blazer), lihuichun (CHAR_003), wang lingling (CHAR_008 NEW — jihan's deskmate/partner).
+- Beats (13): midnight super-brain pill -> class entrance mocked for blank paper -> speed-reading miracle -> snatches jihan's math notes -> devours whole register -> corrects jihan's 2 formula mistakes -> jihan+lingling shock -> shitai enters with test papers, shaoyi ignores -> friend thumbs-up + teacher lion-roar -> fluent English comeback + corrects teacher's grammar -> teacher challenges him to solve blank paper -> snatches jihan's pen (cap in teeth), solves at blazing speed -> 5 minutes! teacher disbelief, jihan sparkle. (Cliffhanger to ch03: "असली खेल अभी शुरू ही हुआ था".)
+- Tone: comic + triumphant; teacher = strict but fair (formal attire EVERY image — user rule).
+- Continuity from fresh ch01: same shaoyi/jihan/lihuichun designs; classroom geography as ch01 (blackboard front, windows right, jihan first-row front-left, shaoyi back).

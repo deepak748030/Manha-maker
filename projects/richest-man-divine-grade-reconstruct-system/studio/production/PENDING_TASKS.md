@@ -8,3 +8,10 @@
 | CH01-VID | 01 | Build + Gate C QA + Drive chunks + records | 1 | COMPLETED | 6:50.12, QA PASS, chunks on Drive |
 | CH01-THUMB | 01 | Thumbnail 16:9 | 2 | PENDING | with video |
 | (archived) | 03 old | Dong v4 retakes + remaining 11 images + build | 9 | BLOCKED (superseded by fresh-start directive) | only if user asks |
+
+| CH02-PRE | 02 | Fresh ch02 pre-production (tree+docs+31 prompts+Drive) | 1 | COMPLETED | 2026-12-24 |
+| CH02-IMG-B1 | 02 | ch02 image batch 1 (SC001..SC006B) | 1 | GENERATED | 10/10 + Drive backup; Gate B inspection next turn |
+| CH02-IMG-B2 | 02 | ch02 image batch 2 (SC006C..SC010B) | 1 | PENDING | prompts ready |
+| CH02-IMG-B3 | 02 | ch02 image batch 3 (SC011..SC014C) | 1 | PENDING | prompts ready |
+| CH02-AUD | 02 | 13 narration clips voice-00 | 1 | PENDING | established narration verbatim |
+| CH02-VID | 02 | Build + Gate C + Drive chunks + records | 1 | PENDING | floor 408.84s (6:48.84), runtime in minutes |

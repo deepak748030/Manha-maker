@@ -85,3 +85,8 @@ eyes.
 - 2026-12-16: CHAR_007 registered; user corrections applied to CHAR_004 (formal teacher attire) and
   CHAR_007 (v3 eyes + v4 formal teacher attire). Registry upgraded to doc-§5 format under Elite Manhwa
   Studio Master V2.0.
+
+## CHAR_008 — WANG LINGLING (registered 2026-12-24, fresh CH02)
+- Role: jihan's deskmate/partner, student, comic relief.
+- Core (LOCKED): "teenage Chinese girl student (original character, consistent design): shoulder-length straight dark hair, loose navy school uniform, friendly curious face, dark eyes with LARGE dark brown pupils and rich dark irises filling most of the eye, natural eyelids (never tiny pinprick pupils, never bulging all-white zombie eyes)"
+- First appearance: fresh CH02 (b06/b07 scenes s07b/s08).
