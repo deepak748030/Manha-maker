@@ -176,37 +176,37 @@
    "CH02V3_S058"
   ],
   "S059": [
-   "NEED"
+   "CH02V3_S059"
   ],
   "S060": [
-   "NEED"
+   "CH02V3_S060"
   ],
   "S061": [
-   "NEED"
+   "MERGED_INTO_S060"
   ],
   "S062": [
-   "NEED"
+   "CH02V3_S062"
   ],
   "S063": [
-   "NEED"
+   "CH02V3_S063"
   ],
   "S064": [
-   "NEED"
+   "CH02V3_S064"
   ],
   "S065": [
-   "NEED"
+   "CH02V3_S065"
   ],
   "S066": [
-   "NEED"
+   "CH02V3_S066"
   ],
   "S067": [
-   "NEED"
+   "CH02V3_S067"
   ],
   "S068": [
-   "NEED"
+   "CH02V3_S068"
   ],
   "S069": [
-   "NEED"
+   "CH02V3_S069"
   ],
   "S070": [
    "NEED"
@@ -226,25 +226,15 @@
  },
  "updated": "2026-12-24",
  "stats": {
-  "covered": 58,
-  "need": 16,
+  "covered": 69,
+  "need": 5,
   "need_list": [
-   "S059",
-   "S060",
-   "S061",
-   "S062",
-   "S063",
-   "S064",
-   "S065",
-   "S066",
-   "S067",
-   "S068",
-   "S069",
    "S070",
    "S071",
    "S072",
    "S073",
    "S074"
-  ]
+  ],
+  "note": "S061 is a punctuation fragment merged into S060 visual unit"
  }
 }
