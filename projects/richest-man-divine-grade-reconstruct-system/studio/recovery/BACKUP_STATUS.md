@@ -90,3 +90,6 @@ V3_AUDIO folder 1-vGucOaJ2exGvAeC0mmGbGrq8cJsHL_P: B01 1qqrZcFXpUCz73LS6wzFvdW-K
 - chunk2of2 51,355,011 B id 1yblsni82mad5bDxP92rd2l1itckiAZi3 (205s, delta 0.033, pass)
 - narration wav 78,597,198 B id 1fmqUIsGgsuBYAgWoLD4bSE6Vf8TmstHA
 - rejoin: concat demuxer -c copy -> ch01_v3_hindi_sentence_sync.mp4 (110,207,329 B local)
+
+## CH02 V3 images folder V3_CH02_IMAGES id 1VR1GMwQwz5_wf8oF22zYa2WcM9j0BvhX (2026-12-24)
+S001 1Gsck0fym5jOOWyuJQs79AtzD6oUENhy8 | S002 1FvPYW7mRWH__SNy2LAXqVs_GWTXEVIZz | S003 1EOm5N8MSiKyLFDSJNCtBwmT8CAqJoYx0 | S004 10p3v-M3Pm3ZoYx9eUDBjPgOa7hdweKk6 | S005 1A7AbLcgAiqd5B2aYZD6uUTEltCePcb4A | S006 1jr8xP7AeIkVU1roEN_YgCf7beQnKhtvA | S007 1tj9U0wIm1-K4vwc-cjjE4q-EBZ6XnmOb | S008 1vNW7_Ap8eHG5Etzhfvu_NohXlVl-VEsH | S009 1UbiQXkZvnUQAoTdwCtA555q3gE3lV3Wx

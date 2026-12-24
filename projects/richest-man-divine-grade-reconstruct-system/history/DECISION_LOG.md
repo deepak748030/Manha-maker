@@ -98,3 +98,8 @@ Executed: NEW_METHOD_V3.md written (sentence-level exact sync, zero image repeat
 - Sentence boundaries detected via ffmpeg silencedetect (constrained greedy selection + min-duration repair); S053/S077 got extra unique images to satisfy <=15s hold rule; tail-hold 4.89s silence pad (falls inside dramatic midnight pause — zero speech cut) -> 409.36s = 6 min 49.4 sec >= floor 6:48.84.
 - Custom builder tools/build_v3_sentence_sync.py (imageio ffmpeg — system static build too old for scale eval). QA: verify_av_sync PASS delta 0.0, 10234 frames exact, decode clean. Gate C frames visually verified (first=S001 headache, last=S083 midnight bridge to ch02!).
 - Delivery: resumable upload ATTEMPTED per user's pasted method (initiate_resumable_upload OK, session created) but bash egress blocks googleapis.com (SSL_ERROR_SYSCALL — allowed hosts: github/npm/pypi only) -> stopped and reported per standing rule -> established user-approved chunk delivery used: 2 shot-boundary chunks (59.7MB + 51.4MB, both pass, rejoinable) + narration wav -> Drive V3_COMBINED_PRODUCTION.
+
+## 2026-12-24 — CH02 V3 PRODUCTION LAUNCHED
+- Sentence plans created from disk files: ch02 = 74 sentences, ch03 = 83 sentences.
+- CH02 V3 images S001-S009 generated (exact sentence prompts, locked cores + eye rule + blue-white glow rule + no-people-for-abstract rule) + Drive-backed-up. S001 = midnight pill creation — DIRECTLY CONTINUES ch01's last frame (midnight blue light) — seamless visual chain proven at image level.
+- CH02 sentence->image map created (disk file = source of truth). 65 ch02 images remain; ch03 (83) queued after.
