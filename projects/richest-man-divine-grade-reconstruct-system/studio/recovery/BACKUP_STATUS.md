@@ -59,3 +59,10 @@ images B1: SC001 17eN0UpsCMshH6atAOARMa7N9TuiqiAAz | SC001B 182SKo3xD8sFYe80kBJo
 
 ## CH03 images B2 (2026-12-24, Drive 06_FINAL_IMAGES 1nOg9GtrM-Rchuhq1xyCEVRHwOZvy00Q3)
 SC005C 12pISUlRU19sTKPLEpKGWnkzaAe-21e0r | SC006 1oUN2B0o6NECPBeWJPmwv1vweiZa4GG4I | SC006B 1BGVrLIbOxD-g6Hu7FHDCA_0bPHIb0L0- | SC007 19TCaUKZ5AD9UXTSg5JN3FVnMga0KkEV1 | SC007B 1wsEduMlV7q8sbwO-t2fPN2NLjxRGPGpH | SC008 1WUSxTRuEowSWUk25Hxn1SXpubaQPwKeI | SC008B 1j69YqMrsrFmK0oSEtDKgkcVAIXUQU_zU | SC008C 1TCnWiH-TYIeLBEdNxDD3NX9LH0Gf0WKy | SC009 13BPAQLkUXMZ1-jGC72H2Db9XuLJLnGw- | SC009B 1Phm-f2P6ko2cvazLC9Fo648mq34X3tkq
+
+## V3 COMBINED REBUILD (2026-12-24) — Drive V3_COMBINED_PRODUCTION id 1sKLOdTfi2AlFS2Pb73VTw-v-rWvtK1Yu
+Method doc: studio/system/NEW_METHOD_V3.md (sentence-level sync, zero image repeats, seamless chapter chaining, combined 20-chapter video, user resumable upload 3-step method recorded)
+Old v2 outputs ARCHIVED (not deleted) in ARCHIVE_SUPERSEDED_V2/
+CH01 v3 narration: third-person unified, name unified "ली हुई चुन", ending bridges into ch02 opening ("उसी रात ठीक बारह बजे...")
+CH01 v3 sentence plan: 77 sentences = 77 unique images (vs 18 before)
+Images S001-S010 uploaded: S001 1k7JHO4QgUjPnM25T2jENOEB0RDIidRN- | S002 1Y3dYMO-lYtOGDb3RDeyYtHxS7xzpfZHb | S003 1qJhsqpKrp-QlNmAYfRdmvehgVg-Oifft | S004 15dHH972xMGKUc92DWFX3bcxfnJ6jUuL9 | S005 1SOLNJcht9_xoA0YYNleenpSkVQ0ZbbbP | S006 1W6PUqAHNUVLU8vAvMy4lphf_DdTnMKGj | S007 16444D_IjuOU74d-aH-hnH4JhKWY5SHf4 | S008 1w3WWDB567ZR1VTtv4zGX1sDgDq0CQhcV | S009 1RTwwuYOeNvgjTjjOUu5MGTAoGS4eH5Tr | S010 1MhLeZ-G5bixvsOIS8gTQP1iVVqZvca3h
