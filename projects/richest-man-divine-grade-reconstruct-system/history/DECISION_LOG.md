@@ -82,3 +82,8 @@ Executed: NEW_METHOD_V3.md written (sentence-level exact sync, zero image repeat
 
 ## 2026-12-24 — V3 rebuild progress: CH01 images 20/77
 - S001-S010 Gate B inspected 10/10 ALL PASS (0 rejects) — locked cores + eye rule + blue-white glow rule all holding in sentence-level format. S011-S020 generated + Drive-backed-up (Gate B next turn). User selected: continue rebuild; ch4-20 narrations to be written by agent from webnovel story facts (best effort) unless user provides text.
+
+## 2026-12-24 — V3 rebuild progress: CH01 images 30/77 + narration chain COMPLETE
+- Gate B S011-S020: 10/10 ALL PASS (20/20 total, 0 rejects) — mom registry-perfect + empty streets (s05 lesson applied), capsule scenes exact.
+- S021-S030 generated (bike energy, system rules visualizations). Gate B pending.
+- NARRATION CHAIN COMPLETE: ch01->ch02->ch03 now flow seamlessly (each chapter's last sentence IS the next chapter's opening scene). Sentence counts: ch01=77, ch02=74, ch03=83 -> 234 unique images for ch1-3.

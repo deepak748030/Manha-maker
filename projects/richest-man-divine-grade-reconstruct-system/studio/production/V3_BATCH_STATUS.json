@@ -3,7 +3,7 @@
   "method": "NEW_METHOD_V3 (sentence-level exact sync, zero image repeats, seamless chapter chaining, combined video)",
   "ch01": {
     "sentences": 77,
-    "images_generated": 20,
+    "images_generated": 30,
     "images_gate_b_pass": [
       "S001",
       "S002",
@@ -14,9 +14,7 @@
       "S007",
       "S008",
       "S009",
-      "S010"
-    ],
-    "gate_b_pending": [
+      "S010",
       "S011",
       "S012",
       "S013",
@@ -28,14 +26,26 @@
       "S019",
       "S020"
     ],
+    "gate_b_pending": [
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030"
+    ],
     "rejected": 0,
-    "next": "Gate B S011-S020 + generate S021-S030"
+    "next": "Gate B S021-S030 + generate S031-S040 (luxury car dream + classroom scenes)"
   },
   "ch02": {
-    "narration_v3": "PENDING (boundary rewrite: first line continues ch01 midnight sentence; last line bridges to ch03)"
+    "narration_v3": "COMPLETE \u2014 first sentence continues ch01 midnight line; last line bridges into ch03 paper-check; 74 sentences (74 unique images planned)"
   },
   "ch03": {
-    "narration_v3": "PENDING (boundary rewrite: first line continues ch02 paper-check; last line bridges to ch04)"
+    "narration_v3": "COMPLETE \u2014 first sentence continues ch02 last line; last line bridges into ch04 box-opening; 83 sentences (83 unique images planned)"
   },
   "ch04_to_ch20": {
     "narration_source": "PENDING \u2014 user chose option: agent writes from webnovel story facts (best effort) after ch1-3 rebuild; user may also paste text"
