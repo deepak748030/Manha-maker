@@ -1,0 +1,24 @@
+{
+  "full_decode_errors": "none",
+  "container_duration_header_s": "00:06:49.28",
+  "video_stream_duration_s": 409.28,
+  "audio_stream_duration_s": 409.28,
+  "av_duration_delta_s": 0.0,
+  "av_sync_pass": true,
+  "frame_count": 10232,
+  "expected_frames": 10232,
+  "fps": 25,
+  "tolerance_target_s": 0.04,
+  "stream_headers": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1748 kb/s, 25 fps, 25 tbr, 12800 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)"
+  ],
+  "human_listen_through": "not performed by tool; beginning/joins/end frames extracted for human check",
+  "outputs": {
+    "video": "outputs/final/chapter02_fresh_hindi_v1.mp4",
+    "video_sha256": "de60272e52759063681eab439c440a6b004cc51cac58a0bb1bca5d06479fe1b3",
+    "video_bytes": 99588383
+  },
+  "final_verification": "tools/verify_av_sync.py PASS 2026-12-24 (delta 0.0, frames 10232=expected, decode none, container 00:06:49.28)",
+  "human_review": "frame_last visually verified (SC014C jihan sparkle ending; no black frames)"
+}

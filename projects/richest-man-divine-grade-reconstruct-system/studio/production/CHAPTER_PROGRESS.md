@@ -28,3 +28,9 @@
 
 ## NEW PRODUCTION — CHAPTER_02: IMAGES COMPLETE 31/31 + GATE B COMPLETE (2026-12-24)
 - Gate B: 31/31 individually inspected ALL PASS; 1 defect (violet iris) caught->fixed->preserved. Teacher attire 8/8 perfect. Next: 13 narration clips (voice-00), build, QA, Drive delivery.
+
+## NEW PRODUCTION — CHAPTER_02 (fresh): COMPLETE 2026-12-24 (doc §21 conditions all met)
+- 31/31 images + Gate B ALL PASS (1 violet-iris reject fixed+preserved); 13/13 narration voice-00 measured 410.04s source.
+- Build FIRST TRY: 37 sub-shots 1920x1080 25fps crf19, max dwell 13.66s, A/V delta 0.0, decode clean, 10232 frames.
+- RUNTIME 409.28s = 6 min 49.3 sec (floor 6:48.84 MET, no tail-hold needed).
+- Drive: master 99,588,383 B uploaded as ONE untouched file (under 100MB!) + narration wav in CHAPTER_02/11_FINAL_VIDEO/.

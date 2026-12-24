@@ -47,3 +47,7 @@ SC014B 1-d-bO1Ipna9UmhI9RHWVdps9Eu8EfZ-W | SC014C 11P_kFrTARzukqgGX5Oa2pYPlTZLuB
 
 ## CH02 fresh audio b01-b10 Drive IDs (2026-12-24, folder 09_AUDIO 1BbQ8lTSHcdjw24Cbi1NSTv0r3yPb9yoU)
 B01 1Q7Hj-S8-rzOb1qStEZM6SmyDDcHnnZuH | B02 1A0HFT9e_MOyA3jLcwbBkvhdj1d2nIR2H | B03 1PlWb_IOPMC7C-piOKSRvDHXrH4pCdUUZ | B04 1xcvIOInuoXKz_ew3-9l4hL5Tg2029tlE | B05 1NGmCDgbLLfqep--gFuS_LsLM3fcD6-Tt | B06 1VqYxak0myzlA_tdCM7a0eckqJzrPwnni | B07 1zpDiPl9Jr6EiIjRKMCR7OjsEEC9euvvd | B08 1sSMufuDbDvA8tZQ--x5scTeIRaNEOVhT | B09 1_9ny66vD45tfodhYx3ZFykvp7Qtz63h4 | B10 1_vX4b4pDMeFatq-6wJ200hJNca7IISXe
+
+## CH02 FRESH FINAL DELIVERY (2026-12-24, Drive 11_FINAL_VIDEO 1ZDwEKmBhDyc6xTSmfYvyOnxNqm28JI6D)
+- master chapter02_fresh_hindi_v1.mp4 99,588,383 B id 1_WRRR_IdWddBfLLzG-n0u5-JnKQa1hrS — ONE untouched file (under 100MB, no chunks needed)
+- narration wav 78,581,838 B id 1-bNZ93WZjaHSJDpx6cvK_U1K5Mm5Nsyx

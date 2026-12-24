@@ -13,5 +13,7 @@
 | CH02-IMG-B1 | 02 | ch02 image batch 1 | 1 | COMPLETED | 10/10, Gate B PASS |
 | CH02-IMG-B2 | 02 | ch02 image batch 2 | 1 | COMPLETED | 10/10, Gate B 9 PASS + SC007 iris fix PASS |
 | CH02-IMG-B3 | 02 | ch02 image batch 3 | 1 | COMPLETED | 11/11, Gate B ALL PASS — 31/31 DONE |
-| CH02-AUD | 02 | 13 narration clips voice-00 | 1 | IN_PROGRESS | b01-b10 generated+measured (314.35s); b11-b13 next turn |
-| CH02-VID | 02 | Build + Gate C + Drive chunks + records | 1 | PENDING | floor 408.84s (6:48.84), runtime in minutes |
+| CH02-AUD | 02 | 13 narration clips voice-00 | 1 | COMPLETED | 13/13 generated+measured (410.04s) |
+| CH02-VID | 02 | Build + Gate C + Drive delivery | 1 | COMPLETED | 6:49.28, QA PASS delta 0.0, ONE master file on Drive |
+
+| CH03-PRE | 03 | Fresh ch03 pre-production (same system) | 1 | PENDING | old ch03 archived: chapters/03/ 20 PNG + 13 mp3 + chapter03_beats.json — reuse verbatim |

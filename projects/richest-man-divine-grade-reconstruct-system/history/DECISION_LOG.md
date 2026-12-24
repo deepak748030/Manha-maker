@@ -62,3 +62,11 @@
 - Build: 40 sub-shots (proven ch01 plan + 3 auto virtual cuts for b13 after tail-hold), 1920x1080 25fps crf19, max dwell 14.30s <=15s (no --allow-long-dwell). Initial A/V delta 0.0566s FAILED our 0.04 gate -> root cause mp3 decoder padding in narration wav -> trimmed PCM to exactly 410.12s inside the b13 silence pad (zero speech cut) + re-mux -c copy -> verify_av_sync PASS (delta 0.0).
 - Tail-hold: source sum 396.26s was 12.58s SHORT of the 6:48.84 floor -> b13 extended 14.58s silence pad (original speech archived as CH01_B13_VOICE_speech_only.mp3) -> final 410.12s = 6 min 50.1 sec (>= floor, reported in minutes).
 - Delivery: master 101,504,620 B (>100MB cap) -> 2 verified chunks (both playable, delta 0.0, all_pass) + narration wav -> Drive CHAPTER_01/11_FINAL_VIDEO/. Gate C frames visually checked (first/last). Video never committed to Git.
+
+## 2026-12-24 — FRESH CHAPTER_02 COMPLETE (Master V2.0, second chapter of fresh production)
+- Established ch02 material reused verbatim: 13-beat narration + proven 37-sub-shot plan from chapters/02/ (archive untouched).
+- 31/31 images Gate B ALL PASS; 1 reject: SC007 violet iris (registry = dark brown) -> preserved -> regenerated with explicit dark-brown instruction -> PASS. Teacher attire rule held in 8/8 shitai images.
+- Narration 13/13 voice-00, measured 410.04s source — above floor 408.84 WITHOUT tail-hold.
+- Build passed QA FIRST TRY: 37 shots, max dwell 13.66s, A/V delta 0.0 (no mp3-padding issue — no concat padding was needed this time), 10232 frames, decode clean.
+- Runtime 409.28s = 6 min 49.3 sec >= ch01 floor 6:48.84.
+- Master 99,588,383 B < 100MB cap -> uploaded as ONE untouched file to Drive (no chunk split needed — best-case delivery).
