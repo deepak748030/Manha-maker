@@ -3,9 +3,9 @@
   "production": "new (Master V2.0)",
   "chapter_01_fresh": {
     "planned": 18,
-    "generated": 0,
+    "generated": 10,
     "approved": 0,
-    "rejected": 0,
+    "rejected": 1,
     "batches": [
       {
         "id": "CH01-IMG-B1",
@@ -21,7 +21,21 @@
           "s05b",
           "s05c"
         ],
-        "status": "PENDING"
+        "status": "GENERATED 10/10 \u2014 Gate B in progress (4 inspected: s01 PASS, s02 PASS, s04 PASS, s05 REJECTED); s05 regen PENDING",
+        "inspected": [
+          "CH01_SC001_FINAL.png PASS",
+          "CH01_SC002_FINAL.png PASS (shock eyes OK \u2014 large dark pupils)",
+          "CH01_SC004_FINAL.png PASS",
+          "CH01_SC005_FINAL.png REJECTED \u2014 unnecessary background people on street (doc \u00a76), rejected copy in 07_REJECTED_IMAGES/"
+        ],
+        "pending_inspection": [
+          "CH01_SC001B_FINAL.png",
+          "CH01_SC001C_FINAL.png",
+          "CH01_SC003_FINAL.png",
+          "CH01_SC004B_FINAL.png",
+          "CH01_SC005B_FINAL.png",
+          "CH01_SC005C_FINAL.png"
+        ]
       },
       {
         "id": "CH01-IMG-B2",

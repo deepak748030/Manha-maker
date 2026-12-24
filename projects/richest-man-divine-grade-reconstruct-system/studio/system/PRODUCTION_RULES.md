@@ -50,3 +50,6 @@ Drive chunks (≤ 99,000,000 B) → manifest + DECISION_LOG + playbook + dashboa
 Locked style tail, VERBATIM, on EVERY image prompt:
 "modern Chinese urban webtoon manhua digital art style, clean bold lineart, vibrant cel shading,
 cinematic lighting, 16:9 landscape composition, no text, no letters, no logos, no watermark"
+
+## 5. Question format (user directive 2026-12-24 — overrides doc §22 wording)
+When asking the user anything (including the doc §22 "What should I do next?" session-end question), ALWAYS use the Arena `ask_user` tool with predefined options (e.g. "Yes — Continue the next recommended production task (recommended)" / "No — Stop production"). NEVER end a turn with plain-text "1. Yes 2. No" options. The user mainly selects 1 (Continue) — after their selection, immediately continue production in the same turn flow. Ask only at genuine checkpoints/session-ends; keep building autonomously otherwise.

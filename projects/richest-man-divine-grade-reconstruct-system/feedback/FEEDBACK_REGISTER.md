@@ -21,3 +21,8 @@ Append user feedback, what changed, which scenes/assets were affected, verificat
 - Feedback: "[doc link] iss file mai ji hai read karke understand karke use karo and start se start karo color waghra aise hi rehne chahhiye"
 - Change: Elite Manhwa Studio Master V2.0 adopted as production system; fresh production from CHAPTER_01 in new Drive folder 15h82JjuASNYfZHJ-LdBhVR0-1VZy5_7U; colors/art style/designs FROZEN to approved existing look; old production preserved, nothing deleted.
 - Prevention: studio/system/* + CHARACTER_REGISTRY + this register are the permanent record; every session loads them first (doc §4).
+
+## 2026-12-24 — ask questions via Arena question UI (user)
+- Feedback: "arena qusstion puchhna ye nhi qyestion jisme option milte hai... mainly mai 1 hi select karunga to choly quastion bna ke puchho jo abhi option diye aise end na karna then continue jab mai skectt karunga"
+- Change: all questions (incl. session-end "What should I do next?") must use the Arena ask_user tool with tappable options; user mostly picks 1 = Continue; after selection, continue immediately. Recorded in PRODUCTION_RULES.md §5.
+- Prevention: never end a turn with plain-text numbered options; always ask_user.
