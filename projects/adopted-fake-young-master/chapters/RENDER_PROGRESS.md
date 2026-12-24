@@ -372,3 +372,8 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - **Batch-3 b20-b29 = ALL ✅ 10/10** (b20 garden directions + NEW VILLA set opened s21+; Chengye villa-look locked: anchor base + more grey temples + weary + slate blue-grey Mandarin home jacket, NEVER charcoal/no piping; villa canon = grey tiled roof, dark wood columns, stone courtyard, potted shrubs, bright morning; refs [chengye close, ch132_s09, ch131_s50] proven 3-ref set).
 - **Batch-4 b30-b39 = ALL ✅ 10/10** ('Cheng' paath + shani/raat-ka-sher analysis + Chengye DIVYA VAANI shock + Shuyu realization — off-screen rule respected: Shanhe/JIAN/LI/Shuyu NEVER depicted, reaction shots only; s36 = abstract dark aura wisps metaphor, no creature).
 - **Batch-5 b40-b49 = ALL ✅ 10/10** (realization climax, sau crore chanda demand, Chengye's shrewd relief). NO moderation blocks. 49/50 on disk. Remaining: s50 ONLY ("Theek hai... main MAAN GAYA..." finale).
+## ✅ CH135 "Tang Parivar Ka Faisla" COMPLETE = 50/50 (2026-12-23)
+- ALL 16:9 widescreen. Structure: s01-18 Tang gate (Liye+2guards+qiming+xinlan) · s19-21 Tang garden (wushou+tang_servants) · s22-50 Tang villa (wushou x Chengye 2-handers). s50 finale = handshake deal ("Theek hai... main MAAN GAYA...") ✓.
+- Generation quality: 49/50 first-try; s17 needed safe-wording retry ("MAARO INHE!"→"points and shouts angrily... nobody touches anyone"); s15 ref-path typo retried. ZERO blocks in batches 3-5.
+- Continuity locks: Liye (gate)=anchor face+charcoal jacket w/ white piping (CH134 match); Chengye (villa)=anchor base+more grey temples+weary+slate blue-grey home jacket. Off-screen rule kept (Shanhe/JIAN/LI/Shuyu never depicted).
+- NOT yet uploaded to Drive (folder 1oKH-JgkBHPjqCsvw47yePTrS4MfmAaUN) — awaiting user answer.
