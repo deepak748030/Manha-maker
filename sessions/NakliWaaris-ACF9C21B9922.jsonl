@@ -157,3 +157,4 @@
 {"parent": "2c61c988d7172c61b49af04f0d720d96ce6d5e04", "note": "CH139 DRIVE-DELIVERED 54/54 verified; starting CH140 prep", "staged": {}}
 {"parent": "ac9746ec8a42b02246d23bf4b84f2ff41e7497a5", "note": "CH140 prep done: folder id fixed, BeatSync read 50 beats; generation starts next turn", "staged": {}}
 {"parent": "4bba2a9bd8cbb326d905b77397a567a0f66ea82d", "note": "CH140 batch-1 s01-s10 done 10/10 zero blocks, Xinrou black-saree lock working; 10/50", "staged": {}}
+{"parent": "2ac10b6c8b9efba14a833fe750149e18dacc2e8b", "note": "CH140 s04 regen (double-Xun fixed) + s11-s19 done 10/10; 19/50", "staged": {}}
