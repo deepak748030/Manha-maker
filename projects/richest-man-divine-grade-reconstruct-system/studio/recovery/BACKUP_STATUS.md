@@ -42,3 +42,8 @@ REJECTED preserved: SC007_v1_violet_iris (local 07_REJECTED_IMAGES; Drive upload
 
 ## CH02 images B3 complete (2026-12-24)
 SC014B 1-d-bO1Ipna9UmhI9RHWVdps9Eu8EfZ-W | SC014C 11P_kFrTARzukqgGX5Oa2pYPlTZLuBVfR | REJECTED_SC007_v1 1FyBm5RWGI8-KlAh_TTYyDPVJ0MPzPWJ0
+
+## CH02 fresh audio B1 (2026-12-24): b01-b10 generated (voice-00) — Drive upload this turn; measured {"b01": 30.864, "b02": 31.488, "b03": 33.384, "b04": 27.384, "b05": 31.584, "b06": 30.768, "b07": 31.968, "b08": 33.384, "b09": 26.664, "b10": 36.864} sum=314.35s
+
+## CH02 fresh audio b01-b10 Drive IDs (2026-12-24, folder 09_AUDIO 1BbQ8lTSHcdjw24Cbi1NSTv0r3yPb9yoU)
+B01 1Q7Hj-S8-rzOb1qStEZM6SmyDDcHnnZuH | B02 1A0HFT9e_MOyA3jLcwbBkvhdj1d2nIR2H | B03 1PlWb_IOPMC7C-piOKSRvDHXrH4pCdUUZ | B04 1xcvIOInuoXKz_ew3-9l4hL5Tg2029tlE | B05 1NGmCDgbLLfqep--gFuS_LsLM3fcD6-Tt | B06 1VqYxak0myzlA_tdCM7a0eckqJzrPwnni | B07 1zpDiPl9Jr6EiIjRKMCR7OjsEEC9euvvd | B08 1sSMufuDbDvA8tZQ--x5scTeIRaNEOVhT | B09 1_9ny66vD45tfodhYx3ZFykvp7Qtz63h4 | B10 1_vX4b4pDMeFatq-6wJ200hJNca7IISXe

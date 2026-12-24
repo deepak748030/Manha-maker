@@ -13,5 +13,5 @@
 | CH02-IMG-B1 | 02 | ch02 image batch 1 | 1 | COMPLETED | 10/10, Gate B PASS |
 | CH02-IMG-B2 | 02 | ch02 image batch 2 | 1 | COMPLETED | 10/10, Gate B 9 PASS + SC007 iris fix PASS |
 | CH02-IMG-B3 | 02 | ch02 image batch 3 | 1 | COMPLETED | 11/11, Gate B ALL PASS — 31/31 DONE |
-| CH02-AUD | 02 | 13 narration clips voice-00 | 1 | PENDING | established narration verbatim; images 31/31 Gate B PASS |
+| CH02-AUD | 02 | 13 narration clips voice-00 | 1 | IN_PROGRESS | b01-b10 generated+measured (314.35s); b11-b13 next turn |
 | CH02-VID | 02 | Build + Gate C + Drive chunks + records | 1 | PENDING | floor 408.84s (6:48.84), runtime in minutes |
