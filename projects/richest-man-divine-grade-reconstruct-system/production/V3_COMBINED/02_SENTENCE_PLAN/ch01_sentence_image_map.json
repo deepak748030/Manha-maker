@@ -1,5 +1,6 @@
 {
- "note": "CORRECTED mapping after self-caught drift. Sentence is source of truth. Multiple images per sentence allowed (unique images only, zero repeats). NEED = image to generate.",
+ "note": "AUTHORITATIVE mapping verified against ch01_sentences.txt (disk file = source of truth, NOT memory). All image prompts were built from exact sentence content. Multiple unique images per sentence allowed (zero repeats). NEED = generate.",
+ "updated": "2026-12-24",
  "map": {
   "S001": [
    "CH01V3_S001"
@@ -62,161 +63,160 @@
    "CH01V3_S017"
   ],
   "S021": [
-   "CH01V3_S018",
-   "CH01V3_S023"
+   "CH01V3_S018"
   ],
   "S022": [
    "CH01V3_S019",
    "CH01V3_S020"
   ],
   "S023": [
-   "CH01V3_S049"
+   "CH01V3_S021"
   ],
   "S024": [
+   "CH01V3_S022"
+  ],
+  "S025": [
+   "CH01V3_S023"
+  ],
+  "S026": [
+   "CH01V3_S024"
+  ],
+  "S027": [
+   "CH01V3_S025"
+  ],
+  "S028": [
+   "CH01V3_S049"
+  ],
+  "S029": [
    "CH01V3_S026",
    "CH01V3_S027"
   ],
-  "S025": [
+  "S030": [
    "CH01V3_S028"
   ],
-  "S026": [
+  "S031": [
    "CH01V3_S029"
   ],
-  "S027": [
+  "S032": [
    "CH01V3_S030"
   ],
-  "S028": [
+  "S033": [
    "CH01V3_S031"
   ],
-  "S029": [
+  "S034": [
    "CH01V3_S032"
   ],
-  "S030": [
+  "S035": [
    "CH01V3_S050"
   ],
-  "S031": [
+  "S036": [
    "CH01V3_S033"
   ],
-  "S032": [
+  "S037": [
    "CH01V3_S034"
   ],
-  "S033": [
+  "S038": [
    "CH01V3_S035"
   ],
-  "S034": [
+  "S039": [
    "CH01V3_S036",
    "CH01V3_S037"
   ],
-  "S035": [
+  "S040": [
    "CH01V3_S038"
   ],
-  "S036": [
+  "S041": [
    "CH01V3_S039"
   ],
-  "S037": [
+  "S042": [
    "CH01V3_S040"
   ],
-  "S038": [
+  "S043": [
    "CH01V3_S041"
   ],
-  "S039": [
+  "S044": [
    "CH01V3_S051"
   ],
-  "S040": [
+  "S045": [
    "CH01V3_S042"
   ],
-  "S041": [
+  "S046": [
    "CH01V3_S043"
   ],
-  "S042": [
+  "S047": [
    "CH01V3_S052"
   ],
-  "S043": [
+  "S048": [
    "CH01V3_S053"
   ],
-  "S044": [
+  "S049": [
    "CH01V3_S044"
   ],
-  "S045": [
+  "S050": [
    "CH01V3_S045"
   ],
-  "S046": [
+  "S051": [
    "CH01V3_S054"
   ],
-  "S047": [
+  "S052": [
    "CH01V3_S055"
   ],
-  "S048": [
+  "S053": [
    "CH01V3_S056"
   ],
-  "S049": [
+  "S054": [
    "CH01V3_S057"
   ],
-  "S050": [
+  "S055": [
    "CH01V3_S058"
   ],
-  "S051": [
+  "S056": [
    "CH01V3_S059"
   ],
-  "S052": [
+  "S057": [
    "CH01V3_S060"
   ],
-  "S053": [
+  "S058": [
    "CH01V3_S061"
   ],
-  "S054": [
+  "S059": [
    "CH01V3_S062"
   ],
-  "S055": [
+  "S060": [
    "CH01V3_S063"
   ],
-  "S056": [
+  "S061": [
    "CH01V3_S064"
   ],
-  "S057": [
-   "NEED"
-  ],
-  "S058": [
-   "NEED"
-  ],
-  "S059": [
-   "NEED"
-  ],
-  "S060": [
-   "NEED"
-  ],
-  "S061": [
-   "NEED"
-  ],
   "S062": [
-   "NEED"
+   "CH01V3_S066"
   ],
   "S063": [
-   "NEED"
+   "CH01V3_S067"
   ],
   "S064": [
-   "NEED"
+   "CH01V3_S068"
   ],
   "S065": [
-   "NEED"
+   "CH01V3_S069"
   ],
   "S066": [
-   "NEED"
+   "CH01V3_S070"
   ],
   "S067": [
-   "NEED"
+   "CH01V3_S071"
   ],
   "S068": [
-   "NEED"
+   "CH01V3_S072"
   ],
   "S069": [
-   "NEED"
+   "CH01V3_S073"
   ],
   "S070": [
-   "NEED"
+   "CH01V3_S074"
   ],
   "S071": [
-   "NEED"
+   "CH01V3_S075"
   ],
   "S072": [
    "NEED"
@@ -237,27 +237,11 @@
    "NEED"
   ]
  },
- "updated": "2026-12-24",
  "stats": {
   "sentences_total": 77,
-  "sentences_covered": 56,
-  "need_images": 21,
+  "sentences_covered": 71,
+  "need_images": 6,
   "need_list": [
-   "S057",
-   "S058",
-   "S059",
-   "S060",
-   "S061",
-   "S062",
-   "S063",
-   "S064",
-   "S065",
-   "S066",
-   "S067",
-   "S068",
-   "S069",
-   "S070",
-   "S071",
    "S072",
    "S073",
    "S074",

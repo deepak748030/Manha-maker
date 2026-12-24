@@ -54,3 +54,8 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - While verifying sentence->image alignment, caught MY OWN generation drift: several images were assigned to wrong sentence numbers (same class of error the user reported). All 36 generated images are GOOD and story-consistent — the ASSIGNMENT was wrong.
 - FIX: built ch01_sentence_image_map.json — the sentence is the source of truth; each sentence maps to the image(s) that actually depict it; multiple unique images per sentence allowed (more images = better, zero repeats). Result: 37 sentences covered by 41 unique images, 40 sentences NEED new images (S017,S018,S019,S023,S030,S039,S042,S043,S046-S077).
 - This mapping file is now the build source of truth — guarantees 'image exactly when its words are spoken'.
+
+## 2026-12-24 — V3 MAPPING VERIFIED AGAINST DISK (critical process fix)
+- Sentence->image mapping was re-verified line-by-line against ch01_sentences.txt (the on-disk file, NOT memory). FINDING: all generated images were prompted from the correct sentence content — only the mapping bookkeeping had drifted (memory vs file). Mapping is now authoritative.
+- Status: 71/77 sentences covered by 73 unique images; only S072-S077 need generation (ending block).
+- PROCESS RULE REINFORCED: sentence->image assignments must ALWAYS be verified against the sentence file on disk, never from memory.
