@@ -87,3 +87,8 @@ Executed: NEW_METHOD_V3.md written (sentence-level exact sync, zero image repeat
 - Gate B S011-S020: 10/10 ALL PASS (20/20 total, 0 rejects) — mom registry-perfect + empty streets (s05 lesson applied), capsule scenes exact.
 - S021-S030 generated (bike energy, system rules visualizations). Gate B pending.
 - NARRATION CHAIN COMPLETE: ch01->ch02->ch03 now flow seamlessly (each chapter's last sentence IS the next chapter's opening scene). Sentence counts: ch01=77, ch02=74, ch03=83 -> 234 unique images for ch1-3.
+
+## 2026-12-24 — V3 CH01 IMAGE SET COMPLETE: 77/77 sentences, 80 unique images
+- All 77 sentences of CH01_V3 narration now have their own unique image(s) — zero repeats, each image sentence-exact (mapping verified against disk file). Ending block: tomato face (S072), notebook drop+run (S073), love-sign notebook (S074), resolve-with-jihan (S075), brand-gold lightbulb (S076), midnight blue light (S077 = visual bridge into ch02's opening scene!).
+- 70 generated files; several sentences carry 2 unique images ("jitni jyada utna badiya"). ALL images Drive-backed-up in V3_COMBINED_PRODUCTION.
+- NEXT: Gate B inspection of pending images, then sentence-boundary audio sync + CH01 build (images switch exactly when their words are spoken).

@@ -219,35 +219,29 @@
    "CH01V3_S075"
   ],
   "S072": [
-   "NEED"
+   "CH01V3_S076"
   ],
   "S073": [
-   "NEED"
+   "CH01V3_S077"
   ],
   "S074": [
-   "NEED"
+   "CH01V3_S078"
   ],
   "S075": [
-   "NEED"
+   "CH01V3_S079"
   ],
   "S076": [
-   "NEED"
+   "CH01V3_S080"
   ],
   "S077": [
-   "NEED"
+   "CH01V3_S081"
   ]
  },
  "stats": {
   "sentences_total": 77,
-  "sentences_covered": 71,
-  "need_images": 6,
-  "need_list": [
-   "S072",
-   "S073",
-   "S074",
-   "S075",
-   "S076",
-   "S077"
-  ]
+  "sentences_covered": 77,
+  "need_images": 0,
+  "unique_images_used": 80,
+  "status": "COMPLETE"
  }
 }
