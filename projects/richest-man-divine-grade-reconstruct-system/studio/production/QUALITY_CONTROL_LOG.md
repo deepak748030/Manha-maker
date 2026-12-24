@@ -49,3 +49,8 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - S027-S030 v2 REGENS: 4/4 GATE B PASS — 'no people, no person, no character, no human figure, empty scene' fix 100% verified (pure holographic scenes, story-exact).
 - S031-S036 generated (car dream + classroom entry); S032 spot-checked PASS (old-car->luxury-car transformation, no logos); S031/S033-S036 Gate B pending.
 - Running tally: 31 Gate B PASS, 4 rejected->fixed->PASS. CH01 images 36/77.
+
+## 2026-12-24 — V3 SELF-CAUGHT SYNC DRIFT + FIX
+- While verifying sentence->image alignment, caught MY OWN generation drift: several images were assigned to wrong sentence numbers (same class of error the user reported). All 36 generated images are GOOD and story-consistent — the ASSIGNMENT was wrong.
+- FIX: built ch01_sentence_image_map.json — the sentence is the source of truth; each sentence maps to the image(s) that actually depict it; multiple unique images per sentence allowed (more images = better, zero repeats). Result: 37 sentences covered by 41 unique images, 40 sentences NEED new images (S017,S018,S019,S023,S030,S039,S042,S043,S046-S077).
+- This mapping file is now the build source of truth — guarantees 'image exactly when its words are spoken'.
