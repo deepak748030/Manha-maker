@@ -1,0 +1,6 @@
+# VIDEO_PRODUCTION_RULES.md (doc §12 + user rules)
+- Build: `tools/build_episode_video.py --chapter <nn> --beats <json> --narration <txt> --output-name <name> --width 1920 --height 1080 --fps 25 --tolerance 0.04 --max-dwell 15.0 --crf 19`. `--allow-long-dwell` BANNED. 1920x1080 25fps H.264 High + AAC 48kHz stereo.
+- Holds = measured audio x weight / sum(weights); virtual cuts (distinct crop fx/fy + Ken Burns direction) fix long dwells — never stretch a single static image >15s. Zoom ~8% with slight pan, alternating push_in/pull_out, motion clearly visible but not identical everywhere; match motion to scene emotion; preserve faces during crop/zoom.
+- QA Gate C: `tools/verify_av_sync.py` — full decode clean, A/V duration delta <=0.04s, frame count exact. Split for delivery with `tools/split_episode_for_delivery.py` (shot-boundary cuts, chunks <=99,000,000 B, each chunk fully playable, rejoinable with `ffmpeg -f concat -safe 0 -i list.txt -c copy`). NEVER compress/re-encode to shrink.
+- Runtime: report in MINUTES. Floor: never shorter than ch01 render-2 = 6:48.84. If short, extend tail hold with silence pad ONLY (archive original speech clip, concat demuxer -c copy). Never cut narration, never change speed.
+- Video NEVER committed to Git. Media delivery folder named after the manga on Drive.

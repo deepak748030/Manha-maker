@@ -17,3 +17,12 @@ This folder is the only source of truth for project `richest-man-divine-grade-re
 - After every render, check full decode and audio/video sync, stream starts/durations, frame rate/count, audio sample rate/channels, scene boundaries and chapter joins; listen to the beginning, joins and ending. Record measured tolerance and fix any failure before delivery.
 - Append corrections and outcomes to this project's `feedback/`, `corrections/`, `history/` and `quality/`; never overwrite earlier feedback.
 - Do not claim perfect sync, an approved voice, Drive presence or exact image/audio reproduction without verification.
+
+## STUDIO SYSTEM (adopted 2026-12-16)
+This repo is the production studio for "Richest Man: Divine-Grade Reconstruct System". The governing
+production system is `projects/richest-man-divine-grade-reconstruct-system/studio/system/MASTER_SYSTEM_PROMPT.md`
+("Elite Manhwa Studio Master V2.0", user-supplied). Persistent memory layers live in
+`projects/richest-man-divine-grade-reconstruct-system/studio/{system,story,production,recovery}/`;
+character database in `characters/CHARACTER_REGISTRY.md` + `CHARACTER_INDEX.json`. Fresh production
+CHAPTER_01 lives in `production/CHAPTER_01/` with its Drive mirror folder 15h82JjuASNYfZHJ-LdBhVR0-1VZy5_7U.
+Old ch01-ch03 production preserved in `chapters/` (never delete). Rules: `studio/system/PRODUCTION_RULES.md`.

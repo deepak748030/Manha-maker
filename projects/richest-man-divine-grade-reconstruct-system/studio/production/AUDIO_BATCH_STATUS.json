@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-24",
+  "production": "new (Master V2.0)",
+  "voice_profile": "approved-hindi-narrator-2026-12-10",
+  "session_voice": "voice-00",
+  "chapter_01_fresh": {
+    "planned": 13,
+    "generated": 0,
+    "batches": [
+      "CH01-AUD-B1 (b01-b10) PENDING",
+      "CH01-AUD-B2 (b11-b13) PENDING"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# BACKUP_STATUS.md (updated 2026-12-24)
+- Old production Drive folder 1OMtdOaiRmcRbhrRVC1Dy2mbre0ehHfBv: ch01 chunks+wav+README (1Kiif-HzFN9TyIC-sTyqEYaDRuOPha7Z9), ch02 chunks+backup zips, ch03 batch zips — all verified uploaded earlier. Nothing deleted.
+- Repo GitHub: branch arena/33c0fd1d-manha-maker, HEAD 9c4c5e2 + this turn's adoption commit (push pending egress check). Media committed (except video) = reset insurance.
+- New production Drive folder 15h82JjuASNYfZHJ-LdBhVR0-1VZy5_7U: CHAPTER_01 tree + pre-production docs uploaded this turn (see manifest).
+- 3 recovery layers live (doc §16): Drive assets, Git history, recovery checkpoints (this folder).
+
+## NEW PRODUCTION Drive IDs (verified uploaded 2026-12-24)
+- Primary folder: 15h82JjuASNYfZHJ-LdBhVR0-1VZy5_7U -> CHAPTER_01: 1QycgJApRwD8o4NiazDihZq805d_pDQfD
+- Subfolders: 01_SOURCE 17AY6QVWeJ3W6RKH5gIfjteBdZ6RbyibT | 02_STORY_ANALYSIS 1FEJAvEPAuAfkrd_kUx-kmfgEUV84h5KS | 03_CHARACTER_REFERENCES 1aLWK6XkLpTWpB59tcwE20oIJfeGqatrz | 04_STORYBOARD 1bCRnXUD86dyRZRRYGfiX65W2VTSvorZh | 05_IMAGE_PROMPTS 1Cq7yYVtuvXmuT6RVElfCTY6P1btbv0BP | 06_FINAL_IMAGES 1uHJvvrfDk1bzYbg3daHBeqimL2ACsSZF | 07_REJECTED_IMAGES 1_gxwSLj0E8WZIbMBKFuKaW59yp-VPNyX | 08_VOICEOVER_SCRIPTS 1jOUgkZ_QvyB1DvTdN_FQW76LKLtz2kCv | 09_AUDIO 1w4uYhnNCu4lVZhuhVR9uCixrmUWcrJ11 | 10_VIDEO_PROJECT 1xH_kVFRfsOMmtYep1vCMFu37Tluc1QvG | 11_FINAL_VIDEO 18uxy8xhzIPLforxRVgIT_45IBVG_BQ26 | 12_THUMBNAIL 1OxhbXJg1le-pyvmGagd2Sqb_Kmg6tmJb | 13_QA_REPORTS 1IN2ldQK447M6GrZSp6L8gc7XSNUOCJZ2
+- Files: CH01_STORY_ANALYSIS.md 1O39Zmo5q3vYUjywBMMPUqYGECGzWozuy | CH01_STORYBOARD.md 1_OkkTOQbA4BeaSo5sKJboterMtfsZZNf | CH01_IMAGE_PROMPTS.md 1ZEZNA1S_JLTJjRvT1YbxIpHyg5lUZG_3 | CH01_VOICEOVER_SCRIPT.txt 1Xvv6zo0-simU5FXHQHjcgm5vLAcZcv_I | CH01_SOURCE_NOTES.md 1fhZ4dcdSSCHk1ARhPhfOfjg8GNSfFc7r | CHAPTER_MANIFEST.json 1YpfEfEoL6gqcGFU6aXXSYz6nfJwyD1HJ | CHAR_001_shaoyi_full_body.png 1JwgXXgcP_XgHzB_92tT-EVst4pnPNxKe | CHAR_001_shaoyi_face_closeup.png 1juyeTvZs1M6RohjBPbLoqj5J-U9IANEK | CHARACTER_REGISTRY.md 1JwrgTy3P6-9Z08PEZUyPUHyTMD6aImAb

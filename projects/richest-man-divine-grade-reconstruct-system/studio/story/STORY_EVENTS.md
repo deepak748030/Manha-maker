@@ -1,0 +1,2 @@
+# STORY_EVENTS.md (updated 2026-12-24)
+Key events in order: (1) system activates ch01 b02-03; (2) 2 capsules created, 1 eaten ch01 b05-06; (3) system rules explained (level 1, 1/day, random or chosen, molecules added if short) ch01 b07; (4) luxury-car dream ch01 b08; (5) jihan reveal + notebook gift ch01 b11-13; (6) midnight reconstruction + pill proven ch02; (7) photographic memory proven to shitai ch03; (8) Dong's periodic-table defeat + song ch03; (9) dad's broken antiques -> "paisa chhapne ki machine" idea ch03. Never add events not in the source.
