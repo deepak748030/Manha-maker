@@ -45,7 +45,7 @@
       "S036"
     ],
     "rejected": 4,
-    "next": "Gate B on remaining uninspected images (S037-S045, S046-S075 gen'd batch) then narration TTS + sentence-synced CH01 build",
+    "next": "b11-b13 TTS + sentence-boundary detection (silencedetect) + CH01 V3 sentence-synced BUILD",
     "rejected_preserved": [
       "S027 v1 unregistered robe character",
       "S028 v1 unregistered robe character",
@@ -59,7 +59,16 @@
     "sentences_covered": 77,
     "need_images": 0,
     "need_list": "NONE \u2014 CH01 IMAGE SET COMPLETE (77/77 sentences, 70 generated + 3 dual-image sentences)",
-    "bookkeeping_note": "Mapping VERIFIED against ch01_sentences.txt (disk file = source of truth, never memory). All image prompts were sentence-content-correct; only mapping bookkeeping had drifted \u2014 now authoritative and correct."
+    "bookkeeping_note": "Mapping VERIFIED against ch01_sentences.txt (disk file = source of truth, never memory). All image prompts were sentence-content-correct; only mapping bookkeeping had drifted \u2014 now authoritative and correct.",
+    "narration_tts": "b01-b10 generated (voice-00, CH01_V3 third-person text) + measured (sum 265.99s); b11-b13 next turn",
+    "gate_b_priority_pass": [
+      "S058 reveal",
+      "S059 lotus",
+      "S081 midnight bridge",
+      "S078 love notebook",
+      "S080 brand gold"
+    ],
+    "gate_b_remaining": "S037-S045, S046-S057, S060-S064, S066-S077 pending individual inspection \u2014 inspect before/at build"
   },
   "ch02": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch01 midnight line; last line bridges into ch03 paper-check; 74 sentences (74 unique images planned)"
