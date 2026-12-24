@@ -148,3 +148,4 @@
 {"parent": "1f4f18066616cce25024a344a4106eccc3e6d413", "note": "CH138 COMPLETE 50/50 zero blocks, cliffhanger s50 done; Drive upload awaits user order", "staged": {}}
 {"parent": "eca8c6138876bfb3a2180b7ad24e914bafe6809f", "note": "CH138 DRIVE-DELIVERED 54/54 verified; next CH139+CH140 remain in batch", "staged": {}}
 {"parent": "e83c21c5f734dae1f99ae418346cb2d91909865d", "note": "CH139 started, batch-1 s01-s09 done (s04 block->reframe pass), s10 pending, cleanup 286M->163M", "staged": {}}
+{"parent": "588de29559c32ff08cf69cf8854b0b8c27fa1c35", "note": "CH139 batch-2 s10-s19 (9/10, s15 retry pending turn limit); 18/50", "staged": {}}
