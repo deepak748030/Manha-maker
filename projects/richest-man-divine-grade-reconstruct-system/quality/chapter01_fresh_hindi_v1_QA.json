@@ -1,0 +1,25 @@
+{
+  "full_decode_errors": "none",
+  "container_duration_header_s": "00:06:50.18",
+  "video_stream_duration_s": 410.12,
+  "audio_stream_duration_s": 410.12,
+  "av_duration_delta_s": 0.0,
+  "av_sync_pass": true,
+  "frame_count": 10253,
+  "expected_frames": 10253,
+  "fps": 25,
+  "tolerance_target_s": 0.04,
+  "stream_headers": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1795 kb/s, 25 fps, 25 tbr, 12800 tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 185 kb/s (default)"
+  ],
+  "human_listen_through": "not performed by tool; beginning/joins/end frames extracted for human check",
+  "outputs": {
+    "video": "outputs/final/chapter01_fresh_hindi_v1.mp4",
+    "video_sha256": "01999eb098136081841d015b751df42e8a91ee1c7517a22d0036c0eb71ee58bf",
+    "video_bytes": 101849480
+  },
+  "remux_note": "Initial build measured A/V delta 0.0566s (mp3 decoder padding in narration wav). Fixed by trimming narration PCM to exactly 410.12s (19685760 samples; trim fell inside the b13 silence pad - zero speech cut) and re-muxing video stream -c copy (untouched). Re-verified verify_av_sync.py: delta 0.0, frames 10253=expected, decode none, result PASS.",
+  "final_verification": "tools/verify_av_sync.py PASS 2026-12-24 (delta 0.0, decode clean, 10253 frames)",
+  "human_review": "frame_first + frame_last extracted and visually verified (SC001 opening, SC011 jihan reveal ending; no black frames)"
+}

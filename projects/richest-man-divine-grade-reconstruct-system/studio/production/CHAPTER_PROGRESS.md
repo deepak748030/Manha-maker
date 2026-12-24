@@ -7,3 +7,10 @@
 - Primary Drive folder: 15h82JjuASNYfZHJ-LdBhVR0-1VZy5_7U (was empty on adoption; CHAPTER_01 tree created 2026-12-24).
 - CHAPTER_01 (fresh): pre-production COMPLETE 2026-12-24 (story analysis, storyboard, 18 prompts, voiceover script, manifest). Images 0/18 — generation starts next turn (doc §23: audit first, then batches). Colors/style LOCKED to approved existing look.
 - Runtime floor for fresh ch01: >= 6:48.84 (report in minutes).
+
+## NEW PRODUCTION — CHAPTER_01 (fresh): COMPLETE 2026-12-24 (doc §21 conditions all met)
+- Story+characters verified (registry CHAR_001..007); all 18 images generated + Gate B inspected individually, 3 defects caught->fixed->preserved; new characters registered.
+- 13/13 narration clips (voice-00) generated + measured. Final video exists + Gate C PASS: chapter01_fresh_hindi_v1.mp4, 1920x1080 25fps, H.264 High + AAC 48kHz stereo, 10253 frames, A/V delta 0.0, full decode clean.
+- RUNTIME 410.12s = 6 min 50.1 sec (ch01 floor 6:48.84 - NOT shorter; tail-hold 14.58s silence pad on b13, speech archived).
+- Drive verified: chunks + narration wav in CHAPTER_01/11_FINAL_VIDEO/; images in 06_FINAL_IMAGES/; audio in 09_AUDIO/; rejected preserved in 07_REJECTED_IMAGES/.
+- Git commit+push verified (video never committed).

@@ -1,0 +1,1022 @@
+{
+  "output_name": "chapter01_fresh_hindi_v1",
+  "chapter": "production/CHAPTER_01",
+  "build_recipe": {
+    "resolution": "1920x1080",
+    "fps": 25,
+    "speed": "1.0x (narration time never reduced)",
+    "kenburns": "per sub-shot ~6% zoom push/pull with crop focus",
+    "audio": "AAC stereo 48 kHz 192k"
+  },
+  "narration_totals": {
+    "chars_with_spaces": 5389,
+    "chars_without_spaces": 4260,
+    "words": 1142
+  },
+  "timing_basis": "measured TTS segment durations (ground truth)",
+  "measured_chars_per_second": 13.14,
+  "source_audio_seconds_total": 410.13,
+  "shot_count": 40,
+  "max_shot_dwell_seconds": 14.3,
+  "beats": [
+    {
+      "beat_id": "b01",
+      "chars_with_spaces": 315,
+      "words": 68,
+      "audio_seconds_measured": 24.92,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B01_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC001_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.35
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC001B_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.33
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC001C_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.2,
+          "motion": "push_in",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b02",
+      "chars_with_spaces": 192,
+      "words": 43,
+      "audio_seconds_measured": 15.28,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B02_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC002_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.55
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC002_FINAL.png",
+          "fx": 0.38,
+          "fy": 0.55,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b03",
+      "chars_with_spaces": 286,
+      "words": 50,
+      "audio_seconds_measured": 19.64,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B03_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC003_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC003_FINAL.png",
+          "fx": 0.62,
+          "fy": 0.42,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b04",
+      "chars_with_spaces": 344,
+      "words": 70,
+      "audio_seconds_measured": 23.76,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B04_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC004_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.55,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.5
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC004B_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "beat_id": "b05",
+      "chars_with_spaces": 479,
+      "words": 97,
+      "audio_seconds_measured": 33.04,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B05_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC005_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.36
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC005B_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.32
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC005C_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.05,
+          "motion": "pull_out",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b06",
+      "chars_with_spaces": 265,
+      "words": 55,
+      "audio_seconds_measured": 20.04,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B06_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC006_FINAL.png",
+          "fx": 0.45,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.6
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC006_FINAL.png",
+          "fx": 0.62,
+          "fy": 0.35,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.4
+        }
+      ]
+    },
+    {
+      "beat_id": "b07",
+      "chars_with_spaces": 365,
+      "words": 78,
+      "audio_seconds_measured": 23.8,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B07_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC007_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.55
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC007B_FINAL.png",
+          "fx": 0.55,
+          "fy": 0.5,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.45
+        }
+      ]
+    },
+    {
+      "beat_id": "b08",
+      "chars_with_spaces": 441,
+      "words": 90,
+      "audio_seconds_measured": 33.2,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B08_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC008_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "push_in",
+          "weight": 0.38
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC008_FINAL.png",
+          "fx": 0.32,
+          "fy": 0.62,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.3
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC008B_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.42,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b09",
+      "chars_with_spaces": 479,
+      "words": 102,
+      "audio_seconds_measured": 34.88,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B09_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.34
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+          "fx": 0.35,
+          "fy": 0.55,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.33
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.32,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.33
+        }
+      ]
+    },
+    {
+      "beat_id": "b10",
+      "chars_with_spaces": 509,
+      "words": 113,
+      "audio_seconds_measured": 37.64,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B10_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+          "fx": 0.72,
+          "fy": 0.5,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.3
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC010_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.05,
+          "motion": "pull_out",
+          "weight": 0.38
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC010_FINAL.png",
+          "fx": 0.6,
+          "fy": 0.45,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.32
+        }
+      ]
+    },
+    {
+      "beat_id": "b11",
+      "chars_with_spaces": 578,
+      "words": 131,
+      "audio_seconds_measured": 46.08,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B11_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC010_FINAL.png",
+          "fx": 0.42,
+          "fy": 0.45,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.26
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.42,
+          "fy": 0.4,
+          "zoom0": 1.35,
+          "motion": "push_in",
+          "weight": 0.26
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.66,
+          "fy": 0.42,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.24
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.28,
+          "zoom0": 1.1,
+          "motion": "pull_out",
+          "weight": 0.24
+        }
+      ]
+    },
+    {
+      "beat_id": "b12",
+      "chars_with_spaces": 522,
+      "words": 115,
+      "audio_seconds_measured": 37.44,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B12_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.72,
+          "zoom0": 1.35,
+          "motion": "push_in",
+          "weight": 0.36
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+          "fx": 0.72,
+          "fy": 0.48,
+          "zoom0": 1.3,
+          "motion": "pull_out",
+          "weight": 0.34
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.3
+        }
+      ]
+    },
+    {
+      "beat_id": "b13",
+      "chars_with_spaces": 614,
+      "words": 130,
+      "audio_seconds_measured": 60.41,
+      "audio_file": "production/CHAPTER_01/09_AUDIO/CH01_B13_VOICE.mp3",
+      "sub_shots": [
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.5,
+          "fy": 0.5,
+          "zoom0": 1.0,
+          "motion": "pull_out",
+          "weight": 0.14
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.52,
+          "fy": 0.5,
+          "zoom0": 1.12,
+          "motion": "push_in",
+          "weight": 0.13
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.33,
+          "fy": 0.66,
+          "zoom0": 1.35,
+          "motion": "push_in",
+          "weight": 0.125
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.57,
+          "fy": 0.74,
+          "zoom0": 1.35,
+          "motion": "pull_out",
+          "weight": 0.125
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.54,
+          "fy": 0.42,
+          "zoom0": 1.3,
+          "motion": "push_in",
+          "weight": 0.12
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.78,
+          "fy": 0.5,
+          "zoom0": 1.3,
+          "motion": "pull_out",
+          "weight": 0.12
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.23,
+          "fy": 0.55,
+          "zoom0": 1.15,
+          "motion": "pull_out",
+          "weight": 0.12
+        },
+        {
+          "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+          "fx": 0.47,
+          "fy": 0.63,
+          "zoom0": 1.15,
+          "motion": "push_in",
+          "weight": 0.12
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "beat_id": "b01",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC001_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.35,
+      "frames": 218,
+      "hold_seconds": 8.722,
+      "start_seconds": 0.0,
+      "end_seconds": 8.72,
+      "clip_file": "production/CHAPTER_01/scenes/shot_01_b01.mp4"
+    },
+    {
+      "beat_id": "b01",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC001B_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.42,
+      "zoom0": 1.15,
+      "motion": "pull_out",
+      "weight": 0.33,
+      "frames": 206,
+      "hold_seconds": 8.223600000000001,
+      "start_seconds": 8.72,
+      "end_seconds": 16.96,
+      "clip_file": "production/CHAPTER_01/scenes/shot_02_b01.mp4"
+    },
+    {
+      "beat_id": "b01",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC001C_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.2,
+      "motion": "push_in",
+      "weight": 0.32,
+      "frames": 199,
+      "hold_seconds": 7.974400000000001,
+      "start_seconds": 16.96,
+      "end_seconds": 24.92,
+      "clip_file": "production/CHAPTER_01/scenes/shot_03_b01.mp4"
+    },
+    {
+      "beat_id": "b02",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC002_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.55,
+      "frames": 210,
+      "hold_seconds": 8.404,
+      "start_seconds": 24.92,
+      "end_seconds": 33.32,
+      "clip_file": "production/CHAPTER_01/scenes/shot_04_b02.mp4"
+    },
+    {
+      "beat_id": "b02",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC002_FINAL.png",
+      "fx": 0.38,
+      "fy": 0.55,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.45,
+      "frames": 172,
+      "hold_seconds": 6.8759999999999994,
+      "start_seconds": 33.32,
+      "end_seconds": 40.2,
+      "clip_file": "production/CHAPTER_01/scenes/shot_05_b02.mp4"
+    },
+    {
+      "beat_id": "b03",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC003_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 245,
+      "hold_seconds": 9.82,
+      "start_seconds": 40.2,
+      "end_seconds": 50.0,
+      "clip_file": "production/CHAPTER_01/scenes/shot_06_b03.mp4"
+    },
+    {
+      "beat_id": "b03",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC003_FINAL.png",
+      "fx": 0.62,
+      "fy": 0.42,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 246,
+      "hold_seconds": 9.82,
+      "start_seconds": 50.0,
+      "end_seconds": 59.84,
+      "clip_file": "production/CHAPTER_01/scenes/shot_07_b03.mp4"
+    },
+    {
+      "beat_id": "b04",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC004_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.55,
+      "zoom0": 1.15,
+      "motion": "push_in",
+      "weight": 0.5,
+      "frames": 297,
+      "hold_seconds": 11.88,
+      "start_seconds": 59.84,
+      "end_seconds": 71.72,
+      "clip_file": "production/CHAPTER_01/scenes/shot_08_b04.mp4"
+    },
+    {
+      "beat_id": "b04",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC004B_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.42,
+      "zoom0": 1.15,
+      "motion": "pull_out",
+      "weight": 0.5,
+      "frames": 297,
+      "hold_seconds": 11.88,
+      "start_seconds": 71.72,
+      "end_seconds": 83.6,
+      "clip_file": "production/CHAPTER_01/scenes/shot_09_b04.mp4"
+    },
+    {
+      "beat_id": "b05",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC005_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.36,
+      "frames": 297,
+      "hold_seconds": 11.8944,
+      "start_seconds": 83.6,
+      "end_seconds": 95.48,
+      "clip_file": "production/CHAPTER_01/scenes/shot_10_b05.mp4"
+    },
+    {
+      "beat_id": "b05",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC005B_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.42,
+      "zoom0": 1.15,
+      "motion": "push_in",
+      "weight": 0.32,
+      "frames": 265,
+      "hold_seconds": 10.572799999999999,
+      "start_seconds": 95.48,
+      "end_seconds": 106.08,
+      "clip_file": "production/CHAPTER_01/scenes/shot_11_b05.mp4"
+    },
+    {
+      "beat_id": "b05",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC005C_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.05,
+      "motion": "pull_out",
+      "weight": 0.32,
+      "frames": 264,
+      "hold_seconds": 10.572799999999999,
+      "start_seconds": 106.08,
+      "end_seconds": 116.64,
+      "clip_file": "production/CHAPTER_01/scenes/shot_12_b05.mp4"
+    },
+    {
+      "beat_id": "b06",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC006_FINAL.png",
+      "fx": 0.45,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.6,
+      "frames": 301,
+      "hold_seconds": 12.024,
+      "start_seconds": 116.64,
+      "end_seconds": 128.68,
+      "clip_file": "production/CHAPTER_01/scenes/shot_13_b06.mp4"
+    },
+    {
+      "beat_id": "b06",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC006_FINAL.png",
+      "fx": 0.62,
+      "fy": 0.35,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.4,
+      "frames": 200,
+      "hold_seconds": 8.016,
+      "start_seconds": 128.68,
+      "end_seconds": 136.68,
+      "clip_file": "production/CHAPTER_01/scenes/shot_14_b06.mp4"
+    },
+    {
+      "beat_id": "b07",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC007_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.55,
+      "frames": 327,
+      "hold_seconds": 13.090000000000002,
+      "start_seconds": 136.68,
+      "end_seconds": 149.76,
+      "clip_file": "production/CHAPTER_01/scenes/shot_15_b07.mp4"
+    },
+    {
+      "beat_id": "b07",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC007B_FINAL.png",
+      "fx": 0.55,
+      "fy": 0.5,
+      "zoom0": 1.15,
+      "motion": "push_in",
+      "weight": 0.45,
+      "frames": 268,
+      "hold_seconds": 10.71,
+      "start_seconds": 149.76,
+      "end_seconds": 160.48,
+      "clip_file": "production/CHAPTER_01/scenes/shot_16_b07.mp4"
+    },
+    {
+      "beat_id": "b08",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC008_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "push_in",
+      "weight": 0.38,
+      "frames": 315,
+      "hold_seconds": 12.616000000000001,
+      "start_seconds": 160.48,
+      "end_seconds": 173.08,
+      "clip_file": "production/CHAPTER_01/scenes/shot_17_b08.mp4"
+    },
+    {
+      "beat_id": "b08",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC008_FINAL.png",
+      "fx": 0.32,
+      "fy": 0.62,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.3,
+      "frames": 249,
+      "hold_seconds": 9.96,
+      "start_seconds": 173.08,
+      "end_seconds": 183.04,
+      "clip_file": "production/CHAPTER_01/scenes/shot_18_b08.mp4"
+    },
+    {
+      "beat_id": "b08",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC008B_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.42,
+      "zoom0": 1.15,
+      "motion": "pull_out",
+      "weight": 0.32,
+      "frames": 266,
+      "hold_seconds": 10.624,
+      "start_seconds": 183.04,
+      "end_seconds": 193.68,
+      "clip_file": "production/CHAPTER_01/scenes/shot_19_b08.mp4"
+    },
+    {
+      "beat_id": "b09",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.34,
+      "frames": 296,
+      "hold_seconds": 11.859200000000001,
+      "start_seconds": 193.68,
+      "end_seconds": 205.52,
+      "clip_file": "production/CHAPTER_01/scenes/shot_20_b09.mp4"
+    },
+    {
+      "beat_id": "b09",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+      "fx": 0.35,
+      "fy": 0.55,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.33,
+      "frames": 288,
+      "hold_seconds": 11.5104,
+      "start_seconds": 205.52,
+      "end_seconds": 217.04,
+      "clip_file": "production/CHAPTER_01/scenes/shot_21_b09.mp4"
+    },
+    {
+      "beat_id": "b09",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.32,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.33,
+      "frames": 288,
+      "hold_seconds": 11.5104,
+      "start_seconds": 217.04,
+      "end_seconds": 228.56,
+      "clip_file": "production/CHAPTER_01/scenes/shot_22_b09.mp4"
+    },
+    {
+      "beat_id": "b10",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+      "fx": 0.72,
+      "fy": 0.5,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.3,
+      "frames": 282,
+      "hold_seconds": 11.292,
+      "start_seconds": 228.56,
+      "end_seconds": 239.84,
+      "clip_file": "production/CHAPTER_01/scenes/shot_23_b10.mp4"
+    },
+    {
+      "beat_id": "b10",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC010_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.05,
+      "motion": "pull_out",
+      "weight": 0.38,
+      "frames": 358,
+      "hold_seconds": 14.3032,
+      "start_seconds": 239.84,
+      "end_seconds": 254.16,
+      "clip_file": "production/CHAPTER_01/scenes/shot_24_b10.mp4"
+    },
+    {
+      "beat_id": "b10",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC010_FINAL.png",
+      "fx": 0.6,
+      "fy": 0.45,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.32,
+      "frames": 301,
+      "hold_seconds": 12.0448,
+      "start_seconds": 254.16,
+      "end_seconds": 266.2,
+      "clip_file": "production/CHAPTER_01/scenes/shot_25_b10.mp4"
+    },
+    {
+      "beat_id": "b11",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC010_FINAL.png",
+      "fx": 0.42,
+      "fy": 0.45,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.26,
+      "frames": 300,
+      "hold_seconds": 11.9808,
+      "start_seconds": 266.2,
+      "end_seconds": 278.2,
+      "clip_file": "production/CHAPTER_01/scenes/shot_26_b11.mp4"
+    },
+    {
+      "beat_id": "b11",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.42,
+      "fy": 0.4,
+      "zoom0": 1.35,
+      "motion": "push_in",
+      "weight": 0.26,
+      "frames": 299,
+      "hold_seconds": 11.9808,
+      "start_seconds": 278.2,
+      "end_seconds": 290.16,
+      "clip_file": "production/CHAPTER_01/scenes/shot_27_b11.mp4"
+    },
+    {
+      "beat_id": "b11",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.66,
+      "fy": 0.42,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.24,
+      "frames": 277,
+      "hold_seconds": 11.059199999999999,
+      "start_seconds": 290.16,
+      "end_seconds": 301.24,
+      "clip_file": "production/CHAPTER_01/scenes/shot_28_b11.mp4"
+    },
+    {
+      "beat_id": "b11",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.28,
+      "zoom0": 1.1,
+      "motion": "pull_out",
+      "weight": 0.24,
+      "frames": 276,
+      "hold_seconds": 11.059199999999999,
+      "start_seconds": 301.24,
+      "end_seconds": 312.28,
+      "clip_file": "production/CHAPTER_01/scenes/shot_29_b11.mp4"
+    },
+    {
+      "beat_id": "b12",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.72,
+      "zoom0": 1.35,
+      "motion": "push_in",
+      "weight": 0.36,
+      "frames": 337,
+      "hold_seconds": 13.478399999999999,
+      "start_seconds": 312.28,
+      "end_seconds": 325.76,
+      "clip_file": "production/CHAPTER_01/scenes/shot_30_b12.mp4"
+    },
+    {
+      "beat_id": "b12",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+      "fx": 0.72,
+      "fy": 0.48,
+      "zoom0": 1.3,
+      "motion": "pull_out",
+      "weight": 0.34,
+      "frames": 318,
+      "hold_seconds": 12.7296,
+      "start_seconds": 325.76,
+      "end_seconds": 338.48,
+      "clip_file": "production/CHAPTER_01/scenes/shot_31_b12.mp4"
+    },
+    {
+      "beat_id": "b12",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC009_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.15,
+      "motion": "push_in",
+      "weight": 0.3,
+      "frames": 281,
+      "hold_seconds": 11.232,
+      "start_seconds": 338.48,
+      "end_seconds": 349.72,
+      "clip_file": "production/CHAPTER_01/scenes/shot_32_b12.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.5,
+      "fy": 0.5,
+      "zoom0": 1.0,
+      "motion": "pull_out",
+      "weight": 0.14,
+      "frames": 211,
+      "hold_seconds": 8.4574,
+      "start_seconds": 349.72,
+      "end_seconds": 358.16,
+      "clip_file": "production/CHAPTER_01/scenes/shot_33_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.52,
+      "fy": 0.5,
+      "zoom0": 1.12,
+      "motion": "push_in",
+      "weight": 0.13,
+      "frames": 197,
+      "hold_seconds": 7.8533,
+      "start_seconds": 358.16,
+      "end_seconds": 366.04,
+      "clip_file": "production/CHAPTER_01/scenes/shot_34_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.33,
+      "fy": 0.66,
+      "zoom0": 1.35,
+      "motion": "push_in",
+      "weight": 0.125,
+      "frames": 189,
+      "hold_seconds": 7.55125,
+      "start_seconds": 366.04,
+      "end_seconds": 373.6,
+      "clip_file": "production/CHAPTER_01/scenes/shot_35_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.57,
+      "fy": 0.74,
+      "zoom0": 1.35,
+      "motion": "pull_out",
+      "weight": 0.125,
+      "frames": 188,
+      "hold_seconds": 7.55125,
+      "start_seconds": 373.6,
+      "end_seconds": 381.12,
+      "clip_file": "production/CHAPTER_01/scenes/shot_36_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.54,
+      "fy": 0.42,
+      "zoom0": 1.3,
+      "motion": "push_in",
+      "weight": 0.12,
+      "frames": 182,
+      "hold_seconds": 7.249199999999999,
+      "start_seconds": 381.12,
+      "end_seconds": 388.4,
+      "clip_file": "production/CHAPTER_01/scenes/shot_37_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.78,
+      "fy": 0.5,
+      "zoom0": 1.3,
+      "motion": "pull_out",
+      "weight": 0.12,
+      "frames": 181,
+      "hold_seconds": 7.249199999999999,
+      "start_seconds": 388.4,
+      "end_seconds": 395.64,
+      "clip_file": "production/CHAPTER_01/scenes/shot_38_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.23,
+      "fy": 0.55,
+      "zoom0": 1.15,
+      "motion": "pull_out",
+      "weight": 0.12,
+      "frames": 181,
+      "hold_seconds": 7.249199999999999,
+      "start_seconds": 395.64,
+      "end_seconds": 402.88,
+      "clip_file": "production/CHAPTER_01/scenes/shot_39_b13.mp4"
+    },
+    {
+      "beat_id": "b13",
+      "image_file": "production/CHAPTER_01/06_FINAL_IMAGES/CH01_SC011_FINAL.png",
+      "fx": 0.47,
+      "fy": 0.63,
+      "zoom0": 1.15,
+      "motion": "push_in",
+      "weight": 0.12,
+      "frames": 181,
+      "hold_seconds": 7.249199999999999,
+      "start_seconds": 402.88,
+      "end_seconds": 410.12,
+      "clip_file": "production/CHAPTER_01/scenes/shot_40_b13.mp4"
+    }
+  ]
+}

@@ -21,3 +21,9 @@
 
 ## CH01 fresh audio b01-b10 Drive IDs (2026-12-24, folder 09_AUDIO 1w4uYhnNCu4lVZhuhVR9uCixrmUWcrJ11)
 B01 1sjHvIWT-lLJOK10cYxje8n4r3G0cqZEx | B02 1d_0ieFfS6KUGln04zjh-aEMG9bwngBar | B03 1Fc8K_K79A2jalcS8xfBLNJPOpYNsjAtM | B04 1nVXRRtAEflt44jpPhT38CODf9AstIuIR | B05 1UgdmEijgZ67_V5Kw6gJ6ZWyh_IgUj9i9 | B06 1XuUxGY6fU8kIYJf8oxPzdpCMHR_siopV | B07 1-zNAYfQDalc-8R7-RSpWhVIUwpuVF8bz | B08 1s64U-Cv5NIQ-4afYyoJSUdKuCI_Hyr_3 | B09 1YaTgRx3DYtMIpNDBHzEWifIQj8AOh1vO | B10 1H1kM1HZUAGrpUvG4smR0-J5OOJrBioDl
+
+## CH01 FRESH FINAL DELIVERY (2026-12-24, Drive 11_FINAL_VIDEO 18uxy8xhzIPLforxRVgIT_45IBVG_BQ26)
+- chunk1of2 54,970,454 B id 17lNgUCVBR_SfNyqxAncSli-cr1sEmILj (205.5s, delta 0.0)
+- chunk2of2 46,666,021 B id 1ETrDAKVA0eeLJUGAxS7vSywluepygUty (204.6s, delta 0.0)
+- narration wav 78,753,990 B id 1RVhFJ9XB9Ujht8NIOQ-lOxhA8x5RslGC
+- rejoin: ffmpeg -f concat -safe 0 -i list.txt -c copy chapter01_fresh_hindi_v1.mp4
