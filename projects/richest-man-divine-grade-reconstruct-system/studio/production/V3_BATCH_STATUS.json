@@ -24,7 +24,13 @@
       "S017",
       "S018",
       "S019",
-      "S020"
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026"
     ],
     "gate_b_pending": [
       "S021",
@@ -38,8 +44,15 @@
       "S029",
       "S030"
     ],
-    "rejected": 0,
-    "next": "Gate B S021-S030 + generate S031-S040 (luxury car dream + classroom scenes)"
+    "rejected": 4,
+    "next": "REGEN S027-S030 with fixed prompts + generate S031-S036 (car dream + classroom)",
+    "rejected_preserved": [
+      "S027 v1 unregistered robe character",
+      "S028 v1 unregistered robe character",
+      "S029 v1 wrong-outfit character",
+      "S030 v1 wrong-outfit character"
+    ],
+    "root_cause_note": "Abstract hologram prompts WITHOUT explicit 'no people, no person, no character, no human figure, empty scene' caused the model to add an unregistered character in wrong clothes (S027-S030). FIX MANDATORY for all abstract prompts: 'no people, no person, no character, no human figure, empty scene, only the glowing holographic elements'."
   },
   "ch02": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch01 midnight line; last line bridges into ch03 paper-check; 74 sentences (74 unique images planned)"

@@ -39,3 +39,8 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - 10/10 individually inspected: ALL PASS, 0 rejects.
 - DONG DEBUT (SC005 + SC005B) — USER RULES 100% VERIFIED: formal teacher attire (white shirt buttoned to collar + pen in chest pocket + navy tie + charcoal suit jacket + dark trousers + black belt) in BOTH images; LARGE dark pupils + natural eyelids (no zombie, no pinprick); sly look conveyed via thin arched sly brows + sour smirk (NOT narrow eyes). The user's two standing corrections are now fully implemented.
 - Shitai attire perfect in SC001/SC003/SC003B/SC004/SC004B (5/5); jihan state A perfect (SC002/SC002B/SC003); shaoyi locked hoodie everywhere.
+
+## 2026-12-24 — V3 batch 3 Gate B (S021-S030)
+- PASS: S021-S026 (6/6) — bike energy, superhero ride, capsule, ecstatic joy, system call, transformation diagrams all story-exact.
+- REJECTED: S027-S030 (4) — model added an unregistered character in wrong clothes (xianxia robe / dark jacket) instead of pure holographic scenes. ROOT CAUSE: abstract prompts lacked explicit 'no people, no person, no character, no human figure, empty scene'. All 4 preserved BEFORE regen. FIX MANDATORY for future abstract prompts.
+- Running tally: 26 Gate B PASS, 4 rejected+preserved (regen queued next turn, cap was full).
