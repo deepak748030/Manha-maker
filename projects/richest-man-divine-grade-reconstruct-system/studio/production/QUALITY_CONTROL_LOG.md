@@ -16,3 +16,8 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - s09 classroom PASS: teacher = maroon blazer+bun+glasses (role-perfect), jihan glasses-on coughing, li huichun grinning, shaoyi entering — 4 registry characters correct.
 - s11 REVEAL PASS (hero shot): jihan lotus face+blush+glasses on desk, both large dark pupils, warm glow.
 - PROCESS NOTE: rejected s04b v1 was overwritten at regen time before copy; recovered from git history — rule strengthened: ALWAYS copy to 07_REJECTED_IMAGES BEFORE regenerating.
+
+## 2026-12-24 — fresh CH01 Gate B COMPLETE (18/18 ALL PASS) + audio batch 1
+- s05c v1 REJECTED (golden glow vs blue-white continuity) -> preserved -> regenerated blue-white PASS. Total rejected+fixed: 3 (s05 bg-people, s04b golden, s05c golden) — all preserved in 07_REJECTED_IMAGES.
+- Narration b01-b10 generated with voice-00 (established narration verbatim); measured: {"b01": 24.984, "b02": 15.336, "b03": 19.704, "b04": 23.808, "b05": 33.096, "b06": 20.088, "b07": 23.856, "b08": 33.264, "b09": 34.944, "b10": 37.704} sum=266.78s.
+- TOOLING: sandbox had NO ffmpeg/ffprobe after reset; installed static builds via npm registry (@ffmpeg-installer/linux-x64 + @ffprobe-installer/linux-x64) into /usr/local/bin — on default PATH. apt denied, python SSL CA broken for github downloads — npm registry route works.

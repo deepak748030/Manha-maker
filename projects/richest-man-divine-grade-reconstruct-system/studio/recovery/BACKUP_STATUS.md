@@ -16,3 +16,8 @@
 ## CH01 fresh batch 02 + regens uploaded to Drive (2026-12-24)
 06_FINAL_IMAGES/: SC005_v2 1Hc5Mf-PIxJlFEDCVVv0WjMZsB5h4s7_u | SC004B_v2 1io_O5pzV2sYH8LpBw_f7ch9AD7O4uTgn | SC006 1CibQxvrIMXFymUNdeLtB_7g0uZR2If6n | SC007 1HhVp8z9XSB-CqTunR70o5GkKOlyRpucT | SC007B 1dzlnCChlxt1bG2zFrxCfhUd5Xzo5-jf9 | SC008 12lz_tZf4cpDAt1pW2bFBdQd4FTO4TcEK | SC008B 1XxcI-6G6BqvgpNC4Ij30QH0GUH4y3uXl | SC009 1-wgQZqZg8LrA_S8NNzeLBgInWGOvvSHD | SC010 1fECadjlCcA8_WcdY9sz8pPQ6s_4gY77d | SC011 1lc_vSUXOYbjr-hTloCWUDo_pjEUm4Zm0
 07_REJECTED_IMAGES/: SC004B_REJECTED_v1_golden 1eaRn3ZimoduYt153i_QkPGdW2oiqLmy5
+
+## CH01 fresh audio batch 1 (2026-12-24): b01-b10 mp3 generated (voice-00) — Drive upload in progress this turn; measured sum 266.78s
+
+## CH01 fresh audio b01-b10 Drive IDs (2026-12-24, folder 09_AUDIO 1w4uYhnNCu4lVZhuhVR9uCixrmUWcrJ11)
+B01 1sjHvIWT-lLJOK10cYxje8n4r3G0cqZEx | B02 1d_0ieFfS6KUGln04zjh-aEMG9bwngBar | B03 1Fc8K_K79A2jalcS8xfBLNJPOpYNsjAtM | B04 1nVXRRtAEflt44jpPhT38CODf9AstIuIR | B05 1UgdmEijgZ67_V5Kw6gJ6ZWyh_IgUj9i9 | B06 1XuUxGY6fU8kIYJf8oxPzdpCMHR_siopV | B07 1-zNAYfQDalc-8R7-RSpWhVIUwpuVF8bz | B08 1s64U-Cv5NIQ-4afYyoJSUdKuCI_Hyr_3 | B09 1YaTgRx3DYtMIpNDBHzEWifIQj8AOh1vO | B10 1H1kM1HZUAGrpUvG4smR0-J5OOJrBioDl

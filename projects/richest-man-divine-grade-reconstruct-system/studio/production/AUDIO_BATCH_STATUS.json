@@ -5,10 +5,23 @@
   "session_voice": "voice-00",
   "chapter_01_fresh": {
     "planned": 13,
-    "generated": 0,
+    "generated": 10,
     "batches": [
-      "CH01-AUD-B1 (b01-b10) PENDING",
+      "CH01-AUD-B1 (b01-b10) COMPLETE + measured",
       "CH01-AUD-B2 (b11-b13) PENDING"
-    ]
+    ],
+    "measured_durations_sec": {
+      "b01": 24.984,
+      "b02": 15.336,
+      "b03": 19.704,
+      "b04": 23.808,
+      "b05": 33.096,
+      "b06": 20.088,
+      "b07": 23.856,
+      "b08": 33.264,
+      "b09": 34.944,
+      "b10": 37.704
+    },
+    "sum_b01_b10": 266.78
   }
 }
