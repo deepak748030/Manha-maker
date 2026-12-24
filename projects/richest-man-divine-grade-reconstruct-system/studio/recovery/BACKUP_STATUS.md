@@ -120,3 +120,6 @@ CH02V3 narration folder V3_AUDIO_CH02 id 1x92dfNhkjOuqlvqZz1d8sWpABxreoGr6: B01 
 - chunk2of2 51,726,731 B id 1gP52IYo-HJRCsj_ScgmTbm1NTR9Slatq (202s, delta 0.0, pass)
 - narration wav 78,620,238 B id 1Hfl3zl_U7ba1W_0yAdW8qHcC8dAEvu3C
 - extra image S075 (trembling hands) local + git; S074 now 2 images for <=15s hold
+
+## CH03 V3 images folder V3_CH03_IMAGES id 1ecGS5cU7UCua6gx9YkI8Bb5W73Apa-um (2026-12-24)
+S001 1N3a5rWTL12KUIAjnpqknjJbz20Xi__D9 | S002 1eYwYJH8YbhVT48TvyR_cQMpJmY8AE0JB | S003 1--f1Bui2zJsAfYAf14DeIi5cn45CQjnV | S004 1DQWbZJgYW0PNVRRWFjdUHXZMcR7TxG96 | S005 1SMxiLpjD9gyLYgkzRe6mjaCjp5ESGd5Q | S006 13j9i6GHYpfqwi04OhGTOCroZBjF38qdm | S007 1k0j3CSb0uHqx-Lob_fYQMjzR7ZbuZzPf | S008 1itXBC8MqLWynesYj_HnSgCFmgexFIWaZ | S009 1Wr-Q7wXYgnBJiK-gWD7OHWwhXO8r295u | S010 13Iv6yY7HTqFmg5y8C7X8WQsKpbvyYg9C
