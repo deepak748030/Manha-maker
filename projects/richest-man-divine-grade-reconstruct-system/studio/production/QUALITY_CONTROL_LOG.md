@@ -44,3 +44,8 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - PASS: S021-S026 (6/6) — bike energy, superhero ride, capsule, ecstatic joy, system call, transformation diagrams all story-exact.
 - REJECTED: S027-S030 (4) — model added an unregistered character in wrong clothes (xianxia robe / dark jacket) instead of pure holographic scenes. ROOT CAUSE: abstract prompts lacked explicit 'no people, no person, no character, no human figure, empty scene'. All 4 preserved BEFORE regen. FIX MANDATORY for future abstract prompts.
 - Running tally: 26 Gate B PASS, 4 rejected+preserved (regen queued next turn, cap was full).
+
+## 2026-12-24 — V3 S027-S030 regens + S031-S036
+- S027-S030 v2 REGENS: 4/4 GATE B PASS — 'no people, no person, no character, no human figure, empty scene' fix 100% verified (pure holographic scenes, story-exact).
+- S031-S036 generated (car dream + classroom entry); S032 spot-checked PASS (old-car->luxury-car transformation, no logos); S031/S033-S036 Gate B pending.
+- Running tally: 31 Gate B PASS, 4 rejected->fixed->PASS. CH01 images 36/77.
