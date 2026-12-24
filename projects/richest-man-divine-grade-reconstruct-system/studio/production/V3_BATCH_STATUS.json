@@ -74,9 +74,10 @@
   "ch02": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch01 midnight line; last line bridges into ch03 paper-check; 74 sentences (74 unique images planned)",
     "sentences": 74,
-    "images_generated": 9,
-    "need_images": 65,
-    "next": "Generate ch02 images S010-S074 over next turns (10/turn), then narration + sentence-synced build"
+    "images_generated": 74,
+    "need_images": 0,
+    "next": "Generate ch02 images S010-S074 over next turns (10/turn), then narration + sentence-synced build",
+    "status": "CH02 V3 IMAGE SET COMPLETE 74/74 (73 unique images, S061 punctuation fragment merged); NEXT: narration TTS + 4s-rule build"
   },
   "ch03": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch02 last line; last line bridges into ch04 box-opening; 83 sentences (83 unique images planned)",

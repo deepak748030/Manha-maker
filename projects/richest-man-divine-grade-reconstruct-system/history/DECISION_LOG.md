@@ -107,3 +107,7 @@ Executed: NEW_METHOD_V3.md written (sentence-level exact sync, zero image repeat
 ## 2026-12-24 — NEW USER RULE: MINIMUM 4 SECONDS PER IMAGE (V3)
 - User watched CH01 V3: "kai jagah image bahut fast change ho rahi hai minimum per image change time is 4 second kar do chalo continue karo ye bhi yaad rakhna".
 - Rule recorded in NEW_METHOD_V3.md §7: every image shot >=4.0s; short sentences grouped into >=4s visual units at sentence boundaries; long segments use multiple images (each >=4s) to maximize image count; CH01 V3 to be REBUILT under this rule; all future builds comply.
+
+## 2026-12-24 — CH02 V3 IMAGE SET COMPLETE: 74/74 sentences, 73 unique images
+- Ending block: 5-minute miracle (S070), shitai humbled (S071), class stunned + jihan sparkle (S072), real game begins (S073), next-morning breath-catch (S074 = VISUAL BRIDGE INTO CH03's OPENING!).
+- CH02 complete: 74 sentences -> 73 unique images (S061 punctuation fragment merged into S060). Next: ch02 narration TTS + 4s-rule sentence-synced build. Then ch03 (83 images) -> combined video.

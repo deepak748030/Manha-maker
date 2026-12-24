@@ -209,32 +209,27 @@
    "CH02V3_S069"
   ],
   "S070": [
-   "NEED"
+   "CH02V3_S070"
   ],
   "S071": [
-   "NEED"
+   "CH02V3_S071"
   ],
   "S072": [
-   "NEED"
+   "CH02V3_S072"
   ],
   "S073": [
-   "NEED"
+   "CH02V3_S073"
   ],
   "S074": [
-   "NEED"
+   "CH02V3_S074"
   ]
  },
  "updated": "2026-12-24",
  "stats": {
-  "covered": 69,
-  "need": 5,
-  "need_list": [
-   "S070",
-   "S071",
-   "S072",
-   "S073",
-   "S074"
-  ],
-  "note": "S061 is a punctuation fragment merged into S060 visual unit"
+  "sentences_total": 74,
+  "covered": 74,
+  "need": 0,
+  "unique_images": 73,
+  "status": "COMPLETE"
  }
 }
