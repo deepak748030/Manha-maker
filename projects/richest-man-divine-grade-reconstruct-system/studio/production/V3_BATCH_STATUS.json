@@ -77,12 +77,12 @@
     "images_generated": 74,
     "need_images": 0,
     "next": "Generate ch02 images S010-S074 over next turns (10/turn), then narration + sentence-synced build",
-    "status": "CH02 V3 IMAGE SET COMPLETE 74/74 (73 unique images, S061 punctuation fragment merged); NEXT: narration TTS + 4s-rule build"
+    "status": "COMPLETE \u2014 CH02 V3 MIN-4s SENTENCE-SYNCED: 6 min 49.5 sec, QA PASS delta 0.0, 63 shots (4s<=hold<=9.5s), 74 unique images, delivered to Drive (2 chunks + wav)"
   },
   "ch03": {
     "narration_v3": "COMPLETE \u2014 first sentence continues ch02 last line; last line bridges into ch04 box-opening; 83 sentences (83 unique images planned)",
     "sentences": 83,
-    "next": "ch03 images queued after ch02"
+    "next": "Generate ch03 images (83 sentences, 10/turn) -> narration -> 4s-rule build -> delivery"
   },
   "ch04_to_ch20": {
     "narration_source": "PENDING \u2014 user chose option: agent writes from webnovel story facts (best effort) after ch1-3 rebuild; user may also paste text"

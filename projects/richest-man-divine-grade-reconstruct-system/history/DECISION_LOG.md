@@ -111,3 +111,9 @@ Executed: NEW_METHOD_V3.md written (sentence-level exact sync, zero image repeat
 ## 2026-12-24 — CH02 V3 IMAGE SET COMPLETE: 74/74 sentences, 73 unique images
 - Ending block: 5-minute miracle (S070), shitai humbled (S071), class stunned + jihan sparkle (S072), real game begins (S073), next-morning breath-catch (S074 = VISUAL BRIDGE INTO CH03's OPENING!).
 - CH02 complete: 74 sentences -> 73 unique images (S061 punctuation fragment merged into S060). Next: ch02 narration TTS + 4s-rule sentence-synced build. Then ch03 (83 images) -> combined video.
+
+## 2026-12-24 — CH02 V3 MIN-4s SENTENCE-SYNCED COMPLETE
+- 74 sentences -> 74 unique images -> 63 shots, every shot 4.0s..9.52s (BOTH user rules: >=4s min + <=15s max; caught & fixed one 17.56s violation by generating extra unique image CH02V3_S075 + strict assertion in builder).
+- 409.48s = 6 min 49.5 sec >= floor. QA: verify_av_sync PASS, delta 0.0, 10237 frames, decode clean. Gate C frame_last verified (trembling hands = ch03 bridge).
+- Delivery: 2 chunks (both pass delta 0.0, rejoinable) + narration wav -> Drive.
+- PROCESS FIXES this build: (1) timing JSON must be extracted from ACTUAL rendered clips (reconstruction drifted -> chunk verification failed once); (2) split tool needs explicit --narration-wav when multiple narration wavs exist; (3) builder now asserts max hold <=15s.
