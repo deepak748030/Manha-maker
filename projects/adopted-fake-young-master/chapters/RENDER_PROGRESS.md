@@ -377,3 +377,6 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - Generation quality: 49/50 first-try; s17 needed safe-wording retry ("MAARO INHE!"→"points and shouts angrily... nobody touches anyone"); s15 ref-path typo retried. ZERO blocks in batches 3-5.
 - Continuity locks: Liye (gate)=anchor face+charcoal jacket w/ white piping (CH134 match); Chengye (villa)=anchor base+more grey temples+weary+slate blue-grey home jacket. Off-screen rule kept (Shanhe/JIAN/LI/Shuyu never depicted).
 - NOT yet uploaded to Drive (folder 1oKH-JgkBHPjqCsvw47yePTrS4MfmAaUN) — awaiting user answer.
+## ✅ CH135 DELIVERED — BATCH CH131–135 FULLY COMPLETE (2026-12-23)
+- **DRIVE UPLOAD COMPLETE: 50/50 scenes (ch135_s01–s50.jpg) → folder 1oKH-JgkBHPjqCsvw47yePTrS4MfmAaUN, VERIFIED 54 files (50 scenes + 4 docs), 7 bursts, 0 errors.**
+- **BATCH CH131–135 FINAL: CH131 ✅54 · CH132 ✅54 · CH133 ✅54 VERIFIED · CH134 ✅54 VERIFIED+FIXED · CH135 ✅54 — all rendered 16:9, all on Drive, all pushed to GitHub.**
