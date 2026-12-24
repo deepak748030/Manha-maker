@@ -103,7 +103,7 @@
           "SC006",
           "SC006B"
         ],
-        "status": "GENERATED 10/10, Drive-backed-up, Gate B PENDING (next turn)"
+        "status": "COMPLETE \u2014 10/10 generated, Gate B inspected 10/10 ALL PASS (0 rejects)"
       },
       {
         "id": "CH02-IMG-B2",
@@ -119,7 +119,7 @@
           "SC010",
           "SC010B"
         ],
-        "status": "PENDING"
+        "status": "GENERATED 10/10, Drive-backed-up, Gate B PENDING (next turn)"
       },
       {
         "id": "CH02-IMG-B3",
@@ -136,13 +136,12 @@
           "SC014B",
           "SC014C"
         ],
-        "status": "PENDING"
+        "status": "PENDING (11 images SC011..SC014C)"
       }
     ],
-    "generated": 10,
+    "generated": 20,
     "rejected": 0,
-    "gate_b_inspected": [],
-    "gate_b_pending": [
+    "gate_b_inspected": [
       "SC001",
       "SC001B",
       "SC002",
@@ -154,6 +153,18 @@
       "SC006",
       "SC006B"
     ],
-    "status": "pre-production COMPLETE (tree+docs+31 prompts+CHAR_008 lingling registered+Drive tree 13 subfolders); batch 1 generated+uploaded"
+    "gate_b_pending": [
+      "SC006C",
+      "SC007",
+      "SC007B",
+      "SC008",
+      "SC008B",
+      "SC009",
+      "SC009B",
+      "SC009C",
+      "SC010",
+      "SC010B"
+    ],
+    "status": "20/31 generated; batch1 Gate B 10/10 PASS; batch2 generated+uploaded, Gate B next turn"
   }
 }

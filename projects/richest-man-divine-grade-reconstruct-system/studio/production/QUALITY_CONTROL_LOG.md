@@ -21,3 +21,6 @@ Gate A (prompts vs registry/storyboard) — enforced in CH01_IMAGE_PROMPTS.md; G
 - s05c v1 REJECTED (golden glow vs blue-white continuity) -> preserved -> regenerated blue-white PASS. Total rejected+fixed: 3 (s05 bg-people, s04b golden, s05c golden) — all preserved in 07_REJECTED_IMAGES.
 - Narration b01-b10 generated with voice-00 (established narration verbatim); measured: {"b01": 24.984, "b02": 15.336, "b03": 19.704, "b04": 23.808, "b05": 33.096, "b06": 20.088, "b07": 23.856, "b08": 33.264, "b09": 34.944, "b10": 37.704} sum=266.78s.
 - TOOLING: sandbox had NO ffmpeg/ffprobe after reset; installed static builds via npm registry (@ffmpeg-installer/linux-x64 + @ffprobe-installer/linux-x64) into /usr/local/bin — on default PATH. apt denied, python SSL CA broken for github downloads — npm registry route works.
+
+## 2026-12-24 — fresh CH02 batch 1 Gate B
+- 10/10 individually inspected: ALL PASS, 0 rejects. Locked prompts worked first try: blue-white pill glow (SC001/SC001B), jihan state A registry-perfect (SC005/SC005B/SC006B), shaoyi locked hoodie everywhere, large dark pupils everywhere, no readable text (abstract math scribbles only, story-supported), anatomy clean.

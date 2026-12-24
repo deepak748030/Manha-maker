@@ -19,3 +19,6 @@
 - Established source reused verbatim: 13-beat narration (chapters/02/Chapter_02_Hindi_Narration.txt) + proven 31-image/37-sub-shot plan (archive untouched).
 - Tree production/CHAPTER_02/ + Drive CHAPTER_02 (13 subfolders) + 6 docs uploaded. 31 locked prompts (eye rule + role clothing + blue-white glow rule). CHAR_008 wang lingling registered.
 - Batch 1 (10 images) generated + Drive-backed-up; Gate B next turn.
+
+## NEW PRODUCTION — CHAPTER_02: IMAGES 20/31 (2026-12-24)
+- Batch 1 Gate B 10/10 ALL PASS (0 rejects); batch 2 (SC006C..SC010B incl. lingling debut + shitai locked teacher attire) generated + Drive-backed-up, Gate B next turn.
