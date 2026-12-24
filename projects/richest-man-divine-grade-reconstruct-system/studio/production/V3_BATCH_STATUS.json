@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12-24",
+  "method": "NEW_METHOD_V3 (sentence-level exact sync, zero image repeats, seamless chapter chaining, combined video)",
+  "ch01": {
+    "sentences": 77,
+    "images_generated": 20,
+    "images_gate_b_pass": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010"
+    ],
+    "gate_b_pending": [
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020"
+    ],
+    "rejected": 0,
+    "next": "Gate B S011-S020 + generate S021-S030"
+  },
+  "ch02": {
+    "narration_v3": "PENDING (boundary rewrite: first line continues ch01 midnight sentence; last line bridges to ch03)"
+  },
+  "ch03": {
+    "narration_v3": "PENDING (boundary rewrite: first line continues ch02 paper-check; last line bridges to ch04)"
+  },
+  "ch04_to_ch20": {
+    "narration_source": "PENDING \u2014 user chose option: agent writes from webnovel story facts (best effort) after ch1-3 rebuild; user may also paste text"
+  },
+  "drive_folder": "1sKLOdTfi2AlFS2Pb73VTw-v-rWvtK1Yu"
+}

@@ -66,3 +66,5 @@ Old v2 outputs ARCHIVED (not deleted) in ARCHIVE_SUPERSEDED_V2/
 CH01 v3 narration: third-person unified, name unified "ली हुई चुन", ending bridges into ch02 opening ("उसी रात ठीक बारह बजे...")
 CH01 v3 sentence plan: 77 sentences = 77 unique images (vs 18 before)
 Images S001-S010 uploaded: S001 1k7JHO4QgUjPnM25T2jENOEB0RDIidRN- | S002 1Y3dYMO-lYtOGDb3RDeyYtHxS7xzpfZHb | S003 1qJhsqpKrp-QlNmAYfRdmvehgVg-Oifft | S004 15dHH972xMGKUc92DWFX3bcxfnJ6jUuL9 | S005 1SOLNJcht9_xoA0YYNleenpSkVQ0ZbbbP | S006 1W6PUqAHNUVLU8vAvMy4lphf_DdTnMKGj | S007 16444D_IjuOU74d-aH-hnH4JhKWY5SHf4 | S008 1w3WWDB567ZR1VTtv4zGX1sDgDq0CQhcV | S009 1RTwwuYOeNvgjTjjOUu5MGTAoGS4eH5Tr | S010 1MhLeZ-G5bixvsOIS8gTQP1iVVqZvca3h
+
+V3 images S011-S020: S011 1ZS_tjgMvKpw2n1jtHbD9cVbYvQ1sphb_ | S012 1z2FCiBZO1w8dCKSQ4WqvvXVVI-Nq32fh | S013 1DTpv_U_cVLVE4cIxt3bDkXOl_HBHAmpj | S014 1X6zfEdli7eSa06-VBSd69ofmberfyV7D | S015 1SB7FnyjhhnhIT8GXHbvTm-LNADqzEL2W | S016 1RXdJoExGzBco6mHaIL9dU3iVBzN6u1AG | S017 1WFFj4Zk5V9N3w-iAofsk4MYl9dyulujA | S018 1dVjXBdRVFs4se61CSQaoA8fQ-4m5-Lbd | S019 1JykZmJw5s6VnBBrVf7ldLzB6FwTfI8g3 | S020 1qf5nGWTHcz3GdgkJn-XWRAZdbaiE_4cb
