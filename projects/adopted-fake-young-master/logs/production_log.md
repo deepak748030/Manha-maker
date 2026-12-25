@@ -17,3 +17,4 @@
 - CH144 (2026-12-22): s33 time-lapse insert PASS (empty ward bed + curled calendar, zero people, wordless). Hospital arc closed; CH144 = 33/50. Next: Su-ghar arc s34+ (parents kaam/soch, phir Qingxia gaana/album TUTAWAR).
 - CH144 (2026-12-22): s34+s35 PASS 2/2 (Su-ghar parents routine wide + Xinlan worried-thinking close, both wordless, parent anchors viewed fresh). CH144 = 35/50. Next: Qingxia gaana/album arc s36+ (view su_qingxia anchor first).
 - CH144 (2026-12-22): s36+s37 PASS 2/2 (Qingxia anchor viewed fresh; gaana-kaam wide + title-track-complete medium, both wordless, abstract waveform screens no text). CH144 = 37/50. Next: TUTAWAR! title reveal s38 + gaane-ke-meaning s39-s40.
+- CH144 (2026-12-22): s38+s39 PASS 2/2 (TUTAWAR! cover reveal close with exact title text + headphone-listening emotional close, wordless). CH144 = 39/50. Next: b40 asli-sach detail, phir charts-toofan arc s41+.
