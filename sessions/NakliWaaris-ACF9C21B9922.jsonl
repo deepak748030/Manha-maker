@@ -194,3 +194,4 @@
 {"parent": "d9677fddb0f18ef54a9d52cc296e065609183df3", "note": "CH144 s01-s10 10/10 QA PASS; 10/50 on disk; next s11-s20 (MASTER jhagda cont + Xinrou dawai + relapse)", "staged": {}}
 {"parent": "69805383574fde1ac438c6bf49437a6c7a00b6fd", "note": "CH144 s11-s19 9/9 QA PASS; s20 pending (gen-limit); 19/50 on disk; next s20-s30 relapse arc", "staged": {}}
 {"parent": "0f7b7d22d820dae49bad445134f1f0aa6438cdfe", "note": "CH144 s21-s29 9/9 QA PASS committed; s20 duplicate-defect REGEN + s30 pending next turn (gen-limit hit); 29/50 on disk (28 committed); next: s20 regen, s30, then s31-s32", "staged": {}}
+{"parent": "4507c0954010510445a6b195b35465a6280371e6", "note": "USER RULE LOCKED (strict): har turn end me question (ask_user) puchhna hai. CH144 s20 regen + s30 pending, next step user choice.", "staged": {}}
