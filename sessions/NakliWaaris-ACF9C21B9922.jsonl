@@ -225,3 +225,4 @@
 {"parent": "dc582798659e6e223f59786b3253ee568caad77f", "note": "CH147 COMPLETE 50/50 8508510 B; s50 Wen asli-khel close PASS; next CH148 prep", "staged": {}}
 {"parent": "748ccc349779f3525f2158fbd23a7f2c736037e9", "note": "CH148 PREP done: Qingxia Ka Bhanda Phoota 50 beats/367s FULL read; anchors viewed; Batch-1 s01-s10 next", "staged": {}}
 {"parent": "897749188f29e534e787094b444e346b8315501e", "note": "CH148 Batch-1 10/10 PASS first attempt; 10/50 committed; next Batch-2 s11-s20", "staged": {}}
+{"parent": "67e206746b2e436e8912b6f12a7dca508bf07428", "note": "CH148 Batch-2 9/10 PASS; s17 wardrobe-fail held (bare legs); 19/50 committed; next s17 regen + Batch-3 s21-s29", "staged": {}}

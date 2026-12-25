@@ -42,3 +42,4 @@
 - 2026-12-22 CH147 FINAL: s50 PASS (Wen asli-khel close). §14 COUNT=50 BYTES=8508510. CH147 COMPLETE 50/50 committed.
 - 2026-12-22 CH148 PREP: "Qingxia Ka Bhanda Phoota" 50 beats/367s FULL read; folder 16oX3EQtV5Hx9wQ6bx37oMwaKs5XP8YZA; Qingxia+Wanqing anchors viewed correct; 148/scenes created; Batch-1 s01-s10 next.
 - 2026-12-22 CH148 Batch-1 s01-s10 = 10/10 PASS first attempt (ghar PIG-plan reaction + darwaza takraar shuru). 10/50 committed.
+- 2026-12-22 CH148 Batch-2 s11-s20 = 9/10 PASS; s17 FAIL wardrobe (bare legs vs trousers) HELD for regen. 19/50 committed.
