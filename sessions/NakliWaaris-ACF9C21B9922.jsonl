@@ -251,3 +251,4 @@
 {"parent": "dde94e7f4b4db4ce49e88db2a9dbb1bb06e26876", "note": "CH151 Batch-4 10/10 PASS; verdict arc held locks; 39/50 committed; next Batch-5 s40-s49 + final s50", "staged": {}}
 {"parent": "379bda435bed9cc4050d33355f407472b2442526", "note": "CH151 Batch-5 10/10 PASS; exit/ending arc held; 49/50 committed; next final s50 + section-14 verify + COMPLETE", "staged": {}}
 {"parent": "6bc374d641850ca4c2097936f8006663c5f4a448", "note": "CH151 COMPLETE 50/50 7945101 B; section-14 verified zero missing; violence-rule chapter zero blocks; next CH152 prep when user directs", "staged": {}}
+{"parent": "5e7ae08919700074b06409013f2cc46b8a10a6fe", "note": "CH152 PREP done; beat map saved w/ wheelchair arc + starburst-cover slap staging; anchors Wen/Muyan/Wanqing viewed; next Batch-1 s01-s10", "staged": {}}
