@@ -52,3 +52,4 @@
 - 2026-12-22 CH149 Batch-2 = 9/10 PASS incl s04 single-figure regen; s16 held (Muyan skirt vs trousers). 18/50 committed.
 - 2026-12-22 CH149 Batch-3 = 10/10 PASS incl s16 trousers regen; trophy beats blank-plaque PASS. 28/50 committed.
 - 2026-12-22 CH149 Batch-4 = 10/10 PASS (Wanqing realization arc). 38/50 committed.
+- 2026-12-22 CH149 Batch-5 = 9/10 PASS (s41 gen-failed, retry next turn); starburst hug PASS. 47/50 committed.
