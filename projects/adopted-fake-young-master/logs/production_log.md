@@ -98,3 +98,4 @@
 - CH155 FINAL: s50 QA PASS. CH155 COMPLETE 50/50, §14 COUNT=50 BYTES=6961826 MISSING=0. "Meri Object Bhi Chalega" delivered. Next: CH156 prep.
 - CH156 PREP 2026-12-22: Drive folder 1ubjDJBrUvFwHjL7yE4aNRzFNWn8NYz1R; BeatSync 1cWnUZzrRFJwOFj9mZpE0A0VElz5rYxaG (11138 B) + Narration 1nXGNLIf7xXJ5v0hVmzuc8oMsNaL9rHVS (4261 B) FULL — 50/347s "Tumhe Usse Uncle Bolna Hai!". All anchors verified; Qingyu ref = ch155_s33. Beat map + staging (own-hands mouth-cover, no father contact) in RENDER_PROGRESS.
 - CH156 Batch-1: s01-s10 QA 10/10 PASS. Uncle decree arc clean; mouth-cover beats own-hands only. Total 10/50.
+- CH156 Batch-2: s11-s20 QA 10/10 PASS. Uncle rule + Haibo Africa joke clean. Total 20/50. NOTE: git push stalling at upload since Batch-1 (remote stuck at prep 5c8bc1b); commits safe locally, retry each turn.
