@@ -1,0 +1,1671 @@
+{
+  "chapter": 171,
+  "title": "Xiaowen Aur Bhi Gambhir Ho Gaya",
+  "source": [
+    "https://www.shuhaige.net/362440/125415036.html",
+    "https://www.shuhaige.net/362440/125415036_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415036.html",
+  "design": "Wanqing comes home to a gloomy small house and finds Bainian clinging to her arm with a hypothetical: if a supermarket owner she invested in runs off with all the money, must she bear responsibility? Wanqing the lawyer explains investors share blame — unless the owner fled without her knowledge, making her a victim the law won't favour the creditors over. Bainian collapses on the sofa: twenty thousand, officially unrecoverable; Xun promised her whatever she could claw back would be hers, and she wants it back legitimately, face intact. When Wanqing offers to top up a hundred or two hundred, Bainian's eyes blaze — it was twenty thousand, it was Xun's money he handed her to recover. Wanqing turns grave, knowing Xun's penny-pinching habits make this loss far heavier than Bainian's theatre, and opens her bag to advance cash. Xun stops Bainian's reaching hand, presses the notes back with a forty-five-degree ceiling stare: he wants his own money, charity kills his sense of achievement, the gym boss is abroad anyway. Bainian is lifted kicking by the waist while Muyan, smiling with relief, warns him not to cause trouble with Wen — the two are fellow victims, and the old couple back home would never forgive a provocation. Cut to the Su house at dawn: Xinlan wakes screaming from a nightmare of yesterday's war, the scratches on Qiming's face reignite their morning spat, and Wen rolls by with a basin of laundry. Three pairs of pants, freshly washed yesterday, washed again this morning — is that any way to excuse a young man changing three pants a night? The parents blame indulgence, Tang-family abuse, and Wen's own swindle, until Xinlan's tongue slips toward the stolen secret and Qiming tackles her silent.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 730,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Shaam ko ghar lautkar Su Wanqing ne kaha — 'Main wapas aa gayi...... Mm? Sabke chehre kyun dukhi hain?' — woh josh bhara mahaul nahi mila, ulta poora ghar bhaari tha; khaas taur par Su Xun ka udaas chehra aur Su Muyan ka bilkul bhaav-heen chehra dekhkar uska dil dhad se ruk gaya — 'Kahin... pata toh nahi chal gaya?'",
+      "narration_hi": "Shaam ko ghar lautkar Su Wanqing ne kaha — 'Main wapas aa gayi...... Mm? Sabke chehre kyun dukhi hain?' — woh josh bhara mahaul nahi mila, ulta poora ghar bhaari tha; khaas taur par Su Xun ka udaas chehra aur Su Muyan ka bilkul bhaav-heen chehra dekhkar uska dil dhad se ruk gaya — 'Kahin... pata toh nahi chal gaya?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room evening; Wanqing returns",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room evening; Wanqing returns; preserve the listed scene geography. establishing wide; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Shaam ko ghar lautkar Su Wanqing ne kaha — 'Main wapas aa gayi...... Mm? Sabke chehre kyun dukhi hain?' — woh josh bhara mahaul nahi mila, ulta poora ghar bhaari tha; khaas taur par Su Xun ka udaas chehra aur Su Muyan ka bilkul bhaav-heen chehra dekhkar uska dil dhad se ruk gaya — 'Kahin... pata toh nahi chal gaya?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch171_s01",
+      "image_path": "scenes/ch171_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 24,
+      "target_duration_sec": 24
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_wanqing"
+      ],
+      "action": "Usse pehle ki woh kuch zyada soch paati, Su Bainian uttejna se daud kar aayi, uski baanh thaam li, poori meethi-ghuli muskaan ke saath boli — 'Dusri behen, tumse ek baat poochhni hai?'",
+      "narration_hi": "Usse pehle ki woh kuch zyada soch paati, Su Bainian uttejna se daud kar aayi, uski baanh thaam li, poori meethi-ghuli muskaan ke saath boli — 'Dusri behen, tumse ek baat poochhni hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room evening; Wanqing returns",
+      "positions": {
+        "su_bainian": "left",
+        "su_wanqing": "right"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details",
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room evening; Wanqing returns; preserve the listed scene geography. medium two-shot; show only su_bainian, su_wanqing; positions {\"su_bainian\": \"left\", \"su_wanqing\": \"right\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details; su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Usse pehle ki woh kuch zyada soch paati, Su Bainian uttejna se daud kar aayi, uski baanh thaam li, poori meethi-ghuli muskaan ke saath boli — 'Dusri behen, tumse ek baat poochhni hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch171_s02",
+      "image_path": "scenes/ch171_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 24,
+      "end_sec": 38,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing thodi ghabrayi hui boli — 'Tum... tum kaho......'",
+      "narration_hi": "Su Wanqing thodi ghabrayi hui boli — 'Tum... tum kaho......'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room evening; Wanqing returns",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room evening; Wanqing returns; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Wanqing thodi ghabrayi hui boli — 'Tum... tum kaho......'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch171_s03",
+      "image_path": "scenes/ch171_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 38,
+      "end_sec": 43,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Su Bainian ne kaha — 'Mm... jaise, maine ek supermarket mein invest kiya, aur achanak us supermarket ka maalik saara paisa lekar bhaag gaya, toh kya mujhe uski zimmedari leni padegi?'",
+      "narration_hi": "Su Bainian ne kaha — 'Mm... jaise, maine ek supermarket mein invest kiya, aur achanak us supermarket ka maalik saara paisa lekar bhaag gaya, toh kya mujhe uski zimmedari leni padegi?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room evening; Wanqing returns",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room evening; Wanqing returns; preserve the listed scene geography. over-the-shoulder; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Bainian ne kaha — 'Mm... jaise, maine ek supermarket mein invest kiya, aur achanak us supermarket ka maalik saara paisa lekar bhaag gaya, toh kya mujhe uski zimmedari leni padegi?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch171_s04",
+      "image_path": "scenes/ch171_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 43,
+      "end_sec": 56,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Ye sunkar Su Wanqing ka bhaav gambhir ho gaya, samjhaya — 'Aam taur par investor jis project mein hissa leta hai, agar woh dikkat mein pade toh investor nirnay lene wala hone ke naate kuch hissa zimmedari lega'",
+      "narration_hi": "Ye sunkar Su Wanqing ka bhaav gambhir ho gaya, samjhaya — 'Aam taur par investor jis project mein hissa leta hai, agar woh dikkat mein pade toh investor nirnay lene wala hone ke naate kuch hissa zimmedari lega'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room evening; Wanqing returns",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room evening; Wanqing returns; preserve the listed scene geography. detail insert; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Ye sunkar Su Wanqing ka bhaav gambhir ho gaya, samjhaya — 'Aam taur par investor jis project mein hissa leta hai, agar woh dikkat mein pade toh investor nirnay lene wala hone ke naate kuch hissa zimmedari lega'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch171_s05",
+      "image_path": "scenes/ch171_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 56,
+      "end_sec": 72,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing ne kaha — 'Lekin! Tumhari is haalat mein, agar supermarket ka maalik tumhari bilkul jaankari ke bina paisa lekar bhaag gaya hai, toh tum bhi peedit ho; chahe woh karzdaar tum is investor se paisa maangein, kanoon unki tarafdaari nahi karega'",
+      "narration_hi": "Su Wanqing ne kaha — 'Lekin! Tumhari is haalat mein, agar supermarket ka maalik tumhari bilkul jaankari ke bina paisa lekar bhaag gaya hai, toh tum bhi peedit ho; chahe woh karzdaar tum is investor se paisa maangein, kanoon unki tarafdaari nahi karega'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room; the legal answer kills hope",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the legal answer kills hope; preserve the listed scene geography. establishing wide; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Wanqing ne kaha — 'Lekin! Tumhari is haalat mein, agar supermarket ka maalik tumhari bilkul jaankari ke bina paisa lekar bhaag gaya hai, toh tum bhi peedit ho; chahe woh karzdaar tum is investor se paisa maangein, kanoon unki tarafdaari nahi karega'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch171_s06",
+      "image_path": "scenes/ch171_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 72,
+      "end_sec": 90,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Su Bainian ki muskaan gayab ho gayi, bina shakti sofa par let gayi, poori aasa khatm — 'Toh khatm hai, woh paisa asal mein wapas nahi aayega? Mera paisa!'",
+      "narration_hi": "Su Bainian ki muskaan gayab ho gayi, bina shakti sofa par let gayi, poori aasa khatm — 'Toh khatm hai, woh paisa asal mein wapas nahi aayega? Mera paisa!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room; the legal answer kills hope",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the legal answer kills hope; preserve the listed scene geography. medium two-shot; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Bainian ki muskaan gayab ho gayi, bina shakti sofa par let gayi, poori aasa khatm — 'Toh khatm hai, woh paisa asal mein wapas nahi aayega? Mera paisa!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch171_s07",
+      "image_path": "scenes/ch171_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 90,
+      "end_sec": 102,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Bees hazaar! Sach mein poore bees hazaar — Su Xun ne kaha tha woh bees hazaar poore use milenge, bas woh wapas laane mein kaamyab ho jaaye; pehle bees hazaar use bilkul beparwah thi, aaj bees hazaar uske liye door ki baat hai, aur abhi us baat ke baad woh paisa wapas laane ki poori ummeed kho chuki thi",
+      "narration_hi": "Bees hazaar! Sach mein poore bees hazaar — Su Xun ne kaha tha woh bees hazaar poore use milenge, bas woh wapas laane mein kaamyab ho jaaye; pehle bees hazaar use bilkul beparwah thi, aaj bees hazaar uske liye door ki baat hai, aur abhi us baat ke baad woh paisa wapas laane ki poori ummeed kho chuki thi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room; the legal answer kills hope",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the legal answer kills hope; preserve the listed scene geography. close reaction; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Bees hazaar! Sach mein poore bees hazaar — Su Xun ne kaha tha woh bees hazaar poore use milenge, bas woh wapas laane mein kaamyab ho jaaye; pehle bees hazaar use bilkul beparwah thi, aaj bees hazaar uske liye door ki baat hai, aur abhi us baat ke baad woh paisa wapas laane ki poori ummeed kho chuki thi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch171_s08",
+      "image_path": "scenes/ch171_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 102,
+      "end_sec": 126,
+      "target_duration_sec": 24
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Jab tak woh behen hone ka darja istemaal karke Su Wen se paisa na le, par woh is chehre se nahi kar sakti — warna haath failaakar paisa maangne se kya farq rahega, aakhir mein beizzati sirf usi ki hogi; use chahiye saaf-suthra, sahi-sahi, sahi tareeke se woh bees hazaar wapas laana!",
+      "narration_hi": "Jab tak woh behen hone ka darja istemaal karke Su Wen se paisa na le, par woh is chehre se nahi kar sakti — warna haath failaakar paisa maangne se kya farq rahega, aakhir mein beizzati sirf usi ki hogi; use chahiye saaf-suthra, sahi-sahi, sahi tareeke se woh bees hazaar wapas laana!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room; the legal answer kills hope",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the legal answer kills hope; preserve the listed scene geography. over-the-shoulder; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Jab tak woh behen hone ka darja istemaal karke Su Wen se paisa na le, par woh is chehre se nahi kar sakti — warna haath failaakar paisa maangne se kya farq rahega, aakhir mein beizzati sirf usi ki hogi; use chahiye saaf-suthra, sahi-sahi, sahi tareeke se woh bees hazaar wapas laana!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch171_s09",
+      "image_path": "scenes/ch171_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 126,
+      "end_sec": 147,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing ne kaha — 'Kya hua paanchvi behen? Kya tum dhoka kha gayi ho? Sau hai ya do sau? Agar zyada nahi hai toh shakti barbaad mat karo, dusri behen tumhe bhar deti hai'",
+      "narration_hi": "Su Wanqing ne kaha — 'Kya hua paanchvi behen? Kya tum dhoka kha gayi ho? Sau hai ya do sau? Agar zyada nahi hai toh shakti barbaad mat karo, dusri behen tumhe bhar deti hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room; the legal answer kills hope",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the legal answer kills hope; preserve the listed scene geography. detail insert; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Wanqing ne kaha — 'Kya hua paanchvi behen? Kya tum dhoka kha gayi ho? Sau hai ya do sau? Agar zyada nahi hai toh shakti barbaad mat karo, dusri behen tumhe bhar deti hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch171_s10",
+      "image_path": "scenes/ch171_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 147,
+      "end_sec": 161,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Su Bainian ki aankhein chamk gayin — 'Sach mein? Toh maine bees hazaar kho diye!'",
+      "narration_hi": "Su Bainian ki aankhein chamk gayin — 'Sach mein? Toh maine bees hazaar kho diye!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room; twenty-thousand shock",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; twenty-thousand shock; preserve the listed scene geography. establishing wide; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Bainian ki aankhein chamk gayin — 'Sach mein? Toh maine bees hazaar kho diye!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch171_s11",
+      "image_path": "scenes/ch171_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 161,
+      "end_sec": 168,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "'Kya?' Su Wanqing chaunk gayi — 'Bees hazaar? Tumne apni woh saari qeemti cheezein bech di kya?'",
+      "narration_hi": "'Kya?' Su Wanqing chaunk gayi — 'Bees hazaar? Tumne apni woh saari qeemti cheezein bech di kya?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room; twenty-thousand shock",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; twenty-thousand shock; preserve the listed scene geography. medium two-shot; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: 'Kya?' Su Wanqing chaunk gayi — 'Bees hazaar? Tumne apni woh saari qeemti cheezein bech di kya?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch171_s12",
+      "image_path": "scenes/ch171_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 168,
+      "end_sec": 175,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Su Bainian boli — 'Nahi toh...'",
+      "narration_hi": "Su Bainian boli — 'Nahi toh...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room; twenty-thousand shock",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; twenty-thousand shock; preserve the listed scene geography. close reaction; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Bainian boli — 'Nahi toh...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch171_s13",
+      "image_path": "scenes/ch171_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 175,
+      "end_sec": 178,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing ne kaha — 'Nahi toh tum mujhse bees hazaar maangne ki himmat kaise karti ho? Aajkal tumhara kharcha sau rupaye par band hai, tumhare paas bees hazaar aaya kahan se? Kya tum sach mein mujhe bewakoof samajhti ho!'",
+      "narration_hi": "Su Wanqing ne kaha — 'Nahi toh tum mujhse bees hazaar maangne ki himmat kaise karti ho? Aajkal tumhara kharcha sau rupaye par band hai, tumhare paas bees hazaar aaya kahan se? Kya tum sach mein mujhe bewakoof samajhti ho!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room; twenty-thousand shock",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; twenty-thousand shock; preserve the listed scene geography. over-the-shoulder; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Wanqing ne kaha — 'Nahi toh tum mujhse bees hazaar maangne ki himmat kaise karti ho? Aajkal tumhara kharcha sau rupaye par band hai, tumhare paas bees hazaar aaya kahan se? Kya tum sach mein mujhe bewakoof samajhti ho!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch171_s14",
+      "image_path": "scenes/ch171_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 178,
+      "end_sec": 194,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Su Bainian boli — 'Arre mera nahi hai! Su Xun ka hai! Uska paisa dhoka kha gaya hai, par usne woh paisa mujhe de diya hai — bas main use wapas laa aau toh woh paisa mera ho jaayega, dusri behen tum bas meri madad karo na, please please!'",
+      "narration_hi": "Su Bainian boli — 'Arre mera nahi hai! Su Xun ka hai! Uska paisa dhoka kha gaya hai, par usne woh paisa mujhe de diya hai — bas main use wapas laa aau toh woh paisa mera ho jaayega, dusri behen tum bas meri madad karo na, please please!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room; twenty-thousand shock",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; twenty-thousand shock; preserve the listed scene geography. detail insert; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Bainian boli — 'Arre mera nahi hai! Su Xun ka hai! Uska paisa dhoka kha gaya hai, par usne woh paisa mujhe de diya hai — bas main use wapas laa aau toh woh paisa mera ho jaayega, dusri behen tum bas meri madad karo na, please please!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch171_s15",
+      "image_path": "scenes/ch171_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 194,
+      "end_sec": 214,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing ne poocha — 'Xiaoxun dhoka kha gaya hai?!'",
+      "narration_hi": "Su Wanqing ne poocha — 'Xiaoxun dhoka kha gaya hai?!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room; it was Xun's money",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa",
+        "handbag"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; it was Xun's money; preserve the listed scene geography. establishing wide; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa', 'handbag']. Depict this narration wordlessly through expression and gaze: Su Wanqing ne poocha — 'Xiaoxun dhoka kha gaya hai?!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch171_s16",
+      "image_path": "scenes/ch171_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 214,
+      "end_sec": 219,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Ye jaankar ki dhoka Su Xun ko mila hai, Su Wanqing ka mann dheere-dheere bhaari ho gaya; chahe Su Bainian ka kharcha band hai, par is behen ko woh jaanti thi — agar dason hazaar kho bhi de toh zyada se zyada munh se chillayegi, mann mein asal mein itna dukh nahi karegi",
+      "narration_hi": "Ye jaankar ki dhoka Su Xun ko mila hai, Su Wanqing ka mann dheere-dheere bhaari ho gaya; chahe Su Bainian ka kharcha band hai, par is behen ko woh jaanti thi — agar dason hazaar kho bhi de toh zyada se zyada munh se chillayegi, mann mein asal mein itna dukh nahi karegi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room; it was Xun's money",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa",
+        "handbag"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; it was Xun's money; preserve the listed scene geography. medium two-shot; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa', 'handbag']. Depict this narration wordlessly through expression and gaze: Ye jaankar ki dhoka Su Xun ko mila hai, Su Wanqing ka mann dheere-dheere bhaari ho gaya; chahe Su Bainian ka kharcha band hai, par is behen ko woh jaanti thi — agar dason hazaar kho bhi de toh zyada se zyada munh se chillayegi, mann mein asal mein itna dukh nahi karegi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch171_s17",
+      "image_path": "scenes/ch171_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 219,
+      "end_sec": 240,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Par Su Xun alag hai — woh saaf jaanti thi Su Xun pehle kaisi zindagi jeeta tha, ek rupaye ko tod-tod kar do rupaye kharch karne wala; chahe aaj paise wala ho gaya hai, purani aadat bilkul nahi badli hogi — achanak bees hazaar dhoka kha gaya, kitna dukhi hoga woh?",
+      "narration_hi": "Par Su Xun alag hai — woh saaf jaanti thi Su Xun pehle kaisi zindagi jeeta tha, ek rupaye ko tod-tod kar do rupaye kharch karne wala; chahe aaj paise wala ho gaya hai, purani aadat bilkul nahi badli hogi — achanak bees hazaar dhoka kha gaya, kitna dukhi hoga woh?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room; it was Xun's money",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa",
+        "handbag"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; it was Xun's money; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa', 'handbag']. Depict this narration wordlessly through expression and gaze: Par Su Xun alag hai — woh saaf jaanti thi Su Xun pehle kaisi zindagi jeeta tha, ek rupaye ko tod-tod kar do rupaye kharch karne wala; chahe aaj paise wala ho gaya hai, purani aadat bilkul nahi badli hogi — achanak bees hazaar dhoka kha gaya, kitna dukhi hoga woh?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch171_s18",
+      "image_path": "scenes/ch171_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 240,
+      "end_sec": 261,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing ne kaha — 'Xiaoxun tum ghabrao mat, tum mujhe poori baat batao, main apne saathiyon ko dhoondhkar tumhara paisa wapas laati hoon'",
+      "narration_hi": "Su Wanqing ne kaha — 'Xiaoxun tum ghabrao mat, tum mujhe poori baat batao, main apne saathiyon ko dhoondhkar tumhara paisa wapas laati hoon'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room; it was Xun's money",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa",
+        "handbag"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; it was Xun's money; preserve the listed scene geography. over-the-shoulder; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa', 'handbag']. Depict this narration wordlessly through expression and gaze: Su Wanqing ne kaha — 'Xiaoxun tum ghabrao mat, tum mujhe poori baat batao, main apne saathiyon ko dhoondhkar tumhara paisa wapas laati hoon'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch171_s19",
+      "image_path": "scenes/ch171_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 261,
+      "end_sec": 271,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "'Theek usi waqt mere paas kuch cash bhi hai? Main pehle yeh paisa tumhein bhar deti hoon...' — kehte kehte Su Wanqing ne bag khola, sirf ek muththi bhar cash nikala",
+      "narration_hi": "'Theek usi waqt mere paas kuch cash bhi hai? Main pehle yeh paisa tumhein bhar deti hoon...' — kehte kehte Su Wanqing ne bag khola, sirf ek muththi bhar cash nikala",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room; it was Xun's money",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "sofa",
+        "handbag"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; it was Xun's money; preserve the listed scene geography. detail insert; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['sofa', 'handbag']. Depict this narration wordlessly through expression and gaze: 'Theek usi waqt mere paas kuch cash bhi hai? Main pehle yeh paisa tumhein bhar deti hoon...' — kehte kehte Su Wanqing ne bag khola, sirf ek muththi bhar cash nikala. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch171_s20",
+      "image_path": "scenes/ch171_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 271,
+      "end_sec": 284,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "'Achha achha!' — Su Bainian ki aankhein turant chamak utheen, bechain hokar haath badhakar lene lagi",
+      "narration_hi": "'Achha achha!' — Su Bainian ki aankhein turant chamak utheen, bechain hokar haath badhakar lene lagi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room; the hand pushed back",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "handbag",
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the hand pushed back; preserve the listed scene geography. establishing wide; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['handbag', 'cash stack']. Depict this narration wordlessly through expression and gaze: 'Achha achha!' — Su Bainian ki aankhein turant chamak utheen, bechain hokar haath badhakar lene lagi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch171_s21",
+      "image_path": "scenes/ch171_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 284,
+      "end_sec": 291,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Lekin ek bade haath ne use peeche kheench liya; Su Xun dheere se khada hua, hatheli us komal haath par rakhi, dheere-dheere paisa wapas dhakel diya",
+      "narration_hi": "Lekin ek bade haath ne use peeche kheench liya; Su Xun dheere se khada hua, hatheli us komal haath par rakhi, dheere-dheere paisa wapas dhakel diya",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room; the hand pushed back",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "handbag",
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the hand pushed back; preserve the listed scene geography. medium two-shot; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['handbag', 'cash stack']. Depict this narration wordlessly through expression and gaze: Lekin ek bade haath ne use peeche kheench liya; Su Xun dheere se khada hua, hatheli us komal haath par rakhi, dheere-dheere paisa wapas dhakel diya. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch171_s22",
+      "image_path": "scenes/ch171_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 291,
+      "end_sec": 302,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Su Wanqing hairaan hui — 'Xiaoxun tum......'",
+      "narration_hi": "Su Wanqing hairaan hui — 'Xiaoxun tum......'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room; the hand pushed back",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "handbag",
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the hand pushed back; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['handbag', 'cash stack']. Depict this narration wordlessly through expression and gaze: Su Wanqing hairaan hui — 'Xiaoxun tum......'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch171_s23",
+      "image_path": "scenes/ch171_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 302,
+      "end_sec": 305,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Su Xun ne kaha — 'Haah, mujhe sirf apna paisa chahiye; chahe tum mujhe bhar bhi do toh dhoka khaane ke baad ke mere khaali mann ko kaise bhar paogi? Rehne do, wapas le lo!'",
+      "narration_hi": "Su Xun ne kaha — 'Haah, mujhe sirf apna paisa chahiye; chahe tum mujhe bhar bhi do toh dhoka khaane ke baad ke mere khaali mann ko kaise bhar paogi? Rehne do, wapas le lo!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room; the hand pushed back",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "handbag",
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the hand pushed back; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['handbag', 'cash stack']. Depict this narration wordlessly through expression and gaze: Su Xun ne kaha — 'Haah, mujhe sirf apna paisa chahiye; chahe tum mujhe bhar bhi do toh dhoka khaane ke baad ke mere khaali mann ko kaise bhar paogi? Rehne do, wapas le lo!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch171_s24",
+      "image_path": "scenes/ch171_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 305,
+      "end_sec": 319,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "Su Bainian boli — 'Hee hee dusri behen main... main......' — us aage badhte sar ko daba kar Su Xun ne paintalis degree par chhat ki taraf dekha, gehri awaaz mein kaha",
+      "narration_hi": "Su Bainian boli — 'Hee hee dusri behen main... main......' — us aage badhte sar ko daba kar Su Xun ne paintalis degree par chhat ki taraf dekha, gehri awaaz mein kaha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room; the hand pushed back",
+      "positions": {
+        "su_bainian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "handbag",
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; the hand pushed back; preserve the listed scene geography. detail insert; show only su_bainian, su_xun; positions {\"su_bainian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['handbag', 'cash stack']. Depict this narration wordlessly through expression and gaze: Su Bainian boli — 'Hee hee dusri behen main... main......' — us aage badhte sar ko daba kar Su Xun ne paintalis degree par chhat ki taraf dekha, gehri awaaz mein kaha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch171_s25",
+      "image_path": "scenes/ch171_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 319,
+      "end_sec": 332,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Su Xun ne kaha — 'Tum meri madad karna chahti ho, mujhe khushi hai, par doosron ki madad lene se mujhe zarra bhi upalabdhi nahi milti; aur woh gym ka maalik kab ka desh se bahar bhaag gaya hai, ye paisa, shayad wapas nahi aaye......'",
+      "narration_hi": "Su Xun ne kaha — 'Tum meri madad karna chahti ho, mujhe khushi hai, par doosron ki madad lene se mujhe zarra bhi upalabdhi nahi milti; aur woh gym ka maalik kab ka desh se bahar bhaag gaya hai, ye paisa, shayad wapas nahi aaye......'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room; dramatic refusal",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; dramatic refusal; preserve the listed scene geography. establishing wide; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['cash stack']. Depict this narration wordlessly through expression and gaze: Su Xun ne kaha — 'Tum meri madad karna chahti ho, mujhe khushi hai, par doosron ki madad lene se mujhe zarra bhi upalabdhi nahi milti; aur woh gym ka maalik kab ka desh se bahar bhaag gaya hai, ye paisa, shayad wapas nahi aaye......'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch171_s26",
+      "image_path": "scenes/ch171_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 332,
+      "end_sec": 350,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "action": "Su Bainian boli — 'Paisa... mera paisa......'",
+      "narration_hi": "Su Bainian boli — 'Paisa... mera paisa......'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room; dramatic refusal",
+      "positions": {
+        "su_bainian": "center"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; dramatic refusal; preserve the listed scene geography. medium two-shot; show only su_bainian; positions {\"su_bainian\": \"center\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['cash stack']. Depict this narration wordlessly through expression and gaze: Su Bainian boli — 'Paisa... mera paisa......'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch171_s27",
+      "image_path": "scenes/ch171_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 350,
+      "end_sec": 353,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "Saamne badbadati chhoti-si munh ko haath se dhakkar Su Wanqing ne bhauhein sikodin — 'Gym? Kya tum member fees bharne gaye the, phir gym band ho gaya isliye dhoka kha gaye?'",
+      "narration_hi": "Saamne badbadati chhoti-si munh ko haath se dhakkar Su Wanqing ne bhauhein sikodin — 'Gym? Kya tum member fees bharne gaye the, phir gym band ho gaya isliye dhoka kha gaye?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room; dramatic refusal",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; dramatic refusal; preserve the listed scene geography. close reaction; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['cash stack']. Depict this narration wordlessly through expression and gaze: Saamne badbadati chhoti-si munh ko haath se dhakkar Su Wanqing ne bhauhein sikodin — 'Gym? Kya tum member fees bharne gaye the, phir gym band ho gaya isliye dhoka kha gaye?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch171_s28",
+      "image_path": "scenes/ch171_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 353,
+      "end_sec": 366,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Su Xun ne kaha — 'Haah, purani baat phir mat uthao, ye baat bas khatm hi karo! Aur ye paisa bhi wapas le lo — ye mujhe paisa wapas laane ki khushi de hi nahi sakta, ulta mujhe lagega ye daan hai, le lo wapas!'",
+      "narration_hi": "Su Xun ne kaha — 'Haah, purani baat phir mat uthao, ye baat bas khatm hi karo! Aur ye paisa bhi wapas le lo — ye mujhe paisa wapas laane ki khushi de hi nahi sakta, ulta mujhe lagega ye daan hai, le lo wapas!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room; dramatic refusal",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; dramatic refusal; preserve the listed scene geography. over-the-shoulder; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['cash stack']. Depict this narration wordlessly through expression and gaze: Su Xun ne kaha — 'Haah, purani baat phir mat uthao, ye baat bas khatm hi karo! Aur ye paisa bhi wapas le lo — ye mujhe paisa wapas laane ki khushi de hi nahi sakta, ulta mujhe lagega ye daan hai, le lo wapas!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch171_s29",
+      "image_path": "scenes/ch171_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 366,
+      "end_sec": 384,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "action": "'Ye, theek hai...' — baat khatm karke Su Wanqing ne woh muththi bhar note bag mein wapas bhar liye",
+      "narration_hi": "'Ye, theek hai...' — baat khatm karke Su Wanqing ne woh muththi bhar note bag mein wapas bhar liye",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room; dramatic refusal",
+      "positions": {
+        "su_wanqing": "center"
+      },
+      "outfits": {
+        "su_wanqing": "registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks"
+      },
+      "props": [
+        "cash stack"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; dramatic refusal; preserve the listed scene geography. detail insert; show only su_wanqing; positions {\"su_wanqing\": \"center\"}. Identity/wardrobe locks: su_wanqing: registry baseline: warm brown waves, star earrings, sage cardigan; preserve these locks. Props: ['cash stack']. Depict this narration wordlessly through expression and gaze: 'Ye, theek hai...' — baat khatm karke Su Wanqing ne woh muththi bhar note bag mein wapas bhar liye. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch171_s30",
+      "image_path": "scenes/ch171_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 384,
+      "end_sec": 392,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "action": "Su Bainian turant ghabra gayi, chillati hui paisa chheen-ne jaane lagi; nateeja Su Xun ne use kamar se pakadkar utha liya, dono chhote pair lagatar phadphadaane lage — kisi ki bechaini par kisi ne dhyaan nahi diya, woh chillaye toh chillaye",
+      "narration_hi": "Su Bainian turant ghabra gayi, chillati hui paisa chheen-ne jaane lagi; nateeja Su Xun ne use kamar se pakadkar utha liya, dono chhote pair lagatar phadphadaane lage — kisi ki bechaini par kisi ne dhyaan nahi diya, woh chillaye toh chillaye",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Small house living room; Bainian held, Muyan's worry",
+      "positions": {
+        "su_bainian": "left",
+        "su_xun": "right"
+      },
+      "outfits": {
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details",
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; Bainian held, Muyan's worry; preserve the listed scene geography. establishing wide; show only su_bainian, su_xun; positions {\"su_bainian\": \"left\", \"su_xun\": \"right\"}. Identity/wardrobe locks: su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details; su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Bainian turant ghabra gayi, chillati hui paisa chheen-ne jaane lagi; nateeja Su Xun ne use kamar se pakadkar utha liya, dono chhote pair lagatar phadphadaane lage — kisi ki bechaini par kisi ne dhyaan nahi diya, woh chillaye toh chillaye. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch171_s31",
+      "image_path": "scenes/ch171_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 392,
+      "end_sec": 409,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Aur is waqt, lagatar chup baithi Su Muyan achanak bol padi, bagal se kuch chinta bhari awaaz mein poocha — 'Xiaoxun, toh Su Wen ke baare mein, tum kya karne ka iraada rakhte ho? Kahin sach mein jaane toh nahi......'",
+      "narration_hi": "Aur is waqt, lagatar chup baithi Su Muyan achanak bol padi, bagal se kuch chinta bhari awaaz mein poocha — 'Xiaoxun, toh Su Wen ke baare mein, tum kya karne ka iraada rakhte ho? Kahin sach mein jaane toh nahi......'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Small house living room; Bainian held, Muyan's worry",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; Bainian held, Muyan's worry; preserve the listed scene geography. medium two-shot; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Aur is waqt, lagatar chup baithi Su Muyan achanak bol padi, bagal se kuch chinta bhari awaaz mein poocha — 'Xiaoxun, toh Su Wen ke baare mein, tum kya karne ka iraada rakhte ho? Kahin sach mein jaane toh nahi......'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch171_s32",
+      "image_path": "scenes/ch171_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 409,
+      "end_sec": 425,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "action": "Su Xun ne kaha — 'Ye baat ghalat hai, main us tarah ka insaan hoon kya? Suna nahi abhi ki baatein? Woh bhi peedit hai, bas! Mere saath use bhi wahi bimaari hai, main use takleef kyun dunga?'",
+      "narration_hi": "Su Xun ne kaha — 'Ye baat ghalat hai, main us tarah ka insaan hoon kya? Suna nahi abhi ki baatein? Woh bhi peedit hai, bas! Mere saath use bhi wahi bimaari hai, main use takleef kyun dunga?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Small house living room; Bainian held, Muyan's worry",
+      "positions": {
+        "su_xun": "center"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; Bainian held, Muyan's worry; preserve the listed scene geography. close reaction; show only su_xun; positions {\"su_xun\": \"center\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Xun ne kaha — 'Ye baat ghalat hai, main us tarah ka insaan hoon kya? Suna nahi abhi ki baatein? Woh bhi peedit hai, bas! Mere saath use bhi wahi bimaari hai, main use takleef kyun dunga?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch171_s33",
+      "image_path": "scenes/ch171_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 425,
+      "end_sec": 441,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "action": "Su Muyan santosh se muskura padi — 'Mm, jhagda na karna sabse achha hai; aaj hum Su ghar chhod chuke hain, agar pehle ki tarah karenge toh woh dono pakka tumhe nahi chhodenge, bilkul aakrosh mat karna'",
+      "narration_hi": "Su Muyan santosh se muskura padi — 'Mm, jhagda na karna sabse achha hai; aaj hum Su ghar chhod chuke hain, agar pehle ki tarah karenge toh woh dono pakka tumhe nahi chhodenge, bilkul aakrosh mat karna'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Small house living room; Bainian held, Muyan's worry",
+      "positions": {
+        "su_muyan": "center"
+      },
+      "outfits": {
+        "su_muyan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; Bainian held, Muyan's worry; preserve the listed scene geography. over-the-shoulder; show only su_muyan; positions {\"su_muyan\": \"center\"}. Identity/wardrobe locks: su_muyan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Muyan santosh se muskura padi — 'Mm, jhagda na karna sabse achha hai; aaj hum Su ghar chhod chuke hain, agar pehle ki tarah karenge toh woh dono pakka tumhe nahi chhodenge, bilkul aakrosh mat karna'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch171_s34",
+      "image_path": "scenes/ch171_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 441,
+      "end_sec": 456,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "action": "Su Xun ne kaha — 'Mm bharosa rakho, mere mann mein hisaab hai......' — tabhi Su Bainian ne jhunjhlahat mein chillaya — 'Do buddhe, dekho mera vishal haath tumhare suar-dimagon par!'",
+      "narration_hi": "Su Xun ne kaha — 'Mm bharosa rakho, mere mann mein hisaab hai......' — tabhi Su Bainian ne jhunjhlahat mein chillaya — 'Do buddhe, dekho mera vishal haath tumhare suar-dimagon par!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Small house living room; Bainian held, Muyan's worry",
+      "positions": {
+        "su_xun": "left",
+        "su_bainian": "right"
+      },
+      "outfits": {
+        "su_xun": "registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories",
+        "su_bainian": "registered provisional identity; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Small house living room; Bainian held, Muyan's worry; preserve the listed scene geography. detail insert; show only su_xun, su_bainian; positions {\"su_xun\": \"left\", \"su_bainian\": \"right\"}. Identity/wardrobe locks: su_xun: registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories; su_bainian: registered provisional identity; source wardrobe unspecified; do not invent costume details. Props: ['sofa']. Depict this narration wordlessly through expression and gaze: Su Xun ne kaha — 'Mm bharosa rakho, mere mann mein hisaab hai......' — tabhi Su Bainian ne jhunjhlahat mein chillaya — 'Do buddhe, dekho mera vishal haath tumhare suar-dimagon par!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch171_s35",
+      "image_path": "scenes/ch171_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 456,
+      "end_sec": 469,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Agli subah Su ghar mein Qin Xinlan ek jhatke se kaanpti hui aankhein kholi — 'Ugh aaa...!'",
+      "narration_hi": "Agli subah Su ghar mein Qin Xinlan ek jhatke se kaanpti hui aankhein kholi — 'Ugh aaa...!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Su house bedroom morning; Xinlan's nightmare",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; Xinlan's nightmare; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed']. Depict this narration wordlessly through expression and gaze: Agli subah Su ghar mein Qin Xinlan ek jhatke se kaanpti hui aankhein kholi — 'Ugh aaa...!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch171_s36",
+      "image_path": "scenes/ch171_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 469,
+      "end_sec": 476,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Usne bechaini se chaaron taraf dekha, aas-paas sab shaant tha, sab aam tha; khatra nahi dekhkar Qin Xinlan ne chain ki saans li, boodboodaayi — 'Marr gayi thi main, main aisa sapna kaise dekh sakti hoon?'",
+      "narration_hi": "Usne bechaini se chaaron taraf dekha, aas-paas sab shaant tha, sab aam tha; khatra nahi dekhkar Qin Xinlan ne chain ki saans li, boodboodaayi — 'Marr gayi thi main, main aisa sapna kaise dekh sakti hoon?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su house bedroom morning; Xinlan's nightmare",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; Xinlan's nightmare; preserve the listed scene geography. medium two-shot; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed']. Depict this narration wordlessly through expression and gaze: Usne bechaini se chaaron taraf dekha, aas-paas sab shaant tha, sab aam tha; khatra nahi dekhkar Qin Xinlan ne chain ki saans li, boodboodaayi — 'Marr gayi thi main, main aisa sapna kaise dekh sakti hoon?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch171_s37",
+      "image_path": "scenes/ch171_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 476,
+      "end_sec": 491,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Bagal mein baithe Su Qiming ne bhauhein sikodkar dekha — 'Tum kar kya rahi ho? Is umr mein so kar bhi shor machaati ho!'",
+      "narration_hi": "Bagal mein baithe Su Qiming ne bhauhein sikodkar dekha — 'Tum kar kya rahi ho? Is umr mein so kar bhi shor machaati ho!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Su house bedroom morning; Xinlan's nightmare",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; Xinlan's nightmare; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['bed']. Depict this narration wordlessly through expression and gaze: Bagal mein baithe Su Qiming ne bhauhein sikodkar dekha — 'Tum kar kya rahi ho? Is umr mein so kar bhi shor machaati ho!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch171_s38",
+      "image_path": "scenes/ch171_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 491,
+      "end_sec": 501,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Maine bura sapna dekha toh kya hua? Su naam wale, kal ki baat ka hisaab main abhi tumse nahi chukati hoon?!'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Maine bura sapna dekha toh kya hua? Su naam wale, kal ki baat ka hisaab main abhi tumse nahi chukati hoon?!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house bedroom morning; Xinlan's nightmare",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; Xinlan's nightmare; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Maine bura sapna dekha toh kya hua? Su naam wale, kal ki baat ka hisaab main abhi tumse nahi chukati hoon?!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch171_s39",
+      "image_path": "scenes/ch171_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 501,
+      "end_sec": 512,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Kya? Tum abhi mujhse hisaab chahti ho? Dekho mere chehre aur gardan par tumhare nochne ke nishan, tumhe hisaab maangne ka munh bhi hai?!'",
+      "narration_hi": "Su Qiming ne kaha — 'Kya? Tum abhi mujhse hisaab chahti ho? Dekho mere chehre aur gardan par tumhare nochne ke nishan, tumhe hisaab maangne ka munh bhi hai?!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Su house bedroom morning; Xinlan's nightmare",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "bed"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; Xinlan's nightmare; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['bed']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Kya? Tum abhi mujhse hisaab chahti ho? Dekho mere chehre aur gardan par tumhare nochne ke nishan, tumhe hisaab maangne ka munh bhi hai?!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch171_s40",
+      "image_path": "scenes/ch171_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 512,
+      "end_sec": 524,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Kisne kaha tha mere upar haath uthane ko, ye sab tumhara hi dosh hai!'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Kisne kaha tha mere upar haath uthane ko, ye sab tumhara hi dosh hai!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Su house bedroom morning; spat reignites, Wen's laundry",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed",
+        "basin",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; spat reignites, Wen's laundry; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed', 'basin', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Kisne kaha tha mere upar haath uthane ko, ye sab tumhara hi dosh hai!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch171_s41",
+      "image_path": "scenes/ch171_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 524,
+      "end_sec": 532,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming asal mein gusse mein aa gaya — Qin Xinlan poori tarah chudail thi, bina wajah wali; woh saal pehle aakhir aisi aurat ke peeche kaise pagal hua tha? Bilkul, sundar dikhne wali sab aisi hi zehreeli dil wali hoti hain; jaanta hota toh woh is chudail se bilkul shaadi na karta!",
+      "narration_hi": "Su Qiming asal mein gusse mein aa gaya — Qin Xinlan poori tarah chudail thi, bina wajah wali; woh saal pehle aakhir aisi aurat ke peeche kaise pagal hua tha? Bilkul, sundar dikhne wali sab aisi hi zehreeli dil wali hoti hain; jaanta hota toh woh is chudail se bilkul shaadi na karta!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su house bedroom morning; spat reignites, Wen's laundry",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "bed",
+        "basin",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; spat reignites, Wen's laundry; preserve the listed scene geography. medium two-shot; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['bed', 'basin', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Qiming asal mein gusse mein aa gaya — Qin Xinlan poori tarah chudail thi, bina wajah wali; woh saal pehle aakhir aisi aurat ke peeche kaise pagal hua tha? Bilkul, sundar dikhne wali sab aisi hi zehreeli dil wali hoti hain; jaanta hota toh woh is chudail se bilkul shaadi na karta!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch171_s42",
+      "image_path": "scenes/ch171_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 532,
+      "end_sec": 553,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Par dono mein aakhir saalon ka rishta tha, subah ladna shaam dosti — chahe kitna bhi jhagda karein, koi bada antar nahi pada; jab dono band hui sthiti mein the, lagta hai kuch dekhkar Qin Xinlan achanak uth kar udhar bhaag gayi",
+      "narration_hi": "Par dono mein aakhir saalon ka rishta tha, subah ladna shaam dosti — chahe kitna bhi jhagda karein, koi bada antar nahi pada; jab dono band hui sthiti mein the, lagta hai kuch dekhkar Qin Xinlan achanak uth kar udhar bhaag gayi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Su house bedroom morning; spat reignites, Wen's laundry",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed",
+        "basin",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; spat reignites, Wen's laundry; preserve the listed scene geography. close reaction; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed', 'basin', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Par dono mein aakhir saalon ka rishta tha, subah ladna shaam dosti — chahe kitna bhi jhagda karein, koi bada antar nahi pada; jab dono band hui sthiti mein the, lagta hai kuch dekhkar Qin Xinlan achanak uth kar udhar bhaag gayi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch171_s43",
+      "image_path": "scenes/ch171_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 553,
+      "end_sec": 570,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Beta, tumhe kapde dhone hain toh maa ko bulao! Tumhara shareer abhi theek nahi hua hai, tum kaam kaise kar sakte ho?' Su Wen halke se muskuraya — 'Koi baat nahi maa, waise bhi washing machine dho rahi hai, main bas nikaal kar sookhaane rakh raha hoon'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Beta, tumhe kapde dhone hain toh maa ko bulao! Tumhara shareer abhi theek nahi hua hai, tum kaam kaise kar sakte ho?' Su Wen halke se muskuraya — 'Koi baat nahi maa, waise bhi washing machine dho rahi hai, main bas nikaal kar sookhaane rakh raha hoon'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house bedroom morning; spat reignites, Wen's laundry",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed",
+        "basin",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; spat reignites, Wen's laundry; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed', 'basin', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Beta, tumhe kapde dhone hain toh maa ko bulao! Tumhara shareer abhi theek nahi hua hai, tum kaam kaise kar sakte ho?' Su Wen halke se muskuraya — 'Koi baat nahi maa, waise bhi washing machine dho rahi hai, main bas nikaal kar sookhaane rakh raha hoon'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch171_s44",
+      "image_path": "scenes/ch171_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 570,
+      "end_sec": 591,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Woh bhi nahi chalega, aage se koi kaam ho toh mujhe aur tumhare papa ya tumhari teesri behen ko bulao, aage se khud haath mat lagana! Haan toh kapde kahan hain? Kya bhool gaye nikaalna?' Su Wen ne kaha — 'Aah? Kya?'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Woh bhi nahi chalega, aage se koi kaam ho toh mujhe aur tumhare papa ya tumhari teesri behen ko bulao, aage se khud haath mat lagana! Haan toh kapde kahan hain? Kya bhool gaye nikaalna?' Su Wen ne kaha — 'Aah? Kya?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Su house bedroom morning; spat reignites, Wen's laundry",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bed",
+        "basin",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house bedroom morning; spat reignites, Wen's laundry; preserve the listed scene geography. detail insert; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bed', 'basin', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Woh bhi nahi chalega, aage se koi kaam ho toh mujhe aur tumhare papa ya tumhari teesri behen ko bulao, aage se khud haath mat lagana! Haan toh kapde kahan hain? Kya bhool gaye nikaalna?' Su Wen ne kaha — 'Aah? Kya?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch171_s45",
+      "image_path": "scenes/ch171_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 591,
+      "end_sec": 610,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne basin mein se pant uthaayi, hairaani se kaha — 'Kapde? Ismein sirf pant hi kyun hain? Kapde nahi dhoye kya? Ee, ye teen pant toh kal maine hi dhokar tumhare kamre mein daali thi, phir se dhone kyun nikale?'",
+      "narration_hi": "Qin Xinlan ne basin mein se pant uthaayi, hairaani se kaha — 'Kapde? Ismein sirf pant hi kyun hain? Kapde nahi dhoye kya? Ee, ye teen pant toh kal maine hi dhokar tumhare kamre mein daali thi, phir se dhone kyun nikale?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "establishing wide",
+      "geography": "Su house; three pants and the almost-secret",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "basin",
+        "pants",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house; three pants and the almost-secret; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['basin', 'pants', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne basin mein se pant uthaayi, hairaani se kaha — 'Kapde? Ismein sirf pant hi kyun hain? Kapde nahi dhoye kya? Ee, ye teen pant toh kal maine hi dhokar tumhare kamre mein daali thi, phir se dhone kyun nikale?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch171_s46",
+      "image_path": "scenes/ch171_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 610,
+      "end_sec": 627,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne chupchaap pant wapas kheench li, ha-ha karke hans pada — 'Acha toh aisa tha, mujhe laga ye kuch pant abhi dhoyi hi nahi gayi hain, isliye phir se dho diya' — 'Sach mein?' — 'Bilkul, warna main tumse jhooth kyun bolunga?'",
+      "narration_hi": "Su Wen ne chupchaap pant wapas kheench li, ha-ha karke hans pada — 'Acha toh aisa tha, mujhe laga ye kuch pant abhi dhoyi hi nahi gayi hain, isliye phir se dho diya' — 'Sach mein?' — 'Bilkul, warna main tumse jhooth kyun bolunga?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su house; three pants and the almost-secret",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "basin",
+        "pants",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house; three pants and the almost-secret; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['basin', 'pants', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne chupchaap pant wapas kheench li, ha-ha karke hans pada — 'Acha toh aisa tha, mujhe laga ye kuch pant abhi dhoyi hi nahi gayi hain, isliye phir se dho diya' — 'Sach mein?' — 'Bilkul, warna main tumse jhooth kyun bolunga?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch171_s47",
+      "image_path": "scenes/ch171_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 627,
+      "end_sec": 645,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Baatein khatm karke Su Wen wheelchair par basin uthaye, bade shaant bhav se dheere se darwaze ki taraf chala gaya; uske jaate hi Qin Xinlan ki muskaan turant gayab ho gayi, gambhir chehre ke saath Su Qiming ke paas aayi",
+      "narration_hi": "Baatein khatm karke Su Wen wheelchair par basin uthaye, bade shaant bhav se dheere se darwaze ki taraf chala gaya; uske jaate hi Qin Xinlan ki muskaan turant gayab ho gayi, gambhir chehre ke saath Su Qiming ke paas aayi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "close reaction",
+      "geography": "Su house; three pants and the almost-secret",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "basin",
+        "pants",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house; three pants and the almost-secret; preserve the listed scene geography. close reaction; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['basin', 'pants', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Baatein khatm karke Su Wen wheelchair par basin uthaye, bade shaant bhav se dheere se darwaze ki taraf chala gaya; uske jaate hi Qin Xinlan ki muskaan turant gayab ho gayi, gambhir chehre ke saath Su Qiming ke paas aayi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch171_s48",
+      "image_path": "scenes/ch171_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 645,
+      "end_sec": 661,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Old Su, Xiaowen lagta hai aur bhi gambhir ho gaya hai, itni kam umr mein ek raat mein teen pant badalni padti hain, aage jaakar kya hoga?'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Old Su, Xiaowen lagta hai aur bhi gambhir ho gaya hai, itni kam umr mein ek raat mein teen pant badalni padti hain, aage jaakar kya hoga?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house; three pants and the almost-secret",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "basin",
+        "pants",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house; three pants and the almost-secret; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['basin', 'pants', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Old Su, Xiaowen lagta hai aur bhi gambhir ho gaya hai, itni kam umr mein ek raat mein teen pant badalni padti hain, aage jaakar kya hoga?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch171_s49",
+      "image_path": "scenes/ch171_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 661,
+      "end_sec": 674,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Toh kya karein? Kaun aakhir — usi ko dosh do jo be-kaboo hai, usi ka kasoor hai!' Qin Xinlan ne na-maani se kaha — 'Be-kaboo hone par bhi kya aisi achanak-bhadakne wali haalat ho sakti hai? Woh saaf taur par Tang parivaar ke zulm ke baad ke asar hain!' Su Qiming ne bhari aah bhari — 'Ye kis ko dosh dein? Kaun aakhir — jab woh Tang parivaar ko dhoka dene gaya tha!' Qin Xinlan ne kaha — 'Su Qiming tumhara matlab kya hai? Kahin sab galti bete ki hi hai? Xiaowen ne pehle jo kaha tha woh tumne suna nahi kya? Woh saaf taur par woh chhota......' — ek pal mein rongte khade ho gaye, Su Qiming ne alert ghanti bajti mehsoos ki, turant Qin Xinlan ko neeche gira diya — 'Tum band karo!'",
+      "narration_hi": "Su Qiming ne kaha — 'Toh kya karein? Kaun aakhir — usi ko dosh do jo be-kaboo hai, usi ka kasoor hai!' Qin Xinlan ne na-maani se kaha — 'Be-kaboo hone par bhi kya aisi achanak-bhadakne wali haalat ho sakti hai? Woh saaf taur par Tang parivaar ke zulm ke baad ke asar hain!' Su Qiming ne bhari aah bhari — 'Ye kis ko dosh dein? Kaun aakhir — jab woh Tang parivaar ko dhoka dene gaya tha!' Qin Xinlan ne kaha — 'Su Qiming tumhara matlab kya hai? Kahin sab galti bete ki hi hai? Xiaowen ne pehle jo kaha tha woh tumne suna nahi kya? Woh saaf taur par woh chhota......' — ek pal mein rongte khade ho gaye, Su Qiming ne alert ghanti bajti mehsoos ki, turant Qin Xinlan ko neeche gira diya — 'Tum band karo!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415036_2.html",
+      "camera": "detail insert",
+      "geography": "Su house; three pants and the almost-secret",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "basin",
+        "pants",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house; three pants and the almost-secret; preserve the listed scene geography. detail insert; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['basin', 'pants', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Toh kya karein? Kaun aakhir — usi ko dosh do jo be-kaboo hai, usi ka kasoor hai!' Qin Xinlan ne na-maani se kaha — 'Be-kaboo hone par bhi kya aisi achanak-bhadakne wali haalat ho sakti hai? Woh saaf taur par Tang parivaar ke zulm ke baad ke asar hain!' Su Qiming ne bhari aah bhari — 'Ye kis ko dosh dein? Kaun aakhir — jab woh Tang parivaar ko dhoka dene gaya tha!' Qin Xinlan ne kaha — 'Su Qiming tumhara matlab kya hai? Kahin sab galti bete ki hi hai? Xiaowen ne pehle jo kaha tha woh tumne suna nahi kya? Woh saaf taur par woh chhota......' — ek pal mein rongte khade ho gaye, Su Qiming ne alert ghanti bajti mehsoos ki, turant Qin Xinlan ko neeche gira diya — 'Tum band karo!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch171_s50",
+      "image_path": "scenes/ch171_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 674,
+      "end_sec": 730,
+      "target_duration_sec": 56
+    }
+  ]
+}

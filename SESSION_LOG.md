@@ -525,3 +525,23 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
   - 170 `1_FnArqO4MsZutXJVCZA_O2ZNbQu0HFtP`
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`) as user directed; 1 rate-limit hit at ch166 narration, retried next reply OK — **40/40**.
 - Images/audio for 161–170 NOT generated (separate pending phase, ask user first).
+
+## 171–180 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 171–180**: 171=125415036+_2; 172=125415038+_2; 173=125415041+_2; 174=125415043 single (_2 empty); 175=125415044+_2; 176=125415045+_2; 177=125415047 single; 178=125415049+_2; 179=125415051 single; 180=125415053+_2 (www.shuhaige.net/362440/). Invalid probes (catalog redirect): 125415040, 125415042, 125415046, 125415048, 125415050, 125415052. Canonical URLs in each draft `source[]`.
+- **Titles**: 171 Xiaowen Aur Bhi Gambhir Ho Gaya; 172 Su Wen, Tum Hadd Se Upar Udd Gaye Ho; 173 Pehle Kehte Toh Kya Main Tumhe Ye Bees Hazaar Na Deta?; 174 Maine Nahi Kiya, Kya Tum Bharosa Karte Ho?; 175 Su Muyan, Kya Tum Maa Bhi Nahi Bulaogi?; 176 Hukou Kaatne Ki Jung!; 177 Su Wanqing Ko Bimari Hai!; 178 Poora Maal Jabt Hua Su Bainian Ka!; 179 Su Xun Ko Kaabu Mein Karne Ka Tareeqa!; 180 Su Qingxia Raaste Ke Aakhir Mein!
+- **Drafts** `chapters/171…180_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `1*_draft.json`, range 161–180; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups; verify-cited bN = 0-based). Repairs: 170 post-close beats[39] reword (cross-dup vs 167) + repack + Drive update; 173 short beats + cross-dups (0-based idx 13/28/31/35 — first patch wrongly used 1-based); 174 cross-dup 172 idx23 vs 174 idx3 → idx3 reworded; 175 internal dup b0/b1 (0.77) → distinct frames; 176 cross-dup 175 b17 vs 176 b19 → b19 expanded; 178 writer 51 beats → merged last two to 50 + design CJK cleanup (full-width punctuation normalized); 179 design CJK slip cleaned pre-verify; 180 design CJK gloss-cleaned + beat "todogi"→"khatm karogi" (verify TODO pattern matches substring inside todogi). cast.json unchanged (43).
+- **Packs**: durations **730/651/533/576/656/631/613/729/551/710**. Post-pack CJK sweep = CLEAN all 40 files.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 171 `1TW0Hhi13dln_OUXGDRBmDI_L2QxCbasd`
+  - 172 `11QvStA1x-4X36Yygcdv6diqtRvlyHDCQ`
+  - 173 `1yeOLhSRkYLQkNfOu_tw3eR2zpWA4Izsh`
+  - 174 `1N3pfthhid2vGo25Uqtv7FhXw6fOH73g9`
+  - 175 `1aWuaW_I41rfqWo1RR-B0gP-TngASfGWV`
+  - 176 `1aRjlWVhF5wAyURCtAysEhbue8TfeG-V8`
+  - 177 `1-lMFrSRV6crxb1AsD45TFUoMIM8F_PQg`
+  - 178 `13t-Gq48hdmw154RLcQoc4qdyiJtvjJ1b`
+  - 179 `1G1eN-mREr7CwnUz12-P4XfWOrQg5fEwM`
+  - 180 `1pzwO9bdnYhBCv7g_Znvgx-sYwkz6QNpW`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**. ch178 narration description typo ("NakliWaisset") fixed via `update_file` metadata-only (file_id `1Vt56wwg9-eC_GRTdCeyxoPTZvSCOOAAs`).
+- Images/audio for 171–180 NOT generated (separate pending phase, ask user first).

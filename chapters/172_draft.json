@@ -1,0 +1,382 @@
+{
+  "chapter": 172,
+  "title": "Su Wen, Tum Hadd Se Upar Udd Gaye Ho",
+  "source": [
+    "https://www.shuhaige.net/362440/125415038.html",
+    "https://www.shuhaige.net/362440/125415038_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415038.html",
+  "design": "Deathly silence after Qiming tackles Xinlan silent. She recovers into contempt — Xun is long gone, he can't just appear; he warns her to watch her mouth lest she summon him, his heart strangely unsettled all morning. She mocks the superstition, vows to curse him louder and to his face, calls Wen's scam a scheme of revenge against the family that fed and clothed him, and is mid-word — ungrateful little beast — when the glass wall explodes. Xun dives in through a rain of shards under the sun like a descending god bellowing his signature move, and the villa rings with a slap, a pig-squeal scream, a dozen blows raining on Xinlan until she sways senseless to the floor. A giant fist floors Qiming too. Xun came only for the twenty thousand his son swallowed, yet finds them still gossiping behind his back; he demands payment with dire consequences, calls refusal robbery's answer, rewards it with a shoe sole and strolls out. At the gate the victims have buried Wen in a shouting crowd, and from his wheelchair he serenely deflects everything — mere investor, boss fled unknown to him, go drink coffee instead. When they press the earphone-theft precedent and his investment's guilt, he smiles with bottomless contempt: the Su heir, the layer above their layer, daring anyone to touch him and face both law and the Su family. The mob falls silent, knowing they came on a whim of luck. Wen mocks their cowardice — and Xun's roar splits the yard: Wen brother, daring to swallow my money, you've truly flown too high — and charges.",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Su house living room; silence after the pounce",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; uneasy warnings",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; louder curses summon him",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; the glass wall shatters",
+      "props": [
+        "glass wall",
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; mother beaten, father punched",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; twenty thousand demanded",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house; shoe sole, exit to the yard gate",
+      "props": [
+        "door"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; Wen deflects the mob",
+      "props": [
+        "wheelchair",
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; the atmosphere-layer speech",
+      "props": [
+        "wheelchair",
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; threat, silence, Xun charges",
+      "props": [
+        "wheelchair",
+        "gate"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "hi": "Hawa mein maut jaisi khamoshi phail gayi; Su Qiming ne aankhein phaadi, bechaini se chaaron taraf dekha, jab tak pakka na ho gaya ki aas-paas koi hadsa nahi hai, tab dheere-dheere Qin Xinlan ke munh par rakha haath hataya"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Shuru mein Qin Xinlan bhi is pratikriya se darr gayi thi, use bhi ehsaas hua woh kuch aise taboo shabd bolne hi wali thi; par vichaar badla — Su Xun ko gaye kitna samay ho gaya hai, woh wapas kaise aa sakta hai?"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Ek pal mein uske mann ka darr gusse aur tiraskar mein badal gaya, khaas taur par Su Qiming ka itna tanav bhara haal dekhkar use aur zyada nafrat hui"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Dekho dekho tumhara ye haal kaisa hai, aadmi itni der se gaya hai, tumhe dara diya! Dekho tum kitne darpok ho! '"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ka buddha chehra kaala pad gaya — 'Tum band karo! Main bas isliye darta hoon ki tum mar khaogi, warna tumhe sambhalne ka mera mann kahan hai!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Hmph! Itne samay se nahi dekha, main asal mein bharosa nahi karti woh achanak aa jaayega!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Tum bharosa rakho ya na rakho, par apni baat-cheet sambhal kar rakho, taaki koi galti na ho!' — kehte kehte Su Qiming ke dil mein phir bechaini uthi — 'Ajeeb hai, aaj mera dil lagatar kharab hai, lagta hai kuch hone wala hai'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Puff! Rehne do! Main asal mein itna bhoot-praet wala nahi maanti!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Kaha na bhoot-praet ki parwah mat karo, apna munh sambhalo; itne samay se hum shaanti se hain, main nahi chahta tumhare munh ki wajah se use bula lun'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ke chehre par tiraskar ka bhaav aur gehra ho gaya — 'Su Qiming tumhe hua kya hai? Chahe humne asal mein bahut samay se peeche usey gaali nahi di hai, par kaise ho sakta hai main use gaali doon aur woh aa jaaye?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Tum use samajhte kya ho? Kya woh koi chhota pari hai jo mantra sunte hi bulaaye hue aa jaata hai?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Main sirf gaali nahi dungi! Main zor se gaali dungi, aur uske saamne khade hokar gaali dungi!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Xiaowen ne kaha hai woh dhoka kha gaya hai, ye pakka us ladke ki chaal aur badla hai; hum use khilaate-pehnate hain, aur woh hamein kaise chukata hai? Woh bilkul ek safed-aankh wala hai!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne phir kaha — 'Woh bilkul upkaar-naash karne wala chhota janwar......'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Dhad!' ek awaaz — zordar kaanch toodne ki awaaz turant phoot padi"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Pal jhapakte hi asal darr shareer mein phail gaya, dono ki putliyaan kaanp gayin; awaaz ki taraf dekhte hi unhone dekha — unki kaanch wali deewaar dhaha gayi, ek aakriti sayon tukdon ke saath hawa mein udti hui aa gayi"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne chillaya — 'Vishal haath, suar-dimagon par!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Us pal poori duniya jaise sthir ho gayi; woh jaana-pehchana aakriti, woh jaana-pehchana hunar, achanak aa gaya aadmi dhoop ki roshni mein chamak raha tha — yahaan tak ki dono ko dikhai diya ki uchalti har kaanch ki tukdi dheere-dheere chaaron taraf ud rahi thi, aur woh aakriti devta ki tarah anant dabav ke saath khadi thi"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Is pal dono ke mann mein sirf ek vichaar tha — woh tha... khatm!"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Pa!' — ek behad tej thappad villa mein goonja; turant uske baad suar maarne jaisi cheekh aayi — 'Aaaah! Mera chehra!!'"
+    },
+    {
+      "cast": [
+        "su_xun",
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan abhi gaali dene jaane hi wali thi ki Su Xun ne uska collar pakad liya, thap-thap karke das-pandra thappad jhad diye; ek chhoti-si combo ke baad woh poori tarah maari jaa kar hosh kho baithi, hilti hui gir gayi"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Is waqt Su Qiming hairaan bhi tha gusse mein bhi; abhi bolne ko taiyaar hi hua tha ki ek vishaal mutthi us par aa giri — 'Aaaah!!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Kab se ek keeda bhi mere saamne bolne ki himmat karne laga!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming dard mein gir gaya, hilte hue haath aage badhakar Su Xun ki taraf ishaara kiya, kaanpte hue bola — 'Tum... tum......'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Tum kya tum! Waise bhi main bas tumhare bete dwara dhoka khaayi rakam wapas laane aaya tha, socha nahi main itni der se gaya hoon, tum ab bhi peeche meri burai kar rahe ho?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Kya tum chahte ho main poori tarah pagal ho jaaun?!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Rehne do, main tumse tark karna bhi bekaar samajhta hoon, tum sunne ke layak nahi ho!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Pehle mujhe bees hazaar do, warna thodi der baad main gusse mein aa jaaunga, nateeja behad gambhir hoga!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Daku, tum bilkul daku ho!' — Su Qiming ko behad hairaani hui, is zindagi mein usne kabhi itna besharmi wala aadmi nahi dekha tha!"
+    },
+    {
+      "cast": [
+        "su_xun",
+        "su_qiming"
+      ],
+      "hi": "Su Xun ne kaha — 'Faltu baat kam karo, doge ya nahi doge jaldi batao!' Su Qiming ne kaha — 'Mere Su parivaar se ek paisa bhi le jaana chaahte ho? Main kehta hoon darwaza bhi nahi!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne thandi muskaan ke saath kaha — 'Heh! Himmat hai!' — usne use ek joota-tale ka inam diya, aur shaanti se darwaze ki taraf chala gaya"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Udhhar usi waqt aangan ke darwaze par Su Wen kab ka bheed mein doob chuka tha"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Bheed se awaazein uthi — 'Paisa wapas do! Mera khoon-paseena wapas do!' 'Karz ka paisa dena aasmaan ka niyam hai, Su naam wale saahab, ya toh humara barabar nuksaan bharo, ya paisa wapas kar do!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Haan! Paisa wapas do! Main kal subah hi li gayi e-rickshaw dopahar gym band ho gaya; main pressure kam karne kasrat socha tha, nateeja gym bhi bhaag gaya — tum kaale-dil wale punji-pati insaan ho ya nahi!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Aam aadmi is manzar ko dekhkar pakka ghabra jaata, par Su Wen behad shaant tha, wheelchair par baitha, bina dare sabki taraf halke se dekhta raha — 'Kya zaroorat hai? Main kehta hoon tumhe ye kya zaroorat hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Main toh bas ek investor hoon, woh gym ka maalik bhaag gaya ye mujhe bhi pata nahi tha; tum mujhse paisa kaise wapas maang sakte ho? Isse mera bilkul koi sambandh nahi hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Is waqt mere paas aane ke bajaye, coffee peena, idhar-udhar ki baatein karna, aaram-manoranjan karna kya bura hai? Main kehta hoon ye sab tumhe kya zaroorat hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Tum jhooth bol rahe ho!' — bheed mein se turant koi chillaya — 'Pehle earphone chori hone wala maamla tum par zimmedari ke saath pada hai, aur tum investor ho; kya tumhari zara bhi zimmedari nahi hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Haan haan bilkul, agar tumhare investment ne unka hausla na badhaya hota toh woh dukaan kaise badha sakte the? Hum dhoka khaakar kaise aate? Aakhir mein asal galti tumhari hi hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Ye sunkar Su Wen muskuraya, behad tiraskar se muskuraya; usne sabki taraf dekha, chehre par waisa hi halka shaant bhav raha, par aankhon ke andar gehraayiyon mein ek tiraskar jhalak gaya — sahi mein bheed, is chhoti si baat ko mere sir par thopna chahte ho, bilkul sapna dekh rahe ho!"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne halke se aah bhari, dheere se sar hilaya — 'Toh tum logon ne mujhe pakka thaan liya hai, hai na? Toh maaf karna, shayad tumhari manokaamna poori nahi ho paayegi'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne poocha — 'Jaante ho main akele tum sabka saamna karne ki himmat kyun karta hoon?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Kyunki tumhein humne kapde sookhaane aate hi mauke par pakad liya hai!' — bheed mein se koi chillaya"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Haah, satahiya ho tum log!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Tum jo dekhte ho woh sirf wohi hai jo main tumhe dikhana chahta hoon; tum samajhte ho tum dusri manzil par ho, par asal mein main toh vaayumandal ki tah tak pahunch chuka hoon'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Main Su parivaar ka hoon, Su Group ka bhavishya ka maalik hoon; tum is hawai zimmedari ko mere sir par thopna chahte ho, tumhe kya lagta hai ye mumkin hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Seedhi baat hai, main yahin hoon, tum mein se kaun mujhe chhoone ki himmat karega? Aaj agar mujhe kuch hua, tum mein se koi nahi bachega — sirf kanooni zimmedari nahi uthani padegi, mere Su parivaar ki poochh-taachh ka bhi saamna karna padega. Himmat hai toh aakar dekho!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Ye sunkar sab turant khaamosh ho gaye; asal mein yahaan maujood zyadatar log uksaaye hue aaye the, woh jaante bhi the ki Su Wen ye investor bhi thoda begunah hai, aane ka maksad bas kismat aazmana tha — paisa wapas mile toh achha, na mile toh woh bewakoofi se haath uthaane wale bhi nahi the"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Sabko dara hua dekh Su Wen halke se hans pada — 'Dekha? Tum bhi jaante ho mere saamne tum bebas ho; asal kaaran tumhari aatm-vishwas ki kami hi hai, warna meri ye baatein tumhe dara sakti hain kya? Kya zaroorat hai? Us chhoti-si kamai ke liye khaali haath aana, aur aakhir mein munh latka kar nikal jaana — kya zaroorat hai!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Kya zaroorat hai tumhare bade sir ko!' — ek awaaz sabke kaanon mein phoot padi; sabke hairaan nazar ke beech ek aakriti Su Wen ki taraf daudi — 'Wen bhai, mere paise ko hadaapne ki himmat, main dekhta hoon tum sach mein hadd paar kar gaye ho!' — 'Aaaah!!'"
+    }
+  ]
+}

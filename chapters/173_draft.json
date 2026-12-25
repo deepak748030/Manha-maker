@@ -1,0 +1,377 @@
+{
+  "chapter": 173,
+  "title": "Pehle Kehte Toh Kya Main Tumhe Ye Bees Hazaar Na Deta?",
+  "source": [
+    "https://www.shuhaige.net/362440/125415041.html",
+    "https://www.shuhaige.net/362440/125415041_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415041.html",
+  "design": "Xun answers Wen's 'Wen Samrat — how do you know my exalted title?' with a slap for fancy talk, an iron fist, and a barrage — Su Xun, the Su young master, the surnamed one, each spat name answered by another slap while the onlookers stand stunned wooden. Who's this family's general, daring to beat a real rich heir senseless in public? Even as a bystander warns him not to jail himself for a few thousand, Xun slaps on: a full twenty thousand, paid one day, the gym fled the next, never once visited; the crowd cheers him on — hit him till he can't die — and he thanks them. With only the slaps ringing and Wen's unhealed leg rubbing the ground, the pain turns to spiritual wounding: enough, you forced my hand. A cold wind rises under the midday sun; the screams stop dead; dread and fear vanish from Wen's face — replaced by contemptuous calm, a dawning overcast, an aura looking down on all beings. Even Xun pauses: three parts contempt, three parts impatience, four parts indifference, a faint smile at the corner, as if wind and rain obey him. Then the revelation: I am Su Wen, but not the cowardly one — Su Changqing, alias Wen Wuji, praised as Beixuan Xian Emperor Xuanyuan Wen, knowing past and future, holding all heavenly power; to die by my hand is your fortune. My life's purpose needs no explaining to minions like you — now, your death day: Nine Heavens Divine Thunder! The clouds gather, thunder roars — and Xun's big swaying fist lands instead; Wen faints dead on the spot. Drizzle falls on him like a dead dog as the crowd nearly got fooled and begins to leave. Then Xinlan bursts from the villa, wailing over her son and cursing whoever dared touch him — one Sky-Covering Palm flips her eyes white. Xun dusts his trouser leg in disgust: at least curse after others have gone far; don't force me to rage in anger. Qiming, half-dead with rage and barely able to speak, advances in fury: outrageous, you've gone too far, bringing this mob to make a scene; I will not let this go, wait to go to jail, I will sue you to bankruptcy. Xun shrugs — I love reasoning most; if your good son hadn't swindled our money why would I come? I only wanted money, yet your family outdoes each other in shamelessness and defiance; refusing to pay is fine, but daring to insult — is that my fault? Look, everyone, this is the debtor grandson's father — tell me, is this a family that refuses its debts worth being called human? The leaving crowd's feelings flare again: money is all they see, anything goes to recover their hard-earned cash.",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Su house yard gate; slapping barrage",
+      "props": [
+        "gate",
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; the stunned onlookers",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; advice, scorned pride",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; cold wind, the change",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; the emperor reveals himself",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; purpose refused, death sentence",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; nine heavens thunder, one slap",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; mother curses, gets slapped",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house; pant dusted, father gathers himself",
+      "props": [
+        "gate"
+      ]
+    },
+    {
+      "geography": "Su house yard gate; jail threat, the truth speech",
+      "props": [
+        "gate"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Wen Samrat? Tumhe mere is mahaan naam ka pata kaise chala? Maine toh kabhi......'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Thapp!' ek bada thappad uske munh par pada — 'Faltu fancy baatein kya kar raha hai? Main dekhta hoon tu asal mein pagal ho gaya hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Su Xun! Tum mujh Mahaan ko maarne ki himmat karte ho, main ek din tumhe iski keemat chukaaunga!!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Thapp... thapp!! Phir se wahi purani mai-bada-hoon-tum-chhote wali naatak kar raha hai?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Lo mera lohe ka mutthi khao!!'"
+    },
+    {
+      "cast": [
+        "su_wen",
+        "su_xun"
+      ],
+      "hi": "'Aaaah Su Xun... thapp!!' 'Su Xun... thapp!!' 'Su naam wale saahab... thapp!!' 'Su... thapp!!' 'Ugh aaa... thapp!!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Paas khade sab log lakdi ke bane khade reh gaye, behad hairaan, behad shock mein the"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Aakhir ye kis ghar ka sipahi hai, asal mein itna bahadur nikla? Ye Su shaahzada toh Su parivaar ke peeche khada, asal mein ameeron ka beta hai"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Par is waqt woh zameen par dabaya hua, ek thappad ke baad ek thappad apne chehre par kha raha tha — ye kitna paagalpan hai!"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Sach mein sunne wala hairaan, dekhne wala dara hua tha!"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Woh bhai sahab, thoda sambhalo...' koi ne kaha — 'Dekho, bas un kuch hazaar rupyon ke liye khud ko andar mat bhej dena!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun thappad maarte maarte bola — 'Meri poori bees hazaar hai, ek din pehle paisa diya, dusre din gym bhaag gaya, gym main ek baar bhi nahi gaya hoon!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Uh... asal mein mera khayal hai... jab tak mar nahi jaaye tab tak maarte raho, badhaai ho bhai!' — bheed ne kaha"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Haan, shukriya bhai! Su Xun ne dil se kaha — 'Aapke bol asal mein mera saahas badha dete hain!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Is waqt sabki saanson ke alawa sirf thappad-thappad ki awaazein thi; Su Wen ki taang asal mein abhi thik nahi hui thi, sirf zameen par ghisne ka kaam raha, woh ek ke baad ek thappad sirf shareer ka dard nahi, mann ka ghaav bhi jhel raha tha"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Bas karo! Main pehle tum jaise chhote choron se hisaab nahi karna chahta tha! Tumne mujhe majboor kiya hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Uh-ba uh-ba... iss badi dhoop mein kahan se aayi ye thandi hawa?' kisi ne hairaan hokar kaha"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Achanak sabke kaanon mein goonjne wali cheekhein pal bhar mein band ho gayin; sabki hairaan nazar mein Su Wen ke chehre par ab darr aur ghabrahat nahi thi, sirf aankhon mein gussa aur chehre par anjaana halka bhav tha"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Kya hua? Ye Su shaahzada achanak badla hua aadmi jaisa kyun lag raha hai?' 'Haan haan, shakti poori badal gayi, bhram hai kya? Kaise lagta hai usmein sabko neeche dekhne wala uncha bhav aa gaya hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Jaldi dekho, kuch gadbad lagti hai! Achanak baadal kyun aa gaya hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Is waqt Su Wen bilkul badla hua lag raha tha, yahaan tak ki Su Xun bhi thoda hairaan hua, ek pal ke liye haath rok diya; woh teen hissa tiraskar, teen hissa pareshaani, chaar hissa lapervaahi, aur munh ke kone par uthi halki muskurahat, saath mein achanak mausam, anjaani thandi hawa, jaise baadal-bijli uske kabze mein ho, baarish mein dragon ban jaaye"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Kya hua? Ye banda asal mein itna serious toh nahi ho jaayega?"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne aakash ki taraf dekha — 'Su Xun, Mahaan main pehle tumhare saath dheere-dheere khelna chahta tha, par tumne zaroor Mahaan ko haath uthane par majboor kiya; tum apni maut ka swagat karne ko taiyaar ho?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Thandi hawa behti, maahol jam gaya, Su Xun ki nazar thandi hui, chehra bhaari hua — 'Tum Su Wen nahi ho, tum asal mein kaun ho?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne thandi muskaan uthaayi, dheere se nazar uthayi, aankhon mein sirf tiraskar tha — 'Main Su Wen hi hoon, par woh darpok kamzor Su Wen nahi hu; chaahe tum jaanna chaahe ho toh Mahaan is sawal ka jawab bhi de sakta hai...'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Mahaan ka naam Su Changqing hai, dusra naam Wen Wuji, sab mujhe Beixuan Xian Samrat Xuanyuan Wen kehte hain; pracheen aur bhavishya sab jaanta hoon, sab devtaon ki taaqat mere kabze mein hai; mere haathon marna tumhari khushnaseebi hai!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ka chehra aur gambhir hua — 'Toh, tumhara maksad asal mein kya hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Haahaa! Mera maksad? Meri Chen Beiwen ki zindagi kabhi tum jaise chhoto ko samjhane ki zaroorat nahi rakhti!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne ghoshna ki — 'Ab ghadi tumhare antim pal ki aa gayi hai, Su Xun!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Nau Aakashon ka Devta-Bijli!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne dheere se haath uthaya, ek pal mein kaale baadal ghir aaye, bijli ki zor awaaz tez hui!"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun burdburaya — 'Jaao bhaad mein! Tumhari bakwaas sunne ka mere paas samay nahi hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Thik jab sab hairaan the ki kuch hone wala hai, sirf ek bada hilta mutthi zor se bahar nikla, Su Wen usi jagah behosh ho gaya"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne tiraskar se kaha — 'Ye saala asal mein pagal ho gaya hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Aakash se jhar-jhar halki baarish girne lagi, Su Wen mare hue kutte ki tarah zameen par leta raha, baarish uske shareer ko behne lagi"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne naak sikodi — 'Chhee, kitna ganda manzar hai ye!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Sab be-vajah baithe rahe, lagbhag asal mein bhram mein aa gaye the, ek-ek karke woh sab jaane ko taiyaar hue"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Usi waqt villa ke andar se do aakritiyan doodein, unmein se ek aurat seedha Su Wen ke paas jhuki — 'Beta, beta tumhe kya hua! Aakhir kaun sa kanjara hai jo mere bete ko maarne ki himmat karta hai!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Aakash ko dhakne wala haath!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "'Puff!!' — ek haath, sirf ek haath Qin Xinlan ki aankhein ulta ho gayin"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne apni pant ki taang jhaadi, poora tiraskar bhara chehra liye — 'Sach mein, kam se kam dusron ke door jaane ke baad toh burai karo, mujhe gusse mein gussa uthaane par majboor mat karo!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Tum... tum......' — is waqt Su Qiming lagbhag aadha mar gaya tha gusse se, yahaan tak ki baat bhi spasht nahi bol pa raha tha"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun dheere-dheere aage badha — 'Qiming, kya mere prati koi naaraazgi hai? Bolo taaki main aage sudhaar sakun.'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Behad bewakoofi, bilkul behad bewakoofi! Su Xun! Tum bahut zyada hadd paar kar rahe ho! Tum asal mein kya karna chaahte ho? Itne saare logon ko saath laakar bhaag-khol kar raha hai!!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Main bataata hoon, ye mamla main asal mein chhodunga nahi; tum bas jail jaane ka intezaar karo; main tumhe diwaliya karke hi dam lunga, zaroor tumhe harauga!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Sach mein? Mujhe bharosa nahi hai!' — Su Xun ne kandhe uchhal diye, laaparwaahi se kaha — 'Asal mein main toh sabse zyada tark karna pasand karne wala hoon; agar tumhara achha beta humara paisa na thaga hota, toh main yahaan kyun aata?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Waise bhi main toh bas paisa maangne aaya tha, paisa hi chaahe; par socha nahi tumhaara parivaar ek se badhkar ek badmash, ek se badhkar ek muh-zor hai, paisa na do toh theek hai, ulta bezti ki baatein karne ki himmat karte ho, ye mera kasoor hai kya?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Sab log jaldi aakar dekho, ye karzdaar pote ka baap hai, tum sab batao, ye parivaar karz na chukaane wala, koi cheez hai kya?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Waise hi sab jaane wale the, is prakar uksaane se bhavna turant badh gayi; unki nazar mein sirf paisa tha, jab tak unka pasaam ka paisa wapas aa jaaye toh kuch bhi chalega"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "'Paisa wapas do, tumhare bete ne humara paisa thaga hai, jaldi paisa wapas do!'"
+    }
+  ]
+}

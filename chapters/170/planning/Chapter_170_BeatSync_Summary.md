@@ -244,7 +244,7 @@ over-the-shoulder · Pao-Lu Gym entrance; silence and the allowance gap · ['gym
 
 ### b40 · 491–498s · ch170_s40
 
-Su Muyan ne kaha — 'Band karo! Na bolo toh koi tumhe goonga nahi samjhega!'
+Su Muyan ne kaha — 'Band karo! Ab muh band rakho, ek shabd bhi nahi!'
 
 detail insert · Pao-Lu Gym entrance; silence and the allowance gap · ['gym sign']
 
