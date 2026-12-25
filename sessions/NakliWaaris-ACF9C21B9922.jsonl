@@ -167,3 +167,4 @@
 {"parent": "9d3a540ff7d3756a21e3bd466367057a79ae9ab6", "note": "CH140 DRIVE-DELIVERED 54/54 verified; BATCH CH136-140 ALL DONE; awaiting CH141+ work order", "staged": {}}
 {"parent": "33bf6fa0a9b37a61e350549f2ba70a0b0a828622", "note": "CH141 prep done (post-reset relog): folder+BeatSync read, no new chars, plan logged; awaiting go", "staged": {}}
 {"parent": "23cf995204ab3b5817279e3fbdd78c050f576b4a", "note": "CH141 batch-1 s01-s10 done 10/10 (reset #11 recovered mid-batch); 10/50", "staged": {}}
+{"parent": "68f482ecb7925cba6d36d2a124d16597c7188211", "note": "CH141 batch-2 s11-s20 done 10/10, lace-veil comic toss passed; 20/50", "staged": {}}
