@@ -53,3 +53,4 @@
 - 2026-12-22 CH149 Batch-3 = 10/10 PASS incl s16 trousers regen; trophy beats blank-plaque PASS. 28/50 committed.
 - 2026-12-22 CH149 Batch-4 = 10/10 PASS (Wanqing realization arc). 38/50 committed.
 - 2026-12-22 CH149 Batch-5 = 9/10 PASS (s41 gen-failed, retry next turn); starburst hug PASS. 47/50 committed.
+- 2026-12-22 CH149 COMPLETE 50/50, BYTES=7449991 (§14 verified, 0 gaps). s41 softer-wording retry PASS.
