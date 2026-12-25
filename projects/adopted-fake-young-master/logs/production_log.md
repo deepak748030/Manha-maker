@@ -33,3 +33,4 @@
 - CH146 Batch-3 (2026-12-22): 10/10 PASS — s12/s14 mark-regens fixed (comma tooth-prints), punishment arc + Qin Yue intro done. CH146 = 26/50 committed.
 - CH146 Batch-4 (2026-12-22): 10/10 PASS — Qin Yue resolution + "mera pati tum ho" + trust deal start. CH146 = 36/50 committed.
 - CH146 Batch-5 (2026-12-22): 10/10 PASS — deal sealed, dinner absence beat, 2AM Su Wen awakening sequence. CH146 = 46/50 committed.
+- CH146 COMPLETE (2026-12-22): final 4/4 PASS. §14 verify COUNT=50 BYTES=7431034 zero missing. Chapter arc: phone-shock + tooth-mark confrontation, khana-band punishment, Qin Yue reveal + "mera pati tum ho" + trust deal, dinner empty-chair beat, 2AM Su Wen awakening + secret call + Qingxia memory + dawn resolve hook.

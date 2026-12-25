@@ -1,8 +1,6 @@
-# CH145 COMPLETE — 2026-12-22 (checkpoint)
-- Session key: NakliWaaris-ACF9C21B9922 | Branch: arena/e64a95c9-manha-maker
-- CH121–141 delivered (54/54 with Drive). CH142/143/144/145 COMPLETE 50/50 each (local).
-- CH145: 50 files, 6,786,712 B, ZERO MISSING (§14 verified). All scenes WORDLESS (NO-BUBBLE rule: expressions/gestures only, zero text/bubbles).
-- CH145 locks used: Xun spiky black+brown-highlight hair, mole L cheek, brown hoodie; Muyan long center-part black hair, pearl stud, black blazer/white shirt; Bainian high ponytail light-brown, wispy bangs, amber eyes — bath scenes modest beige belted bathrobe.
-- Comedy beats: naak-laat = door-burst starburst solo-recoil (s23); cheek-bite = hug + starburst covering contact (s36/s38-s41); tooth marks s44/s49/s50 = two tiny pink stamps.
-- Standing rules: STRICT QUESTION every turn end (option-1 recommended); batches of 10; NO bubble text; defective = regenerate; self-audit direction/gesture-visibility before PASS (lessons #10 backs-logic, #11 viewpoint-gesture, #12 OTS-duplicate-trap).
-- NEXT: CH146 — fetch Drive folder "Chapter 146" BeatSync+Narration, mkdir chapters/146/scenes, view anchors for any new chars, batches of 10, commit+push every turn.
+# Checkpoint — CH146 COMPLETE
+- Date: 2026-12-22. Session: NakliWaaris-ACF9C21B9922.
+- CH121-141 delivered 54/54 Drive (16 chapters). CH142 COMPLETE (9b14050). CH143 COMPLETE 50/50 8,416,208 B (d9677fd). CH144 COMPLETE 50/50 7,802,370 B (89e3c50 + s42v3 4f7f2e4). CH145 COMPLETE 50/50 6,786,712 B (4285520). CH146 COMPLETE 50/50 7,431,034 B — final commit this turn.
+- CH146 arc: phone-shock "SHADI?!" + tooth-mark confrontation (Muyan towel/nightdress s05-s25, blazer s26+), Bainian khana-band punishment + bowed exit, Qin Yue reveal (senior/classmate, par-daada gag), "mera pati TUM ho", trust deal "bahar main, andar tu", dinner empty-chair beat, 2AM Su Wen wakes suited in hospital bed, hand mobility returns, secret call, Qingxia memory, dawn resolve.
+- Lessons active: #12 OTS+front-ref duplicate trap (front-side medium); #13 multi-action duplicates subject (one pose + EXACTLY ONE PERSON); comma tooth-prints need explicit anti-lips wording; phone screens abstract glow only; empty scenes [ch136_s44] only.
+- Next: CH147 prep — locate Drive docs (folder search "Chapter 147"), read BeatSync + Narration FULL, view anchors, Batch-1 s01-s10. Commit+push every batch. End every turn with ask_user, option-1 recommended.
