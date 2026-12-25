@@ -174,3 +174,4 @@
 {"parent": "38320297b5a60c2f72a27dd4b68c1b4b28046f8b", "note": "CH141 COMPLETE 50/50 zero blocks; awaiting Drive upload instruction", "staged": {}}
 {"parent": "1818a430b0f5013e424ccacc642b690ff8bdff98", "note": "CH141 upload partial s01-s24/50, rate-limit stop, resume s25 next", "staged": {}}
 {"parent": "9867a32283e5001c503087233e7684fd6314fcd1", "note": "CH141 DRIVE-DELIVERED 54/54 verified; CH131-141 = 11 straight chapters delivered; awaiting CH142 order", "staged": {}}
+{"parent": "49eb93480fb6819516e51e11550ecb650f5594a7", "note": "CH142 prep done (post-reset relog): folder+BeatSync read, two-part chapter, no new chars; awaiting go", "staged": {}}
