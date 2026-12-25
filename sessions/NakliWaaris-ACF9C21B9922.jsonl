@@ -273,3 +273,4 @@
 {"parent": "9eb0148658003c768e6c42b6f984c100d6fa614c", "note": "CH154 Batch-5 46/50 committed QA 9/9 PASS; s47 held jar-glyphs regen final + s48-s50", "staged": {}}
 {"parent": "e3be8d134a1a5782c11a4b0944026ffd58e5faa1", "note": "CH154 COMPLETE 50/50 QA final 4/4 PASS (s47 v3 jars bare clean); §14 COUNT=50 BYTES=7792070 MISSING=0; next CH155 prep", "staged": {}}
 {"parent": "2ef7109e7d1f702500a094c60358a0cf6fb7ffaa", "note": "CH155 prep done: Meri Object Bhi Chalega 50/299s; Tianwei/Qingwan anchors viewed; Qingyu new lock at s33; beat map in RENDER_PROGRESS; next Batch-1 s01-s10", "staged": {}}
+{"parent": "17cb1d4ed95951e06ffb3e828d459dc16d949a89", "note": "CH155 Batch-1 10/50 committed QA 10/10 PASS; staircase test + comic tumble clean; next Batch-2 s11-s20 slap+chase+hug", "staged": {}}
