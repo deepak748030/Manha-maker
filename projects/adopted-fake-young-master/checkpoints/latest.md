@@ -1,18 +1,9 @@
-# Checkpoint — CH143 COMPLETE (2026-12-22)
+# Checkpoint - CH144 COMPLETE (2026-12-22)
 
-- Session: NakliWaaris-ACF9C21B9922 · Branch: arena/e64a95c9-manha-maker
-- CH143 "Su Wen Pagal Ho Gaya!" = 50/50 rendered + self-QA all pass.
-  - 0 moderation blocks (1 generic gen failure on s47 → retry pass), 0 manual-review.
-  - §14 verification: 50 files on disk, s01–s50 present, 8,416,208 bytes total.
-- 50-image checkpoint EXECUTED (tate.pdf V1.0): CH143 is the second 50-image block since the CH142 checkpoint.
-- Anchors viewed fresh this chapter (user order): su_qingxia, su_wanqing, su_xinrou,
-  su_wen, Wushou Daoshi (ch132_s09), su_qiming, qin_xinlan.
-- New characters registered BEFORE generation in characters/cast.json:
-  hospital_nurse (anchor saved: anchors/hospital_nurse/v01/close.jpg from ch143_s31),
-  night_nurse (anchor saved: anchors/night_nurse/v01/close.jpg from ch143_s50),
-  set_hospital_ward (set lock).
-- Locks held all chapter: Wen in SUIT even in hospital bed (user lock); aftermath-only
-  (s24) and comic-jolt-lines (s40) violence formulas; narration wins over beat labels (s21–s25).
-- Lessons re-read: lessons.md (9 rules) — all complied.
-- Counts: 0 blocks / 0 manual-review this checkpoint. Cumulative history: chapters/RENDER_PROGRESS.md.
-- NEXT: auto-fetch CH144 from Drive main folder, prep, render batch 1.
+- Chapter 144 "Din Dahade Kya Pagalpan": 50/50 scenes generated, inspected, approved. 50 files, 7802370 bytes, ZERO missing (S14 verified).
+- Arc: hospital electro day - dawai/calm - relapse shouts - door locked - time-lapse - Su-ghar parents - Qingxia gaana/album TUTAWAR! - charts storm - signing event quotes - final empty-heart close.
+- NEW USER RULES (2026-12-22, strict): (1) generate in 10-10 batches; (2) NO bubble-like text - comic expressions/feelings carry scenes (applied s44-s50; s38 cover title kept as artwork); (3) strict anatomy-direction logic (body direction == head direction); (4) every turn ends with ask_user question, option 1 = recommended (PDF S15).
+- Chapter regens: s20 duplicate-Wen fix; s42 v1 FAIL (backs anatomy, user-caught) -> v2 true-backs PASS; s48 v1 edge-figure + v2 blob-bg rejects -> v3 clean PASS.
+- PDF V1.0 (tate.pdf, Drive 1cGvwQqY-9Raovpof7MFNSvo7aZu18jbQ) re-read in full 2026-12-22 and applied.
+- Next: CH145 - fetch Drive folder "Chapter 145", read BeatSync full, beat map, VIEW anchors before batch 1, generate in 10-batch.
+- Session key: NakliWaaris-ACF9C21B9922 | Branch: arena/e64a95c9-manha-maker
