@@ -87,3 +87,4 @@
 - CH154 Batch-2: 9 generated, QA 9/9 PASS committed; s15 HELD (readable "SU XUN" text under lip) — regen next turn. Total 19/50.
 - CH154 Batch-3: s15 regen clean + s21-s28, QA 9/9 PASS committed. s29 blocked by moderation, s30 pending limit — softened prompts queued next turn. Rampage fully comic, zero injury. Total 28/50.
 - CH154 Batch-4: s30-s38 QA 9/9 PASS committed; s29 held (moderation x2, static regen next). Total 37/50.
+- CH154 Batch-5: s29 static resolved + s39-s46 QA 9/9 PASS committed; s47 held minor jar glyphs regen final. Total 46/50.
