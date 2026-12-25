@@ -280,3 +280,4 @@
 {"parent": "f4bce2dcd6529dc560d0877ee6324d2fecdb135d", "note": "CH155 Batch-5 49/50 committed QA 10/10 PASS; final s50 Tianwei khao-piyo toast next + §14 + checkpoint", "staged": {}}
 {"parent": "9aa0e67a33bb28b40b3c03f3529de5fb8060720a", "note": "CH155 COMPLETE 50/50 QA final PASS; §14 COUNT=50 BYTES=6961826 MISSING=0; next CH156 prep", "staged": {}}
 {"parent": "3af91dcce1b42af43d6fcd628ce0867ed0bd17b6", "note": "CH156 prep done: Tumhe Usse Uncle Bolna Hai 50/347s; anchors verified; beat map in RENDER_PROGRESS; next Batch-1 s01-s10", "staged": {}}
+{"parent": "5c8bc1b11ea515c31a238e3c7561c79d2598bd97", "note": "CH156 Batch-1 10/50 committed QA 10/10 PASS; Uncle decree clean; next Batch-2 s11-s20", "staged": {}}
