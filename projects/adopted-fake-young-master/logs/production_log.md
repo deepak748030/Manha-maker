@@ -37,3 +37,4 @@
 - CH147 prep+Batch-1 (2026-12-22): docs read FULL (50 beats/345s, "Phoenix Banam Su Wen"); 10/10 PASS. CH147 = 10/50 committed. Note s03 dusk-lighting drift accepted (expression/point perfect).
 - CH147 Batch-2 (2026-12-22): 10/10 PASS — BIMARI flip, Wanqing kaam tease, Su Corp khatam monologue. CH147 = 20/50 committed.
 - CH147 Batch-3 (2026-12-22): 10/10 PASS — Bainian whisper-to-idea arc. CH147 = 30/50 committed.
+- CH147 Batch-4 (2026-12-22): 9/10 PASS; s34 FAIL wardrobe (Muyan blazer missing) held for regen. CH147 = 39/50 committed.
