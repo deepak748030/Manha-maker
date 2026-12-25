@@ -5,3 +5,4 @@
 - CH142 COMPLETED 50/50: all scenes generated+inspected, 16 regens total (s15–s30 + s36), 0 blocks, 0 manual-review, 0 new characters. Final commit pending in this push. Next: CH143 auto-fetch.
 - 2026-12-22 CH143 s10-s19 rendered + self-QA 10/10 PASS; faces/wardrobes matched anchors; speech bubbles COOK?! and AADHI AKAL? correct; committed+pushed.
 - 2026-12-22 CH143 s20-s26 rendered + self-QA 7/7 PASS; Wen/Wushou anchors viewed; flashback aftermath formula zero blocks; committed+pushed.
+- 2026-12-22 CH143 s27-s36 rendered + self-QA 10/10 PASS; Qiming/Xinlan anchors viewed; hospital ward set + nurse design consistent; Wen SUIT-in-bed lock held; committed+pushed.
