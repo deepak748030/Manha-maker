@@ -238,3 +238,4 @@
 {"parent": "2f510332978ea38c7231a09a7b30aea2d57290ad", "note": "CH149 Batch-5 9/10 PASS; s41 gen-fail retry next; 47/50 committed; final turn s41+s49+s50 then s14 verify", "staged": {}}
 {"parent": "88629520aaf82f68901b7489af8995e016eaf69c", "note": "CH149 COMPLETE 50/50 BYTES=7449991 s14 verified; next CH150 prep", "staged": {}}
 {"parent": "000ad63289eb552d95b45bb3bfed39d05ea8a520", "note": "CH150 prep done (Drive FULL 50 beats/331s); next Batch-1 s01-s10", "staged": {}}
+{"parent": "837f9a202fec9a1ef858b43936f68be6de45afe8", "note": "CH150 Batch-1 9/10 PASS; s10 bg-text held for regen; 9/50 committed; next s10 regen + Batch-2 s11-s19", "staged": {}}
