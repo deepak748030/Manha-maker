@@ -83,3 +83,4 @@
 - CH153 Batch-5: s35+s39 regen + s40-s47, 10/10 SUCCESS, QA 10/10 PASS. Total 47/50. Dinner 4-count exact, trembling chopsticks with shake-lines, shadow featureless black both scenes, all air-gaps held.
 - CH153 FINAL: s48-s50, QA 3/3 PASS (s48 v1 diptych defect regen clean same-turn). CH153 COMPLETE 50/50, §14 COUNT=50 BYTES=6182734 MISSING=0.
 - CH154 PREP 2026-12-22: Drive folder 1p6tcRm6yW5wUXIMe5FrS_q0xkJ-_4ntV; BeatSync 1SK85Q4nrU405SKvHSIKcDyHtZ6gx8aiu (11493 B) + Narration 1LkHC0Eypy2xEDDxlaJpKEiCxZBKQNRLL (3951 B) FULL — 50/323s "Su Wen Ne Dono Buzurg Ko Uda Diya". Tang Shanhe anchor viewed; Wushou (wushou_daoshi cast.json, no anchor folder) face-ref ch132_s09 viewed. Beat map + comic-rampage staging in RENDER_PROGRESS.
+- CH154 Batch-1: s01-s10, QA 10/10 PASS. Wen puffy-cheek comic swelling, face clean; radio blank; two-meter gap staging exact. Total 10/50.
