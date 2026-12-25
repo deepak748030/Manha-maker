@@ -91,3 +91,4 @@
 - CH154 FINAL: s47 regen (v3 clean, jars bare) + s48-s50 QA 4/4 PASS. CH154 COMPLETE 50/50, §14 COUNT=50 BYTES=7792070 MISSING=0. "Su Wen Ne Dono Buzurg Ko Uda Diya" delivered. Next: CH155 prep.
 - CH155 PREP 2026-12-22: Drive folder 10qWml-lBDdbg67jAfx2d_UconWIwsf2S; BeatSync 1neu2phCyNMvxkfljQg44XR4w_TCL9iVG (11333 B) + Narration 1GG2ClEypxQ-vlrZPbBD9H4I-V22WV-XN (3782 B) FULL — 50/299s "Meri Object Bhi Chalega". Tianwei + Qingwan anchors viewed; Qingyu NEW (lock defined at s33). Beat map + comic-slap/stumble/spray staging in RENDER_PROGRESS.
 - CH155 Batch-1: s01-s10, QA 10/10 PASS. Staircase test + comic tumble, zero injury; kneeling-landing tableau exact. Total 10/50.
+- CH155 Batch-2: s11,s13-s20 QA 9/9 PASS committed; s12 held (moderation, slap wording) softened regen next turn. Chase + hug beats clean. Total 19/50.
