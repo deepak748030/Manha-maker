@@ -214,3 +214,4 @@
 {"parent": "4285520dc22fafab184ac78704067b5228e99d56", "note": "CH146 prep done docs full-read; batch-1 8/10 PASS s02-s09; s01 ghost-arm FAIL + s10 pending next; 8/50 committed; next s01regen+s10+batch2 s11-s18; har turn end question strict", "staged": {}}
 {"parent": "638d761d6061ced48b112574040cbdfa77eaec96", "note": "CH146 batch-2 8/10 PASS incl s01 fix; s12+s14 lip-print FAIL regen next anti-lips; 16/50 committed; next s12+s14 regen + batch3 s19-s26; har turn end question strict", "staged": {}}
 {"parent": "a8c7809691b10e34c02ad33785a21e04d00da8db", "note": "CH146 batch-3 10/10 PASS s12+s14 fixed; 26/50 committed; next batch4 s27-s36 Qin Yue resolution + deal; har turn end question strict", "staged": {}}
+{"parent": "2356a55c564fd3779f511ace8365aca7b28ba800", "note": "CH146 batch-4 10/10 PASS; 36/50 committed; next batch5 s37-s46 deal/evening/2AM; har turn end question strict", "staged": {}}
