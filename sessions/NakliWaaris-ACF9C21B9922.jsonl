@@ -185,3 +185,4 @@
 {"parent": "424a386b84841476ce6f0d0ddeb059d4f06adabb", "note": "CH142 s35-s44 done 10/10, self-QA caught s36 double-Wen -> regen pending next turn (limit); 44/50", "staged": {}}
 {"parent": "2bc9458d4c8c1d44bfa33a0b907a9c954668c15b", "note": "tate.pdf V1.0 read+applied (lessons/project_state/logs/checkpoints created, no data loss); CH142 s36 regen FIXED + s45-s49 = 6/6 QA PASS, 49/50, only s50 left", "staged": {}}
 {"parent": "70e5ef11c947ac9cee27ededa3465e9e17d58377", "note": "CH142 COMPLETE 50/50 + 50-image checkpoint done per tate.pdf V1.0; all 50 approved, 0 manual-review; next CH143 auto-fetch", "staged": {}}
+{"parent": "9b14050b7f4c964b988e2d6d61b4aa8fa9142ea1", "note": "CH142 DONE 50/50; CH143 fetched+prepped; nurses+ward registered in cast.json; CH143 s01-s09 9/9 QA PASS", "staged": {}}
