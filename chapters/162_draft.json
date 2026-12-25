@@ -1,0 +1,387 @@
+{
+ "chapter": 162,
+ "title": "Anokhi Ek Raat",
+ "source": [
+  "https://www.shuhaige.net/362440/125415020.html",
+  "https://www.shuhaige.net/362440/125415020_2.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415020.html",
+ "design": "Wanqing dodges Mu Yan's questions and escapes to her room; Bai Nian breaks the new soy sauce and gets sentenced to scrubbing. At night Xun slips out for the agreed visit but finds Wanqing's door locked — rattling the handle, he almost breaks it, then thinks better and returns to bed. Alone, Wanqing hears every rattle, wrestles with her fear, and after an hour makes up her mind: she crosses to his room and slips under his blanket. Half-asleep, Xun assumes it is Bai Nian seeking chicken-leg revenge and toys back, then recognizes Wanqing's scent — he pushes her away just as her sultry voice invites him on. The night turns tender.",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Su household dining room; the morning after",
+   "props": [
+    "dinner table",
+    "chopsticks"
+   ]
+  },
+  {
+   "geography": "Kitchen; Bai Nian's soy-sauce disaster",
+   "props": [
+    "soy sauce bottle",
+    "mop",
+    "floor"
+   ]
+  },
+  {
+   "geography": "House corridor at night; Xun sneaks out",
+   "props": [
+    "door handle",
+    "slippers"
+   ]
+  },
+  {
+   "geography": "Outside Wanqing's locked door",
+   "props": [
+    "door",
+    "handle"
+   ]
+  },
+  {
+   "geography": "Wanqing's room; she lies awake conflicted",
+   "props": [
+    "bed",
+    "headboard",
+    "blanket"
+   ]
+  },
+  {
+   "geography": "Wanqing resolves and crosses the corridor",
+   "props": [
+    "corridor",
+    "moonlit window"
+   ]
+  },
+  {
+   "geography": "Xun's room; Wanqing slips under the blanket",
+   "props": [
+    "bed",
+    "blanket",
+    "moonlight"
+   ]
+  },
+  {
+   "geography": "Xun's bed; the half-asleep embrace",
+   "props": [
+    "bed",
+    "blanket"
+   ]
+  },
+  {
+   "geography": "Xun's bed; the kiss and the long embrace",
+   "props": [
+    "bed"
+   ]
+  },
+  {
+   "geography": "Xun's bed; the scent realization",
+   "props": [
+    "bed",
+    "moonlight"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne garam gaal choo liye — 'Garmi... hawa ki wajah se hogi...'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan ne aankhen thiin ki — 'Hawa? Abhi toh thand hai — tu ajeeb hoti ja rahi hai.'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "'Didi, zyada soch rahi ho. Main so jaati hoon — neend aa rahi hai.'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Sawal se bachne ke liye Wanqing seedha apne kamre ki taraf nikal gayi."
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Tabhi rasoi se kuchh toota — Bai Nian nayi soy sauce giraa chuki thi!"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan chilli — 'Mera naya saamaan! Ab floor pocha kar — warna neend nahi!'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "'Bakwaas band! Abhi saaf kar — ya phir bistar aaram nahi!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Raat andheri, sab so gaye — phir ek darwaze ka handle ghooma, roshni ki daar."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun chupke-se chal kar Wanqing ke kamre ke saamne ruka — aaj ka waada yaad tha."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Knock karne jaata hai — phir ruk gaya: 'Baki do jaag jaayengi? Waise bhi bataya tha — seedha andar!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne handle ghumaya — BAND! Darwaza LOCKED tha!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Kya?! Maine mana kya tha lock karne ko!' — handle ko zor se hilaya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Socha — toot jaane do? Lekin phir gusse se kuchh kar baithegi..."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Phir socha — zabardasti ki toh woh pachtayegi... chhod do."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne hawa mein mukka maara, lambi saans li, aur waapas laut gaya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Jaldi ke chakkar mein sab bigadta hai — jo maang raha hoon wahi toh hai.'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Usi waqt kamre ke andar — Wanqing bistar se uthi baithi thi, mann udhas."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Darwaze ki khar-khar usne suni thi — bechaini aur badh gayi."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Socha tha itni raat ko nahi aayega — phir bhi aaya, aur maine LOCK kar diya tha."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Waada toh kar chuki hoon... phir yeh bekauf sa darr kyun?"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Aur phir — ek ghante baad usne faisla kar liya!"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne kambal hataya, uthi, aur seedhe Xun ke kamre tak chali gayi."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Hamesha wahi aage badhta hai, main hamesha bhagti hoon — aise kab theek hoga?"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Aur lamba hua toh yeh hot-cold usse pagal kar dega — itna toh pakka hai."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Uska dimaag saaf hua — pehli baar itni himmat aayi uske andar."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Aage badhne ka faisla ho gaya toh ab peechhe nahi! Main toh har jagah tez hoon."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Krrk...' — darwaza khula!"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Chandni mein uska chehra — Wanqing ka dil zor-zor dhadka, ghabrahat aur excitement."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Agar main aage badhi toh woh mera dil mehsoos karega — shayad wahi asli zindagi mile."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Usne himmat jutayi, kambal uthaya, aur dheere se uski taraf badhi."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Uske gale lagna — mushkil nahi tha, balki sukoon deta tha."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Woh dheere-dheere usse lipat gayi, uski khushboo mein kho gayi."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ko pata tha koi andar aaya hai — lekin itni neend, kisi par dhyan nahi."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Usne socha — zaroor Bai Nian hogi! Us din ke chicken leg ka badla!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Itni himmat? Ek chicken leg ke liye raat ko mere kamre mein?'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Aadhi-neend mein bhi Xun ne socha — chalo dekhte hain kaun pehle haarta hai."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Uska baazu seedha us jism ko apni taraf kheench laya."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing chaunki — kya woh jaag gaya? Dekha — saans phir bhi barabar."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Phir usne uska sar apni gardan par rakh diya, haath uske baalon mein."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing samajh gayi — yeh toh kab se jaan chuka tha mera aana!"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Usne socha done chup-chaap rahenge — par uski harkatein aage badhti gayi..."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Aur jab bhi woh dara hata dekhti, woh wahin ruk jaata — bilkul time par."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ke dil mein dard aur pyaar dono the — woh jaan chuki thi uski pyaas."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Itni pyaas ke baad bhi usne ruka — bas gussa na ho isliye! Yahi kaafi hai."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Agar step-by-step badha toh woh hamesha darega — bas, ab khud hi aage badhti hoon."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne uska sar dono haathon mein liya — aur ek gehra jawaab-kiss diya!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun chaunk gaya — 'Yeh toh ya toh badla hai ya phir tohfa?!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Woh bhi jawab mein lipat gaya — kaafi der tak dono alag nahi hue."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Phir usne mehsoos kiya — yeh khushboo... WANQING KI HAI?!"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ki aankhen khul gayi — usne usse aage hataya — tabhi ek shaheen awaaz aayi: 'Xun... aa jao...'"
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+  "chapter": 167,
+  "title": "Bainian Ke Durian-Karela Bun",
+  "source": [
+    "https://www.shuhaige.net/362440/125415029.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415029.html",
+  "design": "At dinner Bainian casually reveals the bedsheet truth: Xun's dirty sheet still hangs on the balcony, Muyan swapped it for a new identical one and he napped on it without noticing — a cover-up that nearly blows the morning's secret. Muyan pats his coughing back, slips a chicken leg into his bowl and offers light food and a hospital visit; Xun laughs it off as a phone-to-the-nose accident and Bainian needles him for it until Muyan silences her and Bainian gobbles down the vegetable dish like a storm. That night Xun tosses sleepless since breaking his abstinence, fears surprising the wrong sister at her door, and finally sleeps — until the creak wakes him and Wanqing's shadow glides in to finish what the morning left undone. All night she refuses rest; he surrenders by dawn. Next morning, scrolling videos past a scandal headline about singer Su Qingxia, Xun realizes he has provoked a terrifyingly demanding existence, signs up for a year of gym at once to defend his dignity, and stumbles to a table where Bainian's durian bitter-gourd buns — smelling of stinky socks, paired with bizarre herb juice — earn his thrown-bun rage while Muyan's half-finished ultimatum leaves Bainian weeping happy tears over the last bite.",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Small house dining table; bedsheet swap mystery",
+      "props": [
+        "dining table",
+        "bowls"
+      ]
+    },
+    {
+      "geography": "Small house dining table; chicken-leg care",
+      "props": [
+        "dining table",
+        "bowls"
+      ]
+    },
+    {
+      "geography": "Small house dining table; scolding and gobbling",
+      "props": [
+        "dining table",
+        "vegetable dish"
+      ]
+    },
+    {
+      "geography": "Xun's bedroom at night; restlessness",
+      "props": [
+        "bed"
+      ]
+    },
+    {
+      "geography": "Xun's bedroom; the creak and the shadow",
+      "props": [
+        "bed",
+        "door"
+      ]
+    },
+    {
+      "geography": "Xun's bedroom; all night",
+      "props": [
+        "bed"
+      ]
+    },
+    {
+      "geography": "Xun's bedroom next morning; phone news",
+      "props": [
+        "phone",
+        "bed"
+      ]
+    },
+    {
+      "geography": "Small house; gym vow and breakfast call",
+      "props": [
+        "phone"
+      ]
+    },
+    {
+      "geography": "Small house dining table; the terrible buns",
+      "props": [
+        "dining table",
+        "buns"
+      ]
+    },
+    {
+      "geography": "Small house dining table; bun war and tears",
+      "props": [
+        "dining table",
+        "buns",
+        "juice cup"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Mujhe kya pata tum jaante ho ya nahi, tumhari woh chaadar abhi balcony mein sookh rahi hai'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Toh mere kamre mein hai woh kya hai? Main dopahar mein soya bhi tha usi par!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Woh badi behen ne tumhare liye bichhai hai — woh tumhari gandi chaadar kheench le gayi aur nayi laga di, isme dikkat kya hai?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne poocha — 'Nahi, matlab meri chaadar bilkul ek jaisi hai kya?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun asal mein thoda ghabra gaya — jaane-jaane mein uski chaadar badal gayi thi aur use pata hi nahi chala; agar upar ke nishan par kisi ko shak ho gaya toh sab khul jaayega, wapas jaakar kambal takiya bhi dekhna padega"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Tabhi khaansi ki awaaz sunkar Su Muyan ne uski peeth thaami, chopsticks uthakar uske katora mein ek chicken leg daala aur naram awaaz mein kaha — 'Xiaoxun, kya tum aajkal zyada garam ho? Ho toh inn dinon ka khana halka bana dungi; shareer mein kuch ho toh chhupana mat, hum hospital jaayenge'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun hans pada — 'Haha koi baat nahi, kal raat letkar phone chala raha tha, naak par lag gaya, chhoti si baat hai...'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Heh, main toh jaanti thi woh bail ki tarah mazboot hai, shareer mein dikkat kaise ho sakti hai? Aage se phone kam chalaya karo!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ka chehra kaala pad gaya — 'Tum na bolo toh koi tumhe goonga nahi samjhega!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Hmph main toh bas bol hi rahi hoon, kya hua? Sach sunna kya itna bura lagta hai? Pehle hota toh main tumhara phone pakka zabt kar leti!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne lehja sakht kiya — 'Su Bainian... phir khujli ho rahi hai tumhe!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian boli — 'Badi behen dekho, badmaash Su Xun phir pagal ho raha hai!'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne kaha — 'Bas, tum band karo! Har baar pehle tum chhedti ho, phir rona shuru kar deti ho, kya ye kabhi khatm hoga?'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Chheh, main toh bas kuch bak-bak kar rahi thi, kya galat hai isme?'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne kaha — 'Abhi bhi bol rahi ho! Khana nahi khaana toh mat khao!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Theek hai badi behen, jaisi aagya!' — usne turant sabzi ki plate utha kar apne katora mein daali aur aandhi ki tarah muh mein thoonse lagi — 'Mujhe khana pasand hai... khana mujhe khush karta hai... hee hee...'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Gehri raat mein Su Xun karwatein badalta raha, neend nahi aayi — pehle aisa kabhi nahi hua tha, par galti se parhez todne ke baad se poora shareer bechain rehta hai, jaise cheentiyaan kaat rahi hon"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Koi hairani nahi ki log kehte hain aurat ko aise hi nahi chhoona chahiye — na chhoo toh theek hai, ek baar chhoo toh ye dil ko khokhla karne wala zeher ban jaata hai"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun pehle pehal karna chahta tha, par darta tha zyada jaldi se use dara na de; aur agar aadhi raat ko kamre mein ghuse aur saamne Su Bainian nikal aayi toh? Tab apna chehra kahan chhupayega!"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun aakhir badi duniya dekh chuka tha, jaldi hi mann shaant hua — aur woh gehri neend mein so gaya"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Par gehri raat mein ek 'charr...' ki awaaz ke saath Su Xun turant jaag gaya"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Dheere-dheere aage badhti kaali parchhai dekhkar Su Xun ko subah ka manzar yaad aa gaya — 'Nahi, iski talab mujhse bhi badi hai kya?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Su Wanqing?'"
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "hi": "Kaali parchhai ne kaha — 'Mujhe kya bulaate ho?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne ghabrahat mein naam sudhaara — 'Uh... Wanqing?'"
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "hi": "Parchhai dheere se aage badhi, lehja thoda kaanpta hua — 'Hmph, yehi sahi hai. Achha ab bolna mat, subah adhura raha kaam jaari karte hain, Xiaoxun...'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Nahi, ye toh saari raat ho gaya? Tum kal kaam par nahi jaati kya?!'"
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "hi": "Su Wanqing ne kaha — 'Main do din ki chhutti par hoon, isliye......'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Tum serious ho? Chalo pehle thoda aaram kar lein?'"
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "hi": "Su Wanqing ne kaha — 'Theek hai toh hum hamesha hi aaram karte rahenge!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Achha achha, main tumse haar gaya, theek hai na?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Agli subah Su Xun thaka hua utha, phone khola aur dimaag boot karne ke liye videos scroll karne laga"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Phone par khabar chal rahi thi — 'Nayi gaayika Su Qingxia par chori pakki, top idol ne neeche ke gaayak ki mehnat chura li, ye class ka takraav hai ya top idol ka ghamand, dekhiye badi documentary...'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Is baar scroll karte karte Su Xun hamesha ki tarah saaf nahi hua, dimaag ulta aur zyada bikharta chala gaya"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Do raaton ke aane-jaane ke baad use ehsaas hua — sirf ek bhavishya ki saathi nahi mili, balki ek ajeeb astitva se pala pada hai jo koi aam baat nahi"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Woh bandi satah par bilkul thandi nahi thi; kuch mamlon mein uski maang sach mein darawani thi — apni is taaqat ke baawjood bhi woh thoda darr gaya"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Nahi, main aur is tarah nahi bigad sakta!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Mujhe kasrat chahiye! Shareer sudhaarna hai! Isi tarah chalta raha toh main beizzat ho jaaunga!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Kehte hi Su Xun ne aas-paas ki gym dhoondhi aur internet par seedha saal bhar ki fees, kai hazaar rupaye, bhar diye — aaj se woh apni peak haalat wapas laayega!"
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "hi": "Tabhi Su Muyan ne kaha — 'Xiaoxun, khaana kha lo' — Su Xun ne kaha — 'Mm, theek hai...'"
+    },
+    {
+      "cast": [
+        "su_xun",
+        "su_muyan",
+        "su_bainian"
+      ],
+      "hi": "Dastarkhwan par teeno bun kha rahe the, teenon ke chehre par dukh tha — bun na mehnga tha, na khaane ke laayak mushkil; woh sirf ek bahut khaas, bahut alag sa ehsaas tha"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne poocha — 'Su Wanqing kahan hai? Woh khaane kyun nahi aayi?'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne kaha — 'Dusri behen abhi so rahi hai, usne kaha woh bahut thaki hai, nashta nahi karegi'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Hmm, mujhe yehi plan sabse sahi lag raha hai!' — swaad ki kaliyon par hamla mehsoos karke usne bhauhein sikodi, chehra badal gaya, jaise gandagi kha raha ho"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Muh ka abhi nigla bhi nahi tha ki usne aur ek kaat liya — 'Phir bhi itna ghatiya!' — aakhir woh bardasht na kar paaya, gusse mein haath ka bun zor se mez par phenk diya"
+    },
+    {
+      "cast": [
+        "su_xun",
+        "su_bainian"
+      ],
+      "hi": "Su Xun ne chilla kar kaha — 'Ye kisne kharida! Kya ye insaano ke khaane ke liye hai!' Su Bainian aalsi tarike se haath utha kar boli — 'Maine kharida, toh kya? Kuch din achha kha liya toh ab bun se nafrat?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Main tumhare bade sir ko nafrat karta hoon! Main bun se nafrat nahi karta, main tumhare kharide hue bun se nafrat karta hoon!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Mujhe samjhao ye durian kadva karela bun kya hai! Kyun mujhe ismein phir ek badbu-daar moje wali khushboo mil rahi hai — kya ye insaano ke khaane ke liye hai?'"
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "hi": "Su Bainian munh banakar boli — 'Ye naya swaad hai, maine bas khareedkar chakhna chaaha tha!' Su Xun ne kaha — 'Toh chakh leti na! Bees aise bun ghar laakar kya hamein zeher dekar maarna chahti ho? Kam se kam soya doodh toh laati — bun ke saath ye hari booti wala juice kaun peeta hai?!'"
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_muyan"
+      ],
+      "hi": "Su Bainian ne thandi saans lekar kaha — 'Mat khao toh theek hai, main aur badi behen kha lenge!' Su Muyan ne bhauhein sikokar kaha — 'Paanchvi behen, maine tumhe soya doodh aur pancake lane ko kaha tha, tum ye ulta-seedha le aayi ho; zyada khane ko nahi kehti, aadha bhi na kha pao toh mez se uthna mat!' — muh sabse sakht tha, taakat sabse kamzor; khaate khaate Su Bainian khushi se aansoon ki do dhaarain behane lagi — 'Badi behen, ye bahut ghatiya hai, main sach mein nahi kha sakti... ugh...'"
+    }
+  ]
+}

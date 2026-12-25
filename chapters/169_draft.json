@@ -1,0 +1,379 @@
+{
+  "chapter": 169,
+  "title": "Pati-Patni Ka Jhagda, Wen Ki Sulah",
+  "source": [
+    "https://www.shuhaige.net/362440/125415033.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415033.html",
+  "design": "The Wanqing question detonates the marriage. Qiming asks what they ever did to her; Xinlan confesses the harsh words and the slap that chilled her second daughter to the bone, then watches Qiming turn the guilt on her. The blame ping-pongs — who scolded, who watched coldly, who forced whom — until Xinlan dares him to hit her, face thrust forward, and the slap cracks through the living room. Xinlan erupts like a war goddess, clawing and howling, while the ageing, exhausted Qiming falls beneath her. Su Wen rolls in on his wheelchair to mediate for a family in troubled times — and begs, above all, for a bite of food after a morning without eating. Nobody hears him; he pleads for one shred of existence while the couple fights on around him. Then his absurd ringtone cuts in: the gym brand he invested in has collapsed, its manager fled with the members' fees, and investors are digging up his name. Wen waves it all away from his wheelchair — trivial losses in his grand layout, other people's stolen money is not his debt, refuse them all — and rolls off, unfed, unheard, unbothered.",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Su house living room; the blame game opens",
+      "props": [
+        "sofa",
+        "water glass"
+      ]
+    },
+    {
+      "geography": "Su house living room; mutual blame escalates",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; shrew insult and the dare",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; the slap lands",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; the war-goddess mother",
+      "props": [
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; Wen arrives in wheelchair",
+      "props": [
+        "wheelchair",
+        "sofa"
+      ]
+    },
+    {
+      "geography": "Su house living room; failed mediation",
+      "props": [
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Su house living room; Wen's ignored pleas",
+      "props": [
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Su house living room; ringtone interrupts",
+      "props": [
+        "wheelchair",
+        "phone"
+      ]
+    },
+    {
+      "geography": "Su house living room; gym bankruptcy brushed off",
+      "props": [
+        "wheelchair",
+        "phone"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Woh bhaagegi kyun? Humne uske saath aisa kya kiya hai?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Uh... haan last time meri baat zyada sakht thi, maine use ek thappad bhi maara tha; us din ke baad se Wanqing badli hui hai — us raat woh achanak ghar aayi thi, mujhe laga woh samajh gayi hai, ab lag raha hai woh asal mein bhaag gayi hai!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Ye sunte hi Su Qiming ko sab yaad aa gaya! Us waqt sirf dusri beti dil laga kar paas mein dekhbhal karti thi, par aakhir mein use shukriya ka ek shabd nahi mila — thappad aur har tarah ki daant mili; koi bhi dil se thanda ho jaayega"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming turant gusse mein aa gaya — 'Sab tumhari galti hai bewakoof aurat! Dusri beti thak kar marte hue humari dekhbhal karti rahi, tum shukriya karti nahi toh theek hai, us waqt tumne use kyun maara? Tumhare is thappad ne shayad humari ek beti ko humse chheen liya hai, jaanti ho?!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ka chehra bigad gaya — 'Main toh bas us waqt josh mein aa gayi thi! Maine dekha woh keh rahi thi Xinrou kuch nahi karti, toh gusse mein haath utha diya'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Teesri beti humari beti hai, toh dusri nahi hai kya? Roz tum aakhir kaisa tamasha karti ho? Saari betiyon ko bhaga dogi tabhi tumhe santosh milega!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Daant daant kar Qin Xinlan ka mizaaj bhi upar aa gaya, turant palatwaar kiya — 'Tum ye kya keh rahe ho? Kya tumhari bilkul koi zimmedari nahi hai?'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne aankhein phaad kar hairaani se kaha — 'Meri zimmedari? Meri kya zimmedari hai? Daant tumne daanti, maar tumne mari, kahin ye bhi mere sir par thop doge kya!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne aankhein dikhakar jawab diya — 'Kisne kaha tha us waqt tum thande baithe dekhte raho, mujhe roka nahi? Tum saaf jaante the dusri beti ka dil thanda ho gaya hai, toh tumne kuch kyun nahi kiya? Agar us waqt tumne uski taraf bol diya hota toh woh itni bilkul nairash nahi hoti! Ye sab tumne majboor kiya hai!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Qin Xinlan, tum zyada hi bakwaas kar rahi ho!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Main kyun bakwaas kar rahi hoon? Yehi tumhari dhil ke nateeje hain, tumne humari beti ko bhaagne par majboor kiya hai!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Band karo! Us waqt bolne se isliye bacha kyunki mujhe darr tha tum bak-jhak890 karogi! Dekho tum ab kaisi lag rahi ho? Bilkul chudail! Main sambhalun toh bhi ilzaam tum mere sir, main na sambhalun toh bhi ilzaam tum mere sir — aakhir tum chahti kya ho mujhse?!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Su Qiming! Iska matlab kya hai? Kahin saari galti meri hi hai? Ye mat samjho sab ilzaam mujh par daal kar tum khud bach jaoge, tum bhi asal gunahgar mein se ek ho! Tum mujhse kahin behtar nahi ho!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Band karo! Tumhari bakwaas main sach mein bardasht nahi kar sakta, tum mujhe thappad maarnे par majboor mat karo!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Kya tum sach mein mujhe maarne ki himmat karoge? Aao na, aao na!' — kehte kehte Qin Xinlan ne khud apna chehra uske saamne badha diya"
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "hi": "'Pa!' — ek zor daar thappad ki awaaz poore drawing room mein goonji; Qin Xinlan pathar si jam gayi — woh asal mein maar di gayi thi?!"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Waise bhi Su Qiming aajkal ke kaamon se pareshan tha, upar se uska ye tamasha aur bardasht ke bahar tha — ye thappad maarke use kuch sukoon mila; par ye sukoon sirf kuch pal ka tha"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan kabhi apmaan sehne wali nahi thi, khud ko maara dekh woh pagal ki tarah us par toot padi — nochna, kharonchna shuru kar diya"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Pagal aurat, tum aakhir karna kya chahti ho!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne chillakar kaha — 'Tumne mujhe maara, tum mujhe maarne ki himmat karte ho! Su Qiming tumhe sach mein mujh par haath uthaaya?!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Had paar mat karo, warna dusra thappad bhi padega!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Su naam wale! Us saal main asal mein andhi thi jo tum jaise nakamme se byah gayi; auraton par ilzaam lagane ke alawa tum kuch nahi jaante, main tumse lad leti hoon!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Tum kya keh rahi ho? Tum keh rahi ho main nakamma hoon? Bewakoof aurat! Lagta hai tum sach mein pagal ho gayi ho! Nikal jao yahan se!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Betiyon par shuru hui ye behes is tarah pati-patni ki poori ladai mein badal gayi; Su Qiming aakhir buddha ho gaya tha, aajkal mehnat bhi zyada thi — ek pal ke liye woh asal mein neeche pad gaya"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Uski rona-chillana, lapakna-kaatna, nochna-kharonchna wali ada dekhkar lagta tha woh koi yuddh devi hai — poori tarah upar pad rahi thi"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Tabhi wheelchair par baithe Su Wen dheere se dono ke paas aa gaya — 'Maa, Papa, tum dono kya kar rahe ho?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Bete ko aata dekh Qin Xinlan ke andar ka jaanwar gayab ho gaya, samundar jaisi takleef poore shareer mein lehron ki tarah phail gayi — 'Uh uh uh beta, tumhare papa ne mujhe maara, ye buddha sach mein mujh par haath utha gaya!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Tum yahan jhoothi bakwaas mat karo! Agar tumhare is tutey muh ne is ghar ko is haal tak na pahunchaya hota, toh main tum par haath kabhi na uthaata!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Su naam wale, tum phir mujhe ilzaam de rahe ho? Aaj main tumse mukammal lad leti hoon!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne use lalkara — 'Aao! Kaun darta hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Baat bigde bina dono phir shaher ki ladai shuru kar pade; Su Wen ek taraf khada baar-baar sar hilata raha, baar-baar aah bharta raha"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Woh subah se ek daana bhi nahi khaaya tha — ye dono uske liye khana bhi nahi banate, upar se yahan lad rahe hain, asal mein halke-bhaari ka antar hi nahi samajhte"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Khakk khakk... bas karo, mujhe ek chehra do, ladna band karo...'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Aaj humara ghar mushkilon ke mausam mein hai, hamein ek saath milkar har hadse se takraana chahiye; tum dono yahan lar lar kar kya sala-bhadrata dikha rahe ho, kya sala-bhadrata hai ye!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Toh tum apni maa is pagal aurat ko roko na, kya main khud ladna chahta hoon!?' — bolte bolte usne ek bada thappad bhi jhad diya"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "'Aah tum kamiine! Phir mujhe ilzaam de rahe ho! Main tumse lad leti hoon!' — kehte kehte Qin Xinlan ne Su Qiming ki gardan par haath daal diye"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Ye dekh Su Wen ne bhari aah bhari, behaal hokar dheere se kaha — 'Kya zaroorat hai? Main kehta hoon tum dono ko ye kya zaroorat hai? Ek parivaar ko itna badsurat kyun banana hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Kya tum mujhe ek chehra nahi de sakte? Thodi der ke liye jhagda band karke pehle mujhe ek niwala toh khila do?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Arre arre, tum dono ne suna hi nahi maine kya kaha? Koi mera dhyaan kyun nahi de raha? Kya tum dono ne sunna hi chhod diya hai?!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Main bol raha hoon, tum dono kam se kam mujhe thoda chehra toh do, jawab hi de do ek baar — main akela apne aap se bol-bol kar bahut sharminda ho raha hoon, achha?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Kam se kam mujhe thoda astitva toh mehsoos karao! Haan ya na, main tumse poochh raha hoon — haan ya na?!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Tabhi phone ki ghanti baji — 'Main shiksha sansthan ka ambassador hoon, barf-cheetey ki muskaan bech raha hoon, pipe mein jang nahi hai...' — ghanti ne Su Wen ke sulah karane ke prayatna ko beech mein kaat diya"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Call par awaaz aayi — 'Wen Young Master, aapne invest kiya woh gym brand band ho gaya hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Wheelchair dheere se mud gayi, Su Wen phone kaan par lagaye dheere-dheere door jaane laga, laparwahi se kaha — 'Chhoti baat hai, sab chhoti hi baatein hain, itni jaldi-badbada kyun kar rahe ho?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Call par awaaz aayi — 'Par Wen Young Master, woh zimmedar paisa lekar bhaag gaya hai, kai members ki fees kha gaya hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Chhota mudda hai, sab chhote mudde hain! Kya milta hai, kya jaata hai — ye toh meri chaal mein ek mamuli chaal hai...'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Call par awaaz aayi — 'Par investor aap hi nikal aaye hain, log keh rahe hain aapse paisa wapas maangenge!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne sar hilakar aah bhari, bhauhein sikod li, poore chehre par bezaari — 'Bholapan, asal mein bahut bholapan hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Doosron ne jo paisa ghotala kiya, uska jurmana main kyun bharoon? Un kutton ka bhonkna sunna bhi fizool hai!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Mere paas un mamuli logon se ulajhne ka waqt kahan hai? Sab ko mana kar do!'"
+    }
+  ]
+}

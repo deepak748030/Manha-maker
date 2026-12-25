@@ -1,0 +1,1633 @@
+{
+  "chapter": 168,
+  "title": "Kya Wanqing Bhaag Gayi?",
+  "source": [
+    "https://www.shuhaige.net/362440/125415031.html",
+    "https://www.shuhaige.net/362440/125415031_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415031.html",
+  "design": "Inside the packed Wu hall, patriarch Wu Antai rages that his heir Tengfei was beaten inside his own home and days later no culprit has been found — for the underground king of Jiangcheng, an unforgivable humiliation. His own anti-surveillance rule leaves the cameras blind, and the butler's report narrows the day's outsiders to two: Su Xun, cleared by the gate footage, and Master Wushou, who lingered and slipped out once. Tengfei protests the attacker had a young voice and no old man jumps a two-metre wall; Antai demolishes both points with Wushou's surging strength and voice-disguise skill, privately concluding Wushou did it and old grudges will settle. He then warns Tengfei off the Black Tiger Gang and Gao Li's death, tells him to run the group and heal his father, and to make peace with the Su gentleman. Tengfei means to keep digging for Gao Li — until Antai threatens to back the elder brother abroad, and the grandson freezes into obedience. That evening at the Su house, Xinlan realizes second and fourth daughters have vanished for days; Wanqing's clothes are gone from her room, and she whispers the question: Old Su, could Wanqing have run away?",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 659,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu parivaar ke bade hall mein bheed thi, rishtedaar ikatthe hue kisi bade faisle ki salah kar rahe the, darwaze par bodyguard aur naukar hukm ka intezaar kar rahe the",
+      "narration_hi": "Wu parivaar ke bade hall mein bheed thi, rishtedaar ikatthe hue kisi bade faisle ki salah kar rahe the, darwaze par bodyguard aur naukar hukm ka intezaar kar rahe the",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house main hall; crowded family council",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall pillars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; crowded family council; preserve the listed scene geography. establishing wide; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall pillars']. Depict this narration wordlessly through expression and gaze: Wu parivaar ke bade hall mein bheed thi, rishtedaar ikatthe hue kisi bade faisle ki salah kar rahe the, darwaze par bodyguard aur naukar hukm ka intezaar kar rahe the. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch168_s01",
+      "image_path": "scenes/ch168_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 12,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Jiangcheng ke ameer gharano mein Wu parivaar taaqat ko hadd tak le jaane wala tha — ghar mein pehle hi naukar bahut the, aur Wu Tengfei par hamle ke baad suraksha aur zyada badha di gayi thi",
+      "narration_hi": "Jiangcheng ke ameer gharano mein Wu parivaar taaqat ko hadd tak le jaane wala tha — ghar mein pehle hi naukar bahut the, aur Wu Tengfei par hamle ke baad suraksha aur zyada badha di gayi thi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house main hall; crowded family council",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall pillars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; crowded family council; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall pillars']. Depict this narration wordlessly through expression and gaze: Jiangcheng ke ameer gharano mein Wu parivaar taaqat ko hadd tak le jaane wala tha — ghar mein pehle hi naukar bahut the, aur Wu Tengfei par hamle ke baad suraksha aur zyada badha di gayi thi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch168_s02",
+      "image_path": "scenes/ch168_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 12,
+      "end_sec": 27,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Tengfei Wu parivaar ka kendriya shakhs tha, bhavishya ke mukhiya ke liye sabse pehla naam — aise unche darje ka shakhs apne hi ghar mein maara gaya, aur kai din guzarne ke baad bhi hamlaavar ka saya nahi mila; ye Wu parivaar ke liye sharm ki baat thi",
+      "narration_hi": "Wu Tengfei Wu parivaar ka kendriya shakhs tha, bhavishya ke mukhiya ke liye sabse pehla naam — aise unche darje ka shakhs apne hi ghar mein maara gaya, aur kai din guzarne ke baad bhi hamlaavar ka saya nahi mila; ye Wu parivaar ke liye sharm ki baat thi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house main hall; crowded family council",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall pillars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; crowded family council; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall pillars']. Depict this narration wordlessly through expression and gaze: Wu Tengfei Wu parivaar ka kendriya shakhs tha, bhavishya ke mukhiya ke liye sabse pehla naam — aise unche darje ka shakhs apne hi ghar mein maara gaya, aur kai din guzarne ke baad bhi hamlaavar ka saya nahi mila; ye Wu parivaar ke liye sharm ki baat thi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch168_s03",
+      "image_path": "scenes/ch168_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 27,
+      "end_sec": 47,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai gusse se bhadak uthaa — uski nazar mein ye sirf ek pote ki maar nahi thi, poore Wu parivaar ko chunauti aur tiraskar tha",
+      "narration_hi": "Wu Antai gusse se bhadak uthaa — uski nazar mein ye sirf ek pote ki maar nahi thi, poore Wu parivaar ko chunauti aur tiraskar tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house main hall; crowded family council",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall pillars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; crowded family council; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall pillars']. Depict this narration wordlessly through expression and gaze: Wu Antai gusse se bhadak uthaa — uski nazar mein ye sirf ek pote ki maar nahi thi, poore Wu parivaar ko chunauti aur tiraskar tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch168_s04",
+      "image_path": "scenes/ch168_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 47,
+      "end_sec": 58,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Woh jawani mein bhumeengat duniya se nikla tha, hawa ke rukh par ameer bana; haath dho chuka tha par uska mizaaj kabhi kamzor nahi hua — parda-nashin rehne ke baawjood uske vanshajon ka bhumeengat se rishta kabhi nahi toota, Wu parivaar hi Jiangcheng bhumeengat ka asal raja tha",
+      "narration_hi": "Woh jawani mein bhumeengat duniya se nikla tha, hawa ke rukh par ameer bana; haath dho chuka tha par uska mizaaj kabhi kamzor nahi hua — parda-nashin rehne ke baawjood uske vanshajon ka bhumeengat se rishta kabhi nahi toota, Wu parivaar hi Jiangcheng bhumeengat ka asal raja tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house main hall; crowded family council",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall pillars"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; crowded family council; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall pillars']. Depict this narration wordlessly through expression and gaze: Woh jawani mein bhumeengat duniya se nikla tha, hawa ke rukh par ameer bana; haath dho chuka tha par uska mizaaj kabhi kamzor nahi hua — parda-nashin rehne ke baawjood uske vanshajon ka bhumeengat se rishta kabhi nahi toota, Wu parivaar hi Jiangcheng bhumeengat ka asal raja tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch168_s05",
+      "image_path": "scenes/ch168_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 58,
+      "end_sec": 78,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne dahaad lagayi — 'Abhi tak hamlaavar nahi mila? Tum sab kya khaate ho!'",
+      "narration_hi": "Wu Antai ne dahaad lagayi — 'Abhi tak hamlaavar nahi mila? Tum sab kya khaate ho!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house main hall; Antai berates, camera excuse",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Antai berates, camera excuse; preserve the listed scene geography. establishing wide; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne dahaad lagayi — 'Abhi tak hamlaavar nahi mila? Tum sab kya khaate ho!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch168_s06",
+      "image_path": "scenes/ch168_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 78,
+      "end_sec": 85,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Munaaim ne kamar jhuka kar, ghabrayi awaaz mein kaha — 'Maalik, hamlaavar jaanch se bachne mein bahut tez soojh rakhta hai, koi nishan nahi chhoda; par aadmi abhi bhi jaanch kar rahe hain, bharosa rakhiye, Tengfei young master ko zaroor jawaab milega!'",
+      "narration_hi": "Munaaim ne kamar jhuka kar, ghabrayi awaaz mein kaha — 'Maalik, hamlaavar jaanch se bachne mein bahut tez soojh rakhta hai, koi nishan nahi chhoda; par aadmi abhi bhi jaanch kar rahe hain, bharosa rakhiye, Tengfei young master ko zaroor jawaab milega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house main hall; Antai berates, camera excuse",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Antai berates, camera excuse; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Munaaim ne kamar jhuka kar, ghabrayi awaaz mein kaha — 'Maalik, hamlaavar jaanch se bachne mein bahut tez soojh rakhta hai, koi nishan nahi chhoda; par aadmi abhi bhi jaanch kar rahe hain, bharosa rakhiye, Tengfei young master ko zaroor jawaab milega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch168_s07",
+      "image_path": "scenes/ch168_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 85,
+      "end_sec": 102,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Mujhe bharosa nahi chahiye! Mujhe asal baat chahiye! Ghar ke camera ne shakhs ki shakal nahi pakdi kya?'",
+      "narration_hi": "Wu Antai ne kaha — 'Mujhe bharosa nahi chahiye! Mujhe asal baat chahiye! Ghar ke camera ne shakhs ki shakal nahi pakdi kya?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house main hall; Antai berates, camera excuse",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Antai berates, camera excuse; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Mujhe bharosa nahi chahiye! Mujhe asal baat chahiye! Ghar ke camera ne shakhs ki shakal nahi pakdi kya?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch168_s08",
+      "image_path": "scenes/ch168_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 102,
+      "end_sec": 112,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Munaaim ne sar jhuka kar kaha — 'Maalik... asal mein aapne hi kaha tha aapko nigrani ke neeche rehne pasand nahi, isliye ghar mein sirf bade darwaze aur kuch hall mein camera hai; woh camera hum dekh chuke hain, koi ajeeb cheez nahi mili'",
+      "narration_hi": "Munaaim ne sar jhuka kar kaha — 'Maalik... asal mein aapne hi kaha tha aapko nigrani ke neeche rehne pasand nahi, isliye ghar mein sirf bade darwaze aur kuch hall mein camera hai; woh camera hum dekh chuke hain, koi ajeeb cheez nahi mili'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house main hall; Antai berates, camera excuse",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Antai berates, camera excuse; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Munaaim ne sar jhuka kar kaha — 'Maalik... asal mein aapne hi kaha tha aapko nigrani ke neeche rehne pasand nahi, isliye ghar mein sirf bade darwaze aur kuch hall mein camera hai; woh camera hum dekh chuke hain, koi ajeeb cheez nahi mili'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch168_s09",
+      "image_path": "scenes/ch168_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 112,
+      "end_sec": 130,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ka buddha chehra jam gaya — camera na lagwana uski wahi purani soch thi, use darr tha leak se koi saboot haath lage, kyunki Wu parivaar kabhi kabhi nazuk logon se milta tha; sabse badi baat use lagta tha ghar bilkul surakshit hai, kabhi socha nahi koi yahan badmashi karega — ab lag raha tha woh apne pair par pathar maar raha hai",
+      "narration_hi": "Wu Antai ka buddha chehra jam gaya — camera na lagwana uski wahi purani soch thi, use darr tha leak se koi saboot haath lage, kyunki Wu parivaar kabhi kabhi nazuk logon se milta tha; sabse badi baat use lagta tha ghar bilkul surakshit hai, kabhi socha nahi koi yahan badmashi karega — ab lag raha tha woh apne pair par pathar maar raha hai",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house main hall; Antai berates, camera excuse",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Antai berates, camera excuse; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ka buddha chehra jam gaya — camera na lagwana uski wahi purani soch thi, use darr tha leak se koi saboot haath lage, kyunki Wu parivaar kabhi kabhi nazuk logon se milta tha; sabse badi baat use lagta tha ghar bilkul surakshit hai, kabhi socha nahi koi yahan badmashi karega — ab lag raha tha woh apne pair par pathar maar raha hai. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch168_s10",
+      "image_path": "scenes/ch168_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 130,
+      "end_sec": 156,
+      "target_duration_sec": 26
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Dhoondho! Us din Wu ghar ke andar-bahar saare shakki logon ko gaur se jaancho! Hamlaavar pakka unhi mein chhupa hoga!'",
+      "narration_hi": "Wu Antai ne kaha — 'Dhoondho! Us din Wu ghar ke andar-bahar saare shakki logon ko gaur se jaancho! Hamlaavar pakka unhi mein chhupa hoga!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house main hall; two outsiders reported",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; two outsiders reported; preserve the listed scene geography. establishing wide; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Dhoondho! Us din Wu ghar ke andar-bahar saare shakki logon ko gaur se jaancho! Hamlaavar pakka unhi mein chhupa hoga!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch168_s11",
+      "image_path": "scenes/ch168_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 156,
+      "end_sec": 167,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Munaaim ne phir kaha — 'Maalik, Wu ghar jagah se door hai, bahar ke log kam aate hain, par us din ghar mein sach mein do bahar ke log aaye the'",
+      "narration_hi": "Munaaim ne phir kaha — 'Maalik, Wu ghar jagah se door hai, bahar ke log kam aate hain, par us din ghar mein sach mein do bahar ke log aaye the'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house main hall; two outsiders reported",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; two outsiders reported; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Munaaim ne phir kaha — 'Maalik, Wu ghar jagah se door hai, bahar ke log kam aate hain, par us din ghar mein sach mein do bahar ke log aaye the'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch168_s12",
+      "image_path": "scenes/ch168_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 167,
+      "end_sec": 180,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Munaaim ne kaha — 'Ek woh buddha Daoist Master Wushou, dusre woh Su chhote saheb...'",
+      "narration_hi": "Munaaim ne kaha — 'Ek woh buddha Daoist Master Wushou, dusre woh Su chhote saheb...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house main hall; two outsiders reported",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; two outsiders reported; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Munaaim ne kaha — 'Ek woh buddha Daoist Master Wushou, dusre woh Su chhote saheb...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch168_s13",
+      "image_path": "scenes/ch168_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 180,
+      "end_sec": 187,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Munaaim ne aage kaha — 'Par woh Su chhote saheb jaldi nikal gaye the, bade darwaze ke camera ne unki jaane ki tasveer pakdi bhi hai, aur unka samay hamle ke samay se mel nahi khaata'",
+      "narration_hi": "Munaaim ne aage kaha — 'Par woh Su chhote saheb jaldi nikal gaye the, bade darwaze ke camera ne unki jaane ki tasveer pakdi bhi hai, aur unka samay hamle ke samay se mel nahi khaata'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house main hall; two outsiders reported",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; two outsiders reported; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Munaaim ne aage kaha — 'Par woh Su chhote saheb jaldi nikal gaye the, bade darwaze ke camera ne unki jaane ki tasveer pakdi bhi hai, aur unka samay hamle ke samay se mel nahi khaata'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch168_s14",
+      "image_path": "scenes/ch168_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 187,
+      "end_sec": 202,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Munaaim ne kaha — 'Par woh Master Wushou ghar mein bahut der ruke the, sabse badi baat woh beech mein ek baar bahar gaye the — un par bahut bada shak hai...'",
+      "narration_hi": "Munaaim ne kaha — 'Par woh Master Wushou ghar mein bahut der ruke the, sabse badi baat woh beech mein ek baar bahar gaye the — un par bahut bada shak hai...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house main hall; two outsiders reported",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; two outsiders reported; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Munaaim ne kaha — 'Par woh Master Wushou ghar mein bahut der ruke the, sabse badi baat woh beech mein ek baar bahar gaye the — un par bahut bada shak hai...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch168_s15",
+      "image_path": "scenes/ch168_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 202,
+      "end_sec": 215,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Baatein khatm hote hi Wu Tengfei turant sakhti se naa kar gaya — 'Namumkin! Mujh par hamla karne wale ki awaaz jawan thi, aur woh buddha do meter unchi deewar se kaise kud sakta hai?'",
+      "narration_hi": "Baatein khatm hote hi Wu Tengfei turant sakhti se naa kar gaya — 'Namumkin! Mujh par hamla karne wale ki awaaz jawan thi, aur woh buddha do meter unchi deewar se kaise kud sakta hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house main hall; Tengfei denies, Antai rebuts",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Tengfei denies, Antai rebuts; preserve the listed scene geography. establishing wide; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Baatein khatm hote hi Wu Tengfei turant sakhti se naa kar gaya — 'Namumkin! Mujh par hamla karne wale ki awaaz jawan thi, aur woh buddha do meter unchi deewar se kaise kud sakta hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch168_s16",
+      "image_path": "scenes/ch168_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 215,
+      "end_sec": 229,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne chehra sakht kiya, nazar thandi — 'Nahi! Tengfei tum galat keh rahe ho! Woh Wushou ne tumhare papa ko bhale na theek kiya ho, par usmein asal mein kuch hunar hai; us jaise logon ke liye awaaz badalna mushkil nahi hona chahiye'",
+      "narration_hi": "Wu Antai ne chehra sakht kiya, nazar thandi — 'Nahi! Tengfei tum galat keh rahe ho! Woh Wushou ne tumhare papa ko bhale na theek kiya ho, par usmein asal mein kuch hunar hai; us jaise logon ke liye awaaz badalna mushkil nahi hona chahiye'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house main hall; Tengfei denies, Antai rebuts",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Tengfei denies, Antai rebuts; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne chehra sakht kiya, nazar thandi — 'Nahi! Tengfei tum galat keh rahe ho! Woh Wushou ne tumhare papa ko bhale na theek kiya ho, par usmein asal mein kuch hunar hai; us jaise logon ke liye awaaz badalna mushkil nahi hona chahiye'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch168_s17",
+      "image_path": "scenes/ch168_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 229,
+      "end_sec": 247,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Deewar se kudne ki baat par — Tengfei chahe tum jawan aur mazboot ho, shareerik taaqat mein tum us buddhe se kahin peeche ho!'",
+      "narration_hi": "Wu Antai ne kaha — 'Deewar se kudne ki baat par — Tengfei chahe tum jawan aur mazboot ho, shareerik taaqat mein tum us buddhe se kahin peeche ho!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house main hall; Tengfei denies, Antai rebuts",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Tengfei denies, Antai rebuts; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Deewar se kudne ki baat par — Tengfei chahe tum jawan aur mazboot ho, shareerik taaqat mein tum us buddhe se kahin peeche ho!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch168_s18",
+      "image_path": "scenes/ch168_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 247,
+      "end_sec": 259,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Jawani mein Wu Antai ne bahut ladaiyaan dekhi thi, isliye woh kisi ki shareerik taaqat dam se pehchaan sakta tha; abhi is umr mein woh akele paanch aam jawanon se nipat sakta tha, bas saath saal se upar ke hi kyun na hon",
+      "narration_hi": "Jawani mein Wu Antai ne bahut ladaiyaan dekhi thi, isliye woh kisi ki shareerik taaqat dam se pehchaan sakta tha; abhi is umr mein woh akele paanch aam jawanon se nipat sakta tha, bas saath saal se upar ke hi kyun na hon",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house main hall; Tengfei denies, Antai rebuts",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Tengfei denies, Antai rebuts; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Jawani mein Wu Antai ne bahut ladaiyaan dekhi thi, isliye woh kisi ki shareerik taaqat dam se pehchaan sakta tha; abhi is umr mein woh akele paanch aam jawanon se nipat sakta tha, bas saath saal se upar ke hi kyun na hon. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch168_s19",
+      "image_path": "scenes/ch168_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 259,
+      "end_sec": 277,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Phir bhi woh Wushou ke shareer se ubalti taaqat mehsoos kar sakta tha — mazboot kadam, safed daadhi par jawaan baal, aur ek haath se sau kilo se zyada ke mareez ko aasani se karwat badal sakta tha",
+      "narration_hi": "Phir bhi woh Wushou ke shareer se ubalti taaqat mehsoos kar sakta tha — mazboot kadam, safed daadhi par jawaan baal, aur ek haath se sau kilo se zyada ke mareez ko aasani se karwat badal sakta tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house main hall; Tengfei denies, Antai rebuts",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; Tengfei denies, Antai rebuts; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Phir bhi woh Wushou ke shareer se ubalti taaqat mehsoos kar sakta tha — mazboot kadam, safed daadhi par jawaan baal, aur ek haath se sau kilo se zyada ke mareez ko aasani se karwat badal sakta tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch168_s20",
+      "image_path": "scenes/ch168_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 277,
+      "end_sec": 293,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne thandi saans bhari, aas-paas ki hawa jamti si lagi — is waqt uske mann mein asal mein jawaab aa chuka tha",
+      "narration_hi": "Wu Antai ne thandi saans bhari, aas-paas ki hawa jamti si lagi — is waqt uske mann mein asal mein jawaab aa chuka tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house main hall; conclusion and summons",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; conclusion and summons; preserve the listed scene geography. establishing wide; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne thandi saans bhari, aas-paas ki hawa jamti si lagi — is waqt uske mann mein asal mein jawaab aa chuka tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch168_s21",
+      "image_path": "scenes/ch168_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 293,
+      "end_sec": 303,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne badbadaya — 'Wushou! Aakar mareez ko khoon ulti karwana ek baat hai, par tum mere pyaare pote par haath uthaane ki himmat kar gaye!'",
+      "narration_hi": "Wu Antai ne badbadaya — 'Wushou! Aakar mareez ko khoon ulti karwana ek baat hai, par tum mere pyaare pote par haath uthaane ki himmat kar gaye!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house main hall; conclusion and summons",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; conclusion and summons; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne badbadaya — 'Wushou! Aakar mareez ko khoon ulti karwana ek baat hai, par tum mere pyaare pote par haath uthaane ki himmat kar gaye!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch168_s22",
+      "image_path": "scenes/ch168_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 303,
+      "end_sec": 314,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Behtar hai woh tum na ho, warna aage-peeche ke purane hisaab ka chunna padega!'",
+      "narration_hi": "Wu Antai ne kaha — 'Behtar hai woh tum na ho, warna aage-peeche ke purane hisaab ka chunna padega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house main hall; conclusion and summons",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; conclusion and summons; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Behtar hai woh tum na ho, warna aage-peeche ke purane hisaab ka chunna padega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch168_s23",
+      "image_path": "scenes/ch168_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 314,
+      "end_sec": 322,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Inn anumaanon ko mann mein dabakar Wu Antai ne dhyaan wapas pote Wu Tengfei par lagaaya — woh buddha ho gaya tha par aankhein dhundli nahi hui thi; pote ne haath ke neeche kya kya kiya, woh saaf-saaf jaanta tha",
+      "narration_hi": "Inn anumaanon ko mann mein dabakar Wu Antai ne dhyaan wapas pote Wu Tengfei par lagaaya — woh buddha ho gaya tha par aankhein dhundli nahi hui thi; pote ne haath ke neeche kya kya kiya, woh saaf-saaf jaanta tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house main hall; conclusion and summons",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; conclusion and summons; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Inn anumaanon ko mann mein dabakar Wu Antai ne dhyaan wapas pote Wu Tengfei par lagaaya — woh buddha ho gaya tha par aankhein dhundli nahi hui thi; pote ne haath ke neeche kya kya kiya, woh saaf-saaf jaanta tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch168_s24",
+      "image_path": "scenes/ch168_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 322,
+      "end_sec": 338,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "wu_antai",
+        "wu_tengfei"
+      ],
+      "action": "Wu Antai ne patti-bandhe chehre wale Wu Tengfei ko haath se bulaya — 'Tengfei beta, idhar ek pal...' Wu Tengfei ne kaha — 'Dada ji, kya baat hai?'",
+      "narration_hi": "Wu Antai ne patti-bandhe chehre wale Wu Tengfei ko haath se bulaya — 'Tengfei beta, idhar ek pal...' Wu Tengfei ne kaha — 'Dada ji, kya baat hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house main hall; conclusion and summons",
+      "positions": {
+        "wu_antai": "left",
+        "wu_tengfei": "right"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "main hall"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house main hall; conclusion and summons; preserve the listed scene geography. detail insert; show only wu_antai, wu_tengfei; positions {\"wu_antai\": \"left\", \"wu_tengfei\": \"right\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details; wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['main hall']. Depict this narration wordlessly through expression and gaze: Wu Antai ne patti-bandhe chehre wale Wu Tengfei ko haath se bulaya — 'Tengfei beta, idhar ek pal...' Wu Tengfei ne kaha — 'Dada ji, kya baat hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch168_s25",
+      "image_path": "scenes/ch168_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 338,
+      "end_sec": 350,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Tengfei, tumne aajkal meri baat thodi dhyaan se nahi suni; tum Black Tiger Gang ke bahut kareeb jaa rahe ho'",
+      "narration_hi": "Wu Antai ne kaha — 'Tengfei, tumne aajkal meri baat thodi dhyaan se nahi suni; tum Black Tiger Gang ke bahut kareeb jaa rahe ho'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house hall side; Black Tiger warning",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; Black Tiger warning; preserve the listed scene geography. establishing wide; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Tengfei, tumne aajkal meri baat thodi dhyaan se nahi suni; tum Black Tiger Gang ke bahut kareeb jaa rahe ho'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch168_s26",
+      "image_path": "scenes/ch168_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 350,
+      "end_sec": 361,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Wu Tengfei muskuraya — 'Dadaji, humare beech bas kuch karobar ke lene-dene hain, aur kuch nahi'",
+      "narration_hi": "Wu Tengfei muskuraya — 'Dadaji, humare beech bas kuch karobar ke lene-dene hain, aur kuch nahi'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house hall side; Black Tiger warning",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; Black Tiger warning; preserve the listed scene geography. medium two-shot; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Tengfei muskuraya — 'Dadaji, humare beech bas kuch karobar ke lene-dene hain, aur kuch nahi'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch168_s27",
+      "image_path": "scenes/ch168_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 361,
+      "end_sec": 368,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Hai ya nahi, farq nahi padta; farq iska padta hai ki uske andar ka paani bahut gehra hai, mujhe darr hai tum sambhaal nahi paoge!'",
+      "narration_hi": "Wu Antai ne kaha — 'Hai ya nahi, farq nahi padta; farq iska padta hai ki uske andar ka paani bahut gehra hai, mujhe darr hai tum sambhaal nahi paoge!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house hall side; Black Tiger warning",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; Black Tiger warning; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Hai ya nahi, farq nahi padta; farq iska padta hai ki uske andar ka paani bahut gehra hai, mujhe darr hai tum sambhaal nahi paoge!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch168_s28",
+      "image_path": "scenes/ch168_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 368,
+      "end_sec": 380,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne Wu Tengfei ki chhupahat par ilzaam nahi lagaya, bas halke se uska kandha thaam kar gambhirta se kaha — 'Tengfei, mahatwaakanksha hona achhi baat hai, par khud ko usmein phansa mat lena'",
+      "narration_hi": "Wu Antai ne Wu Tengfei ki chhupahat par ilzaam nahi lagaya, bas halke se uska kandha thaam kar gambhirta se kaha — 'Tengfei, mahatwaakanksha hona achhi baat hai, par khud ko usmein phansa mat lena'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house hall side; Black Tiger warning",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; Black Tiger warning; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne Wu Tengfei ki chhupahat par ilzaam nahi lagaya, bas halke se uska kandha thaam kar gambhirta se kaha — 'Tengfei, mahatwaakanksha hona achhi baat hai, par khud ko usmein phansa mat lena'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch168_s29",
+      "image_path": "scenes/ch168_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 380,
+      "end_sec": 394,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Woh Gao Li mar gaya hai na? Mujhe parwah nahi woh tumhari wajah se mara ya bas sanyog se; bas uski baat aage mat khanghalna, warna aag mein haath daaloge'",
+      "narration_hi": "Wu Antai ne kaha — 'Woh Gao Li mar gaya hai na? Mujhe parwah nahi woh tumhari wajah se mara ya bas sanyog se; bas uski baat aage mat khanghalna, warna aag mein haath daaloge'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house hall side; Black Tiger warning",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; Black Tiger warning; preserve the listed scene geography. detail insert; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Woh Gao Li mar gaya hai na? Mujhe parwah nahi woh tumhari wajah se mara ya bas sanyog se; bas uski baat aage mat khanghalna, warna aag mein haath daaloge'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch168_s30",
+      "image_path": "scenes/ch168_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 394,
+      "end_sec": 408,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Ab tumhare liye sabse zaroori hai ghar mein group sambhaalna, phir socho tumhare papa ko is musibat se kaise paar lagayein'",
+      "narration_hi": "Wu Antai ne kaha — 'Ab tumhare liye sabse zaroori hai ghar mein group sambhaalna, phir socho tumhare papa ko is musibat se kaise paar lagayein'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house hall side; priorities and peace offer",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; priorities and peace offer; preserve the listed scene geography. establishing wide; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Ab tumhare liye sabse zaroori hai ghar mein group sambhaalna, phir socho tumhare papa ko is musibat se kaise paar lagayein'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch168_s31",
+      "image_path": "scenes/ch168_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 408,
+      "end_sec": 419,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne lambi saans li — 'Haah, sach mein woh maahir hai! Log kehte hain ek din ka samay do, sach mein ek din de diya — par ek din mein ho bhi kya sakta hai?'",
+      "narration_hi": "Wu Antai ne lambi saans li — 'Haah, sach mein woh maahir hai! Log kehte hain ek din ka samay do, sach mein ek din de diya — par ek din mein ho bhi kya sakta hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house hall side; priorities and peace offer",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; priorities and peace offer; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne lambi saans li — 'Haah, sach mein woh maahir hai! Log kehte hain ek din ka samay do, sach mein ek din de diya — par ek din mein ho bhi kya sakta hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch168_s32",
+      "image_path": "scenes/ch168_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 419,
+      "end_sec": 434,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Tengfei, tum dono hum-umr ho, baatein honi chahiye; socho hum us Su saheb se dushmani ko dosti mein kaise badlein!'",
+      "narration_hi": "Wu Antai ne kaha — 'Tengfei, tum dono hum-umr ho, baatein honi chahiye; socho hum us Su saheb se dushmani ko dosti mein kaise badlein!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house hall side; priorities and peace offer",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; priorities and peace offer; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Tengfei, tum dono hum-umr ho, baatein honi chahiye; socho hum us Su saheb se dushmani ko dosti mein kaise badlein!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch168_s33",
+      "image_path": "scenes/ch168_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 434,
+      "end_sec": 445,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Papa ke ilaaj ke liye kisi ko bulana — Wu Tengfei is baat par raazi tha",
+      "narration_hi": "Papa ke ilaaj ke liye kisi ko bulana — Wu Tengfei is baat par raazi tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house hall side; priorities and peace offer",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; priorities and peace offer; preserve the listed scene geography. over-the-shoulder; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Papa ke ilaaj ke liye kisi ko bulana — Wu Tengfei is baat par raazi tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch168_s34",
+      "image_path": "scenes/ch168_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 445,
+      "end_sec": 452,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Par Gao Li ki talaash chhodna uske liye namumkin tha — Gao Li uska pehla kaabil saathi tha, woh poore Black Tiger Gang ka parda-peeche wala boss tha; pehle woh jisse bhi takraata mauka uske kabu mein rehta tha, woh koi badlaav hargiz bardasht nahi karega",
+      "narration_hi": "Par Gao Li ki talaash chhodna uske liye namumkin tha — Gao Li uska pehla kaabil saathi tha, woh poore Black Tiger Gang ka parda-peeche wala boss tha; pehle woh jisse bhi takraata mauka uske kabu mein rehta tha, woh koi badlaav hargiz bardasht nahi karega",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house hall side; priorities and peace offer",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; priorities and peace offer; preserve the listed scene geography. detail insert; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Par Gao Li ki talaash chhodna uske liye namumkin tha — Gao Li uska pehla kaabil saathi tha, woh poore Black Tiger Gang ka parda-peeche wala boss tha; pehle woh jisse bhi takraata mauka uske kabu mein rehta tha, woh koi badlaav hargiz bardasht nahi karega. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch168_s35",
+      "image_path": "scenes/ch168_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 452,
+      "end_sec": 471,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Aur itni der jaanch ke baad, bas yun chhod dena namumkin tha — woh peeche nahi hat sakta tha",
+      "narration_hi": "Aur itni der jaanch ke baad, bas yun chhod dena namumkin tha — woh peeche nahi hat sakta tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Wu house hall side; the ultimatum",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; the ultimatum; preserve the listed scene geography. establishing wide; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Aur itni der jaanch ke baad, bas yun chhod dena namumkin tha — woh peeche nahi hat sakta tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch168_s36",
+      "image_path": "scenes/ch168_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 471,
+      "end_sec": 479,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Par adrak buddha hi teekha hota hai — Wu Antai ne ek nazar mein apne pote ke mann ki baat bhaamp li",
+      "narration_hi": "Par adrak buddha hi teekha hota hai — Wu Antai ne ek nazar mein apne pote ke mann ki baat bhaamp li",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Wu house hall side; the ultimatum",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; the ultimatum; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Par adrak buddha hi teekha hota hai — Wu Antai ne ek nazar mein apne pote ke mann ki baat bhaamp li. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch168_s37",
+      "image_path": "scenes/ch168_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 479,
+      "end_sec": 488,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Tengfei beta! Insaan ki zindagi mein chunaav zyada nahi hote; agar galat chuna, toh poori zindagi barbaad!'",
+      "narration_hi": "Wu Antai ne kaha — 'Tengfei beta! Insaan ki zindagi mein chunaav zyada nahi hote; agar galat chuna, toh poori zindagi barbaad!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Wu house hall side; the ultimatum",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; the ultimatum; preserve the listed scene geography. close reaction; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Tengfei beta! Insaan ki zindagi mein chunaav zyada nahi hote; agar galat chuna, toh poori zindagi barbaad!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch168_s38",
+      "image_path": "scenes/ch168_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 488,
+      "end_sec": 497,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne kaha — 'Agar tum ab bhi andhaara na samjho, toh mujhe majboor hokar tumhare videsh wale bade bhai par dhyaan dena padega!'",
+      "narration_hi": "Wu Antai ne kaha — 'Agar tum ab bhi andhaara na samjho, toh mujhe majboor hokar tumhare videsh wale bade bhai par dhyaan dena padega!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Wu house hall side; the ultimatum",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; the ultimatum; preserve the listed scene geography. over-the-shoulder; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Antai ne kaha — 'Agar tum ab bhi andhaara na samjho, toh mujhe majboor hokar tumhare videsh wale bade bhai par dhyaan dena padega!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch168_s39",
+      "image_path": "scenes/ch168_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 497,
+      "end_sec": 508,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Wu Tengfei ka chehra jam gaya — woh samajh gaya ye dadaji ki taraf se chetaavni hai, aur ab use kya chunaav karna hai ye bhi woh jaanta tha",
+      "narration_hi": "Wu Tengfei ka chehra jam gaya — woh samajh gaya ye dadaji ki taraf se chetaavni hai, aur ab use kya chunaav karna hai ye bhi woh jaanta tha",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Wu house hall side; the ultimatum",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "armchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Wu house hall side; the ultimatum; preserve the listed scene geography. detail insert; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['armchair']. Depict this narration wordlessly through expression and gaze: Wu Tengfei ka chehra jam gaya — woh samajh gaya ye dadaji ki taraf se chetaavni hai, aur ab use kya chunaav karna hai ye bhi woh jaanta tha. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch168_s40",
+      "image_path": "scenes/ch168_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 508,
+      "end_sec": 520,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "action": "Wu Tengfei ne kaha — 'Ji dadaji, main shaanti se rahunga, aur main papa ke liye us Su saheb ko bhi bula laaunga!'",
+      "narration_hi": "Wu Tengfei ne kaha — 'Ji dadaji, main shaanti se rahunga, aur main papa ke liye us Su saheb ko bhi bula laaunga!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Su house living room evening; missing people",
+      "positions": {
+        "wu_tengfei": "center"
+      },
+      "outfits": {
+        "wu_tengfei": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; missing people; preserve the listed scene geography. establishing wide; show only wu_tengfei; positions {\"wu_tengfei\": \"center\"}. Identity/wardrobe locks: wu_tengfei: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Wu Tengfei ne kaha — 'Ji dadaji, main shaanti se rahunga, aur main papa ke liye us Su saheb ko bhi bula laaunga!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch168_s41",
+      "image_path": "scenes/ch168_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 520,
+      "end_sec": 530,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "action": "Wu Antai ne santosh se sir hilaya — 'Hmm, jao, par jaldi karo, tumhare papa shayad zyada der aur nahi tik paayenge!'",
+      "narration_hi": "Wu Antai ne santosh se sir hilaya — 'Hmm, jao, par jaldi karo, tumhare papa shayad zyada der aur nahi tik paayenge!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su house living room evening; missing people",
+      "positions": {
+        "wu_antai": "center"
+      },
+      "outfits": {
+        "wu_antai": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; missing people; preserve the listed scene geography. medium two-shot; show only wu_antai; positions {\"wu_antai\": \"center\"}. Identity/wardrobe locks: wu_antai: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Wu Antai ne santosh se sir hilaya — 'Hmm, jao, par jaldi karo, tumhare papa shayad zyada der aur nahi tik paayenge!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch168_s42",
+      "image_path": "scenes/ch168_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 530,
+      "end_sec": 539,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "Us shaam Su ghar mein Qin Xinlan ne poocha — 'Old Su, tumne dekha hai ghar mein kuch kami hai?' Su Qiming ne kaha — 'Kya kami hai?'",
+      "narration_hi": "Us shaam Su ghar mein Qin Xinlan ne poocha — 'Old Su, tumne dekha hai ghar mein kuch kami hai?' Su Qiming ne kaha — 'Kya kami hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Su house living room evening; missing people",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; missing people; preserve the listed scene geography. close reaction; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Us shaam Su ghar mein Qin Xinlan ne poocha — 'Old Su, tumne dekha hai ghar mein kuch kami hai?' Su Qiming ne kaha — 'Kya kami hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch168_s43",
+      "image_path": "scenes/ch168_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 539,
+      "end_sec": 551,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Matlab, kuch logon ki kami — kuch log jo bahut din se wapas nahi aaye?'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Matlab, kuch logon ki kami — kuch log jo bahut din se wapas nahi aaye?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house living room evening; missing people",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; missing people; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Matlab, kuch logon ki kami — kuch log jo bahut din se wapas nahi aaye?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch168_s44",
+      "image_path": "scenes/ch168_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 551,
+      "end_sec": 560,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Tum badi beti aur paanchvi behen ki baat karti ho? Woh dono ab humare Su parivaar ki nahi rahin, phir wapas kyun aayengi!'",
+      "narration_hi": "Su Qiming ne kaha — 'Tum badi beti aur paanchvi behen ki baat karti ho? Woh dono ab humare Su parivaar ki nahi rahin, phir wapas kyun aayengi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Su house living room evening; missing people",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; missing people; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Tum badi beti aur paanchvi behen ki baat karti ho? Woh dono ab humare Su parivaar ki nahi rahin, phir wapas kyun aayengi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch168_s45",
+      "image_path": "scenes/ch168_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 560,
+      "end_sec": 572,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Nahi, main dusri aur chauthi behen ki baat kar rahi hoon, woh bahut din se wapas nahi aayi hain!'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Nahi, main dusri aur chauthi behen ki baat kar rahi hoon, woh bahut din se wapas nahi aayi hain!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "establishing wide",
+      "geography": "Su house living room evening; Wanqing suspicion",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; Wanqing suspicion; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Nahi, main dusri aur chauthi behen ki baat kar rahi hoon, woh bahut din se wapas nahi aayi hain!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch168_s46",
+      "image_path": "scenes/ch168_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 572,
+      "end_sec": 582,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming chonk gaya — aajkal kaam zyada the, ghar ke chhote kaam bhi aur company ke bade kaam bhi, sach mein dhyaan nahi diya tha; ab sochne par, dono asal mein bahut din se nahi dikhi thi",
+      "narration_hi": "Su Qiming chonk gaya — aajkal kaam zyada the, ghar ke chhote kaam bhi aur company ke bade kaam bhi, sach mein dhyaan nahi diya tha; ab sochne par, dono asal mein bahut din se nahi dikhi thi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "medium two-shot",
+      "geography": "Su house living room evening; Wanqing suspicion",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; Wanqing suspicion; preserve the listed scene geography. medium two-shot; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Su Qiming chonk gaya — aajkal kaam zyada the, ghar ke chhote kaam bhi aur company ke bade kaam bhi, sach mein dhyaan nahi diya tha; ab sochne par, dono asal mein bahut din se nahi dikhi thi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch168_s47",
+      "image_path": "scenes/ch168_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 582,
+      "end_sec": 598,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne bhauhein sikokar kaha — 'Sach mein kuch samay se nahi dekha, par un dono ka kaam vyast hai, wapas na aana ismein ajeeb kya hai?'",
+      "narration_hi": "Su Qiming ne bhauhein sikokar kaha — 'Sach mein kuch samay se nahi dekha, par un dono ka kaam vyast hai, wapas na aana ismein ajeeb kya hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "close reaction",
+      "geography": "Su house living room evening; Wanqing suspicion",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; Wanqing suspicion; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Su Qiming ne bhauhein sikokar kaha — 'Sach mein kuch samay se nahi dekha, par un dono ka kaam vyast hai, wapas na aana ismein ajeeb kya hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch168_s48",
+      "image_path": "scenes/ch168_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 598,
+      "end_sec": 610,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne paani ka gilaas uthaaya, munh tak paani le jaate hue bhi nazar saamne khaali ghoorti rahi, dil mein halki si buri aashanka ubhari — 'Baat toh sahi hai, chauthi behen aajkal nayi album aur tour mein vyast hai, na aana theek hai; par dusri kyun nahi aati?'",
+      "narration_hi": "Qin Xinlan ne paani ka gilaas uthaaya, munh tak paani le jaate hue bhi nazar saamne khaali ghoorti rahi, dil mein halki si buri aashanka ubhari — 'Baat toh sahi hai, chauthi behen aajkal nayi album aur tour mein vyast hai, na aana theek hai; par dusri kyun nahi aati?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house living room evening; Wanqing suspicion",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; Wanqing suspicion; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne paani ka gilaas uthaaya, munh tak paani le jaate hue bhi nazar saamne khaali ghoorti rahi, dil mein halki si buri aashanka ubhari — 'Baat toh sahi hai, chauthi behen aajkal nayi album aur tour mein vyast hai, na aana theek hai; par dusri kyun nahi aati?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch168_s49",
+      "image_path": "scenes/ch168_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 610,
+      "end_sec": 630,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Woh aam taur par jaldi ghar aati hai, par inn kai dinon se uska chehra hi nahi dekha; main abhi uske kamre gayi thi, uske aksar pehne kapde saare gaayab hain' — dil dhad se ruk gaya, Qin Xinlan ne gilaas rakha, bechain hokar bagal baithe Su Qiming ko dekha aur kamzor awaaz mein kaha — 'Old Su, tum kaho... Wanqing kahin bhaag toh nahi gayi?'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Woh aam taur par jaldi ghar aati hai, par inn kai dinon se uska chehra hi nahi dekha; main abhi uske kamre gayi thi, uske aksar pehne kapde saare gaayab hain' — dil dhad se ruk gaya, Qin Xinlan ne gilaas rakha, bechain hokar bagal baithe Su Qiming ko dekha aur kamzor awaaz mein kaha — 'Old Su, tum kaho... Wanqing kahin bhaag toh nahi gayi?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415031_2.html",
+      "camera": "detail insert",
+      "geography": "Su house living room evening; Wanqing suspicion",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "sofa",
+        "water glass"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room evening; Wanqing suspicion; preserve the listed scene geography. detail insert; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['sofa', 'water glass']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Woh aam taur par jaldi ghar aati hai, par inn kai dinon se uska chehra hi nahi dekha; main abhi uske kamre gayi thi, uske aksar pehne kapde saare gaayab hain' — dil dhad se ruk gaya, Qin Xinlan ne gilaas rakha, bechain hokar bagal baithe Su Qiming ko dekha aur kamzor awaaz mein kaha — 'Old Su, tum kaho... Wanqing kahin bhaag toh nahi gayi?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch168_s50",
+      "image_path": "scenes/ch168_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 630,
+      "end_sec": 659,
+      "target_duration_sec": 29
+    }
+  ]
+}

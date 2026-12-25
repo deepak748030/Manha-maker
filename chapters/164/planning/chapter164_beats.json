@@ -1,0 +1,1678 @@
+{
+  "chapter": 164,
+  "title": "Xinrou Ki Nek-Niyati",
+  "source": [
+    "https://www.shuhaige.net/362440/125415024.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415024.html",
+  "design": "Wushou returns to check on Su Wen and finds him still wheelchair-bound despite the medicine. Qiming swears they feed him four doses a day and the third daughter brews it herself; Wushou blames the electroshock for blocking absorption and doubles the dose, demanding a healthy Su Wen within a month plus a nutrition chef. Xinlan clutches the prescription like treasure. Then the scene shifts: Su Wen's panda eyes, Xinrou serving the medicine, Su Wen sipping it like tea. Side effects gnaw at him — nightly leakage worsening, stomach trouble — but he drinks on to reclaim his old self. Their talk turns to the sisters who left and his vow to make the Su family Jiangcheng's first. Then the sounds start, the stench fills the room, Xinrou refuses to handle it privately and shouts for the parents — Su Wen covers his face and laughs madly at the sky.",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 470,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou kai din baad Su ghar wapas aaya, sirf Su Wen ki haalat dekhne",
+      "narration_hi": "Wushou kai din baad Su ghar wapas aaya, sirf Su Wen ki haalat dekhne",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Su house living room; Wushou returns",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "tea set"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; Wushou returns; preserve the listed scene geography. establishing wide; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'tea set']. Depict this narration wordlessly through expression and gaze: Wushou kai din baad Su ghar wapas aaya, sirf Su Wen ki haalat dekhne. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch164_s01",
+      "image_path": "scenes/ch164_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 6,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Wushou ke hisaab se Su Wen ko kam se kam chalna chahiye tha, par woh ab bhi wheelchair par tha, sirf baahen thodi chusti thi",
+      "narration_hi": "Wushou ke hisaab se Su Wen ko kam se kam chalna chahiye tha, par woh ab bhi wheelchair par tha, sirf baahen thodi chusti thi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Su house living room; Wushou returns",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "tea set"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; Wushou returns; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'tea set']. Depict this narration wordlessly through expression and gaze: Wushou ke hisaab se Su Wen ko kam se kam chalna chahiye tha, par woh ab bhi wheelchair par tha, sirf baahen thodi chusti thi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch164_s02",
+      "image_path": "scenes/ch164_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 6,
+      "end_sec": 17,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ka chehra gambhir ho gaya — 'Kya hua? Tumne meri baat dhyaan se dawai di bhi?'",
+      "narration_hi": "Wushou ka chehra gambhir ho gaya — 'Kya hua? Tumne meri baat dhyaan se dawai di bhi?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Su house living room; Wushou returns",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "tea set"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; Wushou returns; preserve the listed scene geography. close reaction; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'tea set']. Depict this narration wordlessly through expression and gaze: Wushou ka chehra gambhir ho gaya — 'Kya hua? Tumne meri baat dhyaan se dawai di bhi?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch164_s03",
+      "image_path": "scenes/ch164_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 17,
+      "end_sec": 24,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne muskurakar kaha — 'Bilkul Master, hum toh din mein chaar baar dawai dete hain, par woh aapki ummeed jaisi raftaar se theek nahi ho raha'",
+      "narration_hi": "Su Qiming ne muskurakar kaha — 'Bilkul Master, hum toh din mein chaar baar dawai dete hain, par woh aapki ummeed jaisi raftaar se theek nahi ho raha'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house living room; Wushou returns",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "wheelchair",
+        "tea set"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; Wushou returns; preserve the listed scene geography. over-the-shoulder; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['wheelchair', 'tea set']. Depict this narration wordlessly through expression and gaze: Su Qiming ne muskurakar kaha — 'Bilkul Master, hum toh din mein chaar baar dawai dete hain, par woh aapki ummeed jaisi raftaar se theek nahi ho raha'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch164_s04",
+      "image_path": "scenes/ch164_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 24,
+      "end_sec": 36,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ne poocha — 'Sach mein? Kahin aalsi toh nahi ho?'",
+      "narration_hi": "Wushou ne poocha — 'Sach mein? Kahin aalsi toh nahi ho?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Su house living room; Wushou returns",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "tea set"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; Wushou returns; preserve the listed scene geography. detail insert; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'tea set']. Depict this narration wordlessly through expression and gaze: Wushou ne poocha — 'Sach mein? Kahin aalsi toh nahi ho?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch164_s05",
+      "image_path": "scenes/ch164_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 36,
+      "end_sec": 41,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Master, woh mera beta hai! Uske ilaaj mein main kaise aalsi ho sakta hoon? Aur ye dawai meri teesri beti khud banati hai, koi galti nahi ho sakti'",
+      "narration_hi": "Su Qiming ne kaha — 'Master, woh mera beta hai! Uske ilaaj mein main kaise aalsi ho sakta hoon? Aur ye dawai meri teesri beti khud banati hai, koi galti nahi ho sakti'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Su house living room; the electroshock blame",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "wheelchair",
+        "prescription"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; the electroshock blame; preserve the listed scene geography. establishing wide; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['wheelchair', 'prescription']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Master, woh mera beta hai! Uske ilaaj mein main kaise aalsi ho sakta hoon? Aur ye dawai meri teesri beti khud banati hai, koi galti nahi ho sakti'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch164_s06",
+      "image_path": "scenes/ch164_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 41,
+      "end_sec": 55,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ne socha — Su Wen ne bataya tha is ghar mein sirf teesri behen uske liye sachche dil se hai, toh dawai ki galti nahi",
+      "narration_hi": "Wushou ne socha — Su Wen ne bataya tha is ghar mein sirf teesri behen uske liye sachche dil se hai, toh dawai ki galti nahi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Su house living room; the electroshock blame",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "prescription"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; the electroshock blame; preserve the listed scene geography. medium two-shot; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'prescription']. Depict this narration wordlessly through expression and gaze: Wushou ne socha — Su Wen ne bataya tha is ghar mein sirf teesri behen uske liye sachche dil se hai, toh dawai ki galti nahi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch164_s07",
+      "image_path": "scenes/ch164_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 55,
+      "end_sec": 66,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ne poocha — 'Koi aur baat hui hai aajkal?'",
+      "narration_hi": "Wushou ne poocha — 'Koi aur baat hui hai aajkal?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Su house living room; the electroshock blame",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "prescription"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; the electroshock blame; preserve the listed scene geography. close reaction; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'prescription']. Depict this narration wordlessly through expression and gaze: Wushou ne poocha — 'Koi aur baat hui hai aajkal?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch164_s08",
+      "image_path": "scenes/ch164_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 66,
+      "end_sec": 71,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Pagalpan wali baat? Aapke kehne par jab woh pagal hota hai hum use bijli dete hain, ab woh normal ho gaya hai'",
+      "narration_hi": "Su Qiming ne kaha — 'Pagalpan wali baat? Aapke kehne par jab woh pagal hota hai hum use bijli dete hain, ab woh normal ho gaya hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house living room; the electroshock blame",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "wheelchair",
+        "prescription"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; the electroshock blame; preserve the listed scene geography. over-the-shoulder; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['wheelchair', 'prescription']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Pagalpan wali baat? Aapke kehne par jab woh pagal hota hai hum use bijli dete hain, ab woh normal ho gaya hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch164_s09",
+      "image_path": "scenes/ch164_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 71,
+      "end_sec": 82,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ne sir hilakar badbadaya — 'Lagta hai ye bijli hi wajah hai, shareer bechain hoga toh dawai absorb nahi hogi, asar bhi nahi hoga'",
+      "narration_hi": "Wushou ne sir hilakar badbadaya — 'Lagta hai ye bijli hi wajah hai, shareer bechain hoga toh dawai absorb nahi hogi, asar bhi nahi hoga'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Su house living room; the electroshock blame",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "prescription"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; the electroshock blame; preserve the listed scene geography. detail insert; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'prescription']. Depict this narration wordlessly through expression and gaze: Wushou ne sir hilakar badbadaya — 'Lagta hai ye bijli hi wajah hai, shareer bechain hoga toh dawai absorb nahi hogi, asar bhi nahi hoga'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch164_s10",
+      "image_path": "scenes/ch164_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 82,
+      "end_sec": 93,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ne kaha — 'Main dawai ki matra dugni kar deta hoon, ek mahine ke andar mujhe ek sehatmand Su Wen chahiye, aur khana bhi zyada khilao, dekho kitna patla ho gaya hai!'",
+      "narration_hi": "Wushou ne kaha — 'Main dawai ki matra dugni kar deta hoon, ek mahine ke andar mujhe ek sehatmand Su Wen chahiye, aur khana bhi zyada khilao, dekho kitna patla ho gaya hai!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Su house living room; dose doubled",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "prescription",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dose doubled; preserve the listed scene geography. establishing wide; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['prescription', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Wushou ne kaha — 'Main dawai ki matra dugni kar deta hoon, ek mahine ke andar mujhe ek sehatmand Su Wen chahiye, aur khana bhi zyada khilao, dekho kitna patla ho gaya hai!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch164_s11",
+      "image_path": "scenes/ch164_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 93,
+      "end_sec": 107,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Ji ji... Master!'",
+      "narration_hi": "Su Qiming ne kaha — 'Ji ji... Master!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Su house living room; dose doubled",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "prescription",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dose doubled; preserve the listed scene geography. medium two-shot; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['prescription', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Ji ji... Master!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch164_s12",
+      "image_path": "scenes/ch164_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 107,
+      "end_sec": 111,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "wushou_daoshi",
+        "su_qiming"
+      ],
+      "action": "Wushou ne kaha — 'Main chalta hoon, koi dikkat ho toh sampark karna...' aur Su Qiming ne kaha — 'Master, dhyaan se jaiye!'",
+      "narration_hi": "Wushou ne kaha — 'Main chalta hoon, koi dikkat ho toh sampark karna...' aur Su Qiming ne kaha — 'Master, dhyaan se jaiye!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Su house living room; dose doubled",
+      "positions": {
+        "wushou_daoshi": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "prescription",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dose doubled; preserve the listed scene geography. close reaction; show only wushou_daoshi, su_qiming; positions {\"wushou_daoshi\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['prescription', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Wushou ne kaha — 'Main chalta hoon, koi dikkat ho toh sampark karna...' aur Su Qiming ne kaha — 'Master, dhyaan se jaiye!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch164_s13",
+      "image_path": "scenes/ch164_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 111,
+      "end_sec": 121,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne dawai ka parcha khazane ki tarah pakda, chehre par khushi — 'Old Su dekho, Master ne phir madad ki, is baar beta aur jaldi theek hoga!'",
+      "narration_hi": "Qin Xinlan ne dawai ka parcha khazane ki tarah pakda, chehre par khushi — 'Old Su dekho, Master ne phir madad ki, is baar beta aur jaldi theek hoga!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house living room; dose doubled",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "prescription",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dose doubled; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['prescription', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne dawai ka parcha khazane ki tarah pakda, chehre par khushi — 'Old Su dekho, Master ne phir madad ki, is baar beta aur jaldi theek hoga!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch164_s14",
+      "image_path": "scenes/ch164_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 121,
+      "end_sec": 133,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Sirf theek hona nahi, buniyadi sehat bhi banani hai, khaali time mein poshan wale khane ka chef dhoondho, Xiaowen ko poshan do, woh patla ho gaya hai, dekho woh kaale ghere...'",
+      "narration_hi": "Su Qiming ne kaha — 'Sirf theek hona nahi, buniyadi sehat bhi banani hai, khaali time mein poshan wale khane ka chef dhoondho, Xiaowen ko poshan do, woh patla ho gaya hai, dekho woh kaale ghere...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Su house living room; dose doubled",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "prescription",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dose doubled; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['prescription', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Sirf theek hona nahi, buniyadi sehat bhi banani hai, khaali time mein poshan wale khane ka chef dhoondho, Xiaowen ko poshan do, woh patla ho gaya hai, dekho woh kaale ghere...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch164_s15",
+      "image_path": "scenes/ch164_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 133,
+      "end_sec": 148,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan chaunk gayi — 'Old Su, mera veham hai ya Xiaowen ki rooh in do dinon mein aur kharab ho gayi hai?'",
+      "narration_hi": "Qin Xinlan chaunk gayi — 'Old Su, mera veham hai ya Xiaowen ki rooh in do dinon mein aur kharab ho gayi hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Su house living room; dark circles",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine pot"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dark circles; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine pot']. Depict this narration wordlessly through expression and gaze: Qin Xinlan chaunk gayi — 'Old Su, mera veham hai ya Xiaowen ki rooh in do dinon mein aur kharab ho gayi hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch164_s16",
+      "image_path": "scenes/ch164_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 148,
+      "end_sec": 158,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne kaha — 'Hmm, lagta toh hai. Teesri beti se kaho aur tonik kharid le'",
+      "narration_hi": "Su Qiming ne kaha — 'Hmm, lagta toh hai. Teesri beti se kaho aur tonik kharid le'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Su house living room; dark circles",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "wheelchair",
+        "medicine pot"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dark circles; preserve the listed scene geography. medium two-shot; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['wheelchair', 'medicine pot']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kaha — 'Hmm, lagta toh hai. Teesri beti se kaho aur tonik kharid le'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch164_s17",
+      "image_path": "scenes/ch164_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 158,
+      "end_sec": 165,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Tabhi Su Xinrou rasoi se dawai ka bartan lekar aayi — 'Maa, Papa, aaj ki dawai taiyaar hai'",
+      "narration_hi": "Tabhi Su Xinrou rasoi se dawai ka bartan lekar aayi — 'Maa, Papa, aaj ki dawai taiyaar hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Su house living room; dark circles",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "wheelchair",
+        "medicine pot"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dark circles; preserve the listed scene geography. close reaction; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['wheelchair', 'medicine pot']. Depict this narration wordlessly through expression and gaze: Tabhi Su Xinrou rasoi se dawai ka bartan lekar aayi — 'Maa, Papa, aaj ki dawai taiyaar hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch164_s18",
+      "image_path": "scenes/ch164_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 165,
+      "end_sec": 173,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming ne sir hilaya — 'Haan, jao, Xiaowen ko jaldi dawai pila do, is dauran tumne mehnat bhi ki hai'",
+      "narration_hi": "Su Qiming ne sir hilaya — 'Haan, jao, Xiaowen ko jaldi dawai pila do, is dauran tumne mehnat bhi ki hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Su house living room; dark circles",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "wheelchair",
+        "medicine pot"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dark circles; preserve the listed scene geography. over-the-shoulder; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['wheelchair', 'medicine pot']. Depict this narration wordlessly through expression and gaze: Su Qiming ne sir hilaya — 'Haan, jao, Xiaowen ko jaldi dawai pila do, is dauran tumne mehnat bhi ki hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch164_s19",
+      "image_path": "scenes/ch164_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 173,
+      "end_sec": 182,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne kaha — 'Koi baat nahi, jab tak chhota bhai theek ho jaaye, meri mehnat keemat rakhti hai'",
+      "narration_hi": "Su Xinrou ne kaha — 'Koi baat nahi, jab tak chhota bhai theek ho jaaye, meri mehnat keemat rakhti hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Su house living room; dark circles",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "wheelchair",
+        "medicine pot"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Su house living room; dark circles; preserve the listed scene geography. detail insert; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['wheelchair', 'medicine pot']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne kaha — 'Koi baat nahi, jab tak chhota bhai theek ho jaaye, meri mehnat keemat rakhti hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch164_s20",
+      "image_path": "scenes/ch164_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 182,
+      "end_sec": 191,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xinrou",
+        "su_wen"
+      ],
+      "action": "Su Xinrou ne dawai bade katore mein daali aur khidki ke paas baithe Su Wen ke paas le aayi",
+      "narration_hi": "Su Xinrou ne dawai bade katore mein daali aur khidki ke paas baithe Su Wen ke paas le aayi",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Window side; medicine served",
+      "positions": {
+        "su_xinrou": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; medicine served; preserve the listed scene geography. establishing wide; show only su_xinrou, su_wen; positions {\"su_xinrou\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne dawai bade katore mein daali aur khidki ke paas baithe Su Wen ke paas le aayi. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch164_s21",
+      "image_path": "scenes/ch164_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 191,
+      "end_sec": 199,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne teesri behen ko dekhkar bina kuch kahe katora le liya, chai ki tarah dheere-dheere peene laga",
+      "narration_hi": "Su Wen ne teesri behen ko dekhkar bina kuch kahe katora le liya, chai ki tarah dheere-dheere peene laga",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Window side; medicine served",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; medicine served; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne teesri behen ko dekhkar bina kuch kahe katora le liya, chai ki tarah dheere-dheere peene laga. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch164_s22",
+      "image_path": "scenes/ch164_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 199,
+      "end_sec": 207,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne pyaar se kaha — 'Xiaowen jaldi mat karo, thandi karke peena, koi jaldi nahi'",
+      "narration_hi": "Su Xinrou ne pyaar se kaha — 'Xiaowen jaldi mat karo, thandi karke peena, koi jaldi nahi'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Window side; medicine served",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; medicine served; preserve the listed scene geography. close reaction; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne pyaar se kaha — 'Xiaowen jaldi mat karo, thandi karke peena, koi jaldi nahi'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch164_s23",
+      "image_path": "scenes/ch164_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 207,
+      "end_sec": 214,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Koi baat nahi, garam nahi hai!'",
+      "narration_hi": "Su Wen ne kaha — 'Koi baat nahi, garam nahi hai!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Window side; medicine served",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; medicine served; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Koi baat nahi, garam nahi hai!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch164_s24",
+      "image_path": "scenes/ch164_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 214,
+      "end_sec": 219,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne kaha — 'Haan, Xiaowen bahut samajhdar hai, par ise saaf karke peena hi hai'",
+      "narration_hi": "Su Xinrou ne kaha — 'Haan, Xiaowen bahut samajhdar hai, par ise saaf karke peena hi hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Window side; medicine served",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; medicine served; preserve the listed scene geography. detail insert; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne kaha — 'Haan, Xiaowen bahut samajhdar hai, par ise saaf karke peena hi hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch164_s25",
+      "image_path": "scenes/ch164_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 219,
+      "end_sec": 226,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Fikr mat karo teesri behen'",
+      "narration_hi": "Su Wen ne kaha — 'Fikr mat karo teesri behen'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Window side; side effects",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; side effects; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Fikr mat karo teesri behen'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch164_s26",
+      "image_path": "scenes/ch164_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 226,
+      "end_sec": 231,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Par aajkal kuch gadbad hai — shayad dawai ka side effect, har aadhi raat 'taakat bahar nikalti hai', pehle do din mein ek baar, ab raat bhar kai baar",
+      "narration_hi": "Par aajkal kuch gadbad hai — shayad dawai ka side effect, har aadhi raat 'taakat bahar nikalti hai', pehle do din mein ek baar, ab raat bhar kai baar",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Window side; side effects",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; side effects; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Par aajkal kuch gadbad hai — shayad dawai ka side effect, har aadhi raat 'taakat bahar nikalti hai', pehle do din mein ek baar, ab raat bhar kai baar. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch164_s27",
+      "image_path": "scenes/ch164_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 231,
+      "end_sec": 243,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen dukhi ho gaya, pet bhi aajkal bechain hai, par dawai itni asardar hai ki bechaini mein bhi peeni padegi, purani sehat wapas laane ke liye",
+      "narration_hi": "Su Wen dukhi ho gaya, pet bhi aajkal bechain hai, par dawai itni asardar hai ki bechaini mein bhi peeni padegi, purani sehat wapas laane ke liye",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Window side; side effects",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; side effects; preserve the listed scene geography. close reaction; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen dukhi ho gaya, pet bhi aajkal bechain hai, par dawai itni asardar hai ki bechaini mein bhi peeni padegi, purani sehat wapas laane ke liye. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch164_s28",
+      "image_path": "scenes/ch164_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 243,
+      "end_sec": 254,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Purani baat mat karo, pehle woh mujhe bhav nahi deti thi, ab woh mujh tak nahi pahunch sakti, mujhe unki maanyata nahi chahiye'",
+      "narration_hi": "Su Wen ne kaha — 'Purani baat mat karo, pehle woh mujhe bhav nahi deti thi, ab woh mujh tak nahi pahunch sakti, mujhe unki maanyata nahi chahiye'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Window side; side effects",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; side effects; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Purani baat mat karo, pehle woh mujhe bhav nahi deti thi, ab woh mujh tak nahi pahunch sakti, mujhe unki maanyata nahi chahiye'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch164_s29",
+      "image_path": "scenes/ch164_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 254,
+      "end_sec": 266,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne kaha — 'Tum sahi ho, tum khud ho, dusron ki nazar ki parwah mat karo, bas afsos hai agar woh yahan hoti toh sab saath kitna achha hota'",
+      "narration_hi": "Su Xinrou ne kaha — 'Tum sahi ho, tum khud ho, dusron ki nazar ki parwah mat karo, bas afsos hai agar woh yahan hoti toh sab saath kitna achha hota'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Window side; side effects",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; side effects; preserve the listed scene geography. detail insert; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne kaha — 'Tum sahi ho, tum khud ho, dusron ki nazar ki parwah mat karo, bas afsos hai agar woh yahan hoti toh sab saath kitna achha hota'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch164_s30",
+      "image_path": "scenes/ch164_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 266,
+      "end_sec": 279,
+      "target_duration_sec": 13
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Teesri behen, unke liye dukhi mat ho, unka Su ghar chhodna unka nuksaan hai, purana main galtiyan karta tha, par ye ghar chhodkar maa-baap ka virodh karne ki wajah nahi'",
+      "narration_hi": "Su Wen ne kaha — 'Teesri behen, unke liye dukhi mat ho, unka Su ghar chhodna unka nuksaan hai, purana main galtiyan karta tha, par ye ghar chhodkar maa-baap ka virodh karne ki wajah nahi'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Window side; the changed man",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the changed man; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Teesri behen, unke liye dukhi mat ho, unka Su ghar chhodna unka nuksaan hai, purana main galtiyan karta tha, par ye ghar chhodkar maa-baap ka virodh karne ki wajah nahi'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch164_s31",
+      "image_path": "scenes/ch164_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 279,
+      "end_sec": 293,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne sir hilaya — 'Xiaowen, tum sabse saaf dekhte ho, tumhe aise dekhkar main santusht hoon, Su parivaar tumhare haathon mein phool-phal sakta hai'",
+      "narration_hi": "Su Xinrou ne sir hilaya — 'Xiaowen, tum sabse saaf dekhte ho, tumhe aise dekhkar main santusht hoon, Su parivaar tumhare haathon mein phool-phal sakta hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Window side; the changed man",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the changed man; preserve the listed scene geography. medium two-shot; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne sir hilaya — 'Xiaowen, tum sabse saaf dekhte ho, tumhe aise dekhkar main santusht hoon, Su parivaar tumhare haathon mein phool-phal sakta hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch164_s32",
+      "image_path": "scenes/ch164_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 293,
+      "end_sec": 304,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Fikr mat karo, main karunga, main Su ghar ko Jiangcheng ka pehla ameer ghar banaunga, jo mujhse nafrat karte hain woh samjhenge main Su Wen akela bhi kuch ban sakta hoon'",
+      "narration_hi": "Su Wen ne kaha — 'Fikr mat karo, main karunga, main Su ghar ko Jiangcheng ka pehla ameer ghar banaunga, jo mujhse nafrat karte hain woh samjhenge main Su Wen akela bhi kuch ban sakta hoon'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Window side; the changed man",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the changed man; preserve the listed scene geography. close reaction; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Fikr mat karo, main karunga, main Su ghar ko Jiangcheng ka pehla ameer ghar banaunga, jo mujhse nafrat karte hain woh samjhenge main Su Wen akela bhi kuch ban sakta hoon'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch164_s33",
+      "image_path": "scenes/ch164_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 304,
+      "end_sec": 319,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Tabhi awaaz aayi — 'Pff... pff pff...'",
+      "narration_hi": "Tabhi awaaz aayi — 'Pff... pff pff...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Window side; the changed man",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the changed man; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Tabhi awaaz aayi — 'Pff... pff pff...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch164_s34",
+      "image_path": "scenes/ch164_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 319,
+      "end_sec": 322,
+      "target_duration_sec": 3
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne poocha — 'Haan? Kaisi awaaz hai?'",
+      "narration_hi": "Su Xinrou ne poocha — 'Haan? Kaisi awaaz hai?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Window side; the changed man",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the changed man; preserve the listed scene geography. detail insert; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne poocha — 'Haan? Kaisi awaaz hai?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch164_s35",
+      "image_path": "scenes/ch164_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 322,
+      "end_sec": 326,
+      "target_duration_sec": 4
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Phir awaaz aayi — 'Pff... gudgud... Pff!' ek pal mein badbu phail gayi, Su Xinrou ne munh-naak band kiya, dar gayi — 'Xiaowen, tum... tum...'",
+      "narration_hi": "Phir awaaz aayi — 'Pff... gudgud... Pff!' ek pal mein badbu phail gayi, Su Xinrou ne munh-naak band kiya, dar gayi — 'Xiaowen, tum... tum...'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Window side; ambition and sounds",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; ambition and sounds; preserve the listed scene geography. establishing wide; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Phir awaaz aayi — 'Pff... gudgud... Pff!' ek pal mein badbu phail gayi, Su Xinrou ne munh-naak band kiya, dar gayi — 'Xiaowen, tum... tum...'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch164_s36",
+      "image_path": "scenes/ch164_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 326,
+      "end_sec": 337,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen hans pada — 'Haha, koi baat nahi, har insaan ko teen zaroorat hoti hai, apni majboori ko maan lena badi baat nahi!'",
+      "narration_hi": "Su Wen hans pada — 'Haha, koi baat nahi, har insaan ko teen zaroorat hoti hai, apni majboori ko maan lena badi baat nahi!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Window side; ambition and sounds",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; ambition and sounds; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen hans pada — 'Haha, koi baat nahi, har insaan ko teen zaroorat hoti hai, apni majboori ko maan lena badi baat nahi!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch164_s37",
+      "image_path": "scenes/ch164_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 337,
+      "end_sec": 347,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne bhauhein sikodi — 'Main ye samajhti hoon, par agar zaroorat hai toh mujhe batao na, chup kyun rahe?'",
+      "narration_hi": "Su Xinrou ne bhauhein sikodi — 'Main ye samajhti hoon, par agar zaroorat hai toh mujhe batao na, chup kyun rahe?'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Window side; ambition and sounds",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; ambition and sounds; preserve the listed scene geography. close reaction; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne bhauhein sikodi — 'Main ye samajhti hoon, par agar zaroorat hai toh mujhe batao na, chup kyun rahe?'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch164_s38",
+      "image_path": "scenes/ch164_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 347,
+      "end_sec": 356,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne kaha — 'Fikr mat karo, jab tumhe bura nahi laga toh main maa-baap ko bula leti hoon!'",
+      "narration_hi": "Su Xinrou ne kaha — 'Fikr mat karo, jab tumhe bura nahi laga toh main maa-baap ko bula leti hoon!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Window side; ambition and sounds",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; ambition and sounds; preserve the listed scene geography. over-the-shoulder; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne kaha — 'Fikr mat karo, jab tumhe bura nahi laga toh main maa-baap ko bula leti hoon!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch164_s39",
+      "image_path": "scenes/ch164_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 356,
+      "end_sec": 365,
+      "target_duration_sec": 9
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ka chehra badal gaya — 'Nahi! Maa-baap ko mat bulao!' woh badbu ke saath wheelchair fisalne laga",
+      "narration_hi": "Su Wen ka chehra badal gaya — 'Nahi! Maa-baap ko mat bulao!' woh badbu ke saath wheelchair fisalne laga",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Window side; ambition and sounds",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; ambition and sounds; preserve the listed scene geography. detail insert; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['medicine bowl', 'wheelchair']. Depict this narration wordlessly through expression and gaze: Su Wen ka chehra badal gaya — 'Nahi! Maa-baap ko mat bulao!' woh badbu ke saath wheelchair fisalne laga. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch164_s40",
+      "image_path": "scenes/ch164_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 365,
+      "end_sec": 373,
+      "target_duration_sec": 8
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Badbu paas aati dekh Su Xinrou peeche hatti — 'Xiaowen, aise nahi hoga, main tumhari madad nahi kar sakti, ruk jao main maa-baap ko bulati hoon'",
+      "narration_hi": "Badbu paas aati dekh Su Xinrou peeche hatti — 'Xiaowen, aise nahi hoga, main tumhari madad nahi kar sakti, ruk jao main maa-baap ko bulati hoon'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Window side; the accident",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the accident; preserve the listed scene geography. establishing wide; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Badbu paas aati dekh Su Xinrou peeche hatti — 'Xiaowen, aise nahi hoga, main tumhari madad nahi kar sakti, ruk jao main maa-baap ko bulati hoon'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch164_s41",
+      "image_path": "scenes/ch164_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 373,
+      "end_sec": 384,
+      "target_duration_sec": 11
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Nahi! Main khud sambhal sakta hoon'",
+      "narration_hi": "Su Wen ne kaha — 'Nahi! Main khud sambhal sakta hoon'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Window side; the accident",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the accident; preserve the listed scene geography. medium two-shot; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Nahi! Main khud sambhal sakta hoon'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch164_s42",
+      "image_path": "scenes/ch164_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 384,
+      "end_sec": 389,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne kaha — 'Tumhara shareer majboor hai, behtar hai ruk jao!' aur peeche khade Su Qiming dono ko awaaz di — 'Maa, Papa, Xiaowen ne paakhana kiya! Usne pant mein paakhana kar liya!'",
+      "narration_hi": "Su Xinrou ne kaha — 'Tumhara shareer majboor hai, behtar hai ruk jao!' aur peeche khade Su Qiming dono ko awaaz di — 'Maa, Papa, Xiaowen ne paakhana kiya! Usne pant mein paakhana kar liya!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Window side; the accident",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the accident; preserve the listed scene geography. close reaction; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne kaha — 'Tumhara shareer majboor hai, behtar hai ruk jao!' aur peeche khade Su Qiming dono ko awaaz di — 'Maa, Papa, Xiaowen ne paakhana kiya! Usne pant mein paakhana kar liya!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch164_s43",
+      "image_path": "scenes/ch164_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 389,
+      "end_sec": 403,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "su_wen",
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "Maa-baap ke chehre badal gaye, Su Wen ki aankhon mein aansu aa gaye — woh teesri behen ki nek-niyati samajhta tha, par maa-baap ke saamne ye sharmnaak manzar; usne chehra dhaka, aasmaan ki taraf hans pada — 'Haha! Koi baat nahi! Itni chhoti baat main sambhal sakta hoon, kadkad... pff pff!'",
+      "narration_hi": "Maa-baap ke chehre badal gaye, Su Wen ki aankhon mein aansu aa gaye — woh teesri behen ki nek-niyati samajhta tha, par maa-baap ke saamne ye sharmnaak manzar; usne chehra dhaka, aasmaan ki taraf hans pada — 'Haha! Koi baat nahi! Itni chhoti baat main sambhal sakta hoon, kadkad... pff pff!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Window side; the accident",
+      "positions": {
+        "su_wen": "left",
+        "su_qiming": "center",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the accident; preserve the listed scene geography. over-the-shoulder; show only su_wen, su_qiming, qin_xinlan; positions {\"su_wen\": \"left\", \"su_qiming\": \"center\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Maa-baap ke chehre badal gaye, Su Wen ki aankhon mein aansu aa gaye — woh teesri behen ki nek-niyati samajhta tha, par maa-baap ke saamne ye sharmnaak manzar; usne chehra dhaka, aasmaan ki taraf hans pada — 'Haha! Koi baat nahi! Itni chhoti baat main sambhal sakta hoon, kadkad... pff pff!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch164_s44",
+      "image_path": "scenes/ch164_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 403,
+      "end_sec": 424,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "action": "Wushou ne Su Wen ko gaur se dekha — patle chehre par kaale ghere aur thaki aankhein",
+      "narration_hi": "Wushou ne Su Wen ko gaur se dekha — patle chehre par kaale ghere aur thaki aankhein",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Window side; the accident",
+      "positions": {
+        "wushou_daoshi": "center"
+      },
+      "outfits": {
+        "wushou_daoshi": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; the accident; preserve the listed scene geography. detail insert; show only wushou_daoshi; positions {\"wushou_daoshi\": \"center\"}. Identity/wardrobe locks: wushou_daoshi: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Wushou ne Su Wen ko gaur se dekha — patle chehre par kaale ghere aur thaki aankhein. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch164_s45",
+      "image_path": "scenes/ch164_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 424,
+      "end_sec": 431,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ne kaha — 'Main poshan wale khane ka chef dhoondhti hoon, Xiaowen ko achha khana do, uska shareer kamzor ho gaya hai'",
+      "narration_hi": "Qin Xinlan ne kaha — 'Main poshan wale khane ka chef dhoondhti hoon, Xiaowen ko achha khana do, uska shareer kamzor ho gaya hai'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "establishing wide",
+      "geography": "Window side; parents called",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; parents called; preserve the listed scene geography. establishing wide; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne kaha — 'Main poshan wale khane ka chef dhoondhti hoon, Xiaowen ko achha khana do, uska shareer kamzor ho gaya hai'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch164_s46",
+      "image_path": "scenes/ch164_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 431,
+      "end_sec": 441,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "action": "Su Xinrou ne dawai ko bade katore mein dheere se daala, bhanp uthti hui",
+      "narration_hi": "Su Xinrou ne dawai ko bade katore mein dheere se daala, bhanp uthti hui",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "medium two-shot",
+      "geography": "Window side; parents called",
+      "positions": {
+        "su_xinrou": "center"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; parents called; preserve the listed scene geography. medium two-shot; show only su_xinrou; positions {\"su_xinrou\": \"center\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Su Xinrou ne dawai ko bade katore mein dheere se daala, bhanp uthti hui. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch164_s47",
+      "image_path": "scenes/ch164_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 441,
+      "end_sec": 447,
+      "target_duration_sec": 6
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne kaha — 'Purana main galtiyan karta tha, par iska matlab ye nahi ki woh ghar chhodkar maa-baap ke khilaaf jaayen'",
+      "narration_hi": "Su Wen ne kaha — 'Purana main galtiyan karta tha, par iska matlab ye nahi ki woh ghar chhodkar maa-baap ke khilaaf jaayen'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "close reaction",
+      "geography": "Window side; parents called",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; parents called; preserve the listed scene geography. close reaction; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Su Wen ne kaha — 'Purana main galtiyan karta tha, par iska matlab ye nahi ki woh ghar chhodkar maa-baap ke khilaaf jaayen'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch164_s48",
+      "image_path": "scenes/ch164_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 447,
+      "end_sec": 457,
+      "target_duration_sec": 10
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "action": "Su Wen ne wheelchair ko peeche fislaaya, badbu ke saath woh teesri behen ki taraf badhne laga",
+      "narration_hi": "Su Wen ne wheelchair ko peeche fislaaya, badbu ke saath woh teesri behen ki taraf badhne laga",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "over-the-shoulder",
+      "geography": "Window side; parents called",
+      "positions": {
+        "su_wen": "center"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; parents called; preserve the listed scene geography. over-the-shoulder; show only su_wen; positions {\"su_wen\": \"center\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Su Wen ne wheelchair ko peeche fislaaya, badbu ke saath woh teesri behen ki taraf badhne laga. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch164_s49",
+      "image_path": "scenes/ch164_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 457,
+      "end_sec": 464,
+      "target_duration_sec": 7
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "action": "Qin Xinlan ka chehra safed pad gaya — 'Kya! Ye kya ho gaya!'",
+      "narration_hi": "Qin Xinlan ka chehra safed pad gaya — 'Kya! Ye kya ho gaya!'",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.shuhaige.net/362440/125415024.html",
+      "camera": "detail insert",
+      "geography": "Window side; parents called",
+      "positions": {
+        "qin_xinlan": "center"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Window side; parents called; preserve the listed scene geography. detail insert; show only qin_xinlan; positions {\"qin_xinlan\": \"center\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['wheelchair', 'medicine bowl']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ka chehra safed pad gaya — 'Kya! Ye kya ho gaya!'. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch164_s50",
+      "image_path": "scenes/ch164_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 464,
+      "end_sec": 470,
+      "target_duration_sec": 6
+    }
+  ]
+}

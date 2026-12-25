@@ -1,0 +1,382 @@
+{
+ "chapter": 161,
+ "title": "Wanqing Ka Aakhri Faisla",
+ "source": [
+  "https://www.shuhaige.net/362440/125415018.html"
+ ],
+ "listing": "https://m.shuhaige.net/362440/125415018.html",
+ "design": "Dinner at the four-person house: Mu Yan quizzes Xun about his mysterious 'job', Bainian mocks him and gets a half-chewed chicken leg stuffed into her mouth, and Mu Yan shuts the riot down with one slap of the table. Afterwards Wanqing sits mute on the sofa. Xun slides close and asks whether her earlier promise still stands; she wrestles between fear and the memory of how she neglected him for years, then agrees - asking only for time to adapt, promising anything once she does. Xun, unable to wait any longer, begs; Wanqing softens and tells him not to lock his door tonight. He bolts to his room; Mu Yan returns and leans in: Wanqing, why is your face so red?",
+ "wardrobe": {},
+ "blocks": [
+  {
+   "geography": "Su household dining room; four at the dinner table",
+   "props": [
+    "dinner table",
+    "chopsticks",
+    "bowls",
+    "chicken legs"
+   ]
+  },
+  {
+   "geography": "Same dining room; the chicken-leg chaos peaks",
+   "props": [
+    "chicken leg",
+    "table",
+    "bowl"
+   ]
+  },
+  {
+   "geography": "Dining room winding down; Mu Yan takes charge",
+   "props": [
+    "mop",
+    "dishes"
+   ]
+  },
+  {
+   "geography": "Living room sofa; Wanqing sitting silent",
+   "props": [
+    "sofa"
+   ]
+  },
+  {
+   "geography": "Living room; Xun slides close to Wanqing",
+   "props": [
+    "sofa"
+   ]
+  },
+  {
+   "geography": "Living room; the promise question asked",
+   "props": [
+    "sofa"
+   ]
+  },
+  {
+   "geography": "Living room; Wanqing wrestles with the choice",
+   "props": [
+    "sofa"
+   ]
+  },
+  {
+   "geography": "Living room; the compromise struck",
+   "props": [
+    "sofa"
+   ]
+  },
+  {
+   "geography": "Living room; Xun's plea and sudden flight",
+   "props": [
+    "sofa",
+    "corridor"
+   ]
+  },
+  {
+   "geography": "Living room; Mu Yan notices the red face",
+   "props": [
+    "sofa",
+    "tea cup"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan ne chopsticks dekhe — 'Tu haath kyun kaanp raha hai?'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne chupke se chicken leg khaate hue sir jhuka liya — nazar neeche."
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan ne Xun ke plate mein chicken leg daala — 'Kahan the aaj?'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne bina sar uthaaye kaha — 'Kaam par gaya tha.'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan hairan — 'Kaun sa kaam? Tu kaam karta hai?'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kaha — 'Aaram se, jab man kare tabhi, baaki time chhutti.'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ke bhruvon par shikan — 'Phir se kisi ko theek karne gaya tha na?'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne kandha uthaya — 'Bas dekhne gaya tha, mood na ho toh karta bhi nahi.'"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian ne thook maar kar kaha — 'Yeh toh kaam ki dhoondh mein hi jaata hai!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun utha — aur apna kaata hua chicken leg seedha uske munh mein thoons diya."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Ab chup! Khana kha aur munh band rakh!'"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian ke aankhein chaundhi — 'Kya?! Yeh toh tera mooh wala tha?!'"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "'Main tere mooh ka nahi khaungi — MAIN TERA QATIL HOONGI!'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ne table par haath patakha — 'SAB LOG BAITHO! Khana khaao!'"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian ne siskara — 'Lekin didi, isne apni laar wala...!'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Muyan ne suna nahi diya — 'Tu pehle kha chuki hai, ab acting mat kar! BAITH!'"
+  },
+  {
+   "cast": [
+    "su_bainian"
+   ],
+   "hi": "Bainian ne kaali shakal chhupai aur chupchaap aage badhne lagi."
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan ki ek hi awaaz mein chicken leg ka jhagda shaant ho gaya."
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Khana khatm — Mu Yan pocha, Bainian bartan, sab apne-kaam mein lag gaye."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing sofe par baithi, ek shabd nahi — mann kahin aur udh raha tha."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun paas aaya aur chupchaap uska intezaar karne laga — bas ek shabd chahiye tha."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Lekin Wanqing khamosh — na hichkichahat, na gussa, bas khamoshi."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne socha — kya aadmi ko hi aage badhna padega? Mera izzat nahi hai kya?"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Chalo, koi baat nahi — izzat toh pehle se hi gayi hui hai.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Woh Wanqing ke bilkul paas khisak gaya — kandha takka hua."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ekdum jaam ho gayi — achanak chhune se poora badan sakht."
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun hairan — 'Itna nafrat hai mujhse? Ek kandha hi toh tha.'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing boli — 'Na-na, aisa nahi hai...'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ne uska kandha pakda — 'Toh dheela chhodo. Ek sawaal hai.'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "'Woh jo tumne pehle waada kiya tha — ab bhi maano?'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ka dil zor se dhadka — yeh toh phir se confirm maang raha hai!"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Socha — maan lun toh woh aur aage badhega, abhi toh taiyaar nahi hoon."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Mana karun toh pehla waada hi mazaak ban jaayega — aur akela reh jaungi."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Dil ne kaha — raaste par chalte raho, yahi behtar hai."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne aankhein uthayi — 'Zaroor maanunga... bas thoda waqt do.'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "'Jitna chaaho adapt kar lungi — phir jo chaaho woh kar lena.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ke chehre par gussa aaya — 'Waqt?! Main abhi nahi ruk sakta! Gehra hota ja raha hoon!'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing chaunki — 'Tu... itni jaldi?'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Jaldi? Main bees saal se ruk ke baitha hoon!'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne haath jodte hue kaha — 'Main abhi taiyaar nahi... itna jaldi kiya toh nafrat ho jaayegi.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ka chehra udhas — 'Par main ruk nahi sakta... aur girte ja raha hoon!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "'Wanqing, meri umeed hi tu hai — bas ab aur nahi! Warna pachtaaunga!'"
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne socha — itne saal isne hi mujhe umeed di, maine use haraaya."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Usne faisla kiya — iss ladke ko ek baar khush toh kar hi doon."
+  },
+  {
+   "cast": [
+    "su_wanqing"
+   ],
+   "hi": "Wanqing ne kaha — 'Theek hai. Raat ko darwaza mat band karna.'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Xun ke munh par chamak — 'Raat ko milte hain! Kuch aur baat karenge!'"
+  },
+  {
+   "cast": [
+    "su_xun"
+   ],
+   "hi": "Woh seedha apne kamre mein bhaag gaya — aate hue Mu Yan ko dekh liya."
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan hairan — 'Woh chala gaya? Itna jaldi so gaya?'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan ne kaha — 'Ajeeb hai... aur —'"
+  },
+  {
+   "cast": [
+    "su_muyan"
+   ],
+   "hi": "Mu Yan ne aage jhuk kar dekha — 'Wanqing, tujhe itni garmi kyun hai? Chehra toh laal ho raha hai.'"
+  }
+ ]
+}

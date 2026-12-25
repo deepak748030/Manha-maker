@@ -1,0 +1,379 @@
+{
+  "chapter": 168,
+  "title": "Kya Wanqing Bhaag Gayi?",
+  "source": [
+    "https://www.shuhaige.net/362440/125415031.html",
+    "https://www.shuhaige.net/362440/125415031_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415031.html",
+  "design": "Inside the packed Wu hall, patriarch Wu Antai rages that his heir Tengfei was beaten inside his own home and days later no culprit has been found — for the underground king of Jiangcheng, an unforgivable humiliation. His own anti-surveillance rule leaves the cameras blind, and the butler's report narrows the day's outsiders to two: Su Xun, cleared by the gate footage, and Master Wushou, who lingered and slipped out once. Tengfei protests the attacker had a young voice and no old man jumps a two-metre wall; Antai demolishes both points with Wushou's surging strength and voice-disguise skill, privately concluding Wushou did it and old grudges will settle. He then warns Tengfei off the Black Tiger Gang and Gao Li's death, tells him to run the group and heal his father, and to make peace with the Su gentleman. Tengfei means to keep digging for Gao Li — until Antai threatens to back the elder brother abroad, and the grandson freezes into obedience. That evening at the Su house, Xinlan realizes second and fourth daughters have vanished for days; Wanqing's clothes are gone from her room, and she whispers the question: Old Su, could Wanqing have run away?",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Wu house main hall; crowded family council",
+      "props": [
+        "main hall pillars"
+      ]
+    },
+    {
+      "geography": "Wu house main hall; Antai berates, camera excuse",
+      "props": [
+        "main hall"
+      ]
+    },
+    {
+      "geography": "Wu house main hall; two outsiders reported",
+      "props": [
+        "main hall"
+      ]
+    },
+    {
+      "geography": "Wu house main hall; Tengfei denies, Antai rebuts",
+      "props": [
+        "main hall"
+      ]
+    },
+    {
+      "geography": "Wu house main hall; conclusion and summons",
+      "props": [
+        "main hall"
+      ]
+    },
+    {
+      "geography": "Wu house hall side; Black Tiger warning",
+      "props": [
+        "armchair"
+      ]
+    },
+    {
+      "geography": "Wu house hall side; priorities and peace offer",
+      "props": [
+        "armchair"
+      ]
+    },
+    {
+      "geography": "Wu house hall side; the ultimatum",
+      "props": [
+        "armchair"
+      ]
+    },
+    {
+      "geography": "Su house living room evening; missing people",
+      "props": [
+        "sofa",
+        "water glass"
+      ]
+    },
+    {
+      "geography": "Su house living room evening; Wanqing suspicion",
+      "props": [
+        "sofa",
+        "water glass"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu parivaar ke bade hall mein bheed thi, rishtedaar ikatthe hue kisi bade faisle ki salah kar rahe the, darwaze par bodyguard aur naukar hukm ka intezaar kar rahe the"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Jiangcheng ke ameer gharano mein Wu parivaar taaqat ko hadd tak le jaane wala tha — ghar mein pehle hi naukar bahut the, aur Wu Tengfei par hamle ke baad suraksha aur zyada badha di gayi thi"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Tengfei Wu parivaar ka kendriya shakhs tha, bhavishya ke mukhiya ke liye sabse pehla naam — aise unche darje ka shakhs apne hi ghar mein maara gaya, aur kai din guzarne ke baad bhi hamlaavar ka saya nahi mila; ye Wu parivaar ke liye sharm ki baat thi"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai gusse se bhadak uthaa — uski nazar mein ye sirf ek pote ki maar nahi thi, poore Wu parivaar ko chunauti aur tiraskar tha"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Woh jawani mein bhumeengat duniya se nikla tha, hawa ke rukh par ameer bana; haath dho chuka tha par uska mizaaj kabhi kamzor nahi hua — parda-nashin rehne ke baawjood uske vanshajon ka bhumeengat se rishta kabhi nahi toota, Wu parivaar hi Jiangcheng bhumeengat ka asal raja tha"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne dahaad lagayi — 'Abhi tak hamlaavar nahi mila? Tum sab kya khaate ho!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Munaaim ne kamar jhuka kar, ghabrayi awaaz mein kaha — 'Maalik, hamlaavar jaanch se bachne mein bahut tez soojh rakhta hai, koi nishan nahi chhoda; par aadmi abhi bhi jaanch kar rahe hain, bharosa rakhiye, Tengfei young master ko zaroor jawaab milega!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Mujhe bharosa nahi chahiye! Mujhe asal baat chahiye! Ghar ke camera ne shakhs ki shakal nahi pakdi kya?'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Munaaim ne sar jhuka kar kaha — 'Maalik... asal mein aapne hi kaha tha aapko nigrani ke neeche rehne pasand nahi, isliye ghar mein sirf bade darwaze aur kuch hall mein camera hai; woh camera hum dekh chuke hain, koi ajeeb cheez nahi mili'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ka buddha chehra jam gaya — camera na lagwana uski wahi purani soch thi, use darr tha leak se koi saboot haath lage, kyunki Wu parivaar kabhi kabhi nazuk logon se milta tha; sabse badi baat use lagta tha ghar bilkul surakshit hai, kabhi socha nahi koi yahan badmashi karega — ab lag raha tha woh apne pair par pathar maar raha hai"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Dhoondho! Us din Wu ghar ke andar-bahar saare shakki logon ko gaur se jaancho! Hamlaavar pakka unhi mein chhupa hoga!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Munaaim ne phir kaha — 'Maalik, Wu ghar jagah se door hai, bahar ke log kam aate hain, par us din ghar mein sach mein do bahar ke log aaye the'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Munaaim ne kaha — 'Ek woh buddha Daoist Master Wushou, dusre woh Su chhote saheb...'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Munaaim ne aage kaha — 'Par woh Su chhote saheb jaldi nikal gaye the, bade darwaze ke camera ne unki jaane ki tasveer pakdi bhi hai, aur unka samay hamle ke samay se mel nahi khaata'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Munaaim ne kaha — 'Par woh Master Wushou ghar mein bahut der ruke the, sabse badi baat woh beech mein ek baar bahar gaye the — un par bahut bada shak hai...'"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Baatein khatm hote hi Wu Tengfei turant sakhti se naa kar gaya — 'Namumkin! Mujh par hamla karne wale ki awaaz jawan thi, aur woh buddha do meter unchi deewar se kaise kud sakta hai?'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne chehra sakht kiya, nazar thandi — 'Nahi! Tengfei tum galat keh rahe ho! Woh Wushou ne tumhare papa ko bhale na theek kiya ho, par usmein asal mein kuch hunar hai; us jaise logon ke liye awaaz badalna mushkil nahi hona chahiye'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Deewar se kudne ki baat par — Tengfei chahe tum jawan aur mazboot ho, shareerik taaqat mein tum us buddhe se kahin peeche ho!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Jawani mein Wu Antai ne bahut ladaiyaan dekhi thi, isliye woh kisi ki shareerik taaqat dam se pehchaan sakta tha; abhi is umr mein woh akele paanch aam jawanon se nipat sakta tha, bas saath saal se upar ke hi kyun na hon"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Phir bhi woh Wushou ke shareer se ubalti taaqat mehsoos kar sakta tha — mazboot kadam, safed daadhi par jawaan baal, aur ek haath se sau kilo se zyada ke mareez ko aasani se karwat badal sakta tha"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne thandi saans bhari, aas-paas ki hawa jamti si lagi — is waqt uske mann mein asal mein jawaab aa chuka tha"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne badbadaya — 'Wushou! Aakar mareez ko khoon ulti karwana ek baat hai, par tum mere pyaare pote par haath uthaane ki himmat kar gaye!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Behtar hai woh tum na ho, warna aage-peeche ke purane hisaab ka chunna padega!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Inn anumaanon ko mann mein dabakar Wu Antai ne dhyaan wapas pote Wu Tengfei par lagaaya — woh buddha ho gaya tha par aankhein dhundli nahi hui thi; pote ne haath ke neeche kya kya kiya, woh saaf-saaf jaanta tha"
+    },
+    {
+      "cast": [
+        "wu_antai",
+        "wu_tengfei"
+      ],
+      "hi": "Wu Antai ne patti-bandhe chehre wale Wu Tengfei ko haath se bulaya — 'Tengfei beta, idhar ek pal...' Wu Tengfei ne kaha — 'Dada ji, kya baat hai?'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Tengfei, tumne aajkal meri baat thodi dhyaan se nahi suni; tum Black Tiger Gang ke bahut kareeb jaa rahe ho'"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Wu Tengfei muskuraya — 'Dadaji, humare beech bas kuch karobar ke lene-dene hain, aur kuch nahi'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Hai ya nahi, farq nahi padta; farq iska padta hai ki uske andar ka paani bahut gehra hai, mujhe darr hai tum sambhaal nahi paoge!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne Wu Tengfei ki chhupahat par ilzaam nahi lagaya, bas halke se uska kandha thaam kar gambhirta se kaha — 'Tengfei, mahatwaakanksha hona achhi baat hai, par khud ko usmein phansa mat lena'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Woh Gao Li mar gaya hai na? Mujhe parwah nahi woh tumhari wajah se mara ya bas sanyog se; bas uski baat aage mat khanghalna, warna aag mein haath daaloge'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Ab tumhare liye sabse zaroori hai ghar mein group sambhaalna, phir socho tumhare papa ko is musibat se kaise paar lagayein'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne lambi saans li — 'Haah, sach mein woh maahir hai! Log kehte hain ek din ka samay do, sach mein ek din de diya — par ek din mein ho bhi kya sakta hai?'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Tengfei, tum dono hum-umr ho, baatein honi chahiye; socho hum us Su saheb se dushmani ko dosti mein kaise badlein!'"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Papa ke ilaaj ke liye kisi ko bulana — Wu Tengfei is baat par raazi tha"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Par Gao Li ki talaash chhodna uske liye namumkin tha — Gao Li uska pehla kaabil saathi tha, woh poore Black Tiger Gang ka parda-peeche wala boss tha; pehle woh jisse bhi takraata mauka uske kabu mein rehta tha, woh koi badlaav hargiz bardasht nahi karega"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Aur itni der jaanch ke baad, bas yun chhod dena namumkin tha — woh peeche nahi hat sakta tha"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Par adrak buddha hi teekha hota hai — Wu Antai ne ek nazar mein apne pote ke mann ki baat bhaamp li"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Tengfei beta! Insaan ki zindagi mein chunaav zyada nahi hote; agar galat chuna, toh poori zindagi barbaad!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne kaha — 'Agar tum ab bhi andhaara na samjho, toh mujhe majboor hokar tumhare videsh wale bade bhai par dhyaan dena padega!'"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Wu Tengfei ka chehra jam gaya — woh samajh gaya ye dadaji ki taraf se chetaavni hai, aur ab use kya chunaav karna hai ye bhi woh jaanta tha"
+    },
+    {
+      "cast": [
+        "wu_tengfei"
+      ],
+      "hi": "Wu Tengfei ne kaha — 'Ji dadaji, main shaanti se rahunga, aur main papa ke liye us Su saheb ko bhi bula laaunga!'"
+    },
+    {
+      "cast": [
+        "wu_antai"
+      ],
+      "hi": "Wu Antai ne santosh se sir hilaya — 'Hmm, jao, par jaldi karo, tumhare papa shayad zyada der aur nahi tik paayenge!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "hi": "Us shaam Su ghar mein Qin Xinlan ne poocha — 'Old Su, tumne dekha hai ghar mein kuch kami hai?' Su Qiming ne kaha — 'Kya kami hai?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Matlab, kuch logon ki kami — kuch log jo bahut din se wapas nahi aaye?'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Tum badi beti aur paanchvi behen ki baat karti ho? Woh dono ab humare Su parivaar ki nahi rahin, phir wapas kyun aayengi!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Nahi, main dusri aur chauthi behen ki baat kar rahi hoon, woh bahut din se wapas nahi aayi hain!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming chonk gaya — aajkal kaam zyada the, ghar ke chhote kaam bhi aur company ke bade kaam bhi, sach mein dhyaan nahi diya tha; ab sochne par, dono asal mein bahut din se nahi dikhi thi"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne bhauhein sikokar kaha — 'Sach mein kuch samay se nahi dekha, par un dono ka kaam vyast hai, wapas na aana ismein ajeeb kya hai?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne paani ka gilaas uthaaya, munh tak paani le jaate hue bhi nazar saamne khaali ghoorti rahi, dil mein halki si buri aashanka ubhari — 'Baat toh sahi hai, chauthi behen aajkal nayi album aur tour mein vyast hai, na aana theek hai; par dusri kyun nahi aati?'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Woh aam taur par jaldi ghar aati hai, par inn kai dinon se uska chehra hi nahi dekha; main abhi uske kamre gayi thi, uske aksar pehne kapde saare gaayab hain' — dil dhad se ruk gaya, Qin Xinlan ne gilaas rakha, bechain hokar bagal baithe Su Qiming ko dekha aur kamzor awaaz mein kaha — 'Old Su, tum kaho... Wanqing kahin bhaag toh nahi gayi?'"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "chapter": 164,
+  "title": "Xinrou Ki Nek-Niyati",
+  "source": [
+    "https://www.shuhaige.net/362440/125415024.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415024.html",
+  "design": "Wushou returns to check on Su Wen and finds him still wheelchair-bound despite the medicine. Qiming swears they feed him four doses a day and the third daughter brews it herself; Wushou blames the electroshock for blocking absorption and doubles the dose, demanding a healthy Su Wen within a month plus a nutrition chef. Xinlan clutches the prescription like treasure. Then the scene shifts: Su Wen's panda eyes, Xinrou serving the medicine, Su Wen sipping it like tea. Side effects gnaw at him — nightly leakage worsening, stomach trouble — but he drinks on to reclaim his old self. Their talk turns to the sisters who left and his vow to make the Su family Jiangcheng's first. Then the sounds start, the stench fills the room, Xinrou refuses to handle it privately and shouts for the parents — Su Wen covers his face and laughs madly at the sky.",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Su house living room; Wushou returns",
+      "props": [
+        "wheelchair",
+        "tea set"
+      ]
+    },
+    {
+      "geography": "Su house living room; the electroshock blame",
+      "props": [
+        "wheelchair",
+        "prescription"
+      ]
+    },
+    {
+      "geography": "Su house living room; dose doubled",
+      "props": [
+        "prescription",
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Su house living room; dark circles",
+      "props": [
+        "wheelchair",
+        "medicine pot"
+      ]
+    },
+    {
+      "geography": "Window side; medicine served",
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Window side; side effects",
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Window side; the changed man",
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Window side; ambition and sounds",
+      "props": [
+        "medicine bowl",
+        "wheelchair"
+      ]
+    },
+    {
+      "geography": "Window side; the accident",
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ]
+    },
+    {
+      "geography": "Window side; parents called",
+      "props": [
+        "wheelchair",
+        "medicine bowl"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou kai din baad Su ghar wapas aaya, sirf Su Wen ki haalat dekhne"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Wushou ke hisaab se Su Wen ko kam se kam chalna chahiye tha, par woh ab bhi wheelchair par tha, sirf baahen thodi chusti thi"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ka chehra gambhir ho gaya — 'Kya hua? Tumne meri baat dhyaan se dawai di bhi?'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne muskurakar kaha — 'Bilkul Master, hum toh din mein chaar baar dawai dete hain, par woh aapki ummeed jaisi raftaar se theek nahi ho raha'"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ne poocha — 'Sach mein? Kahin aalsi toh nahi ho?'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Master, woh mera beta hai! Uske ilaaj mein main kaise aalsi ho sakta hoon? Aur ye dawai meri teesri beti khud banati hai, koi galti nahi ho sakti'"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ne socha — Su Wen ne bataya tha is ghar mein sirf teesri behen uske liye sachche dil se hai, toh dawai ki galti nahi"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ne poocha — 'Koi aur baat hui hai aajkal?'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Pagalpan wali baat? Aapke kehne par jab woh pagal hota hai hum use bijli dete hain, ab woh normal ho gaya hai'"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ne sir hilakar badbadaya — 'Lagta hai ye bijli hi wajah hai, shareer bechain hoga toh dawai absorb nahi hogi, asar bhi nahi hoga'"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ne kaha — 'Main dawai ki matra dugni kar deta hoon, ek mahine ke andar mujhe ek sehatmand Su Wen chahiye, aur khana bhi zyada khilao, dekho kitna patla ho gaya hai!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Ji ji... Master!'"
+    },
+    {
+      "cast": [
+        "wushou_daoshi",
+        "su_qiming"
+      ],
+      "hi": "Wushou ne kaha — 'Main chalta hoon, koi dikkat ho toh sampark karna...' aur Su Qiming ne kaha — 'Master, dhyaan se jaiye!'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne dawai ka parcha khazane ki tarah pakda, chehre par khushi — 'Old Su dekho, Master ne phir madad ki, is baar beta aur jaldi theek hoga!'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Sirf theek hona nahi, buniyadi sehat bhi banani hai, khaali time mein poshan wale khane ka chef dhoondho, Xiaowen ko poshan do, woh patla ho gaya hai, dekho woh kaale ghere...'"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan chaunk gayi — 'Old Su, mera veham hai ya Xiaowen ki rooh in do dinon mein aur kharab ho gayi hai?'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne kaha — 'Hmm, lagta toh hai. Teesri beti se kaho aur tonik kharid le'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Tabhi Su Xinrou rasoi se dawai ka bartan lekar aayi — 'Maa, Papa, aaj ki dawai taiyaar hai'"
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "hi": "Su Qiming ne sir hilaya — 'Haan, jao, Xiaowen ko jaldi dawai pila do, is dauran tumne mehnat bhi ki hai'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne kaha — 'Koi baat nahi, jab tak chhota bhai theek ho jaaye, meri mehnat keemat rakhti hai'"
+    },
+    {
+      "cast": [
+        "su_xinrou",
+        "su_wen"
+      ],
+      "hi": "Su Xinrou ne dawai bade katore mein daali aur khidki ke paas baithe Su Wen ke paas le aayi"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne teesri behen ko dekhkar bina kuch kahe katora le liya, chai ki tarah dheere-dheere peene laga"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne pyaar se kaha — 'Xiaowen jaldi mat karo, thandi karke peena, koi jaldi nahi'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Koi baat nahi, garam nahi hai!'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne kaha — 'Haan, Xiaowen bahut samajhdar hai, par ise saaf karke peena hi hai'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Fikr mat karo teesri behen'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Par aajkal kuch gadbad hai — shayad dawai ka side effect, har aadhi raat 'taakat bahar nikalti hai', pehle do din mein ek baar, ab raat bhar kai baar"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen dukhi ho gaya, pet bhi aajkal bechain hai, par dawai itni asardar hai ki bechaini mein bhi peeni padegi, purani sehat wapas laane ke liye"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Purani baat mat karo, pehle woh mujhe bhav nahi deti thi, ab woh mujh tak nahi pahunch sakti, mujhe unki maanyata nahi chahiye'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne kaha — 'Tum sahi ho, tum khud ho, dusron ki nazar ki parwah mat karo, bas afsos hai agar woh yahan hoti toh sab saath kitna achha hota'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Teesri behen, unke liye dukhi mat ho, unka Su ghar chhodna unka nuksaan hai, purana main galtiyan karta tha, par ye ghar chhodkar maa-baap ka virodh karne ki wajah nahi'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne sir hilaya — 'Xiaowen, tum sabse saaf dekhte ho, tumhe aise dekhkar main santusht hoon, Su parivaar tumhare haathon mein phool-phal sakta hai'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Fikr mat karo, main karunga, main Su ghar ko Jiangcheng ka pehla ameer ghar banaunga, jo mujhse nafrat karte hain woh samjhenge main Su Wen akela bhi kuch ban sakta hoon'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Tabhi awaaz aayi — 'Pff... pff pff...'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne poocha — 'Haan? Kaisi awaaz hai?'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Phir awaaz aayi — 'Pff... gudgud... Pff!' ek pal mein badbu phail gayi, Su Xinrou ne munh-naak band kiya, dar gayi — 'Xiaowen, tum... tum...'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen hans pada — 'Haha, koi baat nahi, har insaan ko teen zaroorat hoti hai, apni majboori ko maan lena badi baat nahi!'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne bhauhein sikodi — 'Main ye samajhti hoon, par agar zaroorat hai toh mujhe batao na, chup kyun rahe?'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne kaha — 'Fikr mat karo, jab tumhe bura nahi laga toh main maa-baap ko bula leti hoon!'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ka chehra badal gaya — 'Nahi! Maa-baap ko mat bulao!' woh badbu ke saath wheelchair fisalne laga"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Badbu paas aati dekh Su Xinrou peeche hatti — 'Xiaowen, aise nahi hoga, main tumhari madad nahi kar sakti, ruk jao main maa-baap ko bulati hoon'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Nahi! Main khud sambhal sakta hoon'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne kaha — 'Tumhara shareer majboor hai, behtar hai ruk jao!' aur peeche khade Su Qiming dono ko awaaz di — 'Maa, Papa, Xiaowen ne paakhana kiya! Usne pant mein paakhana kar liya!'"
+    },
+    {
+      "cast": [
+        "su_wen",
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "hi": "Maa-baap ke chehre badal gaye, Su Wen ki aankhon mein aansu aa gaye — woh teesri behen ki nek-niyati samajhta tha, par maa-baap ke saamne ye sharmnaak manzar; usne chehra dhaka, aasmaan ki taraf hans pada — 'Haha! Koi baat nahi! Itni chhoti baat main sambhal sakta hoon, kadkad... pff pff!'"
+    },
+    {
+      "cast": [
+        "wushou_daoshi"
+      ],
+      "hi": "Wushou ne Su Wen ko gaur se dekha — patle chehre par kaale ghere aur thaki aankhein"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ne kaha — 'Main poshan wale khane ka chef dhoondhti hoon, Xiaowen ko achha khana do, uska shareer kamzor ho gaya hai'"
+    },
+    {
+      "cast": [
+        "su_xinrou"
+      ],
+      "hi": "Su Xinrou ne dawai ko bade katore mein dheere se daala, bhanp uthti hui"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne kaha — 'Purana main galtiyan karta tha, par iska matlab ye nahi ki woh ghar chhodkar maa-baap ke khilaaf jaayen'"
+    },
+    {
+      "cast": [
+        "su_wen"
+      ],
+      "hi": "Su Wen ne wheelchair ko peeche fislaaya, badbu ke saath woh teesri behen ki taraf badhne laga"
+    },
+    {
+      "cast": [
+        "qin_xinlan"
+      ],
+      "hi": "Qin Xinlan ka chehra safed pad gaya — 'Kya! Ye kya ho gaya!'"
+    }
+  ]
+}

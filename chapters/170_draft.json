@@ -1,0 +1,390 @@
+{
+  "chapter": 170,
+  "title": "Su Wen Ne Thaga",
+  "source": [
+    "https://www.shuhaige.net/362440/125415035.html",
+    "https://www.shuhaige.net/362440/125415035_2.html"
+  ],
+  "listing": "https://m.shuhaige.net/362440/125415035.html",
+  "design": "Deep at night Muyan keeps waking to a faint rustling below stairs; next morning she goes down to ask about the cat that isn't there, while Wanqing drops her keys and hurries out under Muyan's rebuke. Xun, tight gym clothes and backpack ready, covers the sound with a brave promise to deal with whatever disturbs her — and Muyan, lips curling, lets the lie stand, then insists on joining his workout. At the Pao-Lu Gym the sign towers over an empty hall and a shattered door; Bainian, who tailed them by taxi, bursts out laughing that the fool got scammed — the gym boss ran off with the fees. How much? Twenty thousand, top-tier annual VIP. Silence falls: thousands are nothing to them, yet losing tens of thousands bites differently for people who have tasted hardship, and Bainian, on a hundred-rupee-a-week allowance under watch, computes how many collectibles that would buy. Muyan silences her last complaint about confiscated pocket money with a slap threat. Xun, a lifetime sharp enough that no one could cheat him of a coin, burns with shame as a vegetable uncle confirms the boss fled abroad, other victims gather cursing the empty gym, and the timing lands exactly on yesterday — the day he paid. He laughs off the police idea and resigns himself to the lesson, until a voice adds the investor remains: the Su Group's young master. Xun's eyes bulge, fists clench, fire surging — damn Su Wen, he'll skin him for stealing his money.",
+  "wardrobe": {},
+  "blocks": [
+    {
+      "geography": "Small house bedroom at night; the rustling sounds",
+      "props": [
+        "bed",
+        "teacup",
+        "phone"
+      ]
+    },
+    {
+      "geography": "Small house entry morning; tight gym clothes teasing",
+      "props": [
+        "backpack",
+        "shoes"
+      ]
+    },
+    {
+      "geography": "Small house entry; Muyan returns, keys fall",
+      "props": [
+        "keys",
+        "door"
+      ]
+    },
+    {
+      "geography": "Small house entry; the cat-sound cover story",
+      "props": [
+        "door"
+      ]
+    },
+    {
+      "geography": "Small house entry; Muyan joins the gym trip",
+      "props": [
+        "backpack"
+      ]
+    },
+    {
+      "geography": "Pao-Lu Gym entrance; the empty shattered gym",
+      "props": [
+        "gym sign",
+        "broken door"
+      ]
+    },
+    {
+      "geography": "Pao-Lu Gym entrance; scam revealed, twenty thousand lost",
+      "props": [
+        "gym sign"
+      ]
+    },
+    {
+      "geography": "Pao-Lu Gym entrance; silence and the allowance gap",
+      "props": [
+        "gym sign"
+      ]
+    },
+    {
+      "geography": "Pao-Lu Gym entrance; slap warning, burning shame",
+      "props": []
+    },
+    {
+      "geography": "Pao-Lu Gym entrance; investor is Wen, rage erupts",
+      "props": [
+        "gym sign"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Gehri raat mein soyi hui Su Muyan ek halki khiskaahat awaaz se jaag gayi — awaaz behad dheemi thi, par lagatar ki pareshaani ne use pareshaan kar diya"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne dheere se aankhein kholi, thaki hui baith gayi, bagal ki chai utha kar ek ghunt piya"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Ajeeb tha — jaag jaane ke baad woh awaaz sunayi hi nahi di; phone thodi der scroll karke woh phir sapnon mein kho gayi"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Par zyada der nahi guzri, wohi khiskaahat phir kaanon mein aayi; Su Muyan ne takiya pakda, jhunjhlahat mein kaan band kar liye — 'Neeche wale bhi... billi chillaye toh sambhalein bhi nahi......'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Agli subah jaldi Su Xun taaza-dam hokar utha, nashta khaakar kasrat ke liye jaane ko taiyaar hua — paisa kharch ho chuka tha, bekaar barbaad toh nahi kar sakta, woh kabhi ghaate ka sauda karne wala nahi tha"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian bagal mein bad-niyati se dekh rahi thi, kabhi-kabhi haath se chhoone lagi — 'Tum iss kas-kas kapdon mein jaa kahan rahe ho?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne us sharaarati chhote haath ko jhatak diya — 'Baat karni hai toh baat karo, haath-paon kam chalao!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Chheh, kya badi baat hai! Tum iss haal mein kahin chhoti ladkiyon ko phansane toh nahi jaa rahe?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne use ek safed aankh dikhayi — 'Paagal ho kya? Tumhare ghar chhoti ladkiyon ko phansane wale aise kapde pehente hain? Main kasrat ke liye jaa raha hoon, theek hai!'"
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "hi": "Su Bainian ne kaha — 'Kasrat? Tum woh snacks aur cold-drink kabhi na chhodne wale kasrat karne jaoge? Mujhe hans-hanskar mat maaro!' Su Xun ne kaha — 'Toh hans-hanskar mar jao, kuch kaam na ho toh mujhe pareshaan mat karo' — joota bandha, bag taiyaar kiya, chaaron taraf ek nazar daali — 'Haan toh, tumhari badi behen kahan hai? Nashta khaakar uska saya hi nahi dikha'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Main jaanti nahi, neeche sabzi lene gayi hogi?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Itni jaldi woh sabzi lene kyun jaayegi? Rehne do, main bhi nahi sambhalta; use keh dena dopahar ko main khaane wapas nahi aaonga'"
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "hi": "Kehte hi darwaza khula — Su Muyan andar aayi; Su Xun ne anjaane mein poocha — 'Tum gayi kahan thi?' Su Muyan ne maathe ko chhua, hairaan chehre ke saath kaha — 'Main neeche rehne walon ko dhoondhne gayi thi; kal raat mujhe lagatar billi ke chillane jaisi awaaz aati rahi, par neeche wala pati-patni billi rakhta hi nahi hai, sach mein ajeeb hai...'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ka chehra turant tang ho gaya"
+    },
+    {
+      "cast": [
+        "su_wanqing",
+        "su_muyan"
+      ],
+      "hi": "'Khadang!' ki awaaz ke saath Su Wanqing unke saamne se guzri, haath ki chaabi achanak gir gayi; Su Muyan ne jhuk kar chaabi uthaayi, gambhir chehre ke saath kaha — 'Dusri behen, tum aajkal kuch zyada hi bhoolakki ho gayi ho; kaam dhyaan se karna achha hota hai, ghar mein toh theek hai, par kaam par aisa karogi toh sirf apni zimmedari nahi, apne client ki bhi laparwahi hogi'"
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "hi": "'Haan, haan badi behen, toh main pehle jaati hoon' — Su Wanqing ne chaabi li aur mud kar chali gayi"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Par darwaze par pahunchte hi kaan mein aayi baat ne uske kadam rok diye — 'Woh... main poochhna chahta hoon woh billi wali awaaz badi thi kya? Usne tumhari neend kharab ki, woh main bardasht nahi kar sakta, pakka usse nipat lunga!'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Ye sunkar Su Muyan ke honth khile, usne seedha Su Xun ko dekha — 'Koi baat nahi, awaaz behad halki thi, main pakka bhi nahi hoon ki woh billi thi bhi ki nahi; shayad mera hi veham ho'"
+    },
+    {
+      "cast": [
+        "su_wanqing"
+      ],
+      "hi": "Su Wanqing jaldi-jaldi nikal gayi; aur Su Xun ne sar khujlaya, jhoothi si muskaan ke saath kaha — 'Haha aisa tha kya? Bas tumhari neend kharab na ho, toh theek hai; main bhi chalta hoon'"
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "hi": "Par woh kadam badhata hi tha ki ek patli baanh ne use rok liya — 'Ruko, tum is haal mein jaa kahan rahe ho?' Su Xun ne kaha — 'Main kasrat ke liye? Kya hua?'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne kaha — 'Kasrat? Achanak kasrat kya hai?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Ye kya baat hui? Kya main roz sofa par letkar drink peeun aur snacks khaun tabhi theek hai? Kya tum chahti ho main ek bekaar insaan ban jaaun?'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ka lehja kamzor pad gaya — 'Nahi. Mera matlab tha waise bhi main khaali hoon, main tumhare saath chalti hoon'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Kya? Tum bhi jaa rahi ho?'"
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_bainian"
+      ],
+      "hi": "Su Muyan bhi uske saath kasrat ke liye nikal padi — aur peeche-peeche Su Bainian bhi taxi pakadkar unke peeche aa pahunchi, bina kisi ko khabar kiye"
+    },
+    {
+      "cast": [
+        "su_xun",
+        "su_muyan",
+        "su_bainian"
+      ],
+      "hi": "Pao-Lu Gym ke saamne bada sa board, andar khaali jagah, toota hua darwaza dekhkar Su Xun, Su Muyan aur Su Bainian teenon ek dusre ka munh dekhne lage, chehron par hairaani thi"
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Nahi, Su Bainian tum kab aayi?' Su Bainian ne kaha — 'Taxi se peeche aayi, par kya tum focus galat jagah laga rahe ho? Pakka yahi woh gym hai jahan tum aana chaahte the?'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne susti se sar hilaya — 'Pao-Lu Gym, is board par bhagta hiran logo, koi galti nahi hai?!'"
+    },
+    {
+      "cast": [
+        "su_bainian",
+        "su_xun"
+      ],
+      "hi": "Su Bainian ne kaha — 'Toh andar ke upkaran, andar ke karmchari kahan hain?' Su Xun ne kaha — 'Mujhe nahi pata!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Tabhi achanak ek khule-aam hansne ki awaaz ne dono ke kaan cheer diye — 'Hahaha... hahaha! Badi behen dekho ye bewakoof, ye dhoka kha gaya! Ye asal mein dhoka kha gaya! Ye gym saaf paisa lekar bhaag gaya hai, ye bewakoof aur use paisa charge kar diya — hans-hanskar mar raha hoon!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ka chehra kaala pad gaya — 'Su Bainian, mujhe bahar tum par ghar wali saza dene par majboor mat karo!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian Su Muyan ke peeche chhup gayi, kapde ka kona kas kar pakda, bilkul bekasoor chehre ke saath boli — 'Badi behen dekho use!'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ko sir dard mehsoos hua — 'Bas karo, bechara pehle hi dhoka khaakar pareshaan hai, tum yahan bekaar ki baaton mein mat pado, warna thodi der baad mujhse madad mat maangna'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Baatein khatm karke Su Muyan ne Su Xun ki taraf dekha — 'Xiaoxun, kal tumne kitna charge kiya? Agar zyada nahi hai toh bhi parwah nahi, bas ise......'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Su Xun ne kaha — 'Maine bees hazaar charge kiye! Saal bhar wali sabse unchi VIP type!'"
+    },
+    {
+      "cast": [
+        "su_xun",
+        "su_muyan",
+        "su_bainian"
+      ],
+      "hi": "Sab turant khaamosh ho gaye; kuch hazaar aur kuch das hazaar unke liye chhoti rakam thi, par ek saath kuch hazaar aur das hazaar khone ka ehsaas bilkul alag hota hai — khaas taur par inn dinon kasht jhelne walon ke liye"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian bhi hansna band kar gayi, ungliyon par ginne lagi ki woh kitne collectible khilone khareed sakti hai"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Use abhi ek hafte ke sirf sau rupaye milte hain, woh bhi har tarah ki nigrani mein; aur kisi ek ne ek jhatke mein dason hazaar paani mein daal diye — insaan aur insaan ke beech itna fark kaise ho sakta hai?"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Badi behen, tum hamesha kehti ho main zyada kharch karti hoon, dekho asal barbaadi karne wala toh yahi hai...'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne kaha — 'Band karo! Na bolo toh koi tumhe goonga nahi samjhega!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian ne kaha — 'Badi behen ismein tum gussa bhi nahi ho? Toh pichli baar maine das rupaye zyada kharch kiye toh tumne meri pocket-money kyun zabt kar li thi?'"
+    },
+    {
+      "cast": [
+        "su_muyan"
+      ],
+      "hi": "Su Muyan ne kaha — 'Su Bainian! Phir bologi toh mujhe tumhe thappad maarnे par majboor mat karo!'"
+    },
+    {
+      "cast": [
+        "su_bainian"
+      ],
+      "hi": "Su Bainian muskurakar boli — 'Hee hee bas mazak mein kaha tha, gusse mein mat aao' — badi behen ka kaala chehra dekh woh turant chup ho gayi, aur munh par seal lagane jaisa ishaara kiya"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Woh chup thi, par Su Xun ke mann ki bechaini aadhi bhi kam nahi hui — is zindagi mein woh hamesha tez-tarar raha, pehle toh use ek rupaya bhi koi dhoka nahi de sakta tha, aaj aakhir dason hazaar dhoke mein chale gaye?"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Ye kitni badi beizzati hai!"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Sabzi wale chacha ki baat sunkar Su Xun aur pareshaan ho gaya — 'Aye dost, tumhare iss haal se lagta hai tum bhi kasrat ke liye aaye ho na? Bahut din se nahi aaye kya? Ye gym ka maalik bhaag gaya hai — pakki khabar ke hisaab se woh desh se bahar chhupa baitha hai! Afsos hai mere woh do hazaar ka!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Theek usi waqt kuch aur log gym se paisa maangne aaye — ek pal mein kai bewakoof wahaan ikatthe ho gaye, khaali gym ki taraf ungliyon se ishaara kar kar gaali dene lage; Su Xun ke liye sabse bardasht na hone wali baat woh thi ki musibat ka samay asal mein kal wala tha jab usne paisa diya tha"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "Doosron ka paisa dhoke mein gaya, woh wapas milne ki chinta mein hain, aur woh khud aage badhkar dene gaya tha — ye sunne mein hi kitna bewaqoofi-bhara aur be-zubaan kar dene wala hai!"
+    },
+    {
+      "cast": [
+        "su_muyan",
+        "su_xun"
+      ],
+      "hi": "Su Muyan ne kaha — 'Xiaoxun, toh kya karein? Kya hum police mein report karke uska paisa wapas lein?' Su Xun turant hans pada — 'Wapas lein? Kaise lein? Suna nahi unhone kya kaha? Aadmi desh se bahar bhaag gaya hai, kaise wapas lein?' — asal mein woh chahe toh wapas le sakta tha, bas in dason hazaar ke liye bhaag-daud karna nahi chahta tha; aakhir mein woh maan gaya — 'Haah, rehne do, ise ek seekh samajh lo, main dil ka achha hoon, hisaab-kitaab mein padna pasand nahi — ise bhalaai ka kaam samajh lo!'"
+    },
+    {
+      "cast": [
+        "su_xun"
+      ],
+      "hi": "'Haan toh, tum logon ne suna nahi? Gym ka maalik bhaag gaya hai, par unka investor abhi baaki hai — kaha jaata hai woh Su Group ka young master hai!' — ek dusri awaaz boli — 'Haan, suna hai, par woh investor hone ke baawjood Su Group ka hai; chahe hum usse zimmedari maangna chahein, shayad mushkil hi hoga' — ye sunte hi Su Xun ki aankhein ekdum phail gayin, mutthiyaan kas gayin, ek umadti aag turant upar uth gayi — 'Bhos! Kambakht Su Wen meri rakam nigal gaya! Main pakka teri chaamdi kheenchoonga!'"
+    }
+  ]
+}

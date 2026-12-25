@@ -505,3 +505,23 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
   - 160 `1MGWe8nyKtuykHDw3dBoOHYb648BemmEK`
 - **Uploads** 40/40 in 5 batches of 8 — zero rate-limits. Verify list_files ×10 → `total_count: 4` each → **40/40**.
 - Images/audio for 151–160 NOT generated (separate pending phase, ask user first).
+
+## 161–170 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 161–170**: 161=125415018 single; 162=125415020+_2; 163=125415021+_2; 164=125415024 single; 165=125415026+_2; 166=125415027+_2; 167=125415029 single; 168=125415031+_2; 169=125415033 single; 170=125415035+_2 (www.shuhaige.net/362440/). Canonical URLs in each draft `source[]`.
+- **Titles**: 161 Wanqing Ka Aakhri Faisla; 162 Anokhi Ek Raat; 163 Daraavni Bainian; 164 Xinrou Ki Nek-Niyati; 165 Gandagi Yoddha Su Wen; 166 Ghar Jamaai Ki Talaash; 167 Bainian Ke Durian-Karela Bun; 168 Kya Wanqing Bhaag Gayi?; 169 Pati-Patni Ka Jhagda, Wen Ki Sulah; 170 Su Wen Ne Thaga.
+- **Drafts** `chapters/161…170_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups) after repairs: 163 CJK slip `臭苏寻`→"badmaash Xun"; 164 write-script patch (stray bracket) + 6 beats added; 165 −1 beat (standalone badbu line dropped); 166 internal near-dup reword (josh-faisla beats b16/b17 → new cold-smile beat); 167 near-dup fix (two "Su Xun ne kaha — Wanqing?" beats → naam sudhaara opening); 169 cross-dup vs 166 b7 → "ne use lalkara" reword. cast.json unchanged this batch (43; IDs used incl. su_xun, su_muyan, su_wanqing, su_bainian, su_xinrou, su_qiming, qin_xinlan, su_wen, wushou_daoshi, wu_antai, wu_tengfei).
+- **Packs**: durations **286/299/433/470/557/650/552/659/626/694**. Post-pack CJK sweep = CLEAN all 40 files.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 161 `1Pb7-JGLpK7gRwFhBt2NulX13hjcJY19k`
+  - 162 `1YyXK_rSjSvcEp1CYlZFOfzfK1djv6UYk`
+  - 163 `1AtXBsgaRw8Wv0w4sgaJl55VAECHSdvqV`
+  - 164 `1w20UVyNaCsvMl0Q8IXfOFTzQYojXqDwk`
+  - 165 `1HFcMaixRlbqKf1GqtsrWXNVCm282i_yq`
+  - 166 `1h0R_sAvKaqhrAJS3T5gbSCTPE1s4W-Ak`
+  - 167 `1aIqDOX6eV4bSBi3Fp-kffYDtyqOXPR23`
+  - 168 `1o6Gw6kHISJn2qlpKk48Z6445XFs9ucvz`
+  - 169 `15N2rVXQiOtDKBd3Rh7QIkFpL2ONvGYNj`
+  - 170 `1_FnArqO4MsZutXJVCZA_O2ZNbQu0HFtP`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`) as user directed; 1 rate-limit hit at ch166 narration, retried next reply OK — **40/40**.
+- Images/audio for 161–170 NOT generated (separate pending phase, ask user first).
