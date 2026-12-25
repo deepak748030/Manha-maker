@@ -67,3 +67,4 @@
 2026-12-22 CH151 Batch-3 = 10/10 PASS (Xun last-stand -> doors-burst guards -> Pingsheng stone-face entry -> kaan-khol). 29/50 committed. Next: Batch-4 s30-s39 verdict arc.
 2026-12-22 CH151 Batch-4 = 10/10 PASS (hukm "sabko pakad lo" -> shaanti -> verdict -> seize-escort). 39/50 committed. Next: Batch-5 s40-s49 exit/ending arc.
 2026-12-22 CH151 Batch-5 = 10/10 PASS (khel khatam -> dhoop-exit -> dono-bhai exit -> car-neend -> Pingsheng muskurahat). 49/50 committed. Next: final s50 + section-14 verify.
+2026-12-22 CH151 COMPLETE 50/50 (7,945,101 B) — "Xun Ne Sabko Sambhaal Liya". Section-14 verified: 50 files s01-s50, zero missing. Next: CH152 prep when directed.
