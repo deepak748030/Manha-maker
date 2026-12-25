@@ -65,3 +65,4 @@
 2026-12-22 CH151 Batch-1 = 9/10 PASS (lobby kaher -> thapad starburst-cover -> haath-jod). s03 held (ref-path typo, retry next). 9/50 committed. Next: s03 retry + Batch-2 s11-s19 boardroom arc.
 2026-12-22 CH151 Batch-2 = 10/10 PASS (s03 retry + shooting-band -> boardroom table-thap/hukm + overcoat stride). s05 border center-cropped. Gu Pingsheng lock held. 19/50 committed. Next: Batch-3 s20-s29.
 2026-12-22 CH151 Batch-3 = 10/10 PASS (Xun last-stand -> doors-burst guards -> Pingsheng stone-face entry -> kaan-khol). 29/50 committed. Next: Batch-4 s30-s39 verdict arc.
+2026-12-22 CH151 Batch-4 = 10/10 PASS (hukm "sabko pakad lo" -> shaanti -> verdict -> seize-escort). 39/50 committed. Next: Batch-5 s40-s49 exit/ending arc.
