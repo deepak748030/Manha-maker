@@ -79,3 +79,4 @@
 2026-12-22 CH153 Batch-1: s01-s10, QA 10/10 PASS (card/coupons/papers all blank). Committed 10/50.
 2026-12-22 CH153 Batch-2: s11-s19, QA 9/9 PASS. Committed 19/50.
 2026-12-22 CH153 Batch-3: s20-s29, QA 10/10 PASS. Committed 29/50.
+- CH153 Batch-4: s30-s34, s36-s38 generated (8/10; s35/s39 hit turn limit instantly on retry), QA 8/8 PASS. Total 37/50. Night pajamas fully clothed; sofa air-gaps held; doors blank.

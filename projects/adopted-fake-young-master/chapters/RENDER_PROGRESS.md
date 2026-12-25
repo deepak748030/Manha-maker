@@ -537,3 +537,14 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - [x] CH153 Batch-1 2026-12-22: s01-s10 generated 10/10 SUCCESS; QA 10/10 PASS (s01 flat entry wide 3 sisters PERFECT, s02 baal-phail two-shot, s03 Muyan muskura close, s04 Bainian uchhli hop solo PERFECT, s05 keys+blank-card detail hand card zero numerals, s06 kiska wide 3 blank papers, s07 sau-crore card reveal two-shot card blank, s08 Bainian aankhein-phati close, s09 coupon-samosa empty-purse solo blank coupon slips, s10 Muyan 100rs-rule solo). Committed 10/50.
 - [x] CH153 Batch-2 2026-12-22: s11-s19, 9/9 SUCCESS; QA 9/9 PASS (s11 sau-rupaye outrage wide 3 PERFECT, s12 Muyan wink paani-glass two-shot PERFECT, s13 Bainian pighal coupon close, s14 Muyan budget-nahi crossed-arms solo, s15 Wanqing khana-ghar-jaisa laugh close, s16 hallway selection wide 3 blank doors NO plates PERFECT, s17 Bainian corner-wala pointing two-shot, s18 Muyan corner-mera close, s19 Wanqing koi-bhi-kamra shrug solo). Committed 19/50.
 - [x] CH153 Batch-3 2026-12-22: s20-s29, 10/10 SUCCESS; QA 10/10 PASS (s20 Wanqing doorway entry solo, s21 Xun-room freeze wide SOLO PERFECT unmade bed/hoodie/sneakers/blank desk, s22 oh-no hands-cheeks two-shot, s23 Muyan wo-kamra-uska close, s24 Wanqing darwaza-khula shrug solo, s25 Muyan keys pointing next-door solo PERFECT, s26 laal-chehra wide 3, s27 Muyan mardon-se-nafrat turned-away two-shot, s28 Muyan exception-soft close, s29 Wanqing samjhi solo). Committed 29/50.
+
+### CH153 Batch-4 (s30-s34, s36-s38) — 37/50
+- s30 Bainian taang-khinch joke hands-over-mouth giggle solo PASS
+- s31 Muyan brass-key law + next blank door pointing, Wanqing beside, Bainian peeking giggle wide PASS (doors blank no plates)
+- s32 raat teenon sofa pajamas wide: Bainian giggling / Wanqing anxious / Muyan arms-crossed PASS
+- s33 Muyan corridor shadow sidelong finger-to-lips solo PASS
+- s34 Muyan bed-edge chin-on-hand moonlight solo, blank notebook PASS
+- s36 andhera living room wide: Xun+Wanqing sofa opposite ends air-gap + Muyan doorway silhouette PASS (3 people)
+- s37 Wanqing toofan hands-raised explaining two-shot, Xun chin-on-hand air-gap PASS
+- s38 Wanqing haq-soch tearful lip-bite collar-clutch close PASS
+- s35 + s39 FAILED generation (10/turn limit) — regen next turn with Batch-5 start
