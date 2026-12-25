@@ -560,3 +560,9 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - s45 Xun plan-cancel-nahi calm half-smile finger-close PASS
 - s46 featureless BLACK silhouette doorway moonlight, Wanqing sleeping bed PASS
 - s47 shadow whisper two-shot, Wanqing sitting up blanket-clutch air-gap PASS
+
+### CH153 FINAL Batch-6 (s48-s50) — 50/50 COMPLETE
+- s48 Wanqing aankhein-khuli close bed shock PASS (v1 split-panel diptych DEFECT, regen single-frame clean)
+- s49 Xun revealed half-moonlight solo muskura presenting-palms PASS
+- s50 FINAL Wanqing heartbeat profile close blanket-clutch PASS
+- §14 VERIFY: COUNT=50 BYTES=6182734 MISSING=0
