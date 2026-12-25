@@ -63,3 +63,4 @@
 2026-12-22 CH150 COMPLETE 50/50 (7,458,915 B) — "Paparazzi Ne Ghera Qingxia". Section-14 verified: 50 files s01-s50, zero missing. Next: CH151 prep when directed.
 2026-12-22 CH151 PREP: "Xun Ne Sabko Sambhaal Liya" (50 beats/377s). Beat map + comic-violence staging saved in RENDER_PROGRESS. Anchors Xun/Qingxia/Gu Pingsheng viewed. Next: Batch-1 s01-s10 on user direction.
 2026-12-22 CH151 Batch-1 = 9/10 PASS (lobby kaher -> thapad starburst-cover -> haath-jod). s03 held (ref-path typo, retry next). 9/50 committed. Next: s03 retry + Batch-2 s11-s19 boardroom arc.
+2026-12-22 CH151 Batch-2 = 10/10 PASS (s03 retry + shooting-band -> boardroom table-thap/hukm + overcoat stride). s05 border center-cropped. Gu Pingsheng lock held. 19/50 committed. Next: Batch-3 s20-s29.
