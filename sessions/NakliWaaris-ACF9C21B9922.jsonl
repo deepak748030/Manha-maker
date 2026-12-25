@@ -263,3 +263,4 @@
 {"parent": "31ce8a09fc7a4c9e757a9f63daa04e82442b8922", "note": "CH153 Batch-2 19/50 committed QA 9/9 PASS; next Batch-3 s20-s29 galat kamra + exception argument", "staged": {}}
 {"parent": "f0ce2af19b31638dc3400036fae9e60604876410", "note": "CH153 Batch-3 29/50 committed QA 10/10 PASS; next Batch-4 s30-s39 joke/next-room/night sofa tension", "staged": {}}
 {"parent": "70fa29aece7e72cc54cac616b4f70ec8fd53f7dc", "note": "CH153 Batch-4 37/50 committed QA 8/8 PASS (s35+s39 pending limit); next s35/s39 regen + Batch-5 s40-s47", "staged": {}}
+{"parent": "9fb8a1bc6bb0e0b57927292076204800a31e0598", "note": "CH153 Batch-5 47/50 committed QA 10/10 PASS; final Batch-6 s48-s50 aankhein-khuli/Xun reveal/heartbeat profile", "staged": {}}

@@ -548,3 +548,15 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - s37 Wanqing toofan hands-raised explaining two-shot, Xun chin-on-hand air-gap PASS
 - s38 Wanqing haq-soch tearful lip-bite collar-clutch close PASS
 - s35 + s39 FAILED generation (10/turn limit) — regen next turn with Batch-5 start
+
+### CH153 Batch-5 (s35, s39-s47) — 47/50
+- s35 Muyan shak-gehra narrowed close fingertip-lip PASS (regen)
+- s39 Xun raat-ko-kamre whisper lean two-shot, Wanqing gasp hand-chest, air-gap NO contact PASS (regen)
+- s40 Wanqing dil-dhadka both-hands-chest close PASS
+- s41 dinner table wide 4: Bainian puffed-cheeks / Wanqing trembling chopsticks shake-lines / Muyan stern head / Xun calm PASS
+- s42 Xun muskura kaam-ki-baat open-palm two-shot, Wanqing frozen chopsticks PASS
+- s43 Muyan kuch-gadbad sidelong extreme close PASS
+- s44 Muyan raat-ko-mat-aana standing point two-shot, Xun seated across table PASS
+- s45 Xun plan-cancel-nahi calm half-smile finger-close PASS
+- s46 featureless BLACK silhouette doorway moonlight, Wanqing sleeping bed PASS
+- s47 shadow whisper two-shot, Wanqing sitting up blanket-clutch air-gap PASS
