@@ -36,3 +36,4 @@
 - CH146 COMPLETE (2026-12-22): final 4/4 PASS. §14 verify COUNT=50 BYTES=7431034 zero missing. Chapter arc: phone-shock + tooth-mark confrontation, khana-band punishment, Qin Yue reveal + "mera pati tum ho" + trust deal, dinner empty-chair beat, 2AM Su Wen awakening + secret call + Qingxia memory + dawn resolve hook.
 - CH147 prep+Batch-1 (2026-12-22): docs read FULL (50 beats/345s, "Phoenix Banam Su Wen"); 10/10 PASS. CH147 = 10/50 committed. Note s03 dusk-lighting drift accepted (expression/point perfect).
 - CH147 Batch-2 (2026-12-22): 10/10 PASS — BIMARI flip, Wanqing kaam tease, Su Corp khatam monologue. CH147 = 20/50 committed.
+- CH147 Batch-3 (2026-12-22): 10/10 PASS — Bainian whisper-to-idea arc. CH147 = 30/50 committed.
