@@ -172,3 +172,4 @@
 {"parent": "4c554566481bc048101dce7b702ad3b583137df6", "note": "CH141 s24 regen (arm-across fixed) + s30-s38 done 10/10, bed-edge scene passed; 38/50", "staged": {}}
 {"parent": "57e018d6ea34a4a7ad898f12196eb8d38e54258c", "note": "CH141 batch-5 s39-s48 done 10/10 zero blocks; 48/50, s49-s50 left", "staged": {}}
 {"parent": "38320297b5a60c2f72a27dd4b68c1b4b28046f8b", "note": "CH141 COMPLETE 50/50 zero blocks; awaiting Drive upload instruction", "staged": {}}
+{"parent": "1818a430b0f5013e424ccacc642b690ff8bdff98", "note": "CH141 upload partial s01-s24/50, rate-limit stop, resume s25 next", "staged": {}}
