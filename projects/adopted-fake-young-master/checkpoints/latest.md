@@ -1,9 +1,8 @@
-# Checkpoint - CH144 COMPLETE (2026-12-22)
-
-- Chapter 144 "Din Dahade Kya Pagalpan": 50/50 scenes generated, inspected, approved. 50 files, 7802370 bytes, ZERO missing (S14 verified).
-- Arc: hospital electro day - dawai/calm - relapse shouts - door locked - time-lapse - Su-ghar parents - Qingxia gaana/album TUTAWAR! - charts storm - signing event quotes - final empty-heart close.
-- NEW USER RULES (2026-12-22, strict): (1) generate in 10-10 batches; (2) NO bubble-like text - comic expressions/feelings carry scenes (applied s44-s50; s38 cover title kept as artwork); (3) strict anatomy-direction logic (body direction == head direction); (4) every turn ends with ask_user question, option 1 = recommended (PDF S15).
-- Chapter regens: s20 duplicate-Wen fix; s42 v1 FAIL (backs anatomy, user-caught) -> v2 true-backs PASS; s48 v1 edge-figure + v2 blob-bg rejects -> v3 clean PASS.
-- PDF V1.0 (tate.pdf, Drive 1cGvwQqY-9Raovpof7MFNSvo7aZu18jbQ) re-read in full 2026-12-22 and applied.
-- Next: CH145 - fetch Drive folder "Chapter 145", read BeatSync full, beat map, VIEW anchors before batch 1, generate in 10-batch.
+# CH145 COMPLETE — 2026-12-22 (checkpoint)
 - Session key: NakliWaaris-ACF9C21B9922 | Branch: arena/e64a95c9-manha-maker
+- CH121–141 delivered (54/54 with Drive). CH142/143/144/145 COMPLETE 50/50 each (local).
+- CH145: 50 files, 6,786,712 B, ZERO MISSING (§14 verified). All scenes WORDLESS (NO-BUBBLE rule: expressions/gestures only, zero text/bubbles).
+- CH145 locks used: Xun spiky black+brown-highlight hair, mole L cheek, brown hoodie; Muyan long center-part black hair, pearl stud, black blazer/white shirt; Bainian high ponytail light-brown, wispy bangs, amber eyes — bath scenes modest beige belted bathrobe.
+- Comedy beats: naak-laat = door-burst starburst solo-recoil (s23); cheek-bite = hug + starburst covering contact (s36/s38-s41); tooth marks s44/s49/s50 = two tiny pink stamps.
+- Standing rules: STRICT QUESTION every turn end (option-1 recommended); batches of 10; NO bubble text; defective = regenerate; self-audit direction/gesture-visibility before PASS (lessons #10 backs-logic, #11 viewpoint-gesture, #12 OTS-duplicate-trap).
+- NEXT: CH146 — fetch Drive folder "Chapter 146" BeatSync+Narration, mkdir chapters/146/scenes, view anchors for any new chars, batches of 10, commit+push every turn.
