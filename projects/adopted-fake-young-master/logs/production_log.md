@@ -95,3 +95,4 @@
 - CH155 Batch-3: s12 regen (softened, no slap wording) + s21-s29, QA 10/10 PASS. Both starburst gags clean, banquet staging locked. Total 29/50.
 - CH155 Batch-4: s30-s39 QA 10/10 PASS. Qingyu lock defined at s33, consistent across all her scenes. Total 39/50.
 - CH155 Batch-5: s40-s49 QA 10/10 PASS. Damaad reveal + object chaos + wine-spray all clean. Final s50 next. Total 49/50.
+- CH155 FINAL: s50 QA PASS. CH155 COMPLETE 50/50, §14 COUNT=50 BYTES=6961826 MISSING=0. "Meri Object Bhi Chalega" delivered. Next: CH156 prep.
