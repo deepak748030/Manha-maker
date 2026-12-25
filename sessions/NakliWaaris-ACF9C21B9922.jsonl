@@ -271,3 +271,4 @@
 {"parent": "5cbc9bb794020da1d7fd5821a24efaf80ede8ccb", "note": "CH154 Batch-3 28/50 committed QA 9/9 PASS (s15 regen clean); s29/s30 pending softened regen next; then s31-s38", "staged": {}}
 {"parent": "22db22c825f28b46de25657f6dc6acb3128dedc1", "note": "CH154 Batch-4 37/50 committed QA 9/9 PASS; s29 pending static regen + Batch-5 s39-s47", "staged": {}}
 {"parent": "9eb0148658003c768e6c42b6f984c100d6fa614c", "note": "CH154 Batch-5 46/50 committed QA 9/9 PASS; s47 held jar-glyphs regen final + s48-s50", "staged": {}}
+{"parent": "e3be8d134a1a5782c11a4b0944026ffd58e5faa1", "note": "CH154 COMPLETE 50/50 QA final 4/4 PASS (s47 v3 jars bare clean); §14 COUNT=50 BYTES=7792070 MISSING=0; next CH155 prep", "staged": {}}

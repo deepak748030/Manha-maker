@@ -88,3 +88,4 @@
 - CH154 Batch-3: s15 regen clean + s21-s28, QA 9/9 PASS committed. s29 blocked by moderation, s30 pending limit — softened prompts queued next turn. Rampage fully comic, zero injury. Total 28/50.
 - CH154 Batch-4: s30-s38 QA 9/9 PASS committed; s29 held (moderation x2, static regen next). Total 37/50.
 - CH154 Batch-5: s29 static resolved + s39-s46 QA 9/9 PASS committed; s47 held minor jar glyphs regen final. Total 46/50.
+- CH154 FINAL: s47 regen (v3 clean, jars bare) + s48-s50 QA 4/4 PASS. CH154 COMPLETE 50/50, §14 COUNT=50 BYTES=7792070 MISSING=0. "Su Wen Ne Dono Buzurg Ko Uda Diya" delivered. Next: CH155 prep.
