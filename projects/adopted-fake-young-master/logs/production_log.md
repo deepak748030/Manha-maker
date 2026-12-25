@@ -48,3 +48,4 @@
 - 2026-12-22 CH148 Batch-5 s40-s48 = 9/10 PASS (trophy bhanda-phoot, starburst/no-contact discipline held); s49 BLOCKED by filter, softer regen pending. 48/50 committed.
 - 2026-12-22 CH148 FINAL: s49 softer regen PASS + s50 PASS. §14 COUNT=50 BYTES=8297794. CH148 COMPLETE 50/50 committed.
 - 2026-12-22 CH149 PREP: "Xun Ne Wanqing Ko Choom Liya" 50 beats/304s FULL read; folder 1etu-b1fg90q6N5VzUPRoUKseERsr90a-; Xun+Muyan anchors viewed correct; 149/scenes created; Batch-1 s01-s10 next.
+- 2026-12-22 CH149 Batch-1 s01-s10 = 9/10 PASS; s04 DUPLICATE-Xun held for regen (single-figure lock). 9/50 committed.

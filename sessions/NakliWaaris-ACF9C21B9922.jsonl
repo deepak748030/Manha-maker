@@ -231,3 +231,4 @@
 {"parent": "a3a02486c61d4d5a082b815fb8a7f1a033d30985", "note": "CH148 Batch-5 9/10 PASS; s49 blocked (softer regen pending); 48/50 committed; next s49 regen + s50 final + verify", "staged": {}}
 {"parent": "ac0728f518e46e64970a41cf8b71034bd9a2d33a", "note": "CH148 COMPLETE 50/50 8297794 B; s49 softer regen PASS + s50 PASS; next CH149 prep", "staged": {}}
 {"parent": "de304b6e1eea08b04620f5b7107f8d78b0d4e2af", "note": "CH149 PREP done: Xun Ne Wanqing Ko Choom Liya 50 beats/304s FULL read; anchors viewed; Batch-1 s01-s10 next", "staged": {}}
+{"parent": "b78f32a648343199ba25740f1d6378f4add73892", "note": "CH149 Batch-1 9/10 PASS; s04 duplicate held; 9/50 committed; next s04 regen + Batch-2 s11-s19", "staged": {}}
