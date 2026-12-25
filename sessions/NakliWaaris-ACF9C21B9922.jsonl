@@ -269,3 +269,4 @@
 {"parent": "f312c223155bac25246a782fe892f216d07cb272", "note": "CH154 Batch-1 10/50 committed QA 10/10 PASS; next Batch-2 s11-s20 dar-rahe-the/Su Xun naam/freeze", "staged": {}}
 {"parent": "6a76ed796e7cf1adbb03c892cc5c427f5c91430d", "note": "CH154 Batch-2 19/50 committed QA 9/9 PASS; s15 HELD readable-text defect regen next; next s15 regen + Batch-3 s21-s30 rage rampage comic", "staged": {}}
 {"parent": "5cbc9bb794020da1d7fd5821a24efaf80ede8ccb", "note": "CH154 Batch-3 28/50 committed QA 9/9 PASS (s15 regen clean); s29/s30 pending softened regen next; then s31-s38", "staged": {}}
+{"parent": "22db22c825f28b46de25657f6dc6acb3128dedc1", "note": "CH154 Batch-4 37/50 committed QA 9/9 PASS; s29 pending static regen + Batch-5 s39-s47", "staged": {}}

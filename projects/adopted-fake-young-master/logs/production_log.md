@@ -86,3 +86,4 @@
 - CH154 Batch-1: s01-s10, QA 10/10 PASS. Wen puffy-cheek comic swelling, face clean; radio blank; two-meter gap staging exact. Total 10/50.
 - CH154 Batch-2: 9 generated, QA 9/9 PASS committed; s15 HELD (readable "SU XUN" text under lip) — regen next turn. Total 19/50.
 - CH154 Batch-3: s15 regen clean + s21-s28, QA 9/9 PASS committed. s29 blocked by moderation, s30 pending limit — softened prompts queued next turn. Rampage fully comic, zero injury. Total 28/50.
+- CH154 Batch-4: s30-s38 QA 9/9 PASS committed; s29 held (moderation x2, static regen next). Total 37/50.
