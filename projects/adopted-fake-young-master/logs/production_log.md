@@ -101,3 +101,4 @@
 - CH156 Batch-2: s11-s20 QA 10/10 PASS. Uncle rule + Haibo Africa joke clean. Total 20/50. NOTE: git push stalling at upload since Batch-1 (remote stuck at prep 5c8bc1b); commits safe locally, retry each turn.
 - CH156 Batch-3 PARTIAL: 6/10 QA PASS committed (s21,s22,s24,s25,s26,s27; s24/s26 frames file-swapped so door-palm frame sits at s26 darwaza-khula). 4 HELD on beat-map audit (s23 Xun, s28 Qingwan, s29 Xun point, s30 Qingwan laugh — generated characters swapped) — regen FIRST next turn, then s31-s36. Total 26/50.
 - CH156 Batch-4: 4 held regens RESOLVED (s23 Xun, s28 Qingwan, s29 Xun self-point, s30 Qingwan laugh) + s31-s36 generated, QA 10/10 PASS committed. Evening Su House arc begun (warm lamp, pajama sisters, sofa stare). Total 36/50.
+- CH156 Batch-5 PARTIAL: s38-s46 QA 9/10 PASS committed (wrong-room argument + lock-rule arc clean, pajama sisters consistent). s37 HELD minor wall oval marks — regen final batch first. Total 45/50.
