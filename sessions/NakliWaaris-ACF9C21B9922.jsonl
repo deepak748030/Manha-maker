@@ -182,3 +182,4 @@
 {"parent": "740fe0429621fdea30b6d348c87db12611917308", "note": "USER CORRECTION: pre-gen anchor verify EVERY char EVERY batch; Wen=SUIT anchor always; Xinlan=late-50s auburn curls pearls pink cardigan lock; regen s15-s30 ordered", "staged": {}}
 {"parent": "786e51467f0da4adc0dff1f09ccd996ab996802c", "note": "CH142 regen s15-s24 done 10/10 anchor-exact, self-QA all pass; s25-s30 regens next", "staged": {}}
 {"parent": "a2ffbb07fbfedd391b6881ab26030e7b9cc9c07d", "note": "CH142 regen s25-s30 + new s31-s34 = 10/10 anchor-exact, self-QA clean; 34/50 valid", "staged": {}}
+{"parent": "424a386b84841476ce6f0d0ddeb059d4f06adabb", "note": "CH142 s35-s44 done 10/10, self-QA caught s36 double-Wen -> regen pending next turn (limit); 44/50", "staged": {}}
