@@ -1,8 +1,9 @@
-# Latest Checkpoint (per MASTER AUTOMATION PROMPT V1.0 §11)
+# Latest Checkpoint (tate.pdf §11)
 
-- **Date:** 2026-12-22 | **Branch:** arena/e64a95c9-manha-maker
-- **Last completed:** CH142 s44 (44/50 on disk, pushed @ 2bc9458)
-- **Next:** regen ch142_s36 → generate s45–s50 → FULL 50-image checkpoint → auto-fetch CH143
-- **Counts (CH142):** generated 44, approved 43, failed/retry 1 (s36), manual-review 0, new characters 0
-- **Unfinished:** CH142 completion; CH143 prep from Drive main folder 1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6
-- **Recovery rule:** if memory lost → git fetch origin arena/e64a95c9-manha-maker && git reset --hard origin/arena/e64a95c9-manha-maker; then read this file + lessons.md + project_state.md + chapters/RENDER_PROGRESS.md and resume from first incomplete scene. Never regenerate approved images unless source changed or user asks.
+- **Date:** 2026-12-22 | **Branch:** arena/e64a95c9-manha-maker | **Commit:** (this push)
+- **Last completed:** CH142 s50 — **CH142 COMPLETE 50/50, ALL APPROVED, 0 manual-review**
+- **Next:** auto-fetch+prep CH143 from Drive main folder 1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6 (search_files query="Chapter 143")
+- **Counts:** CH142 generated 50, approved 50, retries done 16 (all passed), manual-review 0, new characters 0
+- **Character repo re-verified:** cast.json 33 entries, anchors 22 dirs intact — Wen SUIT lock, Qiming user lock, Xinlan 50s lock all confirmed against viewed anchors
+- **Lessons re-read:** lessons.md 9 rules active (duplicate-fix wording, wardrobe anchor-verify, shadow fix, full-bleed 16:9, commit-every-turn, moderation formulas, gen-limit 10, checkpoint files)
+- **Unfinished:** CH143 onward — endless loop, GitHub only, NO Drive uploads
