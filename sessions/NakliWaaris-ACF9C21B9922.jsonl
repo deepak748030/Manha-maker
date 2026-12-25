@@ -276,3 +276,4 @@
 {"parent": "17cb1d4ed95951e06ffb3e828d459dc16d949a89", "note": "CH155 Batch-1 10/50 committed QA 10/10 PASS; staircase test + comic tumble clean; next Batch-2 s11-s20 slap+chase+hug", "staged": {}}
 {"parent": "8ac85b85d1fe3d150ae94b8a221f1fef5ea429ba", "note": "CH155 Batch-2 19/50 committed QA 9/9 PASS; s12 held moderation slap-wording, softened regen first next turn + Batch-3 s21-s29", "staged": {}}
 {"parent": "ee32f0e481d5768c785fffeeebf60da2d23a7d63", "note": "CH155 Batch-3 29/50 committed QA 10/10 PASS (s12 softened resolved); next Batch-4 s30-s39 incl Qingyu s33 lock-defining", "staged": {}}
+{"parent": "853d3fb2449c02b14d8fc60bb43c00be3d4b49b9", "note": "CH155 Batch-4 39/50 committed QA 10/10 PASS; Qingyu lock defined s33; next Batch-5 s40-s49 + final s50", "staged": {}}

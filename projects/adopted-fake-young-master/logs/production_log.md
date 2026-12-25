@@ -93,3 +93,4 @@
 - CH155 Batch-1: s01-s10, QA 10/10 PASS. Staircase test + comic tumble, zero injury; kneeling-landing tableau exact. Total 10/50.
 - CH155 Batch-2: s11,s13-s20 QA 9/9 PASS committed; s12 held (moderation, slap wording) softened regen next turn. Chase + hug beats clean. Total 19/50.
 - CH155 Batch-3: s12 regen (softened, no slap wording) + s21-s29, QA 10/10 PASS. Both starburst gags clean, banquet staging locked. Total 29/50.
+- CH155 Batch-4: s30-s39 QA 10/10 PASS. Qingyu lock defined at s33, consistent across all her scenes. Total 39/50.
