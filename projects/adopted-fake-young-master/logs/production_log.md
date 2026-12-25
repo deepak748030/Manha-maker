@@ -56,3 +56,4 @@
 - 2026-12-22 CH149 COMPLETE 50/50, BYTES=7449991 (§14 verified, 0 gaps). s41 softer-wording retry PASS.
 - 2026-12-22 CH150 prep: Drive FULL read (50 beats/331s) "Paparazzi Ne Ghera Qingxia"; anchors qingxia+xun viewed correct; beat map saved in RENDER_PROGRESS.
 - 2026-12-22 CH150 Batch-1 = 9/10 PASS; s10 held (bg sign letter leak "RESTA"). 9/50 committed.
+- 2026-12-22 CH150 Batch-2 = 10/10 PASS incl s10 regen; all screens abstract-only ZERO text. 19/50 committed.
