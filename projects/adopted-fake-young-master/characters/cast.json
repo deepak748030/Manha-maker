@@ -295,6 +295,29 @@
       "role": "Yongnian's son, Tianwei's grandson ('dada'), Pingsheng's 'bada bhatija'; recognizes Xun on sight — CH136 cliffhanger (b48-50); has sister Gu Chingyu (OFF-SCREEN mention, never depict)",
       "look": "young adult around 20, lively bright eyes, short trendy black hair swept up, youthful round-ish cheerful face, slight dimple when grinning; homecoming outfit = light beige bomber jacket over white tee, jeans (CH136 lock)",
       "status": "CH136 registration per standing rule; no anchor yet — described in prompts"
+    },
+    "hospital_nurse": {
+      "name": "Hospital Nurse (Su Wen's ward)",
+      "first_appearance": "CH143 'Su Wen Pagal Ho Gaya!' s29",
+      "status": "REGISTERED - anchor image pending (save best CH143 render as ref)",
+      "face": "young kind-faced woman mid-20s, neat dark hair tucked under a white nurse cap, warm brown eyes, gentle plain face",
+      "clothing": "WHITE NURSE UNIFORM (classic capped nurse dress/apron), fully clothed",
+      "notes": "ward nurse who attends Su Wen; shocked when he speaks; calls senior; prepares machine per beats. Keep ONE consistent design for all nurses in CH143 s29-s38."
+    },
+    "night_nurse": {
+      "name": "Night Nurse (Su Wen's ward)",
+      "first_appearance": "CH143 s50",
+      "status": "REGISTERED - anchor image pending (save best CH143 render as ref)",
+      "face": "woman around thirty, dark hair in a neat bun under white nurse cap, tired calm eyes",
+      "clothing": "WHITE NURSE UNIFORM with light shoulder shawl for night shift, fully clothed",
+      "notes": "peers through the ward door at night, shakes her head."
+    },
+    "set_hospital_ward": {
+      "name": "SET - Hospital Ward (Su Wen)",
+      "first_appearance": "CH143 s27",
+      "status": "SET LOCK (text)",
+      "description": "clean bright hospital ward - simple metal-framed hospital bed with white sheets and pillow, small bedside table, IV stand, tall window with pale daylight; at NIGHT (s49-s50): dim moonlight through the window, quiet blue tones. Su Wen wears his ANCHOR SUIT even in the hospital bed (user lock - suit ALWAYS).",
+      "notes": "NOT the Su villa, NOT a home room."
     }
   },
   "chapter63_keys": {
