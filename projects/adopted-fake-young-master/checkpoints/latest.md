@@ -1,32 +1,37 @@
-# CHECKPOINT - CH159 COMPLETE (2026-12-22)
+# CHECKPOINT — NakliWaaris-ACF9C21B9922 (CH160 COMPLETE)
 
-- Session: NakliWaaris-ACF9C21B9922 | Branch: arena/e64a95c9-manha-maker
-- Snapshot recovery (proven x13): git fetch origin arena/e64a95c9-manha-maker && git reset --hard origin/arena/e64a95c9-manha-maker
+Updated: 2026-12-22 · Latest pushed commit: **d565af2** (CH160 FINAL) + this checkpoint commit.
 
-## CH159 COMPLETE 50/50
-- "Do Suein Aur Ek Shart" - 50 beats / 301s - section14 COUNT=50 BYTES=4636746 MISSING=0
-- Commits: prep f6279c0 | B1 eb77b69 | B2 d3386ad (s11 held path-typo) | B3 477e1a1 (s11-regen first) | B4 2e64768 | B5 c4b84ae | FINAL f262182 (this checkpoint commit follows FINAL)
-- Blocks: PLEADING s01-s10 (family folded hands before Xun; mood doctrine) -> FAMILY QUARREL s11-s15 (Antai wheels on two sons, Xun amused) -> COUNTING THE MATH s16-s20 (2-min respect vs 4-hour wait; finger-counting ZERO numerals) -> EXIT s21-s25 (Xun walks out; s25 Deqiang breath thins) -> CONDITION s26-s30 (door stop; one normal day; will/shares VERBAL ONLY zero documents rendered; Antai agrees; Xun first turn-back) -> TWO SILVER NEEDLES s31-s35 (needles FROZEN mid-air CLEAR GAP NO skin contact s31; resting on bedding s32/s36; Deqiang jolts upright sits up eyes open fully clothed) -> WUSHOU SHATTERED s36-s40 (bow over needle-on-bedding hovering palm gap; kala-nahi-mood; kaun-ho trembling) -> WINDOW TENGFEI s41-s45 -> EXPULSION s46-s50 (Antai cold stare pin, turned back dismissal; FINAL s50 Wushou door-walk bowed head solo)
-- NEW LOCKS (no anchors): ER SHAO (Wu second young master; CH118 mentioned-only; first rendered CH159) mid-20s sleek black side-parted hair, longer oval sharper-jaw face, deep bottle-green mandarin jacket/cream shirt — lock-def chapters/159/scenes/ch159_s03.jpg (ref from s04). NEVER slate-blue (that is Youcai). TENGFEI (Deqiang's grandson) early-20s tousled dark hair sharp eyes plain dark casual jacket, seen OUTSIDE window daylight — lock-def chapters/159/scenes/ch159_s41.jpg (ref for s42). YOUCAL/ANTAI locks continue from CH158 (ch158_s03/ch158_s23); DEQIANG lying lock ch158_s49.
-- Drive ids CH159: folder 1bB4mU5lhv5lXowirUqTGCc3JaPdSX0UK; BeatSync 1UhCzwB2xKei_pPlwIKhM9A1VADsRYuPN; Narration 19nBPJ8ZLsSB9ljOZmOfeZXqA2FqZ4PQt; beats json 1ltxqx3IGSPAaTJArLYEyyVqmPaB5qdOX; preproduction 1HXt9HqLiPyh4cLIoMYpqGcwxgyvLHHih; Master Prompt PDF 1b9M4VO-Wzz2FUETbj-v6QLJG3IDovtlM (same file, head-verified, FULL read CH157/158)
-- Source: shuhaige.net/362440/125415014.html (+_2, m.shuhaige)
+## Status: CH121–CH160 COMPLETE
+- CH121–141 delivered 54/54. CH142–CH157 COMPLETE 50/50 each.
+- **CH158 COMPLETE 50/50** ("Char Ghante Ka Intezaar", 4,666,126 B) — FINAL `bdf0861`, checkpoint `22c291a`.
+- **CH159 COMPLETE 50/50** ("Do Suein Aur Ek Shart", 4,636,746 B) — FINAL `f262182`, checkpoint `a48af8a`.
+- **CH160 COMPLETE 50/50** ("Ek Din Ka Waada", 5,948,698 B) — prep `4ffadae`, B1 `a7a8023`, B2 `eee9f19`, B3 `1763c16`, B4 `6b482c2`, B5 `15cd7cb`, FINAL `d565af2`.
 
-## CH159 LESSONS (apply from CH160)
-1. NEEDLE/PROP CLIMAX STAGING held clean: s31 exactly-2 needles FROZEN mid-air with sparkles + CLEAR GAP touching nothing (calm "gently released a moment before, hanging frozen mid-gesture" wording, no throw/stab verbs); s32/s36 needles resting ON bedding only. Reuse this exact clause set for any held-weapon/tool beat.
-2. VERBAL-ONLY TRANSACTIONS: will/shares condition (s27/s28) rendered with ZERO document props — expressions + raised finger only. When a beat names papers/money terms, keep them off-frame verbal; props only if explicitly plain/blank-safe.
-3. TWO YOUNG-MEN DISAMBIGUATION: Youcai (slate-blue, soft round face, side-swept) vs Er shao (bottle-green, oval sharper face, sleek side-part) held distinct across 8 shared scenes via lock jpg + repeated "DIFFERENT young man, clearly distinct" clause in prompts. Keep the clause whenever both brothers share frame.
-4. WINDOW BEATS: Tengfei outside pane single-figure, pane clean, NO reflection duplicate (explicit clause) held s41/s42; lock-def from a wide where he is small-but-readable worked for the closer two-shot.
-5. AGENT PATH TYPO cost a batch slot (s11 ref chapters/158/scenes/ch159_s03.jpg): failure counted, regen FIRST next batch per precedent. Double-check chapter-number path segment in every ref before generating; ls-verify refs each batch start.
-6. AUDIT every QA against locked beat map character-by-character before PASS; generation SUCCESS alone never = PASS. Defects held, regen FIRST next batch.
+## CH160 summary
+- Blocks: BEDROOM ARGUMENT s01–s10 → PHONE FURY (Tianwei voice-only) s11–s15 → GARDEN BRIEFING s16–s20 → SACK AMBUSH (softened) s21–s30 → AFTERMATH s31–s36 → SU DINNER s37–s50.
+- Counts: 19 solos / 29 pairs / triple s36 / wide4 s41.
+- FINAL s50: Muyan secret two-finger signal + Wanqing deep blush, shaken chopsticks exactly 2.
+- Section-14 verify: COUNT=50 BYTES=5948698 MISSING=0.
 
-## STANDING RULES (unchanged)
-- 16:9 full-bleed single unified frame, NO split-panel/diptych/insets. Wordless: NO bubbles/text/letters/numerals/logos anywhere incl. skin, walls (COMPLETELY BLANK — even tiny glyph marks = defect), screens (abstract glow/waves only), jars bare smooth no label stickers even blank, watch faces blank dial, window panes clean no writing/reflection-duplicates. Never quote spoken dialogue/names literally in prompts. Never slap/contact wording — frozen air-gap + decorative starburst only; held props frozen mid-air with clear gap, touching nothing. OTS beats -> front-side medium. EXACT counts per beat map; solos EXACTLY ONE PERSON. Plain cups/dishes/bottles/trays. Fully clothed. QA read_file EVERY scene + beat-map character audit; defects held, regen next batch FIRST.
-- Refs: per-character anchor + style anchor chapters/136/scenes/ch136_s44.jpg ALWAYS final; Xun scenes also chapters/131/scenes/ch131_s01.jpg; Wushou chapters/132/scenes/ch132_s09.jpg; Qingyu ref chapters/155/scenes/ch155_s33.jpg (no anchor folder); Youcai/Antai CH158 locks; Er shao ch159_s03; Tengfei ch159_s41. Full character locks in lessons.md / RENDER_PROGRESS.
-- Commit pattern: append RENDER_PROGRESS + production_log -> tools/session.py record KEY --note -> git add -f scenes+logs+session jsonl -> commit [NakliWaaris-ACF9C21B9922] ... -> push origin arena/e64a95c9-manha-maker -> verify ls-remote. End production turns via ask_user, recommended option FIRST.
+## NEW LOCKS (CH160)
+- **BODYGUARD** (Tengfei's subordinate; NO anchor): generic middle-aged man, short neat combed black hair, solid build, plain dark zip staff jacket with NO badge/logo/insignia, dark trousers — lock-def `chapters/160/scenes/ch160_s19.jpg` (use for any future bodyguard scenes).
+- **DINNER PAJAMA LOCKS:** Muyan navy-blue home pajamas; Bainian cream-yellow home pajamas; Wanqing sage-green home pajamas (face anchors unchanged).
+- Unchanged: XUN (spiky black warm-brown highlights, mole left cheek, dark brown hoodie), TENGFEI (`ch159_s41` + CH160 s16–s18), ANTAI (`ch158_s23`), DEQIANG recovered sitting (`ch158_s49`).
 
-## NEXT: CH160 PREP
-1. Google Drive: search "Chapter 160" -> folder + BeatSync + Narration (+beats json/preproduction if present). ALSO read the PDF Master Prompt file in Drive (standing user instruction; same V2.1 file unless changed). read_file_text FULL BeatSync + Narration; record beats/seconds/title/source line.
-2. Verify every needed character anchor exists (ls characters/anchors/<char>/v01/...) and view any NEW character close; define lock for new characters at first appearance scene, use that scene jpg as later ref.
-3. mkdir -p chapters/160/scenes + .gitkeep. Append beat map + staging to RENDER_PROGRESS.md + production_log.md BEFORE generating anything. session.py record prep note. Commit + push.
-4. Batches of 10/turn (B1 s01-s10 ... B5 s41-s50): ls-verify ALL ref paths FIRST -> generate -> read_file QA all + beat-map audit -> hold defects for next-batch regen FIRST -> commit+push each batch.
-5. FINAL: section14 verify COUNT=50 BYTES=<sum> MISSING=0 (bash loop s01..s50), FINAL commit, REWRITE this checkpoint (CH160 COMPLETE + CH161 prep steps), checkpoint commit, push, verify remote.
+## CH160 LESSONS (verified in production)
+1. **Mod-block workaround (proven):** fist/jaw/starburst proximity wording in s22/s27 got mod-blocked twice; softer regen wording — "raised OPEN HAND frozen far apart in calm stop gesture" and "playful frozen high-leg balance pose, wide empty space" — PASSED QA with beat fidelity (open-hand stop ≈ first-blow freeze; high-leg pose ≈ kick freeze, huge air gap). Rule: never write fist/jaw/head-target proximity words; describe calm frozen poses with explicit wide gaps.
+2. **Voice-only character verified:** Gu Tianwei s11–s15 never rendered (phone plain glow/back only, zero UI, no split-panel) — QA checked frame-by-frame.
+3. **Named-only characters:** Gaoli + car-accident owner named s17 only, never rendered — correct.
+4. Ambush staging held clean across 10 frames: sack frozen mid-air gap s21, loose-over-head gag s22/s25, swing-misses-air s24/s26, frozen-leg pose s27, aftermath jaw-clutch with CLEAN unmarked faces s29/s33 — zero blood/injury marks anywhere.
+5. Prop-count clauses held: Wanqing chopsticks exactly 2 in hand s41/s46/s47/s50; flatbread hand-gap over plate s37.
+
+## Standing rules (unchanged)
+- STRICT QUESTION RULE every turn end (ask_user, recommended first). 10-per-turn batches (failures count). Defective/mod-blocked = regenerate next batch FIRST with softer wording. QA read_file every scene AND audit character/behaviour vs locked beat map before PASS/writing logs. NO split-panel/diptych — single unified frame. Walls COMPLETELY BLANK. Zero legible text/numerals/UI; screens/props abstract only. BLANK PLAQUE clause when plaques appear (none in CH160 garden — bare walls/trees only). Spell "Youcai" correctly. Never claim PASS from generation success alone.
+- Commit pattern: logs → `session.py record` → `git add -f` → commit `[NakliWaaris-ACF9C21B9922] …` → push → `ls-remote` verify → end-turn ask_user.
+
+## CH161 prep steps (next, on approval)
+1. Drive search "Chapter 161" → folder + BeatSync + Narration + beats json + preproduction ids; FULL read BeatSync + Narration; Master Prompt V2.1 head-verify (same file `1b9M4VO-Wzz2FUETbj-v6QLJG3IDovtlM` expected).
+2. `ls`-verify all refs (Xun/sisters anchors, `ch131_s01`, `ch136_s44` style-final-always, `ch158_s23` Antai, `ch158_s49` Deqiang, `ch159_s41` Tengfei, `ch160_s19` bodyguard).
+3. `mkdir chapters/161/scenes` + `.gitkeep`; beat map + counts → `chapters/RENDER_PROGRESS.md` + `logs/production_log.md`; commit/push/verify; end-turn ask Batch-1.
+4. Watch-points from CH160 continuity: Deqiang recovered cold (will deadline tomorrow dawn was verbal CH160 s05/s09 — CH161 may show consequences); Tengfei humiliated s29–s36 seeking Gaoli/car-owner; Xun condition "nobody disturbs me" s43 + wink line s45→s47/s50 Wanqing blush thread open.
