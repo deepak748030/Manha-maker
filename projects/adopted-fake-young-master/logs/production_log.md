@@ -241,3 +241,4 @@
 ## CH172 Batch-1 (s01–s10) — 2026-08-04
 - Approved: batch1_172. Generated 10/10, QA 10/10 PASS vs map (silence scan, reasoning, contempt flip, mockery, warnings). Zero contact. 10/50.
 - CH172 Batch-2 s11–s20: 8/10 QA PASS; s14 (puff glyph) + s20 (grey trousers) HELD for regen at Batch-3 start. Glass-wall sequence softened per strictest map: crack-detail s15, landed-stance s16, raised-palm-own-air s17, slap-sound→own-cheek-shock s20. Committed with held variants.
+- CH172 Batch-3: s14+s20 held fixes PASS; s21,s23–s28 PASS (9/9 QA); s22 mod-blocked (fist prompt) — calm retry leads Batch-4. 20k demand verbal-only held, zero contact held.

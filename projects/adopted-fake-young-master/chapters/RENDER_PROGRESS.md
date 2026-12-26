@@ -788,3 +788,16 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - s19 PASS Xun speaking fist-at-own-side, Qiming palms-up placating, wide frozen gap
 - s20 HELD Xinlan own-hand-own-cheek shock/tears correct BUT Xun background trousers grey-blue (lock BLACK) — REGEN next batch first
 - Strictest softened map held: NO slap/punch/kick/grab depicted, zero contact all frames. 18/50 (16 PASS + 2 held variants on disk)
+
+## CH172 Batch-3 (s14+s20 fix + s21–s28) — 9/9 PASS, s22 MISSING (mod-block)
+- s14 FIX PASS (puff glyph gone; tiny crack in right blank glass)
+- s20 FIX PASS (Xun PURE BLACK trousers; Xinlan own-hand-own-cheek shock intact)
+- s21 PASS Xun raised open palm OWN air + Xinlan swoon-collapse limp on sofa intact, zero contact
+- s22 MISSING — fist-extended prompt mod-blocked; retry Batch-4 FIRST with calm halted-step/open-palm wording (NO fist/punch words)
+- s23 PASS Xun step-forward speaking chop-own-air, Qiming palms-up refusal, Xinlan swooned bg
+- s24 PASS Qiming slumped clutching OWN shoulder, Xun distant bg
+- s25 PASS Xinlan dazed hand-own-forehead on sofa, Xun profile gesture own-air
+- s26 PASS 20k VERBAL demand (pinch-finger gesture, NO cash/money anywhere), Qiming shocked palms
+- s27 PASS Qiming pleading palms-together own-chest, Xun arms-crossed aloof distance
+- s28 PASS low-angle Xun towering pointing-up-air final demand verbal only, elders shrink on sofa
+- Strictest map held: zero contact, no cash. 27/50 PASS on disk (s22 absent), 28 scenes attempted
