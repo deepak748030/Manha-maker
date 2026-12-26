@@ -306,3 +306,4 @@
 {"parent": "d3386adf2c2749938af509343c377e242fcf4e37", "note": "CH159 Batch-3 29/50: s11 regen fixed + s21-s29 QA 10/10 PASS; exit/condition arc; next Batch-4 s30-s39 needles climax (frozen air-gap staging).", "staged": {}}
 {"parent": "477e1a118fcf1db97ffd857ab6060aef2ecf3306", "note": "CH159 Batch-4 39/50: s30-s39 QA 10/10 PASS; needles frozen air-gap s31 + on-bedding s32/s36 verified; next Batch-5 s40-s49 Tengfei window + expulsion.", "staged": {}}
 {"parent": "2e64768339c6fdd860ed748670c962649f2bad05", "note": "CH159 Batch-5 49/50: s40-s49 QA 10/10 PASS; Tengfei lock-def ch159_s41 set; window/expulsion arc; s50 FINAL next.", "staged": {}}
+{"parent": "c4b84ae8acf4c01ce3f68f9d6ea2287036ec3f82", "note": "CH159 FINAL 50/50: s50 PASS Wushou door-walk; Section14 COUNT=50 BYTES=4636746 MISSING=0; Do Suein Aur Ek Shart COMPLETE; checkpoint rewrite follows.", "staged": {}}

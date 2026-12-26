@@ -123,3 +123,4 @@
 - 2026-12-22 CH159 Batch-3: s11 regen FIXED (path chapters/159/scenes/ch159_s03.jpg) + s21-s29 exit/condition arc QA 10/10 PASS. Will/shares kept verbal-only (no document props s27/s28 verified).
 - 2026-12-22 CH159 Batch-4: s30-s39 QA 10/10 PASS. Needles staging held: s31 mid-air frozen air-gap (no skin contact), s32/s36 resting on bedding only. Deqiang awake arc complete; Wushou shattered.
 - 2026-12-22 CH159 Batch-5: s40-s49 QA 10/10 PASS. Tengfei lock-def = ch159_s41 (tousled dark hair, dark casual jacket, outside daylight pane, single figure verified s41/s42). Expulsion arc complete; only s50 FINAL remains.
+- 2026-12-22 CH159 FINAL: s50 QA PASS solo door-walk bowed head. Section14 verify COUNT=50 BYTES=4636746 MISSING=0. CH159 COMPLETE 50/50.
