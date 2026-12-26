@@ -232,3 +232,8 @@
 ## CH171 FINAL regen (s46+s47) — 2026-08-04
 - Generated 2/2 sequentially, QA 2/2 PASS: exactly-three spaced trousers both frames (s46 reveal line, s47 Wen fake-laugh hold), no shared grip.
 - **CH171 COMPLETE 50/50** — softened map held throughout: cash abstract blank, push-back note-edge, lunge barrier no-lift, stop-palm cliffhanger no-push, zero contact.
+
+## CH172 PREP — 2026-08-04
+- Approved: prep_172. Drive Chapter_172: BeatSync 15E2NGvLXfjg_2qhHZsLbfIbcRf-xXu4K + Narration 12vBe8qiJhRuZLI0OtX38x-3UHCmviCdx READ FULL (50/651s, shuhaige 125415038, "Su Wen, Tum Hadd Se Upar Udd Gaye Ho").
+- Arc: living-room curse-defiance → glass-shatter Xun entrance → softened confrontation (20k verbal) → yard-gate mob vs calm Wen → Xun charge cliffhanger.
+- STRICTEST softened map locked: NO slap/punch/kick/grab depicted anywhere; frozen threat postures + recoils only; cash verbal; mob apart; gate blank. Refs verified; chapters/172/scenes created.
