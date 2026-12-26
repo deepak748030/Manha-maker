@@ -150,3 +150,4 @@
 - 2026-12-22 CH163 Batch-2: s04+s11-s19 QA 10/10 PASS. 19/50.
 - 2026-12-22 CH163 Batch-3: s20-s29 QA 10/10 PASS. 29/50.
 - 2026-12-22 CH163 Batch-4: s30-s39 QA 10/10 PASS. 39/50.
+- 2026-12-22 CH163 Batch-5: s40-s49 QA 9 PASS + s46 flagged (slippers present vs missing beat); regen offered with FINAL. 49/50.
