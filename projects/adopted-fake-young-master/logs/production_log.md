@@ -139,3 +139,4 @@
 - 2026-12-22 CH161 Batch-5: s27+s29 regen FIXED (black trousers/closed hoodie) + s41-s48 QA 10/10 PASS. 48/50 — final s49-s50 next.
 - 2026-12-22 CH161 COMPLETE 50/50 FINAL: s49+s50 QA PASS (Muyan lean + Wanqing RED blush final, gap held). Chapter count/bytes verified at commit.
 - 2026-12-22 CH162 PREP: "Anokhi Ek Raat" 50 beats/299s FULL BeatSync+Narration read; Master V2.1 confirmed; 12 refs ls-verified; beat map locked (32 solos/17 pairs/1 wide4); SOFTENED no-contact bedroom staging s31-s50 locked. Next Batch-1 s01-s10.
+- 2026-12-22 CH162 Batch-1: s01-s10 morning+kitchen+corridor QA 10/10 PASS; plain bottle/mop props held, no text.
