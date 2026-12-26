@@ -180,3 +180,4 @@
 - 2026-12-22 CH167 Batch-4: s30-s39 QA 10/10 PASS. 39/50.
 - 2026-12-22 CH167 Batch-5: s40-s49 QA 9/10 PASS, s46 flagged (portrait + artifact) held for FINAL regen. 48/50.
 - 2026-12-22 CH167 FINAL: s50 + s46 regen QA 2/2 PASS. COUNT=50 BYTES=6537479. CH167 COMPLETE 50/50.
+- 2026-12-22 CH168 PREP: "Kya Wanqing Bhaag Gayi?" 50/659s, beat map locked softened (attack/gang verbal only, suspects not depicted, evening worried talk only); MUNAAIM new steward lock defined. 0/50.
