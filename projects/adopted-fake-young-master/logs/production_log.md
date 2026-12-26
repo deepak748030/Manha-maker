@@ -197,3 +197,4 @@
 - 2026-12-22 CH170 PREP: "Su Wen Ne Thaga" 50/694s, beat map locked softened (no-touch teasing, slap-warning verbal hands-down, gym sign blank board, money verbal-only, Wen spoken-only). 0/50.
 - 2026-12-22 CH170 Batch-1: s01-s10 QA 10/10 PASS (no-touch teasing held). 10/50.
 - 2026-12-22 CH170 Batch-2: s11-s20 QA 9/10 PASS (s15 glyph/keys defect held for Batch-3 regen). 19/50 clean.
+- 2026-12-22 CH170 Batch-3: s15 regen + s21-s29 QA 9/10 PASS (s25 backpack-count defect held). 28/50 clean.
