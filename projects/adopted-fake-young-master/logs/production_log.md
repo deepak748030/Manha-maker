@@ -173,3 +173,4 @@
 - 2026-12-22 CH166 Batch-4: regens + s31-s36 QA 10/10 PASS. 36/50.
 - 2026-12-22 CH166 Batch-5: s37-s46 QA 10/10 PASS. 46/50.
 - 2026-12-22 CH166 FINAL: s47-s50 QA 4/4 PASS. CH166 COMPLETE 50/50.
+- 2026-12-22 CH167 PREP: "Bainian Ke Durian-Karela Bun" 50/552s shuhaige 125415029; beat map locked softened (bedroom block redesigned innocent solo+distance; phone abstract); refs verified. 0/50.
