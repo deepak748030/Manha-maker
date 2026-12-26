@@ -801,3 +801,16 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - s27 PASS Qiming pleading palms-together own-chest, Xun arms-crossed aloof distance
 - s28 PASS low-angle Xun towering pointing-up-air final demand verbal only, elders shrink on sofa
 - Strictest map held: zero contact, no cash. 27/50 PASS on disk (s22 absent), 28 scenes attempted
+
+## CH172 Batch-4 (s22 retry + s29–s37) — 7/10 PASS, s29/s30/s35 HELD
+- s22 PASS (calm retry) Xun halted mid-step both open palms OWN air, Qiming palms-up recoiled far right, zero contact
+- s29 HELD room over-trashed (torn curtains, fallen lamp, scattered papers, dark window) — continuity allows ONLY broken glass; characters correct — REGEN Batch-5 first (tidy room, only glass damage)
+- s30 HELD tiny anger-swirl glyph beside Qiming head (otherwise PASS: Xun pointing-up verbal demand, Qiming palms-up, Xinlan hand-own-mouth) — REGEN Batch-5 first (NO symbols/icons clause)
+- s31 PASS Xun holds OWN shoe high sole displayed frozen insult gesture far from elders; Qiming recoils palms-up, Xinlan hands-own-ears; zero contact
+- s32 PASS Xun walks to doorway both shoes on, elders slumped on sofa
+- s33 PASS empty morning yard, ABSOLUTELY BLANK gate, ZERO people
+- s34 PASS exactly 6 protesters outside blank gate pointing/shouting, no signs/placards
+- s35 HELD Wen tie missing (open collar) + background silhouette holding dark rectangular placard — REGEN Batch-5 first (explicit tie + NO placards clause)
+- s36 PASS Wen side-profile wheelchair (beige blazer+tie) facing blank wooden gate, exactly 6 outside pointing at distance
+- s37 PASS Wen raised calm palm speaking 3/4, crowd silhouettes behind iron gate listening, zero contact
+- 34/50 PASS (37 on disk, 3 held variants)

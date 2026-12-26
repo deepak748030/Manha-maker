@@ -395,3 +395,4 @@
 {"parent": "f98885ab1b3168a710aa6d3d94e947b468dcd4f0", "note": "CH172 B1: s01-s10 10/10 PASS. Strict softening holding (gestures own-air only). 10/50.", "staged": {}}
 {"parent": "04cf27effd6b8b62442e0e978daa553334792b63", "note": "CH172 Batch-2 s11-s20: 8/10 PASS; s14+s20 HELD (regen next batch); strictest softened map zero-contact held; 18/50", "staged": {}}
 {"parent": "3808b665a069369a16ebdc07199424455701fba5", "note": "CH172 Batch-3: 9/9 PASS (s14+s20 fixes + s21,s23-28); s22 mod-block missing, calm retry B4; 27/50", "staged": {}}
+{"parent": "b20f6218933b6f21d4581187c52671c0f848619b", "note": "CH172 Batch-4: 7/10 PASS; s29/s30/s35 HELD regen B5; gate blank held; 34/50", "staged": {}}

@@ -8,3 +8,5 @@
 CH172 Batch-2 done: 8 PASS (s11,s12,s13,s15,s16,s17,s18,s19); s14+s20 HELD regen next batch. Strictest softened map (zero contact) held. 18/50 on disk.
 
 CH172 Batch-3 done: s14+s20 FIXED PASS; s21,s23-s28 PASS; s22 MISSING mod-block -> calm retry Batch-4 first. 27/50 PASS.
+
+CH172 Batch-4 done: 7 PASS; s29+s30+s35 HELD regen Batch-5 first. 34/50 PASS, 37 on disk.
