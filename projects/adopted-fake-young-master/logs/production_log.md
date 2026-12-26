@@ -219,3 +219,6 @@
 
 ## CH171 Batch-2 (s11–s20) — 2026-08-04
 - Approved: batch2_171. Generated 10/10, QA 10/10 PASS vs map (shock, scold, pleading, Xun-reveal, abstract blank cash from handbag). Zero contact, notes blank. 20/50.
+
+## CH171 Batch-3 (s21–s30) — 2026-08-04
+- Approved: batch3_171. Generated 10/10, QA 10/10 PASS vs map (reach-stop, note-edge push-back no hand-touch, ceiling gaze no head-press, own-mouth cover, notes to bag). Zero contact. 30/50.
