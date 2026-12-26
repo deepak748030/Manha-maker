@@ -352,3 +352,4 @@
 {"parent": "8919d490395e0e7538647be47024904be68a02b1", "note": "CH166 PREP 0/50: softened beat map locked; next Batch-1 s01-s10.", "staged": {}}
 {"parent": "a2cee2d335112e7d1f695c37789f3678aae8c08c", "note": "CH166 Batch-1 10/50: s01-s10 QA PASS.", "staged": {}}
 {"parent": "64936e4393e37624d12c4da5a5bd6a14595192e8", "note": "CH166 Batch-2 20/50: s11-s20 QA PASS.", "staged": {}}
+{"parent": "c9131f13c38f2999614f72f875ffe316936b4662", "note": "CH166 Batch-3 partial 26/50: s21-s25,s27 QA PASS; s26,s28,s29,s30 held Batch-4 regen.", "staged": {}}

@@ -169,3 +169,4 @@
 - 2026-12-22 CH166 PREP: "Ghar Jamaai Ki Talaash" 50/650s shuhaige 125415027; beat map locked softened (b21/b22/b49/b50 expression-only); refs verified. 0/50.
 - 2026-12-22 CH166 Batch-1: s01-s10 QA 10/10 PASS. 10/50.
 - 2026-12-22 CH166 Batch-2: s11-s20 QA 10/10 PASS. 20/50.
+- 2026-12-22 CH166 Batch-3: 6/10 success, QA 6/6 PASS; s26/s28/s29 errors + s30 ref-race held Batch-4. 26/50.
