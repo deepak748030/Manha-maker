@@ -566,3 +566,23 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 181–190 NOT generated (separate pending phase, ask user first).
 - **Git note**: this checkout's branch HEAD was `a69e451` with chapters 111–190 untracked; batch-close commit includes 111–190 drafts/packs + SESSION_LOG + cast.json to preserve all work on `arena/e636897c-manha-maker`.
+
+## 191–200 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 191–200**: all **8novel.com mirror book 32404** (shuhaige.net still HTTP 500 to sandbox; mirror pattern chN = `?` + (3122125 + N)): 191=`?3122316`; 192=`?3122317`; 193=`?3122318`; 194=`?3122319`; 195=`?3122320`; 196=`?3122321`; 197=`?3122322`; 198=`?3122323`; 199=`?3122324`; 200=`?3122325`. Canonical URLs in each draft `source[]`.
+- **Titles**: 191 Aaj Raat Main Tumhara Intezaar Karungi!; 192 Su Muyan Aadhi Raat Ko Aayi!; 193 Su Muyan Ne Dil Khola, Su Xun Ne Inkaar Kiya!; 194 Bas Dusri Behen Ko Peeche Hattne Do!; 195 Su Xinrou Ki Chinta, Su Qiming Ka Peeche Hattna!; 196 Su Xinrou Ne Poora Kabza Paa Liya!; 197 Su Muyan-Su Wanqing Takraav, Hadd Tooti!; 198 Su Wanqing Ne Maanga Saboot!; 199 Koi Peeche Nahi Hata, Har Koi Apni Chaal Mein!; 200 Yan-Qing Jhagda, Paanchvi Behen Phas Gayi!
+- **Drafts** `chapters/191…200_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json` — fixed from `1*` so ch200 not skipped; range **161–200**; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups; verify-cited bN = 0-based). Repairs: 192 writer 67 → merged 17 → 50, cross-dup vs 178 b29 → b4 reframed; 195 → 4 splits to 50; 196 internal dup b19/b24 → b24 reframed; 197 cross-dup vs 188 b16 → b13 reframed; 198 cross-dups vs 178/188 → b42/b20 reframed; 199 internal dup b20/b22 → b22 reframed; 200 writer 51 → merged pair → 50. cast.json unchanged (43).
+- **Packs**: durations **605/662/596/717/585/643/595/621/691/591**. Post-pack CJK sweep = CLEAN all 40 files.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 191 `1GqmHYjRkJ9hsg1yxzmqSCaXU4YnjdXOj`
+  - 192 `1exoc4_AYG02JIV1FKpGYOYMHtkXx2zAh`
+  - 193 `1765r1Ay-Q06rORjT5LrKoa7WQi6niD7E`
+  - 194 `1He5G96syNRZ8me2W6CkQePYwtAvBEQyz`
+  - 195 `16FkAOTWtPgxnevcOQAVu9QxrRdfrM5cD`
+  - 196 `1pqDfpzbo-eStY3jsNBmeWGb_AOzSa-zy`
+  - 197 `1FqG5mpmsLZN5jI7_Z_oYt3fu-MBWuF_0`
+  - 198 `1MBr0BCkCnXiWZpCxsXQMX1BVwvvd8kG_`
+  - 199 `1GmyGlVHXI8tlo42rjLwD6XDiolv2GT3j`
+  - 200 `1S0pNJ6MRIHMRFqvX77Kc98l3KveSYgzy`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 191–200 NOT generated (separate pending phase for 161–200, ask user first).
