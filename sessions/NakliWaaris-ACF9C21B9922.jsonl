@@ -329,3 +329,4 @@
 {"parent": "fe7f3b2523473946d06684cb1baef693a0492756", "note": "CH162 Batch-5 49/50: QA 9 PASS + s46 tight-hover flagged; next FINAL s50 (+opt s46 regen wider-gap).", "staged": {}}
 {"parent": "08773163ebb420fae568eaeaf5356dd797a36456", "note": "CH162 FINAL COMPLETE 50/50: s50 + s46 wider-gap regen QA PASS; next CH163 prep on approval.", "staged": {}}
 {"parent": "8e287e2e7da605a064e10d4cfbe8f8214d250db9", "note": "CH163 PREP done: Daraavni Bainian 50/433s; beat map locked softened; next Batch-1 s01-s10 on approval.", "staged": {}}
+{"parent": "ca060a3c1023c23ef7bec07f9e6b174a48508fb1", "note": "CH163 Batch-1 9/50: QA 9/9 PASS; s04 held regen in B2; next Batch-2 s04+s11-s19.", "staged": {}}
