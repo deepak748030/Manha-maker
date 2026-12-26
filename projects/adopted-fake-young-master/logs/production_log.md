@@ -204,3 +204,7 @@
 - Approved: batch5_170. Generated s39–s48 (10/10 SUCCESS), QA read_file ×10 vs beat map.
 - PASS ×9: s39 OTS real-waster; s40 palm-stop own-air no-touch; s41 pocket-money verbal NO cash; s42 verbal warning hands-down; s43 seal-own-lips; s44 OTS Xun unease; s45 fist own-side; s46 sabzi-uncle owner-fled; s48 shame close.
 - HELD: s47 — readable "POWER GYM" signboard + wall notice glyphs on facade (text defect). Regen in FINAL batch with ABSOLUTELY BLANK facade clause. 47/50 clean.
+
+## CH170 FINAL (s47-regen + s49 + s50) — 2026-08-04
+- Generated 3/3, QA 3/3 PASS vs beat map. s47 regen FIXED (blank facade, no POWER GYM sign, no notices). s49 OTS police-question palms-up recoil. s50 rage cliffhanger verbal-only fists-own-sides vs calm Muyan.
+- **CH170 COMPLETE 50/50** — softened map held: money verbal-only, warning hands-down verbal, seal own-lips, own-sleeve grip, blank gym boards, Wen spoken not depicted, zero contact all frames.
