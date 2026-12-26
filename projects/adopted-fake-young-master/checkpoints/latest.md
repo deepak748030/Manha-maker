@@ -40,3 +40,6 @@
 - "Kya Wanqing Bhaag Gayi?" 50/50, COUNT=50 BYTES=6282807.
 - Softened locks held: attack aftermath verbal only, Tengfei plain bandage recovery only, no gore; suspects Wushou/Xun named-in-report only, NOT depicted; strength/wall boasts verbal only; Black Tiger/Gao Li verbal warning only, no gang/weapons/corpses depicted, Gao Li not shown; shoulder touch calm resting hand; Su evening worried talk only, missing sisters not depicted, no empty-room depiction. NEW MUNAAIM steward lock (greying temples, charcoal suit) held all frames; Tengfei WHITE SHIRT under jacket lock added after s22 regen.
 - QA: B1 10/10, B2 10/10, B3 9/10 (s22 bare-chest flagged→B4 regen PASS), B4 10/10, B5 10/10, FINAL 1/1 PASS.
+
+## CH169 COMPLETE 50/50 (2026-12-22)
+- "Pati-Patni Ka Jhagda, Wen Ki Sulah" 50/626s. Softened verbal-only conflict held throughout: zero physical contact in every frame (slap beats = frozen aftermath/air gestures, scratching/neck-grab verbal shouting only). Wen wheelchair BEIGE BLAZER+tie lock held; phone abstract blank, caller never depicted. Commits: PREP 74bbdbd, B1 1fdbc9a, B2 2796fe6, B3 d208a5c, B4 d8e8efd, B5 ee6971d, FINAL this commit.
