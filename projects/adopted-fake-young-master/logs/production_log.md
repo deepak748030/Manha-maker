@@ -122,3 +122,4 @@
 - 2026-12-22 CH159 Batch-2: s11 failed gen (source-image path typo by agent: chapters/158/scenes/ch159_s03.jpg) — held, regen FIRST next batch with corrected chapters/159/scenes/ch159_s03.jpg ref. s12-s20 QA 9/9 PASS (quarrel + counting-math; s17 zero-numeral count verified).
 - 2026-12-22 CH159 Batch-3: s11 regen FIXED (path chapters/159/scenes/ch159_s03.jpg) + s21-s29 exit/condition arc QA 10/10 PASS. Will/shares kept verbal-only (no document props s27/s28 verified).
 - 2026-12-22 CH159 Batch-4: s30-s39 QA 10/10 PASS. Needles staging held: s31 mid-air frozen air-gap (no skin contact), s32/s36 resting on bedding only. Deqiang awake arc complete; Wushou shattered.
+- 2026-12-22 CH159 Batch-5: s40-s49 QA 10/10 PASS. Tengfei lock-def = ch159_s41 (tousled dark hair, dark casual jacket, outside daylight pane, single figure verified s41/s42). Expulsion arc complete; only s50 FINAL remains.
