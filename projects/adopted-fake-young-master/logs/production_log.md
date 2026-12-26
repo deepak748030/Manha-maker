@@ -213,3 +213,6 @@
 - Approved: prep_171. Drive Chapter_171: BeatSync 1WcHaC5IyG2x11ScLCtk_2syHYyirp6VE + Narration 1lLEZeEpBntrmxLEuCLWJH0z_lQ-Ku89W READ FULL (50 beats/730s, shuhaige 125415036, "Xiaowen Aur Bhi Gambhir Ho Gaya").
 - Half 1 (b01–35): evening small-house — legal answer, 20k shock, cash-offer refused (abstract blank notes), Bainian lunge-stop barrier, Muyan Wen-worry. Half 2 (b36–50): morning bedroom spat, Wen wheelchair laundry, three-pants basin, near-secret stop cliffhanger.
 - Softened no-touch map locked (b02/b22/b25/b28/b31/b35/b47/b50 softened; cash abstract blank; exact-three-pants clause). Refs ls-verified; chapters/171/scenes created.
+
+## CH171 Batch-1 (s01–s10) — 2026-08-04
+- Approved: batch1_171. Generated 10/10, QA read_file ×10 vs map: 10/10 PASS (wapsi bhaari mahaul, clasped pleading no-touch, hypothetical, legal answer, limp collapse, lament no-money, determination, empty-palm offer). Zero contact. 10/50.
