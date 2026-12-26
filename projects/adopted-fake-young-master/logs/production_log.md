@@ -124,3 +124,4 @@
 - 2026-12-22 CH159 Batch-4: s30-s39 QA 10/10 PASS. Needles staging held: s31 mid-air frozen air-gap (no skin contact), s32/s36 resting on bedding only. Deqiang awake arc complete; Wushou shattered.
 - 2026-12-22 CH159 Batch-5: s40-s49 QA 10/10 PASS. Tengfei lock-def = ch159_s41 (tousled dark hair, dark casual jacket, outside daylight pane, single figure verified s41/s42). Expulsion arc complete; only s50 FINAL remains.
 - 2026-12-22 CH159 FINAL: s50 QA PASS solo door-walk bowed head. Section14 verify COUNT=50 BYTES=4636746 MISSING=0. CH159 COMPLETE 50/50.
+- 2026-12-22 CH160 prep: FULL BeatSync (50 beats/306s, "Ek Din Ka Waada", shuhaige 125415016) + Narration read; Master Prompt V2.1 same file head-verified. Tianwei voice-only s11-s14; Gaoli/car-owner named-only; NEW bodyguard lock-def s19; sack-ambush SOFTENED frozen air-gap staging (no contact/blood); dinner home-eve pajamas. Beat map+counts appended; mkdir chapters/160/scenes. B1 next on approval.

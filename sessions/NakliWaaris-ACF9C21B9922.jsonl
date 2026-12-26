@@ -307,3 +307,4 @@
 {"parent": "477e1a118fcf1db97ffd857ab6060aef2ecf3306", "note": "CH159 Batch-4 39/50: s30-s39 QA 10/10 PASS; needles frozen air-gap s31 + on-bedding s32/s36 verified; next Batch-5 s40-s49 Tengfei window + expulsion.", "staged": {}}
 {"parent": "2e64768339c6fdd860ed748670c962649f2bad05", "note": "CH159 Batch-5 49/50: s40-s49 QA 10/10 PASS; Tengfei lock-def ch159_s41 set; window/expulsion arc; s50 FINAL next.", "staged": {}}
 {"parent": "c4b84ae8acf4c01ce3f68f9d6ea2287036ec3f82", "note": "CH159 FINAL 50/50: s50 PASS Wushou door-walk; Section14 COUNT=50 BYTES=4636746 MISSING=0; Do Suein Aur Ek Shart COMPLETE; checkpoint rewrite follows.", "staged": {}}
+{"parent": "a48af8a97b596ec1e414288c15eafaef23eacd1a", "note": "CH160 prep: Ek Din Ka Waada 50 beats/306s FULL read; locks: bodyguard s19 new, Tianwei voice-only, ambush softened frozen-gap staging, dinner pajamas; counts 19 solos/29 pairs/triple/wide4; B1 s01-s10 next.", "staged": {}}
