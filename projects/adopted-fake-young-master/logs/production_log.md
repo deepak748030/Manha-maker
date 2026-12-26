@@ -131,3 +131,4 @@
 - 2026-12-22 CH160 Batch-4: s22/s27 regens PASS with softer wording (open-hand stop / frozen-leg pose) + s31-s38 QA 10/10 PASS. Ambush arc closed; dinner block opened with pajama locks (Muyan navy, Bainian cream-yellow).
 - 2026-12-22 CH160 Batch-5: s39-s48 dinner escalation QA 10/10 PASS. Wide4 s41 exact count verified; Wanqing chopstick count exactly 2 in hand s46/s47.
 - 2026-12-22 CH160 FINAL: s49-s50 QA PASS; Section-14 COUNT=50 BYTES=5948698 MISSING=0. CH160 COMPLETE 50/50 (prep 4ffadae, B1 a7a8023, B2 eee9f19, B3 1763c16, B4 6b482c2, B5 15cd7cb, FINAL this commit).
+- 2026-12-22 CH161 prep: FULL BeatSync (50 beats/286s, "Wanqing Ka Aakhri Faisla", shuhaige 125415018) + Narration read; Master Prompt V2.1 same file head-verified. Softened stagings: s10 chicken-leg gap gag, s14 palm-on-table, s25 shoulder near-gap, s29 hand-hover gap, s45 door-line verbal-only. Counts 18 solos/29 pairs/3 wide4. Beat map appended; mkdir chapters/161/scenes. B1 next on approval.
