@@ -586,3 +586,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
   - 200 `1S0pNJ6MRIHMRFqvX77Kc98l3KveSYgzy`
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 191–200 NOT generated (separate pending phase for 161–200, ask user first).
+
+## 201–210 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 201–210**: all **8novel.com mirror book 32404** (shuhaige.net still HTTP 500 to sandbox; mirror pattern chN = `?` + (3122125 + N)): 201=`?3122326`; 202=`?3122327`; 203=`?3122328`; 204=`?3122329`; 205=`?3122330`; 206=`?3122331`; 207=`?3122332`; 208=`?3122333`; 209=`?3122334`; 210=`?3122335`. Canonical URLs in each draft `source[]`.
+- **Titles**: 201 Su Xinrou Ne Aag Bhadkai!; 202 Su Xun Gaayab Ho Gaya!; 203 Su Xun Ab Kabhi Wapas Nahi Aayega!; 204 Dhokha Se Gali Mein Ruke Su Xun!; 205 Zehreeli Aurat Su Xinrou, Dil Bahut Daravna!; 206 Su Muyan Ka Sangharsh!; 207 Bhaiya, Tum Dragon King To Nahi Ho?!; 208 Dragon King, Teen Saal Ki Awadhi Khatm!; 209 Phir Se Mulaqat Wu Tengfei Se!; 210 Su Xun Ke Card Mein Aakhir Kitna Paisa Hai!
+- **Drafts** `chapters/201…210_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–210**; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups; verify-cited bN = 0-based). Writer repairs: 201 stray cast + declaration dups reframed, splits to 50; 202 cross-dup vs 176 b37 → b9 reframed, internal b20/b35 → b35 reframed; 203 51→50 merged truth beat; 204 cross-dup vs 188 b16 → b23 reframed (via 201 b47 collision, reframed again); 205 49→split→50; 206 51→50 merged, CJK slips cleaned pre-verify; 207 56→50 (6 merges), cross-dups vs 192 b49 / 201 b47 → b38 reframed twice; 208 clean first-try 50/10 ALL PASS; 209 CJK slips cleaned, cross-dup vs 191 b30 → b49 reframed; 210 61→50 (11 merges). cast.json unchanged (43). Ye Chen has no cast ID — his beats ride in `su_xun`/`su_xinrou` casts; likewise cat-owner beats in 203 (revealed as Xinrou in 204, cast normally thereafter). **Drive narration note**: `create_file` converted ch201 narration `.txt` to a Google Doc (trashed, re-uploaded); from ch201 onward narration uploaded via `upload_file` with `content_mime_type: text/plain` (stays `.txt`, md5-verified).
+- **Packs**: durations **604/631/592/709/589/488/678/631/668/772**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 201 `1s04myEdOxyWCeeAdlqnDoPAaB4DnG4pQ`
+  - 202 `1KWaJK994MPzGIvQWguTDb4yyydWZXSb4`
+  - 203 `1XDbCwchF3hGZROwha0vkV2gt_MI3KMVH`
+  - 204 `15-oB0s-saHECw013JUjDiFF-dwSLrihb`
+  - 205 `1H8xx0_w-39YQuKPxKfYx15ZoYhRo44iL`
+  - 206 `1yk2vlyqOJOlSaVXx3ZQV4VV2xpQCGO12`
+  - 207 `14UCjxpW6qcO-g3R9chF_Yz3aZ0duF3SV`
+  - 208 `1QqDElHDbUPNjZa79pJC3QLpOY8R3qzX7`
+  - 209 `1PkZeS2LsfXlaS9Jvs-FtgEZFsmSQcQ8J`
+  - 210 `1I-FEGuB19h2ekS-ZLZ7Nh8DkIbz1J7cf`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 201–210 NOT generated (separate pending phase for 161–210, ask user first).
+- **Git note**: local checkout HEAD was reset to `6cdcf21` (previous batch close) preserving working tree; this batch commit adds 201–210 drafts/packs + SESSION_LOG only.
