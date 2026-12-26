@@ -27,3 +27,6 @@
 
 ## CH165 COMPLETE (2026-12-22)
 - "Gandagi Yoddha Su Wen" 50/50 scenes. Softened staging throughout s16-s35 (expressions + abstract air waves + tipped wheelchair only, zero body-fluid depiction). s17 mod-block regen calm-wording PASS; s27-s29 ref-race regen PASS. FINAL s46-s50 marriage question cliffhanger.
+
+## CH166 COMPLETE (2026-12-22)
+- "Ghar Jamaai Ki Talaash" 50/50 scenes. Softened: Wen body-secret (b21) grave expressions only; Xinrou medicine realization (b22) hand-mouth only; bedsheet accusation (b49) scolding gesture + plain folded sheets, NO stain; rice-choke (b50) cough-into-fist only, NO spray. Batch-3 s26/s28/s29 errors + s30 ref-race resolved Batch-4 regens with saved refs only.
