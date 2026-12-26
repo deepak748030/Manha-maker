@@ -325,3 +325,4 @@
 {"parent": "5014decb389eb7359f7676ffe24267afc3fe787f", "note": "CH162 Batch-1 10/50: s01-s10 QA 10/10 PASS; next Batch-2 s11-s20 locked door + Wanqing awake.", "staged": {}}
 {"parent": "39b2eed4c9f7f27105730f557a786d0f0f27fe69", "note": "CH162 Batch-2 19/50: QA 9/9 PASS; s16 gen-fail held for Batch-3 regen + s21-s29 resolve block.", "staged": {}}
 {"parent": "d23f85fae17835c6d5cf66d2ca343477217e4827", "note": "CH162 Batch-3 29/50: s16 regen fixed + s21-s29 QA 10/10 PASS; next Batch-4 s30-s39 softened bedroom.", "staged": {}}
+{"parent": "246d54ed84af318db0fddee427f7a339ada88b50", "note": "CH162 Batch-4 39/50: QA 10/10 PASS; enriched backgrounds applied per user feedback; next Batch-5 s40-s49.", "staged": {}}

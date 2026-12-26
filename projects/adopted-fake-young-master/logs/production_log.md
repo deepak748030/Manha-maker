@@ -142,3 +142,4 @@
 - 2026-12-22 CH162 Batch-1: s01-s10 morning+kitchen+corridor QA 10/10 PASS; plain bottle/mop props held, no text.
 - 2026-12-22 CH162 Batch-2: s11-s20 QA 9/9 PASS; s16 gen-ERROR held -> Batch-3 regen (s16 + s21-s29). 19/50.
 - 2026-12-22 CH162 Batch-3: s16-regen FIXED + s21-s29 resolve QA 10/10 PASS. 29/50. Next Batch-4 s30-s39 (softened bedroom entry).
+- 2026-12-22 CH162 Batch-4: s30-s39 QA 10/10 PASS; user bg feedback -> enriched plain-environment backgrounds (shapes/depth only, no writing) from this batch onward.
