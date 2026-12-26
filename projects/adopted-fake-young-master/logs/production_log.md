@@ -228,3 +228,7 @@
 
 ## CH171 Batch-5 (s41–s50) — 2026-08-04
 - Approved: final_171. Generated 10/10 (chained-ref retries), QA 8/10 PASS; s46+s47 HELD (trousers not clearly exactly-three). s50 stop-cliffhanger perfect softened. 48/50 clean; regen FINAL next.
+
+## CH171 FINAL regen (s46+s47) — 2026-08-04
+- Generated 2/2 sequentially, QA 2/2 PASS: exactly-three spaced trousers both frames (s46 reveal line, s47 Wen fake-laugh hold), no shared grip.
+- **CH171 COMPLETE 50/50** — softened map held throughout: cash abstract blank, push-back note-edge, lunge barrier no-lift, stop-palm cliffhanger no-push, zero contact.
