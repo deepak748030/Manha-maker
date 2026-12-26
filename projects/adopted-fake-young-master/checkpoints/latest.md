@@ -30,3 +30,8 @@
 
 ## CH166 COMPLETE (2026-12-22)
 - "Ghar Jamaai Ki Talaash" 50/50 scenes. Softened: Wen body-secret (b21) grave expressions only; Xinrou medicine realization (b22) hand-mouth only; bedsheet accusation (b49) scolding gesture + plain folded sheets, NO stain; rice-choke (b50) cough-into-fist only, NO spray. Batch-3 s26/s28/s29 errors + s30 ref-race resolved Batch-4 regens with saved refs only.
+
+## CH167 COMPLETE (2026-12-22)
+- "Bainian Ke Durian-Karela Bun" 50/50, COUNT=50 BYTES=6537479.
+- Softened locks held: bedroom night block innocent (Xun alone sleepless/asleep; anonymous backlit shadow; Wanqing standing apart sage pajamas, Xun fully clothed hoodie closed, distance kept); phone news ABSTRACT blur only, Qingxia not depicted; buns plain, disgust via expressions only; stain beat = anxious expression only.
+- QA: B1 9/10 (s04 held→regen B2 PASS), B2 10/10, B3 10/10, B4 10/10, B5 9/10 (s46 portrait held→FINAL regen PASS), FINAL 2/2 PASS.
