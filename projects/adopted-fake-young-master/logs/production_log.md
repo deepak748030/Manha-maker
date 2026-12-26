@@ -155,3 +155,4 @@
 - 2026-12-22 CH164 PREP: "Xinrou Ki Nek-Niyati" 50/470s fetched from Drive; beat map locked (28 solo/16 pair/5 wide3/1 wide4, softened accident block); refs verified. Next Batch-1 s01-s10 on approval.
 - 2026-12-22 CH164 Batch-1: s01-s10 QA 10/10 PASS. 10/50.
 - 2026-12-22 CH164 Batch-2: s11-s20 QA 10/10 PASS. 20/50.
+- 2026-12-22 CH164 Batch-3: s21-s30 QA 9 PASS + s27 flagged wardrobe drift; regen offered with FINAL. 29/50.
