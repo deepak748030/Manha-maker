@@ -21,3 +21,6 @@
 - "Daraavni Bainian" 50/50 scenes rendered, QA PASS all batches (PREP ca060a3, B1 ac8bd98, B2 9b49041, B3 f9ffad4, B4 3c5165f, B5 e2640a1, FINAL s50+s46regen).
 - Wardrobe: Xun brown hoodie FULLY CLOSED + BLACK trousers; Wanqing sage pj; Muyan navy pj (morning); Bainian cream-yellow pj + ponytail. Whole chapter softened bedroom staging: NO touch/kiss/shared blanket; s07/s10/s22/s38 contact beats -> hover/stop CLEAR GAP. Enriched dawn backgrounds, surfaces blank of writing; plain doors/shoes/key props.
 - Next: CH164 prep (Drive folder fetch) on user approval.
+
+## CH164 COMPLETE (2026-12-22)
+- "Xinrou Ki Nek-Niyati" 50/50 scenes. FINAL commit: s50 (Xinlan pale shock) + s27 regen (Wen beige blazer lock fixed). Accident block s34-s50 softened (expressions + abstract air waves only, zero graphic depiction). All batches QA PASS vs beat map.
