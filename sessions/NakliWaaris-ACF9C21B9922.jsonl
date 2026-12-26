@@ -382,3 +382,4 @@
 {"parent": "f0dd11a7eb818b96c3a371479c4adabb6ea7841e", "note": "CH170 Batch-2 19/50 clean: s15 defect held.", "staged": {}}
 {"parent": "4829740d6e3a3858833db3de097dfaf42abc8c3d", "note": "CH170 Batch-3 28/50 clean: s15 fixed, s25 held.", "staged": {}}
 {"parent": "aba8ce0c67ad1d0476293a83429833dfed363c44", "note": "CH170 Batch-4 38/50: s25 fixed, s30-s38 QA PASS.", "staged": {}}
+{"parent": "85f8fcfdeeb001b32ae0cc3d4547ed2e612dd319", "note": "CH170 B5 committed: s39-s46+s48 (9/10 PASS), s47 HELD (POWER GYM sign text) -> FINAL regen. 47/50 clean.", "staged": {}}

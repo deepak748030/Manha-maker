@@ -199,3 +199,8 @@
 - 2026-12-22 CH170 Batch-2: s11-s20 QA 9/10 PASS (s15 glyph/keys defect held for Batch-3 regen). 19/50 clean.
 - 2026-12-22 CH170 Batch-3: s15 regen + s21-s29 QA 9/10 PASS (s25 backpack-count defect held). 28/50 clean.
 - 2026-12-22 CH170 Batch-4: s25 regen + s30-s38 QA 10/10 PASS. 38/50.
+
+## CH170 Batch-5 (s39–s48) — 2026-08-04
+- Approved: batch5_170. Generated s39–s48 (10/10 SUCCESS), QA read_file ×10 vs beat map.
+- PASS ×9: s39 OTS real-waster; s40 palm-stop own-air no-touch; s41 pocket-money verbal NO cash; s42 verbal warning hands-down; s43 seal-own-lips; s44 OTS Xun unease; s45 fist own-side; s46 sabzi-uncle owner-fled; s48 shame close.
+- HELD: s47 — readable "POWER GYM" signboard + wall notice glyphs on facade (text defect). Regen in FINAL batch with ABSOLUTELY BLANK facade clause. 47/50 clean.
