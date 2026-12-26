@@ -129,3 +129,4 @@
 - 2026-12-22 CH160 Batch-2: s11-s20 QA 10/10 PASS. Tianwei voice-only verified (never in frame, phone plain glow zero UI); bodyguard lock-def s19 established for s36 ref.
 - 2026-12-22 CH160 Batch-3: 8/10 PASS (s21,s23-s26,s28-s30); s22+s27 mod-blocked held — Batch-4 regen-first with softer no-proximity wording. Ambush staging verified frozen-gap/no-contact/no-blood on all PASS frames.
 - 2026-12-22 CH160 Batch-4: s22/s27 regens PASS with softer wording (open-hand stop / frozen-leg pose) + s31-s38 QA 10/10 PASS. Ambush arc closed; dinner block opened with pajama locks (Muyan navy, Bainian cream-yellow).
+- 2026-12-22 CH160 Batch-5: s39-s48 dinner escalation QA 10/10 PASS. Wide4 s41 exact count verified; Wanqing chopstick count exactly 2 in hand s46/s47.
