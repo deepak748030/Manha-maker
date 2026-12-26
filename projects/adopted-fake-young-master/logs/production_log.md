@@ -107,3 +107,4 @@
 - CH157 Batch-1: s01-s10 QA 10/10 PASS committed. Softened freeze-gag scolding staging clean (Bainian upright pajamas, frozen palm far + starburst, zero contact), morning living-room continuity. Total 10/50.
 - CH157 Batch-2: s11-s20 QA 10/10 PASS committed. Muyan interrogation entry + Wanqing silent heartbeat conflict clean; frozen-fist gag air-gap held. Total 20/50.
 - CH157 Batch-3: s21-s30 QA 10/10 PASS committed. Thapad-counting comic arc fully softened (frozen palm + starburst s21, finger-counting no numerals s23/s24, cute-eyes surrender s27/s28). Total 30/50.
+- CH157 Batch-4: s31-s38 + s40 QA PASS committed (39/50). s39 DEFECT held (extra hand + second phone) — regen with Batch-5. Phone arc: abstract glow only, Antai never rendered (voice only).
