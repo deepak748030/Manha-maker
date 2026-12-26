@@ -303,3 +303,4 @@
 {"parent": "22c291ac5d454367d348a0f48ab6ab1d877f428d", "note": "CH159 prep: Do Suein Aur Ek Shart 50 beats/301s FULL read; NEW Er shao (s03 lock-def, bottle-green jacket) + Tengfei (s41 lock-def); counts locked 21 solos/18 pairs/triple/wide3/wide4/wide5x8; needles frozen air-gap no-contact staging; B1 s01-s10 next.", "staged": {}}
 {"parent": "f6279c057fda6d6f7b6d18daf28aec3c7513325d", "note": "CH159 Batch-1 10/50: s01-s10 pleading arc QA 10/10 PASS; Er shao lock-def ch159_s03 set (use as ref from s04); counts exact.", "staged": {}}
 {"parent": "eb77b6983b3040e448255d302afb26042bbbd552", "note": "CH159 Batch-2 19/50: s12-s20 QA 9/9 PASS; s11 held (ref path typo error) regen FIRST in Batch-3 then s21-s29 exit/condition arc.", "staged": {}}
+{"parent": "d3386adf2c2749938af509343c377e242fcf4e37", "note": "CH159 Batch-3 29/50: s11 regen fixed + s21-s29 QA 10/10 PASS; exit/condition arc; next Batch-4 s30-s39 needles climax (frozen air-gap staging).", "staged": {}}
