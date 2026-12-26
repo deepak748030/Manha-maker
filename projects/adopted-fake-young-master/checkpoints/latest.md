@@ -35,3 +35,8 @@
 - "Bainian Ke Durian-Karela Bun" 50/50, COUNT=50 BYTES=6537479.
 - Softened locks held: bedroom night block innocent (Xun alone sleepless/asleep; anonymous backlit shadow; Wanqing standing apart sage pajamas, Xun fully clothed hoodie closed, distance kept); phone news ABSTRACT blur only, Qingxia not depicted; buns plain, disgust via expressions only; stain beat = anxious expression only.
 - QA: B1 9/10 (s04 held→regen B2 PASS), B2 10/10, B3 10/10, B4 10/10, B5 9/10 (s46 portrait held→FINAL regen PASS), FINAL 2/2 PASS.
+
+## CH168 COMPLETE (2026-12-22)
+- "Kya Wanqing Bhaag Gayi?" 50/50, COUNT=50 BYTES=6282807.
+- Softened locks held: attack aftermath verbal only, Tengfei plain bandage recovery only, no gore; suspects Wushou/Xun named-in-report only, NOT depicted; strength/wall boasts verbal only; Black Tiger/Gao Li verbal warning only, no gang/weapons/corpses depicted, Gao Li not shown; shoulder touch calm resting hand; Su evening worried talk only, missing sisters not depicted, no empty-room depiction. NEW MUNAAIM steward lock (greying temples, charcoal suit) held all frames; Tengfei WHITE SHIRT under jacket lock added after s22 regen.
+- QA: B1 10/10, B2 10/10, B3 9/10 (s22 bare-chest flagged→B4 regen PASS), B4 10/10, B5 10/10, FINAL 1/1 PASS.
