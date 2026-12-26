@@ -244,3 +244,4 @@
 - CH172 Batch-3: s14+s20 held fixes PASS; s21,s23–s28 PASS (9/9 QA); s22 mod-blocked (fist prompt) — calm retry leads Batch-4. 20k demand verbal-only held, zero contact held.
 - CH172 Batch-4: 7/10 PASS (s22,s31,s32,s33,s34,s36,s37); HELD s29 over-trashed room, s30 swirl glyph, s35 tie-missing+placard silhouette — all regen leads Batch-5. Gate blank held throughout.
 - CH172 Batch-5: 9/10 PASS (3 fixes + s38-s41,s43,s44); s42 HELD 7-vs-6 count -> regen with final batch. Gate blank + zero contact held.
+- CH172 FINAL Batch-6: s42 fix + s45–s50 (+s46 count retry, s50 calm retry) ALL QA PASS. CHAPTER 172 COMPLETE 50/50.

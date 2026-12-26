@@ -397,3 +397,4 @@
 {"parent": "3808b665a069369a16ebdc07199424455701fba5", "note": "CH172 Batch-3: 9/9 PASS (s14+s20 fixes + s21,s23-28); s22 mod-block missing, calm retry B4; 27/50", "staged": {}}
 {"parent": "b20f6218933b6f21d4581187c52671c0f848619b", "note": "CH172 Batch-4: 7/10 PASS; s29/s30/s35 HELD regen B5; gate blank held; 34/50", "staged": {}}
 {"parent": "451208fbd1cc00d2a98513a93529f2783986ae32", "note": "CH172 Batch-5: 9/10 PASS; s42 held count regen final; 43/50", "staged": {}}
+{"parent": "f0519cb230dae3578660e7436b16eb90971ec800", "note": "CH172 FINAL Batch-6: 7/7 PASS; CHAPTER 172 COMPLETE 50/50", "staged": {}}

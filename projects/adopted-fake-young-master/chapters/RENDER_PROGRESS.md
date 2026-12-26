@@ -827,3 +827,14 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - s43 PASS Wen unmoved serene 3/4, tie visible, blurred pointing silhouette beyond gate
 - s44 PASS very-wide silence: Wen motionless wheelchair, exactly 6 still silent beyond blank gate
 - 43/50 PASS (44 on disk, s42 held variant)
+
+## CH172 FINAL (Batch-6: s42 fix + s45–s50) — 7/7 PASS, CHAPTER 172 COMPLETE 50/50
+- s42 FIX PASS exactly 6 (dare man + 2 left + 3 right), blank gate
+- s45 PASS silence cracking (glances shifting), exactly 6 beyond gate, Wen still
+- s46 FIX PASS (2nd attempt, enumerated 3+3) exactly 6 low murmur questioning gestures
+- s47 PASS Wen raised calm palm final words, tie visible, crowd silhouettes listening
+- s48 PASS Xun burst-in at doorway pointing/shouting across yard, Wen calm turned, 6 silhouettes stunned
+- s49 PASS Xun frozen mid-sprint well short of wheelchair, Wen unmoved, crowd recoiling beyond blank gate
+- s50 PASS (calm retry after mod-block) cliffhanger: Xun halted palm-raised metres short shouting, Wen serene looking up, silhouettes frozen — zero contact
+- Held-and-fixed tally: s14 puff, s20 trousers, s22 mod-block, s29 trashed room, s30 glyph, s35 tie+placard, s42 count, s46 count, s50 mod-block — ALL resolved PASS
+- STRICTEST softened map held all 50: zero contact, 20k verbal-only, gate absolutely blank, no text/bubbles
