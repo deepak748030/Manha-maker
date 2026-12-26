@@ -116,3 +116,4 @@
 - CH158 Batch-3: s21-s25 + s27-s30 QA PASS committed (29/50). Antai lock-def = ch158_s23.jpg. s26 MOD-BLOCKED held — regen Batch-4 first with softened lift-and-hold wording. s29 hover-gap verified clean.
 - CH158 Batch-4: s26 regen + s31-s39 QA 10/10 PASS committed (39/50). s26 softened lift-and-hold wording avoided mod-block; hairpin gap staging held s26/s29/s31/s32. Next Batch-5 s40-s49 (mood-refusal arc), then s50 FINAL.
 - 2026-12-22 CH158 Batch-5: s40–s49 generated (10/10 SUCCESS) + QA read_file 10/10 PASS vs beat map (counts exact, bare walls, zero text, s49 no-contact verified). Mood-refusal arc complete; only s50 FINAL remains.
+- 2026-12-22 CH158 FINAL: s50 generated + QA PASS solo door glance-back. Section14 verify COUNT=50 MISSING=0 BYTES=4666126. CH158 COMPLETE 50/50.
