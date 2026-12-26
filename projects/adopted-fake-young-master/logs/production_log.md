@@ -161,3 +161,4 @@
 - 2026-12-22 CH164 FINAL: s50 + s27 regen QA PASS. CH164 COMPLETE 50/50.
 - 2026-12-22 CH165 PREP: "Gandagi Yoddha Su Wen" 50/557s shuhaige 125415026; softened beat map locked (zero graphic depiction s16-s35); refs verified. 0/50.
 - 2026-12-22 CH165 Batch-1: s01-s10 QA 10/10 PASS. 10/50.
+- 2026-12-22 CH165 Batch-2: s11-s20 QA 9 PASS; s17 mod-blocked held for regen. 19/50.

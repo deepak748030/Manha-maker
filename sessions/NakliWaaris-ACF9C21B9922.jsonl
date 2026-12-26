@@ -344,3 +344,4 @@
 {"parent": "6189e586eb2326a8f5623d8cc4ab95a2320d0c22", "note": "CH164 FINAL COMPLETE 50/50: s50 + s27 regen QA PASS.", "staged": {}}
 {"parent": "0bfc679cc60c5c9591a503c59bc3aac849500bf4", "note": "CH165 PREP 0/50: softened beat map locked; next Batch-1 s01-s10.", "staged": {}}
 {"parent": "1d37c6bf74260d747191ad4cc755e2b875ecee41", "note": "CH165 Batch-1 10/50: s01-s10 QA 10/10 PASS; next Batch-2 s11-s20 softened tug.", "staged": {}}
+{"parent": "77b7ddcb147b374c2d51a0a8d537afe853d5eacb", "note": "CH165 Batch-2 19/50: QA 9 PASS + s17 held regen; next Batch-3 s17regen+s21-s29.", "staged": {}}
