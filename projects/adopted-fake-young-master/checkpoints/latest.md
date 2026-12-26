@@ -4,3 +4,5 @@
 - CH171 COMPLETE 50/50 FINAL 51ff3e4 (8,077,958 B).
 - CH172 "Su Wen, Tum Hadd Se Upar Udd Gaye Ho" (50/651s, shuhaige 125415038): BeatSync+Narration read full; STRICTEST softened map locked (no violence depicted, frozen postures only — see RENDER_PROGRESS CH172 PREP); anchors+refs ls-verified; chapters/172/scenes/ ready.
 - Next: Batch-1 s01–s10 on approval.
+
+CH172 Batch-2 done: 8 PASS (s11,s12,s13,s15,s16,s17,s18,s19); s14+s20 HELD regen next batch. Strictest softened map (zero contact) held. 18/50 on disk.

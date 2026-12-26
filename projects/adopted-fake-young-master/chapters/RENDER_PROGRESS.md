@@ -775,3 +775,16 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 ### CH172 Batch-1 — s01–s10 (approved batch1_172) — QA 10/10 PASS
 - generate_image 10/10 SUCCESS (anchors + ch171_s41 continuity + ch136_s44). read_file QA ×10:
 - s01 PASS wide death-silence, Qiming scanning wide-eyed hands on own knees (hand lowered from CH171 cliffhanger), Xinlan pale clasped, wide sofa gap; s02 PASS medium fingertip-own-chin time-counting reasoning; s03 PASS close fear→contempt flip, hand-on-own-hip; s04 PASS OTS mocking laugh flick own-air; s05 PASS detail dark-face bark + wag finger own-air; s06 PASS wide hmph arms-crossed scoff; s07 PASS warning palm + hand-on-own-chest unease; s08 PASS close puff-dismiss wave; s09 PASS OTS grave finger-warning; s10 PASS detail contempt-deepening palm-up logic. Zero contact all frames. 10/50.
+
+## CH172 Batch-2 (s11–s20) — 8/10 PASS, s14+s20 HELD
+- s11 PASS Xinlan mid-shout pointing own-air, Qiming palms-barrier recoiled (vest visible), zero contact
+- s12 PASS Qiming own-hands-over-own-ears eyes shut, Xinlan raised fist own-air
+- s13 PASS Xinlan shout close-up hand raised, Qiming background hands clasped
+- s14 HELD small steam-puff glyph near Xinlan face (wide post-shout + tiny glass crack otherwise right) — REGEN next batch first
+- s15 PASS blank glass star-crack detail, ZERO people
+- s16 PASS Xun landed stance amid flat shards + fallen blank glass section, hoodie fully closed
+- s17 PASS Xun raised open palm OWN air, Xinlan both hands own cheeks gasp
+- s18 PASS 3-person recoil wide gaps, zero contact
+- s19 PASS Xun speaking fist-at-own-side, Qiming palms-up placating, wide frozen gap
+- s20 HELD Xinlan own-hand-own-cheek shock/tears correct BUT Xun background trousers grey-blue (lock BLACK) — REGEN next batch first
+- Strictest softened map held: NO slap/punch/kick/grab depicted, zero contact all frames. 18/50 (16 PASS + 2 held variants on disk)
