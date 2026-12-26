@@ -145,3 +145,4 @@
 - 2026-12-22 CH162 Batch-4: s30-s39 QA 10/10 PASS; user bg feedback -> enriched plain-environment backgrounds (shapes/depth only, no writing) from this batch onward.
 - 2026-12-22 CH162 Batch-5: s40-s49 QA 9 PASS + s46 tight-hover flagged (no visible contact); regen offered with FINAL s50. 49/50.
 - 2026-12-22 CH162 FINAL COMPLETE: s50 + s46-regen QA PASS. 50/50 scenes done.
+- 2026-12-22 CH163 PREP: "Daraavni Bainian" 50/433s fetched from Drive; beat map locked (30 solo/20 pair, softened bedroom + door block); refs verified. Next Batch-1 s01-s10 on approval.
