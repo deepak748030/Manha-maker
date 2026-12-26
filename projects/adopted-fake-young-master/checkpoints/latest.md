@@ -24,3 +24,6 @@
 
 ## CH164 COMPLETE (2026-12-22)
 - "Xinrou Ki Nek-Niyati" 50/50 scenes. FINAL commit: s50 (Xinlan pale shock) + s27 regen (Wen beige blazer lock fixed). Accident block s34-s50 softened (expressions + abstract air waves only, zero graphic depiction). All batches QA PASS vs beat map.
+
+## CH165 COMPLETE (2026-12-22)
+- "Gandagi Yoddha Su Wen" 50/50 scenes. Softened staging throughout s16-s35 (expressions + abstract air waves + tipped wheelchair only, zero body-fluid depiction). s17 mod-block regen calm-wording PASS; s27-s29 ref-race regen PASS. FINAL s46-s50 marriage question cliffhanger.
