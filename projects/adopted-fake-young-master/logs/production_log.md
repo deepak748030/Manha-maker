@@ -183,3 +183,4 @@
 - 2026-12-22 CH168 PREP: "Kya Wanqing Bhaag Gayi?" 50/659s, beat map locked softened (attack/gang verbal only, suspects not depicted, evening worried talk only); MUNAAIM new steward lock defined. 0/50.
 - 2026-12-22 CH168 Batch-1: s01-s10 QA 10/10 PASS. 10/50.
 - 2026-12-22 CH168 Batch-2: s11-s20 QA 10/10 PASS. 20/50.
+- 2026-12-22 CH168 Batch-3: s21-s30 QA 9/10 PASS, s22 flagged bare-chest wardrobe held for Batch-4 regen. 29/50.
