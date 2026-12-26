@@ -208,3 +208,8 @@
 ## CH170 FINAL (s47-regen + s49 + s50) — 2026-08-04
 - Generated 3/3, QA 3/3 PASS vs beat map. s47 regen FIXED (blank facade, no POWER GYM sign, no notices). s49 OTS police-question palms-up recoil. s50 rage cliffhanger verbal-only fists-own-sides vs calm Muyan.
 - **CH170 COMPLETE 50/50** — softened map held: money verbal-only, warning hands-down verbal, seal own-lips, own-sleeve grip, blank gym boards, Wen spoken not depicted, zero contact all frames.
+
+## CH171 PREP — 2026-08-04
+- Approved: prep_171. Drive Chapter_171: BeatSync 1WcHaC5IyG2x11ScLCtk_2syHYyirp6VE + Narration 1lLEZeEpBntrmxLEuCLWJH0z_lQ-Ku89W READ FULL (50 beats/730s, shuhaige 125415036, "Xiaowen Aur Bhi Gambhir Ho Gaya").
+- Half 1 (b01–35): evening small-house — legal answer, 20k shock, cash-offer refused (abstract blank notes), Bainian lunge-stop barrier, Muyan Wen-worry. Half 2 (b36–50): morning bedroom spat, Wen wheelchair laundry, three-pants basin, near-secret stop cliffhanger.
+- Softened no-touch map locked (b02/b22/b25/b28/b31/b35/b47/b50 softened; cash abstract blank; exact-three-pants clause). Refs ls-verified; chapters/171/scenes created.
