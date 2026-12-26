@@ -157,3 +157,4 @@
 - 2026-12-22 CH164 Batch-2: s11-s20 QA 10/10 PASS. 20/50.
 - 2026-12-22 CH164 Batch-3: s21-s30 QA 9 PASS + s27 flagged wardrobe drift; regen offered with FINAL. 29/50.
 - 2026-12-22 CH164 Batch-4: s31-s40 QA 10/10 PASS. 39/50.
+- 2026-12-22 CH164 Batch-5: s41-s49 QA 9/9 PASS softened. 48/50.
