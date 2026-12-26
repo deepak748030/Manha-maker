@@ -225,3 +225,6 @@
 
 ## CH171 Batch-4 (s31–s40) — 2026-08-04
 - Approved: batch4_171. Generated 10/10 (3 chained-ref retries done), QA 10/10 PASS vs map (lunge barrier no-lift, mock-palm apart, nightmare jolt, scratch aftermath faint). Zero contact. 40/50.
+
+## CH171 Batch-5 (s41–s50) — 2026-08-04
+- Approved: final_171. Generated 10/10 (chained-ref retries), QA 8/10 PASS; s46+s47 HELD (trousers not clearly exactly-three). s50 stop-cliffhanger perfect softened. 48/50 clean; regen FINAL next.
