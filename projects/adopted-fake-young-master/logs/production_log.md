@@ -243,3 +243,4 @@
 - CH172 Batch-2 s11–s20: 8/10 QA PASS; s14 (puff glyph) + s20 (grey trousers) HELD for regen at Batch-3 start. Glass-wall sequence softened per strictest map: crack-detail s15, landed-stance s16, raised-palm-own-air s17, slap-sound→own-cheek-shock s20. Committed with held variants.
 - CH172 Batch-3: s14+s20 held fixes PASS; s21,s23–s28 PASS (9/9 QA); s22 mod-blocked (fist prompt) — calm retry leads Batch-4. 20k demand verbal-only held, zero contact held.
 - CH172 Batch-4: 7/10 PASS (s22,s31,s32,s33,s34,s36,s37); HELD s29 over-trashed room, s30 swirl glyph, s35 tie-missing+placard silhouette — all regen leads Batch-5. Gate blank held throughout.
+- CH172 Batch-5: 9/10 PASS (3 fixes + s38-s41,s43,s44); s42 HELD 7-vs-6 count -> regen with final batch. Gate blank + zero contact held.

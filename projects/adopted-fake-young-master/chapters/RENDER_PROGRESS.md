@@ -814,3 +814,16 @@ Canon ref = ch133_s50.jpg: PLAID-CHECKERED beige sofa + thick plaid blanket + pl
 - s36 PASS Wen side-profile wheelchair (beige blazer+tie) facing blank wooden gate, exactly 6 outside pointing at distance
 - s37 PASS Wen raised calm palm speaking 3/4, crowd silhouettes behind iron gate listening, zero contact
 - 34/50 PASS (37 on disk, 3 held variants)
+
+## CH172 Batch-5 (s29+s30+s35 fix + s38–s44) — 9/10 PASS, s42 HELD count
+- s29 FIX PASS tidy bright room, only fallen blank glass + shards; Xun listen-gesture, elders fearful
+- s30 FIX PASS no glyph/symbols; Xun pointing verbal demand, Qiming palms-up, Xinlan hand-own-mouth
+- s35 FIX PASS Wen beige blazer + clearly visible knotted tie, blank closed gate, empty-handed silhouettes, NO placard
+- s38 PASS Wen hands-in-lap composed post-speech, crowd arms lowered behind iron gate
+- s39 PASS exactly 6 confused outside blank gate (head-scratch, chin-touch), blurred wheelchair fg
+- s40 PASS Wen close-up calm mid-speech, tie+dark circles, no symbols/bubbles
+- s41 PASS wide: Wen still in wheelchair facing gate, exactly 6 silent beyond blank gate
+- s42 HELD crowd count =7 (dare man +6 behind) vs locked exactly 6; dare pointing/shouting otherwise correct — REGEN final batch
+- s43 PASS Wen unmoved serene 3/4, tie visible, blurred pointing silhouette beyond gate
+- s44 PASS very-wide silence: Wen motionless wheelchair, exactly 6 still silent beyond blank gate
+- 43/50 PASS (44 on disk, s42 held variant)
