@@ -126,3 +126,4 @@
 - 2026-12-22 CH159 FINAL: s50 QA PASS solo door-walk bowed head. Section14 verify COUNT=50 BYTES=4636746 MISSING=0. CH159 COMPLETE 50/50.
 - 2026-12-22 CH160 prep: FULL BeatSync (50 beats/306s, "Ek Din Ka Waada", shuhaige 125415016) + Narration read; Master Prompt V2.1 same file head-verified. Tianwei voice-only s11-s14; Gaoli/car-owner named-only; NEW bodyguard lock-def s19; sack-ambush SOFTENED frozen air-gap staging (no contact/blood); dinner home-eve pajamas. Beat map+counts appended; mkdir chapters/160/scenes. B1 next on approval.
 - 2026-12-22 CH160 Batch-1: s01-s10 bedroom argument generated + QA 10/10 PASS. Deqiang recovered cold staging matches CH159 wake continuity; one-day deadline verbal-only (no document props); phone plain glow verified s10.
+- 2026-12-22 CH160 Batch-2: s11-s20 QA 10/10 PASS. Tianwei voice-only verified (never in frame, phone plain glow zero UI); bodyguard lock-def s19 established for s36 ref.
