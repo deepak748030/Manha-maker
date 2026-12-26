@@ -320,3 +320,4 @@
 {"parent": "239d8d9bb09da4da62bf79804fba2aee9d6552b9", "note": "CH161 Batch-3 30/50: s21-s30 sofa arc QA 10/10 PASS; next Batch-4 s31-s40 struggle + compromise breach.", "staged": {}}
 {"parent": "09693c440f826565d7e3e1447ca8bd7152d08899", "note": "CH161 Batch-4 40/50: s31-s40 QA 10/10 PASS strict character audit; B3 s27/s29 wardrobe drift flagged, regen proposed next batch.", "staged": {}}
 {"parent": "a336775a2d5bd8c4edbb8209438f22d3d42d70af", "note": "CH161 Batch-5 48/50: s27+s29 regen fixed + s41-s48 QA 10/10 PASS; next FINAL s49-s50 + chapter count/bytes verify.", "staged": {}}
+{"parent": "975c4546702760f62fb25fd6fe448614b914272b", "note": "CH161 COMPLETE 50/50 FINAL: s49-s50 QA PASS; s27/s29 regen fixed earlier; chapter verified at commit.", "staged": {}}

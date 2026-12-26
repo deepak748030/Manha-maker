@@ -137,3 +137,4 @@
 - 2026-12-22 CH161 Batch-3: s21-s30 sofa silence QA 10/10 PASS. Shoulder near-gap s25 + hand-hover s29 verified no-contact; promise-question s30 gap held.
 - 2026-12-22 CH161 Batch-4: s31-s40 struggle+compromise QA 10/10 PASS; character audit anchor-true (mole/closed-hoodie/black-trousers/sage-pajama). B3 s27+s29 minor wardrobe drift flagged for regen approval.
 - 2026-12-22 CH161 Batch-5: s27+s29 regen FIXED (black trousers/closed hoodie) + s41-s48 QA 10/10 PASS. 48/50 — final s49-s50 next.
+- 2026-12-22 CH161 COMPLETE 50/50 FINAL: s49+s50 QA PASS (Muyan lean + Wanqing RED blush final, gap held). Chapter count/bytes verified at commit.
