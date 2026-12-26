@@ -134,3 +134,4 @@
 - 2026-12-22 CH161 prep: FULL BeatSync (50 beats/286s, "Wanqing Ka Aakhri Faisla", shuhaige 125415018) + Narration read; Master Prompt V2.1 same file head-verified. Softened stagings: s10 chicken-leg gap gag, s14 palm-on-table, s25 shoulder near-gap, s29 hand-hover gap, s45 door-line verbal-only. Counts 18 solos/29 pairs/3 wide4. Beat map appended; mkdir chapters/161/scenes. B1 next on approval.
 - 2026-12-22 CH161 Batch-1: s01-s10 dinner chaos generated + QA 10/10 PASS. s10 softened gap-gag verified (no mouth contact); wide4 counts s01/s06 exact.
 - 2026-12-22 CH161 Batch-2: s11-s20 wind-down QA 10/10 PASS. Palm-on-table s14 verified table-only contact; cleanup props plain; sofa transition clean.
+- 2026-12-22 CH161 Batch-3: s21-s30 sofa silence QA 10/10 PASS. Shoulder near-gap s25 + hand-hover s29 verified no-contact; promise-question s30 gap held.
