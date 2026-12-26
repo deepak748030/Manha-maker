@@ -545,3 +545,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
   - 180 `1pzwO9bdnYhBCv7g_Znvgx-sYwkz6QNpW`
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**. ch178 narration description typo ("NakliWaisset") fixed via `update_file` metadata-only (file_id `1Vt56wwg9-eC_GRTdCeyxoPTZvSCOOAAs`).
 - Images/audio for 171–180 NOT generated (separate pending phase, ask user first).
+
+## 181–190 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 181–190**: 181=shuhaige 125415055 single; 182=shuhaige 125415057 single; **183–190 = 8novel.com mirror book 32404** (`read/32404/?3122308` … `?3122315`) because shuhaige.net started returning HTTP 500 to the sandbox from ch183 (all hosts/URLs, curl 000/exit 35) despite working in the user's browser. Mirror pattern: chN = `?` + (3122125 + N). Canonical URLs in each draft `source[]`, listing = 8novel book page for 183–190. Invalid shuhaige probes before switch: 125415054, 125415056, 125415058/059. Shuhaige IDs for 183+ to be re-verified if the site unblocks in the sandbox.
+- **Titles**: 181 Su Wen: Yehi Hai Badnaami!; 182 Su Qingxia Taaron Se Gir Gayi!; 183 Su Muyan: Uska Karz Main Chukaungi!; 184 Su Qingxia Ne Ghar Mein Jagah Paa Li!; 185 Su Muyan Ka Aadhi Raat Hamla!; 186 Hamesha Poochhta Hai Kaho Ya Na Kaho, Toh Poochho Toh Sahi!; 187 Wushou Aur Su Xun Aakhri Baar Mile!; 188 Su Xun Aur Wushou Ka Aamna-Saamna!; 189 Wushou Ka Ant!; 190 Wu Parivaar Ne Beech Mein Chheen Liya!
+- **Drafts** `chapters/181…190_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `1*_draft.json`, range **161–190**; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups; verify-cited bN = 0-based). Notes: 182 internal dup b42/b43 → b43 reframed as narration; 183 writer 55 → merged to 50; 185 writer 49 → split to 50 + design CJK cleanup; 186 writer 54 → merged to 50; 187 writer 49 → split to 50; 188 writer 59 → merged to 50; 189 writer 71 → merged to 50; 190 writer 47 → split to 50. `/tmp/verify_draft.py` had to be recreated mid-batch (/tmp wiped). cast.json unchanged this batch (43; new ID used: wushou_daoshi, wu_tengfei, wu_bodyguard).
+- **Packs**: durations **615/599/708/546/687/660/575/546/773/507**. Post-pack CJK sweep = CLEAN all 40 files.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 181 `16be1LLNhU9qRZx_5l7fsA6E70Ua7niM1`
+  - 182 `19oW7dPoUds1eVCY7s6W3HUOK9xGa3SiZ`
+  - 183 `1NfZ1KCoOlpIJYDuOd_YOEGh2899BRhiI`
+  - 184 `16XaJtsZklbaG1xP2yTxJ2GSCbknAfjVf`
+  - 185 `1Hin_ZzRWg8KPCkspZK2sv3RH064KqF8i`
+  - 186 `1i3DbjArJsP_lVh3_UWnIcYmHWw1_9k99`
+  - 187 `1ztfMR5xjLsYaj7lSsm_6ZkgUYoUKGmiS`
+  - 188 `15IHCxKdWuXYwsKQYoLN6V6rT0XDhIygS`
+  - 189 `1LJWTvRRjCgDmG83LLqmw5St8dRS9NwkO`
+  - 190 `1yTF7aLAbcR48kDYC5s9-vDih10n_-I-s`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 181–190 NOT generated (separate pending phase, ask user first).
+- **Git note**: this checkout's branch HEAD was `a69e451` with chapters 111–190 untracked; batch-close commit includes 111–190 drafts/packs + SESSION_LOG + cast.json to preserve all work on `arena/e636897c-manha-maker`.
