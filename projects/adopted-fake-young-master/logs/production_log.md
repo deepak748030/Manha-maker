@@ -153,3 +153,4 @@
 - 2026-12-22 CH163 Batch-5: s40-s49 QA 9 PASS + s46 flagged (slippers present vs missing beat); regen offered with FINAL. 49/50.
 - 2026-12-22 CH163 FINAL COMPLETE: s50 + s46-regen QA PASS. 50/50 scenes done.
 - 2026-12-22 CH164 PREP: "Xinrou Ki Nek-Niyati" 50/470s fetched from Drive; beat map locked (28 solo/16 pair/5 wide3/1 wide4, softened accident block); refs verified. Next Batch-1 s01-s10 on approval.
+- 2026-12-22 CH164 Batch-1: s01-s10 QA 10/10 PASS. 10/50.
