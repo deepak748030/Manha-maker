@@ -216,3 +216,6 @@
 
 ## CH171 Batch-1 (s01–s10) — 2026-08-04
 - Approved: batch1_171. Generated 10/10, QA read_file ×10 vs map: 10/10 PASS (wapsi bhaari mahaul, clasped pleading no-touch, hypothetical, legal answer, limp collapse, lament no-money, determination, empty-palm offer). Zero contact. 10/50.
+
+## CH171 Batch-2 (s11–s20) — 2026-08-04
+- Approved: batch2_171. Generated 10/10, QA 10/10 PASS vs map (shock, scold, pleading, Xun-reveal, abstract blank cash from handbag). Zero contact, notes blank. 20/50.
