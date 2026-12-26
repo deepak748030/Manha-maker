@@ -11,3 +11,8 @@
 - CH121–160 all COMPLETE (unchanged). Do NOT re-generate any CH121–161 scene.
 - Next: CH162 prep — Drive search "Chapter 162" (BeatSync + Narration + beats json + preproduction), Master Prompt V2.1 head-verify, ls-verify refs/anchors, beat map + counts logged, commit/push, then ask_user for Batch-1.
 - Standing rules: strict end-turn ask_user; 10-per-turn batches; read_file QA every scene vs locked beat map (characters first); defect = hold for regen next batch; no text/bubbles/numerals; walls completely blank; single unified frame.
+
+## CH162 COMPLETE (2026-12-22)
+- "Anokhi Ek Raat" 50/50 scenes rendered, QA PASS all batches (B1 39b2eed, B2 d23f85f, B3 246d54e, B4 fe7f3b2 enriched bg, B5 0877316, FINAL s50+s46regen).
+- Wardrobe: Xun brown hoodie FULLY CLOSED + BLACK trousers; Wanqing sage pajamas. s31-s50 softened: NO contact/shared blanket/kiss, CLEAR GAP staging. Enriched layered backgrounds from s30 onward per user feedback, surfaces blank of writing.
+- Next: CH163 prep (Drive folder fetch) on user approval.
