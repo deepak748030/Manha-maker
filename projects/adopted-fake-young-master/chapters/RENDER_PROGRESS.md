@@ -1248,3 +1248,9 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 - HELD s22-fix for B4: headshake swoosh/motion curves beside head (NO motion lines rule) — regen frozen defiant head-turn, absolutely no motion curves.
 - HELD s27-fix for B4: small vibration marks at fist — regen clean fist in lap, no emphasis marks.
 - HELD s28-fix for B4: hair rendered auburn-brown wavy + crouched knee pose — regen BLACK/dark long hair seated on chair, hands in own lap, slow headshake realisation.
+
+### CH180 Batch-4 — 7/10 PASS (2026-12-22) → 32/50
+- PASS s22-fix (defiant frozen, NO motion lines); s27-fix (clean fist lap, no vibration marks); s28-fix (BLACK hair seated chair realisation); s29 hollow stare blank screen; s30 wipe-tear resolve; s32 Mei worried briefing blank bundle two-shot; s33 Qingxia horror close red eyes.
+- HELD s31-fix for B5: small sweat-drop glyph on Mei cheek at entry — regen NO sweat drops any face.
+- HELD s34-fix for B5: sweat-drop glyph on Mei cheek (OTS extend bundle) — regen clean faces.
+- HELD s35-fix for B5: sweat drops on both cropped faces in GAP handover detail — regen clean skin, keep frozen hand-gap both gripping bundle own edges, fully blank pages.
