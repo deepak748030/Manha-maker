@@ -335,3 +335,4 @@
 - 2026-12-22 CH178 Batch-4: 10/10 PASS (37/50) s14 fixed side-profile.
 - 2026-12-22 CH178 Batch-5: 8 PASS (45/50); s41 HELD trousers drift, s46 deferred limit -> both FINAL.
 - 2026-12-22 CH178 FINAL: 5/5 PASS — CH178 COMPLETE 50/50 ("Poora Maal Jabt Hua Su Bainian Ka!").
+- 2026-12-22 CH179 PREP: Drive FULL read (50/551s 125415051), softened map locked (contact-heavy -> all frozen gaps), refs verified, scenes folder created.
