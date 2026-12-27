@@ -300,3 +300,6 @@
 
 ## CH175 FINAL — 3/3 PASS — CH175 COMPLETE 50/50 (2026-12-22)
 - PASS s47-calm, s49-fix, s50. CH175 complete 50 files / 9,826,767 B.
+
+## CH176 PREP — map locked (2026-12-22)
+- Drive FULL read (50/631s `125415045`); softened map locked (slaps→frozen mock-menace no-contact; briefcase closed/no cash; phone abstract; inverted b01-21→down b22→upright b29-30→inverted b31+; 2 passersby b32 only; 4 blank booklets b48).
