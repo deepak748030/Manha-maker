@@ -1152,3 +1152,7 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 - HELD s17-fix2 (on disk): upper hand floats OK but lower hand fingers INTO hair — contact. Fix3 staging change: Muyan seated beside leaning, hands clasped at own chest / raised HIGH above head line away from hair, visual inspection only.
 - HELD s25 (on disk): Bainian hands flat ON crown (massage contact read); sisters' hands OK. Fix: Bainian hands raised well above head height, palms down, daylight gaps.
 - HELD s26 (on disk): Xun eruption + Bainian doorway OK, but Muyan rendered skirt + bare legs (anchor = black trousers suit). Fix clause: "black blazer and black TROUSERS fully covering legs".
+
+### CH177 Batch-4 — 10/10 PASS (2026-12-22) → 36/50
+- Fixes PASS: s17-fix3 (Muyan seated beside, hand raised high with visible gap, visual inspection only); s25-fix (Bainian hands raised HIGH palms-out daylight gaps); s26-fix (eruption wide, Muyan black TROUSERS fixed).
+- New PASS: s30 hunter-glare detail (fg profile fierce, Bainian confused clutch plush); s31 scold wide (point own-air gap); s32 SOFT discipline two-shot (Bainian sprawled laughing kicking shoes+socks, Xun mock hand frozen WIDE GAP sneaky grin); s33 kicking-protest close (theatrical shout, NO tears, blurred hand gap); s34 cold-glance OTS (Muyan arms crossed); s35 innocence-pout detail (finger wiggle own-air); s36 blank-book explain wide (book cover blank, Bainian pout, Xun skeptical arms-crossed).
