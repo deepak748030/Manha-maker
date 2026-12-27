@@ -20,3 +20,5 @@ CH173 PREP done: strictest softened map locked (zero contact, Wen always wheelch
 CH173 Batch-1 done: 10/10 PASS, strictest softened map held. 10/50.
 
 CH173 Batch-2 done: 10/10 PASS. 20/50.
+
+CH173 Batch-3 done: 9 PASS; s27 HELD duplicate wheelchair regen B4. 29/50 PASS.

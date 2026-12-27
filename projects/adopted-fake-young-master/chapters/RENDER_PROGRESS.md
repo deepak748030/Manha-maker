@@ -870,3 +870,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s19 PASS OTS crowd backs fg, Wen sitting straight imposing chin-high in wheelchair, Xun frozen halted bg
 - s20 PASS detail sky: grey cloud bank rolling in, wind-blown leaves/treetops, blank gate top, ZERO people, no lightning yet
 - 20/50 PASS. Zero contact + wheelchair rule held.
+
+## CH173 Batch-3 (s21–s30) — 9/10 PASS, s27 HELD
+- s21 PASS transformed Wen straight chin-high faint smile in wheelchair, Xun hand halted surprised, exactly 6 silhouettes, dark cloud bank
+- s22 PASS Xun wary palm-halted placating fg, Wen bg straight calm disdain
+- s23 PASS Wen close gaze-up-to-sky slow-menace speech, tie visible, storm bg
+- s24 PASS OTS over Wen shoulder, Xun grave heavy question mid-speech stiff arms
+- s25 PASS extreme detail contempt eyes + icy smile corner, wind hair
+- s26 PASS grand wide Wen throne-pose proclamation hands-on-knees in wheelchair, Xun wary left, silhouettes bg, clouds overhead
+- s27 HELD duplicate EMPTY wheelchair mid-ground (Wen already seated right) — REGEN Batch-4 first ("exactly ONE wheelchair in frame"); Xun serious-question otherwise correct
+- s28 PASS Wen head-back scornful HA-HA laugh close-up, tie clear
+- s29 PASS OTS Xun shoulder fg, Wen declarative pointing seated upright (bg wall abstract blank, accepted)
+- s30 PASS detail Wen hand raised slowly toward dark thunderclouds, cuff visible, NO lightning/rain yet
+- 29/50 PASS (30 on disk, s27 held variant)
