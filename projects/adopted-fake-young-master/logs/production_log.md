@@ -272,3 +272,6 @@
 - Drive FULL read: BeatSync `12Ua4vMd10LPbdgQcWqhRLJvL4jXV` (`125415044`, 50/656s) + Narration FULL. Title "Su Muyan, Kya Tum Maa Bhi Nahi Bulaogi?".
 - Map locked: playful piggyback (b05–24) + inverted hang (b25–50) depicted; thapki/bite/fists softened no-contact; crowd exactly 6 b01–38, dispersing b39–40, absent b41+; Xinlan b50 groggy sit-up title beat; money/glass verbal-only; Wen wheelchair all frames; blank gate.
 - 12 refs ls-verified; `chapters/175/scenes/` made. NEXT: Batch-1 s01–s10.
+
+## CH175 Batch-1 — 5/10 PASS (2026-12-22)
+- PASS s01,s02,s04,s07,s10. HELD s03 (starburst glyph), s05 (speed-lines), s06 (stray 7th bg head), s08 (Bainian bare legs/trousers missing), s09 (piggyback unreadable). Defective files uncommitted; fixes lead Batch-2 (+s11–s15). **5/50 PASS.**
