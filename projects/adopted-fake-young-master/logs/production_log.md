@@ -309,3 +309,6 @@
 
 ## CH175/176 Bainian recheck fixes — 4/4 PASS (2026-12-22)
 - Source verified inverted b25-50 (CH175) + b01-21/b31+ (CH176). Regenerated grammar-defective s47, s39, s31 (CH175) + s06 (CH176) with drape clause; s35/s29/s34 confirmed good.
+
+## CH176 Batch-2 — 8/9 PASS (15/50) (2026-12-22)
+- PASS s04-fix, s07-calm, s09-fix, s12, s13, s14, s15, s16-fix2. HELD s11 (dup Wen, Qiming missing).
