@@ -328,3 +328,4 @@
 - 2026-12-22 CH177 Batch-4: 10/10 PASS (36/50) incl. s17/s25/s26 fixes and softened sofa-discipline arc s30-s36.
 - 2026-12-22 CH177 Batch-5: 10/10 PASS (46/50) chop-gap + deep-night bedroom arc.
 - 2026-12-22 CH177 FINAL: 4/4 PASS — CH177 COMPLETE 50/50 ("Su Wanqing Ko Bimari Hai!").
+- 2026-12-22 CH178 PREP: Drive FULL read (50/729s 125415049), softened map locked, refs verified, scenes folder created.

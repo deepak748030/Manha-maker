@@ -1,10 +1,21 @@
-# CH177 COMPLETE 50/50 — next: CH178 PREP (approval pending)
+# CH178 PREP done — Batch-1 next (approval pending)
 
-Series: NakliWaaris-ACF9C21B9922 | Chapter 177 "Su Wanqing Ko Bimari Hai!" 50/613s (Drive 125415047) — COMPLETE 50/50, FINAL commit on arena/e64a95c9-manha-maker.
+Series: NakliWaaris-ACF9C21B9922 | Chapter 178 "Poora Maal Jabt Hua Su Bainian Ka!" 50/729s (Drive 125415049)
+Committed: CH177 COMPLETE 50/50 (a155577). CH178: 0/50 generated.
 
-## Next step: CH178 PREP (after user approval)
-Drive: list Chapter_178 folder, FULL read Narration + BeatSync (beats.json/preprod status if present), lock softened beat map (16:9, frozen-gap contact, blank surfaces, Bainian upright unless inverted beat), verify anchors + 177 continuity refs, mkdir chapters/178/scenes, commit PREP. No generation before PREP approval.
+## Batch-1 queue (s01-s10)
+- s01 wide dining morning 4 silent (Muyan/Wanqing-fast-milk/Xun own food/Bainian quiet) plain plates, milk glass NO steam.
+- s02 two-shot Muyan puzzled watching + Wanqing hurried last-milk drink.
+- s03 close Muyan grave question, Wanqing blurred edge.
+- s04 OTS over Muyan shoulder: Wanqing tired all-nighter excuse, table gap.
+- s05 detail Wanqing stiff face half-risen leaving to sleep, chair back own motion.
+- s06 wide Wanqing departing back at doorway edge + seated thoughtful Muyan (empty-room suspicion verbal, NO flashback).
+- s07 two-shot Bainian loan-beg hands CLASPED at own chest GAP (never grab Xun arms) + Xun paused food.
+- s08 close Xun puzzled (20k just given verbal), Bainian edge.
+- s09 OTS Xun guessing luxury bag — NO bag prop, NO logos.
+- s10 detail Bainian proud chin-up borrow-not-ask smug.
 
-## Standing rules
-10 images/turn max; QA read_file every scene vs locked map before PASS; defective = regenerate (hold next batch). NO text/numerals/UI/bubbles/clocks; screens blank glow; cups no steam; single unified frame; Bainian shoes+socks never bare skin; Muyan long loose black hair NEVER ponytail + black TROUSERS (sleepwear plain at night beats); Xun hood DOWN.
-Refs: characters/anchors/... + STYLE style_anchor_ch136_s44.jpg + continuity refs from ch177.
+## Locked rules CH178
+Banknotes blank plain red NO numerals/portraits. NO car/bag props. Wanqing b01-b06 only. Fists frozen gap b27/b29. Xun own baozi b33. No-push doorway b47. Plush dog b49-b50 only. Crying tears only no snot. Morning light b01-b42 dining, b43-b50 bedroom doorway.
+Refs: characters/anchors/<char>/v01/... (su_xun/front, su_muyan/close, su_bainian/close, su_wanqing/close) + STYLE style_anchor_ch136_s44.jpg + ch177_s01/s50 continuity.
+Standing: 10 imgs/turn max; QA read_file all vs map; defective=regen; NO text/glyphs/UI/steam/speed-lines; single frame.
