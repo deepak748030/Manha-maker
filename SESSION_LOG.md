@@ -670,3 +670,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**. 238 note: first folder created without `mime_type: application/vnd.google-apps.folder` came back `application/octet-stream` with `canAddChildren:false` → 403 on uploads; bogus folder trashed, proper folder recreated with folder MIME, uploads succeeded. Always pass folder MIME on create.
 - Images/audio for 231–240 NOT generated (separate pending phase for 161–240, ask user first).
 - **Git note**: local HEAD `26c685a` (previous batch close, remote-verified at close); this batch commit adds 231–240 drafts/packs + SESSION_LOG only.
+
+## 241–250 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 241–250**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)): 241=`?3122366`; 242=`?3122367` (`_1` + `_2`); 243=`?3122368` (`_1` + `_2`); 244=`?3122369` (`_1` + `_2`); 245=`?3122370`; 246=`?3122371` (`_1` + `_2`); 247=`?3122372`; 248=`?3122373`; 249=`?3122374` (`_1` + `_2`); 250=`?3122375`. Canonical URLs in each draft `source[]`.
+- **Titles**: 241 Dil Mil Gaye, Mushkil Tooti!; 242 Xinrou Ka Pagalpan, Xun Bebas!; 243 Ek Baat, Sign Karo Ya Nahi!; 244 Chhah Arab, Azaad Hui Qingxia!; 245 Samajhdaar Bainian, Steak Dana!; 246 Steak Gayab, Xinrou Aayi!; 247 Chairman Ki Secret, Pakdi Gayi!; 248 Mayya! Qin Yue Zamaai Nikla!; 249 Chhota Xun Sharmila, Qin Yue Joker!; 250 Duniya Ke Saamne, Qin Yue Ka Dabdaba!
+- **Drafts** `chapters/241…250_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range extended to **161–250** after 241 was silently skipped under the old `161 <= ch <= 240` cap; fixed with `sed -i 's/ch <= 240/ch <= 250/'`, 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 241 internal dup 0.96 b25/b26 → b26 reframed; 242 internal dup 0.70 b22/b46 → b46 reframed; 243 ALL PASS first try aside from late regex cleanup; 244 CROSS 241 b43 vs b6 0.74 → b6 reframed; 245 ALL PASS first try; 246 CROSS 243_draft.json b35 vs b45 1.00 (`"Ruko!"`) → b45 reframed with scene clause; 247 internal dup 0.80 b7/b19 → b19 reframed, plus stray `su_yan` cast → fixed to `su_xinrou`; 248 ALL PASS first try aside from cleanup; 249 clean romanized pass; 250 ALL PASS with romanized Devanagari slip cleaned. Supporting figures without cast IDs: Qin Yue rides `su_bainian`; agency execs and Wang Diamond ride `su_qingxia`; police officers ride `su_qingxia`; Hui/Juan/Xiaoli ride `su_xinrou`; Su Wen rides `su_qiming`; Qin Xinlan rides `su_wanqing`; Su Qiming rides `su_xun`. cast.json unchanged (43). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **916/990/1099/1031/925/1069/958/1054/936/733**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 241 `1fcXMO4Ufv_OrMPK9AkH7kxn5RGGwDXD9`
+  - 242 `1KaAhXhzjmFaMNcLEJhGW25RUdypIZUL2`
+  - 243 `1fi8FbbUv2z8qFozkp3urY6SWmZIWtcJT`
+  - 244 `18L9hQoyUHAmGrzMvZ3p49CA43YOEMzWB`
+  - 245 `13PEfjWBvwXrSJiHwinyhB5Yn1F6yXJYw`
+  - 246 `16rYvkaSIsDhHRh88uG8CZyUEYCkOnPs-`
+  - 247 `1f1qkcC4tqFIqxSlzYs6O64R94Tct3-kM`
+  - 248 `1ifaQVBuAKnXE6oDkmk1Ty6tDx5EmCVdw`
+  - 249 `1mWlMaczd2gm47yPdZ_l9RQbmrY5TbHGH`
+  - 250 `13WW_WwvFirgopM2_lpBq-VE0p7vbKFoj`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 241–250 NOT generated (separate pending phase for 161–250, ask user first).
+- **Git note**: remote HEAD verified `35bade6` at batch start; this batch commit adds 241–250 drafts/packs + SESSION_LOG only.
