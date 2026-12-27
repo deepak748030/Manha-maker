@@ -337,3 +337,4 @@
 - 2026-12-22 CH178 FINAL: 5/5 PASS — CH178 COMPLETE 50/50 ("Poora Maal Jabt Hua Su Bainian Ka!").
 - 2026-12-22 CH179 PREP: Drive FULL read (50/551s 125415051), softened map locked (contact-heavy -> all frozen gaps), refs verified, scenes folder created.
 - 2026-12-22 CH179 Batch-1: 9/10 PASS (9/50); s05 HELD pillow-swap -> fix B2.
+- 2026-12-22 CH179 Batch-2: 9/10 PASS (18/50); s05 pillow FIXED (note stack), s12 HELD missing head-pat pantomime -> fix B3.

@@ -1202,3 +1202,7 @@ B1 queue: s01 wide stunned floor + offered notes gap; s02 two-shot conflicted gr
 ### CH179 Batch-1 — 9/10 PASS (2026-12-22) → 9/50
 - PASS s01 stunned floor wide notes-offer GAP blank red; s02 conflicted two-shot hand-own-chest; s03 withdraw-bluff close blank red cards raised; s04 OTS stack hugged OWN chest (transfer done, hand withdrawn); s06 fists frozen-gap accusation wide; s07 stop-palm two-shot; s08 wail close tears; s09 pitiful OTS teary; s10 pity-realisation detail.
 - HELD s05-fix for B2: red PILLOW prop swap (must be small blank red NOTE STACK hugged).
+
+### CH179 Batch-2 — 9/10 PASS (2026-12-22) → 18/50
+- PASS s05-fix detail (SMALL blank red NOTE STACK hugged own chest — pillow swap FIXED, Xun palm-up ask GAP); s11 wide Xun helpless clasped OWN hands lap fidget, Bainian tearful opposite gap; s13 close good-car promise fingers raised own-air, NO car prop; s14 OTS Bainian red-eyes hopeful stop-condition hand own-air; s15 detail wipe-pantomime hand GAP well short of cheek + thumb own chest secret; s16 wide grudging-forgive arms crossed OWN chest seated floor, Xun crouch listening; s17 two-shot get-up coax palm-warning toward doorway own-air, Bainian seated; s18 close Bainian defiant chin-up scold-me pout; s19 OTS Xun turning-to-leave mid-step at doorway back-turned warning, Bainian fg back seated.
+- HELD s12-fix for B3: both stop-palms own-air + fists frozen + wide gap ✓ BUT missing locked head-pat pantomime beside-head element — regen: ONE palm stop own-air + OTHER hand hovering beside her head WIDE GAP (no pat/touch).
