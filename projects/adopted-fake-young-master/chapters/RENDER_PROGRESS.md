@@ -1159,3 +1159,6 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 
 ### CH177 Batch-5 — 10/10 PASS (2026-12-22) → 46/50
 - s37 argue two-shot (Bainian palms-up confused, Wanqing deadpan); s38 lightning-chop close (smug smirk, frozen hand WIDE GAP over her head edge); s39 yelp OTS (hands up own-air, blurred hand gap, NO tears); s40 sleeping-Xun moonlight detail (NO clock); s41 deep-night bedroom wide (phone blank glow bedside, NO numerals); s42 jolt-awake two-shot (Wanqing bedside moonlight gap); s43 phone-shock close (blank glow, Wanqing edge); s44 shy-smile OTS (hands clasped); s45 lecture detail (point own-air); s46 two-room doorway wide (Xun+Wanqing fg, Muyan asleep through door bg).
+
+### CH177 FINAL — 4/4 PASS → CH177 COMPLETE 50/50 (2026-12-22)
+- s47 teeth-grit lecture two-shot (hands own-air gestures, Wanqing calm bedside gap); s48 dreamy "bimari hai" close (Wanqing fg clasped hands, Xun bg flustered hands-stop own-air); s49 Muyan blanket-clutch disturbed in moonlight (half-awake troubled, blanket pulled over head/ears); s50 Muyan sits up rubbing brow, annoyed stare to side wall. **CH177 COMPLETE 50/50.**
