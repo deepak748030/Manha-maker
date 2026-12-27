@@ -926,3 +926,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - Arc: b01-04 Xun complaint monologue gate + Qiming trembling rage; b05-06 finger-twist SOFTENED (detail raised empty hand own-air / Qiming clutching OWN hand pain shout); b07-08 return-money deal; b09 face-pat SOFTENED (Xun approving palm own-air + payer announcement, NO cash); b10 war-god detail fist own-air; b11-16 crowd exactly-6 surround (narration "ten" overridden by lock), flying-fist SOFTENED (fist frozen own-air), chant gestures empty hands; b17-25 crowd forgives Xun, girl wink detail, crowd praise vs Qiming despair; b26-27 crowd orders Qiming to villa; b28 Wen/Xinlan softened seated; b29-35 Muyan+Bainian rush in, interrogation; b36-41 Xun public-witness appeal both-hands-up, crowd reassures sisters; b42-45 Muyan cold-sigh/fear expressions; b46 reassurance easing; b47-48 crowd rushes to villa, reveal softened seated pair, Bainian aghast; b49-50 Muyan expressionless question + Xun sheepish title-detail.
 - STRICTEST SOFTENED MAP (locked): NO grab/twist/pat/strike depicted ANYWHERE — raised empty palms/fists frozen in OWN air, recoils, own-hand/own-forehead/own-chest clutch, own-head scratch. Wen NEVER on ground: seated/slumped in wheelchair all 50 incl b28/b48; Xinlan SEATED at villa steps all 50. Money/20k/phone VERBAL only — NO cash/notes/phone/props in any hands. Gate ABSOLUTELY BLANK plain pillars (no plates/signs). Crowd EXACTLY 6 (3+3 enumerated) whenever present. Exactly ONE wheelchair per Wen frame. Tie clause strengthened: "clearly knotted necktie fully visible hanging down centre of chest". Weather: wet post-rain yard, puddles, overcast clearing, drizzle easing off.
 - Refs ls-verified: su_wen mirror+close, su_xun front, su_qiming close, qin_xinlan close, su_muyan close, su_bainian close, ch136_s44 style, ch173_s41/s48/s50, ch172_s34.
+
+## CH174 Batch-1 (s01–s10) — 7/10 PASS, 3 HELD
+- s01 PASS: wide complaint monologue, crowd exactly 6 (3+3) beyond blank gate, Wen slumped wheelchair + Xinlan seated steps bg, puddles/light shaft
+- s02 HELD: Xun sigh hand-own-chest + Qiming rigid + Wen tie-visible bg correct, BUT small dark PLATE on right brick pillar — regen Batch-2 plain-pillar
+- s03 PASS: Qiming red-face gritted-teeth fists clenched own sides vest, plain pillar
+- s04 PASS: OTS Xun back fg, Qiming trembling raised finger speechless rage, plain gate
+- s05 PASS: detail giant open hand fg grasping NOTHING hoodie cuff, Qiming bg recoiling clutching own wrist — zero contact softened twist
+- s06 HELD: Qiming own-wrist clutch pain shout + Xun placating palm correct, BUT crowd =7 (4 left + 3 right) vs locked 6 — regen Batch-2 enumerated total-count clause
+- s07 HELD: Xun palm-up advice + Qiming own-wrist grimace correct, BUT small grey PLATE on right pillar — regen Batch-2
+- s08 PASS: Qiming both palms-out shout vest, empty air only
+- s09 PASS: OTS Qiming vest-back, Xun thumbs-up + presenting arm beaming own-air, crowd exactly 6 hopeful clasped hands
+- s10 PASS: detail clenched fist raised own-air hoodie cuff, sky light break, no faces
+- 7/50 PASS (10 on disk)

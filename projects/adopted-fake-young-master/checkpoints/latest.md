@@ -30,3 +30,5 @@ CH173 Batch-5 done: 6 PASS; HELD s36/s45/s47 (tie) + s42 (plate) -> FINAL batch 
 CH173 COMPLETE 50/50 FINAL. Next: CH174 PREP (Drive search + BeatSync/Narration read + softened map + ref verify) on approval.
 
 CH174 PREP done: map locked, refs verified. Next: Batch-1 s01-s10 on approval.
+
+CH174 Batch-1 done: 7 PASS; HELD s02/s07 plates + s06 count -> Batch-2 first. 7/50 PASS.
