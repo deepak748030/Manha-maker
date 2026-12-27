@@ -1267,3 +1267,7 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 - PASS s37-fix (bundle placed table, Mei grey-bun clean); s38-fix SOLO blank-pages finger detail; s39-fix SOLO horror-over-pages; s41-fix Mei pleading clasped clean two-shot; s43 family-thought chin-finger; s45 turn-away + Mei stop-palms wide; s46 blank pages alone detail hand withdrawing; s47 fallen wide solo before giant blank screen.
 - HELD s42-fix2 for FINAL: solo penalty-shock bg drifted to bathroom mirrors/tiles/sink — regen warm rest room sofa + plain chair + BIG blank screen, NO mirrors/tiles.
 - HELD s44-fix2 for FINAL: bg bathroom-mirror drift + striped tank top — regen plain black-white blouse no stripes, rest room bg.
+
+### CH180 FINAL — 5/5 PASS (2026-12-22) → CH180 COMPLETE 50/50 🎉
+- PASS s42-fix2 (warm rest room bg fixed, hand-own-chest shock); s44-fix2 (plain blouse no stripes, rejection fist); s48 resolute steps to doorway + Mei watching; s49 doorway backward-glance sleeve-grip; s50 aftermath wide empty chair + blank pages + departing silhouette.
+- CH180 "Su Qingxia Raaste Ke Aakhir Mein!" 50/710s COMPLETE.

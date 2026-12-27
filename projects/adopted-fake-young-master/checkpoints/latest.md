@@ -1,14 +1,11 @@
-# CH180 — 45/50 PASS (FINAL next: s42/s44-fix + s48-s50)
+# CH180 COMPLETE 50/50 🎉 (next: CH181 PREP on approval)
 
-Series: NakliWaaris-ACF9C21B9922 | Chapter 180 "Su Qingxia Raaste Ke Aakhir Mein!" 50/710s (Drive 125415053)
-Committed PASS: s01-s41, s43, s45-s47 (45). HELD s42, s44. Missing s48-s50.
+Series: NakliWaaris-ACF9C21B9922 | Chapter 180 "Su Qingxia Raaste Ke Aakhir Mein!" 50/710s (Shuhaige 125415053)
+All 50 scenes PASS committed. Batches: B1 9/10, B2 9/10, B3 7/10, B4 7/10, B5 5/10, B6 8/10, FINAL 5/5.
+Drive FULLY READ: Narration 1k1MCvBz_h1KJnOXsHzFCsWCjMWnUALKq | BeatSync 1viPnIiqBV3eBuOkIEt0-ugIPe-sjpII3 | preprod 1GB1z79npOixVFlExSA5IaTj-IAaBwQNa. Folder Chapter_180 1pzwO9bdnYhBCv7g_Znvgx-sYwkz6QNpW.
 
-## FINAL queue (5)
-- s42-fix2 SOLO close Qingxia penalty shock hand OWN chest tear red eyes: WARM beige REST ROOM bg plain sofa + plain chair + BIG dark-framed BLANK screen glow behind, absolutely NO mirrors NO tiles NO sink NO bathroom fixtures, plain pale blouse dark cardigan NO stripes.
-- s44-fix2 SOLO close Qingxia rejects family-pay thought: firm frozen no-tilt jaw set fist own side, plain pale blouse dark cardigan NO stripes NO tank top, warm rest room sofa/chair/screen bg NO mirrors/tiles.
-- s48 medium Qingxia RESOLUTE FIRST STEPS toward doorway exit walking pose arms own sides fists tight chin up, Mei full-figure (grey bun navy blazer clean face) watching hands clasped own front at distance, gap.
-- s49 close Qingxia AT DOORWAY profile final backward glance hollow toward blank screen glow room, hand gripping OWN sleeve, tears wet red eyes, solo.
-- s50 wide FINAL rest room AFTERMATH: empty pushed-back chair, low table BLANK pages alone, BIG blank screen glow, Qingxia small BACK-view silhouette walking out doorway frame edge, sole fallen ending, solo.
+## CH180 locks recap (for continuity)
+b01-b20 Xun bedroom (Xun dark brown hoodie hood DOWN; Muyan long loose black center-part pearl black blazer/trousers); b21-b50 rest room (Qingxia plain black-white NO makeup haggard BLACK hair; Mei text-lock middle-aged grey-bun navy blazer full figures only, clean faces). ALL screens/pages/phone COMPLETELY BLANK. NO sweat/motion glyphs, NO mirror-bathroom drift, GAP handover, Wanqing/Bainian/Wen/family absent visual.
 
-## Locked rules CH180
-Pages/screens BLANK NO text/numerals/grades. NO sweat/motion/mirror-bathroom drift. Mei full grey-bun navy clean face only. Qingxia plain black-white NO makeup BLACK hair. EXACTLY 2 arms/person.
+## Next
+CH181 PREP (Drive FULL read + softened locked map + refs verify + mkdir chapters/181/scenes) on user approval.

@@ -350,3 +350,4 @@
 - 2026-12-22 CH180 Batch-4: 7/10 PASS (32/50); fixes s22/s27/s28 PASS; s31/s34/s35 held sweat glyphs -> B5 fixes.
 - 2026-12-22 CH180 Batch-5: 5/10 PASS (37/50); s31/s34/s35 fixes PASS; s37/s41 held Mei sweat, s38/s39/s42 held edge-Mei young drift -> B6 fixes (solo redesigns) + s43-s47.
 - 2026-12-22 CH180 Batch-6: 8/10 PASS (45/50); solo redesigns s38/s39 PASS fix edge-Mei drift; s42/s44 held bathroom-bg drift -> FINAL fixes + s48-s50.
+- 2026-12-22 CH180 FINAL: 5/5 PASS -> CH180 COMPLETE 50/50 (s42/s44 bg fixes + s48-s50 closing).
