@@ -1224,3 +1224,6 @@ B1 queue: s01 wide stunned floor + offered notes gap; s02 two-shot conflicted gr
 ### CH179 FINAL — 6/7 PASS (2026-12-22) → 49/50
 - PASS s40-fix (kneeling clasped OWN chest, BLACK trousers FIXED); s45 pinky-promise (extended fingers WIDE GAP, NO interlock/touch); s46 cheek-lean STOPPED GAP (lips far from cheek, NO contact, hands-up startle); s47 hurry-to-door mid-step palm-wave own-air (no push) + bed-edge calling; s48 doorway OTS backward wave own-air; s49 smug realisation dawns (finger at own chin, scheming smile, Xun departing bg).
 - HELD s50-fix: smug chin-up crossed-arms ✓ closed door ✓ pillow floor ✓ BUT one foot BARE skin + other grey slipper (bare-foot lock break) — regen both feet in shoes+socks.
+
+### CH179 FINAL-fix — 1/1 PASS → CH179 COMPLETE 50/50 (2026-12-22)
+- PASS s50-fix (smug chin-up pleased smile bed-edge, hands folded own lap, BOTH feet white socks + brown shoes FIXED, closed door bg, pillow floor). **CH179 "Su Xun Ko Kaabu Mein Karne Ka Tareeqa!" COMPLETE 50/50.**
