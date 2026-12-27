@@ -1024,3 +1024,15 @@ Generated s39-fix, s41-fix, s44–s50 and QA'd against the locked beat map:
 QA vs locked map: **PASS s01** (Muyan light-smile question centre, Xun/Bainian flanks, crowd exactly 6 = 3+3 with 3rd left head countable behind Xun, Wen wheelchair+knotted tie, Xinlan seated steps, blank pillars), **s02** (Xun palms-up guessing shrug, Muyan back-profile fg, blank pillars), **s04** (OTS Bainian back fg; Xun cheeky grin raised palm CLEAR air gap no-touch + sweep toward crowd; crowd exactly 6 in gate depth), **s07** (piggyback refusal two-shot: Bainian chin-up turned away, Xun wry side-eye, hands on legs, exact limbs), **s10** (detail: Bainian shocked realization, Xun's two hands gripping her dark-trouser legs, exact counts).
 **HELD (files left UNCOMMITTED on disk):** s03 — white starburst glyph top-right + startle ticks by Muyan (glyph rule); s05 — black speed-lines by her kicking foot (glyph rule; mount anatomy itself good); s06 — stray tiny 7th head peeking over hedge top-left (count defect; crowd otherwise 3+3, piggyback + bg pair fine); s08 — Bainian's legs rendered BARE skin, trousers missing (wardrobe defect); s09 — piggyback unreadable (reads as side-by-side standing backs; no legs/arms round shoulders visible).
 **5/50 PASS** (committed s01,s02,s04,s07,s10 + logs). NEXT Batch-2: s03/s05/s06/s08/s09 fixes (no-glyphs clause strengthened; s06 "NO heads above hedge anywhere, crowd only at gate clusters"; s08 "dark trousers clearly covering her legs"; s09 three-quarter angle showing her legs at his waist + arms round shoulders) + s11–s15.
+
+### CH175 Batch-2 — 6 PASS (11/50 cumulative; 2026-12-22, committed)
+Generated 5 fixes + s11–s15 (10 calls; 7 success, 3 fail: s09 generic, s15 generic, s11 path-typo duplicate segment — no files written for fails). QA:
+- **s03-fix PASS**: shout close clean, zero glyphs (starburst/ticks gone).
+- **s05-fix PASS**: piggyback mount settled, no speed-lines, exact limbs.
+- **s08-fix PASS**: Xun smug close; Bainian legs now DARK TROUSERS over shoulders, his hands gripping them.
+- **s12 PASS**: navy tracksuit man teasing, pointing own-air clear gap; pair piggyback right, Bainian red-faced glare.
+- **s13 PASS**: Xun palms-spread sheepish joke face; Bainian behind red-faced, fist shaken in own air above his head.
+- **s14 PASS**: OTS behind Xun; Bainian face buried sideways into his shoulder, burning red hairline blush, arms round shoulders.
+- **s06-fix HELD**: piggyback centre + NO stray hedge heads ✓, BUT right crowd cluster = 4 (extra green-hoodie man) → crowd 7-vs-6. Regen named-cluster lead Batch-3.
+- **Failed gens (no file):** s09-fix retry, s11, s15 — lead Batch-3 with corrected refs.
+**11/50 PASS committed** (s01,s02,s03,s04,s05,s07,s08,s10,s12,s13,s14). Uncommitted on disk: defective s06 v2, s09 v1. NEXT Batch-3: s06-fix2 + s09-fix2 + s11 + s15 + s16–s21.

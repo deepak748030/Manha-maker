@@ -275,3 +275,6 @@
 
 ## CH175 Batch-1 — 5/10 PASS (2026-12-22)
 - PASS s01,s02,s04,s07,s10. HELD s03 (starburst glyph), s05 (speed-lines), s06 (stray 7th bg head), s08 (Bainian bare legs/trousers missing), s09 (piggyback unreadable). Defective files uncommitted; fixes lead Batch-2 (+s11–s15). **5/50 PASS.**
+
+## CH175 Batch-2 — 6 PASS (11/50 cumulative) (2026-12-22)
+- PASS s03-fix (no glyphs), s05-fix (no speed-lines), s08-fix (trousers), s12, s13, s14. HELD s06-fix (crowd 7, extra green-hoodie man). FAILs no-file: s09, s11 (path typo), s15 — retry Batch-3 lead.

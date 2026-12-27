@@ -415,3 +415,4 @@
 {"parent": "06b770dfb0821d98da286573e86102124f552d5f", "note": "CH174 FINAL COMPLETE 50/50: s46-fix PASS; CH174 done", "staged": {}}
 {"parent": "9f478949b81f84d50e8d8c70cb56956869a5a8d1", "note": "CH175 PREP: BeatSync+Narration FULL read (125415044, 50/656s); map locked (piggyback+inverted carry, contact beats softened, crowd 6->disperse->none, Xinlan b50 wake); refs verified", "staged": {}}
 {"parent": "0263ae25c45be4a26eae0209704f49366b4c6c45", "note": "CH175 Batch-1: 5 PASS (s01,s02,s04,s07,s10); held s03 glyph, s05 speedlines, s06 stray head, s08 bare legs, s09 unreadable piggyback; 5/50", "staged": {}}
+{"parent": "685c7d3e91066b713f094d323caf7f3c3eec3ce0", "note": "CH175 Batch-2: 6 PASS (s03/s05/s08 fixes, s12,s13,s14); s06 held crowd7; s09/s11/s15 gen-fails; 11/50", "staged": {}}
