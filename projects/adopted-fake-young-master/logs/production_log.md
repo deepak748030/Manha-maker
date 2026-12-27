@@ -250,3 +250,4 @@
 - CH173 Batch-2 s11–s20: 10/10 QA PASS (advice/20k-verbal/mock/pain-slump/cold-wind/clouds). Map held.
 - CH173 Batch-3 s21–s30: 9/10 PASS; s27 HELD duplicate wheelchair → regen leads Batch-4. Emperor-reveal arc (expressions/clouds only) held.
 - CH173 Batch-4: 8/10 PASS (s27 fix + s31–s35,s37,s38); s36 HELD count 8-vs-6, s39 mod-block missing — both regen lead Batch-5 (calm wording ready).
+- CH173 Batch-5: 6/10 PASS (s39,s40,s41,s43,s44,s46); HELD s36/s45/s47 tie-missing + s42 pillar plate — all regen in FINAL batch with strengthened tie/plain-pillar clauses.

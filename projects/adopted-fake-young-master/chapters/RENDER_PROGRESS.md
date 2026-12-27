@@ -896,3 +896,17 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s38 PASS Xinlan bent beside wheelchair wailing clutching OWN cardigan, hovering hand NOT touching Wen, Qiming vest-bg hurrying from doorway
 - s39 MISSING mod-block ("sweeping sky-covering" wording) — calm retry leads Batch-5 (firm explanatory palm own-air, no sweep/scold words)
 - 37/50 PASS (38 on disk, s39 absent)
+
+## CH173 Batch-5 (s36 fix + s39 fix + s40–s47) — 6/10 PASS, 4 HELD
+- s36-fix HELD: count FIXED exactly 6 (3 left pillar + 3 right pillar) + Xun disgust + Wen slumped, BUT Wen tie MISSING (open white shirt, no knot/blade) — regen FINAL with strengthened tie clause
+- s39-fix PASS (calm retry worked): OTS Xinlan back fg, Xun firm raised palm own-air speaking, Wen slumped mid with blue tie visible — zero contact
+- s40 PASS: Xinlan SEATED slumped vs wet villa steps hand-own-forehead eyes fluttering shut (softened swoon), Qiming crouched hands-own-knees vest visible, Wen bg slumped wheelchair
+- s41 PASS: wide tableau Xinlan seated steps / Qiming standing fists clenched vest / Wen slumped centre tie visible / Xun right palms open calm, blank gate behind
+- s42 HELD: Qiming red-face shout finger-point own-air + Xinlan seated hand-forehead correct, BUT small dark PLATE on gate pillar (glyph risk) — regen FINAL "pillars completely plain, no plates/fixtures"
+- s43 PASS: Qiming upright finger-raised stern warning vest, Xinlan seated steps left, Wen slumped right tie visible
+- s44 PASS: Xun both-palms-up shrug speaking own-air, Qiming rigid fists vest right, Wen slumped left bg blue tie visible
+- s45 HELD: OTS Qiming vest-back fg + Xun palm-up steady speech correct, BUT Wen tie MISSING (open shirt) — regen FINAL
+- s46 PASS: Xun close unimpressed flat stare rain-beaded, Wen blurred wheelchair bg with blue tie
+- s47 HELD: tableau staging correct (Xun concluding palm / Qiming stiff vest / Xinlan seated hand-forehead / Wen slumped centre) BUT Wen tie MISSING — regen FINAL
+- Ties FIXED lesson: strengthen clause to "clearly knotted necktie fully visible hanging down his chest" in FINAL regens
+- 43/50 PASS (47 on disk)

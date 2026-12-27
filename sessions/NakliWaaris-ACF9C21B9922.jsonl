@@ -403,3 +403,4 @@
 {"parent": "e8195fb81c5bf769e7aac23441a6953baeda3e42", "note": "CH173 Batch-2 s11-s20: 10/10 PASS; 20/50", "staged": {}}
 {"parent": "c3bb5bb83ef56aa559adf2c40186a865c9270d19", "note": "CH173 Batch-3: 9/10 PASS; s27 held duplicate wheelchair; 29/50", "staged": {}}
 {"parent": "9176f23eb6d9390d9c51e344e70b861e165be982", "note": "CH173 Batch-4: 8 PASS; s36 held count, s39 missing mod-block; 37/50", "staged": {}}
+{"parent": "c4b4786cf4f5eafefb257768dd8687a9583944cc", "note": "CH173 Batch-5: 6 PASS; s36/s45/s47 tie held, s42 plate held; 43/50", "staged": {}}
