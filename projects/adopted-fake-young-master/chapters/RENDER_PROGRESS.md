@@ -1142,3 +1142,7 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 
 ### CH177 Batch-1 — 10/10 PASS (2026-12-22) → 10/50
 - s01 eerie-silence wide (2 people stiff facing, cups no steam); s02 scary-calm two-shot (Wanqing serene smile, Xun defensive palm own-air gap); s03 speechless close; s04 puff-laugh OTS (hand covering mouth, other hand HOVERING above his hand gap NO contact); s05 relief-grin detail; s06 deadpan maar-dungi wide (point own-air, Xun hands-up flinch); s07 gulp two-shot (hand own throat); s08 regret wince close (hand own neck); s09 teasing-smirk OTS; s10 forgive-explain detail (palms open).
+
+### CH177 Batch-2 — 9/10 PASS (2026-12-22) → 19/50
+- PASS: s11 shoulder-lean gap wide; s12 Muyan kitchen-door sharp glance + Wanqing pinch-air-above-hair feint (gap); s13 frown reach close (mid-air gap); s14 puzzled OTS; s15 three-hands hair-hover detail (both hands clear gap); s16 floor-search kneel wide; s18 "nahi hai?" surprised close; s19 innocent-shrug OTS; s20 worried-lecture detail.
+- HELD s17 (on disk): Muyan hands appear ON his hair — contact ambiguity vs locked hovering-gap. Fix: hands floating a full palm-width ABOVE hair with clearly visible air gap + ref ch177_s15.

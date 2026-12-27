@@ -434,3 +434,4 @@
 {"parent": "bdbadd555efd182c887c157fe4e601f942035bb5", "note": "CH176 COMPLETE 50/50: s49-fix3 + s50-fix PASS. Next CH177 PREP (Drive read).", "staged": {}}
 {"parent": "b64f42a481f545b8e68cecda78527b446ed3e140", "note": "CH177 PREP: Drive FULL read 50/613s 125415047, softened map locked, refs verified, scenes dir ready. Next Batch-1 s01-s10.", "staged": {}}
 {"parent": "ecd417734c3486f9d544332daa84d64cd883b755", "note": "CH177 Batch-1: 10/10 PASS (10/50). Next Batch-2 s11-s20 white-hair hunt.", "staged": {}}
+{"parent": "160664fac41c1447ec5d2e559da94ec1ca268737", "note": "CH177 Batch-2: 9/10 PASS (19/50). HELD s17 contact-ambiguity. Next Batch-3: s17-fix + s21-s29.", "staged": {}}

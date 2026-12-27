@@ -323,3 +323,4 @@
 - 2026-12-22 CH176 FINAL: s49-fix3 + s50-fix PASS → CH176 "Hukou Kaatne Ki Jung!" COMPLETE 50/50.
 - 2026-12-22 CH177 PREP: Drive FULL read (50/613s, 125415047 "Su Wanqing Ko Bimari Hai!"), softened contact map locked (all touches = frozen hovering wide-gap; Bainian set down off-screen, enters b24 with plush dog), refs verified, mkdir chapters/177/scenes.
 - 2026-12-22 CH177 Batch-1: 10/10 PASS (s01-s10 eerie silence / face-change joke arc, all softened gaps respected). 10/50.
+- 2026-12-22 CH177 Batch-2: 9/10 PASS (19/50). HELD s17 (hands appear touching hair; needs clear-gap fix).
