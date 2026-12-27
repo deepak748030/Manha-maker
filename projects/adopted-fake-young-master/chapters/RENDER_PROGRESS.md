@@ -1146,3 +1146,9 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 ### CH177 Batch-2 — 9/10 PASS (2026-12-22) → 19/50
 - PASS: s11 shoulder-lean gap wide; s12 Muyan kitchen-door sharp glance + Wanqing pinch-air-above-hair feint (gap); s13 frown reach close (mid-air gap); s14 puzzled OTS; s15 three-hands hair-hover detail (both hands clear gap); s16 floor-search kneel wide; s18 "nahi hai?" surprised close; s19 innocent-shrug OTS; s20 worried-lecture detail.
 - HELD s17 (on disk): Muyan hands appear ON his hair — contact ambiguity vs locked hovering-gap. Fix: hands floating a full palm-width ABOVE hair with clearly visible air gap + ref ch177_s15.
+
+### CH177 Batch-3 — 7/10 PASS (2026-12-22) → 26/50
+- PASS: s21 sisters-fussing wide (hover gaps, Xun annoyed centre); s22 protest two-shot (hands up own-air, sisters recoil); s23 recheck close (claw hands hovering gaps); s24 Bainian plush-dog doorway entry OTS (fg hovering hands clear gaps); s27 TIAN-PUSA shout two-shot (point own-air gap, Bainian shrinking clutching plush); s28 blame-point close (sisters scatter-point, Bainian behind sofa); s29 innocent-blink OTS.
+- HELD s17-fix2 (on disk): upper hand floats OK but lower hand fingers INTO hair — contact. Fix3 staging change: Muyan seated beside leaning, hands clasped at own chest / raised HIGH above head line away from hair, visual inspection only.
+- HELD s25 (on disk): Bainian hands flat ON crown (massage contact read); sisters' hands OK. Fix: Bainian hands raised well above head height, palms down, daylight gaps.
+- HELD s26 (on disk): Xun eruption + Bainian doorway OK, but Muyan rendered skirt + bare legs (anchor = black trousers suit). Fix clause: "black blazer and black TROUSERS fully covering legs".
