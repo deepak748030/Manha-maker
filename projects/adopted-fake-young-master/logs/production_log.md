@@ -331,3 +331,4 @@
 - 2026-12-22 CH178 PREP: Drive FULL read (50/729s 125415049), softened map locked, refs verified, scenes folder created.
 - 2026-12-22 CH178 Batch-1: 9/10 PASS (9/50); s09 HELD sweat-glyph -> fix in B2.
 - 2026-12-22 CH178 Batch-2: 9/10 PASS (18/50); s14 HELD hair bun drift -> fix in B3.
+- 2026-12-22 CH178 Batch-3: 9/10 PASS (27/50); s14-fix held again bun -> fix2 side-profile B4.

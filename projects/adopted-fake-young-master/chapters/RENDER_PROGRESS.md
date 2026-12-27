@@ -1177,3 +1177,7 @@ B1 queue: s01 wide 4 silent; s02 two-shot Muyan puzzled/Wanqing milk; s03 close 
 ### CH178 Batch-2 — 9/10 PASS (2026-12-22) → 18/50
 - PASS s09-fix sheepish OTS (NO glyph/TV); s11 wide 3 curious-question (empty Wanqing chair); s12 car-pitch two-shot NO car prop; s13 Xun hatt scoff close hand-wave own-air; s15 refusal detail palm-stop; s16 counter-pitch wide palms-up; s17 dream-warn two-shot finger own-air gap; s18 hmph arms-crossed close; s19 rebuttal OTS thumb own-chest NO banknotes.
 - HELD s14-fix for B3: Bainian hair rendered top-bun (HIGH PONYTAIL lock drift) — regen clasped-plead OTS with clear high ponytail.
+
+### CH178 Batch-3 — 9/10 PASS (2026-12-22) → 27/50
+- PASS s20 final-ask lean detail; s21 triple-no wide crossed-arms; s22 khatm hands-wave two-shot; s23 palm-up demand close; s24 cold-snort OTS flick; s25 laugh detail knee-pat; s26 fearless recline wide; s27 FROZEN FISTS wide-gap two-shot (NO contact); s28 ignores gnawing own youtiao close + fist edge gap.
+- HELD s14-fix STILL top-bun frontal OTS -> s14-fix2 in B4 with SIDE-PROFILE staging copying s07 ponytail exactly.
