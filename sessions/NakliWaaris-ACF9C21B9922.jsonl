@@ -418,3 +418,4 @@
 {"parent": "685c7d3e91066b713f094d323caf7f3c3eec3ce0", "note": "CH175 Batch-2: 6 PASS (s03/s05/s08 fixes, s12,s13,s14); s06 held crowd7; s09/s11/s15 gen-fails; 11/50", "staged": {}}
 {"parent": "28e3b994df4a3034d396c764b7684b6c3080b6d1", "note": "CH175 Batch-2 pushed; archival: deleted CH<=150 images (1500) per user; style+wushou refs preserved in anchors with NEW paths", "staged": {}}
 {"parent": "cf41637c3aaab2d612a3c46d62feae267aa373e6", "note": "CH175 Batch-3: 8 PASS (s09fix,s11,s15,s17-21); held s06 bounce-lines, s16 crowd chaos; 19/50", "staged": {}}
+{"parent": "5d2ef1e716f5f6b3bad67912fae64a4fa25964ff", "note": "CH175 Batch-4: 6 PASS (s16fix,s22,s23,s25,s26,s27); held s06 crowd9, s24 dupMuyan, s28 strip, s29 crowd5; 25/50", "staged": {}}

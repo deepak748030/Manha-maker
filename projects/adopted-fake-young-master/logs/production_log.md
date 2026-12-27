@@ -285,3 +285,6 @@
 
 ## CH175 Batch-3 — 8/10 PASS (19/50) (2026-12-22)
 - PASS s09-fix2, s11, s15, s17, s18, s19, s20, s21. HELD s06 (bounce lines), s16 (crowd ~9 stray heads). Fixes lead Batch-4 (+s22-s29 incl inverted-hang b25 + Qiming reunion b26-27).
+
+## CH175 Batch-4 — 6/10 PASS (25/50) (2026-12-22)
+- PASS s16-fix, s22, s23, s25 (inverted hang), s26 (giant face), s27 (reunion). HELD s06 (crowd 9, 4th try — next via s11 composition ref), s24 (duplicate Muyan), s28 (panel-strip artifact), s29 (crowd 5).
