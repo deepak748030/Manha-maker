@@ -440,3 +440,4 @@
 {"parent": "0c54ffba45ab605620c5249b3e25153123f7c725", "note": "CH177 Batch-5: 10/10 PASS (46/50). Next FINAL s47-s50.", "staged": {}}
 {"parent": "338af451fee23fb16a0e4bc39621a320220f3c3a", "note": "CH177 FINAL: 4/4 PASS — CH177 COMPLETE 50/50. Next CH178 PREP.", "staged": {}}
 {"parent": "a155577c49b54872570dbacb14ad32ceffd14af5", "note": "CH178 PREP: Drive full read 50/729s 125415049, softened map locked. Next B1 s01-s10.", "staged": {}}
+{"parent": "0fef522e7fb85fc69e2b0aab831e32b2f3fb698c", "note": "CH178 Batch-1: 9/10 PASS (9/50); s09 HELD sweat-glyph. Next B2 s09-fix+s11-s19.", "staged": {}}
