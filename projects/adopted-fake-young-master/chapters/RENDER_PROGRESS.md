@@ -1036,3 +1036,4 @@ Generated 5 fixes + s11–s15 (10 calls; 7 success, 3 fail: s09 generic, s15 gen
 - **s06-fix HELD**: piggyback centre + NO stray hedge heads ✓, BUT right crowd cluster = 4 (extra green-hoodie man) → crowd 7-vs-6. Regen named-cluster lead Batch-3.
 - **Failed gens (no file):** s09-fix retry, s11, s15 — lead Batch-3 with corrected refs.
 **11/50 PASS committed** (s01,s02,s03,s04,s05,s07,s08,s10,s12,s13,s14). Uncommitted on disk: defective s06 v2, s09 v1. NEXT Batch-3: s06-fix2 + s09-fix2 + s11 + s15 + s16–s21.
+- CH175 Batch-2 commit `28e3b99` pushed together with archival cleanup: CH<=150 images (1500) deleted from HEAD per user; style anchor now characters/anchors/style_anchor_ch136_s44.jpg, Wushou face characters/anchors/wushou_face_ch132_s09.jpg.

@@ -278,3 +278,7 @@
 
 ## CH175 Batch-2 — 6 PASS (11/50 cumulative) (2026-12-22)
 - PASS s03-fix (no glyphs), s05-fix (no speed-lines), s08-fix (trousers), s12, s13, s14. HELD s06-fix (crowd 7, extra green-hoodie man). FAILs no-file: s09, s11 (path typo), s15 — retry Batch-3 lead.
+
+## ARCHIVAL CLEANUP (2026-12-22, user-directed)
+- Deleted ALL scene images of chapters <=150 (CH121-150, 1500 jpgs) from repo HEAD per user instruction to free GitHub storage; chapters 151+ untouched. (Still recoverable from git history if ever needed.)
+- Preserved legacy refs BEFORE deletion: style anchor -> characters/anchors/style_anchor_ch136_s44.jpg ; Wushou face -> characters/anchors/wushou_face_ch132_s09.jpg. USE THESE NEW PATHS in future prompts (old chapters/136 + chapters/132 paths no longer exist).
