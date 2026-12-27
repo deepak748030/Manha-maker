@@ -294,3 +294,6 @@
 
 ## CH175 Batch-6 — 6/10 PASS (39/50) (2026-12-22)
 - PASS s06-fix5, s24-fix2, s37, s38, s42, s43. HELD s36 (hands empty), s39 (dup navy/upright bg), s40 (crowd5), s41 (front-drape carry).
+
+## CH175 Batch-7 — 8/10 PASS (47/50) (2026-12-22)
+- PASS s36-fix, s39-fix, s40-fix, s41-fix, s44, s45, s46, s48. HELD s49 (hands empty). s47 mod-blocked (calm retry next turn). Per-turn limit hit.
