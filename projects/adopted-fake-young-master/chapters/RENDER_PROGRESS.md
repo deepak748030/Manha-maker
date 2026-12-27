@@ -1238,3 +1238,7 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 ### CH180 Batch-1 — 9/10 PASS (2026-12-22) → 9/50
 - PASS s01 wide prone blank-phone scrolling + drink cup no-steam + Muyan doorway entry (long hair blazer trousers); s02 two-shot mistaken half-rise phone down; s03 freeze close wide-eyes; s05 detail Muyan doorway finger-raised when-you-have-time; s06 wide protest both-palms own-air + crossed-arms doorway; s07 money-question two-shot point own-air NO money prop; s08 exasperated shout close wave own-air; s09 lecture OTS serious brows (hand-chest emphasis variant); s10 headache sit-up detail hand-to-own-forehead direct gaze.
 - HELD s04-fix for B2: OTS no-time wave ✓ BUT small curved MOTION LINES beside waving hand (swoosh rule) — regen absolutely NO motion/swoosh/trail lines, frozen hand only.
+
+### CH180 Batch-2 — 9/10 PASS (2026-12-22) → 18/50
+- PASS s04-fix (frozen wave hand, NO motion lines — FIXED); s11 wide seated-bededge palms-up refute + crossed-arms; s12 most-important finger two-shot; s13 monkey-life palm-OWN-chest close; s14 silence-thought OTS finger-chin (seated bed-edge variant); s15 mutter detail sleeve-fiddle profile; s16 questioning wide palm-up + calm-cover folded hands; s17 faint-smile shrug two-shot; s19 phone-to-ear OTS blank glow concerned.
+- HELD s18-fix for B3: Muyan nodding close ✓ BUT background Xun edge rendered GREY T-SHIRT (lock DARK BROWN HOODIE hood DOWN) — regen hoodie clause on bg figure.
