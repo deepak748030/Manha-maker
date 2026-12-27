@@ -1210,3 +1210,8 @@ B1 queue: s01 wide stunned floor + offered notes gap; s02 two-shot conflicted gr
 ### CH179 Batch-3 — 9/10 PASS (2026-12-22) → 27/50
 - PASS s12-fix (ONE palm stop own-air + OTHER hand hovering beside head WIDE GAP pat-pantomime, fists frozen); s20 floor-defiance wide (seated cross-legged hands planted, Xun doorway palm halt); s21 carry-demand two-shot (clasped OWN chest pleading, palms-up own-air); s22 arms-spread beg seated floor NO lift/carry + startled hands gap; s24 giving-in OTS (OK-gesture + own forehead, resigned smile); s25 mid-step toward bed coax wide; s26 already-settled bed-edge (hands own-air support GAP, NO lift/carry); s27 blanket-corner tuck at FOOT only detail (hands blanket only, shoes+socks gap); s28 quiet-cute bed-edge two-shot own-lap hands gap.
 - HELD s23-fix for B4: DUPLICATE ARMS — Bainian rendered with 4 hands/2 arm pairs (anatomy fail). Regen close arms-spread with EXACTLY 2 arms total.
+
+### CH179 Batch-4 — 7/8 PASS (2026-12-22) → 34/50 (per-turn limit hit: s36/s37 generic-fail, deferred B5)
+- PASS s23-fix close (EXACTLY 2 arms now, arms-spread pleading teary, duplicate-arms FIXED); s29 live-song demand two-shot (bed-edge point own-air, palms-up protest gap); s30 Xun refusal close both-palms stop; s31 quarrel wide (shouting point+fist bed-edge, hands-up wince gap); s32 furious shout close point own-air + mattress grip; s34 pillow raised overhead pre-throw two-shot hands-up recoil gap; s35 throw-ready OTS (Xun fg back hands-up, pillow held high).
+- HELD s33-fix for B5: pillow-corner grab ✓ BUT background Xun rendered FACELESS (blank face oval) — regen with normal visible face features, hands-up gap.
+- DEFERRED (limit/generic-fail, no files): s36 pillow airborne frozen GAP, s37 pillow landed detail -> B5 retries.
