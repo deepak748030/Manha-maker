@@ -344,3 +344,4 @@
 - 2026-12-22 CH179 FINAL: 6/7 PASS (49/50); s50 HELD bare foot -> s50-fix completes chapter.
 - 2026-12-22 CH179 FINAL-fix: s50 PASS — CH179 COMPLETE 50/50 ("Su Xun Ko Kaabu Mein Karne Ka Tareeqa!").
 - 2026-12-22 CH180 PREP: Drive FULL read (50/710s 125415053), softened map locked (blank screens/pages, absent-voice locks, Mei text-lock no anchor), refs verified, scenes folder created.
+- 2026-12-22 CH180 Batch-1: 9/10 PASS (9/50); s04 HELD motion lines by hand -> fix B2.

@@ -1,18 +1,19 @@
-# CH180 — PREP done, 0/50 (Batch-1 next: s01-s10)
+# CH180 — 9/50 PASS (Batch-2 next: s04-fix + s11-s19)
 
 Series: NakliWaaris-ACF9C21B9922 | Chapter 180 "Su Qingxia Raaste Ke Aakhir Mein!" 50/710s (Drive 125415053)
+Committed PASS: s01-s03, s05-s10 (9). HELD s04. Missing s11-s50.
 
-## Batch-1 queue (Xun bedroom, Xun+Muyan only)
-- s01 wide Xun prone on bed blank-phone scrolling (drink cup no-steam bedside), Muyan entering doorway bg creak.
-- s02 two-shot Xun propped half-rise mistaken expectation; Muyan doorway "time hai?" spoken gesture own-air.
-- s03 close Xun freeze reaction at voice, phone lowered own hand.
-- s04 OTS Xun fg prone-propped calm "no time" small wave own-air; Muyan door bg.
-- s05 detail Muyan doorway calm finger raised "jab waqt hai ek baat"; Xun edge prone.
-- s06 wide Xun propped protest both palms own-air "kaha waqt nahi hai".
-- s07 two-shot Muyan questioning finger point own-air re fifth-sister money (verbal only, NO money prop); Xun prone listening.
-- s08 close Xun exasperated "sun rahi ho ya nahi" shout hand-wave own-air.
-- s09 OTS Muyan serious lecture finger-count own-air spending habit; Xun fg back prone.
-- s10 detail Xun headache rub own forehead, flipping sits up on bed facing Muyan gaze straight.
+## Batch-2 queue
+- s04-fix OTS REGEN: Muyan fg back long hair; Xun prone-propped calm no-time small wave FROZEN hand — absolutely NO motion lines/swoosh/trails/arcs near hand.
+- s11 wide bedside face-off: Xun seated up on bed edge refuting suppression (palms own-air turning-effect gesture); Muyan standing opposite listening grave.
+- s12 two-shot Xun most-important defence seated bed-edge earnest counting own-air (daily-fight verbal only NO Bainian visual); Muyan arms-cross own chest.
+- s13 close Xun monkey-life defence palm to OWN chest indignant-comic ("meri jaan bhi jaan hai").
+- s14 OTS Muyan sinking into silence thoughtful; Xun seated fg edge.
+- s15 detail Muyan muttering few-months-older no-maturity side-profile low voice hand own sleeve.
+- s16 wide exchange: Xun seated bed "kya badbada rahi ho?" head-tilt; Muyan cover-praise hands own-lap/calm.
+- s17 two-shot Xun faint smile people-change alone-handling shrug own-air.
+- s18 close Muyan slowly nodding recalling past "hmm asal mein sahi hai" soft agreement.
+- s19 OTS phone-call breaks silence: Xun picking blank phone to ear "Chauthi kya hua?" concerned; Muyan bg startled watching. Phone screen BLANK.
 
 ## Locked rules CH180
-b01-b20 Xun bedroom (Xun+Muyan); b21-b50 rest room (Qingxia solo b21-b30, +Mei b31-b50). ALL phone/screen/file/contract surfaces COMPLETELY BLANK (glow/paper only, NO UI/text/letters/numerals). Drink NO steam. Wanqing/Bainian/Wen/family ABSENT visual (verbal/recall/thought only). File handover GAP b35. Points own-air NO contact. Tears only NO snot. Qingxia plain black-white NO makeup haggard. Mei text-lock middle-aged worried agent plain blazer (NO tang_shuyu ref). Muyan long loose black center-part NEVER ponytail + pearl stud + black blazer/trousers. Xun dark brown hoodie hood DOWN + black trousers (prone seated bed poses per beat). EXACTLY 2 arms/person, NO faceless faces, NO same-batch refs.
+b01-b20 Xun bedroom; b21-b50 rest room. ALL screens/pages BLANK glow/paper NO UI/text/numerals. Drink NO steam. Wanqing/Bainian/Wen/family ABSENT visual. File handover GAP b35. Tears only. Qingxia plain black-white NO makeup. Mei text-lock. EXACTLY 2 arms/person, NO motion/swoosh lines ever, NO same-batch refs.
