@@ -1215,3 +1215,8 @@ B1 queue: s01 wide stunned floor + offered notes gap; s02 two-shot conflicted gr
 - PASS s23-fix close (EXACTLY 2 arms now, arms-spread pleading teary, duplicate-arms FIXED); s29 live-song demand two-shot (bed-edge point own-air, palms-up protest gap); s30 Xun refusal close both-palms stop; s31 quarrel wide (shouting point+fist bed-edge, hands-up wince gap); s32 furious shout close point own-air + mattress grip; s34 pillow raised overhead pre-throw two-shot hands-up recoil gap; s35 throw-ready OTS (Xun fg back hands-up, pillow held high).
 - HELD s33-fix for B5: pillow-corner grab ✓ BUT background Xun rendered FACELESS (blank face oval) — regen with normal visible face features, hands-up gap.
 - DEFERRED (limit/generic-fail, no files): s36 pillow airborne frozen GAP, s37 pillow landed detail -> B5 retries.
+
+### CH179 Batch-5 — 9/10 PASS (2026-12-22) → 43/50
+- PASS s33-fix (pillow-corner grab, bg Xun face NORMAL features — faceless FIXED); s36 pillow AIRBORNE frozen centre GAP no motion lines; s37 pillow landed floor detail (stunned own-air, shocked own-chest); s38 stunned-silence wide pillow between; s39 slide-kneel clasped OWN chest apology two-shot (b39, NO grasp); s41 softening OTS bed-edge; s42 condition finger own-air kneel-listening two-shot; s43 raised-finger detail profile; s44 next-time promise close finger raised.
+- HELD s40-fix for FINAL: kneeling close clasped ✓ BUT bottom-frame knees rendered GREY-BLUE trousers (lock BLACK trousers) — regen black-trousers clause.
+- NOTE: local workspace was reset to base mid-batch (source-not-found); restored from remote b1a4f90 verified, no committed work lost.

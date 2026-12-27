@@ -340,3 +340,4 @@
 - 2026-12-22 CH179 Batch-2: 9/10 PASS (18/50); s05 pillow FIXED (note stack), s12 HELD missing head-pat pantomime -> fix B3.
 - 2026-12-22 CH179 Batch-3: 9/10 PASS (27/50); s12-fix PASS pat-pantomime gap, s23 HELD duplicate arms (4 hands) -> fix B4.
 - 2026-12-22 CH179 Batch-4: 7/8 PASS (34/50); s23-fix PASS 2 arms, s33 HELD faceless bg Xun, s36/s37 deferred limit -> B5.
+- 2026-12-22 CH179 Batch-5: 9/10 PASS (43/50); s33-fix PASS face fixed, s40 HELD grey knees -> FINAL (s40-fix+s45-s50).
