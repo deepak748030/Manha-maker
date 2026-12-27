@@ -425,3 +425,4 @@
 {"parent": "1d37610ac2f122e046654737760b623d44dbe6ce", "note": "CH175 FINAL: 3 PASS (s47-calm,s49-fix,s50) — CH175 COMPLETE 50/50", "staged": {}}
 {"parent": "d801d2fc74fc30a44b4f86e824dd2b8ffdd857bb", "note": "CH176 PREP: Drive FULL read 50/631s 125415045; strictest softened map locked; Batch-1 next", "staged": {}}
 {"parent": "146c401bb504566d15dea0e2bd5f7ec6e70b0f03", "note": "CH176 Batch-1: 7 PASS (s01,s02,s03,s05,s06,s08,s10); held s04 stones, s09 swoosh; s07 mod-block calm-retry pending; 7/50", "staged": {}}
+{"parent": "2b8a0b3761ead2af7937db619bf65f9d89992806", "note": "User recheck: CH175 source verified inverted b25-50; regen grammar fixes s47/s39/s31 + CH176 s06 all PASS; drape clause locked", "staged": {}}

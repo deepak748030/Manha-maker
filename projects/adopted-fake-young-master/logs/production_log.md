@@ -306,3 +306,6 @@
 
 ## CH176 Batch-1 — 7/10 PASS (7/50) (2026-12-22)
 - PASS s01,s02,s03,s05,s06,s08,s10. HELD s04 (literal stones), s09 (swoosh line). s07 mod-blocked, calm retry pending. Limit hit.
+
+## CH175/176 Bainian recheck fixes — 4/4 PASS (2026-12-22)
+- Source verified inverted b25-50 (CH175) + b01-21/b31+ (CH176). Regenerated grammar-defective s47, s39, s31 (CH175) + s06 (CH176) with drape clause; s35/s29/s34 confirmed good.
