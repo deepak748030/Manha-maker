@@ -288,3 +288,6 @@
 
 ## CH175 Batch-4 — 6/10 PASS (25/50) (2026-12-22)
 - PASS s16-fix, s22, s23, s25 (inverted hang), s26 (giant face), s27 (reunion). HELD s06 (crowd 9, 4th try — next via s11 composition ref), s24 (duplicate Muyan), s28 (panel-strip artifact), s29 (crowd 5).
+
+## CH175 Batch-5 — 8 PASS (33/50) (2026-12-22)
+- PASS s28-fix, s29-fix, s30, s31, s32, s33, s34, s35. HELD s06 (extra uniformed man, 5th try — next: drop bg pair), s24 gen-fail retry next.
