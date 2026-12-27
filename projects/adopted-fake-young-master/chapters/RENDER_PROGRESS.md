@@ -1127,3 +1127,7 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 - HELD s49 (v2): whisper OK + 4 booklets foreground OK, but Bainian rendered with BARE FEET (no shoes/socks) — bare-skin lock break.
 - HELD s50 (v1): finale framing OK but only 3 booklets on table (lock = 4).
 - Next turn: s49-fix3 (MANDATORY clause: "both feet in shoes and socks, absolutely NO bare feet/skin") + s50-fix (exactly 4 booklets) → 50/50 COMPLETE.
+
+### CH176 FINAL — COMPLETE 50/50 (2026-12-22)
+- FINAL-fix PASS: s49-fix3 (whisper no-contact, EXACTLY 4 blank booklets foreground, Bainian shoes+socks NO bare skin, drape+grips ✓); s50-fix (marriage-bomb finale, icy glare point own-air, EXACTLY 4 blank booklets, cups no steam ✓). **CH176 "Hukou Kaatne Ki Jung!" COMPLETE 50/50.**
+- Batches: PREP 146c401 → B1 2b8a0b3 (7/50) → Bainian fixes 0be4b05 → B2 74f32f4 (15/50) → B3 6a49e00 (24/50) → B4 ca778a9 (31/50) → B5 3046bae (41/50) → B6 bdbadd5 (48/50) → FINAL this commit (50/50).
