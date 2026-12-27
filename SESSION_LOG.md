@@ -607,3 +607,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 201–210 NOT generated (separate pending phase for 161–210, ask user first).
 - **Git note**: local checkout HEAD was reset to `6cdcf21` (previous batch close) preserving working tree; this batch commit adds 201–210 drafts/packs + SESSION_LOG only.
+
+## 211–220 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 211–220**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)): 211=`?3122336`; 212=`?3122337`; 213=`?3122338`; 214=`?3122339`; 215=`?3122340`; 216=`?3122341`; 217=`?3122342`; 218=`?3122343`; 219=`?3122344`; 220=`?3122345`. Canonical URLs in each draft `source[]`.
+- **Titles**: 211 Bade Nek Insaan Su Xun!; 212 Su Muyan Ke Sapne Mein Su Xun!; 213 Su Muyan Ka Sachcha Jawaab!; 214 Muyan Ko Kaabu Mein Kar Liya!; 215 Sharam Se Marna Seekha Kya!; 216 Aakhri Jawaab, Pita Se Toot Gaya Rishta!; 217 Boardroom Mein Su Xinrou Ka Hamla!; 218 Su Pariwar Ki Roshni Buijh Gayi!; 219 Uncha Yuddh, Sabse Ghatiya Tareeqa!; 220 Khoon Ki Ulti, Bheed Ka Gussa!
+- **Drafts** `chapters/211…220_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–220**; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 211 52→50 (2 merges); 212 57→50 (7 merges), cross-dup vs 211 b49 → b0 reframed, internal b13/b22 repeated praise line → b22 reframed; 213 64→50 (14 merges), cross-dup vs 192 b49 → b3 expanded; 214 50 first-try bar CJK slips cleaned; 215 68→50, CJK slips (橫档/宅 etc.) batch-cleaned pre-verify; 216 58→50, CJK in block geography cleaned post-verify; 217 54→50, CJK slips (柔董/把柄) cleaned; 218 57→50; 219 71→50 (21 merges), cross-dup vs 177 b14 → b0 reframed; 220 53→50. Boardroom/shareholder beats (217–218) and Zhu-manager beats (220) ride in `su_xinrou`/`su_xun` casts (no IDs for Zhou Fuhai/Liu Sui/Lu Renjia/Wang Meijiao/Zhu Dahai/Zhu Geliang; Ye Chen likewise rides in others' casts). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **540/542/736/562/704/590/567/677/735/579**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 211 `1U8HzBQoB7yn19r_bfBiYDU-j6gWZbPv-`
+  - 212 `1ZCU6k3VVjVkpxHhoNaJw0YY1Uod5j06n`
+  - 213 `1k1Vy0_XrX821y7nIPBaAOvxdXoqxp4xV`
+  - 214 `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
+  - 215 `1YrcFUGZEwhT-RSApVPKVtojTFGPGxZe1`
+  - 216 `1-iDuNkgW9ReZOnwrfbHmJ9QIilwKL7IS`
+  - 217 `1sTHhV09GwIhouHDwwn6vEq0lBgwddTUI`
+  - 218 `1n6fKm0CH74HimJPlJ009lJgEiesJdeT8`
+  - 219 `11-1Kk3jh2vwAR9HH7HuTi_llb8Pmo92s`
+  - 220 `1hGqiqDy9PLCKRGqfjFuI1X3iaOonMYQa`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 211–220 NOT generated (separate pending phase for 161–220, ask user first).
+- **Git note**: local HEAD aligned to `1040b8d` (previous batch close) preserving working tree; this batch commit adds 211–220 drafts/packs + SESSION_LOG only.
