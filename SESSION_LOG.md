@@ -628,3 +628,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 211–220 NOT generated (separate pending phase for 161–220, ask user first).
 - **Git note**: local HEAD aligned to `1040b8d` (previous batch close) preserving working tree; this batch commit adds 211–220 drafts/packs + SESSION_LOG only.
+
+## 221–230 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 221–230**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)): 221=`?3122346`; 222=`?3122347`; 223=`?3122348`; 224=`?3122349`; 225=`?3122350`; 226=`?3122351`; 227=`?3122352`; 228=`?3122353`; 229=`?3122354`; 230=`?3122355`. Canonical URLs in each draft `source[]`.
+- **Titles**: 221 Vakil Aaye, Su Xun Behosh!; 222 Yahan Meri Hi Chalegi!; 223 Bathroom Ka Bahana?; 224 Badi Behen Ke Saath Sona?; 225 Ek Thappad, Darwaza Band!; 226 Sab Ne Samjhaya Xinrou Ko; 227 Aadhi Raat Mafi, Subah Toot!; 228 Xun-Rou Tahqiqat, Toofan Wali Raat!; 229 Samudra Bachav, Teen Second Ultimatum!; 230 Laalchi Ko Kharida, Aansoon Ne Manaya!
+- **Drafts** `chapters/221…230_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–230**; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 221 74→50 (24 merges), cross-dup vs 196 b8 → b48 reframed; 222 55→50 (tail merges), CJK slips cleaned pre-verify; 223 merges → 50; 224 tail merges → 50; 225 tail merges → 50 after writer tail rebuild; 226 cross-dups vs 203 b19 / 205 b23 / 216 b23 / 221 b25 → b1/b23/b25 reframed; 227 expanded merges to fit morning-collapse ending within 50, cross-dup vs 202 b28 → b24 reframed; 228 merges + tail merges → 50; 229 merges → 50; 230 merges → 50. Supporting figures without cast IDs (Yang-lawyer/Tianwang lawyers/guards/Xiao Li in 221, Zhu uncle-nephew/Xiao Li in 222, Qin Xinlan/Su Qiming phone beats in 227) ride in lead casts (`su_xun`/`su_wanqing`/`su_xinrou`/`su_muyan`/`su_bainian`); cast.json unchanged (43). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **746/765/519/706/711/731/774/729/796/720**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 221 `1WM7dnUfJ44jjPY6IV9bOUHqs5-1N_Zli`
+  - 222 `1Hj6F6BiKr-UmAE3M0KmVqhs7ggtbtcrB`
+  - 223 `1Di2OyMeZNVMYNqs5be0kb1q7SzZt0OXx`
+  - 224 `146yHMjhxtB-uV6dLm8vCazIfTwNeI5zl`
+  - 225 `1BGzQ41imjrgCp5ZV_hqoSwd5CX5ssBoF`
+  - 226 `1MHPQco1zdBoVJxEvpPCk0OEIZdlcJAJM`
+  - 227 `1P7DtxihwU6GnwpwaOiK0Ycj9lxDwUhti`
+  - 228 `1v2Tdg4By7lgHTWDIc7qB_cI5eC2C5i5y`
+  - 229 `1zbVKLVzIXcTD5PSiNd34Omovd4tP-6wK`
+  - 230 `1vd8u5Lq2Sw657AiBMmZv6aozeqyZsTlg`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 221–230 NOT generated (separate pending phase for 161–230, ask user first).
+- **Git note**: local HEAD `2b1b5c3` (previous batch close); this batch commit adds 221–230 drafts/packs + SESSION_LOG only.
