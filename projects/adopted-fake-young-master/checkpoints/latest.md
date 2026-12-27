@@ -1,19 +1,20 @@
-# CH178 — 27/50 PASS (Batch-4 next: s14-fix2 + s29-s37)
+# CH178 — 37/50 PASS (Batch-5 next: s38-s47)
 
 Series: NakliWaaris-ACF9C21B9922 | Chapter 178 "Poora Maal Jabt Hua Su Bainian Ka!" 50/729s (Drive 125415049)
-Committed PASS: s01-s13, s15-s28 except s14 (27). HELD s14. Missing s29-s50.
+Committed PASS: s01-s37 all (37). Missing: s38-s50 (13).
 
-## Batch-4 queue
-- s14-fix2 SIDE-PROFILE pleading (copy ch178_s07 hairstyle: HIGH PONYTAIL flowing long behind shoulder, NO crown bun): Bainian 3/4 side clasped hands own chest big-eye coax; Xun opposite fg edge. NO frontal far-end staging.
-- s29 OTS over Xun shoulder: Bainian escalating fists RAISED FROZEN gap both fists, angrier teeth-grit; Xun fg back eating. NO speed lines.
-- s30 detail Muyan ENTERS scold: standing table-edge stern shout finger own-air point; Bainian frozen edge.
-- s31 wide: Bainian pretends innocent low-head eating own plate; Muyan standing hands-on-hips scold; Xun seated eating.
-- s32 two-shot Bainian nervous joke-excuse wave own-air innocent grin; Muyan arms-crossed skeptical.
-- s33 close Xun snitch: bites HIS OWN baozi, light innocent speak pali gesture own-air; Bainian edge shocked. NO snatch.
-- s34 OTS over Xun shoulder-fg: Muyan face sinking "Kya?!" stern.
-- s35 detail Xun explains bankrupt-car risk counting finger own-air; Muyan edge listening grave.
-- s36 wide snitch-details: Xun gestures treasures-threat recount; Bainian paling seated; Muyan standing arms-crossed cold.
-- s37 two-shot Xun hurt-innocent whole-heart palms-up own-air sad; Muyan fg back edge listening.
+## Batch-5 queue
+- s38 close Muyan cold name-spat icy word-by-word stare; Bainian blurred shrink edge.
+- s39 OTS over cold Muyan fg back: Bainian face-pale terrified bargain excuse hands wave own-air.
+- s40 detail Muyan anger money-out demand point own-air; Bainian weak edge.
+- s41 wide Muyan rises "khud le lungi" chair push own; Bainian weak-no; Xun edge watch.
+- s42 two-shot Bainian panic-beg clasped OWN chest don't-confiscate; Muyan turning to door cold gap.
+- s43 close BEDROOM: Muyan at open bedside cabinet drawer holding PLAIN BLANK red banknote stack (NO numerals/portraits/text); Bainian distressed edge.
+- s44 OTS Bainian fg back: Muyan dragging PLAIN CLOSED suitcase by handle bedroom floor.
+- s45 detail Muyan turned cold glance grip suitcase handle; doorway bg.
+- s46 wide bedroom doorway: Bainian crying tears beg leave-one clasped; Muyan suitcase at door cold refusal stance gap.
+- s47 two-shot Muyan steps PAST doorway carrying suitcase out GAP (NO push); Bainian crying stumbles back own feet hands own cheeks.
 
 ## Locked rules CH178
-Banknotes blank red NO numerals (b43/b50). NO car/bag. Wanqing GONE after b06. Fists frozen gap b27/b29. Bainian HIGH PONYTAIL flowing never bun (refs s07/s20). NO glyphs. Dining b01-b42; bedroom b43+.
+Banknotes blank red ONLY. Suitcase plain closed. Tears-only crying NO snot. Bainian HIGH PONYTAIL flowing side-view ref s07/s14. NO glyphs/car/bag. Bedroom from s43.
+Refs anchors+STYLE+ch178_s30/s33/s36 sequential same-batch.
