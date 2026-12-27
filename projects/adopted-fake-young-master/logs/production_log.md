@@ -252,3 +252,4 @@
 - CH173 Batch-4: 8/10 PASS (s27 fix + s31–s35,s37,s38); s36 HELD count 8-vs-6, s39 mod-block missing — both regen lead Batch-5 (calm wording ready).
 - CH173 Batch-5: 6/10 PASS (s39,s40,s41,s43,s44,s46); HELD s36/s45/s47 tie-missing + s42 pillar plate — all regen in FINAL batch with strengthened tie/plain-pillar clauses.
 - CH173 FINAL Batch-6: 7/7 PASS (4 fixes + s48–s50). CHAPTER 173 COMPLETE 50/50.
+- CH174 PREP: BeatSync+Narration FULL read ("Maine Nahi Kiya, Kya Tum Bharosa Karte Ho?", 50/576s, shuhaige 125415043); strictest softened map locked (grab/twist/pat/fist -> frozen own-air; Wen wheelchair + Xinlan seated-steps all 50; crowd exactly 6; money/phone verbal-only); refs ls-verified.
