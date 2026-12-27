@@ -1262,3 +1262,8 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 - HELD s38-fix: edge Mei rendered young short brown bob (grey-bun lock break) — REDESIGN B6 solo Qingxia hand + blank pages detail, Mei absent.
 - HELD s39-fix: edge Mei young bob + sweat drop — REDESIGN B6 solo Qingxia horror-over-pages close, Mei absent.
 - HELD s42-fix: edge Mei young brown bob — REDESIGN B6 solo Qingxia penalty-shock close, Mei absent.
+
+### CH180 Batch-6 — 8/10 PASS (2026-12-22) → 45/50
+- PASS s37-fix (bundle placed table, Mei grey-bun clean); s38-fix SOLO blank-pages finger detail; s39-fix SOLO horror-over-pages; s41-fix Mei pleading clasped clean two-shot; s43 family-thought chin-finger; s45 turn-away + Mei stop-palms wide; s46 blank pages alone detail hand withdrawing; s47 fallen wide solo before giant blank screen.
+- HELD s42-fix2 for FINAL: solo penalty-shock bg drifted to bathroom mirrors/tiles/sink — regen warm rest room sofa + plain chair + BIG blank screen, NO mirrors/tiles.
+- HELD s44-fix2 for FINAL: bg bathroom-mirror drift + striped tank top — regen plain black-white blouse no stripes, rest room bg.
