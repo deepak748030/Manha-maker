@@ -691,3 +691,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 241–250 NOT generated (separate pending phase for 161–250, ask user first).
 - **Git note**: remote HEAD verified `35bade6` at batch start; this batch commit adds 241–250 drafts/packs + SESSION_LOG only.
+
+## 251–260 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 251–260**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)), all single-page: 251=`?3122376`; 252=`?3122377`; 253=`?3122378`; 254=`?3122379`; 255=`?3122380`; 256=`?3122381`; 257=`?3122382`; 258=`?3122383`; 259=`?3122384`; 260=`?3122385`. Canonical URLs in each draft `source[]`.
+- **Titles**: 251 Su Xu? Woh Bhi Su Hi Nikla!; 252 Hukou Gayab, Azaadi Mili!; 253 Self-Familiar Bainian, Baat Chhini!; 254 Kohni Bahar Ghumayi Bainian!; 255 Gu Ghar Khush, Wu Ghar Khatra!; 256 Teen Minute, Wu Ghar Khatra!; 257 Ek Chaati Mein Ud Gaya Qin Yue!; 258 Chocolate Ka Flying Kick!; 259 Chocolate Ki Garma-Joshi!; 260 Sab Ek Table, Mahaul Garam!
+- **Drafts** `chapters/251…260_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–260** after `sed -i 's/ch <= 250/ch <= 260/'`; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 251 ALL PASS first try (794s pack, long design); 252 ALL PASS first try aside from stripped CJK slips; 253 ALL PASS aside from stripped slips; 254 internal dup 0.73 b11/b22 (`"Mujhse mat bolo!"`) → b22 reframed; 254 Drive summary upload hit rate-limit (3/4 done), completed next turn — retry after wait; 255 `/tmp` cleared between turns so `/tmp/verify_draft.py` was recreated verbatim, internal dup 0.72 b15/b16 (`"He he he..."`) → b16 reframed; 256 CROSS 245 b16 vs b31 1.00 (`"Ladke!!"`) → b31 reframed with scene clause; 257 ALL PASS first try aside from stripped slips; 258 blocks=12 → trimmed to 10 (kept farewell→kitchen + flying-kick), CROSS 252 b43 vs b8 1.00 (`"Agli subah."`) → b8 reframed; 259 ALL PASS first try aside from stripped slips, first summary upload used truncated folder ID (404) → retried with exact folder ID from create result; 260 ALL PASS first try aside from stripped slips. Cast now uses proper IDs present in cast.json: `qin_yue` (Qin Yue), `qin_xinlan` (Qin Xinlan), `gu_qingwan` (Gu Qingwan), `wu_antai`, `wu_tengfei`; three Wu elders ride `wushou_daoshi`; Wu butler rides `wu_driver`. cast.json unchanged (43). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **794/595/727/695/563/783/616/658/753/766**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 251 `1G9l46gqclGOY95Lp7lypQtdrPqTrTVDS`
+  - 252 `10CXD12h-S77oAehaB-RCX2unAneTtgMY`
+  - 253 `1jjQC8KtQJwfhx7k-KRvBjAAtd7DE4yKi`
+  - 254 `1QE_uVME9BfjQdk8SVMIn82mnnmhtB8qh`
+  - 255 `1N3pnNtRFpWp3wIfGbIvRNtPNTzWrKcsL`
+  - 256 `1gOI6OvKbqDro6YSEkfyhVYNCZ5fpClN3`
+  - 257 `1rygA4ooPjzfFQa3rSakFu18p2vMuz3KI`
+  - 258 `12-Fm99psUJgXy_pdTaUN6IeEljLGZZOl`
+  - 259 `1OjcSb4gRe5X6qvts0hEpxoEl5ay_j8L2`
+  - 260 `1fQOdBtl0PQ95blcYcONgMxhjTfsxvusX`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 251–260 NOT generated (separate pending phase for 161–260, ask user first).
+- **Git note**: local HEAD had reset to branch base `a69e451` at turn start; aligned index to remote `b6064f0` via `git reset --mixed` (working tree untouched, only 251–260 untracked remained). This batch commit adds 251–260 drafts/packs + SESSION_LOG only.
