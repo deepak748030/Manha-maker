@@ -18,3 +18,5 @@ CH172 FINAL: Batch-6 7/7 PASS (s42+s46 counts fixed, s50 calm retry). CHAPTER 17
 CH173 PREP done: strictest softened map locked (zero contact, Wen always wheelchair, thunder clouds/glow, 20k verbal, gate blank, crowd 6). Next: Batch-1 s01-s10 on approval.
 
 CH173 Batch-1 done: 10/10 PASS, strictest softened map held. 10/50.
+
+CH173 Batch-2 done: 10/10 PASS. 20/50.

@@ -857,3 +857,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s09 PASS OTS through bars: Wen slumped own-hand-own-cheek pain, Xun raised palm own-air bg
 - s10 PASS detail both hands gripping wheelchair armrests
 - Strictest map held: zero contact, Wen seated wheelchair throughout, gate blank. 10/50.
+
+## CH173 Batch-2 (s11–s20) — 10/10 PASS
+- s11 PASS exactly 6 beyond blank gate, navy man cautioning palm-up, distant wheelchair+hooded figures through bars
+- s12 PASS Xun grievance speech counting OWN fingers (20k verbal only, NO cash), Wen bg slumped wheelchair
+- s13 PASS mock encouragement: thumbs-up grinner, smirk arms-crossed, head-touch blonde, slow-clap man + 2 edge figures =6
+- s14 PASS OTS crowd backs, Xun palm-own-chest grateful smirk, Wen bg bowed in wheelchair
+- s15 PASS detail Wen deep slump side-view in wheelchair, limp hands, foot on footrest, pain
+- s16 PASS Wen upright stop-palm shout from wheelchair, Xun halted opposite, silhouettes beyond blank gate
+- s17 PASS exactly 6 shivering/clutching selves in cold wind, wind-bent trees, cloud edge top
+- s18 PASS Wen close-up cold-anger contempt, fear GONE, tie knot visible, grey sky bg
+- s19 PASS OTS crowd backs fg, Wen sitting straight imposing chin-high in wheelchair, Xun frozen halted bg
+- s20 PASS detail sky: grey cloud bank rolling in, wind-blown leaves/treetops, blank gate top, ZERO people, no lightning yet
+- 20/50 PASS. Zero contact + wheelchair rule held.
