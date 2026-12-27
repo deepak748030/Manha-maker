@@ -978,3 +978,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s34 PASS: OTS Xun, Muyan offended protest hand raised, Bainian ponytail bg clasped
 - s35 PASS: detail Xun both-palms placating own-air
 - 33/50 PASS (35 files)
+
+## CH174 Batch-5 (s21+s31 fixes + s36–s43) — 8/10 PASS, 2 HELD
+- s21-fix PASS: crowd exactly 6 (3 left + 3 right, right-third partially behind Xun hand but countable), wave-stop humble
+- s31-fix PASS: Bainian HIGH PONYTAIL now clearly visible, Wen ash-blond pale hair fixed, crowd exactly 6 (2+4 clusters)
+- s36 PASS: Xun both-arms-high shout, sisters fg startled (ponytail visible), crowd exactly 6 turned heads, Qiming+Wen+Xinlan bg
+- s37 PASS: Xun witness-appeal palms vs Muyan crossed-arms skeptic, crowd exactly 6 bg (3+3)
+- s38 PASS: close 3 crowd heads turning dawning recognition
+- s39 HELD: OTS staging + sisters correct (ponytail/amber/beauty-mark), BUT crowd =7 (4 left + 3 right) vs locked 6 — regen FINAL clustered-count clause
+- s40 PASS: detail red-tracksuit woman reassuring palm + own-heart
+- s41 HELD: Xun humble centre + sisters backs + Qiming/Wen/Xinlan bg correct, BUT crowd =8 (fg thumbs man uncounted + 3+4 pillars) vs locked 6 — regen FINAL (thumbs man counted inside left three; drop extra pillar figures)
+- s42 PASS: Muyan crossed-arms cold sigh sideways vs Bainian ponytail/amber/beauty-mark clasped anxious
+- s43 PASS: close Muyan remembered-anger hardening face
+- 41/50 PASS (45 files)
