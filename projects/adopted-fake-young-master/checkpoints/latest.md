@@ -1,2 +1,3 @@
-# CH176 PREP committed — 0/50, Batch-1 next
-- Map locked in RENDER_PROGRESS. Batch-1: s01 wide Xinlan sit-up retort, s02 two-shot ek-baar-phir, s03 Muyan close severed, s04 Qiming dark-face OTS, s05 Qiming hukou-move detail, s06 wide kar-sakte-hain, s07 two-shot izaazat-nahi, s08 Xinlan kaat-saaf close, s09 booklet mid-air OTS, s10 Muyan holds booklet detail.
+# CH176 — 7/50 PASS (Batch-1 committed)
+- PASS: s01,s02,s03,s05,s06,s08,s10. HELD s04 (stones in hands), s09 (swoosh). s07 blocked (calm retry prompt ready).
+- NEXT Batch-2: s04-fix (empty fists NO stones) + s07-calm (gentle please-wait palm) + s09-fix (NO swoosh) + s11 Muyan relief booklet wide, s12 firm two-shot, s13 Qiming hmph close, s14 OTS jaisi-marzi, s15 lead-away hover detail, s16 20k turn-back wide.

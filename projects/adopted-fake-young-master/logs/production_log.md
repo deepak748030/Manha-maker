@@ -303,3 +303,6 @@
 
 ## CH176 PREP — map locked (2026-12-22)
 - Drive FULL read (50/631s `125415045`); softened map locked (slaps→frozen mock-menace no-contact; briefcase closed/no cash; phone abstract; inverted b01-21→down b22→upright b29-30→inverted b31+; 2 passersby b32 only; 4 blank booklets b48).
+
+## CH176 Batch-1 — 7/10 PASS (7/50) (2026-12-22)
+- PASS s01,s02,s03,s05,s06,s08,s10. HELD s04 (literal stones), s09 (swoosh line). s07 mod-blocked, calm retry pending. Limit hit.
