@@ -282,3 +282,6 @@
 ## ARCHIVAL CLEANUP (2026-12-22, user-directed)
 - Deleted ALL scene images of chapters <=150 (CH121-150, 1500 jpgs) from repo HEAD per user instruction to free GitHub storage; chapters 151+ untouched. (Still recoverable from git history if ever needed.)
 - Preserved legacy refs BEFORE deletion: style anchor -> characters/anchors/style_anchor_ch136_s44.jpg ; Wushou face -> characters/anchors/wushou_face_ch132_s09.jpg. USE THESE NEW PATHS in future prompts (old chapters/136 + chapters/132 paths no longer exist).
+
+## CH175 Batch-3 — 8/10 PASS (19/50) (2026-12-22)
+- PASS s09-fix2, s11, s15, s17, s18, s19, s20, s21. HELD s06 (bounce lines), s16 (crowd ~9 stray heads). Fixes lead Batch-4 (+s22-s29 incl inverted-hang b25 + Qiming reunion b26-27).
