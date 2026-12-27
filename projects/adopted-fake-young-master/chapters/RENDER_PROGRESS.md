@@ -952,3 +952,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s16 PASS: wide Qiming palms-up explanation NO phone/cash anywhere, crowd exactly 6 cooling, Wen tie bg + Xinlan seated
 - s17 PASS: 2 crowd figures sheepish sideways glance clasped hands, plain pillars
 - 17/50 PASS (17 files)
+
+## CH174 Batch-3 (s18–s27) — 8/10 PASS, 2 HELD
+- s18 PASS: Xun ha-ha laugh scratching OWN head, hoodie closed, plain pillar
+- s19 PASS: OTS Xun back, crowd exactly 6 grateful thumbs/palms/clasped beyond plain gate
+- s20 PASS: detail blonde crowd woman wink + thumbs-up own-air
+- s21 HELD: Xun wave-stop humble + Qiming stiff + Wen/Xinlan bg correct, BUT crowd =9 (2+2+2+3 scattered) vs locked 6 — regen Batch-4 enumerated "exactly SIX TOTAL incl foreground edge figures"
+- s22 PASS: two-shot Xun humble listening vs navy man palms-up grateful speech, open plain gate
+- s23 PASS: 3 crowd praise faces thumbs/fist/clasped + Xun partial back edge (accepted staging)
+- s24 PASS: OTS crowd shoulder fg, Qiming despair hand-own-forehead wilting vest
+- s25 PASS: detail Qiming gritted sideways glare hand-forehead
+- s26 HELD: crowd exactly 6 pointing own-air + Qiming stiff centre + Wen tie bg correct, BUT small dark PLATE on right pillar — regen Batch-4 plain-pillar
+- s27 PASS: Qiming hurrying mid-stride past villa doorway vest, 2 crowd bg watching stern
+- 25/50 PASS (27 files)

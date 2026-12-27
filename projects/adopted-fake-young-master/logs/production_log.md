@@ -255,3 +255,4 @@
 - CH174 PREP: BeatSync+Narration FULL read ("Maine Nahi Kiya, Kya Tum Bharosa Karte Ho?", 50/576s, shuhaige 125415043); strictest softened map locked (grab/twist/pat/fist -> frozen own-air; Wen wheelchair + Xinlan seated-steps all 50; crowd exactly 6; money/phone verbal-only); refs ls-verified.
 - CH174 Batch-1: 7/10 PASS; HELD s02+s07 pillar plates, s06 crowd 7-vs-6 — regens lead Batch-2.
 - CH174 Batch-2: 10/10 PASS (all 3 fixes landed). 17/50.
+- CH174 Batch-3: 8/10 PASS; HELD s21 crowd 9-vs-6 + s26 pillar plate — regens lead Batch-4.
