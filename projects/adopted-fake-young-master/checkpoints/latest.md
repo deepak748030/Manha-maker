@@ -1,19 +1,19 @@
-# CH180 — 32/50 PASS (Batch-5 next: s31/s34/s35-fix + s36-s42)
+# CH180 — 37/50 PASS (Batch-6 next: s37/s38/s39/s41/s42-fix + s43-s47)
 
 Series: NakliWaaris-ACF9C21B9922 | Chapter 180 "Su Qingxia Raaste Ke Aakhir Mein!" 50/710s (Drive 125415053)
-Committed PASS: s01-s30, s32, s33 (32). HELD s31, s34, s35. Missing s36-s50.
+Committed PASS: s01-s36, s40 (37). HELD s37, s38, s39, s41, s42. Missing s43-s50.
 
-## Batch-5 queue (10)
-- s31-fix wide rest room door Mei ENTERS hugging BLANK bundle: middle-aged worried agent navy blazer grey-touch tied hair, CLEAN faces absolutely NO sweat drops/glyphs, Qingxia seated chair turns to her, blank big screen.
-- s34-fix OTS over Qingxia toward standing Mei extending blank bundle both hands at waist, worried pleading, CLEAN faces NO sweat drops, gap of air, bundle blank.
-- s35-fix detail GAP handover: Mei hand grips bundle near edge, Qingxia hand far edge, CLEAR gap between hands no skin contact, pages COMPLETELY BLANK, CLEAN skin NO sweat drops.
-- s36 medium Qingxia holding blank bundle refusing scripted manuscript: pushing gaze, lips firm no-expression, Mei standing worried hands own front.
-- s37 two-shot Qingxia places blank bundle DOWN on low table hand withdrawn, Mei watching anxious (refusal verbal, pages blank).
-- s38 detail blank contract pages spread on table under Qingxia pointing finger own-air above page, pages COMPLETELY BLANK NO letters/numerals/grades (downgrade verbal only).
-- s39 close Qingxia staring down blank pages comprehension horror, red eyes, hands own lap grip.
-- s40 medium Qingxia RISES from chair declaring QUIT chin up resolute, Mei shocked hands to own chest, gap.
-- s41 two-shot Mei pleading penalty-trap hands clasped own front + Qingxia standing listening shattered (penalty verbal only, NO figures/money visual).
-- s42 close Qingxia shock at penalty: ONE own hand clutching own chest, mouth parted stunned, tear track.
+## Batch-6 queue (10)
+- s37-fix two-shot Qingxia seated placing blank bundle on table hand releasing, Mei standing opposite full figure anxious hands own waist, CLEAN faces absolutely NO sweat drops.
+- s38-fix SOLO detail: Qingxia finger pointing over COMPLETELY BLANK spread contract pages on table (NO letters/numerals/grades), her partial face/hair top edge, Mei ABSENT.
+- s39-fix SOLO close Qingxia leaning over blank pages horror comprehension fists own lap, Mei ABSENT, pages blank.
+- s41-fix two-shot Mei pleading hands clasped own chest (full middle-aged grey-bun figure) + Qingxia standing shattered listening, CLEAN faces NO sweat, penalty verbal only.
+- s42-fix SOLO close Qingxia penalty shock hand clutching OWN chest tear track red eyes, Mei ABSENT.
+- s43 medium Qingxia standing hand at own chin THOUGHT of family paying (family ABSENT visual), gaze distant calculating, Mei small edge full-figure worried (grey bun, clean face).
+- s44 close Qingxia REJECTS family-pay thought: firm headshake frozen tilt + jaw set no, hand lowering from chin fist own side resolved.
+- s45 wide Qingxia turns away from table blank pages resolute first step away, Mei full figure hands raised own-air stop-plea gap, no contact.
+- s46 detail blank contract pages alone on table Qingxia hand edge-frame withdrawing into own air (alone fallen), pages COMPLETELY BLANK.
+- s47 wide Qingxia standing alone centre rest room staring blank BIG screen hollow finality, chair/table blank pages bg, Mei absent/solo ending beat.
 
 ## Locked rules CH180
-b01-b20 Xun bedroom DONE; b21-b50 rest room. ALL screens/pages BLANK NO UI/text/numerals/grades. NO sweat drops/glyphs/motion lines. Drink NO steam. Wanqing/Bainian/Wen/family ABSENT visual. File handover GAP. Tears only NO snot. Qingxia plain black-white NO makeup haggard BLACK long hair red eyes. Mei text-lock middle-aged worried plain navy blazer blank bundle. Muyan long loose black center-part NEVER ponytail. Xun dark brown hoodie hood DOWN. EXACTLY 2 arms/person.
+Rest room b21-b50. Pages/screens BLANK NO text/numerals/grades. NO sweat/motion glyphs. Mei FULL figures only: middle-aged forties GREY-streaked neat bun navy blazer clean face (edge/crop Mei drifts young -> prefer absent). Qingxia plain black-white NO makeup BLACK hair red eyes tears only. Family/Wen ABSENT visual. EXACTLY 2 arms/person.

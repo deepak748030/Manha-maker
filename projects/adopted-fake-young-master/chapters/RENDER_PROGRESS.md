@@ -1254,3 +1254,11 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 - HELD s31-fix for B5: small sweat-drop glyph on Mei cheek at entry — regen NO sweat drops any face.
 - HELD s34-fix for B5: sweat-drop glyph on Mei cheek (OTS extend bundle) — regen clean faces.
 - HELD s35-fix for B5: sweat drops on both cropped faces in GAP handover detail — regen clean skin, keep frozen hand-gap both gripping bundle own edges, fully blank pages.
+
+### CH180 Batch-5 — 5/10 PASS (2026-12-22) → 37/50
+- PASS s31-fix (Mei doorway entry clean face blank bundle); s34-fix (OTS extend bundle clean, gap); s35-fix (GAP handover reaching hand below bundle, no contact, clean skin); s36 manuscript refusal holding bundle; s40 quit-rise standing fists + Mei shocked hands-own-chest.
+- HELD s37-fix: sweat drop on Mei cheek (placing bundle beat) — regen B6 NO sweat.
+- HELD s41-fix: sweat drop on Mei cheek (pleading two-shot) — regen B6 NO sweat.
+- HELD s38-fix: edge Mei rendered young short brown bob (grey-bun lock break) — REDESIGN B6 solo Qingxia hand + blank pages detail, Mei absent.
+- HELD s39-fix: edge Mei young bob + sweat drop — REDESIGN B6 solo Qingxia horror-over-pages close, Mei absent.
+- HELD s42-fix: edge Mei young brown bob — REDESIGN B6 solo Qingxia penalty-shock close, Mei absent.
