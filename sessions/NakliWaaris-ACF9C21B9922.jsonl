@@ -413,3 +413,4 @@
 {"parent": "6ce051aa9bec7e6c31fcbf3ceae4c5d076015e77", "note": "CH174 Batch-5: 8 PASS; s39/s41 counts held; 41/50", "staged": {}}
 {"parent": "4bec552d555bb8a8242c8105d6737e143686d8a1", "note": "CH174 Batch-6: 8 PASS (s39 3rd attempt, s41-fix, s44,s45,s47,s48,s49,s50); s46 held (crowd/Xinlan/puff); 48/50; s46 defective uncommitted, fix next turn", "staged": {}}
 {"parent": "06b770dfb0821d98da286573e86102124f552d5f", "note": "CH174 FINAL COMPLETE 50/50: s46-fix PASS; CH174 done", "staged": {}}
+{"parent": "9f478949b81f84d50e8d8c70cb56956869a5a8d1", "note": "CH175 PREP: BeatSync+Narration FULL read (125415044, 50/656s); map locked (piggyback+inverted carry, contact beats softened, crowd 6->disperse->none, Xinlan b50 wake); refs verified", "staged": {}}

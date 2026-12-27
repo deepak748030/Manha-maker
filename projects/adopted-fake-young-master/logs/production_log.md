@@ -267,3 +267,8 @@
 ## CH174 FINAL — COMPLETE 50/50 PASS (2026-12-22)
 - s46-fix PASS (crowd exactly 6, Xinlan correct seated lock, no puff glyph). All prior holds resolved across batches.
 - **CH174 COMPLETE: 50/50 scenes PASS, committed.**
+
+## CH175 PREP (2026-12-22)
+- Drive FULL read: BeatSync `12Ua4vMd10LPbdgQcWqhRLJvL4jXV` (`125415044`, 50/656s) + Narration FULL. Title "Su Muyan, Kya Tum Maa Bhi Nahi Bulaogi?".
+- Map locked: playful piggyback (b05–24) + inverted hang (b25–50) depicted; thapki/bite/fists softened no-contact; crowd exactly 6 b01–38, dispersing b39–40, absent b41+; Xinlan b50 groggy sit-up title beat; money/glass verbal-only; Wen wheelchair all frames; blank gate.
+- 12 refs ls-verified; `chapters/175/scenes/` made. NEXT: Batch-1 s01–s10.

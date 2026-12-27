@@ -1,3 +1,3 @@
-# CH174 COMPLETE 50/50 PASS (FINAL committed 2026-12-22)
-- NEXT: CH175 PREP (Drive Chapter_175 BeatSync+Narration read, beat map lock, refs verify) — ask user first.
-- CH121–174 all COMPLETE. Do not re-generate.
+# CH175 PREP done (2026-12-22) — Batch-1 next (s01–s10)
+- Map: piggyback b05–24 upright, INVERTED hang b25–50 (legs over Xun shoulders, head-down dangling); thapki/bite/fist beats softened (no contact); crowd exactly 6 (3+3) b01–b38, dispersing b39–40, NONE b41+; Wen wheelchair exactly-one all frames; Xinlan seated steps, b50 groggy sit-up; money/20k/glass verbal-only NO props; blank pillars.
+- CH121–174 COMPLETE. Do not re-generate. NEXT: ask user → Batch-1 s01–s10.
