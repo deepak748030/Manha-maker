@@ -649,3 +649,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 221–230 NOT generated (separate pending phase for 161–230, ask user first).
 - **Git note**: local HEAD `2b1b5c3` (previous batch close); this batch commit adds 221–230 drafts/packs + SESSION_LOG only.
+
+## 231–240 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 231–240**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)): 231=`?3122356`; 232=`?3122357`; 233=`?3122358`; 234=`?3122359`; 235=`?3122360`; 236=`?3122361`; 237=`?3122362`; 238=`?3122363`; 239=`?3122364`; 240=`?3122365`. Canonical URLs in each draft `source[]`.
+- **Titles**: 231 Bainian Bahar Kisi Ke Saath!; 232 Joker Qin Yue!; 233 Haath Toota, Ghada Fata!; 234 Badi Behen Ka Dabaav, Iron Mendhak!; 235 Galti Samjhi, Paanch Ghante Kneel!; 236 Das Arab Penalty, Bhavishya Sasur!; 237 Teen Crore Chai, Naam Bhool!; 238 Ek Nazar Mein Badla Dil!; 239 Muyan Ne Khud Madad Maangi!; 240 Sau Arab Ka Card, Phir Bhi Inkaar!
+- **Drafts** `chapters/231…240_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–240**; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no `split`, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 231 merges → 50, CJK slip (臭狗屎) romanized pre-verify; 232 merges → 50, CJK slips cleaned pre-verify; 233 merges → 50, internal dup b10/b26 → b26 reframed; 234 splits+merges → 50, internal dup b18/b20 + CROSS 196/202/226 → b18/b20/b36/b49 reframed; 235 splits+merges → 50, CROSS 221 b25 vs b44 0.95 → b44 reframed; 236 merges overshot to 40 → `split_longest()` while <50 → 50; 237 heredoc-tail rebuild (write_file truncation), internal dup b30/b32 → b32 reframed; 238 heredoc 2-part rewrite after write_file truncation/garble, longest-merge balancing → 50, Drive folder MIME fix (see below); 239 longest-merge balancing → 50; 240 heredoc 2-part + tail-append, internal dup 1.00 (`"Kya?"` b23/b35) → b35 reframed with scene clause. Supporting figures without cast IDs (Qin Yue rides `su_bainian`; Yinsha executor rides `su_xun` in 236; Xiaoli secretary rides `su_xinrou` in 239) ride in lead casts; cast.json unchanged (43). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **786/716/725/532/824/625/618/1034/852/1006**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 231 `18vvqqCc1Hr07grLDRvFuuLSlmcc78nRj`
+  - 232 `1midJgLYD43mvDeogDfs3aFwYa-pS7Q54`
+  - 233 `19FPrDsXv7e645OIJlAOOhuWU5ZpOOzhJ`
+  - 234 `1ijkBR5_5BD4_oMUzH1-wT5-i3z835Lkp`
+  - 235 `1jvY9rV5p62u5i9oVLDMxgY6SaQXbrtEk`
+  - 236 `1CipUNsqIkUl_JVC41l8686zhN3Au7xdv`
+  - 237 `1cG1y0r9zB-qXr3A4WBr28AXDCXYztJ47`
+  - 238 `1s7GiKfUwxwD4UTD-f7m5jlcoiragcbCG`
+  - 239 `1XMLfWjqAvt6cF8JH9lggL3h2TggJyTvO`
+  - 240 `1d5sUEl-FgaNhoveJi6ZDgFzpldKqqb4B`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**. 238 note: first folder created without `mime_type: application/vnd.google-apps.folder` came back `application/octet-stream` with `canAddChildren:false` → 403 on uploads; bogus folder trashed, proper folder recreated with folder MIME, uploads succeeded. Always pass folder MIME on create.
+- Images/audio for 231–240 NOT generated (separate pending phase for 161–240, ask user first).
+- **Git note**: local HEAD `26c685a` (previous batch close, remote-verified at close); this batch commit adds 231–240 drafts/packs + SESSION_LOG only.
