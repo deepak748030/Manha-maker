@@ -1220,3 +1220,7 @@ B1 queue: s01 wide stunned floor + offered notes gap; s02 two-shot conflicted gr
 - PASS s33-fix (pillow-corner grab, bg Xun face NORMAL features — faceless FIXED); s36 pillow AIRBORNE frozen centre GAP no motion lines; s37 pillow landed floor detail (stunned own-air, shocked own-chest); s38 stunned-silence wide pillow between; s39 slide-kneel clasped OWN chest apology two-shot (b39, NO grasp); s41 softening OTS bed-edge; s42 condition finger own-air kneel-listening two-shot; s43 raised-finger detail profile; s44 next-time promise close finger raised.
 - HELD s40-fix for FINAL: kneeling close clasped ✓ BUT bottom-frame knees rendered GREY-BLUE trousers (lock BLACK trousers) — regen black-trousers clause.
 - NOTE: local workspace was reset to base mid-batch (source-not-found); restored from remote b1a4f90 verified, no committed work lost.
+
+### CH179 FINAL — 6/7 PASS (2026-12-22) → 49/50
+- PASS s40-fix (kneeling clasped OWN chest, BLACK trousers FIXED); s45 pinky-promise (extended fingers WIDE GAP, NO interlock/touch); s46 cheek-lean STOPPED GAP (lips far from cheek, NO contact, hands-up startle); s47 hurry-to-door mid-step palm-wave own-air (no push) + bed-edge calling; s48 doorway OTS backward wave own-air; s49 smug realisation dawns (finger at own chin, scheming smile, Xun departing bg).
+- HELD s50-fix: smug chin-up crossed-arms ✓ closed door ✓ pillow floor ✓ BUT one foot BARE skin + other grey slipper (bare-foot lock break) — regen both feet in shoes+socks.
