@@ -245,3 +245,4 @@
 - CH172 Batch-4: 7/10 PASS (s22,s31,s32,s33,s34,s36,s37); HELD s29 over-trashed room, s30 swirl glyph, s35 tie-missing+placard silhouette — all regen leads Batch-5. Gate blank held throughout.
 - CH172 Batch-5: 9/10 PASS (3 fixes + s38-s41,s43,s44); s42 HELD 7-vs-6 count -> regen with final batch. Gate blank + zero contact held.
 - CH172 FINAL Batch-6: s42 fix + s45–s50 (+s46 count retry, s50 calm retry) ALL QA PASS. CHAPTER 172 COMPLETE 50/50.
+- CH173 PREP: BeatSync+Narration FULL read (50b/533s, shuhaige 125415041). Source slap-barrage heavy → strictest softened map locked (zero contact; Wen wheelchair-seated throughout incl. faint-in-chair; thunder=clouds/glow only; 20k verbal; gate blank; crowd exactly 6). 10 refs ls-verified; chapters/173/scenes created. (Note: sandbox had reset to base 0d4c813 mid-prep; recovered via fetch+reset --hard to d8de90f, CH172 50/50 intact.)
