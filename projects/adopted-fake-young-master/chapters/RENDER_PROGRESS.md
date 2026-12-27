@@ -1188,3 +1188,6 @@ B1 queue: s01 wide 4 silent; s02 two-shot Muyan puzzled/Wanqing milk; s03 close 
 ### CH178 Batch-5 — 8/9 PASS (2026-12-22) → 45/50 (s46 hit per-turn limit, deferred FINAL)
 - PASS s38 cold name-spat close; s39 pale terrified OTS hands-placate; s40 money-out detail point-down demand; s42 panic-beg clasped two-shot door-turn; s43 bedroom cabinet BLANK red stacks find close (NO numerals); s44 suitcase-drag OTS plain case; s45 cold-glance detail suitcase handle; s47 steps-past doorway carrying suitcase NO-push gap + crying stumble-back.
 - HELD s41-fix FINAL: Bainian bare pink legs/shorts drift (trousers missing). s46 deferred (image limit).
+
+### CH178 FINAL — 5/5 PASS → CH178 COMPLETE 50/50 (2026-12-22)
+- s41-fix wide (trousers FIXED full legs, Muyan chair-push rise); s46 doorway tears-beg wide; s48 cold mercy-line close suitcase handle; s49 plush-dog OTS (plain cream dog on bed, Bainian tears wipe own); s50 secret comfort (Xun squat GAP extend BLANK red notes stack, NO numerals/contact). **CH178 COMPLETE 50/50.**

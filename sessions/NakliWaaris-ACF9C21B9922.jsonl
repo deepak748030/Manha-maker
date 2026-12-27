@@ -445,3 +445,4 @@
 {"parent": "1685c23dd3d7fefd14c521cd879feb5d0c7cba14", "note": "CH178 Batch-3: 9/10 PASS (27/50); s14 held bun again. Next B4 s14-fix2 side-profile + s29-s37.", "staged": {}}
 {"parent": "77b903a498bc4dd9b1f98041055deb56c7be5025", "note": "CH178 Batch-4: 10/10 PASS (37/50). Next B5 s38-s47.", "staged": {}}
 {"parent": "c3e8e47b0e99d15eee9d2e8f7e7b6f62a4c48316", "note": "CH178 Batch-5: 8 PASS (45/50); s41 held trousers, s46 deferred. Next FINAL s41fix+s46+s48-s50.", "staged": {}}
+{"parent": "1bc61c1eda09c402a162b6cc8eedc42e56c7ceb9", "note": "CH178 FINAL: 5/5 PASS — CH178 COMPLETE 50/50. Next CH179 PREP.", "staged": {}}
