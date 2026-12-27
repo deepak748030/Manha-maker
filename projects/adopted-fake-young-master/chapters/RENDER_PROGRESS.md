@@ -939,3 +939,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s09 PASS: OTS Qiming vest-back, Xun thumbs-up + presenting arm beaming own-air, crowd exactly 6 hopeful clasped hands
 - s10 PASS: detail clenched fist raised own-air hoodie cuff, sky light break, no faces
 - 7/50 PASS (10 on disk)
+
+## CH174 Batch-2 (s02+s06+s07 fixes + s11–s17) — 10/10 PASS
+- s02-fix PASS: pillars completely plain (plate gone), Xun sigh hand-own-chest, Wen tie-visible bg
+- s06-fix PASS: crowd exactly 6 total (3+3, right-third partially behind Qiming but countable), own-wrist clutch shout
+- s07-fix PASS: pillars plain, open gate, palm-up advice vs own-wrist grimace
+- s11 PASS: crowd exactly 6 rushing semicircle around Qiming palms-up alarmed, Xun watching bg, Wen+Xinlan bg
+- s12 PASS: Qiming both-palms placating hurry plea, Xun listening calm
+- s13 PASS: Xun finger-up righteous declaration + 1 partial edge fist frozen own-air (flying-fist softened)
+- s14 PASS: OTS Xun back, crowd exactly 6 chanting fists own-air beyond open plain gate
+- s15 PASS: detail Qiming near-cry crumple hand-own-chest vest
+- s16 PASS: wide Qiming palms-up explanation NO phone/cash anywhere, crowd exactly 6 cooling, Wen tie bg + Xinlan seated
+- s17 PASS: 2 crowd figures sheepish sideways glance clasped hands, plain pillars
+- 17/50 PASS (17 files)
