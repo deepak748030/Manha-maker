@@ -883,3 +883,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s29 PASS OTS Xun shoulder fg, Wen declarative pointing seated upright (bg wall abstract blank, accepted)
 - s30 PASS detail Wen hand raised slowly toward dark thunderclouds, cuff visible, NO lightning/rain yet
 - 29/50 PASS (30 on disk, s27 held variant)
+
+## CH173 Batch-4 (s27 fix + s31–s39) — 8/10 PASS, s36 HELD count, s39 MISSING mod-block
+- s27 FIX PASS exactly ONE wheelchair (duplicate gone), Xun grave question, Wen calm straight
+- s31 PASS black thundercloud bank + soft lightning GLOW inside clouds only (no bolt/no rain yet), Wen hand raised seated, Xun staring up, silhouettes frozen
+- s32 PASS Xun dismissive wave-own-air half-turned speaking, Wen bg upright hand raised to clouds
+- s33 PASS Xun twisted frozen follow-through arm swept through OWN air fg (motion arcs), Wen bg metres away slumping eyes-closing in wheelchair — zero contact
+- s34 PASS OTS Xun shoulder fg, Wen slumped head-bowed motionless in wheelchair, rain beginning
+- s35 PASS detail Wen side-slump rain droplets wetting hair/blazer, limp hanging hand
+- s36 HELD silhouette count =8 (5 at gate +3 right) vs locked 6; Xun nose-wrinkle disgust + Wen slumped otherwise correct — REGEN Batch-5 first (enumerated 3+3)
+- s37 PASS exactly 6 turning away leaving beyond blank gate, wet pavement rain, glancing back dazed
+- s38 PASS Xinlan bent beside wheelchair wailing clutching OWN cardigan, hovering hand NOT touching Wen, Qiming vest-bg hurrying from doorway
+- s39 MISSING mod-block ("sweeping sky-covering" wording) — calm retry leads Batch-5 (firm explanatory palm own-air, no sweep/scold words)
+- 37/50 PASS (38 on disk, s39 absent)

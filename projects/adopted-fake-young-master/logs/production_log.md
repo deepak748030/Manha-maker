@@ -249,3 +249,4 @@
 - CH173 Batch-1 s01–s10: 10/10 QA PASS. Softened barrage conveyed via frozen raised-palm/fist + Wen flinch/slump in wheelchair; zero contact held.
 - CH173 Batch-2 s11–s20: 10/10 QA PASS (advice/20k-verbal/mock/pain-slump/cold-wind/clouds). Map held.
 - CH173 Batch-3 s21–s30: 9/10 PASS; s27 HELD duplicate wheelchair → regen leads Batch-4. Emperor-reveal arc (expressions/clouds only) held.
+- CH173 Batch-4: 8/10 PASS (s27 fix + s31–s35,s37,s38); s36 HELD count 8-vs-6, s39 mod-block missing — both regen lead Batch-5 (calm wording ready).

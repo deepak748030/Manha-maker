@@ -22,3 +22,5 @@ CH173 Batch-1 done: 10/10 PASS, strictest softened map held. 10/50.
 CH173 Batch-2 done: 10/10 PASS. 20/50.
 
 CH173 Batch-3 done: 9 PASS; s27 HELD duplicate wheelchair regen B4. 29/50 PASS.
+
+CH173 Batch-4 done: 8 PASS; s36 count HELD + s39 mod-block missing -> Batch-5 first (s39 calm prompt ready). 37/50 PASS.
