@@ -291,3 +291,6 @@
 
 ## CH175 Batch-5 — 8 PASS (33/50) (2026-12-22)
 - PASS s28-fix, s29-fix, s30, s31, s32, s33, s34, s35. HELD s06 (extra uniformed man, 5th try — next: drop bg pair), s24 gen-fail retry next.
+
+## CH175 Batch-6 — 6/10 PASS (39/50) (2026-12-22)
+- PASS s06-fix5, s24-fix2, s37, s38, s42, s43. HELD s36 (hands empty), s39 (dup navy/upright bg), s40 (crowd5), s41 (front-drape carry).

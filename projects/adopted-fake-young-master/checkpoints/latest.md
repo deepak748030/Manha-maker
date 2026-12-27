@@ -1,4 +1,4 @@
-# CH175 — 33/50 PASS (Batch-5 committed)
-- PASS: s01-s05,s07-s23,s25-s35 except s06,s24 (33). HELD: s06 (extra man), s24 (gen fail; defective B4 on disk). Missing/held files on disk uncommitted: s06 v5, s24 v2-defective.
-- NEXT Batch-6: s06-fix5 (NO Wen/Xinlan bg, tighter) + s24-fix2 (ONE Muyan) + s36-s43 (pull-me-up wide, cold-sigh exit, repaid announcement, disperse, farewells, empty courtyard, forgotten pleading, Xun advances).
-- Crowd: exactly 6 thru b38, dispersing countable b39-40, NONE b41+. Inverted Bainian continuous b25-b50.
+# CH175 — 39/50 PASS (Batch-6 committed)
+- PASS: all except s36,s39,s40,s41 held + s44-s50 not yet generated (39 PASS). Defective on disk uncommitted: s36,s39,s40,s41.
+- NEXT Batch-7: s36-fix (hands gripping ankles VISIBLY) + s39-fix (6 DISTINCT crowd incl blonde, bg pair INVERTED behind) + s40-fix (purple woman bg 4th) + s41-fix (inverted-BEHIND back) + s44 (Qiming cold-smile accusation OTS), s45 (Xun furious retort detail), s46 (glass-value verbal wide, plain wall NO broken glass), s47 (fist-rub + Muyan steps between two-shot), s48 (disowning shout close), s49 (Muyan calm counter OTS).
+- THEN FINAL-2: s50 (Xinlan groggy sit-up title beat) + any held fixes.
