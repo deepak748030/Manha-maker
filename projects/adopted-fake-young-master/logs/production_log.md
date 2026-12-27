@@ -312,3 +312,6 @@
 
 ## CH176 Batch-2 — 8/9 PASS (15/50) (2026-12-22)
 - PASS s04-fix, s07-calm, s09-fix, s12, s13, s14, s15, s16-fix2. HELD s11 (dup Wen, Qiming missing).
+
+## CH176 Batch-3 — 9/9 PASS (24/50) (2026-12-22)
+- PASS s11-fix, s17-s24 (soft mock-menace zero-contact held). No holds.

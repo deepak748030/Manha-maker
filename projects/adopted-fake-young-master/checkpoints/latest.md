@@ -1,3 +1,3 @@
-# CH176 — 15/50 PASS (Batch-2 committed)
-- PASS: s01-s10 (except s11 held), s12-s16. HELD s11 only.
-- NEXT Batch-3: s11-fix (ONE Wen seated only + Qiming present) + s17 Muyan stop-him two-shot, s18 Xun demand close, s19 Qiming pride OTS, s20 refusal detail, s21 Dawei-yell wide (inverted), s22 SOFT mock-menace (Bainian down standing, hand mid-air GAP), s23 bluff-round-2 close, s24 Muyan shout OTS.
+# CH176 — 24/50 PASS (Batch-3 committed)
+- PASS: s01-s24 all. Bainian: inverted draped b01-21, DOWN standing b22+.
+- NEXT Batch-4: s25 bluff-r2 detail, s26 surrender wide, s27 apology two-shot, s28 closed-briefcase close, s29 departure OTS (Bainian upright piggyback), s30 upright detail, s31 road jump-tip wide, s32 inverted + 2 passersby only, s33 pleading close, s34 shut-up OTS.

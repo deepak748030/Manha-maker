@@ -427,3 +427,4 @@
 {"parent": "146c401bb504566d15dea0e2bd5f7ec6e70b0f03", "note": "CH176 Batch-1: 7 PASS (s01,s02,s03,s05,s06,s08,s10); held s04 stones, s09 swoosh; s07 mod-block calm-retry pending; 7/50", "staged": {}}
 {"parent": "2b8a0b3761ead2af7937db619bf65f9d89992806", "note": "User recheck: CH175 source verified inverted b25-50; regen grammar fixes s47/s39/s31 + CH176 s06 all PASS; drape clause locked", "staged": {}}
 {"parent": "0be4b051d9991714d14f7a8bbcb42a7a87161887", "note": "CH176 Batch-2: 8 PASS (s04fix,s07calm,s09fix,s12-s16); held s11 dup-Wen; 15/50", "staged": {}}
+{"parent": "74f32f4702f06b05c6b84b40117592a3c50b3f6e", "note": "CH176 Batch-3: 9/9 PASS (s11fix + s17-s24 soft mock-menace); 24/50 no holds", "staged": {}}
