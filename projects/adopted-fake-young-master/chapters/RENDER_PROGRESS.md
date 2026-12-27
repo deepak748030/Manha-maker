@@ -1184,3 +1184,7 @@ B1 queue: s01 wide 4 silent; s02 two-shot Muyan puzzled/Wanqing milk; s03 close 
 
 ### CH178 Batch-4 — 10/10 PASS (2026-12-22) → 37/50
 - PASS s14-fix2 side-profile pleading (ponytail clear, clasped OWN chest); s29 escalating fists OTS gap; s30 Muyan scold-enter detail finger own-air; s31 innocent-eating wide Muyan hands-hips; s32 joke-excuse two-shot arms-crossed skeptic; s33 Xun snitch own-baozi bite close; s34 Muyan sinking Kya OTS; s35 bankrupt-explain finger-count detail; s36 snitch-details wide 3; s37 hurt-innocent palms-up two-shot. s01-s37 ALL PASS.
+
+### CH178 Batch-5 — 8/9 PASS (2026-12-22) → 45/50 (s46 hit per-turn limit, deferred FINAL)
+- PASS s38 cold name-spat close; s39 pale terrified OTS hands-placate; s40 money-out detail point-down demand; s42 panic-beg clasped two-shot door-turn; s43 bedroom cabinet BLANK red stacks find close (NO numerals); s44 suitcase-drag OTS plain case; s45 cold-glance detail suitcase handle; s47 steps-past doorway carrying suitcase NO-push gap + crying stumble-back.
+- HELD s41-fix FINAL: Bainian bare pink legs/shorts drift (trousers missing). s46 deferred (image limit).

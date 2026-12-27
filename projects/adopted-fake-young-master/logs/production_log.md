@@ -333,3 +333,4 @@
 - 2026-12-22 CH178 Batch-2: 9/10 PASS (18/50); s14 HELD hair bun drift -> fix in B3.
 - 2026-12-22 CH178 Batch-3: 9/10 PASS (27/50); s14-fix held again bun -> fix2 side-profile B4.
 - 2026-12-22 CH178 Batch-4: 10/10 PASS (37/50) s14 fixed side-profile.
+- 2026-12-22 CH178 Batch-5: 8 PASS (45/50); s41 HELD trousers drift, s46 deferred limit -> both FINAL.

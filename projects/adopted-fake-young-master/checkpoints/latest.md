@@ -1,20 +1,15 @@
-# CH178 — 37/50 PASS (Batch-5 next: s38-s47)
+# CH178 — 45/50 PASS (FINAL next: s41-fix + s46 + s48-s50)
 
 Series: NakliWaaris-ACF9C21B9922 | Chapter 178 "Poora Maal Jabt Hua Su Bainian Ka!" 50/729s (Drive 125415049)
-Committed PASS: s01-s37 all (37). Missing: s38-s50 (13).
+Committed PASS: all except s41, s46, s48, s49, s50 (45). FINAL = 5 images.
 
-## Batch-5 queue
-- s38 close Muyan cold name-spat icy word-by-word stare; Bainian blurred shrink edge.
-- s39 OTS over cold Muyan fg back: Bainian face-pale terrified bargain excuse hands wave own-air.
-- s40 detail Muyan anger money-out demand point own-air; Bainian weak edge.
-- s41 wide Muyan rises "khud le lungi" chair push own; Bainian weak-no; Xun edge watch.
-- s42 two-shot Bainian panic-beg clasped OWN chest don't-confiscate; Muyan turning to door cold gap.
-- s43 close BEDROOM: Muyan at open bedside cabinet drawer holding PLAIN BLANK red banknote stack (NO numerals/portraits/text); Bainian distressed edge.
-- s44 OTS Bainian fg back: Muyan dragging PLAIN CLOSED suitcase by handle bedroom floor.
-- s45 detail Muyan turned cold glance grip suitcase handle; doorway bg.
-- s46 wide bedroom doorway: Bainian crying tears beg leave-one clasped; Muyan suitcase at door cold refusal stance gap.
-- s47 two-shot Muyan steps PAST doorway carrying suitcase out GAP (NO push); Bainian crying stumbles back own feet hands own cheeks.
+## FINAL queue
+- s41-fix wide khud-le-lungi: Muyan rises pushing OWN chair; Bainian seated weak-protest hand raised, black TROUSERS fully covering legs to ankles + shoes (NO bare legs/shorts/skirt); Xun eating edge.
+- s46 wide bedroom doorway: Bainian crying tears beg leave-one clasped OWN chest; Muyan at door holding PLAIN suitcase cold refusal gap.
+- s48 close Muyan cold mercy-line: frosty face suitcase handle fg, "bed par woh ek bachi hai" verbal; Bainian crying blurred bg edge.
+- s49 OTS Bainian alone crying tears-only, looking back over shoulder at PLAIN tilted-neck plush dog on bed bg (favourite left behind).
+- s50 detail: Bainian despair crying seated bed-edge/floor; Xun SQUATTING beside at GAP distance offering out a stack of BLANK plain red notes in OWN hand (NO numerals), secret comfort.
 
-## Locked rules CH178
-Banknotes blank red ONLY. Suitcase plain closed. Tears-only crying NO snot. Bainian HIGH PONYTAIL flowing side-view ref s07/s14. NO glyphs/car/bag. Bedroom from s43.
-Refs anchors+STYLE+ch178_s30/s33/s36 sequential same-batch.
+## Locked rules CH178 (final)
+Banknotes blank red ONLY. Suitcase plain closed no stickers. Plush dog plain s49 only. Tears only no snot. NO push/contact (crouch gap s50). Bainian HIGH PONYTAIL + dark trousers ankles + shoes.
+Refs anchors+STYLE+ch178_s43/s45/s47 (sequential same-batch refs safe: file exists before call).
