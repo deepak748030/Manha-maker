@@ -1004,3 +1004,7 @@ Generated s39-fix, s41-fix, s44–s50 and QA'd against the locked beat map:
 - **s49 PASS**: Xun OTS back-left; Muyan expressionless front-facing centre (long loose black, black blazer/white shirt) + Bainian right profile; blank gate.
 - **s50 PASS**: Xun sheepish palms-up detail, both empty palms up, cheerful helpless grin, mole left cheek.
 **48/50 PASS. s46 held → single regen next turn, then FINAL commit.**
+
+### CH174 FINAL — COMPLETE 50/50 (2026-12-22, committed)
+- **s46-fix PASS**: easing-reassurance wide — Xun palms-open calming centre-left; Muyan (loose black) + Bainian (ponytail, beauty mark) fg right, expressions softening; crowd EXACTLY 6 (3 left + 3 right); bg Wen wheelchair (ash-blond, knotted tie, bead head bowed) + Xinlan SEATED villa steps (auburn curls, pearls, pink cardigan); blank pillars; NO breath puff/glyphs; wet lawn, drizzle easing. (Attempt 1 defects — crowd 5, young Xinlan, puff glyph — all resolved.)
+- **CH174 "Maine Nahi Kiya, Kya Tum Bharosa Karte Ho?" COMPLETE 50/50 PASS.** Map held all 50: zero contact depicted (raised palms/fists in own air, recoils, own-hand/own-chest clutches), Wen wheelchair-seated exactly-one every frame, Xinlan seated at villa steps, crowd exactly 6, blank gate pillars, money/20k/phone verbal-only (no props), wet post-rain easing weather.

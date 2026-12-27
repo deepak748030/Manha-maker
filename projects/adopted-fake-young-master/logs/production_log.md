@@ -263,3 +263,7 @@
 - s39-fix PASS (3rd attempt: Muyan loose + Bainian ponytail restored, crowd exactly 6). s41-fix PASS (crowd exactly 6, thumbs man inside left three). s44 PASS, s45 PASS, s47 PASS, s48 PASS, s49 PASS, s50 PASS.
 - s46 HELD: crowd 5-vs-6 + Xinlan misrendered young/dark + breath-puff glyph. Defective file left UNCOMMITTED; regen next turn then FINAL commit.
 - Batch-6 committed files: s39, s41, s44, s45, s47, s48, s49, s50 + logs. **48/50 PASS.**
+
+## CH174 FINAL — COMPLETE 50/50 PASS (2026-12-22)
+- s46-fix PASS (crowd exactly 6, Xinlan correct seated lock, no puff glyph). All prior holds resolved across batches.
+- **CH174 COMPLETE: 50/50 scenes PASS, committed.**

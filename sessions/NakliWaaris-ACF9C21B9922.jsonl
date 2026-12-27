@@ -412,3 +412,4 @@
 {"parent": "82bc5b3ee509f9ad3342415fd693e7d376fedf08", "note": "CH174 Batch-4: 8 PASS; s21/s31 held; 33/50", "staged": {}}
 {"parent": "6ce051aa9bec7e6c31fcbf3ceae4c5d076015e77", "note": "CH174 Batch-5: 8 PASS; s39/s41 counts held; 41/50", "staged": {}}
 {"parent": "4bec552d555bb8a8242c8105d6737e143686d8a1", "note": "CH174 Batch-6: 8 PASS (s39 3rd attempt, s41-fix, s44,s45,s47,s48,s49,s50); s46 held (crowd/Xinlan/puff); 48/50; s46 defective uncommitted, fix next turn", "staged": {}}
+{"parent": "06b770dfb0821d98da286573e86102124f552d5f", "note": "CH174 FINAL COMPLETE 50/50: s46-fix PASS; CH174 done", "staged": {}}
