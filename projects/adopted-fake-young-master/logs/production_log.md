@@ -330,3 +330,4 @@
 - 2026-12-22 CH177 FINAL: 4/4 PASS — CH177 COMPLETE 50/50 ("Su Wanqing Ko Bimari Hai!").
 - 2026-12-22 CH178 PREP: Drive FULL read (50/729s 125415049), softened map locked, refs verified, scenes folder created.
 - 2026-12-22 CH178 Batch-1: 9/10 PASS (9/50); s09 HELD sweat-glyph -> fix in B2.
+- 2026-12-22 CH178 Batch-2: 9/10 PASS (18/50); s14 HELD hair bun drift -> fix in B3.

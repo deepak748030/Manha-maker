@@ -1173,3 +1173,7 @@ B1 queue: s01 wide 4 silent; s02 two-shot Muyan puzzled/Wanqing milk; s03 close 
 ### CH178 Batch-1 — 9/10 PASS (2026-12-22) → 9/50
 - PASS s01 silent wide 4 (Wanqing hurried milk, Muyan puzzled, Xun low-head, Bainian quiet); s02 two-shot last-milk + puzzled; s03 Muyan grave close + Wanqing edge; s04 OTS tired excuse hand-wave own-air; s05 Wanqing stiff half-rise chair-grip detail; s06 wide departing back doorway + thoughtful Muyan; s07 loan-beg clasped hands OWN chest GAP two-shot (no arm-grab); s08 Xun puzzled close own-bun paused; s10 Bainian proud chin-up detail.
 - HELD s09-fix for B2: tiny sweat-glyph curl beside Bainian cheek (glyph rule) — regen sheepish OTS, NO sweat/symbol marks, NO TV bg.
+
+### CH178 Batch-2 — 9/10 PASS (2026-12-22) → 18/50
+- PASS s09-fix sheepish OTS (NO glyph/TV); s11 wide 3 curious-question (empty Wanqing chair); s12 car-pitch two-shot NO car prop; s13 Xun hatt scoff close hand-wave own-air; s15 refusal detail palm-stop; s16 counter-pitch wide palms-up; s17 dream-warn two-shot finger own-air gap; s18 hmph arms-crossed close; s19 rebuttal OTS thumb own-chest NO banknotes.
+- HELD s14-fix for B3: Bainian hair rendered top-bun (HIGH PONYTAIL lock drift) — regen clasped-plead OTS with clear high ponytail.
