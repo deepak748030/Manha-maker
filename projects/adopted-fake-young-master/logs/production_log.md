@@ -319,3 +319,4 @@
 ## CH176 Batch-4 — 7/10 PASS (31/50) (2026-12-22)
 - PASS s25,s27,s28,s29,s30,s32,s34. HELD s31 (mutual-fall/hood-up). s26 gen-fail, s33 filter-declined — retries Batch-5.
 - 2026-12-22 CH176 Batch-5: 10/10 PASS (s26-retry surrender wide, s31-fix jump-tip hood-down corrected, s33-calm inverted pleading, s35 phone detail, s36 phone wide, s37 invite two-shot, s38 relieved close, s39 Qiming realization OTS, s40 Xinlan complaint detail, s41 sever-logic wide). 41/50.
+- 2026-12-22 CH176 Batch-6: 7/9 PASS (s42 sever follow-up, s43 glass-forgotten, s44 Qiming regret, s45 realization glance, s46 six-turn-to-Wen wide, s47 Xinlan rises, s48 interior 4-booklet tableau). HELD s49 (bare feet), s50 (3/4 booklets). 48/50.

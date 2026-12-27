@@ -1121,3 +1121,9 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 - s40 Xinlan complaint detail: seated steps hand on forehead wincing mid-complaint; Wen blurred bg wheelchair tie visible; Qiming partial edge silhouette.
 - s41 sever-logic wide: Xinlan seated gesturing explaining; Qiming facing attentive vest; Wen slumped wheelchair tie; Muyan + Xun (inverted Bainian drape) behind listening. Exactly 5.
 - Pushed in Batch-5 commit. Remaining: s42–s50 (Batch-6 FINAL).
+
+### CH176 Batch-6 — 7/9 PASS (2026-12-22) → 48/50
+- PASS: s42 sever-logic follow-up detail (Xinlan hand-chest explaining, Qiming stunned vest, Wen bg wheelchair tie); s43 glass-forgotten detail (plain water glass foreground, Xinlan hand half-raised gap, Qiming partial, Wen blurred tie); s44 Qiming guilt/regret close (vest clutch, eyes downcast); s45 Muyan+Xun realization glance (Bainian inverted drape grips); s46 wide six turning to Wen wheelchair (tie, drape ✓); s47 Xinlan abruptly half-rising urgent (hand chest, six people, tie ✓); s48 interior tableau (EXACTLY 4 booklets 1-held+3-table ✓ blank, cups no steam, Bainian inverted behind standing Xun).
+- HELD s49 (v2): whisper OK + 4 booklets foreground OK, but Bainian rendered with BARE FEET (no shoes/socks) — bare-skin lock break.
+- HELD s50 (v1): finale framing OK but only 3 booklets on table (lock = 4).
+- Next turn: s49-fix3 (MANDATORY clause: "both feet in shoes and socks, absolutely NO bare feet/skin") + s50-fix (exactly 4 booklets) → 50/50 COMPLETE.
