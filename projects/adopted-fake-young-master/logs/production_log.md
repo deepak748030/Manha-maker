@@ -297,3 +297,6 @@
 
 ## CH175 Batch-7 — 8/10 PASS (47/50) (2026-12-22)
 - PASS s36-fix, s39-fix, s40-fix, s41-fix, s44, s45, s46, s48. HELD s49 (hands empty). s47 mod-blocked (calm retry next turn). Per-turn limit hit.
+
+## CH175 FINAL — 3/3 PASS — CH175 COMPLETE 50/50 (2026-12-22)
+- PASS s47-calm, s49-fix, s50. CH175 complete 50 files / 9,826,767 B.
