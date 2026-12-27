@@ -991,3 +991,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s42 PASS: Muyan crossed-arms cold sigh sideways vs Bainian ponytail/amber/beauty-mark clasped anxious
 - s43 PASS: close Muyan remembered-anger hardening face
 - 41/50 PASS (45 files)
+
+### CH174 Batch-6 (FINAL set) — 8/9 PASS (2026-12-22, committed)
+Generated s39-fix, s41-fix, s44–s50 and QA'd against the locked beat map:
+- **s39-fix FINAL PASS** (3rd attempt): Xun OTS back-left; Muyan LONG LOOSE black hair; Bainian HIGH PONYTAIL + amber eyes + beauty mark; crowd beyond gate EXACTLY 6 (3 left + 3 right). (Batch-6 attempt 1: Bainian missing + Muyan ponytail; attempt 2 here PASS.)
+- **s41-fix PASS**: Xun centre palms open; sisters backs foreground (Muyan loose black, Bainian ponytail mustard); crowd exactly 6 (3 left incl thumbs man + 3 right); Wen wheelchair + Xinlan seated bg by villa wall; blank pillars.
+- **s44 PASS**: Muyan worried profile large right, pearl stud; Bainian worried bg right; Xun bg left palms-open at blank gate; wet lawn puddles.
+- **s45 PASS**: Muyan fearful close, own hand pressed over own heart, big worried eyes.
+- **s46 HELD**: crowd only 5 (3+2) vs locked 6; Xinlan rendered young dark-haired (wrong — auburn curls/pearls needed); breath-puff glyph at Muyan's mouth. Regen next turn with enumerated 3+3 crowd + Xinlan lock + "no breath puffs/clouds".
+- **s47 PASS**: Qiming in villa doorway bg left (silver hair, charcoal vest over white shirt, walking out); crowd rushing toward villa right (navy man pointing own-air + red tracksuit woman) EMPTY HANDS, no props; blank pillars.
+- **s48 PASS**: Bainian aghast close fg left, pointing own-air; Muyan profile edge; bg Xinlan seated on villa steps (auburn curls, pearls, pink cardigan) + Wen wheelchair ash-blond bowed head, knotted tie visible.
+- **s49 PASS**: Xun OTS back-left; Muyan expressionless front-facing centre (long loose black, black blazer/white shirt) + Bainian right profile; blank gate.
+- **s50 PASS**: Xun sheepish palms-up detail, both empty palms up, cheerful helpless grin, mole left cheek.
+**48/50 PASS. s46 held → single regen next turn, then FINAL commit.**
