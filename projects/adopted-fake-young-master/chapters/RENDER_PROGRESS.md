@@ -1108,3 +1108,16 @@ Generated 4 fixes + s30–s35 (10 calls; 9 success, s24-fix generic fail no-file
 - **HELD s31**: road jump rendered as mutual fall — Xun leaning/falling back HIMSELF with HOOD UP (lock break: hood DOWN always) and Bainian flying off sideways disconnected. Fix: Xun upright leaning back feet just leaving ground hood DOWN; Bainian tipping backward OFF his back still connected (torso falling behind, legs flipping over shoulders, his hand gripping).
 - **s26 generic-failed** (no file) + **s33 filter-declined** (pleading wording) — retry Batch-5 (s33 with gentle comical-miserable wording, no tears/oxygen terms).
 - **31/50 PASS committed.** NEXT Batch-5: s26 + s31-fix + s33-calm + s35 (phone-call detail road), s36 (wide phone surprise), s37 (two-shot invite Wanqing), s38 (relieved close coming), s39 (Qiming realization OTS), s40 (Xinlan complaint detail), s41 (sever-logic wide).
+
+### CH176 Batch-5 — 10/10 PASS (2026-12-22) → 41/50
+- s26 surrender wide retry (gen-fail recovery): Qiming both palms up placating, Xun relaxed hand lowered wide gap, Bainian standing wobbly hand at forehead, Muyan palm-stop lowered. Yard gate blank pillars.
+- s31-fix (held mutual-fall v1 replaced): Xun UPRIGHT leaning back feet just leaving wet ground HOOD DOWN, one hand gripping her leg, other arm balance; Bainian tipping backward OFF his back still connected, torso falling behind, legs flipping over shoulders, ponytail swinging, star arms; Muyan recoils hands raised own-air. Road, exactly 3, no passersby.
+- s33-calm retry (filter-declined v1): inverted Bainian close behind Xun shoulders, legs draped shoes up beside head, torso dangling, upside-down comical pleading face mouth open, arms dangling limp, ponytail to wet ground, Xun hand gripping shin. No tears.
+- s35 phone detail road: Muyan handset to ear listening soft exasperation, blank glow screen no UI; inverted Bainian drape grammar foreground.
+- s36 phone wide: Muyan surprised phone to ear; Bainian inverted waving one hand delighted, other gripping shin; Xun surprised gripping. No passersby.
+- s37 invite two-shot: Muyan lowered phone warm inviting palm gesture to house; Xun pleased; Bainian inverted smiling behind.
+- s38 relieved close: Muyan relieved smile lowering phone; blurred Xun+Bainian silhouette far bg, no detail.
+- s39 Qiming realization OTS: Qiming back vest silhouette staring; Xinlan seated-up groggy rubbing eyes on steps; Wen slumped wheelchair beige blazer + knotted tie.
+- s40 Xinlan complaint detail: seated steps hand on forehead wincing mid-complaint; Wen blurred bg wheelchair tie visible; Qiming partial edge silhouette.
+- s41 sever-logic wide: Xinlan seated gesturing explaining; Qiming facing attentive vest; Wen slumped wheelchair tie; Muyan + Xun (inverted Bainian drape) behind listening. Exactly 5.
+- Pushed in Batch-5 commit. Remaining: s42–s50 (Batch-6 FINAL).
