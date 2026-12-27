@@ -1,3 +1,3 @@
-# CH176 — 24/50 PASS (Batch-3 committed)
-- PASS: s01-s24 all. Bainian: inverted draped b01-21, DOWN standing b22+.
-- NEXT Batch-4: s25 bluff-r2 detail, s26 surrender wide, s27 apology two-shot, s28 closed-briefcase close, s29 departure OTS (Bainian upright piggyback), s30 upright detail, s31 road jump-tip wide, s32 inverted + 2 passersby only, s33 pleading close, s34 shut-up OTS.
+# CH176 — 31/50 PASS (Batch-4 committed)
+- PASS: s01-s25, s27-s30, s32, s34. HELD s31; missing s26 (gen-fail), s33 (filter), s35-s50.
+- NEXT Batch-5: s26-retry surrender wide, s31-fix (hood DOWN upright lean-back tip), s33-calm (comical miserable pleading), s35 phone detail, s36 phone wide, s37 invite two-shot, s38 relieved close, s39 Qiming realization OTS, s40 Xinlan complaint, s41 sever-logic wide.

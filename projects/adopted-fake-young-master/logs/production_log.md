@@ -315,3 +315,6 @@
 
 ## CH176 Batch-3 — 9/9 PASS (24/50) (2026-12-22)
 - PASS s11-fix, s17-s24 (soft mock-menace zero-contact held). No holds.
+
+## CH176 Batch-4 — 7/10 PASS (31/50) (2026-12-22)
+- PASS s25,s27,s28,s29,s30,s32,s34. HELD s31 (mutual-fall/hood-up). s26 gen-fail, s33 filter-declined — retries Batch-5.
