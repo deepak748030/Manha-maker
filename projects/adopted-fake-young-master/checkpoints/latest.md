@@ -36,3 +36,5 @@ CH174 Batch-1 done: 7 PASS; HELD s02/s07 plates + s06 count -> Batch-2 first. 7/
 CH174 Batch-2 done: 10/10 PASS. 17/50 PASS. Next: Batch-3 s18-s27 on approval.
 
 CH174 Batch-3 done: 8 PASS; HELD s21 count + s26 plate -> Batch-4 first. 25/50 PASS.
+
+CH174 Batch-4 done: 8 PASS; HELD s21 count + s31 hair/ponytail -> Batch-5 first. 33/50 PASS.

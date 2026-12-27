@@ -965,3 +965,16 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s26 HELD: crowd exactly 6 pointing own-air + Qiming stiff centre + Wen tie bg correct, BUT small dark PLATE on right pillar — regen Batch-4 plain-pillar
 - s27 PASS: Qiming hurrying mid-stride past villa doorway vest, 2 crowd bg watching stern
 - 25/50 PASS (27 files)
+
+## CH174 Batch-4 (s21+s26 fixes + s28–s35) — 8/10 PASS, 2 HELD
+- s21-fix HELD AGAIN: crowd =5 (left 3 + right 2, third right missing/hidden) vs locked 6 — regen FINAL "count aloud six clearly separated heads, none hidden behind foreground figures"
+- s26-fix PASS: pillars plain (plate gone), crowd exactly 6 pointing own-air, Qiming centre vest, Wen tie bg
+- s28 PASS: Xinlan SEATED steps hand-forehead wilt + Wen slumped wheelchair tie bg (softened ground beat)
+- s29 PASS: OTS Xun back, Muyan black-blazer + Bainian ponytail rushing in calling
+- s30 PASS: detail Muyan anxious question hand-own-chest pearl stud
+- s31 HELD: Xun calm palms-up + crowd exactly 6 + Xinlan seated correct, BUT Bainian fg-left ponytail MISSING (loose brown hair) + Wen bg hair BLACK not ash-blond — regen FINAL strengthened hair clauses
+- s32 PASS: two-shot Muyan crossed-arms suspicious vs Xun palms-up calm
+- s33 PASS: Xun unbothered soft-smile close
+- s34 PASS: OTS Xun, Muyan offended protest hand raised, Bainian ponytail bg clasped
+- s35 PASS: detail Xun both-palms placating own-air
+- 33/50 PASS (35 files)

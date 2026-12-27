@@ -256,3 +256,4 @@
 - CH174 Batch-1: 7/10 PASS; HELD s02+s07 pillar plates, s06 crowd 7-vs-6 — regens lead Batch-2.
 - CH174 Batch-2: 10/10 PASS (all 3 fixes landed). 17/50.
 - CH174 Batch-3: 8/10 PASS; HELD s21 crowd 9-vs-6 + s26 pillar plate — regens lead Batch-4.
+- CH174 Batch-4: 8/10 PASS; HELD s21 crowd 5-vs-6 + s31 Bainian-ponytail/Wen-hair — regens lead Batch-5.
