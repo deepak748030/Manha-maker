@@ -1,9 +1,15 @@
-# CH176 — COMPLETE 50/50 ✅ (next: CH177 PREP)
+# CH177 PREP DONE — Batch-1 next (s01–s10)
 
-Series: NakliWaaris-ACF9C21B9922 | Chapter 176 "Hukou Kaatne Ki Jung!" 50 scenes / 631s (Drive 125415045) — COMPLETE.
-All 50 scenes committed & pushed (FINAL commit after bdbadd5). Next chapter CH177 PREP: Drive FULL read (BeatSync+Narration), softened beat map, ref verify, mkdir chapters/177/scenes.
+Series: NakliWaaris-ACF9C21B9922 | Chapter 177 "Su Wanqing Ko Bimari Hai!" 50 scenes / 613s (Drive 125415047)
+Status: PREP committed. 0/50 rendered. chapters/177/scenes/ created empty.
 
-## Carry-over locks
-- Bainian inverted grammar (still inverted behind Xun at CH176 end): hips across backs of shoulders, legs draped shoes-up beside head, torso dangling behind head knee-level ponytail down, hands gripping shins; shoes+socks always, NEVER bare skin. Gold: chapters/175/scenes/ch175_s25.jpg.
-- Xun hood DOWN, DARK BROWN HOODIE closed + BLACK trousers. Qiming CHARCOAL GREY VEST. Wen BEIGE BLAZER + knotted tie, ONE wheelchair. Muyan loose black NEVER ponytail. Bainian HIGH PONYTAIL. Xinlan auburn curls/pearls/pink cardigan. Wanqing chestnut-copper wavy+bangs sage loungewear.
-- NO text/bubbles/UI/glyphs; blank screens/booklets; no split-panel; no steam/speed-lines. Refs: projects/adopted-fake-young-master/characters/anchors/...
+## Locked map essentials
+- CONTINUES CH176 living room. Bainian set DOWN off-screen before b01; enters b24 hugging plain plush dog. NO inverted carry in CH177.
+- ALL contact beats softened to frozen hovering hands WIDE GAP (b04 hand, b12 hair feint, b15/17/20/23/25 head searches, b27/28/31 points, b32 sofa discipline = Bainian sprawled laughing kicking + Xun mock-chop frozen gap, b38 lightning chop frozen gap).
+- Locations: b01–39 living room; b40–48 Xun bedroom moonlight; b49–50 Muyan next-room moonlight (blanket over ears → sits up at wall). NO crowd.
+- Phone blank glow NO numerals/clock. Book b36 blank cover. Plush dog plain. No steam. Tea-table booklets tidied away (not shown CH177).
+- People counts per scene planned in RENDER_PROGRESS CH177 PREP arc (b01 wide 2 → b24 OTS 4 → b32 two-shot 2 → b46 two-room wide 3 → b49/50 Muyan solo).
+
+## Locks
+Xun hoodie closed BLACK trousers hood DOWN; Muyan loose black NEVER ponytail; Bainian HIGH PONYTAIL mustard hoodie, trousers to ankles, SHOES+SOCKS never bare skin; Wanqing chestnut-copper wavy+bangs sage loungewear.
+Refs: projects/adopted-fake-young-master/characters/anchors/ (su_xun/v01/front.png, su_muyan/v01/close.png, su_bainian/v01/close.png, su_wanqing/v01/close.png, style_anchor_ch136_s44.jpg) + ch176_s48.jpg / ch176_s50.jpg living-room continuity + ch175_s25.jpg identity.
