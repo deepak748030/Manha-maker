@@ -346,3 +346,4 @@
 - 2026-12-22 CH180 PREP: Drive FULL read (50/710s 125415053), softened map locked (blank screens/pages, absent-voice locks, Mei text-lock no anchor), refs verified, scenes folder created.
 - 2026-12-22 CH180 Batch-1: 9/10 PASS (9/50); s04 HELD motion lines by hand -> fix B2.
 - 2026-12-22 CH180 Batch-2: 9/10 PASS (18/50); s04-fix PASS no motion lines, s18 HELD grey tee bg Xun -> fix B3.
+- 2026-12-22 CH180 Batch-3: 7/10 PASS (25/50); s18-fix PASS hoodie fixed; s22/s27 held motion marks, s28 held auburn hair -> fixes B4.

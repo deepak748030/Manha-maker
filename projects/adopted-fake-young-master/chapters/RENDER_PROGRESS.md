@@ -1242,3 +1242,9 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 ### CH180 Batch-2 — 9/10 PASS (2026-12-22) → 18/50
 - PASS s04-fix (frozen wave hand, NO motion lines — FIXED); s11 wide seated-bededge palms-up refute + crossed-arms; s12 most-important finger two-shot; s13 monkey-life palm-OWN-chest close; s14 silence-thought OTS finger-chin (seated bed-edge variant); s15 mutter detail sleeve-fiddle profile; s16 questioning wide palm-up + calm-cover folded hands; s17 faint-smile shrug two-shot; s19 phone-to-ear OTS blank glow concerned.
 - HELD s18-fix for B3: Muyan nodding close ✓ BUT background Xun edge rendered GREY T-SHIRT (lock DARK BROWN HOODIE hood DOWN) — regen hoodie clause on bg figure.
+
+### CH180 Batch-3 — 7/10 PASS (2026-12-22) → 25/50
+- PASS s18-fix (Muyan nodding close + bg Xun DARK BROWN HOODIE fixed); s20 OTS phone-listen blank screen concerned; s21 rest-room wide solo chair + BIG BLANK screen; s23 face-cover own-hands grief tears; s24 OTS slumped back to blank screen; s25 bitter laugh-cry detail; s26 helpless palms-up wide.
+- HELD s22-fix for B4: headshake swoosh/motion curves beside head (NO motion lines rule) — regen frozen defiant head-turn, absolutely no motion curves.
+- HELD s27-fix for B4: small vibration marks at fist — regen clean fist in lap, no emphasis marks.
+- HELD s28-fix for B4: hair rendered auburn-brown wavy + crouched knee pose — regen BLACK/dark long hair seated on chair, hands in own lap, slow headshake realisation.
