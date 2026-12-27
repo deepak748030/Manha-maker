@@ -16,3 +16,5 @@ CH172 Batch-5 done: 9 PASS; s42 HELD (7 vs 6 count) regen final batch. 43/50 PAS
 CH172 FINAL: Batch-6 7/7 PASS (s42+s46 counts fixed, s50 calm retry). CHAPTER 172 COMPLETE 50/50. BeatSync 15E2NGvLXfjg_2qhHZsLbfIbcRf-xXu4K. Next: CH173 prep from Drive.
 
 CH173 PREP done: strictest softened map locked (zero contact, Wen always wheelchair, thunder clouds/glow, 20k verbal, gate blank, crowd 6). Next: Batch-1 s01-s10 on approval.
+
+CH173 Batch-1 done: 10/10 PASS, strictest softened map held. 10/50.

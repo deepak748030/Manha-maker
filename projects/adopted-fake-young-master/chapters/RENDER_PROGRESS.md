@@ -844,3 +844,16 @@ Drive: folder 1yeOLhSRkYLQkNfOu_tw3eR2zpWA4Izsh; BeatSync 1-x9H61evb8h33Ev0twzY0
 Arc: b01–b15 yard gate — Xun "thappad barrage" (SOFTENED: raised-palm frozen gestures only), Wen delusional emperor talk from wheelchair, crowd stunned (6), advice/mock voices, 20k verbal; b16–b20 cold wind, Wen leg-pain slump, clouds arrive; b21–b30 emperor reveal speech (names visuals nahi — expressions only), purpose refused, thunder invocation hand-raised; b31–b35 clouds+lightning glow, Xun swung-arm follow-through frozen → Wen faints SLUMPED IN WHEELCHAIR, light rain begins; b36–b40 crowd dispersing stir, Xinlan+Qiming rush from villa, Xinlan curses bent beside Wen, sky-hand swoon (softened); b41–b50 pant-dust contempt, Qiming rage/jail-threat verbal, Xun shrug truth-speech, crowd re-agitated chant gestures (NO signs/cash).
 STRICTEST SOFTENED MAP (locked): NO slap/punch/kick/hit depicted ANYWHERE — raised palms/fists frozen in OWN air, recoils/flinches, own-hand-own-cheek/shoulder pain clutch. Wen NEVER on ground: seated/slumped in wheelchair all 50 (b09 pressed-down = slumped in chair clutching own cheek; b15 leg = foot resting footrest, slumped pain; b33 faint = side-slump in wheelchair eyes closed; b35 rain = slumped in wheelchair, wet shoulders, gentle fine rain). b05 iron fist = detail insert clenched fist raised own-air. b30/b31 thunder = dark clouds gathering + soft lightning glow in sky + Wen slow raised hand, strikes nobody. b40 puff = Xinlan swoon-collapse seated against villa steps, hand-own-forehead, eyes fluttering shut. 20k/money VERBAL only, NO cash/notes/coins. Gate ABSOLUTELY BLANK always; crowd EXACTLY 6 (enumerated 3+3) beyond gate. ZERO contact all 50.
 Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_xun front, ch172_s49, ch172_s50, ch172_s36, ch165_s34, ch136_s44.
+
+## CH173 Batch-1 (s01–s10) — 10/10 PASS
+- s01 PASS wide: Wen wheelchair speaking grandly hand-gesture, Xun halted opposite metres away, silhouettes beyond blank gate, zero contact
+- s02 PASS Xun raised open palm OWN air frozen shouting, Wen flinching hands-on-armrests in wheelchair, tie visible
+- s03 PASS Wen close-up defiant shout, knuckled armrest grip, tie visible, no symbols
+- s04 PASS OTS over Xun shoulder raised palm fg, Wen leaning back defiant in wheelchair
+- s05 PASS detail insert single clenched fist raised own-air (hoodie cuff), no target/person
+- s06 PASS Wen both OWN hands covering OWN cheeks flinch in wheelchair, Xun raised palm metres away, silhouettes bg
+- s07 PASS exactly 6 stunned beyond blank gate (3+3 enumerated), wooden-shock faces
+- s08 PASS close stunned man through bars + exactly 5 blurred behind (=6)
+- s09 PASS OTS through bars: Wen slumped own-hand-own-cheek pain, Xun raised palm own-air bg
+- s10 PASS detail both hands gripping wheelchair armrests
+- Strictest map held: zero contact, Wen seated wheelchair throughout, gate blank. 10/50.
