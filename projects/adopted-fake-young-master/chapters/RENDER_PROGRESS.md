@@ -910,3 +910,13 @@ Refs verified ls OK: su_wen mirror+close, su_qiming close, qin_xinlan close, su_
 - s47 HELD: tableau staging correct (Xun concluding palm / Qiming stiff vest / Xinlan seated hand-forehead / Wen slumped centre) BUT Wen tie MISSING — regen FINAL
 - Ties FIXED lesson: strengthen clause to "clearly knotted necktie fully visible hanging down his chest" in FINAL regens
 - 43/50 PASS (47 on disk)
+
+## CH173 FINAL Batch-6 (s36+s42+s45+s47 fixes + s48–s50) — 7/7 PASS — CHAPTER 173 COMPLETE 50/50
+- s36-fix PASS: Xun disgust fan own-face, Wen slumped wheelchair with fully visible knotted necktie, exactly 6 silhouettes (3+3 pillars), blank gate
+- s42-fix PASS: Qiming red-face shout point own-air vest, Xinlan seated hand-forehead, gate pillars COMPLETELY PLAIN (no plate)
+- s45-fix PASS: OTS Qiming vest-back, Xun palm-up truth-speech, Wen slumped centre tan necktie clearly visible
+- s47-fix PASS: concluding tableau, Wen slumped centre dark necktie visible, Xinlan seated steps, Qiming stiff vest
+- s48 PASS: exactly 6 beyond blank gate re-agitated chant fists raised own-air hands EMPTY no signs
+- s49 PASS: final tableau rain thinning, Xun arms loose finished, Qiming/Xinlan/Wen still, light tie visible
+- s50 PASS: very wide closing, pale light shaft through thinning clouds, puddles, blank empty gate crowd gone, exactly 4 people
+- CHAPTER 173 COMPLETE 50/50. Strictest map held all 50: zero contact, Wen wheelchair-seated incl faint-in-chair + rain, thunder clouds/glow only b30-31, Xinlan swoon seated softened b40, 20k verbal-only NO cash, gate blank, crowd exactly 6, exactly ONE wheelchair per Wen frame.

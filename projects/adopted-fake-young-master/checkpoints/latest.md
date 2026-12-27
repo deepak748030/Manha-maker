@@ -26,3 +26,5 @@ CH173 Batch-3 done: 9 PASS; s27 HELD duplicate wheelchair regen B4. 29/50 PASS.
 CH173 Batch-4 done: 8 PASS; s36 count HELD + s39 mod-block missing -> Batch-5 first (s39 calm prompt ready). 37/50 PASS.
 
 CH173 Batch-5 done: 6 PASS; HELD s36/s45/s47 (tie) + s42 (plate) -> FINAL batch regens. 43/50 PASS.
+
+CH173 COMPLETE 50/50 FINAL. Next: CH174 PREP (Drive search + BeatSync/Narration read + softened map + ref verify) on approval.
