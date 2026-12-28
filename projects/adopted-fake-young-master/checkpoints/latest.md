@@ -1,4 +1,4 @@
-# CH196 FINAL NEXT — 47/50 (B5 10/10 PASS: s38 irritated close, s39 OTS wont-let-in, s40 phone-grip detail, s41 Tengfei wide + smolder, s42 intrigued medium, s43 suspicious close, s44 fire-notice OTS bigger flames, s45 basin-pour detail + Bainian recoil GAP, s46 forehead-poke GAP wide, s47 Bainian fingers-twist medium GLISTEN. Next FINAL: s48 aggrieved-explain close, s49 OTS eldest-sister warning + reaching GAP, s50 coquette detail head-near-chest GAP cliffhanger = 3 gens. Anchor prefix characters/anchors/.)
+# CH196 COMPLETE 50/50 CLOSE — FINAL PASS: s48 aggrieved-explain close (softer-retry after filter decline, dry skin), s49 OTS eldest-sister warning reaching GAP, s50 coquette detail clear-GAP cliffhanger. Next: CH197 PREP (Drive FULL-reads, 8novel ?3122322 verify, locked map). Anchor prefix characters/anchors/ — analyze refs before gen.
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos, NO bookshelf photos).

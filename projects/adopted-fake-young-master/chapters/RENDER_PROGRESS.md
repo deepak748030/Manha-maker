@@ -1738,3 +1738,7 @@ Next B5: s38–s47 (phone arc → fire → basin → poke GAP → Bainian excuse
 ## CH196 B5 — 47/50 (10/10 PASS)
 PASS: s38–s47 phone arc → Tengfei → fire-notice → basin pour → poke GAP wide → fingers-twist medium. All blank screens, frozen flames, GAP contact held.
 Next FINAL: s48–s50 (3 gens) + any holds.
+
+## CH196 FINAL — 50/50 COMPLETE ✅
+s48 aggrieved close (v1 cheek-speck HOLD; retry filter-declined; softer retry PASS clean dry). s49 OTS warning + reaching GAP PASS. s50 coquette detail (v1 fist-contact HOLD; retry PASS wide GAP). CH196 CLOSED 50/50.
+Next: CH197 PREP.
