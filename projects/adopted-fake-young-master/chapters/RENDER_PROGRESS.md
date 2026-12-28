@@ -1510,3 +1510,6 @@ s30 recoil clutch own hands grimace; s31 wide recoil palm GAP; s32 dark-face fis
 
 ## CH188 B5 COMPLETE — 10/10 PASS (48/50)
 s34-fix squared-off fist GAP own-shoulder (softer wording PASS); s40 denial palms-out head-shake; s41 wide fingertip GAP vs lowered fist straining; s42 both-hands bracing crouch; s43 Qiming dumbfounded close; s44 OTS bent elder fg + Xun finger GAP + Qiming edge; s45 gritted whisper thigh-grip; s46 both-knees cheek-clutch head-bowed; s47 wrist-roll speaking + kneeling defiant; s48 face-up defiant shout close. Next FINAL: s49 + s50 (2 gens).
+
+## CH188 FINAL COMPLETE — 50/50 PASS
+s49 OTS straight both-knees hands-on-thighs dense shock; s50 low kneeling-profile cliffhanger finger-GAP edge. CH188 COMPLETE 50/50 (PREP aa7e087; B1 0d39dc2 9/50; B2 fc0861f 19/50; B3 93fb9fc 29/50; B4-partial e30ed25 38/50 s34 blocked; B5 0e77cba 48/50). Next: CH189 PREP.

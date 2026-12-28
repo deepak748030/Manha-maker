@@ -1,5 +1,5 @@
-# CH188 FINAL NEXT — 48/50 (B5 s34-fix+s40-s48 10/10 PASS; base e30ed25)
-NEXT TURN ORDER (2 gens ONLY): 1) s49 OTS over Xun standing back-head fg -> Wushou straight both-knees hands-on-thighs head-low dense shock. 2) s50 FINAL detail: low detail Wushou kneeling profile both knees floor head raised stunned toward Xun partial edge (standing legs + one finger raised GAP own-air); cliffhanger. ALL frozen GAP; NO text/SFX ("Thud" never)/blur/lines/glyphs/sweat. Then CH188 COMPLETE 50/50 + final commit.
+# CH188 COMPLETE — 50/50 FINAL PASS (s49+s50; base 0e77cba)
+NEXT CHAPTER: CH189 PREP — Drive FULL reads (Chapter_189 folder: Narration + BeatSync + preprod) + 8novel verify (CH188 page next-link ?3122314, verify DIRECT at PREP) + lock beat map in this checkpoint (replace map below) before any generation. Standing locks + ≤10 gens/turn + QA vs map every scene.
 
 Title: "Su Xun Aur Wushou Ka Aamna-Saamna!" (8novel 第188章蘇尋無綬間的交鋒 `?3122313` DIRECT VERIFIED prev ?3122312/next ?3122314; Drive folder `15IHCxKdWuXYwsKQYoLN6V6rT0XDhIygS`; Narration `1cXYABqBZvaDcow0ae2bodbR7oozTPdLD` FULL 7115B; BeatSync `12KNXAe7VgrHPpngi38Xxm2hw6yUsm0dL` FULL 16178B b01-b50 546s; preprod `1JiiLcEiY5o1-a-95ciC3TJGASrF3cbA1` read; beats json `1QtXTa9IWSvIxfQpsY_9tri96rhu2XU_0` NOT read.)
 
