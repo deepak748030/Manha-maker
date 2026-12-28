@@ -1561,3 +1561,6 @@ s50 Antai shocked close + Tengfei partial PASS. s49 OTS-grave+mat BLOCKED x2 thi
 
 ## CH190 FINAL-RETRY3 — s49 PASS → CH190 COMPLETE 50/50 ✅
 s49 medium two-shot Antai+Tengfei grave + elder topknot partial bottom (s37-safe framing after 4 blocks). CH190 done. Next: CH191 PREP.
+
+## CH191 PREP — 0/50
+Title "Aaj Raat Main Tumhara Intezaar Karungi!" 605s. Drive FULL-read (Narration 8089B, BeatSync 17782B, preprod). 8novel ?3122316 VERIFIED. Map locked in checkpoints/latest.md: A entryway stockings-box gag b01-21 → B sofa gaosi-cake+tussle GAP b22-50. Box PLAIN BLANK override; tussle/lean frozen GAP. Next B1 s01-s10.

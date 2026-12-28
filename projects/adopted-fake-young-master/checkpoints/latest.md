@@ -1,81 +1,72 @@
-# CH190 COMPLETE 50/50 — next: CH191 PREP (Drive FULL-read, map lock)
-NEXT TURN ORDER (2 gens): 1) s49 OTS low: fg subordinate back-head partial low -> Antai+Tengfei grave watching bg; still elder resting on plain MAT floor mid eyes-closed (refs [style] only, elder TEXT-only mat wording) 2) s50 FINAL detail: Antai shocked close staring wide eyes mouth open expression only; Tengfei alarmed partial edge (refs [style]). ALL frozen GAP; NO blood/sweat/droplets/text. THEN CH190 COMPLETE 50/50 -> CH191 PREP.
+# CH191 B1 NEXT — 0/50 (PREP base fd23fd6; CH190 COMPLETE 50/50)
 
-Title: "Wu Parivaar Ne Beech Mein Chheen Liya!" (8novel 第190章 被吳家截胡的麻煩 `?3122315` DIRECT VERIFIED prev ?3122314/next ?3122316; Drive folder `1yTF7aLAbcR48kDYC5s9-vDih10n_-I-s`; Narration `1EOnIHjiG6iPYAywtOZp3klL7Rc53Kssc` FULL 6547B; BeatSync `1a5bhbv4NRUaGpn5SxpEpjCYP0tR3KZ-G` FULL 15849B b01-b50 507s; preprod `15e-SZSaoUOhibkFADXkFMDTIjeF681q3` read; beats json `1AwnHazzKSzJVPsHUh9GYyIGAZJ7mXtz5` NOT read.)
+CH191 "Aaj Raat Main Tumhara Intezaar Karungi!" — 605s, 50 beats. Drive folder `Chapter_191` `1GqmHYjRkJ9hsg1yxzmqSCaXU4YnjdXOj`; BeatSync `1z_EX1DJe3I2vZXnELtBjPWkQ4ZdSZXx-` (17782B); Narration `16JRfmUXvrWHPX2nmvYOGFRCWRnmGn8ks` (8089B); preprod `124yPWZf4lMxxPJ3oY7bnJWz_gS4PC9O3`; beats json `1NmIas46jyKpybNfloMRQNoWVp1e1DJYH` NOT read. 8novel `?3122316` VERIFIED 第191章 蘇沐顏："今晚我等你！" (prev `?3122315`, next `?3122317`).
 
-## NEW canon CH190 (TWO parts: Su living room b01-b35 -> Wu basement b36-b50)
-- CONTINUES CH189 end: Wushou fallen STILL floor living room eyes closed (Xun: "sirf behosh"); Ch190 part1 living room silence/Qingxia-Qiming shock/Xun laughs, then six black-clad sunglasses men surge doorway b11+, carry Wushou out on plain stretcher board b18-b20 leader collar-mic report, room empties b21-b25, Xinlan rises b26-b30, Xun DOUBLE-PALM GAP freeze b31-b35 ("Pa! Pa!!" + scream NEVER text/contact). Part2 Wu basement b36-b50: Antai+Tengfei over still body, scold subordinates, wake-check hand GAP above nose b46-b48, Antai shocked close b50.
-- WUSHOU: grey robe still floor WHOLE chapter, eyes closed motionless. OVERRIDE bloody/injured/dead-confirmation: DRY clean skin peaceful still, NO blood/injuries anywhere emphatic x2, basement normal readable lamp light NO darkness blackout.
-- NEW CHARACTERS TEXT-LOCKED (NO anchors, never borrow other refs): WU ANTAI elderly patriarch 65+, slicked-back silver-grey hair, stern narrow eyes heavy furrowed brows, deep charcoal long coat over dark formal suit, tall upright. WU TENGFEI young man late-20s neat black side-part hair bare forehead, calm composed sharp features, dark suit blazer over dark shirt. BLACK-CLAD MEN: burly strong men plain black outfits + black sunglasses blank lenses; leader taller stern jaw short black hair; EXACTLY SIX in group shots s11 (fewer partial in later shots per map). Collar mic tiny plain black square at own collar NO lights/text/UI.
-- CARRY OVERRIDE: men never touch Wushou body — plain flat pale stretcher BOARD blank no straps/text, carriers grip BOARD edges only (own-object hold), elder lies still on board. Move-out frozen stride poses NO motion blur.
-- XINLAN RISE: hand clutching OWN head (own body ok) frozen still, NO sway/vibration lines. SLAP OVERRIDE b31-b35: Xun both palms frozen GAP wide air either side of Xinlan (arm-length empty air), head recoil/scream expression only, NO contact NO alternating-motion wording (completely static statue), "Pa" NEVER text.
-- WAKE-CHECK OVERRIDE b46-b48: hand hovers GAP short above nose wide air NO touch NO shake wording, elder no reaction still.
-- Props: broken whisk pieces STATIC floor living room b01-b35 (from CH189 end); door b11+ angled OPEN frozen still NO burst/motion lines; pot/phone blank if visible; basement concrete walls/pillars/lamps all BLANK.
+TWO parts: **A entryway night b01–b21** (Xun returns laden with bags; Muyan finds blank stockings box; opening/shock/forehead-slap; snatch GAP; Muyan clutches box blushing; "tonight 11pm my room wait" shy line; Xun moral struggle) → **B living-room sofa b22–b50** (giant gaosi cake slab; Qingxia joins; Bainian demands her cake; rank quarrel escalates; sofa tussle FROZEN GAP; Xun cuts cake + foot-near-face joke GAP; Muyan enters stops fight; grudging truce; Bainian tofu/abs lean GAP gag; Muyan icy face finale GAP).
 
-## Locked beat map (shot types per BeatSync b01-b50)
-SET A silence shock:
-s01 wide: still Wushou floor center eyes-closed dry; Xun laughing standing over him; Qingxia+Qiming stunned staring sides. 4.
-s02 medium: Qingxia+Qiming shocked-fear two-shot; Xun laughing partial edge; still elder floor partial bottom. 4 (2 full + 2 partial).
-s03 close: Qingxia numb trembling close mouth half-open whisper face hands clasped own chest. 1.
-s04 OTS over Qingxia back-head fg -> Xun laughing reassuring palm GAP own-air standing; still elder floor bg. 3.
-s05 detail: Qiming relief detail hand patting own chest frozen on own chest eyes-closed exhale face; Qingxia partial edge. 2.
-SET B relief + police + compensation:
-s06 wide: Qiming chest-pat relief beside Qingxia looking down at still elder floor; Xun calm standing other side. 4.
-s07 medium: Qiming+Qingxia two-shot relieved-speaking / worried-down faces. 2.
-s08 close: Qingxia police-worry close brows knit looking down mouth speaking worried. 1.
-s09 OTS over Qingxia shoulder fg -> Xun light-smile reassuring finger GAP own-air; still elder bg floor. 3.
-s10 detail: Xun looking-down-at-elder detail close calm slight-smile finger resting own chin; elder partial floor edge bottom. 2.
-SET C doorway six men:
-s11 wide: doorway angled OPEN frozen; EXACTLY SIX burly black-clad sunglasses men grouped just inside doorway facing room; still elder floor fg. 7.
-s12 medium: leader + one burly man two-shot stern sunglasses intense at doorway. 2.
-s13 close: one black-clad man stern scanning close sunglasses gaze floor-ward. 1.
-s14 OTS over black-clad back-head fg -> leader questioning stern face mid; Xun surprised partial edge opposite. 3.
-s15 detail: leader frowning-thinking detail close brow furrow head tilt hand at own chin. 1.
-SET D Qiming answers + stretcher carry-out:
-s16 wide: Qiming answering palm GAP own-air toward leader; leader listening; still elder floor between. 3.
-s17 medium: leader warning palm raised GAP own-air stern speaking + one man beside. 2.
-s18 close: still Wushou on plain stretcher board floor; two carriers cropped at board sides hands gripping BOARD edges only; eyes-closed dry. 3 (elder full + 2 partial).
-s19 OTS over leader back-head fg -> two men carrying stretcher board frozen stride toward open door bg, elder still on board. 4.
-s20 detail: leader side-profile reporting hand GAP beside own collar mic tiny blank black square, speaking face, door bg. 1.
-SET E emptied room:
-s21 wide: emptied room Xun+Qingxia standing amid static whisk pieces floor; Qiming overwhelmed hand own forehead dazed. 3.
-s22 medium: Qingxia worried-speaking hands clasped own chest + Xun carefree edge. 2.
-s23 close: Xun carefree suppress-laugh close slight smirk eyes aside. 1.
-s24 OTS over Xun shoulder fg -> Qingxia worried face + Qiming stunned beside sofa bg. 3.
-s25 detail: Xun realizing-guess detail close narrowed eyes knowing slight smile tilt. 1.
-SET F Xinlan rises:
-s26 wide: Xinlan rising from floor one hand clutching OWN head other hand supporting own floor frozen, face changing to shock; Xun calm standing across room. 2.
-s27 medium: Xinlan+Xun two-shot Xinlan leaning frozen step shocked finger GAP own-air wide gap; Xun calm. 2.
-s28 close: Xinlan "tum abhi bhi yahan" shocked close wide eyes open mouth. 1.
-s29 OTS over Xinlan back-head fg -> Xun playful-questioning both palms raised GAP own-air wide gap. 2.
-s30 detail: Xun explaining detail close both open palms frozen GAP own-air at own sides puzzled-playful face. 1.
-SET G double-palm GAP freeze:
-s31 wide: Xun both palms frozen GAP wide air either side of recoiling Xinlan (full arm-length empty air both sides), Xinlan leaning back scream face hands raised own-air. 2.
-s32 medium: Xinlan+Xun two-shot palms GAP beside her head wide air, her scream-recoil face. 2.
-s33 close: Xinlan scream close wide eyes open mouth dry cheeks (glisten only). 1.
-s34 OTS over Xun back-head fg -> Xinlan recoiling defensive hands up own-air wide gap pale shock. 2.
-s35 detail: Xun shrug detail both palms up GAP own-air at own shoulders playful; Xinlan recoiling partial edge. 2.
-SET H basement arrival:
-s36 wide: Wu basement lamps readable normal light blank concrete walls; Antai+Tengfei standing over still Wushou ground dry eyes-closed; two black men flanking bg partial. 4.
-s37 medium: Antai+Tengfei two-shot serious looking-down faces; still elder floor partial bottom. 3.
-s38 close: Antai+Tengfei pale consternation close faces looking down. 2.
-s39 OTS over Tengfei shoulder fg -> Antai stern face + still elder floor bg. 3.
-s40 detail: Antai angry-scolding detail close furrowed brows speaking finger raised GAP own-air. 1.
-SET I scolding subordinates:
-s41 wide: Antai center scolding; two black-clad subordinates flanking bowed heads; still elder floor fg. 4.
-s42 medium: Antai finger GAP own-air scolding + bowed subordinate head apologetic two-shot. 2.
-s43 close: subordinate apologizing close bowed head hands clasped own chest explaining. 1.
-s44 OTS over Antai back-head fg -> subordinate placating-explaining hands raised GAP own-air wide gap. 2.
-s45 detail: Tengfei mediating detail close open palm GAP own-air soothing gesture calm face slight head-tilt. 1.
-SET J wake-check shock:
-s46 wide: basement subordinate kneeling beside still elder hand hovering GAP short above nose wide air NO touch; Tengfei standing watching. 3.
-s47 medium: subordinate hand GAP frozen above elder face + Tengfei grave watching; elder eyes-closed still no reaction. 3.
-s48 close: subordinate shocked-realization close hand GAP frozen mid-air at own side wide eyes pale face. 1.
-s49 OTS over subordinate back-head fg low -> Antai+Tengfei grave watching bg; still elder floor mid. 4.
-FINAL s50 detail: Antai shocked close staring eyes wide mouth open expression only; Tengfei alarmed partial edge. 2.
+## CANON LOCKS CH191
+- Cast: XUN (anchor su_xun/v01/front.png; black hoodie+black trousers NEVER jeans), SU MUYAN eldest sister (anchor `characters/anchors/su_muyan/v01/close.png`, mature graceful), SU QINGXIA (anchor su_qingxia/v01/close.png; PLAIN SOLID white, jet-black straight center-part BARE forehead NO bangs), SU BAINIAN fifth sister (anchor `characters/anchors/su_bainian/v01/close.png`: chestnut HIGH PONYTAIL + bangs, amber eyes, mustard-yellow hoodie, youthful round face).
+- Stockings gag OVERRIDE: box PLAIN COMPLETELY BLANK (NO printed picture/text/letters — overrides BeatSync "printed picture"). Item = folded plain sheer fabric garment piece, modest presentation only, NEVER worn/never on any body, held flat in Muyan's own palms or inside open blank box. Muyan clutching box to own chest = own-object hold OK. Cheeks SLIGHTLY RED blush OK Muyan shy beats only; everyone else bone-dry.
+- Xun forehead-slap = own palm flat frozen on OWN forehead, regret face (self-contact OK). Xun snatch reach = hand frozen STOPPED SHORT, WIDE AIR GAP to box/item, never touches.
+- Gaosi cake: huge rectangular layered slab PLAIN BLANK on tea table, cut pieces static; Xun holds OWN chunk; knife in Xun hand at slab edge, frozen static cut pose. NO steam.
+- Sofa tussle = FROZEN GAP: Qingxia + Bainian on sofa cushions in mid-tussle statue poses, fists/hands frozen in OWN AIR with wide gaps, NOBODY touching/pinning anybody. One foot frozen in air near Xun's face with clear GAP (b36–b37 joke). Bainian collar slightly askew, modest plain clothing fully intact; Xun offer-to-pull hand frozen GAP in own air (b37–b38).
+- Bainian lean gag GAP override: shoulder/head stopped SHORT of Xun, small hand hovering GAP above his stomach, NO contact anywhere (b45–b49). Muyan icy face INCHES from Bainian = close faces with clear GAP, zero touch (b49–b50).
+- Night warm lamp light; layered-depth blank surfaces entryway/living room (blank door, blank wall panels, plain pillars, sofa cushions blank). NO text anywhere.
+- Universal: NO text/bubbles/SFX ("Pa" never text); CONTACT=GAP (own-body/own-object holds OK); exactly 2 arms/2 hands counted; frozen statue poses; NO sweat/tear drops (glisten/blush only per above); NO breath puffs/motion lines.
 
-## Universal + character locks
-NO text/letters/numerals/bubbles/SFX ("Pa"/"Dong"/"Dhadd" NEVER)/signs/UI; phone/pot/mic/board/walls/all surfaces BLANK; single full-bleed 16:9 frame layered blank-surface depth; CONTACT=GAP everywhere (carriers hold BOARD only; wake-check/slap/refuse palms hover SHORT wide gap; own-body holds chest-pat/head-clutch/chin-rest/clasped own hands ok); NO BLOOD/gore/injuries ANYWHERE emphatic (basement body DRY peaceful); NO faceless fronts (fg REAL back-of-head hair); NO sweat; NO tear drops (glisten only) BONE-DRY cheeks emphatic; NO sigh/breath puffs; NO motion blur/swoosh/vibration/sway/shake/crack/shatter/glyphs/vein; frozen statue poses all action beats; exactly 2 arms/2 hands QA-counted (partials counted at edges); <=10 gens/turn incl retries; moderation-block -> hold next batch retry softer depth-separated wording; shoe/leg GAP scenes use "several metres BEHIND, wide empty floor" depth wording NEVER shoe-above-face (CH189 s46/s49 lesson, may apply if needed); QA vs map every scene; git add -f; HEAD verify before gen; push -c http.postBuffer.
-XUN spiky mole dark-brown hoodie hood DOWN BLACK trousers NEVER jeans (hand-only/torso crops preferred for partials). QIMING silver+white goatee charcoal vest. QINGXIA plain SOLID white/black NO blazer/jewelry JET-BLACK straight center-part BARE forehead NO bangs, anchor close FIRST in her frames. XINLAN auburn curls pearls pink cardigan (anchor close). WUSHOU grey robe long white hair/beard still floor (legacy ref). ANTAI/TENGFEI/black-men TEXT-LOCKED no anchors (see canon above) — never use other character refs for them.
-Anchors: characters/anchors/style_anchor_ch136_s44.jpg; su_xun/v01/front.png; su_qiming/v01/close.png; su_qingxia/v01/close.png; qin_xinlan/v01/close.png; wushou_face_ch132_s09.jpg.
-Batch order: B1 s01-s10 / B2 s11-s20 / B3 s21-s30 / B4 s31-s40 / B5 s41-s48 / FINAL s49+s50 (2 gens).
+## LOCKED MAP s01–s50 (shot cycle wide/medium/close/OTS/detail)
+A ENTRYWAY:
+- s01 wide: small house entryway night, Xun returning laden with many shopping bags both hands gripping bag handles, Muyan reaching taking bags GAP, warm lamp.
+- s02 medium two-shot: Muyan helpless expression holding bags, Xun sheepish shrug palms up own air.
+- s03 close: Xun defiant retort face, one hand counting on own fingers gesture own air.
+- s04 OTS: over Xun shoulder back-head fg → Muyan pulling PLAIN BLANK box from bag holding it up, curious face.
+- s05 detail: Muyan hands holding plain blank box tilting toward Xun, Xun tight nervous face edge.
+- s06 wide: Muyan holding box, Xun forced big smile hands clasped own chest, entryway.
+- s07 medium: Xun explaining smile, one palm raised own air gesture, Muyan listening holding box.
+- s08 close: Muyan moved touched expression, both hands cradling blank box at chest height.
+- s09 OTS: over Muyan shoulder → Xun palm raised halt gesture GAP wide, urgent face, box still closed in her hands.
+- s10 detail: Muyan hands opening plain blank box lid, folded plain fabric garment visible inside, excited face partial top.
+- s11 wide: Muyan spreading folded fabric piece flat in own palms, smile frozen stunned; Xun palm flat on OWN forehead regret (self) mid-stride back.
+- s12 medium: Xun sheepish grin palm-out stop gesture GAP, other hand offering GAP toward box direction; Muyan clutching box to own chest.
+- s13 close: Muyan turned half-sideways protectively clutching blank box to chest, Xun stunned blank stare in own air hands.
+- s14 OTS: over Xun shoulder → Muyan deep-thought face clutching box, eyes down thinking, cheeks neutral.
+- s15 detail: close Muyan thoughtful face + plain box cradled in palms, Xun partial blurred edge stunned.
+- s16 wide: doorway night, Muyan turning away carrying bags pile walking-pose frozen, Xun frozen statue in doorway light, conflicted face.
+- s17 medium: Muyan half-turned back glancing over shoulder asking, Xun nodding freeze head-tilt.
+- s18 close: Xun frantic both-palms-out stop gesture own air, head-shake frozen blur-free, panicked denial face.
+- s19 OTS: over Muyan shoulder back-head fg → Xun baffled questioning face, palms up shrug own air.
+- s20 detail: Muyan hands placing fabric back into plain box, light blush shy downward face, Xun partial stunned edge.
+- s21 wide: entryway, Muyan walking away carrying all bags back-turned, Xun frozen alone in doorway light torn expression, hands limp.
+B LIVING ROOM SOFA:
+- s22 medium: living room sofa, Xun seated on sofa holding own gaosi chunk piece eating, huge blank layered slab on tea table, knife resting slab edge.
+- s23 close: sofa side, Qingxia settling seated beside Xun tasting own small piece, calm content face.
+- s24 OTS: over sofa back → Bainian head popping from doorway gap excited hand raised own air calling.
+- s25 detail: Xun seated pointing ONE finger GAP toward slab on table, calm flat face, Bainian hands-on-waist edge.
+- s26 wide: Bainian standing frozen smile staring at slab incredulous, hands half-raised own air; Xun+Qingxia seated sofa.
+- s27 medium: Bainian stomping-foot frozen pose arms crossed defiant, demanding face; Xun shrug seated.
+- s28 close: Qingxia seated turning head weary scolding face toward Bainian, one palm up own air restraint.
+- s29 OTS: over Bainian shoulder fg ponytail → Qingxia standing half-risen annoyed face hands on own hips.
+- s30 detail: Bainian close smug dismissive chin-up face, one hand flicking gesture own air.
+- s31 wide: sofa tussle FREEZE — Qingxia leaning over sofa arm toward Bainian, Bainian recoiling on cushions, both fists frozen own air WIDE GAPS, Xun seated side cutting cake static knife.
+- s32 medium: tussle freeze closer — Qingxia jabbing finger GAP toward Bainian face direction, Bainian leaning back hands up defensive own air.
+- s33 close: Qingxia furious shouting face close-up, fist frozen own air shoulder height, Bainian partial edge recoiling.
+- s34 OTS: over Qingxia shoulder → Bainian glaring defiant hands raised ready own air, crushed cushion between them.
+- s35 detail: hands/fists of both girls frozen mid-air over sofa cushions WIDE GAPS apart, no contact, Xun knife+slab bg static.
+- s36 wide: full sofa scene — tussle freeze bg, Xun seated fg cutting slab pieces knife frozen static, dry-mild speaking face, one foot frozen in air near his face GAP clear.
+- s37 medium: Xun seated turning toward Bainian, one palm raised offering gesture frozen GAP own air, worried helpful face.
+- s38 close: Bainian urgent pleading face hands clasped own chest, collar slightly askew modest.
+- s39 OTS: over tussle girls shoulder backs fg → MUYAN entering from doorway glaring fury, hand on own hip, other palm up stop GAP.
+- s40 medium: Bainian pointing finger GAP toward Qingxia complaining teary-glisten eyes (NO drops), Qingxia defensive palms up own air.
+- s41 wide: Qingxia explaining earnest face both palms up own air wide, Bainian arms crossed sulky, Muyan standing arms-folded watching stern.
+- s42 medium: Muyan commanding stop palm raised GAP, both girls frozen halted apart on sofa looking at her grudging.
+- s43 close: Bainian muttering pout face looking away, Qingxia glare edge partial.
+- s44 OTS: over Bainian back fg → Qingxia exasperated scolding face hands gesturing own air.
+- s45 detail: Xun standing beside sofa lifting Bainian's small hand... OVERRIDE: Bainian hand frozen hovering GAP above Xun stomach area, his hand raised GAP near it no touch, both faces mild awkward.
+- s46 wide: Bainian chin-up defiant accusing face beside seated Xun, her hand frozen GAP pointing at own collar direction.
+- s47 medium: Bainian finger jabbing gesture GAP toward Xun chest direction, Xun shocked wide-eyes hands up own air.
+- s48 close: Xun incredulous shocked face mouth open, both palms up own air; Bainian smug partial edge.
+- s49 OTS: over Xun shoulder back-head fg → Bainian leaning pose stopped SHORT toward his shoulder GAP, smug sly face, Muyan cold face appearing close beside GAP.
+- s50 detail: Bainian twisting around terrified wide eyes facing MUYAN icy cold face INCHES away GAP zero touch, Xun partial edge frozen.
+
+## BATCH PLAN
+B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries as needed. ≤10 gens/turn; QA read_file every scene vs this map; git add -f; HEAD verify before gen.
