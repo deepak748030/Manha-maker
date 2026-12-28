@@ -374,3 +374,4 @@
 - 2026-12-22 CH183 B5: 9/10 PASS (s29-fix entryway-3 resolved, s36-s37/s39-s44 stay-vote+celebration), s38 held Qingxia blazer-wardrobe -> 43/50.
 - 2026-12-22 CH183 FINAL: 7/7 PASS (s38-fix wardrobe resolved, s49 steam-fix regenerated) -> CH183 COMPLETE 50/50.
 - 2026-12-22 CH184 PREP: Drive FULL read + 8novel ?3122309 DIRECT verified, title "Su Qingxia Ne Ghar Mein Jagah Paa Li!" 50/546s, GAP map locked, refs verified, scenes dir created.
+- 2026-12-22 CH184 B1: 9/10 PASS (s01-s05,s07-s10 rules/tears arc), s06 held vibration-lines -> 9/50.
