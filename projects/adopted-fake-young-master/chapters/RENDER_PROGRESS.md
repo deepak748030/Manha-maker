@@ -1295,3 +1295,6 @@ Count: 8/50 committed PASS.
 
 ## CH181 Batch-2 — 10/10 PASS (2026-12-22)
 s04-fix SOLO bitter laugh (no foreground figure) PASS; s10-fix plain black sleeve+white cuff hand-lift PASS; s11 press hall wide empty stage blank backdrop crowd BACKS camera screens blank PASS (tiny blank wall rectangles only, no text); s12 two reporters backs blank notebooks/phones PASS; s13 Qingxia stage entrance plain dress spotlights cameras blank PASS; s14 OTS Qingxia shoulder over crowd backs PASS; s15 signature smile plain mic hands podium PASS; s16 wide stage denial podium blank backdrop PASS; s17 two execs front-row stunned blank papers PASS; s18 exec suppressed fury gripping blank papers PASS. Count 18/50.
+
+## CH181 Batch-3 — 10/10 PASS (2026-12-22)
+s19 exec half-risen phone-to-ear blank screen papers blank boss absent PASS; s20 podium mic + steady hands detail PASS; s21 commotion wide crowd backs fists raised Qingxia distant unfazed PASS; s22 hecklers backs-only arms raised blank phone PASS; s23 Qingxia unmoved close raised hands blurred bottom PASS; s24 OTS heckler back fist to stage PASS; s25 exec urgent point own-air GAP blank papers PASS; s26 execs panic wide papers blank falling Qingxia tiny bg PASS; s27 reporter back writing BLANK notebook camera blank PASS; s28 Qingxia resolute haggard close mic PASS. Count 28/50.
