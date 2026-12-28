@@ -1,5 +1,5 @@
-# CH188 B2 NEXT — 9/50 (B1 partial s01-s09 PASS first-try modulo s02 moderation-block retry; s10 deferred cap; base aa7e087 PREP)
-NEXT TURN ORDER (10 gens): 1) s10 (Wushou stunned-again detail close) 2) B2 s11-s19 map below. NOTE moderation: s02 v1 blocked on benign prompt; use calm standing/seated portrait wording, avoid leaning-toward/physical-proximity phrasing in Wushou-Xun frames.
+# CH188 B3 NEXT — 19/50 (B2 s10+s11-s19 10/10 PASS; base 0d39dc2)
+NEXT TURN ORDER (10 gens): 1) s20 (Xun smug concluding detail close) 2) B3 s21-s29 map below — COMBAT GAP begins: fists frozen beside OWN shoulder wide air gap, NEVER strike/punch-at wording; calm squared-off portraits. Then B4 s30-s39, B5 s40-s49, FINAL s50 solo.
 
 Title: "Su Xun Aur Wushou Ka Aamna-Saamna!" (8novel 第188章蘇尋無綬間的交鋒 `?3122313` DIRECT VERIFIED prev ?3122312/next ?3122314; Drive folder `15IHCxKdWuXYwsKQYoLN6V6rT0XDhIygS`; Narration `1cXYABqBZvaDcow0ae2bodbR7oozTPdLD` FULL 7115B; BeatSync `12KNXAe7VgrHPpngi38Xxm2hw6yUsm0dL` FULL 16178B b01-b50 546s; preprod `1JiiLcEiY5o1-a-95ciC3TJGASrF3cbA1` read; beats json `1QtXTa9IWSvIxfQpsY_9tri96rhu2XU_0` NOT read.)
 

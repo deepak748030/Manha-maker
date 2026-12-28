@@ -1498,3 +1498,6 @@ Title "Su Xun Aur Wushou Ka Aamna-Saamna!" Drive folder 15IHCxKdWuXYwsKQYoLN6V6r
 
 ## CH188 B1 PARTIAL — 9 PASS (9/50), s10 deferred (10-gen cap; s02 v1 moderation-block, retry PASS)
 PASS: s01 wide turning recognition; s02 stunned realization (retry); s03 awed close; s04 OTS Qiming bewildered; s05 stern palm GAP + whisk; s06 polite-smile wide trio; s07 frozen smile; s08 earnest intro; s09 OTS Xun flat unimpressed. Next: s10 + s11-s19.
+
+## CH188 B2 COMPLETE — 10/10 PASS (19/50)
+s10 stunned-again close; s11 beard-stroke argue/seated; s12 indignant lecture index-up; s13 Xun cheeky grin seated; s14 OTS bulging-eye choked; s15 forced-laugh beard-stroke; s16 Xun standing laughing vs wary elder; s17 uncomfortable faltering; s18 deductive index-up close; s19 OTS silent stunned. Next B3: s20 + s21-s29 (fists GAP squared-off + two-finger block begins).
