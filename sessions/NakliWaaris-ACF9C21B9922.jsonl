@@ -609,3 +609,4 @@
 {"parent": "8faa220d24bf3243a5f663a63711c17a7127fbfe", "note": "CH200 PREP 0/50: Drive full-reads done, 8novel ?3122325 verified, locked narration-order map s01-s50 written. Next B1 s01-s10.", "staged": {}}
 {"parent": "6bdba6564647647ce1669589683ca7ed4668e7e6", "note": "CH200 B1 10/50 10/10 clean PASS midnight bedroom GAP staging. Next B2: s11-s20.", "staged": {}}
 {"parent": "8d3768a6df471cd099ee450a808e11307a9bdc7e", "note": "CH200 B2 17/50 7 PASS; HOLD s12r+s16r dup-lamp, s13r eye-droplets rm'd. Next B3: retries lead + s21-s27.", "staged": {}}
+{"parent": "d6bfbf3064e131929ebb1dc5548938a51f95df81", "note": "CH200 B3 25/50 8 PASS; s12r/s13r/s16r retries clean. HOLD s25r sparkle-earring + s27r blush rm'd. Next B4: retries lead + s28-s35.", "staged": {}}

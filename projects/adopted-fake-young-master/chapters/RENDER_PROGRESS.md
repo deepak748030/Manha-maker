@@ -1869,3 +1869,8 @@ Next B2: s11-s20.
 PASS: s11, s14, s15, s17, s18, s19, s20.
 HOLD/rm: s12 (duplicate lamp), s13 (eye droplets), s16 (duplicate lamp).
 Next B3: LEAD s12r+s13r+s16r (exactly-one-lamp + 3/4 dry-eye locks) + s21-s27.
+
+## CH200 B3 — 25/50 (8 PASS, 2 HOLD)
+PASS: s12r, s13r, s16r (all retries clean), s21, s22, s23, s24, s26.
+HOLD/rm: s25 (star-sparkle earring), s27 (blush cheek discs).
+Next B4: LEAD s25r+s27r + s28-s35.
