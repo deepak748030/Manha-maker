@@ -384,3 +384,4 @@
 - CH185 B1: 7/10 PASS committed (s01,s02,s03,s05,s06,s09,s10) -> 7/50. Held s04 Muyan trousers/U-sofa, s07 sigh-puff glyph, s08 Bainian black-hair drift + Qingxia earring -> B2 fixes.
 - CH185 B2: 8/10 PASS committed (s04-fix,s07-fix,s08-fix,s13-s17) -> 15/50. Held s11 hands-on-plate GAP fail + s12 vibration marks -> B3 fixes (plate on table hover; NO tremble marks emphatic).
 - CH185 B3: 9/9 PASS committed (s11-fix,s12-fix,s18-s24) -> 24/50. s25 NOT generated (turn limit) -> B4 first + s26-s34.
+- CH185 B4: 6/10 PASS committed (s25,s26,s27,s29,s30,s31) -> 30/50. Held s28 third-hand arms violation, s32/s33 streaming tears, s34 fg malformed/ponytail-look -> B5 fixes.

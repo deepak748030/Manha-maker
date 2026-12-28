@@ -495,3 +495,4 @@
 {"parent": "d822efd8a5ab4eaf9c6e6ce68339c5d225990cf4", "note": "CH185 B1: 7/10 PASS s01-s03,s05,s06,s09,s10 -> 7/50. Held s04 Muyan trousers/U-sofa, s07 sigh-puff glyph, s08 Bainian black-hair+Qingxia earring. Next B2: s04-fix,s07-fix,s08-fix,s11-s17.", "staged": {}}
 {"parent": "3643cd4ff8f9179416e25ade64e085850372f13c", "note": "CH185 B2: 8/10 PASS (s04/s07/s08 fixes + s13-s17) -> 15/50. Held s11 hands-on-plate + s12 vibration marks. Next B3: s11-fix,s12-fix,s18-s25.", "staged": {}}
 {"parent": "e94de7c83ce8ebbcd08eaa8f27370258bfe1fc75", "note": "CH185 B3: 9/9 PASS (s11-fix,s12-fix,s18-s24) -> 24/50; s25 pending (turn limit, failed attempt counted). Next B4: s25 + s26-s34.", "staged": {}}
+{"parent": "afd8d7db9670e67dc1ce2f12bf20765dc000eee9", "note": "CH185 B4: 6/10 PASS s25-s27,s29-s31 -> 30/50. Held s28 third-hand, s32/s33 streaming tears, s34 fg malformed. Next B5: s28/s32/s33/s34 fixes + s35-s40.", "staged": {}}
