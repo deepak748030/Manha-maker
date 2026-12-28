@@ -489,3 +489,4 @@
 - CH198 B4 29/50 (7/10 PASS; HOLD s21 glyph, s30 claw hands, s32 GAP staging). Next B5 retries lead + s33-s39.
 - CH198 B5 37/50 (8/10 PASS; HOLD s33 eye sparkles, s36 wall switch). Next B6 retries lead + s40-s47.
 - CH198 B6 47/50 (10/10 PASS clean; no HOLDs). Next FINAL s48-s50 CLOSE.
+- CH198 COMPLETE 50/50 CLOSE (FINAL s48-s50 PASS; red-booklets cliffhanger). Next CH199 PREP.

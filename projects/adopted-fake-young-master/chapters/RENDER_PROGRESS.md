@@ -1815,3 +1815,8 @@ Next B6: LEAD s33r+s36r + s40-s47.
 PASS: s33r, s36r, s40-s47.
 HOLD/rm: none.
 Next FINAL: s48-s50 CLOSE.
+
+## CH198 COMPLETE — 50/50 CLOSE
+FINAL PASS: s48, s49, s50 (two plain red booklets cliffhanger).
+HOLD/rm: none outstanding.
+Next: CH199 PREP.
