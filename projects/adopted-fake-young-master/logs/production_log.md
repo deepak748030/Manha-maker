@@ -368,3 +368,4 @@
 - 2026-12-22 CH182 FINAL: 8/8 PASS (s39/s40/s45/s46 auburn-canon fixes + s47-s50) -> CH182 COMPLETE 50/50.
 - 2026-12-22 CH183 PREP: Drive FULL read (50/708s 8novel 32404/?3122308 "Su Muyan: Uska Karz Main Chukaungi!", direct source fetch VERIFIED); softened GAP map locked (no grab/slap/ear-drag/shove/carry/lean/head-pat/hand-hold contact); refs verified; mkdir chapters/183/scenes; NO images.
 - 2026-12-22 CH183 B1: 7/10 PASS (s03-s05,s07-s10) committed; HELD s01/s02/s06 GAP-contact drifts (hand-on-chest / arm-grip / arm-around-waist) -> B2 fixes head -> 7/50.
+- 2026-12-22 CH183 B2: 8/10 PASS (s01/s02/s06 GAP fixes RESOLVED, s11-s13, s16, s17) committed; HELD s14 faceless-Muyan + s15 Qingxia-pattern -> B3 fixes -> 15/50.
