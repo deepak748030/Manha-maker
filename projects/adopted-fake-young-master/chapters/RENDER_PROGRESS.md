@@ -2036,3 +2036,7 @@ Next FINAL: s31r + s41-s49.
 ## CH204 FINAL — 49/50 (10 PASS, 0 HOLD)
 PASS: s31r, s41, s42, s43, s44, s45, s46, s47, s48, s49.
 Next CLOSE: s50 cliffhanger.
+
+## CH204 CLOSE — 50/50 COMPLETE (1 PASS, 0 HOLD)
+PASS: s50 cliffhanger (crouch hover-GAP freeze, head peeking quilt, cat awake).
+CH204 COMPLETE 50/50. Next CH205 PREP.

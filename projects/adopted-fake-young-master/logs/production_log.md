@@ -537,3 +537,4 @@
 - CH204 B3 30/50 (10 PASS clean sweep; floor negotiation + GAP separation). Next B4 s31-s40.
 - CH204 B4 39/50 (9 PASS; s31 HOLD pink-cheek rm'd, retry leads FINAL). Next FINAL s31r+s41-s49.
 - CH204 FINAL 49/50 (10 PASS clean sweep incl s31r retry). Next CLOSE s50.
+- CH204 CLOSE 50/50 COMPLETE (s50 cliffhanger PASS). Next CH205 PREP.
