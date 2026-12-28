@@ -1688,3 +1688,8 @@ Next B1: s01-s10.
 PASS: s02 anxious medium, s03 earnest close, s04 OTS Xinlan weak, s05 snap detail, s06 wide stubborn Xinlan + Wen window bg, s07 lecture medium, s08 accusing close, s09 shush-glance toward Wen OTS, s10 teeth-grit madman detail.
 HOLD (removed): s01 Xinrou in blazer suit + bun with pearl ornament — wardrobe/hairstyle lock fail. B2 retry emphatic plain sweater + low ponytail.
 Next B2: s01 retry + s11-s19 (10 gens).
+
+## CH195 B2 — 18/50 (9/10 PASS)
+PASS: s01r silent wide (plain sweater + low ponytail fixed), s11 quarrel trio wide, s12 wide-eyed shock medium, s13 not-serious close, s14 OTS recovers-question, s16 helpless-ideal wide, s17 designer-dream medium hand-on-chest, s18 righteous close, s19 OTS grave-listening.
+HOLD (removed): s15 bg bookshelf with tiny portrait photos in frames (blank-surfaces lock). B3 retry: NO photos/portraits/bookshelf, blank frame only.
+Next B3: s15 retry + s20-s28 (10 gens).

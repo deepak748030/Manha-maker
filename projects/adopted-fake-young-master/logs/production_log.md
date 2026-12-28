@@ -461,3 +461,4 @@
 - CH194 FINAL 50/50 COMPLETE (s47-s50 pass; s49 ponytail retry fixed). Next: CH195 PREP.
 - CH195 PREP 0/50 (Drive FULL reads, 8novel ?3122320 verified, locked map). Next B1 s01-s10.
 - CH195 B1 9/50 (9/10 PASS; HOLD s01 Xinrou blazer+bun). Next B2: s01 retry + s11-s19.
+- CH195 B2 18/50 (9/10 PASS, s01r fixed; HOLD s15 portrait-photos bg). Next B3: s15 retry + s20-s28.
