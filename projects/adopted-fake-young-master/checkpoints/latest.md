@@ -1,4 +1,4 @@
-# CH198 B2 NEXT — 9/50 (B1 9/10 PASS: s01 tableau wide, s02 confession medium, s03 nervous close, s04 calm OTS, s05 puzzled detail, s07 heart-tremble medium, s08 refusal close, s09 by-what-right OTS, s10 startled mop detail. HOLD rm: s06 sigh-puff swirl glyph. B2 LEAD retry s06r then s11-s19. Anchor prefix characters/anchors/.)
+# CH198 B2 NEXT — 8/50 (B1-REDO corrected CH178-180 look 8/10 PASS: s01 tableau wide, s02 confession medium, s03 nervous close, s05 puzzled detail, s07 heart-tremble medium, s08 refusal close, s09 by-what-right OTS, s10 startled mop detail. HOLD rm: s04 Muyan feet bare-merge into black patch, s06 droplet streaks on Wanqing cheek. B2 LEAD retries s04r+s06r then s11-s19. Anchor prefix characters/anchors/.)
 
 ## CH198 LOCKED MAP s01-s50 (setting: Xun's apartment living room CONTINUES CH197 end — sofa tableau, wet carpet now being finished by mopping Bainian, basin. BeatSync segment labels (villa/flashback/lamplight) IGNORED, present-tense staging only.)
 - s01 wide: three-shot tableau continues — Wanqing facing Muyan on sofa, Xun pinned beside rigid; Wanqing realizes big sister spoke bluntly, had meant to circle around; Bainian mopping bg.
@@ -55,8 +55,13 @@
 ## UNIVERSAL LOCKS
 16:9 FULL-BLEED single frame, NO text anywhere, ALL surfaces/frames/pages/screens BLANK, NO clock, NO split-panel. Frozen statues, NO motion blur/ghosting/double-heads/glyphs/vein marks/sigh puffs/breath vapor/steam/glow FX. Skin COMPLETELY BONE-DRY matte — NO sweat/tear drops/white droplets/white dots ON ANYONE; tears = GLISTEN inside eyes ONLY, cheeks bone-dry emphatic. Exactly 2 arms/2 hands COUNTED per person, five fingers. CONTACT = GAP (own-body/own-object OK: mop, basin, folded hands, booklets held in own hands). Layered-depth blank backgrounds (sofa, cream walls, one EMPTY blank frame, window light; NO wall switches/fixtures with marks). Wet patch dull black/grey only, NO embers/glow. Red booklets plain blank covers+pages, NO gold text/emblem (dialogue-level "marriage certificates" only via blank red books).
 
-## CHARACTER LOCKS
-XUN: spiky black hair, mole below LEFT cheek, plain light-grey crew-neck T-shirt ONLY (NEVER jacket/cardigan/shirtless) + dark trousers. BAINIAN: chestnut HIGH PONYTAIL+bangs, amber eyes, mustard hoodie + dark trousers. MUYAN: VERY LONG dark flowing hair, MODEST plain cream-beige long-sleeve top/dress, FULL SLEEVES covering forearms completely to wrists (NEVER burgundy/blazer/V-neck). WANQING: neat dark hair PULLED BACK INTO LOW BUN, plain beige-cream modest long-sleeve dress FULL sleeves to wrists. STYLE anchor style_anchor_ch136_s44.jpg. Refs prefix characters/anchors/… (su_xun/v01/front.png, su_muyan/v01/close.png, su_bainian/v01/close.png, su_wanqing/v01/close.png).
+## CHARACTER LOCKS (CORRECTED per user: MATCH CH178-180 LOOK)
+STYLE: crisp black ink outlines, flat cel shading soft gradients, warm brown/cream palette — use chapters/178/scenes/ch178_s01.jpg as STYLE REF image in every prompt (3rd ref slot) + phrase "exactly the manhua art style of the reference image, clean ink outlines, cel shading, warm earthy palette".
+XUN: spiky black hair, mole below LEFT cheek, DARK CHOCOLATE-BROWN drawstring HOODIE (long sleeves, front pocket) + black trousers + dark shoes. NEVER light-grey T-shirt (that was drift, CH178-180 hoodie is canon).
+MUYAN: very long straight black hair, BLACK tailored blazer suit + white button shirt + black trousers (big-sister formal look, full-length sleeves). NEVER cream-beige dress (drift).
+BAINIAN: chestnut HIGH PONYTAIL+bangs, amber eyes, mustard-yellow hoodie + dark cuffed jeans + brown shoes, TEENAGE proportions (tall teen nearly adult height, NEVER small childlike).
+WANQING: neat dark hair PULLED BACK INTO LOW BUN, plain beige-cream modest long-sleeve dress FULL sleeves (no 178-180 counter-evidence; keep).
+Refs prefix characters/anchors/… (su_xun/v01/front.png, su_muyan/v01/close.png, su_bainian/v01/close.png, su_wanqing/v01/close.png) + style ref chapters/178/scenes/ch178_s01.jpg replaces style_anchor.
 
 ## BATCH PLAN
 B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries. ≤10 gens/turn incl retries; QA read_file every scene vs this map before PASS; defective = HOLD rm retry next turn lead.

@@ -1785,3 +1785,8 @@ Next B1: s01–s10.
 PASS: s01–s05, s07–s10.
 HOLD/rm: s06 (sigh-puff swirl glyph at mouth).
 Next B2: LEAD s06r + s11–s19.
+
+## CH198 B1-REDO — 8/50 (8/10 PASS, corrected CH178-180 look)
+PASS: s01-s03, s05, s07-s10.
+HOLD/rm: s04 (Muyan feet bare-merge into black patch), s06 (droplet streaks on Wanqing cheek).
+Next B2: LEAD s04r+s06r + s11-s19.
