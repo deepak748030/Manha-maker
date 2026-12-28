@@ -445,3 +445,4 @@
 - CH192 COMPLETE 50/50 (B6 FINAL 8/8 PASS incl s43/s44 softer retries; MODEST nightdress locks held entire Part B). Next CH193 PREP on approval.
 - CH193 PREP done 0/50 (base b543764). Next B1 s01-s10.
 - CH193 B1-partial 6/50 (s01/s02 failed, s03 shoulder, s10 tear HOLDs). Next B2: 4 retries + s11-s16.
+- CH193 B2 16/50 (10/10 PASS, all retries fixed). Next B3 s17-s26.

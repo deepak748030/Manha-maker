@@ -1612,3 +1612,6 @@ Title "Su Muyan Ne Dil Khola, Su Xun Ne Inkaar Kiya!" 596s. Drive FULL-read (Nar
 
 ## CH193 B1-partial — 6/50
 PASS: s04 OTS drape garment GAP (her back-view, garment held between hands); s05 seated bed-edge guiding hand GAP partial; s06 wide teasing smile vs stiff stand; s07 unsuitable palms vs sharp cut-in; s08 frozen stiff blank close; s09 OTS back-head -> stiff listening no paper. s01+s02 GEN-FAILED (cover-eyes wide/medium) hold softer retry B2. HOLD s03: Muyan partial edge BARE shoulder (must be full sleeve). HOLD s10: TEAR DROP falling on Muyan partial cheek (bone-dry emphatic retry). Next B2: s01r,s02r,s03r,s10r + s11-s16.
+
+## CH193 B2 — 16/50 (10/10 PASS)
+Retries fixed: s01 wide cover-face turned away; s02 laughing hand GAP before his hands; s03 close cover-eyes + full-sleeve modest partial; s10 standing blurt hand-chop, Muyan partial bone-dry. New: s11 wide low-roar confrontation; s12 pleading palms vs offended glare (both seated bed); s13 garment frozen mid-air GAP no blur; s14 OTS finger-point accusations; s15 I-didnt defensive hands-up; s16 wide pointing bath-accusation vs startled. Next B3 s17-s26.
