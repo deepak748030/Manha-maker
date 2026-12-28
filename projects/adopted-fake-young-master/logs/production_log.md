@@ -404,3 +404,5 @@
 - CH187 B4 partial committed 37/50 (s37 swoosh HOLD). Next: s37-fix + s39-s47 (B5).
 - CH187 B5 committed 47/50 (s37-fix resolved, Wushou debut PASS). NEXT FINAL s48-s50.
 - CH187 FINAL committed -> 50/50 COMPLETE (Wushou debut chapter). Next CH188 PREP on approval.
+- CH187 FINAL committed -> 50/50 COMPLETE.
+- CH188 PREP: Drive FULL + 8novel ?3122313 verified; map locked (living-room trio, ALL combat GAP frozen, no-contact wording). B1 = s01-s10.

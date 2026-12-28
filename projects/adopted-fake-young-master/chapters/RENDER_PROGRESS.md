@@ -1489,3 +1489,9 @@ s37-fix PASS (frozen wave, swoosh gone); s39 OTS Qiming back-head->Qingxia chest
 
 ## CH187 COMPLETE — FINAL s48-s50 PASS (50/50)
 s48 Wushou beard-stroke knowing smile whisk-at-side close; s49 OTS sofa/Xun back-head -> Wushou hand GAP above shoulder kindly gaze; s50 detail cliffhanger hand GAP beside shoulder + Xun partial turning face + whisk visible. CH187 COMPLETE 50/50. Next: CH188 PREP (Drive Chapter_188 + 8novel ?3122313 expected).
+
+## CH187 COMPLETE — FINAL s48-s50 PASS (50/50)
+s48 dizzy close; s49 OTS competitive grin; s50-fix glisten-only clean cheeks (v1 held for cheek tear-drops). CH187 COMPLETE.
+
+## CH188 PREP — 0/50 (beat map locked)
+Title "Su Xun Aur Wushou Ka Aamna-Saamna!" Drive folder 15IHCxKdWuXYwsKQYoLN6V6rT0XDhIygS; Narration 1cXYABqBZvaDcow0ae2bodbR7oozTPdLD FULL 7115B; BeatSync 12KNXAe7VgrHPpngi38Xxm2hw6yUsm0dL FULL b01-b50 546s; preprod read; beats json NOT read. 8novel ?3122313 第188章 DIRECT VERIFIED prev ?3122312 next ?3122314, body matches beat-for-beat. Living-room sofa trio ONLY (Xun seated b01-15 -> standing b16+; Wushou whisk-down; Qiming from b04; NO Wen/Qingxia/Xinlan staged). COMBAT LOCKS: all strikes/blocks/twist/pressure = frozen GAP no contact, no motion blur (override), no crack/Pa/Thud text. Batches: B1 s01-s10, B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo. Full map in checkpoints/latest.md.
