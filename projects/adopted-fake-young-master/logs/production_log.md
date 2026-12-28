@@ -517,3 +517,4 @@
 - CH202 PREP 0/50 (Drive FULL-read done; locked map s01-s50 in checkpoints/latest.md; evening interrogation, Xun absent, GAP restages). Next B1 s01-s10 on approval.
 - CH202 B1 7/50 (7 PASS; HOLD s06r/s07r/s08r Xinrou sweat/droplet). Next B2: profile retries lead + s11-s17.
 - CH202 B2 16/50 (9 PASS; HOLD s13r sconces). Next B3: s13r lead + s18-s26.
+- CH202 B3 25/50 (9 PASS; HOLD s26r Xinrou scale). Next B4: s26r lead + s27-s35.

@@ -1947,3 +1947,8 @@ Next B2: LEAD s06r+s07r+s08r + s11-s17.
 PASS: s06r, s07r, s08r, s11, s12, s14, s15, s16, s17.
 HOLD/rm: s13 (wall sconce fixtures spawned in hallway).
 Next B3: LEAD s13r (bare walls emphatic) + s18-s26.
+
+## CH202 B3 — 25/50 (9 PASS, 1 HOLD)
+PASS: s13r, s18, s19, s20, s21, s22, s23, s24, s25.
+HOLD/rm: s26 (Xinrou short/childlike scale).
+Next B4: LEAD s26r (adult-scale emphatic) + s27-s35.

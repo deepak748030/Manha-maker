@@ -625,3 +625,4 @@
 {"parent": "59adc3a774c7a9e1786e2e12dcf04776e2a9c1af", "note": "CH202 PREP 0/50 Drive FULL-read; locked map written. Next B1 s01-s10.", "staged": {}}
 {"parent": "0999af0f7e6c5bc9267b41e867fe4a9bfc883325", "note": "CH202 B1 7/50 7 PASS; HOLD s06r+s07r+s08r rm'd. Next B2: retries lead + s11-s17.", "staged": {}}
 {"parent": "90223988fd5e3c0cfbb29c300975de7721c2dda0", "note": "CH202 B2 16/50 9 PASS; HOLD s13r rm'd (wall sconces). Next B3: s13r lead + s18-s26.", "staged": {}}
+{"parent": "e79eec71537fc692a57ba20485443b0055760d85", "note": "CH202 B3 25/50 9 PASS; HOLD s26r rm'd (Xinrou childlike scale). Next B4: s26r lead + s27-s35.", "staged": {}}
