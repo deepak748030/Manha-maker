@@ -530,3 +530,4 @@
 - CH203 B3 26/50 (8 PASS; HOLD s17r2/s23r wall fixtures). Next B4: retries lead + s29-s36.
 - CH203 B4 36/50 (10 PASS clean sweep). Next FINAL s37-s46.
 - CH203 FINAL 46/50 (10 PASS clean sweep; alley neighbours + Chocolate). Next CLOSE s47-s50 cliffhanger.
+- CH203 COMPLETE 50/50 (CLOSE 4/4 PASS; graceful-figure cliffhanger landed). Next CH204 PREP.

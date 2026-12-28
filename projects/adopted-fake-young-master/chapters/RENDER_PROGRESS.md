@@ -2007,3 +2007,7 @@ Next FINAL: s37-s46.
 ## CH203 FINAL — 46/50 (10 PASS, 0 HOLD)
 PASS: s37, s38, s39, s40, s41, s42, s43, s44, s45, s46.
 Next CLOSE: s47-s50 (door handle, graceful figure debut, OTS denial, cliffhanger detail).
+
+## CH203 CLOSE — 50/50 COMPLETE
+PASS: s47, s48 (r2: switch-plate + lamp-glow attempts held), s49, s50.
+CH203 COMPLETE. Next: CH204 PREP.
