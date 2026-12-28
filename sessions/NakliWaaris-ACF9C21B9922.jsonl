@@ -525,3 +525,4 @@
 {"parent": "cef396d589962bdbc54e41185782a30158365f61", "note": "CH189 B2 done 18/50: fixes+s11-s18 PASS. Next B3: s19-s28.", "staged": {}}
 {"parent": "563ba6bd14dfbcdcfd37b16d01f10b1a06eb734b", "note": "CH189 B3 done 28/50: s19-s28 PASS. Next B4: s29-s38.", "staged": {}}
 {"parent": "b9311fae9df951fa9e6de800c8c2dda0526fc6b6", "note": "CH189 B4-partial 36/50: 8 PASS, s34/s35 HOLD. Next B5: fixes + s39-s46.", "staged": {}}
+{"parent": "91c438a35193d3dc0cca1a61ed0a9ce6968a884c", "note": "CH189 B5-partial 44/50: s34-fix+s39-s45 PASS, s35/s46 held. Next FINAL: s46-retry+s35-retry2+s47-s50.", "staged": {}}

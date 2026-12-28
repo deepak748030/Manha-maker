@@ -417,3 +417,4 @@
 - CH189 B2 committed 18/50. Next B3: s19-s28 (spat, dizzy, phone, broken whisk).
 - CH189 B3 committed 28/50. Next B4: s29-s38 (brandish GAP, pot intact, stagger, phone pocket).
 - CH189 B4-partial committed 36/50 (s34 tear-drop, s35 jeans held). Next B5: fixes + s39-s46.
+- CH189 B5-partial committed 44/50 (s35 jeans held x2, s46 moderation-blocked). Next FINAL batch 6 gens: s46-retry, s35-retry2, s47-s50.

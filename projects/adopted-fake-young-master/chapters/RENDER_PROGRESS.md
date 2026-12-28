@@ -1528,3 +1528,6 @@ s19 OTS spat finger GAP + bowed bg; s20 firm-reply detail; s21 wide arguing GAP 
 
 ## CH189 B4-partial — 8 PASS (36/50); s34+s35 HOLD
 s29 OTS brandish broken-handle GAP; s30 stunned close pieces floor; s31 wide stagger feet-floor pot intact phone-ear; s32 palm-GAP miss turned Xun; s33 furious reaching GAP pot corner intact; s36 phone-to-pocket seated-floor elder; s37 cold lecture lying-elder; s38 furious close. HOLD s34 (tear drop Qingxia cheek) + s35 (blue jeans sliver Xun edge) -> fixes next turn (bone-dry cheeks emphatic; BLACK trousers emphatic). Next B5: s34-fix + s35-fix + s39-s46.
+
+## CH189 B5-partial — 8 PASS (44/50); s35+s46 HOLD
+s34-fix bone-dry Qingxia PASS; s39 OTS weak-arm GAP lying elder; s40 finger proclamation close; s41 wide pity black-trousers + confused elder floor; s42 medium gentle pity + clasped pleading; s43 cold refusal close; s44 OTS begging clasped secret-offer; s45 dismissive brow sideways glance. HOLD s35 (blue-jeans sliver AGAIN despite waist-up crop instruction) -> retry2 hand-only-edge next batch. s46 moderation-BLOCKED (shoe-above-face wording) -> retry softer depth-separated wording. Next FINAL batch (6 gens): s46-retry + s35-retry2 + s47+s48+s49+s50.
