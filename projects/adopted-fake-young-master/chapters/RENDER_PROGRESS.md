@@ -1305,3 +1305,6 @@ s29 legal dare close mic PASS; s30 brother accusation point own-air PASS; s31 st
 ## CH181 Batch-5 — 9/10 PASS (2026-12-22)
 PASS: s39 OTS Xinlan pointing own-air Qiming turns to blank TV; s40 Qiming grave close; s41 wide parents backs + Wen wheelchair doorway bandage beige blazer; s42 Wen rolled-in glance; s43 Wen bandaged sigh close; s44 Qiming interrogation frown close; s46 wide trio Wen bandage-touch centre parents sofa blank TV; s47 Wen-Qiming medium explanation GAP; s48 Wen punchline close own-bandage touch.
 HELD s45 (removed, FINAL head fix): raised hand touched nose-side opposite the cheek bandage patch + TV rendered as black BACK panel slab. Fix: fingertips flat ON the white bandage patch same-side, TV FRONT blank glow visible. Count 47/50.
+
+## CH181 FINAL — 3/3 PASS -> CH181 COMPLETE 50/50 (2026-12-22)
+s45-fix Wen wheelchair hand to own bandaged-cheek side, calm denial, blank TV fronts PASS; s49 OTS Wen shoulder (bandage edge) parents speechless exchange looks on sofa PASS; s50 final wide trio silence Wen wheelchair centre parents backs foreground blank TV PASS. CH181 "Su Wen: Yehi Hai Badnaami!" 50/615s COMPLETE 50/50.
