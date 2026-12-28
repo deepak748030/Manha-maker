@@ -2142,3 +2142,8 @@ Next B2: s11-s20.
 PASS: s11, s12, s13, s14, s15, s16, s17, s18, s20.
 HOLD/rm: s19 (duplicate Xinrou figure).
 Next B3: s19r + s21-s29.
+
+## CH208 B3 — 28/50 (9 PASS, 1 FAILED-GEN)
+PASS: s19r, s21, s22, s23, s24, s25, s26, s28, s29.
+FAILED: s27 (generation failed, not saved) — s27r leads B4.
+Next B4: s27r + s30-s38.
