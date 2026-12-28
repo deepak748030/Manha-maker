@@ -1656,3 +1656,8 @@ Next B1 s01-s10.
 PASS: s01 wide frozen stunned revelation vs confession, pillow gap, sleeved+buttoned Tee. s02 medium hollow joy-or-sorrow unreadable. s05 detail cannot-accept grave face hands flat on own blanket. s06 wide bowed sorry confession vs bitter frozen. s07 medium wooden flat nod promise. s08 close shocked constricted pupils. s09 OTS cold serious oath. s10 detail cold-calm logic vs protesting partial profile.
 HOLD (removed): s03 single TEAR DROP visible at eye corner (glisten-only lock). s04 foreground back-view drew bare shoulders + thin camisole strap (sleeved-back lock).
 Next B2: s03 retry emphatic NO tear drops/dry eye corners + s04 retry sleeved fabric BACK covering shoulders completely + new s11-s18.
+
+## CH194 B2 — 17/50 (9/10 PASS)
+PASS: s03r scornful mocking laugh close, NO tear drops fixed. s04r OTS sleeved fabric back covering shoulders, sigh-explanation fixed. s11 wide wait-wait panic both palms raised own air GAP vs her slow calm head-shake. s12 medium pressing incredulous vs serene. s14 OTS truly-convinced serious. s15 detail bewildered no-anger wondering. s16 wide wife-or-sister calm question vs caught off-guard. s17 medium either-works sheepish stammer palms open. s18 closenaturally-angry root-cause resolve blazing glisten dry.
+HOLD (removed): s13 tiny white tear-well dots under both eyes on cheek skin (glisten-only lock).
+Next B3: s13 retry (no dots under eyes emphatic) + s19-s27 incl Wanqing doorway arrival sequence s24-s27.
