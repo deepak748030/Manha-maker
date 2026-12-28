@@ -1693,3 +1693,7 @@ Next B2: s01 retry + s11-s19 (10 gens).
 PASS: s01r silent wide (plain sweater + low ponytail fixed), s11 quarrel trio wide, s12 wide-eyed shock medium, s13 not-serious close, s14 OTS recovers-question, s16 helpless-ideal wide, s17 designer-dream medium hand-on-chest, s18 righteous close, s19 OTS grave-listening.
 HOLD (removed): s15 bg bookshelf with tiny portrait photos in frames (blank-surfaces lock). B3 retry: NO photos/portraits/bookshelf, blank frame only.
 Next B3: s15 retry + s20-s28 (10 gens).
+
+## CH195 B3 — 28/50 (10/10 PASS)
+PASS: s15r grim detail (no bookshelf/photos, blank frame only), s20 ordinary-people detail, s21 roaring teeth-grit wide, s22 stalemate medium, s23 puzzled close, s24 final-question OTS, s25 name-shout clash detail, s26 resolve wide, s27 understand-everything medium (GLISTEN eyes, dry cheeks), s28 stunned close.
+Next B4: s29-s38 (10 gens) — confession deepens, demands begin.

@@ -462,3 +462,4 @@
 - CH195 PREP 0/50 (Drive FULL reads, 8novel ?3122320 verified, locked map). Next B1 s01-s10.
 - CH195 B1 9/50 (9/10 PASS; HOLD s01 Xinrou blazer+bun). Next B2: s01 retry + s11-s19.
 - CH195 B2 18/50 (9/10 PASS, s01r fixed; HOLD s15 portrait-photos bg). Next B3: s15 retry + s20-s28.
+- CH195 B3 28/50 (10/10 PASS, s15r fixed). Next B4: s29-s38 confession + demands.
