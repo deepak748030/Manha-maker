@@ -1724,3 +1724,8 @@ Next B2: s05 retry (beige sweater emphatic) + s08 retry (restrained scold-instan
 Retries fixed: s05 (beige sweater), s08 (restrained painterly scold-instant).
 PASS new: s11 eager wide, s12 determined medium, s13 dejected close, s14 lecture OTS, s15 flat detail, s16 announce wide, s17 stunned medium, s18 proud close.
 Next B3: s19–s28 face-flip → deadlock → red-eyes demand.
+
+## CH196 B3 — 27/50 (9/10 PASS)
+PASS: s19 cold-flip OTS, s20 refusal detail, s21 smile-freeze wide, s22 ultimatum medium, s24 shout-logic OTS, s25 shake detail, s26 deadlock wide, s27 anguish medium, s28 red-eyes demand close.
+HOLD+removed: s23 (white droplet under left eye).
+Next B4: s23 retry + s29–s37 (instant-agree OTS → cold-smile detail → turn-away wide → Wen wheelchair medium → Xinlan comfort close → window wipe OTS → calm-reveal detail → Xun phone wide → scoff medium).

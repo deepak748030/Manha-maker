@@ -1,4 +1,4 @@
-# CH196 B3 NEXT — 18/50 (B2 10/10 PASS: s05r beige stop-hand, s08r restrained scold-instant, s11 eager wide, s12 determined medium, s13 dejected close GLISTEN, s14 lecture OTS, s15 flat detail, s16 husband-announce wide, s17 stunned medium, s18 proud close. Next B3: s19 OTS face-flip, s20 refusal detail, s21 smile-freeze wide, s22 ultimatum medium, s23 cold close, s24 OTS shout-logic, s25 shake detail, s26 deadlock wide, s27 anguish medium, s28 red-eyes demand close. Anchor prefix characters/anchors/.)
+# CH196 B4 NEXT — 27/50 (B3 9/10 PASS: s19 OTS cold-flip, s20 refusal detail, s21 smile-freeze wide, s22 ultimatum medium, s24 OTS shout-logic painterly, s25 head-shake detail, s26 deadlock wide trio, s27 anguish medium, s28 red-rimmed GLISTEN demand close. HOLD s23 under-eye white droplet — RETRY FIRST in B4: s23r emphatic NO dots/droplets/sparkles anywhere on face + s29-s37 = 10 gens. Then B5 s38-s47, FINAL s48-s50. Anchor prefix characters/anchors/.)
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos, NO bookshelf photos).
