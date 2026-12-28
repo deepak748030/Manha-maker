@@ -2130,3 +2130,6 @@ Next CLOSE: s47-s50.
 ## CH207 CLOSE — 50/50 COMPLETE (4 PASS, 0 HOLD)
 PASS: s47 (ghar-jamaai chest-palm speech wide), s48 (stunned disbelief FULL PROFILE), s49 (Dragon King jab OTS pointing), s50 (Ye Chen cold sinking detail NO FX).
 CH207 COMPLETE 50/50. Next CH208 PREP.
+
+## CH208 PREP — 0/50
+Drive folder Chapter_208 (1QqDElHDbUPNjZa79pJC3QLpOY8R3qzX7): narration 1iUMlL-RoZ-Ww50e4gFe8zt_e7wbMjWRW (8355B), BeatSync 176NIgNmT8QCvwROPD31vKGsvypjeAEHF (15623B, 50/631s, Dragon King Teen Saal Ki Awadhi Khatm!), preprod 1KLVStSSkfHVVksZjHb6f5349XUmMzw0u (8296B), beats json 1IAjRDEMZ2HDsOh87ppRUm9lcDC8NkO1M (132158B, located NOT read). Source https://www.8novel.com/read/32404/?3122333. Eatery standoff; YeChen text-locked; NO flashback market/ear-injury drawn; blank cheque/watch/shoes; full uniform only. Locked map in checkpoints/latest.md.
