@@ -1927,3 +1927,8 @@ Next FINAL: LEAD s23r3+s37r+s40r + s41-s47. Then CLOSE s48-s50.
 PASS: s37r, s40r, s42, s45, s46, s47.
 HOLD/rm: s23r3 (cheek dot 4th fail), s43 (closed mouth), s44 (cheek dot). s41 gen blocked by moderation — retry softer wording.
 Next CLOSE: LEAD s41r+s23r4+s43r+s44r + s48-s50 (=7 gens, spare slots for retries).
+
+## CH201 CLOSE — 50/50 COMPLETE (7 PASS)
+PASS: s41r, s23r4, s43r2, s44r2 (spare-slot regens, full side-profile), s48, s49 (exactly FOUR, plain blank bags), s50 (Muyan cliffhanger).
+CH201 COMPLETE 50/50. Xinrou close/portrait cheek-dot lesson: full side-profile or two-shot distance = clean; eye-level 3/4 closes spawn dots/pink.
+Next: CH202 PREP on approval.

@@ -513,3 +513,4 @@
 - CH201 B4 30/50 (7 PASS; s06 fixed by downcast; HOLD s23r2/s28r/s33r cheek-dots). Next B5: downcast retries lead + s34-s40.
 - CH201 B5 37/50 (7 PASS; HOLD s23r3/s37r/s40r profile retries). Next FINAL: retries lead + s41-s47.
 - CH201 FINAL 43/50 (6 PASS; s41 blocked; HOLD s23r4/s43r/s44r). Next CLOSE: 4 retries lead + s48-s50.
+- CH201 CLOSE 50/50 COMPLETE (7 PASS incl s41r/s23r4/s43r2/s44r2 retries + s48-s50). Next: CH202 PREP on approval.
