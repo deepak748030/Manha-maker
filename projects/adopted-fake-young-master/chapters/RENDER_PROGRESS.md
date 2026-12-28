@@ -1552,3 +1552,6 @@ s19-retry carriers standing-still doorway board PASS; s24 OTS worried pair; s25 
 
 ## CH190 B5-partial — 7 PASS (38/50); s36/s39/s41 HOLD
 s27-retry fg-close chest-crop PASS (no trousers surface); s33 scream close PASS; s34 OTS recoil PASS; s35 shrug palms detail PASS; s37 basement Antai+Tengfei serious + elder partial bottom PASS; s38 pale consternation close PASS; s40 Antai scolding finger GAP PASS. BLOCKED s36/s39/s41 (basement wide scenes with full elder lying + wushou ref) -> retries with elder-on-plain-MAT wording, style-ref only, elder text-only. Next B6: 3 retries + s42-s48, then FINAL2 s49+s50.
+
+## CH190 B6 — 10/10 PASS (48/50)
+s36-retry wide basement mat PASS; s39-retry OTS Antai+mat PASS; s41-retry scolding wide mat PASS; s42 finger-GAP scolding two-shot; s43 apologizing clasped close; s44 OTS placating hands GAP; s45 Tengfei mediating palm GAP; s46 wake-check kneel hand GAP above mat wide PASS; s47 wake-check medium hand GAP PASS; s48 shocked realization close. Mat-wording + style-ref-only unlocked all basement wides. Next FINAL2: s49+s50 (2 gens) -> CH190 COMPLETE.
