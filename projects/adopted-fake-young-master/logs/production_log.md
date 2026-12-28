@@ -545,3 +545,4 @@
 - CH205 B4 39/50 (10 PASS clean sweep sanitized ointment GAP). Next FINAL s40-s49.
 - CH205 FINAL 48/50 (9 PASS; s41 blocked -> softened retry leads CLOSE). Next CLOSE s41r+s50.
 - CH205 CLOSE 50/50 COMPLETE (s41r+s50 PASS). Next CH206 PREP.
+- CH206 PREP 0/50 (Drive FULL-read; four-sisters mourning map, blank-phone lock). Next B1 s01-s10.

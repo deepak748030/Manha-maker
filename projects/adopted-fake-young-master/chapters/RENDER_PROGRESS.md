@@ -2069,3 +2069,6 @@ Next CLOSE: s41r + s50.
 ## CH205 CLOSE — 50/50 COMPLETE (2 PASS, 0 HOLD)
 PASS: s41r (softened aftermath wide), s50 (eyes obsession cliffhanger NO FX).
 CH205 COMPLETE 50/50. Next CH206 PREP.
+
+## CH206 PREP — 0/50
+Drive folder Chapter_206 (1yk2vlyqOJOlSaVXx3ZQV4VV2xpQCGO12): narration 1fFQcUdRl3BeDc-ADgYsygxi0F-cYQNkU (6462B), BeatSync 1c-fRHezmd6zGOyn53JwewNCcm-UZPXq_ (13658B, 50/488s, Su Muyan Ka Sangharsh!), preprod 1j9T2nEkFsE-EgaV4_lh2RTEwFqW4AxmG (5976B), beats json 1bNnijhWnCpFZtYaWUk7n7ATBjNVi0Qg8 (124221B, located NOT read). Source https://www.8novel.com/read/32404/?3122331. Next-day Su villa, four sisters only (Xun/Xinrou absent), phone-video sanitized blank slab, shoulder-grab sanitized hover-GAP, tears = eye-corner glisten only. Locked map in checkpoints/latest.md.
