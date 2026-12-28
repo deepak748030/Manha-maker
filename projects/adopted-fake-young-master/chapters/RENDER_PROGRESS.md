@@ -1922,3 +1922,8 @@ Next B5: LEAD s23r2+s28r+s33r (downcast) + s34-s40. Then FINAL s41-s50.
 PASS: s28r, s33r (downcast retries fixed), s34, s35, s36, s38, s39.
 HOLD/rm: s23r2 (cheek dot 3rd fail — FINAL retry medium side-profile), s37 (pink cheek — profile rant retry), s40 (cheek dot — full side-profile retry).
 Next FINAL: LEAD s23r3+s37r+s40r + s41-s47. Then CLOSE s48-s50.
+
+## CH201 FINAL — 43/50 (6 PASS, 3 HOLD, s41 moderation-blocked)
+PASS: s37r, s40r, s42, s45, s46, s47.
+HOLD/rm: s23r3 (cheek dot 4th fail), s43 (closed mouth), s44 (cheek dot). s41 gen blocked by moderation — retry softer wording.
+Next CLOSE: LEAD s41r+s23r4+s43r+s44r + s48-s50 (=7 gens, spare slots for retries).
