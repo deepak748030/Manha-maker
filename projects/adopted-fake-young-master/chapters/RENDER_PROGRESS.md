@@ -1476,3 +1476,6 @@ s01 wide barrage-aftermath 3-person GAP; s02 innocent shrug; s03 Wen scream clos
 ## CH187 B2 PARTIAL — 8 PASS (18/50), 2 HOLD
 PASS: s11 sneer+Xinlan floor-still; s12 rant+floor fg; s13 smug close; s14 OTS bandaged back-head; s17 Xinlan weak-cry floor; s18 startled-ear close; s19 low-OTS GAP stop-gesture PASS; s20 complex-emotion close.
 HOLD: s15 (Wen cheek sweat-drop visible) + s16 (Qingxia GAP stop-gesture missing, hands clasped at bag) — files removed, regen next turn with emphatic dry-skin + gesture wording. Next turn: s15-fix, s16-fix, B3 s21-s28.
+
+## CH187 B3 COMPLETE — 10/10 PASS (28/50)
+s15-fix PASS (dry skin emphatic, sweat-drop gone); s16-fix PASS (Qingxia GAP stop-gesture clear, Wen begging, Qiming bg); s21 Qingxia-Qiming + Wen neglected; s22 two-shot profiles; s23 bitter close; s24 OTS Qiming ashamed; s25 resolute goodbye wave; s26 bedroom drawer BLANK papers wide; s27 contemplative blank sheet; s28 grave close blank paper edge. Next B4 s29-s38, B5 s39-s48, FINAL s49-s50.
