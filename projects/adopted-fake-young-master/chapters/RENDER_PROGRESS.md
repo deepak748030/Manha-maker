@@ -1985,3 +1985,7 @@ Next: CH203 PREP.
 ## CH203 PREP — 0/50
 Title "Su Xun Ab Kabhi Wapas Nahi Aayega!" 50 beats/592s. Act1 revelation/expulsion/silence/kitchen (s01-27, Xun absent); Act2 Xun alive sunset room + cat Chocolate + alley homecoming + graceful-figure cliffhanger (s28-50).
 Next B1: s01-s10.
+
+## CH203 B1 — 10/50 (10 PASS, 0 HOLD)
+PASS: s01-s10 all.
+Next B2: s11-s20.
