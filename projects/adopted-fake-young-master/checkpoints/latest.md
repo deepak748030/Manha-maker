@@ -1,14 +1,11 @@
-# CH184 FINAL NEXT — 45/50 PASS clean (s41-fix + s44-fix + s48-s50)
+# CH184 COMPLETE 50/50 ✅ — Next: CH185 PREP
 
-Committed PASS: s01-s40, s42, s43, s45-s47 (45). Holds entering FINAL: s41, s44 (both removed from disk).
+CH184 "Su Qingxia Ne Ghar Mein Jagah Paa Li!" (50/546s) FINAL committed 50/50, zero holds.
+Batches: PREP dbc006b; B1 456df12 9/50; B2 0e33260 17/50; B3 ef55383 27/50; B4 83c448c 37/50; B5 3522d36 45/50 (held s41 sweat + s44 sweat/vein); FINAL this commit (s41-fix, s44-fix2 white-top regen, s48, s49, s50-fix2 no-droplet regen) -> 50/50.
 
-## FINAL queue (5 gens)
-1. s41-fix wide DINING ROOM: dinner table PLAIN blank dishes/glasses no steam, WANQING frozen mid-step OPEN-MOUTH shocked stare at seated QINGXIA (JET-BLACK straight long center-part NO bangs PLAIN SOLID WHITE top NO blazer) opposite, MUYAN seated calm at table head black blazer white collared — exactly 3 women. EMPHATIC: Wanqing skin COMPLETELY DRY — absolutely NO sweat drops/beads anywhere, NO anger vein marks, NO glyphs.
-2. s44-fix OTS: over QINGXIA jet-black back-head+shoulder fg (back of head only, NEVER blank oval) -> WANQING across table FLAMING angry brows knitted mouth open protest, hands gripping OWN chair back, dishes blank. EMPHATIC: NO sweat drops/beads, NO anger vein pop mark/symbol on forehead, NO glyphs/icons anywhere.
-3. s48 close: MUYAN calm light reply (she slept soundly/explaining), relaxed composed face, Wanqing listening edge-of-frame shoulder small bg; table dishes blank edge. Clean complete face, blazer+pearl+center-part lock.
-4. s49 OTS: over WANQING shoulder copper-wavy back-head+shoulder fg -> MUYAN leaning in sniffing toward her hair, brows furrowed puzzled, stopping a WIDE GAP away from hair/face (NO contact, sniffed TWICE implied by double-lean frozen pose), damp hair strands only NO sweat beads.
-5. s50 detail: WANQING face damp messy hair STRANDS clinging (damp strands only, absolutely NO sweat beads/drops), bewildered wide eyes parted lips; MUYAN hand hovering in OWN AIR a GAP away near hair NOT touching — cliffhanger END frame.
+## Next step: CH185 PREP
+Verify HEAD first (fetch+reset if stale). Drive: search Chapter_185 folder (flat params, no nested query) -> read Narration + BeatSync + preprod FULL (beats json locate only, do NOT read), verify source novel page direct (8novel 32404 next id after ?3122309 = ?3122310 expected, confirm by fetch), mkdir chapters/185/scenes, lock GAP beat map s01-s50 in this checkpoint, commit PREP, then ask user before B1.
 
-## Canon locks
-QINGXIA JET-BLACK pitch-black STRAIGHT long NO bangs emphatic + close-ref first in multi-woman frames, PLAIN SOLID white/black NO blazer/pattern. WANQING chestnut-copper WAVY+bangs sage loungewear. MUYAN center-part never ponytail pearl blazer white collared shirt black trousers.
-ALL BLANK no text/numerals/logos/signs/UI/screens/phones; dishes/glasses/bowls PLAIN blank; cups NO steam emphatic cold-still. NO faceless fronts (fg back-of-head drawn real hair). CONTACT=GAP (sniff stops wide short, hand hover own-air). NO vibration/tremble/motion-blur/swoosh/glyphs/vein-marks; NO sweat beads/drops ANYWHERE (damp hair STRANDS only). Tears glisten ok NO snot. EXACTLY 2 arms/person. Sequential refs; verify HEAD first.
+## Canon locks (carry forward)
+QINGXIA LONG STRAIGHT PITCH JET-BLACK center-part NO bangs emphatic clause + close-ref first, PLAIN SOLID white/black NO blazer/pattern. WANQING chestnut-copper WAVY+bangs sage loungewear. MUYAN center-part never ponytail pearl blazer white collared black trousers. BAINIAN chestnut-auburn HIGH PONYTAIL+bangs amber beauty-mark mustard. XUN spiky black mole left cheek dark brown hoodie hood DOWN black trousers.
+ALL surfaces BLANK no text/numerals/logos/signs/UI/screens/phones/papers; dishes/glasses/bowls PLAIN blank; cups NO steam emphatic cold-still (+empty-air clause). NO faceless fronts. CONTACT=GAP frozen short. NO vibration/tremble/motion-blur/swoosh/glyphs/vein-marks; NO sweat beads/drops/droplets ANYWHERE (damp hair STRANDS only, flat clinging, dry tips). Tears glisten ok NO snot. EXACTLY 2 arms/person. 10 gens/turn max incl retries; sequential refs; QA read_file every scene vs beat map before PASS; commit+push+ls-remote verify each batch; end turn ask_user recommended-first.

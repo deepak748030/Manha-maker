@@ -379,3 +379,4 @@
 - 2026-12-22 CH184 B3: 10/10 PASS (s12/s19 jet-black fixes resolved, s20-s27 brag/rule arc) -> 27/50 clean.
 - 2026-12-22 CH184 B4: 10/10 PASS (s28-s37 acceptance/clean-order/hallway Wanqing entry) -> 37/50 clean.
 - CH184 B5: 8/10 PASS committed (s38,s39,s40,s42,s43,s45,s46,s47) -> 45/50. Held s41 sweat-drop + s44 sweat+vein glyph, removed; FINAL fixes + s48-s50 next.
+- CH184 FINAL COMPLETE 50/50: s41-fix + s44-fix2 (regen: white top) + s48 + s49 + s50-fix2 (regen: no droplets) all QA PASS. Chapter complete, zero holds.

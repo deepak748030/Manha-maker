@@ -1401,3 +1401,7 @@ PASS: s28 Muyan soft-rule close palm own-air Qingxia jet-black profile cups no-s
 ## CH184 Batch-5 — 8/10 PASS (45/50)
 Generated s38-s47 sequential. QA PASS: s38 Bainian frightened frozen flee-stride hallway auburn ponytail mustard blank doors; s39 Wanqing risen sleepy in bedroom doorway copper-wavy sage; s40 Wanqing lost-in-thought walk toward dining unaware; s42 mutual surprise Wanqing point own-air GAP + Qingxia jet-black lean-back; s43 Muyan recounting gesture own-air blank dishes no-steam; s45 Wanqing worried realisation glisten NO screens; s46 wide sniff-lean GAP faces apart no contact Qingxia bg jet-black, damp strands only NO sweat; s47 Wanqing aggrieved hands own chest glisten.
 HELD+REMOVED: s41 (Wanqing sweat-drop on cheek) + s44 (Wanqing sweat-drop + anger-vein glyph on forehead) -> FINAL fixes with emphatic NO-sweat/NO-vein clause.
+
+## CH184 FINAL — COMPLETE 50/50 ✅
+s41-fix PASS (Wanqing frozen shocked dry skin NO sweat, exactly 3, Qingxia jet-black white top seated, Muyan blazer head); s44-fix2 PASS after same-turn regen (Qingxia fg WHITE top jet-black back-head, Wanqing angry grip own chair, NO sweat/NO vein; first fix had sage-top drift on Qingxia + held); s48 PASS Muyan calm reply Wanqing edge listening; s49 PASS OTS Wanqing copper back-head -> Muyan furrowed sniff lean wide GAP; s50-fix2 PASS after same-turn regen (bewildered damp flat-clinging strands NO droplets/drops, Muyan hand hover GAP cliffhanger; first pass had dripping droplets + held).
+CH184 "Su Qingxia Ne Ghar Mein Jagah Paa Li!" 50/50 COMPLETE.
