@@ -1719,3 +1719,8 @@ Next B1: s01–s10.
 PASS: s01 offer wide, s02 two-shot, s03 resolve close, s04 OTS silence, s06 trio wide, s07 anger medium, s09 agreement OTS, s10 delight detail.
 HOLD+removed: s05 (Xinrou black sweater drift), s08 (Qiming grotesque red scream close-up).
 Next B2: s05 retry (beige sweater emphatic) + s08 retry (restrained scold-instant, no red flush) + s11–s18.
+
+## CH196 B2 — 18/50 (10/10 PASS)
+Retries fixed: s05 (beige sweater), s08 (restrained painterly scold-instant).
+PASS new: s11 eager wide, s12 determined medium, s13 dejected close, s14 lecture OTS, s15 flat detail, s16 announce wide, s17 stunned medium, s18 proud close.
+Next B3: s19–s28 face-flip → deadlock → red-eyes demand.
