@@ -494,3 +494,4 @@
 - CH199 B1 8/50 (8 PASS; HOLD s07 cheek droplet; s04 gen-fail path typo). Next B2 retries lead + s11-s18.
 - CH199 B2 16/50 (8 PASS incl s04r+s07r retries; HOLD s11 double mop head, s12 serene). Next B3 retries lead + s19-s26.
 - CH199 B3 26/50 (10/10 clean incl s11r single mop + s12r laugh). Next B4 s27-s36.
+- CH199 B4 35/50 (9 PASS; HOLD s32 wrong-look Wanqing). Next B5 s32r lead + s37-s45.

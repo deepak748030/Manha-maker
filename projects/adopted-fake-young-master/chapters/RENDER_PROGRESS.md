@@ -1839,3 +1839,8 @@ Next B3: LEAD s11r+s12r (never double mop end; clear laugh) + s19-s26.
 ## CH199 B3 — 26/50 (10 PASS, 0 HOLD)
 PASS: s11r, s12r, s19, s20, s21, s22, s23, s24, s25, s26.
 Next B4: s27-s36.
+
+## CH199 B4 — 35/50 (9 PASS, 1 HOLD)
+PASS: s27, s28, s29, s30, s31, s33, s34, s35, s36.
+HOLD/rm: s32 (Wanqing wrong look: auburn loose hair + green cardigan).
+Next B5: LEAD s32r (emphatic black bun/beige dress) + s37-s45.
