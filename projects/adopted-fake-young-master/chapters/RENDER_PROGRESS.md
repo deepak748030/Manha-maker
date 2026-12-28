@@ -1805,3 +1805,8 @@ Next B4: LEAD s20r+s21r+s22r+s25r + s27-s32.
 PASS: s20r, s22r, s25r, s27, s28, s29, s31.
 HOLD/rm: s21 (swirl glyph again), s30 (floating claw hands), s32 (hover beside Xun, wrong GAP staging).
 Next B5: LEAD s21r2+s30r+s32r + s33-s39.
+
+## CH198 B5 — 37/50 (8/10 PASS)
+PASS: s21r2, s30r, s32r, s34, s35, s37, s38, s39.
+HOLD/rm: s33 (under-eye sparkle dots), s36 (wall-switch plate visible).
+Next B6: LEAD s33r+s36r + s40-s47.

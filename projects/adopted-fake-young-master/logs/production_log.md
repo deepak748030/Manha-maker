@@ -487,3 +487,4 @@
 - CH198 B2 16/50 (8/10 PASS; HOLD s12 barefoot, s18 cheek dot). Next B3 retries lead + s19-s26.
 - CH198 B3 22/50 (6/10 PASS; HOLD s20/s25 seams, s21 glyph+dup basin, s22 red hair). Next B4 retries lead + s27-s32.
 - CH198 B4 29/50 (7/10 PASS; HOLD s21 glyph, s30 claw hands, s32 GAP staging). Next B5 retries lead + s33-s39.
+- CH198 B5 37/50 (8/10 PASS; HOLD s33 eye sparkles, s36 wall switch). Next B6 retries lead + s40-s47.
