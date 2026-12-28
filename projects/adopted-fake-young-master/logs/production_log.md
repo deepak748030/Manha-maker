@@ -522,3 +522,4 @@
 - CH202 B5 38/50 (6 PASS; HOLD s38r-s41r). Next FINAL: retries lead + s43-s48.
 - CH202 FINAL 46/50 (8 PASS; HOLD s43r/s46r). Next CLOSE: s43r+s46r lead + s49+s50.
 - CH202 CLOSE 48/50 (2 PASS; HOLD s46r2/s49r Bainian drift). Next COMPLETION: 2 retries.
+- CH202 COMPLETION 49/50 (s46r2 PASS; HOLD s49r2 sleeves). Next: s49r2 -> COMPLETE.

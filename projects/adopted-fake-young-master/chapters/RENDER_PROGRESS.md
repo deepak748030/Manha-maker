@@ -1972,3 +1972,8 @@ Next CLOSE: LEAD s43r+s46r + s49+s50.
 PASS: s43r, s50.
 HOLD/rm: s46r (Bainian shorts), s49 (Bainian topknot).
 Next COMPLETION: s46r2 + s49r only.
+
+## CH202 COMPLETION — 49/50 (1 PASS, 1 HOLD)
+PASS: s46r2.
+HOLD/rm: s49r (Wanqing short sleeves).
+Next LAST RETRY: s49r2 only -> CH202 COMPLETE.
