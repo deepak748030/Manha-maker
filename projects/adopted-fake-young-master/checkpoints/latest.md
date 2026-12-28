@@ -1,13 +1,22 @@
-# CH183 COMPLETE 50/50 — next: CH184 PREP (pending approval)
+# CH184 Batch-1 NEXT — PREP locked, 0/50 (s01-s10 living-room rules arc)
 
-CH183 "Su Muyan: Uska Karz Main Chukaungi!" COMPLETE. Final commit adds s38-fix + s45-s50 (s49 steam first-render held, regenerated fix PASS same turn).
+Source: 8novel 32404/?3122309 DIRECT verified. Drive folder 16XaJtsZklbaG1xP2yTxJ2GSCbknAfjVf (Narration/BeatSync/preprod FULL read; beats json not read).
 
-## CH184 PREP steps (on approval)
-1. Create chapters/184/scenes/.
-2. Drive: find Chapter_184 folder; FULL read Narration + BeatSync + preproduction JSON (flat top-level search args, NOT nested input); verify vs Chinese original source site direct fetch if possible.
-3. Verify character refs present (anchors unchanged); lock 50-beat GAP-softened map in RENDER_PROGRESS + this checkpoint; commit PREP.
-4. Then B1-B5 + FINAL batches of 10, strict QA read_file + beat-map audit each batch, ask_user each turn end.
+## B1 queue (10 gens, evening living room sofa)
+s01 wide: Qingxia sofa eyes-sting tearful shock, Muyan standing grave before her soft evening light, plain tea cup no steam on table blank tissue box.
+s02 medium two-shot same, Qingxia wanting cry glisten, Muyan grave.
+s03 close: Qingxia close tearful "Badi Behen.." Muyan edge snap shut-up palm halt own-air GAP.
+s04 OTS Muyan back-head fg -> Qingxia rules listening solemn hands lap.
+s05 detail: Qingxia folded hands lap + wet-eye face edge, plain sofa fabric blank.
+s06 wide: warning deepens Qingxia gratitude tears breaking, tissue box table, Muyan standing stern.
+s07 medium: Muyan dignity lecture cold-serious pointing own-air GAP, Qingxia bowed glisten.
+s08 close: Qingxia tears streaming moved face (tears ok NO snot), hands chest own.
+s09 OTS Qingxia shoulder -> Muyan risk-for-her realisation tender-stern.
+s10 detail: Qingxia choked apology expression hands open own-lap pleading "main galat thi" verbal-only.
 
-## Canon locks (carry forward)
-BAINIAN CHESTNUT-AUBURN BROWN ponytail+bangs amber beauty-mark mustard (NOT black). XUN spiky black mole-left hood DOWN dark BROWN hoodie black trousers. MUYAN center-part loose never ponytail pearl black blazer white shirt black trousers. QINGXIA long straight black PLAIN SOLID black-and-white NO pattern/checker/blazer.
-ALL BLANK no text/numerals/logos/signs/posters/UI; cups NO steam (watch tray-cup steam drift — emphatic cold-still clause). NO faceless fronts (fg partial = back-of-head only or full face; bg figures full faces exact count/wardrobe). CONTACT=GAP frozen hands short in air wide spacing. NO sweat/motion/vibration/swoosh/glyphs. Tears glisten only. EXACTLY 2 arms/person. Sequential refs only; verify HEAD vs origin before generating (stale-workspace reset if mismatch).
+## Locked map s11-s50 (BeatSync rotation)
+s11 wide near-hug GAP hover sisters, Xun rising bg protest confetti-in-hair plain; s12 medium Muyan hand HOVER above Qingxia head GAP no pat; s13 close Xun exasperated rise; s14 OTS Xun villain-protest; s15 detail Xun midnight-slip freeze own-hand own-cheek air; s16 wide doorway Muyan alert "who midnight" Xun storming to bedroom door; s17 medium Xun doorway black-pot warning own-air; s18 close Xun frozen storm-stride to door; s19 OTS Muyan shoulder Qingxia anxious grave question; s20 detail Bainian snort-laugh taunt auburn; s21 wide Bainian monkey-brag claw-gestures own-air Muyan cold glare Qingxia listening; s22 medium Muyan helpless glance then serious soft-heart rule; s23 close Muyan fifth-annoying verbal Bainian pout edge; s24 OTS Qingxia shoulder Bainian protest point own-air; s25 detail Muyan cold-glare silence raised palm own-air; s26 wide Muyan money-example verbal faces-only NO numerals Bainian shocked bg; s27 medium Bainian shocked how-know hands own cheeks air; s28 close Muyan ignore Bainian instruct soft-not-hard Qingxia; s29 OTS Qingxia wooden nod understanding; s30 detail Muyan faint smile accepted; s31 wide Qingxia wiping tears thanks broom leaning wall blank; s32 medium Muyan cold clean-room order Qingxia wiping own tears tissue; s33 close Bainian "again me?" dismay; s34 OTS Qingxia shoulder Muyan broom-threat verbal point own-air; s35 detail Bainian pout wronged fine-I-go; s36 wide hallway guest-door Bainian fleeing stride, Wanqing emerging bedroom bg sage loungewear copper-wavy bangs evening; s37 medium Muyan shut-up hurry-clean point own-air Bainian cornered edge; s38 close Bainian frightened frozen run-stride "I go now"; s39 wide evening corridor Wanqing risen bedroom doorway sleepy; s40 medium Wanqing walking lost-in-thought toward dining unaware; s41 wide dining dinner table blank dishes Wanqing frozen stare Qingxia opposite Muyan head; s42 medium mutual surprise two-shot across table; s43 close Muyan recounting gesture own-air; s44 OTS Qingxia shoulder Wanqing angry-flame; s45 detail Wanqing worried press-conference realisation glisten no screens/text; s46 wide Wanqing questioning Muyan leaning sniff GAP to hair brows raised wet strands ONLY; s47 medium Wanqing why-not-inform outsider hands own chest aggrieved; s48 close Muyan calm sleeping-soundly reply; s49 OTS Wanqing shoulder Muyan sniffing twice brows furrowed GAP; s50 detail Wanqing damp messy hair bewildered NO sweat beads, Muyan hand hover own-air GAP near hair.
+
+## Canon locks
+BAINIAN CHESTNUT-AUBURN BROWN ponytail+bangs amber beauty-mark mustard (NOT black). XUN spiky black mole-left hood DOWN dark BROWN hoodie black trousers. MUYAN center-part loose never ponytail pearl black blazer white shirt black trousers. QINGXIA PLAIN SOLID white top black lower NO pattern/blazer/suit. WANQING chestnut-copper wavy hair+bangs sage loungewear.
+ALL BLANK no text/numerals (money verbal only)/logos/signs/posters/UI/screens; cups NO steam emphatic cold-still; tissue box/broom/dishes/glasses PLAIN BLANK. NO faceless fronts. CONTACT=GAP: hug->hover near, head-pat->hover above head, sniff->lean GAP, sweep-beat verbal only, monkey-claw own-air. NO sweat beads (wet hair strands only)/motion/vibration/swoosh/glyphs. Tears glisten/stream ok NO snot. EXACTLY 2 arms/person. Confetti on Xun hair PLAIN no glyphs. Sequential refs only; verify HEAD before generating.
