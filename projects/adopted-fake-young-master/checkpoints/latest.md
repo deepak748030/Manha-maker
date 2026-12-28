@@ -1,22 +1,22 @@
-# CH183 Batch-4 NEXT — 25/50 PASS clean (s26-s35 lunge/entryway/living-room sofa-tea)
+# CH183 Batch-5 NEXT — 34/50 PASS (s29-fix + stay-vote/celebration s36-s44)
 
-Committed PASS: s01-s25 all (25). No holds entering B4.
+Committed PASS: s01-s28, s30-s35 (34). HELD: s29 -> B5 head fix.
 
-## B4 queue (10 gens)
-1. s26 wide walkway: Bainian lunge-step frozen mid-stride toward Xun back direction, reaching arm in EMPTY AIR stopping GAP before Xun back (NO jump/contact), Xun walking ahead unaware, living-room door bg.
-2. s27 medium: Muyan raised palm scold frozen own-air beside Bainian (NO ear contact), Bainian halted clutching OWN ear wincing, GAP all.
-3. s28 close: Muyan low soft threatening warning expression (ghost-quiet menace verbal), eyes half-lidded stern; Bainian edge shrinking nervous smile hands up own-air innocence.
-4. s29 OTS: over Qingxia shoulder entering living room — she pauses at threshold looking into simple grand room, sofa ahead blank walls, others spaced bg.
-5. s30 detail: Qingxia hand hovering own-air above sofa arm (studying, not touching yet) + sofa fabric detail, plain room bg blank.
-6. s31 wide living room: Qingxia seated on sofa centre studying surroundings unfamiliar-yet-familiar, Muyan/Xun/Bainian spaced around room GAP all, tea tray table plain cup no steam.
-7. s32 medium: Qingxia contemplative on sofa glancing around room (home-feeling realisation verbal), hands folded own lap, others edge GAP.
-8. s33 close: Muyan offering words, Qingxia taking PLAIN tea cup with BOTH OWN hands, eyes souring wet glisten only, cup NO steam, Muyan hand withdrawn GAP.
-9. s34 OTS: over Muyan shoulder Qingxia holding cup looking around warm room with wet-glisten grateful eyes, sofa/cushions blank bg.
-10. s35 detail: close Qingxia choked whisper expression hands cupped around own plain tea cup at chest, tear glisten single lash only, warm light.
+## B5 queue (10 gens)
+1. s29-fix OTS: Qingxia back-of-head fg left at living-room threshold looking in; background EXACTLY 3 figures only, spaced, FULL FACES drawn (never faceless/bun extras): MUYAN centre-part black blazer pearl; XUN dark BROWN hoodie hood DOWN black trousers mole; BAINIAN chestnut-auburn ponytail mustard hoodie. NO extra people anywhere.
+2. s36 medium: Muyan hand hovering frozen in own air beside Qingxia head GAP (NO pat/contact), Qingxia surprised still holding cup own hands, tender awkward.
+3. s37 medium: Qingxia looking up deciding on stay, hands folded own lap hopeful-soft, Muyan edge hopeful GAP.
+4. s38 wide: Xun protest gag — Xun pointing own-air mid-protest at frame edge ignored, others turned toward Qingxia GAP, comic.
+5. s39 medium: Qingxia soft nod decides stay small smile, Bainian delighted both hands clasped own chest own-air.
+6. s40 close two: Muyan + Xun quiet plea hopeful hands clasped own, Qingxia centre edge listening, wet glisten only.
+7. s41 medium: Bainian applause own-air at chest (own palms together clapping), joyful grin, others GAP.
+8. s42 detail: plain popper cone blank in Bainian hands tilted up, few plain confetti pieces in air NO glyphs, blank faces none needed (hands/cone fg).
+9. s43 wide celebration: room joyful, FEW plain confetti pieces landed on Xun hair, Xun deadpan unamused, others GAP own-air hands.
+10. s44 medium: Muyan hand hovering GAP near Xun head to brush confetti (NO touch), Xun leaning away flinch deadpan, Bainian snickering own-hand mouth.
 
-## Later arcs (locked)
-b36-b42 stay-vote: Muyan hovering hand near Qingxia head GAP no pat, Xun ignored protests point own-air, Qingxia decides stay, Muyan-Xun quiet plea hovering hands GAP. b43-b50 applause own-air chest, plain popper cone blank confetti pieces few on Xun hair, Xun speechless turn Bainian dopey, Muyan scold-ghost voice expression Bainian innocence hands-up, hovering confetti-clean GAP near Xun head, final plea clasped own hands close.
+## Final arc remaining (locked)
+s45-s50: Muyan scold-ghost warning expression to Bainian innocence hands-up own-air; hovering confetti-clean GAP wide; Xun speechless turn; final plea close Muyan clasped own hands to Qingxia; warm closing wide living room all spaced GAP plain cup/table blank.
 
 ## Canon locks
-BAINIAN CHESTNUT-AUBURN BROWN ponytail+bangs amber beauty-mark mustard (NOT black). XUN spiky black mole-left hood DOWN brown hoodie black trousers. MUYAN center-part loose never ponytail pearl black blazer+trousers. QINGXIA long straight black PLAIN SOLID black-white NO pattern/checker.
-ALL BLANK no text/numerals/logos/signs/posters/UI; cups NO steam (plain tea surface). NO faceless fronts (foreground back-of-head or full face). CONTACT=GAP frozen hands short in air. NO sweat/motion/vibration/swoosh/glyphs. Tears glisten only. EXACTLY 2 arms/person. Sequential refs only.
+BAINIAN CHESTNUT-AUBURN BROWN ponytail+bangs amber beauty-mark mustard (NOT black). XUN spiky black mole-left hood DOWN dark BROWN hoodie black trousers. MUYAN center-part loose never ponytail pearl black blazer white shirt black trousers. QINGXIA long straight black PLAIN SOLID black-white NO pattern/checker.
+ALL BLANK no text/numerals/logos/signs/posters/UI; cups NO steam. NO faceless fronts (fg partial = back-of-head only or full face; distant bg figures full faces + exact wardrobe, EXACT count). CONTACT=GAP frozen hands short in air. NO sweat/motion/vibration/swoosh/glyphs. Tears glisten only. EXACTLY 2 arms/person. Sequential refs only.

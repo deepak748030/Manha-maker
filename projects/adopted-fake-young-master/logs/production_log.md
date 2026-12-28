@@ -370,3 +370,4 @@
 - 2026-12-22 CH183 B1: 7/10 PASS (s03-s05,s07-s10) committed; HELD s01/s02/s06 GAP-contact drifts (hand-on-chest / arm-grip / arm-around-waist) -> B2 fixes head -> 7/50.
 - 2026-12-22 CH183 B2: 8/10 PASS (s01/s02/s06 GAP fixes RESOLVED, s11-s13, s16, s17) committed; HELD s14 faceless-Muyan + s15 Qingxia-pattern -> B3 fixes -> 15/50.
 - 2026-12-22 CH183 B3: 10/10 PASS (s14/s15 fixes resolved, s18-s25) committed -> 25/50 clean.
+- 2026-12-22 CH183 B4: 9/10 PASS (s26-s28 GAP lunge/scold, s30-s35 living-room tea arc), s29 held extra-faceless/green-hoodie -> 34/50.
