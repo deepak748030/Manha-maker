@@ -2072,3 +2072,8 @@ CH205 COMPLETE 50/50. Next CH206 PREP.
 
 ## CH206 PREP — 0/50
 Drive folder Chapter_206 (1yk2vlyqOJOlSaVXx3ZQV4VV2xpQCGO12): narration 1fFQcUdRl3BeDc-ADgYsygxi0F-cYQNkU (6462B), BeatSync 1c-fRHezmd6zGOyn53JwewNCcm-UZPXq_ (13658B, 50/488s, Su Muyan Ka Sangharsh!), preprod 1j9T2nEkFsE-EgaV4_lh2RTEwFqW4AxmG (5976B), beats json 1bNnijhWnCpFZtYaWUk7n7ATBjNVi0Qg8 (124221B, located NOT read). Source https://www.8novel.com/read/32404/?3122331. Next-day Su villa, four sisters only (Xun/Xinrou absent), phone-video sanitized blank slab, shoulder-grab sanitized hover-GAP, tears = eye-corner glisten only. Locked map in checkpoints/latest.md.
+
+## CH206 B1 — 8/50 (8 PASS, 2 HOLD)
+PASS: s01, s02, s03, s05, s06, s07, s08, s09.
+HOLD/rm: s04 (Bainian pink cheek blush), s10 (horizontal panel-split line).
+Next B2: s04r + s10r + s11-s18.
