@@ -505,3 +505,4 @@
 - CH200 B4 35/50 (10/10 clean incl s25r/s27r retries). Next B5 s36-s45.
 - CH200 B5 45/50 (10/10 clean). Next FINAL s46-s50.
 - CH200 FINAL 48/50 (3 PASS s46/s49/s50; HOLD s47r/s48r blush). Next CLOSE retries only.
+- CH200 CLOSE 50/50 COMPLETE (s47r+s48r PASS). CH200 done.

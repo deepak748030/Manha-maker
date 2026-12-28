@@ -1887,3 +1887,7 @@ Next FINAL: s46-s50 (5 scenes incl reward + cliffhanger).
 PASS: s46, s49, s50.
 HOLD/rm: s47 (blush cheek patch), s48 (blush patches + earring hoop).
 Next CLOSE: s47r+s48r only.
+
+## CH200 CLOSE — 50/50 COMPLETE
+PASS: s47r, s48r. CH200 DONE 50/50.
+Chain: PREP 6bdba65 -> B1 8d3768a 10/50 -> B2 d6bfbf3 17/50 -> B3 b50db98 25/50 -> B4 f85e72e 35/50 -> B5 b0f3cc1 45/50 -> FINAL 2c4d07b 48/50 -> CLOSE 50/50.
