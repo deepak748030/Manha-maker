@@ -1,22 +1,22 @@
-# CH185 B5 NEXT — 30/50 PASS (holds s28/s32/s33/s34 -> fixes first)
+# CH185 B6 NEXT — 39/50 PASS (hold s35 -> fix first, then s41-s49)
 
-Committed PASS: s01-s27, s29, s30, s31 (30). Holds entering B5: s28, s32, s33, s34 (removed).
+Committed PASS: s01-s34, s36-s40 (39). Hold entering B6: s35 (removed).
 
-## B5 queue (10 gens)
-1. s28-fix close: XUN coaching hand own-air; QINGXIA holding BLANK papers in BOTH her OWN hands at waist (exactly TWO hands total on papers, absolutely NO extra hand on chest — apology shown by face/head-shake only). Papers COMPLETELY BLANK no notation/text.
-2. s32-fix medium: QINGXIA earnest apology BOTH hands own chest, eyes WET-GLISTENING only — absolutely NO tear trails on cheeks, NO tear drops hanging/falling; MUYAN edge doorway listening softening GAP; blank papers on desk.
-3. s33-fix close: QINGXIA face-to-face apology hand own chest; eyes wet-glistening with NO tear drops/trails anywhere on face; Muyan edge profile GAP.
-4. s34-fix OTS: fg MUYAN = BACK OF HEAD in top corner + one shoulder only, LONG loose center-part hair flowing down BOTH sides (absolutely NEVER a ponytail, NEVER a single hanging strand mass); -> XUN dismissive wave own-air, QINGXIA extending BLANK papers GAP short other hand own chest (exactly 2 hands).
-5. s35 detail: BLANK papers hovering mid-air GAP between Qingxia firm-refusal hand (short, not touching) and Xun raised-brow hand own-air; Qingxia head-shake firm face edge.
-6. s36 wide: XUN leaning back at desk arms crossed OWN chest taunting; QINGXIA clutching blank papers in BOTH own hands at own chest refusing vow face; lamp/desk/morning? night bedroom blank.
-7. s37 medium: QINGXIA silence fallen, helpless bitter small smile eyes downcast, blank papers lowered in both own hands at waist.
-8. s38 close: XUN leaning forward generous open-palm gesture own-air offering help grin; QINGXIA surprised up-glance edge hand own chest.
-9. s39 OTS over XUN spiky back-head fg (hoodie shoulder) -> QINGXIA stunned small + MUYAN awkward embarrassed frozen standing side, wide GAPS, papers blank lowered in Qingxia own hands.
-10. s40 wide NEXT MORNING exactly 3: QIMING (silver swept white moustache/goatee charcoal vest) + XINLAN (auburn curls pearls pink cardigan) gloomy elders + WEN (ash-blond beige blazer knotted tie, WHEELCHAIR side visible at table) breakfast table PLAIN blank bowls/glasses NO steam.
+## B6 queue (10 gens)
+1. s35-fix detail: BLANK papers mid-air GAP untouched; Qingxia firm refusal (one hand chest, one extended GAP short, exactly 2 hands), Xun raised-brow lean-back hand own-air. EMPHATIC: ALL SKIN COMPLETELY DRY — absolutely NO sweat drops/beads on Xun, Qingxia or anywhere.
+2. s41 wide morning dining exactly 3: QIMING burdened speaking mid-sentence, one hand gesture own-air above table, weary strained face (work of ten); XINLAN + WEN listening gloomy; BLANK bowls/glasses NO steam.
+3. s42 medium: WEN magnanimous calm nod, one hand resting own chest/table, gracious reassuring face; QIMING turned toward him listening; wheelchair side visible.
+4. s43 close: QIMING proud delighted grin, pointing gesture own-air toward Wen side (praising his big-hearted son), eyes bright approving.
+5. s44 OTS over QIMING silver back-head fg (vest shoulder) -> XINLAN thoughtful suggesting pose, one hand raised own-air considering, Wen bg listening exactly 3 total.
+6. s45 detail: QIMING cold-snort exasperated, brows low, one hand waving own-air dismissive; BLANK breakfast bowls + glasses foreground edge NO steam, skin dry NO drops.
+7. s46 wide: elders leaning over table in worry (Xinlan hand own cheek sighing, eyes glisten NO tears trails); tall floor-to-ceiling window INTACT blank glass bg centre; Wen edge listening. Exactly 3.
+8. s47 medium: QIMING snapping angry, brows knitted, one fist HOVERING GAP above table own side (absolutely NO smashing contact), mouth open sharp; XINLAN startled wide eyes beside.
+9. s48 close: XINLAN frowning suspicion, brows knitted tight, fingertips at OWN chin in thought, new possibility dawning; QIMING partial edge listening. Eyes glisten only NO tear drops/trails.
+10. s49 OTS over XINLAN auburn-curls back-head fg (pearl earring edge, pink cardigan shoulder) -> QIMING+WEN frozen staring past; floor-to-ceiling window BEHIND THEM now SHATTERED — spiderweb cracks in glass PANE ONLY, absolutely NO flying shards, NO debris motion, blank frame; mouths open shock. Exactly 3 people.
 
-## FINAL queue next (s41-s50, 10 gens)
-s41 wide Qiming burdened speaking gesture own-air (work of ten), Xinlan+Wen gloomy listening exactly 3; s42 medium Wen magnanimous nod hand own chest, Qiming turned; s43 close Qiming proud delighted grin point own-air at Wen; s44 OTS Qiming silver back-head fg -> Xinlan thoughtful suggesting gesture own-air, Wen bg; s45 detail Qiming cold-snort exasperated wave own-air, blank bowls fg NO steam; s46 wide elders leaning worry, tall floor-to-ceiling window INTACT blank glass bg, Xinlan hand own cheek sigh; s47 medium Qiming snapping angry fist hovering GAP above table own side, Xinlan startled; s48 close Xinlan frowning suspicion brows knitted hand own chin, Qiming edge; s49 OTS Xinlan auburn-curls back-head fg -> Qiming+Wen frozen stare, window BEHIND SHATTERED cracks PANE ONLY no flying shards/motion; s50 detail shattered window pane close cracks only + trio shocked profiles small bg cliffhanger NO text.
+## FINAL after B6 (1 gen)
+s50 detail: shattered floor-to-ceiling window PANE close-up, radiating cracks only (no flying glass, no motion); trio shocked profiles SMALL blurred bg at bottom edge looking up; cliffhanger END. Absolutely NO text, NO sound-effect lettering, NO "Man" glyphs anywhere. Skin dry NO sweat.
 
 ## Canon locks
-QINGXIA JET-BLACK straight center-part NO bangs emphatic + close FIRST, PLAIN SOLID white/black NO blazer NO jewelry, EXACTLY 2 hands/arms counted in EVERY frame (s28 lesson). MUYAN center-part LONG loose NEVER ponytail (incl fg back-heads — hair flows both sides), pearl stud only, blazer+BLACK TROUSERS day / dark sleepwear night. WANQING copper WAVY+bangs sage. BAINIAN AUBURN ponytail emphatic NOT black, ONE beauty mark below LEFT eye, mustard. XUN spiky black mole left cheek dark brown hoodie hood DOWN black trousers. QIMING silver swept + white moustache/goatee charcoal vest. XINLAN auburn curls pearls pink cardigan. WEN ash-blond beige blazer knotted tie wheelchair.
-ALL BLANK papers/phone/dishes/glasses/bowls/knife PLAIN; cups NO steam emphatic cold-still. CONTACT=GAP. NO sweat/drops, NO sigh puffs, NO vibration/motion marks, NO glyphs/vein. TEARS = wet GLISTEN in eyes ONLY — NO tear trails down cheeks, NO hanging/falling drops (s32/s33 lesson). Back-head fg real hair NEVER oval. Verify HEAD first; 10/turn incl FAILED attempts count; QA every scene vs map, count hands/arms in QA.
+QIMING silver swept hair + white moustache/goatee + charcoal vest. XINLAN auburn curls + pearls + pink cardigan. WEN ash-blond swept + beige blazer + knotted tie + wheelchair at table. (Night arc chars done: Qingxia jet-black straight NO bangs NO jewelry exactly 2 hands; Muyan center-part NEVER ponytail pearl; Xun spiky mole dark brown hoodie.)
+ALL BLANK papers/bowls/glasses/dishes PLAIN; cups NO steam emphatic. CONTACT=GAP (fist above table no smash; papers hover untouched). NO sweat beads/drops/droplets ANYWHERE emphatic every prompt (s35 lesson), NO sigh puffs, NO vibration/motion marks, NO glyphs/vein. TEARS glisten eyes ONLY no trails/drops falling. Window shatter = cracks in pane ONLY frozen, no shards flying. Verify HEAD first; 10/turn incl FAILED attempts; QA count hands + check skin dry every scene.

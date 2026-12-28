@@ -385,3 +385,4 @@
 - CH185 B2: 8/10 PASS committed (s04-fix,s07-fix,s08-fix,s13-s17) -> 15/50. Held s11 hands-on-plate GAP fail + s12 vibration marks -> B3 fixes (plate on table hover; NO tremble marks emphatic).
 - CH185 B3: 9/9 PASS committed (s11-fix,s12-fix,s18-s24) -> 24/50. s25 NOT generated (turn limit) -> B4 first + s26-s34.
 - CH185 B4: 6/10 PASS committed (s25,s26,s27,s29,s30,s31) -> 30/50. Held s28 third-hand arms violation, s32/s33 streaming tears, s34 fg malformed/ponytail-look -> B5 fixes.
+- CH185 B5: 9/10 PASS committed (s28/s32/s33/s34 fixes + s36-s40) -> 39/50. Held s35 Xun sweat-drop -> B6 fix. B6 = s35-fix + s41-s49; FINAL = s50 solo cliffhanger.
