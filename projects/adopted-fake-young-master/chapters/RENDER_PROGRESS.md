@@ -1967,3 +1967,8 @@ Next FINAL: LEAD s38r+s39r+s40r+s41r + s43-s48.
 PASS: s38r, s39r, s40r, s41r, s44, s45, s47, s48.
 HOLD/rm: s43 (cheek dot), s46 (hand contact).
 Next CLOSE: LEAD s43r+s46r + s49+s50.
+
+## CH202 CLOSE — 48/50 (2 PASS, 2 HOLD)
+PASS: s43r, s50.
+HOLD/rm: s46r (Bainian shorts), s49 (Bainian topknot).
+Next COMPLETION: s46r2 + s49r only.
