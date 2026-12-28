@@ -2060,3 +2060,8 @@ Next B4: s30-s39 sanitized ointment GAP sequence.
 ## CH205 B4 — 39/50 (10 PASS, 0 HOLD)
 PASS: s30, s31, s32, s33, s34, s35, s36, s37, s38, s39.
 Next FINAL: s40-s49.
+
+## CH205 FINAL — 48/50 (9 PASS, 1 BLOCKED)
+PASS: s40, s42, s43, s44, s45, s46, s47, s48, s49.
+BLOCKED: s41 (moderation) — s41r softened leads CLOSE.
+Next CLOSE: s41r + s50.
