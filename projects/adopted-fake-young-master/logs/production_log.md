@@ -432,3 +432,4 @@
 - CH191 B1-partial 7/50 (s03/s09/s10 HOLD rm'd). Next B2: retries s03,s09,s10 + s11-s17.
 - CH191 B2 committed 17/50 (10/10 PASS). Next B3 s18-s27.
 - CH191 B3-partial 25/50 (s23 jewelry, s27 jeans HOLD rm'd). Next B4: retries s23,s27 + s28-s35.
+- CH191 B4-partial 31/50 (s23/s31 jeans, s33 drop, s35 burgundy-hair HOLD rm'd). Next B5: retries s23,s31,s33,s35 + s36-s41.

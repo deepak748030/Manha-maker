@@ -1,4 +1,4 @@
-# CH191 B4 NEXT — 25/50 (B3-partial PASS s18,s19,s20,s21,s22,s24,s25,s26; HOLD s23 Qingxia star-earring jewelry, s27 Xun blue jeans — retries first in B4 + s28-s35)
+# CH191 B5 NEXT — 31/50 (B4-partial PASS s27,s28,s29,s30,s32,s34; HOLD s23 jeans-sliver, s31 Xun jeans, s33 drop on Bainian cheek, s35 Qingxia burgundy hair — retries first in B5 + s36-s41)
 
 CH191 "Aaj Raat Main Tumhara Intezaar Karungi!" — 605s, 50 beats. Drive folder `Chapter_191` `1GqmHYjRkJ9hsg1yxzmqSCaXU4YnjdXOj`; BeatSync `1z_EX1DJe3I2vZXnELtBjPWkQ4ZdSZXx-` (17782B); Narration `16JRfmUXvrWHPX2nmvYOGFRCWRnmGn8ks` (8089B); preprod `124yPWZf4lMxxPJ3oY7bnJWz_gS4PC9O3`; beats json `1NmIas46jyKpybNfloMRQNoWVp1e1DJYH` NOT read. 8novel `?3122316` VERIFIED 第191章 蘇沐顏："今晚我等你！" (prev `?3122315`, next `?3122317`).
 

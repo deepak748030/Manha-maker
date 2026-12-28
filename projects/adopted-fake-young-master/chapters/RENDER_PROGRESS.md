@@ -1573,3 +1573,6 @@ Retries PASS: s03 hoodie head-chest crop; s09 waist-up OTS halt GAP no trousers 
 
 ## CH191 B3-partial — 8/10 PASS (25/50)
 PASS s18 frantic denial; s19 OTS baffled shrug; s20 blush repack; s21 turn-away doorway; s22 sofa gaosi+knife; s24 Bainian doorway excited; s25 pointing GAP slab; s26 Bainian shocked. HOLD: s23 Qingxia STAR EARRING (jewelry lock); s27 Xun BLUE JEANS seated. Retries in B4.
+
+## CH191 B4-partial — 6/10 PASS (31/50)
+PASS s27-retry waist-up shrug; s28 Qingxia weary palm; s29 OTS hands-on-hips; s30 Bainian smug flick; s32 finger-jab GAP; s34 OTS Bainian glare. HOLD: s23-retry Xun blue-greys sliver bottom-left; s31 Xun blue JEANS legs seated; s33 sweat/tear drop on Bainian partial cheek; s35 Qingxia BURGUNDY hair (cast.json drift, lock=jet-black straight center-part). Retries in B5.
