@@ -520,3 +520,4 @@
 {"parent": "93fb9fcceff53f9213ac0d8bfb4954ea9e0851ee", "note": "CH188 B4-partial 38/50: 9 PASS, s34 blocked HOLD. Next B5: s34-fix + s40-s48.", "staged": {}}
 {"parent": "e30ed25c039445ace70d70a4549be5b591cdfcda", "note": "CH188 B5 done 48/50: s34-fix+s40-s48 PASS. Next FINAL: s49+s50 (2 gens).", "staged": {}}
 {"parent": "0e77cba1b5d47ce811c2d2c2b7e0149930ec9a29", "note": "CH188 COMPLETE 50/50 FINAL PASS. Next: CH189 PREP.", "staged": {}}
+{"parent": "b03e4bf07e4109be6aacca931300a07d81863e85", "note": "CH189 PREP done 0/50: Drive FULL + 8novel ?3122314 verified, GAP/no-blood map locked. Next B1: s01-s10.", "staged": {}}

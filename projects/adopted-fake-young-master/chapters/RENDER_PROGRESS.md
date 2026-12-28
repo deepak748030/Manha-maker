@@ -1513,3 +1513,6 @@ s34-fix squared-off fist GAP own-shoulder (softer wording PASS); s40 denial palm
 
 ## CH188 FINAL COMPLETE — 50/50 PASS
 s49 OTS straight both-knees hands-on-thighs dense shock; s50 low kneeling-profile cliffhanger finger-GAP edge. CH188 COMPLETE 50/50 (PREP aa7e087; B1 0d39dc2 9/50; B2 fc0861f 19/50; B3 93fb9fc 29/50; B4-partial e30ed25 38/50 s34 blocked; B5 0e77cba 48/50). Next: CH189 PREP.
+
+## CH189 PREP COMPLETE — 0/50
+"Wushou Ka Ant!" Drive FULL (Narration 10374B + BeatSync 19603B b01-b50 773s + preprod; beats json NOT read) + 8novel ?3122314 第189章 無綬卒 DIRECT VERIFIED (prev ?3122313/next ?3122315). ALL violence GAP-override map locked in checkpoints/latest.md (no blood/contact/shatter/stomp; broken whisk floor props; blank phone/pot). Next B1: s01-s10.

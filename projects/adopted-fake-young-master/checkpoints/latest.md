@@ -1,77 +1,79 @@
-# CH188 COMPLETE — 50/50 FINAL PASS (s49+s50; base 0e77cba)
-NEXT CHAPTER: CH189 PREP — Drive FULL reads (Chapter_189 folder: Narration + BeatSync + preprod) + 8novel verify (CH188 page next-link ?3122314, verify DIRECT at PREP) + lock beat map in this checkpoint (replace map below) before any generation. Standing locks + ≤10 gens/turn + QA vs map every scene.
+# CH189 B1 NEXT — 0/50 (PREP done; base b03e4bf CH188 COMPLETE)
+NEXT TURN ORDER (10 gens): B1 s01-s10 map below. ALL violence = frozen GAP statue poses, wide empty air, NEVER contact/strike/slap/smash/grab wording in prompts; calm portrait wording. Then B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo.
 
-Title: "Su Xun Aur Wushou Ka Aamna-Saamna!" (8novel 第188章蘇尋無綬間的交鋒 `?3122313` DIRECT VERIFIED prev ?3122312/next ?3122314; Drive folder `15IHCxKdWuXYwsKQYoLN6V6rT0XDhIygS`; Narration `1cXYABqBZvaDcow0ae2bodbR7oozTPdLD` FULL 7115B; BeatSync `12KNXAe7VgrHPpngi38Xxm2hw6yUsm0dL` FULL 16178B b01-b50 546s; preprod `1JiiLcEiY5o1-a-95ciC3TJGASrF3cbA1` read; beats json `1QtXTa9IWSvIxfQpsY_9tri96rhu2XU_0` NOT read.)
+Title: "Wushou Ka Ant!" (8novel 第189章 無綬卒！ `?3122314` DIRECT VERIFIED prev ?3122313/next ?3122315; Drive folder `1LJWTvRRjCgDmG83LLqmw5St8dRS9NwkO`; Narration `1J2DZNHT_1nPBQMLKGHWeARla3FmMg4u8` FULL 10374B; BeatSync `1LkHyEgKoYXzzsYWo7dBQZiy8suohA7-M` FULL 19603B b01-b50 773s (b37-b42 shot-types by 5-cycle pattern + narration order); preprod `1lekHijqXuVeQsYQgNB1WYy1jTpXW1-MM` read; beats json `1Fh9bjaj5v6hjyf3xcuTlO5_Rs82_kbsD` NOT read.)
 
-## NEW canon CH188 (combat chapter — ALL GAP, moderation-safe)
-- SETTING: Su villa LIVING ROOM sofa all chapter. Cast per BeatSync ONLY: Xun (seated sofa back-to-camera b01-b15 -> STANDING b16+), Wushou, Qiming (from b04). Wen/Qingxia/Xinlan NOT staged (no bandage/wheelchair this chapter).
-- WUSHOU: grey robe, long white hair+beard, whisk DOWN at own side most frames; legacy ref `characters/anchors/wushou_face_ch132_s09.jpg` + text-lock (debut CH187 PASS).
-- COMBAT LOCKS (override source/BeatSync props): Xun "iron fist to eye" -> fist frozen GAP beside OWN shoulder toward elder's AIR, wide empty gap, NEVER strike/punch-at-face wording; Wushou two-finger block -> his 2 fingers raised GAP SHORT of fist mid-air NO contact; finger-twist/crack -> Wushou recoiling clutching OWN hand to OWN chest pained grimace, Xun palm-open GAP own-air, NO crack SFX text/lines; Wushou punch -> fist frozen GAP beside own shoulder stopping SHORT wide gap (NO motion blur/wind lines despite BeatSync prop); Xun one-finger stop -> single index finger extended hovering GAP just above/short of Wushou fist NO contact; pressure kneel -> Wushou kneeling both knees floor hands on OWN thighs head bowed, Xun finger raised GAP own-air, NO force glyphs/waves; "Pa" self-slap -> Wushou hand clutching OWN cheek dizzy eyes squeezed, "Pa" NEVER text; "Thud" -> kneeling pose only NO SFX text.
-- Xun seated b01-b15 arms along sofa; standing b16+.
+## NEW canon CH189 (Wushou end — ALL GAP, moderation-safe)
+- SETTING: Su villa LIVING ROOM continues CH188 end-state. Cast per BeatSync: Xun standing all chapter; Wushou kneeling b01-b35 attempts -> fallen seated/lying floor b36+; Qiming b05-b07 + b19-b24; Qingxia b15-b25 + b34-edge shout. Wen/Xinlan/Bainian/Wanqing NOT staged (phone voices only, never shown).
+- WUSHOU: grey robe long white hair/beard; whisk DOWN floor beside him b01-b25; BROKEN whisk pieces static on floor from b26 (BeatSync prop); b29 brandishes short broken handle piece GAP own-air.
+- VIOLENCE OVERRIDE LOCKS (BeatSync props overridden): slap "Pa" b08 -> Xun palm frozen GAP beside elder cheek wide air, head recoil only, NO contact, "Pa" NEVER text; kowtow/head-press b09/b11 -> kneeling forehead bowed low toward floor hands flat own-side floor, Xun palm hovering GAP wide air above head NO press/contact; hair-grab forehead smashing b14-b19 -> NO grab NO smash: elder bowed dizzy forehead low, Xun hand raised GAP own-air lecturing; Qingxia arm-pull b15-b17 -> her hands reach GAP SHORT of Xun arm, hands hover wide air NO grip/contact; repeated floor taps + blood b23-b25 -> single bowed dizzy pose, forehead near floor, hands supporting own floor, absolutely NO blood anywhere (dry clean skin emphatic); whisk strike b29 -> broken handle piece raised GAP own-air wide gap; back-of-head palm b32 -> palm extended GAP short, Xun turned away calm; porcelain pot throw/shatter b33-b35 -> pot INTACT blank on tea table always, Xun fist GAP own-shoulder, elder staggering BACKWARD leaning steps feet on floor hands own-air, NO shards NO flying-through-air; face slap flying b35 -> staggering lean only feet planted; foot stomp death b46-b50 -> Xun shoe/leg frozen GAP high wide air above/beside elder upturned face statue pose, NO contact NO stomp wording; final death b50 -> elder lying completely still floor eyes closed peaceful resting, Xun legs edge finger GAP, NO blood NO darkness blackout (normal bright living room).
+- PHONE b26-b28,b31-b32,b36: Xun holds own BLANK-screen phone to own ear (own-object hold ok), screen completely blank NO UI/text/video; b36 lowering phone toward own pocket GAP hand at pocket edge.
+- Xun phone-talk expressions cake/video beats = annoyed/open-mouth speaking faces only, NO text.
 
 ## Locked beat map (B1 s01-s10 / B2 s11-s20 / B3 s21-s30 / B4 s31-s40 / B5 s41-s49 / FINAL s50 solo)
-SET A recognition (sofa):
-s01 wide: Xun seated sofa BACK-TO-CAMERA head turned back over own shoulder; Wushou turning from sofa whisk-at-side shocked recognition face. 2.
-s02 medium: Wushou stunned realization; Xun seated back partial edge. 2.
-s03 close: Wushou awed-calculating close (medical-art wonder brows raised). 1.
-s04 OTS over Wushou grey back-head fg -> Qiming bewildered dumbfounded mid; Xun seated back edge. 3.
-s05 detail: Wushou close stern palm raised own-air "shut up" GAP + forced polite smile; whisk down. 1.
-SET B "we meet again" (Qiming between):
-s06 wide: Wushou polite smile to seated Xun (head turned confused); Qiming bewildered between. 3.
-s07 medium: Wushou smile frozen stiff; Qiming bewildered side. 2.
-s08 close: Wushou earnest self-intro close whisk edge. 1.
-s09 OTS over Wushou back-head -> Xun seated turned-face flat unimpressed "I know". 2.
-s10 detail: Wushou stunned-again close brows-up mouth-open. 1.
-SET C arrogant exchange (seated Xun):
-s11 wide: Wushou beard-stroking arguing standing before sofa; Xun seated calm back. 2.
-s12 medium: Wushou indignant point own-air GAP toward Xun direction; Xun seated back edge. 2.
-s13 close: Xun seated head-turned cheeky grin 3/4 face. 1.
-s14 OTS over Xun spiky back-head fg -> Wushou bulging-eye choked close. 2.
-s15 detail: Wushou forced-laughing "interesting" close beard-stroke own beard. 1.
-SET D Xun stands accuses:
-s16 wide: Xun STANDING before Wushou laughing question; Wushou listening. 2.
-s17 medium: Wushou uncomfortable short-answer; Xun standing edge. 2.
-s18 close: Xun deductive close index raised own-air counting. 1.
-s19 OTS over Xun back-head fg -> Wushou silent stunned. 2.
-s20 detail: Xun smug concluding close tilt question. 1.
-SET E squared-off fists GAP challenge:
-s21 wide: squared-off laughing face-to-face; Xun fist frozen GAP beside OWN shoulder toward elder air feet planted; Wushou calm beard-stroke. 2.
-s22 medium: Wushou laughing lecture palms own-air; Xun fist GAP edge. 2.
-s23 close: Xun laughing proposal fist GAP own-shoulder edge. 1.
-s24 OTS over Xun back-head -> Wushou mocking disdain squint whisk side. 2.
-s25 detail: Xun casual-warning close fist GAP raised. 1.
-SET F two-finger block GAP:
-s26 wide: Xun fist halted mid-air GAP halfway (wide empty gap before Wushou); Wushou smug TWO fingers raised GAP SHORT of fist NO contact. 2.
-s27 medium: Wushou smug head-shake two-fingers GAP. 2.
-s28 close: Wushou smug lecture close whisk edge. 1.
-s29 OTS over Wushou back-head -> Xun playful palm OPEN GAP beside own shoulder. 2.
-s30 detail: Wushou recoil clutching OWN hand to OWN chest grimace (crack-beat, no contact shown). 1.
-SET G twist recoil -> punch GAP:
-s31 wide: Wushou recoiling leaning back clutching own wrist pained; Xun palm GAP calm. 2.
-s32 medium: Wushou dark-face fist frozen GAP beside own shoulder preparing; Xun edge palm GAP. 2.
-s33 close: Wushou stern-angry fist GAP own-shoulder edge. 1.
-s34 OTS over Xun back-head -> Wushou fist extended frozen GAP stopping SHORT toward Xun air uneasy. 2.
-s35 detail: hands-only two forearms facing with WIDE AIR GAP — Wushou fist GAP vs Xun single index extended GAP hovering (no contact). 2 crops.
-SET H time-freeze disbelief:
-s36 wide: frozen tableau: Xun index GAP toward Wushou fist GAP, both statue-still (NO blur/lines); sofa bg. 2.
-s37 medium: Wushou wide-eye disbelief fist GAP still extended; Xun finger GAP edge. 2.
-s38 close: Wushou impossible-shock close mouth open. 1.
-s39 OTS over Wushou back-head -> Xun smug single-finger GAP raised own-air. 2.
-s40 detail: Wushou denial head-shake close palms raised own-air out. 1.
-SET I pressure + Qiming:
-s41 wide: Xun fingertip GAP hovering above Wushou lowered fist; Wushou straining lean. 2.
-s42 medium: Wushou both hands up bracing own-air strained, knees bending slight crouch; Xun finger GAP edge. 2.
-s43 close: Qiming dumbfounded theatrical stare mouth-open. 1.
-s44 OTS over bent Wushou back-head fg low -> Xun casual speaking finger GAP; Qiming edge stunned. 3.
-s45 detail: Wushou gritted-teeth whisper close grip own thigh. 1.
-SET J kneel cliffhanger:
-s46 wide: Wushou ON BOTH KNEES floor head bowed dizzy hand clutching OWN cheek other hand own thigh; Xun standing calm before him. 2.
-s47 medium: Xun casual wrist-roll own-hand own-air speaking down; Wushou kneeling up-shocked defiant. 2.
-s48 close: Wushou kneeling face-up defiant impossible shout close. 1.
-s49 OTS over Xun standing back-head fg -> Wushou straight both-knees hands-on-thighs head-low dense shock. 2.
-FINAL s50 detail: low detail Wushou kneeling profile both knees floor head raised stunned toward Xun partial edge (standing legs + one finger raised GAP own-air); cliffhanger.
+Shot cycle per BeatSync: wide/medium/close/OTS/detail repeating.
+SET A identity shock (kneeling elder):
+s01 wide: Wushou kneeling head RAIsed shock before standing grinning Xun, whisk floor beside elder. 2.
+s02 medium: Wushou kneeling head raised trembling-eye questioning hands on own thighs; Xun standing grinning edge. 2.
+s03 close: Wushou impossible-denial close eyes wide mouth open slight head-shake frozen. 1.
+s04 OTS over kneeling Wushou back-head fg low -> Xun laughing standing finger raised own-air GAP pointing gesture. 2.
+s05 detail: Qiming earnest guaranteeing close-detail hands own-air + stunned Wushou profile edge. 2.
+SET B impersonator accusation + GAP palm:
+s06 wide: Wushou kneeling glaring up reasoning; Qiming puzzled standing behind; Xun grinning standing edge. 3.
+s07 medium: Wushou kneeling glaring-up accusation shout-face hands thighs; Qiming puzzled behind edge. 2.
+s08 close: Wushou cheek-recoil head-turned squeezed-eye shock close; Xun palm frozen GAP at frame edge wide air NO contact. 1 (+cropped hand edge).
+s09 OTS over Xun back-head fg -> Wushou kowtow pose kneeling forehead bowed low hands flat floor own sides; Xun palm GAP wide air above head. 2.
+s10 detail: Wushou humiliated rage close forehead low fists clenched on own thighs vow face. 1.
+SET C head-press GAP + whisper:
+s11 wide: Xun standing calm hand raised GAP wide air above Wushou bowed kneeling head; forehead low floor-ward. 2.
+s12 medium: Wushou kneeling head raised defiant protest open-mouth; Xun standing edge calm. 2.
+s13 close: Xun leaning slightly head-tilted quiet cold close speaking, clear wide air gap around him. 1.
+s14 OTS over bent Xun back-head/shoulder fg -> Wushou terrified wide-eye pupils-shake kneeling hands thighs; Xun hand GAP own-air fg edge. 2.
+SET D Qingxia rushes GAP-stop:
+s15 detail: Qingxia rushing hands reaching GAP SHORT toward Xun raised arm own-air wide gap NO grip; Xun arm edge. 2.
+s16 wide: Xun lecturing standing palm GAP own-air; Qingxia beside hands lowered GAP; Wushou kneeling bowed below. 3.
+s17 medium: Qingxia worried protest hands clasped own chest; Xun calm edge reassuring palm GAP own-air. 2.
+s18 close: Qingxia changed-face struck close hands loosening down own sides stepping back pose. 1.
+SET E Qiming/Qingxia spat + dizzy elder:
+s19 OTS over Qingxia back-head fg -> Qiming angry shout finger own-air GAP; Wushou dizzy bowed bg small. 3.
+s20 detail: Qingxia firm-reply detail close hands relaxed own sides; Qiming partial edge finger GAP. 2.
+s21 wide: Qingxia stepped back beside sofa; Qiming arguing pointing own-air GAP beside sofa. 2.
+s22 medium: Qiming silenced fearful hands raised defensive own-air palms out; Qingxia firm profile edge. 2.
+s23 close: Wushou dizzy swaying close eyes squeezed head bowed low hands supporting own floor. 1.
+s24 OTS over bowed Wushou back-head fg low -> Xun stern standing finger raised GAP own-air commanding. 2.
+s25 detail: Wushou forehead bowed low near floor hands flat own floor trembling dizzy; broken-whisk pieces floor edge static. 1.
+SET F phone ring + broken whisk:
+s26 wide: Xun phone-to-own-ear paused surprised standing; Wushou bowed low kneeling hands floor; broken whisk pieces floor. 2.
+s27 medium: Wushou scheming-hopeful squint small smile kneeling hands thighs; Xun phone-ear profile edge GAP. 2.
+s28 close: Xun phone-ear annoyed refusal close open-mouth eyes sideways, blank phone edge. 1.
+s29 OTS over Xun back-head fg -> Wushou kneeling brandishing broken whisk handle piece raised GAP own-air wide gap cunning squint. 2.
+s30 detail: Wushou stunned-impossible close broken handle lowered in own hand; whisk pieces floor edge. 1.
+SET G pot intact + stagger:
+s31 wide: Xun phone-ear calm standing; Wushou staggering backward leaning steps hands own-air shocked; tea table intact blank porcelain pot. 2.
+s32 medium: Wushou palm extended GAP short wide air stunned; Xun turned-away phone-ear calm edge. 2.
+s33 close: Wushou furious close hands reaching own-air toward table direction; intact pot lower-corner edge GAP from hands. 1.
+s34 OTS over Xun back-head fg -> Xun fist frozen GAP own-shoulder; Wushou staggering back mid; Qingxia alarmed partial edge hands own-air. 3.
+s35 detail: Wushou staggering-backward detail leaning robe/legs steps hands own-air shocked-angry face edge; Xun palm GAP own-side edge. 2.
+SET H phone ends + cold verdict begins:
+s36 wide: Xun lowering blank phone toward own pocket annoyed dark face; Wushou fallen seated on floor leaning back hands supporting own floor dazed. 2.
+s37 medium: Xun stepping looking down cold lecture speaking stern; Wushou lying floor looking up bottom edge. 2.
+s38 close: Xun cold-furious close looking down annoyed lecture face. 1.
+s39 OTS over Xun shoulder fg -> Wushou lying floor weak arm raised GAP own-air hoarse defiant other hand floor support. 2.
+s40 detail: Xun proclamation detail close single finger raised GAP own-air stern declaring. 1.
+SET I pity refuse beg-offers secret:
+s41 wide: Xun long-sigh pity calm standing hands relaxed own sides; Wushou lying floor confused look up. 2.
+s42 medium: Xun gentle pity send-off speaking calm looking down; Wushou trembling fear hands clasped pleading own chest. 2.
+s43 close: Xun cold refusal close calm stern narrow-hearted explanation face. 1.
+s44 OTS over Xun back-head fg -> Wushou lying begging hands clasped own-air pleading up secret-offer face. 2.
+s45 detail: Xun dismissive uninterested detail close brow-raise slight turn-away. 1.
+SET J foot GAP freeze + still end:
+s46 wide: low wide Wushou terrified upturned face lying floor; Xun standing shoe/leg frozen GAP high wide air above face statue (normal light). 2.
+s47 medium: Wushou lying begging hands clasped up pleading good-man chance; Xun standing legs+calm edge top frame. 2.
+s48 close: Xun cold slow verdict close cold eyes speaking; own shoe/lower-leg frozen GAP at top edge. 1.
+s49 OTS low from floor: foreground bottom Wushou terrified upturned face edge -> Xun standing legs+shoe frozen GAP above wide air. 2.
+FINAL s50 detail: Wushou lying completely still floor eyes closed peaceful resting pose hands own thighs whisk beside; Xun standing legs edge + single finger raised GAP own-air. 2 (elder full + legs partial).
 
 ## Universal + character locks
-NO text/letters/numerals/bubbles/SFX ("Pa"/"Thud" NEVER)/signs/UI; ALL surfaces BLANK; single full-bleed 16:9 frame layered blank-surface depth (living room sofa/windows/pillars); CONTACT=GAP everywhere (fists/fingers/palms hover SHORT wide gap, NEVER contact incl two-finger block, one-finger stop, twist, pressure); NO faceless fronts (fg REAL back-of-head hair); NO sweat ANYWHERE emphatic x2 risky frames; NO tears this chapter (glisten only if needed); NO sigh puffs; NO motion blur/swoosh/vibration/crack-lines/force-waves/shock glyphs/vein; frozen statue poses for fight beats; exactly 2 arms/2 hands QA-counted; <=10 gens/turn incl retries; QA vs map every scene; git add -f; HEAD verify before gen; push -c http.postBuffer.
-XUN spiky mole dark-brown hoodie hood DOWN (seated b01-15, standing b16+). QIMING silver+white goatee charcoal vest. WUSHOU grey robe long white hair/beard whisk down-at-side (legacy ref). NO Wen/Qingxia/Xinlan staged CH188 per BeatSync.
-Anchors: characters/anchors/style_anchor_ch136_s44.jpg; su_xun/v01/front.png; su_qiming/v01/close.png; wushou_face_ch132_s09.jpg.
+NO text/letters/numerals/bubbles/SFX ("Pa"/"Dong" NEVER)/signs/UI; phone screen + pot + all surfaces BLANK; single full-bleed 16:9 frame layered blank-surface depth (living room sofa/windows/pillars/tea table); CONTACT=GAP everywhere (palms/fists/fingers/hands hover SHORT wide gap incl slap/press/grab/pull/strike/stomp beats — NEVER contact); NO BLOOD/gore ANYWHERE emphatic x2 (forehead/mouth blood overridden dry clean skin); NO faceless fronts (fg REAL back-of-head hair); NO sweat; NO tears (glisten only); NO sigh puffs (sigh = expression only); NO motion blur/swoosh/vibration/crack-lines/shatter-shards/force-waves/glyphs/vein; frozen statue poses fight beats; exactly 2 arms/2 hands QA-counted; <=10 gens/turn incl retries; moderation-blocked counts cap -> hold next batch, retry softer calm-portrait wording; QA vs map every scene; git add -f; HEAD verify before gen; push -c http.postBuffer.
+XUN spiky mole dark-brown hoodie hood DOWN standing all chapter. QIMING silver+white goatee charcoal vest. QINGXIA plain SOLID white/black NO blazer/jewelry, JET-BLACK straight center-part BARE forehead NO bangs emphatic, exactly 2 hands, anchor close FIRST in her frames. WUSHOU grey robe long white hair/beard, whisk floor/broken-pieces from b26 (legacy ref).
+Anchors: characters/anchors/style_anchor_ch136_s44.jpg; su_xun/v01/front.png; su_qiming/v01/close.png; su_qingxia/v01/close.png; wushou_face_ch132_s09.jpg.

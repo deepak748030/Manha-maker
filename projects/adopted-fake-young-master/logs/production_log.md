@@ -412,3 +412,4 @@
 - CH188 B4-partial committed 38/50 (s34 blocked, hold). Next B5: s34-fix + s40-s48.
 - CH188 B5 committed 48/50. Next FINAL: s49 + s50 cliffhanger (2 gens).
 - CH188 COMPLETE 50/50 FINAL committed. Next: CH189 PREP (Drive FULL + 8novel verify + map lock).
+- CH189 PREP committed 0/50 (Wushou Ka Ant; GAP/no-blood locks; map in checkpoint). Next B1: s01-s10.
