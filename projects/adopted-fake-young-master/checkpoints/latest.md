@@ -1,4 +1,4 @@
-# CH191 B2 NEXT — 7/50 (B1-partial PASS s01,s02,s04,s05,s06,s07,s08; HOLD s03 t-shirt drift, s09 jeans, s10 wrong-face+sweat — retries first in B2 + s11-s17)
+# CH191 B3 NEXT — 17/50 (B2 full 10/10 PASS incl s03/s09/s10 retries; base = B1-partial 5bb78bc)
 
 CH191 "Aaj Raat Main Tumhara Intezaar Karungi!" — 605s, 50 beats. Drive folder `Chapter_191` `1GqmHYjRkJ9hsg1yxzmqSCaXU4YnjdXOj`; BeatSync `1z_EX1DJe3I2vZXnELtBjPWkQ4ZdSZXx-` (17782B); Narration `16JRfmUXvrWHPX2nmvYOGFRCWRnmGn8ks` (8089B); preprod `124yPWZf4lMxxPJ3oY7bnJWz_gS4PC9O3`; beats json `1NmIas46jyKpybNfloMRQNoWVp1e1DJYH` NOT read. 8novel `?3122316` VERIFIED 第191章 蘇沐顏："今晚我等你！" (prev `?3122315`, next `?3122317`).
 

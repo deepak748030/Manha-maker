@@ -1567,3 +1567,6 @@ Title "Aaj Raat Main Tumhara Intezaar Karungi!" 605s. Drive FULL-read (Narration
 
 ## CH191 B1-partial — 7/10 PASS (7/50)
 PASS s01 doorway bags GAP; s02 Muyan pile helpless+Xun shrug; s04 OTS blank box found; s05 detail box+nervous Xun; s06 forced grin clasped; s07 explaining palm; s08 Muyan moved cradling box. HOLD: s03 Xun black T-SHIRT not hoodie; s09 blue JEANS legs; s10 Muyan wrong older short-hair face + sweat drop on Xun cheek sliver. Retries in B2.
+
+## CH191 B2 — 10/10 PASS (17/50)
+Retries PASS: s03 hoodie head-chest crop; s09 waist-up OTS halt GAP no trousers surface; s10 Muyan long-hair joyful box-open no sweat. New: s11 stunned fabric + Xun own-forehead slap; s12 placating GAP + clutch; s13 stunned side-clutch; s14/s15 deep-thought OTS/detail; s16 turn-away doorway freeze; s17 glance-back nod. Next B3 s18-s27.

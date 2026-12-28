@@ -430,3 +430,4 @@
 - CH190 COMPLETE 50/50 (FINAL s49 PASS after 4 moderation blocks; s37-style partial-bottom framing worked).
 - CH191 PREP done 0/50 (base fd23fd6). Next B1 s01-s10.
 - CH191 B1-partial 7/50 (s03/s09/s10 HOLD rm'd). Next B2: retries s03,s09,s10 + s11-s17.
+- CH191 B2 committed 17/50 (10/10 PASS). Next B3 s18-s27.
