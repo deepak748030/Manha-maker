@@ -604,3 +604,4 @@
 {"parent": "eb22eea5900feb1c478e2e44a9abbf5cc801585b", "note": "CH199 B3 26/50 10/10 clean PASS incl retries s11r/s12r. Next B4: s27-s36.", "staged": {}}
 {"parent": "1cdb4fc25277812f283217606cad620e85a76828", "note": "CH199 B4 35/50 9 PASS; HOLD s32r wrong-look Wanqing rm'd. Next B5: s32r lead + s37-s45.", "staged": {}}
 {"parent": "eb6e9bc73c6a03f86f045b68753b7cd7ef11bfae", "note": "CH199 B5 43/50 8 PASS; HOLD s44r (brown hair+3 booklets) and s45r (cheek droplet) rm'd. Next FINAL: retries lead + s46-s50.", "staged": {}}
+{"parent": "67b0ca1f445e82d61bb63071dae7a167bb226260", "note": "CH199 FINAL 48/50 5 PASS; HOLD s45r droplet again + s50r duplicate rm'd. Next CLOSE: s45r2 profile staging + s50r exactly-4-people.", "staged": {}}

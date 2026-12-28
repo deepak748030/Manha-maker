@@ -1849,3 +1849,8 @@ Next B5: LEAD s32r (emphatic black bun/beige dress) + s37-s45.
 PASS: s32r, s37, s38, s39, s40, s41, s42, s43.
 HOLD/rm: s44 (Wanqing brown hair + 3 booklets), s45 (Bainian cheek droplet).
 Next FINAL: LEAD s44r+s45r + s46-s50 (7 images).
+
+## CH199 FINAL — 48/50 (5 PASS, 2 HOLD)
+PASS: s44r, s46, s47, s48, s49.
+HOLD/rm: s45r (cheek droplet again), s50 (duplicate Bainian).
+Next CLOSE: s45r2 (profile staging) + s50r (exactly 4 people) -> 50/50.
