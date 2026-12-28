@@ -486,3 +486,4 @@
 - CH198 B1-REDO 8/50 (8/10 PASS corrected CH178-180 look; HOLD s04 feet-patch, s06 cheek droplets). Next B2 retries lead + s11-s19.
 - CH198 B2 16/50 (8/10 PASS; HOLD s12 barefoot, s18 cheek dot). Next B3 retries lead + s19-s26.
 - CH198 B3 22/50 (6/10 PASS; HOLD s20/s25 seams, s21 glyph+dup basin, s22 red hair). Next B4 retries lead + s27-s32.
+- CH198 B4 29/50 (7/10 PASS; HOLD s21 glyph, s30 claw hands, s32 GAP staging). Next B5 retries lead + s33-s39.

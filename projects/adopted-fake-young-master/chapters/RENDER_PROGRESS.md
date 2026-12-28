@@ -1800,3 +1800,8 @@ Next B3: LEAD s12r+s18r + s19-s26.
 PASS: s12r, s18r, s19, s23, s24, s26.
 HOLD/rm: s20 (torso seam-split), s21 (swirl glyph + duplicate basins), s22 (Wanqing red/auburn hair), s25 (torso seam-split).
 Next B4: LEAD s20r+s21r+s22r+s25r + s27-s32.
+
+## CH198 B4 — 29/50 (7/10 PASS)
+PASS: s20r, s22r, s25r, s27, s28, s29, s31.
+HOLD/rm: s21 (swirl glyph again), s30 (floating claw hands), s32 (hover beside Xun, wrong GAP staging).
+Next B5: LEAD s21r2+s30r+s32r + s33-s39.
