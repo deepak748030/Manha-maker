@@ -1570,3 +1570,6 @@ PASS s01 doorway bags GAP; s02 Muyan pile helpless+Xun shrug; s04 OTS blank box 
 
 ## CH191 B2 — 10/10 PASS (17/50)
 Retries PASS: s03 hoodie head-chest crop; s09 waist-up OTS halt GAP no trousers surface; s10 Muyan long-hair joyful box-open no sweat. New: s11 stunned fabric + Xun own-forehead slap; s12 placating GAP + clutch; s13 stunned side-clutch; s14/s15 deep-thought OTS/detail; s16 turn-away doorway freeze; s17 glance-back nod. Next B3 s18-s27.
+
+## CH191 B3-partial — 8/10 PASS (25/50)
+PASS s18 frantic denial; s19 OTS baffled shrug; s20 blush repack; s21 turn-away doorway; s22 sofa gaosi+knife; s24 Bainian doorway excited; s25 pointing GAP slab; s26 Bainian shocked. HOLD: s23 Qingxia STAR EARRING (jewelry lock); s27 Xun BLUE JEANS seated. Retries in B4.

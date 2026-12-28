@@ -431,3 +431,4 @@
 - CH191 PREP done 0/50 (base fd23fd6). Next B1 s01-s10.
 - CH191 B1-partial 7/50 (s03/s09/s10 HOLD rm'd). Next B2: retries s03,s09,s10 + s11-s17.
 - CH191 B2 committed 17/50 (10/10 PASS). Next B3 s18-s27.
+- CH191 B3-partial 25/50 (s23 jewelry, s27 jeans HOLD rm'd). Next B4: retries s23,s27 + s28-s35.
