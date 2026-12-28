@@ -1,5 +1,5 @@
-# CH189 B1 NEXT — 0/50 (PREP done; base b03e4bf CH188 COMPLETE)
-NEXT TURN ORDER (10 gens): B1 s01-s10 map below. ALL violence = frozen GAP statue poses, wide empty air, NEVER contact/strike/slap/smash/grab wording in prompts; calm portrait wording. Then B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo.
+# CH189 B2 NEXT — 8/50 (B1-partial 8 PASS; s02+s06 HOLD blue-jeans lock violation; base f5a672a)
+NEXT TURN ORDER (10 gens): 1) s02-FIX (emphatic BLACK trousers, never jeans) 2) s06-FIX (emphatic BLACK trousers full legs) 3) B2 s11-s18 map below. ALL violence = frozen GAP statue poses, wide empty air, NEVER contact/strike/slap/smash/grab wording; calm portrait wording. Then B3 s19-s28, B4 s29-s38, B5 s39-s48, FINAL s49+s50 (2 gens).
 
 Title: "Wushou Ka Ant!" (8novel 第189章 無綬卒！ `?3122314` DIRECT VERIFIED prev ?3122313/next ?3122315; Drive folder `1LJWTvRRjCgDmG83LLqmw5St8dRS9NwkO`; Narration `1J2DZNHT_1nPBQMLKGHWeARla3FmMg4u8` FULL 10374B; BeatSync `1LkHyEgKoYXzzsYWo7dBQZiy8suohA7-M` FULL 19603B b01-b50 773s (b37-b42 shot-types by 5-cycle pattern + narration order); preprod `1lekHijqXuVeQsYQgNB1WYy1jTpXW1-MM` read; beats json `1Fh9bjaj5v6hjyf3xcuTlO5_Rs82_kbsD` NOT read.)
 

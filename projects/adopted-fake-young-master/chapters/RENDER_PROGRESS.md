@@ -1516,3 +1516,6 @@ s49 OTS straight both-knees hands-on-thighs dense shock; s50 low kneeling-profil
 
 ## CH189 PREP COMPLETE — 0/50
 "Wushou Ka Ant!" Drive FULL (Narration 10374B + BeatSync 19603B b01-b50 773s + preprod; beats json NOT read) + 8novel ?3122314 第189章 無綬卒 DIRECT VERIFIED (prev ?3122313/next ?3122315). ALL violence GAP-override map locked in checkpoints/latest.md (no blood/contact/shatter/stomp; broken whisk floor props; blank phone/pot). Next B1: s01-s10.
+
+## CH189 B1-partial — 8 PASS (8/50); s02+s06 HOLD
+s01 wide kneel head-raised whisk floor; s03 denial close; s04 OTS finger-laugh; s05 Qiming guarantee; s07 glare-up accusation; s08 palm-GAP recoil dry; s09 kowtow bow hands-floor; s10 humiliated rage fists. HOLD s02 (blue jeans crop) + s06 (Xun blue jeans full legs) -> fixes next turn first slots (BLACK trousers emphatic). Next B2: s02-fix + s06-fix + s11-s18.
