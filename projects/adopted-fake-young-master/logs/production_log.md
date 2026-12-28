@@ -475,3 +475,4 @@
 - CH196 FINAL 50/50 COMPLETE CLOSE. s48 softer-retry PASS, s49 PASS, s50 retry PASS. Next CH197 PREP.
 - CH197 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122322 verified, beats json not read. Next B1 s01-s10.
 - CH197 B1 10/50 (10/10 PASS). Next B2 s11-s20.
+- CH197 B2 17/50 (7/10 PASS; HOLD s12 droplet, s14 droplet, s17 embers). Next B3 retries lead + s21-s27.

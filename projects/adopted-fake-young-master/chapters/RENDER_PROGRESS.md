@@ -1751,3 +1751,8 @@ Next B1: s01–s10.
 ## CH197 B1 — 10/50 (10/10 PASS)
 PASS: s01–s10 negotiation arc. GAP hand-reaches held, GLISTEN-only, blank screens/surfaces clean.
 Next B2: s11–s20 Muyan arrival → survey → locked-on.
+
+## CH197 B2 — 17/50 (7/10 PASS)
+PASS: s11, s13, s15, s16, s18, s19, s20.
+HOLD/rm: s12 (Xun cheek droplet, palm contact ambiguous), s14 (droplet under Bainian eye), s17 (glowing ember spots on floor).
+Next B3: LEAD retries s12r/s14r/s17r + s21–s27.
