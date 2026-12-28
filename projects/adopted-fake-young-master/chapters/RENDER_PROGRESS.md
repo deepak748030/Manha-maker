@@ -1543,3 +1543,6 @@ PASS s01 wide silent tableau laughing Xun black-trousers + still elder whisk flo
 
 ## CH190 B2 — 8 PASS (13/50); s11+s14 HOLD
 Retries ALL PASS with fewer refs/text-elder: s02-retry back-head Xun partial (no trousers surface), s04/s09 OTS palm/finger GAP, s06 wide tableau, s10 thoughtful chin close. New: s12 leader+man doorway, s13 scanning close, s15 leader thinking chin. HOLD s11 moderation-BLOCKED (7-person wide group + fallen elder) -> retry calmer guard-row wording style-ref only. HOLD s14 (blue trouser sliver bottom edge Xun front-partial AGAIN) -> retry back-head partial no-anchor. Next B3: s11-retry + s14-retry + s16-s23.
+
+## CH190 B3 — 9/9 PASS (22/50); s19 HOLD
+s11-retry EXACTLY SIX calm guards row doorway PASS; s14-retry leader questioning + dual back-head partials PASS; s16 Qiming palm-GAP answer wide; s17 leader warning palm GAP; s18 stretcher board-edge grips close PASS; s20 collar-mic detail hand GAP; s21 emptied room trio whisk pieces floor; s22 worried Qingxia + fg Xun partial crop-chest; s23 suppress-laugh smirk close. s19 moderation-BLOCKED (carriers mid-stride with board) -> retry standing-still-at-doorway wording next batch first slot. Next B4: s19-retry + s24-s32 (Xinlan rises + double-palm GAP freeze).
