@@ -1576,3 +1576,6 @@ PASS s18 frantic denial; s19 OTS baffled shrug; s20 blush repack; s21 turn-away 
 
 ## CH191 B4-partial — 6/10 PASS (31/50)
 PASS s27-retry waist-up shrug; s28 Qingxia weary palm; s29 OTS hands-on-hips; s30 Bainian smug flick; s32 finger-jab GAP; s34 OTS Bainian glare. HOLD: s23-retry Xun blue-greys sliver bottom-left; s31 Xun blue JEANS legs seated; s33 sweat/tear drop on Bainian partial cheek; s35 Qingxia BURGUNDY hair (cast.json drift, lock=jet-black straight center-part). Retries in B5.
+
+## CH191 B5-partial — 7/10 PASS (38/50)
+PASS s23-retry waist-crop tasting (no trousers surface); s33-retry furious fist + Bainian back-head edge dry; s35-retry jet-black fists GAP; s37 offering GAP; s38 pleading clasped; s39 OTS Muyan entry glare; s40 accusing GAP + defensive palms. HOLD: s31-retry Qingxia BANGS fringe; s36 Qingxia in NAVY HOODIE brown hair (wrong); s41 Muyan BURGUNDY hair + blazer. Retries in B6.
