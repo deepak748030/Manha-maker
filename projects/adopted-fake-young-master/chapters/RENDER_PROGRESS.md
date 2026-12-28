@@ -1742,3 +1742,8 @@ Next FINAL: s48–s50 (3 gens) + any holds.
 ## CH196 FINAL — 50/50 COMPLETE ✅
 s48 aggrieved close (v1 cheek-speck HOLD; retry filter-declined; softer retry PASS clean dry). s49 OTS warning + reaching GAP PASS. s50 coquette detail (v1 fist-contact HOLD; retry PASS wide GAP). CH196 CLOSED 50/50.
 Next: CH197 PREP.
+
+## CH197 PREP — 0/50
+Drive folder 1FqG5mpmsLZN5jI7_Z_oYt3fu-MBWuF_0; Narration 1Y4UNjSqmOfQOAia7oDYZo4TOl_iqBUkl FULL 7747B; BeatSync 1yNt-qu7WKrhZ20GfUYjNGKceJAoxy8q0 FULL 16256B/50 beats/595s; preprod 1vtzvL1k3aq3MzYvzcPYPGYz4cdSr3QXi FULL; beats json located not read. 8novel ?3122322 VERIFIED 第197章 顏卿對峙，戳破底線！
+Locked map s01–s50 in checkpoints/latest.md: Bainian bargain→Muyan arrives→fire secret→slap GAP-catch→apology→Wanqing summoned→sisters tableau→wolf reveal cliffhanger. GAP staging for hand-reach/slap-catch/back-check/shoulder-press; Muyan modest home outfit; no lighter-flame/numeral/food visuals.
+Next B1: s01–s10.

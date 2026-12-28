@@ -1,78 +1,75 @@
-# CH196 COMPLETE 50/50 CLOSE — FINAL PASS: s48 aggrieved-explain close (softer-retry after filter decline, dry skin), s49 OTS eldest-sister warning reaching GAP, s50 coquette detail clear-GAP cliffhanger. Next: CH197 PREP (Drive FULL-reads, 8novel ?3122322 verify, locked map). Anchor prefix characters/anchors/ — analyze refs before gen.
+# CH197 B1 NEXT — 0/50 (PREP locked. Drive folder 1FqG5mpmsLZN5jI7_Z_oYt3fu-MBWuF_0; Narration 1Y4UNjSqmOfQOAia7oDYZo4TOl_iqBUkl FULL 7747B; BeatSync 1yNt-qu7WKrhZ20GfUYjNGKceJAoxy8q0 FULL 16256B 50 beats 595s; preprod 1vtzvL1k3aq3MzYvzcPYPGYz4cdSr3QXi FULL; beats json 1WaCH2xBiRQ6TPRec4DBniNX4tu6z-4Nz located NOT read. 8novel ?3122322 VERIFIED 第197章 顏卿對峙，戳破底線！ prev ?3122324→?3122321 next ?3122323. Anchor prefix characters/anchors/ ONLY.)
 
 ## UNIVERSAL LOCKS (every gen)
-- 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos, NO bookshelf photos).
-- NO clock (times dialogue only). NO documents/share papers/numerals visuals CH196 (40%+10% shares = dialogue/expression only, EMPTY HANDS gesturing). NO mahjong visuals.
-- Frozen statues; NO motion blur/ghosting/double-head; NO glyphs/vein/anger symbols; NO sigh puffs; NO steam.
+- 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos).
+- NO clock. NO lighter-flame/spark visuals (tiny plain unmarked lighter on carpet allowed in wides only). NO broom/spaghetti/concrete/bridge visuals (dialogue gag = expression only; "42" dialogue only, NO numeral visual).
+- Frozen statues; NO motion blur/ghosting/double-head; NO glyphs/vein/anger symbols; NO sigh puffs; NO steam; NO glow/light-ray effects (hero-glow s25 = awed expression only).
 - Skin BONE-DRY emphatic: NO sweat drops, NO tear drops EVER (any face incl nose droplets), NO under-eye white dots/sparkles. Tears = wet GLISTEN eyes ONLY, cheeks bone-dry.
-- CONTACT = GAP always: hands stop SHORT of other people (Xun forehead-poke GAP, Bainian arm-grab + head-to-chest GAP staged short). Own-body (own-cheek wipe, own fingers twist) + own-object (wheelchair handles, phone to own ear, basin rim) OK.
-- Exactly 2 arms / 2 hands per person, COUNTED in QA. Layered-depth blank backgrounds (sofa, blank coffee table, blank frames, window light).
-- ≤3 refs/image. QA read_file every scene vs this map before PASS. ≤10 gens/turn incl retries; gen-fail/defect = HOLD (rm) retry next turn.
+- CONTACT = GAP always, staged visible air gaps: Bainian hand-to-Xun-hand reach GAP (s06/s07), shove-apart GAP (s12), slap-catch GAP beside Muyan wrist (s21/s24), back-check hover GAP (s26/s27/s30), apology hand-hover GAP (s31), shoulder-press hover GAP (s38), sisters seated small gap (s41). Own-body (own hands rub/twist) + own-object (mop, bucket) OK.
+- Exactly 2 arms / 2 hands per person, COUNTED in QA. Layered-depth blank backgrounds.
+- ≤3 refs/image. QA read_file every scene vs this map before PASS. ≤10 gens/turn incl retries; gen-fail/defect = HOLD (rm) retry next turn. Softer/shorter prompt if filter-declined (CH196 s48 precedent).
 
 ## CHARACTER LOCKS
-- QIMING `su_qiming/v01/close.png`: silver swept hair, white moustache+goatee, charcoal vest over shirt.
-- XINROU `su_xinrou/v01/close.png`: dark hair plain LOW PONYTAIL (NO bun/updo/ornament/pin — emphatic EVERY gen incl wides), plain sweater+trousers (NO blazer/suit). GLISTEN-only s13/s28/s34.
-- XINLAN `qin_xinlan/v01/close.png`: auburn curls, pearls, pink cardigan.
-- WEN `su_wen/v01/mirror.png`: bandaged face, wheelchair (s32 exterior + window glimpses).
-- XUN `su_xun/v01/front.png`: spiky black hair, mole below left cheek, plain light-grey crew-neck T-shirt (NEVER shirtless) + trousers. Phone scenes: blank phone to own ear, screen blank NO text.
-- BAINIAN `su_bainian/v01/close.png`: chestnut ponytail + bangs, amber eyes, mustard hoodie. GLISTEN-only.
-- STYLE `style_anchor_ch136_s44.jpg`. Prefix `characters/anchors/…` (bare characters/… FAILS).
+- XUN `su_xun/v01/front.png`: spiky black hair, mole below left cheek, plain light-grey crew-neck T-shirt (NEVER shirtless) + dark trousers.
+- BAINIAN `su_bainian/v01/close.png`: chestnut high ponytail + bangs, amber eyes, mustard hoodie. GLISTEN-only.
+- MUYAN `su_muyan/v01/close.png`: LONG DARK black-brown hair, MODEST plain long-sleeve round-neck fully-buttoned top/dress (winning staging, sleeves to wrists), NEVER burgundy/blazer/V-neck/slipping. "Last night dressed like that" = dialogue only, she wears modest home outfit now. GLISTEN-only.
+- WANQING `su_wanqing/v01/close.png`: second sister, elegant neat dark hair, restrained plain modest home outfit. GLISTEN-only.
+- STYLE `style_anchor_ch136_s44.jpg`. Prefix `characters/anchors/…`.
 
-## SETTINGS
-- S01–S35: Su family LIVING ROOM morning continues CH195 (sofa, window light, blank coffee table). S31–S32 exterior window/garden path. S34–S35 Xinrou at window.
-- S36–S50: XUN'S OWN HOME living room (different plainer apartment): plain sofa, floor carpet (scorched/burning patches), blank phone, water basin s45. FIRE = frozen static flame tongues + black scorch only, NO motion blur, NO smoke puff clouds (at most one faint static wisp).
+## SETTING
+XUN'S modest apartment living room continues CH196 end: plain sofa, scorched WET black carpet patch + darker wet puddle sheen on floor, water basin set down, mop+bucket appear s37+. Daylight. Doorway/hallway glimpse s11/s35/s36.
 
 ## LOCKED MAP s01–s50 (shot type · staging · key expression)
-- s01 wide: living room, Qiming earnest offer EMPTY HANDS open gesture, Xinrou frozen incredulous at sofa.
-- s02 medium two-shot: Qiming sincere / Xinrou frozen silent.
-- s03 close: Qiming resolve face (gift = proof of resolve).
-- s04 OTS over Qiming back-head → Xinrou stunned silence.
-- s05 detail: Qiming raised stop-hand GAP close (interrupting "Father, actually I…"), Xinrou cut-off glimpse.
-- s06 wide: Xinlan silenced mid-interjection, father–daughter glare across coffee table.
-- s07 medium: Qiming slight anger at her non-reaction.
-- s08 close: Qiming mouth opening to scold — last instant before her answer.
-- s09 OTS over Qiming → Xinrou firm "Fine, I agree" GLISTEN.
-- s10 detail: Qiming delighted grin detail, hands clasped own-body.
-- s11 wide: Qiming eager planning, Xinrou flat still.
-- s12 medium: Qiming impatient determined (delay breeds change).
-- s13 close: Xinrou dejected nod "all as Father arranges" GLISTEN dry cheeks.
-- s14 OTS over Xinrou shoulder → Qiming frown lecture "be happy".
-- s15 detail: Xinrou muted flat "Mm, Father is right" detail.
-- s16 wide: Qiming cheerful announces husband meeting today; Xinrou head-down.
-- s17 medium: Xinrou stunned "What? Found someone so fast?"
-- s18 close: Qiming proud explaining Ye Chen (expression only, NO mahjong visual).
-- s19 OTS over Qiming → Xinrou face flips cold.
-- s20 detail: Xinrou flat refusal "I won't meet him!" detail.
-- s21 wide: Qiming smile frozen stiff wide.
-- s22 medium: Xinrou cold ultimatum begins.
-- s23 close: Xinrou cold firm "one or neither — you decide".
-- s24 OTS over Xinrou → Qiming face-change shout (live-in son logic).
-- s25 detail: Xinrou head-shake firm refusal detail.
-- s26 wide: deadlock shouting across coffee table, both sides.
-- s27 medium: Xinrou anguish "why must I bear everything, no more!".
-- s28 close: Xinrou red GLISTEN eyes stare + demand more-or-neither.
-- s29 OTS over Xinrou → Qiming instant agree; her freeze.
-- s30 detail: Qiming cold knowing smile detail (sees through her tactic).
-- s31 wide: Qiming composed decisive turning away; Xinrou stunned frozen. Window bg Wen glimpse.
-- s32 medium: EXTERIOR garden path — Qiming pushing Wen wheelchair away, hands on handles (own-object), bandaged Wen profile, both seen from inside window side.
-- s33 close: Xinlan worried gentle comfort close ("endure years, brother will help").
-- s34 OTS over Xinlan shoulder → Xinrou at window, own hand wiping own cheek GLISTEN, backs outside window; sadness clearing.
-- s35 detail: Xinrou face now perfectly calm indifferent, no sorrow, eyes settling normal — the reveal she was acting.
-- s36 wide: XUN HOME wide — Xun phone to ear annoyed refusal; carpet edge scorch smolder fg.
-- s37 medium: Xun scoffing "no cat or dog worthy".
-- s38 close: Xun irritated dismissive close.
-- s39 OTS over Xun back-head → empty room, carpet fg ("won't let Wu family in").
-- s40 detail: Xun hand gripping blank phone stops mid-air detail ("Wait — who comes from Wu family?").
-- s41 wide: Xun alert intrigued wide (Wu Tengfei name), room + carpet wisp.
-- s42 medium: Xun thoughtful "he and I have some connection".
-- s43 close: Xun sharp suspicious close ("changing my mind?").
-- s44 OTS over Xun shoulder → carpet flames suddenly bigger fg, he twists toward fire hanging up.
-- s45 detail: basin water sheet frozen pouring onto burning carpet, Xun hand on basin rim (own-object), Bainian recoiling bg GAP.
-- s46 wide: scorched wet carpet wide; Xun relief→dark face, finger poke toward Bainian forehead GAP SHORT; Bainian bowed head.
-- s47 medium: Bainian twisting own fingers, weak excuse pleading.
-- s48 close: Bainian aggrieved explaining (cake/lighter) pleading close, GLISTEN only, hands empty.
-- s49 OTS over Bainian ponytail back-head → Xun stern "explain to eldest sister"; her panicked hand reaching toward his arm GAP SHORT.
-- s50 detail: Bainian sweet coquettish begging detail — head tilted close to Xun chest GAP SHORT (not touching), small fist at own chest (own-body), cliffhanger.
+- s01 wide: Xun+Bainian over scorched carpet, hushed negotiation (Xun: say it fully).
+- s02 medium: Bainian blurts bargain, head twisted away shy GLISTEN.
+- s03 close: Xun stunned "am I that kind of person?"
+- s04 OTS over Xun back-head → Bainian cheeky counter.
+- s05 detail: Bainian pleading clasped own-hands bargain detail.
+- s06 wide: Xun dumbfounded; Bainian hand reaching toward his hand GAP SHORT.
+- s07 medium: her hand guiding-gesture GAP frozen "satisfied now?" begging.
+- s08 close: Bainian watery pleading close GLISTEN dry cheeks.
+- s09 OTS over Bainian rubbing-own-hands fg → Xun speechless.
+- s10 detail: her rubbing own hands detail, GAP from his hanging hand.
+- s11 wide: doorway angle, Muyan appearing silently behind pair.
+- s12 medium: Bainian GAP-shove back startled turn; Muyan behind. "Bi-Big sis!"
+- s13 close: Muyan willow brows knit scolding (biting warning).
+- s14 OTS over Muyan shoulder → Bainian weak head-shake denial.
+- s15 detail: wet floor mess detail — puddles + black ash patch.
+- s16 wide: Muyan surveying wet floor/ash; Bainian trembling small.
+- s17 medium: Bainian terrified frozen medium.
+- s18 close: Bainian nervous teeth-grimace close GLISTEN.
+- s19 OTS over Bainian → pleading blink-glance toward Xun beside.
+- s20 detail: Muyan locked-on sharp eyes detail ("you again!").
+- s21 wide: slap frozen mid-air wide — Muyan raised hand, Bainian cringing, Xun hand GAP beside wrist.
+- s22 medium: Bainian cowering "big sis sorry" medium.
+- s23 close: Bainian cringes eyes-shut close GLISTEN.
+- s24 OTS over Bainian → Xun GAP-catch calm excuse face.
+- s25 detail: Bainian awed gratitude up-glance detail (expression only, NO glow FX).
+- s26 wide: Muyan fussily checking Xun back hover-GAP hands; Bainian sour watch.
+- s27 medium: Muyan worried injury-check medium.
+- s28 close: Muyan anxious close "no injury?" GLISTEN.
+- s29 OTS over sour Bainian → checking pair bg.
+- s30 detail: Xun stop-palm GAP detail "don't touch", her hover hands edge.
+- s31 wide: Muyan apology wide — gentle hover hand above Bainian hand GAP; forced smile.
+- s32 medium: Bainian shaky forced smile medium.
+- s33 close: Muyan smile gathers cold close (call second sister / clean floor orders).
+- s34 OTS over uneasy Xun → Muyan cold-turned bg, Bainian fleeing frozen mid-step GAP.
+- s35 detail: doorway detail — Wanqing calm emerging; Bainian announcing edge.
+- s36 wide: Wanqing arrived calm wide; Xun uneasy, Bainian to mop tools.
+- s37 medium: Bainian mopping start; Xun rising to escape (stopped).
+- s38 close: Muyan cold hover-palm over Xun shoulder GAP press-down close.
+- s39 OTS over Muyan → Xun babbling escape-ramble expression (NO food/concrete visuals).
+- s40 detail: Muyan beckoning wave hand detail GAP ("second, come sit").
+- s41 wide: tense tableau — sisters rigid side-by-side small gap, Xun pinned beside.
+- s42 medium: Bainian mopping fg sideways-puzzled glance, tableau bg.
+- s43 close: Bainian puzzled wink-noticing close squint.
+- s44 OTS over mopping Bainian back-head → frozen tableau bg.
+- s45 detail: mop-head on wet floor detail, tableau blurred bg.
+- s46 wide: Bainian mopping side-glance wide; sisters standoff bg.
+- s47 medium: Wanqing startled→resolving medium (decides to ask clearly).
+- s48 close: Wanqing "last night why dressed like that" close (dialogue only).
+- s49 OTS over Wanqing → Muyan appraising meaningful "brought back a wolf".
+- s50 detail: Bainian mopping confused close-detail "don't understand" cliffhanger GLISTEN.
 
 ## BATCH PLAN
 B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries if holds. ≤10 gens/turn incl retries; QA read_file vs map every scene; git add -f; HEAD verify pre-gen; commit+push(-c http.postBuffer=524288000)+ls-remote verify each batch; ask_user each turn end (recommended first).
