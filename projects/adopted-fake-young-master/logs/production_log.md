@@ -359,3 +359,4 @@
 - 2026-12-22 CH181 B4: 10/10 PASS (s29-s38) committed -> 38/50.
 - 2026-12-22 CH181 B5: 9/10 PASS (s39-s44,s46-s48) committed; HELD s45 bandage-touch miss + TV back-panel, fix queued FINAL head -> 47/50.
 - 2026-12-22 CH181 FINAL: s45-fix+s49+s50 3/3 PASS -> CH181 COMPLETE 50/50.
+- 2026-12-22 CH182 PREP: Drive FULL read (50/599s Shuhaige 125415057 "Su Qingxia Taaron Se Gir Gayi!"; site fetch 500, docs-consistent); softened map locked (living room -> press tail/exit -> rest room eruption -> parking car collapse -> GAP hug-swap); refs verified; mkdir chapters/182/scenes; NO images.

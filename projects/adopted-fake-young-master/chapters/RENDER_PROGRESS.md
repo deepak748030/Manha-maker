@@ -1308,3 +1308,16 @@ HELD s45 (removed, FINAL head fix): raised hand touched nose-side opposite the c
 
 ## CH181 FINAL — 3/3 PASS -> CH181 COMPLETE 50/50 (2026-12-22)
 s45-fix Wen wheelchair hand to own bandaged-cheek side, calm denial, blank TV fronts PASS; s49 OTS Wen shoulder (bandage edge) parents speechless exchange looks on sofa PASS; s50 final wide trio silence Wen wheelchair centre parents backs foreground blank TV PASS. CH181 "Su Wen: Yehi Hai Badnaami!" 50/615s COMPLETE 50/50.
+
+## CH182 PREP — locked softened beat map (2026-12-22)
+Title: "Su Qingxia Taaron Se Gir Gayi!" | 50 beats / 599s | Shuhaige 125415057 (direct fetch HTTP500 both variants; verified via BeatSync header + preprod source listing, consistent 50/599) | Drive folder Chapter_182 (19oW7dPoUds1eVCY7s6W3HUOK9xGa3SiZ): Narration 12SQ-JU8TMR88B40DMWuA6Wa6hIYMsJvz (7,958 B), BeatSync 17bEniVcytocOlnb6V_-yvB7YEg0OPB5m (16,703 B), preprod 1GbFD4iGc_wonmJyibr3p6BrOk6HRqIcR (6,677 B), beats.json 1-Gl96Cw6Ozgzv_HHzzUi12J9BUeuMhJ5 located NOT read. FULL read all three.
+
+### Locations / cast
+- b01-b05 SU LIVING ROOM (CH181 continuation): Xinlan+Qiming sofa, Wen wheelchair+bandage calm denial afterglow, BLANK TV. Speechless -> Xinlan worry -> Qiming "pehle dekh lete hain".
+- b06-b15 PRESS HALL TAIL + EXIT: Qingxia podium plain mic; reporters BACKS sharp questions (raised hands, blank notebooks, plain mics NO logo, verbal only); head-bowed exit aisle GAP between backs; camera flashes = soft light glow ONLY.
+- b16-b29 REST ROOM: 2 execs (lead middle-aged FAT man + 1) scold; Qingxia eruption money-tree speech (point own-air), termination declare, fat-exec cold-laugh taunt (ten-billion VERBAL ONLY, no numerals visual), grabs PLAIN handbag exits doorway GAP. Contract papers BLANK.
+- b30-b35 UNDERGROUND PARKING car: Qingxia collapsed forehead on steering wheel (interior), knock hand silhouette on windshield (blurred exterior hand, glass), lifts head sees Muyan through glass, car door opens rushes out.
+- b36-b50 PARKING praise + hug-swap comedy SOFTENED GAP: Muyan GAP comfort (hands own-air near Qingxia back, NO pat contact) proud; Xun hoodie praise; Bainian praise + open-arms expect hug GAP; Qingxia PASSES Bainian (walk past GAP); reaches Xun GAP lean arms-open own-air (ALL embraces GAP frozen NO contact); Bainian foot-stamp fury (static raised foot, expression only NO vibration lines); final wide Qingxia at Xun side + Bainian fuming.
+
+### Hard locks
+ALL screens/TV/pages/papers/mic/handbag/plates/backdrop COMPLETELY BLANK (NO text/numerals/logos/UI); capital figure verbal only. Crowd BACKS only, max 2 featured exec fronts in rest room scenes. Car plates BLANK, bay lines floor ok. Parking cool light, plain pillars/cars no logos. Mei ABSENT chapter (do not add). Qingxia plain black-white dress BLACK long hair haggard (stage) -> same dress + plain handbag parking. Muyan long loose black center-part pearl stud black blazer+trousers. Xun dark brown hoodie hood DOWN incl bg. Bainian HIGH PONYTAIL amber eyes beauty-mark mustard hoodie dark trousers shoes+socks. Wen b01-05 wheelchair+cheek bandage beige blazer. Tears only NO snot. NO sweat/motion/vibration/swoosh lines, NO flash starbursts. EXACTLY 2 arms/person, NO faceless fronts, NO same-batch refs. Refs verified: qingxia/muyan/xun/bainian/xinlan/qiming/wen anchors + STYLE + ch181_s50 continuity.
