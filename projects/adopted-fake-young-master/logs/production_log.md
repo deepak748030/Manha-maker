@@ -393,3 +393,4 @@
 - CH186 B1: 9/10 PASS committed (s01-s05,s07-s10) -> 9/50. s06 moderation-blocked -> B2 fix softened (no face-directed palm). B2 = s06-fix + s11-s19.
 - CH186 B2: 9/9 PASS committed (s06-fix softened + s11-s18) -> 18/50. s16 transient-fail retry OK; s19 deferred turn-limit -> B3 first. B3 = s19,s20,s21-s28 (bandage arc).
 - CH186 B3: 9/10 PASS committed (s19,s20,s22-s28) -> 27/50. Held s21 Qingxia bangs drift -> B4 fix. B4 = s21-fix + s29-s37.
+- CH186 B4: 10/10 PASS committed (s21-fix + s29-s37) -> 37/50. B5 = s38-s47 (faint/down/interrogation/glisten); FINAL s48-s50.

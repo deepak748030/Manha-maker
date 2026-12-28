@@ -1,22 +1,23 @@
-# CH186 B4 NEXT — 27/50 PASS (s21-fix bangs first)
+# CH186 B5 NEXT — 37/50 PASS (no holds)
 
-Committed PASS: s01-s20, s22-s28 (27). Held: s21 (Qingxia bangs fringe drift, removed).
+Committed PASS: s01-s37 all (37).
 
-## B4 queue (10 gens: s21-fix + s29-s37)
-1. s21-fix wide hall: Qingxia vs Qiming face-to-face; Wen wheelchair behind with WIDE WHITE BANDAGE wrapped thickly around head. Qingxia: EMPHATIC hair CENTER-PARTED with completely BARE forehead, hair split down the middle, absolutely NO bangs/fringe. Exactly 3.
-2. s29 OTS over Qiming silver back-head -> Qingxia sarcastic bitter near-laugh (head tilted, one hand own chest). 2.
-3. s30 detail: Xun striding past, open palm stopped SHORT in own air beside his OWN shoulder (moderation-safe, never toward Qiming), cold mouth corner, gaze toward Wen. Qiming edge. 2. (Caption beat: push-past — render as striding past with palm halted at own shoulder height, GAP from Qiming body clear.)
-4. s31 wide: Xun before Wen wheelchair, one hand hovering GAP short of wheelchair handle (NO grip/contact), leaning slightly down mocking-concern face; Wen bandaged turning head weak helpless smile; Qingxia watching bg. 3.
-5. s32 medium: Xun raised open palm frozen in OWN AIR beside his own shoulder at head height (stop gesture, palm facing outward, NEVER toward Wen face), Wen flinching wide eyes bandaged. 2.
-6. s33 close: Wen furious shouting bandage face, hands gripping OWN armrests; Xun partial edge still. 2.
-7. s34 OTS over Wen bandaged back-head fg -> Xun BOTH hands raised open palms frozen in own air at his own shoulder height both sides (GAP, no contact), cold grin. 2.
-8. s35 detail: Xun single flat palm frozen raised beside OWN shoulder, bored unimpressed stare; Wen edge flinching bandage. 2.
-9. s36 2-shot: Xun scolding mouth open, palm GAP raised own-shoulder; Wen cringing shy shoulders hunched bandage. 2.
-10. s37 close: Wen head thrown back defiant laughing rant, hands gripping OWN armrests, bandage. 1.
+## B5 queue (10 gens: s38-s47)
+1. s38 detail: Xun stern flat palm frozen raised beside OWN shoulder (stop gesture, own air), Wen wincing eyes squeezed shut bandage hands own armrests. 2.
+2. s39 medium: Wen FAINTED — slumped STILL in wheelchair, head lolling sideways DOWN, eyes closed, arms limp on armrests, bandage; Xun palm lowering in own air, flat neutral stare. 2.
+3. s40 2-shot: Qiming stunned blank open-mouth stare; Xinlan just-awake HYSTERICAL scream hands raised own-air beside dining table; Wen slumped still wheelchair edge. 3.
+4. s41 wide: Xinlan LYING STILL on floor on her side eyes closed arms loose frozen; Xun palm GAP frozen in own air follow-through pose; Qiming recoiling edge. 3.
+5. s42 medium: Xun palm GAP raised own-shoulder interrogating; Wen awake in wheelchair eyes rolling weakly upward bandage; Qingxia small bg helpless both hands raised own-air shrug bare center-part. 3.
+6. s43 close: Xun exasperated 'ask him' face, palm GAP edge of frame own-air. 1-2.
+7. s44 OTS over Xun spiky back-head fg -> Qingxia helpless palms-up own-air shrug 'he fainted, how ask?' bare parting bag at side. 2.
+8. s45 detail: Xun fist raised GAP SHORT frozen in own air beside his OWN cheek (never toward Wen); Wen bracing eyes-closed flinch bandage armrests. 2.
+9. s46 wide-close: Wen snap-awake eyes open tear-GLISTEN only (clean cheeks NO trails) surprised; Xun palm GAP paused in own air, innocent surprised raised brows. 2.
+10. s47 medium: Xun insistent scolding palm GAP own-air frozen, mouth open demanding; Wen lips clamped shut stubborn slight head-shake bandage. 2.
 
-## Remaining map
-B5 s38-s47: s38 Xun stern palm GAP own-air + Wen wince eyes squeezed; s39 Wen FAINT slumped still wheelchair head lolling eyes closed + Xun palm lowering own-air; s40 Qiming stunned blank + Xinlan hysterical scream hands raised own-air + Wen slumped edge (3); s41 Xinlan lying STILL floor on side eyes closed + Xun palm GAP air + Qiming recoiling edge (3); s42 interrogation GAP (Xun palm own-shoulder raised + Wen awake eyes rolling weakly + Qingxia helpless bg hands own-air shrug) 3; s43 Xun exasperated close palm edge GAP; s44 OTS Xun spiky back-head -> Qingxia helpless palms-up shrug; s45 Xun fist raised GAP SHORT in own air beside own cheek (never toward Wen) + Wen bracing flinch; s46 Wen snap-awake tear-GLISTEN eyes surprised + Xun palm GAP paused innocent brows up; s47 Xun insistent scold palm GAP own-air + Wen lips clamped stubborn.
-FINAL batch s48-s50 (3 gens + slack for fixes): s48 Wen eyes-rolling dizzy close mouth hard shut; s49 OTS Wen bandaged back-head -> Xun competitive grin palm GAP raised own-air; s50 Wen crying-complaint close GLISTEN eyes only clean cheeks NO trails/drops + Xun palm edge GAP innocent confused 'didn't I ask?' NO text cliffhanger.
+## FINAL batch after B5 (3 gens + fix slack)
+s48 close: Wen eyes rolling unfocused dizzy, mouth hard shut, bandage, totally still. 1.
+s49 OTS over Wen bandaged back-head fg -> Xun competitive grin palm GAP raised own-air beside own shoulder. 2.
+s50 detail FINAL: Wen crying-complaint close — eyes wet GLISTEN only, cheeks clean dry NO trails/drops, mouth open pleading; Xun palm edge GAP paused innocent confused brow-raise. NO text/glyphs. Cliffhanger END.
 
 ## Canon locks
-MODERATION-SAFE: palms/fists beside Xun OWN shoulder/head height in own air, halted stop-gestures, NEVER face-directed strike language. QINGXIA center-part BARE forehead NO BANGS emphatic every prompt (s21 lesson) + exactly 2 hands. WEN WHITE BANDAGE wide/thick wrapped s21->END. GAP no contact (wheelchair handle GAP too). NO text/SFX-lettering; bowls NO steam (none in hall scenes); tear GLISTEN only (s46+); NO sweat ANYWHERE emphatic; NO sigh/motion/vein. ≤10/turn incl failures; QA vs map; git add -f; HEAD verify.
+MODERATION-SAFE palms/fists beside Xun OWN shoulder in own air ALWAYS (proven s06-fix→s37). WEN WHITE BANDAGE s21→END (thick wraps preferred). QINGXIA bare center-part NO bangs emphatic, exactly 2 hands, blank bag when prompted. XUN spiky+mole dark-brown hoodie hood DOWN. QIMING silver goatee charcoal vest. XINLAN auburn pearls pink; floor-down = lying still side eyes closed (s41). FAINT Wen = slumped still head lolling eyes closed (s39). Tears GLISTEN eyes ONLY s46+ NO trails/drops. GAP no contact everywhere incl wheelchair. NO text/SFX-lettering ("Pa" NEVER); NO sweat ANYWHERE emphatic; NO steam in any cup/bowl/glass visible; NO sigh/motion/vein glyphs. ≤10/turn incl failures; QA vs map count hands+check bandage/parting/skin; git add -f; HEAD verify first.
