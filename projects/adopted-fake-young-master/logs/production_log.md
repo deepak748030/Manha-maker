@@ -459,3 +459,4 @@
 - CH194 B4 36/50 (10/10 PASS: s22r fixed + dawn Su house s28-s36). Next B5: s37-s46 negotiation; FINAL s47-s50.
 - CH194 B5 46/50 (10/10 PASS negotiation s37-s46). Next FINAL: s47-s50 cliffhanger.
 - CH194 FINAL 50/50 COMPLETE (s47-s50 pass; s49 ponytail retry fixed). Next: CH195 PREP.
+- CH195 PREP 0/50 (Drive FULL reads, 8novel ?3122320 verified, locked map). Next B1 s01-s10.

@@ -1679,3 +1679,7 @@ Next FINAL: s47-s50 (4 gens) = chairman-twist cliffhanger, expression only.
 ## CH194 FINAL — 50/50 COMPLETE
 PASS: s47 medium troubled vs firm. s48 close firm company-future + edge. s49r OTS ponytail calm-logical (v1 HOLD: updo bun + hair ornament). s50 detail eyes-lighting-up ecstatic cliffhanger, expression only, no text/documents.
 CH194 chain: PREP d198304 → B1 2f1fae1 8/50 → B2 0796a25 17/50 → B3 76ccd1c 26/50 → B4 f887a0d 36/50 → B5 8b3ff39 46/50 → FINAL 50/50.
+
+## CH195 PREP — 0/50
+Drive FULL-read: Narration 10ov0qtho4N0aRjIs1jw7iTJHAQRaoLYI (7758B), BeatSync 1XLTJ5CWh8sbXrUcLjpxRHm2oTJXJ7zGB (16117B, 50 beats, 585s), preprod 1u4MGa. Folder 16FkAOTWtPgxnevcOQAVu9QxrRdfrM5cD. 8novel ?3122320 VERIFIED (第195章 蘇馨柔的擔憂，蘇啟名的退讓！). mkdir chapters/195/scenes. Locked s01-s50 map + locks in checkpoints/latest.md. Locks this chapter: living-room morning continues CH194; NO numerals (30% dialogue only); NO documents/shares/sketches visuals (expression only); Xinrou tears GLISTEN-only s35/s42/s46/s47/s50; Wen bandaged window bg s06/s09.
+Next B1: s01-s10.

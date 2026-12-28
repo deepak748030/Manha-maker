@@ -1,79 +1,76 @@
-# CH194 COMPLETE — 50/50 FINAL CLOSE (B5 46/50 + FINAL 4/4 PASS: s47 troubled-realizing vs still-wont-go medium, s48 firm cannot-ruin-company close + Xinrou edge, s49r OTS calm-logical chairman-idea PASS ponytail retry (v1 updo-bun+ornament HOLD), s50 EYES-LIGHTING-UP ecstatic cliffhanger hands-raised expression-only NO text. CH194 chain: PREP d198304 0/50, B1 2f1fae1 8/50, B2 0796a25 17/50, B3 76ccd1c 26/50, B4 f887a0d 36/50, B5 8b3ff39 46/50, FINAL this commit 50/50. Anchor prefix characters/anchors/ — Xinrou anchor EXISTS su_xinrou/v01/close.png. Next chapter: CH195 PREP (Drive FULL-read + 8novel verify ?3122320 + locked map).)
-Title: "Bas Dusri Behen Ko Peeche Hattne Do!" 717s, 50 beats. Part B bedroom night continued (confession aftermath + Wanqing arrival) → Part C Su house dawn (chairman twist). 
+# CH195 B1 NEXT — 0/50 PREP DONE (Drive FULL: Narration 10ov0qtho4N0aRjIs1jw7iTJHAQRaoLYI 7758B, BeatSync 1XLTJ5CWh8sbXrUcLjpxRHm2oTJXJ7zGB 16117B 50 beats 585s, preprod 1u4MGa-cLAPR-RMR-jK57iCDADa1oMdnM; folder 16FkAOTWtPgxnevcOQAVu9QxrRdfrM5cD; 8novel ?3122320 VERIFIED 第195章 蘇馨柔的擔憂，蘇啟名的退讓！ prev ?3122319 next ?3122321. Story: CONTINUES CH194 dawn living room — Xinrou silent, Qiming anxiously persuades, parents quarrel over favoritism (Wen window bg), Xinrou confesses fears (parents favor Wen, she would be discarded like Eldest Sister, designer road cut), demands: send Wen abroad OR give her 30% assets (DIALOGUE ONLY no numerals), Qiming refuses (Tang family funds), Xinrou breaks down GLISTEN-only, Qiming capitulates: split shares, make her biggest shareholder (EXPRESSION ONLY no documents), s50 incredulous cliffhanger. Next B1: s01-s10 = 10 gens)
 
-Drive FULL-read: folder Chapter_194 `1He5G96syNRZ8me2W6CkQePYwtAvBEQyz`; Narration `12gR2ivl2Fcb13mC-ElkOcbRHBI0JtL7e` (9433B FULL); BeatSync `18LSMBZmwhi6IIFGg9xxnbYGD6RPW9Xf9` (18025B, middle truncated in extraction but Narration FULL covers all dialogue); preprod `1VfsaHNg1I4p1XArlA9Vlm2ecE3-wCk69` FULL; beats json `1nMe_J7uumEVKturMnS2bAGg17D8rqcMT` NOT read. 8novel `?3122319` VERIFIED 第194章 讓老二退出就行了！ (prev `?3122318`, next `?3122320`).
+## UNIVERSAL LOCKS (all chapters)
+- 16:9 FULL-BLEED single frame, layered depth, blank backgrounds; NO text/letters/numerals/bubbles/SFX/signs/UI/screens/documents/papers ANYWHERE; ALL surfaces BLANK (frames, walls, sofa, windows).
+- CONTACT = GAP always (hands stop SHORT; own-body/own-object holds OK); frozen statues; NO motion blur/ghost/double-head/speed lines/glyphs/vein/anger symbols; NO sigh puffs; NO clock/calendar (times dialogue only).
+- BONE-DRY skin on EVERYONE incl partial edges: NO sweat drops/droplets/beads/moisture spots; tears = wet GLISTEN eyes ONLY, cheeks bone-dry emphatic, NO under-eye white dots/sparkles, NO tear drops ever.
+- STRICT ANATOMY: exactly 2 arms + 2 hands per person counted in QA; no merging/fusing/extra limbs; NO faceless fronts (OTS = back-of-head fg only).
+- ≤3 refs/image; QA read_file vs locked map before PASS; ≤10 gens/turn incl retries; defective = HOLD remove, softer retry next batch.
+- Bed scenes (CH194 pattern): Muyan visible modest buttoned LONG-SLEEVE nightdress top (round neckline collarbone, sleeves to wrists) + quilt WAIST-down; Xun plain light-grey crew-neck TEE waist-up NEVER shirtless.
 
-## CANON LOCKS (carry + new)
-- Universal: NO text/letters/numerals/bubbles/SFX/signs/UI; ALL surfaces blank; NO clock (5am dialogue only — never visualize clock/timepiece); single full-bleed 16:9 layered-depth frame; frozen statues; exactly 2 arms/2 hands counted QA; bone-dry skin NO sweat drops; NO tear drops ever — eyes wet GLISTEN only, cheeks bone-dry emphatic; NO sigh puffs; NO motion blur/ghost/double-head; NO glyphs/vein/anger symbols; ≤3 refs/image; QA read_file vs this map before PASS; ≤10 gens/turn; gen-fail → hold, softer retry next turn.
-- CONTACT = GAP always (own-body/own-object holds OK: own blanket, quilt edges, folded own hands). Bedroom: pillow GAP between Muyan/Xun always, nobody touching ever. s35 shoulder-pat = hand HOVERS just above her shoulder GAP, never touches.
-- MUYAN nightdress MODEST + CH193 WINNING STAGING: sitting up at headboard wearing VISIBLE plain modest nightdress top — round neckline at collarbone fully buttoned, FULL LONG SLEEVES fabric covering shoulders+arms to wrists — plain quilt from WAIST down only. NEVER quilt-to-collarbone wrap (bare patch/sleeveless fails), never bare shoulder/arm skin. LONG DARK black-brown hair, never burgundy/red/wine/lavender, NO blazer. From s21: lying down on her side under quilt, head on pillow, sleeved top visible; s26 propped up facing door again.
-- XUN in bed: WAIST-UP above own plain blanket, plain light-grey/white crew-neck T-shirt TOP fully covering chest/shoulders ALWAYS (absolutely NOT shirtless). Spiky black hair + mole below left cheekbone.
-- WANQING VISUAL NOW (s24-s27 only): anchor `su_wanqing/v01/close.png`. Enters bedroom doorway lamplight frozen, face death-pale (pale complexion via shading only, no ghost effect). NO other Wanqing appearances; b01-b23 dialogue mentions only, NO Wanqing visual.
-- WEN (s28-s30 bg, s40-s41 bg glance): face wrapped in plain white BANDAGES, sits motionless window chair like strategist. Anchor `su_wen/v01/mirror.png`. Leg lame (dialogue only; seated always, never walking visuals needed).
-- XINROU NO anchor — TEXT-LOCKED every prompt: "Su Xinrou, third daughter, young woman mid-twenties, neat shoulder-length dark hair tied back simply, calm sensible plain face, plain casual clothes — soft plain sweater and plain trousers, no jewelry". Never use another character's ref for her; ≤3 refs rule still applies (parents/style refs only).
-- QIMING anchor `su_qiming/v01/close.png` (silver swept hair + white moustache/goatee + charcoal vest). XINLAN anchor `qin_xinlan/v01/close.png` (auburn curls + pearls + pink cardigan) — note anchor filename is qin_xinlan.
-- NO company signs/logos/papers/documents visuals (dialogue only). NO master/Wu family visuals (dialogue only). Dawn living room Part C morning light.
-- Refs: STYLE `characters/anchors/style_anchor_ch136_s44.jpg`; XUN `su_xun/v01/front.png`; MUYAN `su_muyan/v01/close.png`; WANQING `su_wanqing/v01/close.png`; QIMING `su_qiming/v01/close.png`; XINLAN `qin_xinlan/v01/close.png`; WEN `su_wen/v01/mirror.png`.
+## CHARACTER LOCKS — anchor prefix `characters/anchors/<char>/v01/<file>` (bare paths FAIL)
+- XUN `su_xun/v01/front.png`: spiky black hair, mole below left cheek, grey tee.
+- MUYAN `su_muyan/v01/close.png`: LONG DARK black-brown hair (never burgundy/red/blazer), modest nightdress.
+- QIMING `su_qiming/v01/close.png`: silver swept-back hair, white moustache+goatee, charcoal vest over shirt.
+- XINLAN `qin_xinlan/v01/close.png`: auburn curls, pearl earrings, pale pink cardigan.
+- XINROU `su_xinrou/v01/close.png` (anchor EXISTS): mid-20s, dark hair plain LOW PONYTAIL (NO bun/updo/ornament/pin — CH194 s49 v1 HOLD), plain sweater+trousers.
+- WEN `su_wen/v01/mirror.png`: face FULLY wrapped white bandages, seated motionless window chair (dialogue: lame leg — seated always).
+- WANQING `su_wanqing/v01/close.png` (CH194 visual only unless story says). QINGXIA `su_qingxia`, BAINIAN `su_bainian` text/anchor per story.
+- STYLE `anchors/style_anchor_ch136_s44.jpg`.
+- CH195 setting: Su family LIVING ROOM morning (sofa, window light, coffee table blank surface) continues CH194 dawn room. NO documents/share papers/design sketches visuals — dialogue topics expression only.
 
-## LOCKED MAP s01–s50
-A REVELATION b01-05 (bedhead quilt, both seated GAP+pillow):
-- s01 wide: Muyan frozen stunned mid-expression; Xun delivering Wanqing confession beside her (GAP, no touch).
-- s02 medium: Muyan frozen unreadable joy-or-sorrow hollow distant gaze; Xun stiff watching.
-- s03 close: Muyan laughing shaking with bitter mockery, single frozen laugh pose no blur; glisten dry cheeks.
-- s04 OTS: over Muyan back-head fg → Xun light-sigh accident explanation face (chicken-duck talk, too late).
-- s05 detail: Xun close cannot-accept-feelings confession face, hands on own blanket; Muyan partial edge stunned cropped.
-B TANTRUM-TO-PLAN b06-15:
-- s06 wide: Xun earnest not-good-person sorry confession bowed; Muyan bitter frozen listening.
-- s07 medium: Muyan wooden flat nod face delivering door-kar-dungi line; Xun hopeful wilt.
-- s08 close: Xun shocked pupils-shrink close face "mazaak?"; Muyan hair partial edge.
-- s09 OTS: over Xun back-head fg → Muyan cold serious oath face.
-- s10 detail: Muyan cold calm not-swallow-both explanation; Xun protesting partial edge cropped.
-- s11 wide: Xun panicking both hands raised wait-wait own air GAP; Muyan slow calm head-shake single pose.
-- s12 medium: Xun pressing incredulous can-you-endure; Muyan serene slow-shake listening.
-- s13 close: Muyan choice-was-right firm close face.
-- s14 OTS: over Muyan back-head fg → Xun truly-convinced serious face.
-- s15 detail: Xun bewildered no-anger-at-all wondering close; Muyan calm partial edge cropped.
-C STANCE b16-20:
-- s16 wide: Muyan wife-or-sister calm question face slightly tilted; Xun caught off-guard stiff.
-- s17 medium: Xun stammering either-works sheepish palms open own air; Muyan watching partial.
-- s18 close: Muyan naturally-angry root-cause-resolve firm close glisten dry.
-- s19 OTS: over Xun back-head fg → Muyan cold sideways glance faint-speech face.
-- s20 detail: Muyan going-to-sleep need-calm face turning away; Xun go-back-sleep gesture partial edge.
-D WAITING + WANQING ARRIVAL b21-27:
-- s21 wide: stillness — Muyan TURNED lying down her side of bed under quilt head on pillow (sleeved top); Xun frozen stunned staring.
-- s22 medium: Xun bewildered stunned face looking at her lying form "yahan hi sogi?"
-- s23 close: Muyan lying propped calm waiting-for-someone face close.
-- s24 OTS: over Xun back-head fg → bedroom DOOR OPEN in lamplight bg, Wanqing entering frozen mid-step silhouette in doorway (single pose), calling soft.
-- s25 detail: Wanqing doorway face focus frozen pale; Muyan partial foreground edge propped watching.
-- s26 wide: triangle wide — Wanqing doorway death-pale frozen; Muyan propped up in bed facing her; Xun sitting up startled between; pillow GAPs all round.
-- s27 medium: Wanqing pale horrified stammering face medium doorway; Muyan+Xun partial edges cropped, no touch.
-E DAWN SU HOUSE b28-35 (morning light living room, sofa, window):
-- s28 close: Qiming worried early-morning close face; Wen bandaged window-bg soft.
-- s29 OTS: over Qiming back-head fg → Xinlan worried approaching midground; Wen motionless window chair bg.
-- s30 detail: Xinlan teeth-gritted scolding-Wu-family close; Qiming partial edge listening.
-- s31 wide: living-room entrance — Xinrou arriving casual; Qiming+Xinlan turn relieved toward her.
-- s32 medium: Qiming asking work-question; Xinrou calm recent-work-finished face.
-- s33 close: Qiming face lighting joyful difficult-task anticipation close.
-- s34 OTS: over Xinrou back-head fg → Qiming solemn entrusting-task face.
-- s35 detail: Qiming hand HOVERING just above Xinrou shoulder GAP about-to-pat (never touches); her surprised face edge.
-F NEGOTIATION b36-45:
-- s36 wide: Xinrou startled step-back stiff; Qiming earnest must-go company-cannot-lack-master pleading.
-- s37 medium: Xinrou trapped-difficulty face; Qiming firm must-hold-sky worried opposite.
-- s38 close: Qiming pleading-hope-help-home-company close face.
-- s39 OTS: over Qiming back-head fg → Xinrou difficult Xiaowen-healed objection face.
-- s40 detail: Qiming glancing back toward window Wen (glance only) voice-lowered helpless; Xinrou partial edge.
-- s41 wide: pair foreground + bandaged Wen motionless window bg: Qiming aged no-successor worry; Xinrou resisting.
-- s42 medium: Xinrou pleading folded-own-hands unwilling face; Qiming earnest sacrifice appeal.
-- s43 close: Qiming firm position-is-yours-for-you close face.
-- s44 OTS: over Qiming back-head fg → Xinrou brows-knit fight-to-death fear face.
-- s45 detail: Qiming calm Xiaowen-wont-mind reassuring face close; Xinrou worried partial edge.
-G CHAIRMAN TWIST b46-50:
-- s46 wide: Xinrou pleading folded-hands think-thrice face; Qiming sobering reminded-of-narrow-Wen.
-- s47 medium: Qiming troubled realizing Wen uncontrollable; Xinrou firm still-wont-go face.
-- s48 close: Qiming firm cannot-ruin-company-future close; Xinrou partial edge.
-- s49 OTS: over Qiming back-head fg → Xinrou calm-logical chairman-you idea face.
-- s50 detail: Qiming EYES LIGHTING UP ecstatic declaration close, hands raised own air. CLIFFHANGER expression only — NO text/signs/logo/documents.
+## LOCKED MAP s01–s50 (from BeatSync shot types + Narration FULL)
+- s01 wide: Xinrou silent frozen before sofa; Qiming leaning in urgently beside her.
+- s02 medium: Qiming anxious — silence means refusal? no-successor fear.
+- s03 close: Qiming earnest persuade close (listen to father, agree).
+- s04 OTS: over Qiming back-head fg → Xinlan weak interjection face.
+- s05 detail: Qiming snaps shut-up/favoring detail face.
+- s06 wide: Xinlan stubborn respect-daughter argument; bandaged Wen motionless window bg.
+- s07 medium: Qiming snaps respect-lecture vs Xinlan.
+- s08 close: Qiming accusing retreat-path-for-son close.
+- s09 OTS: Xinlan glancing nervously toward window Wen (no reaction), whispering; Wen bg.
+- s10 detail: Qiming force-her/madman-property detail fury.
+- s11 wide: parents quarrel two-shot; Xinrou steps between them declaring stance.
+- s12 medium: Qiming wide-eyed shock "seriously? family life-death?"
+- s13 close: Xinrou "not as serious as you think" close.
+- s14 OTS: over Qiming back-head → Xinrou "what if Xiaowen recovers".
+- s15 detail: Qiming "who guarantees the future" detail.
+- s16 wide: Xinrou helpless "my own ideal" wide.
+- s17 medium: Xinrou designer-dream plea (halfway road) medium.
+- s18 close: Qiming righteous "design later restart" close.
+- s19 OTS: over Qiming back-head → Xinrou listening; accumulation-lost plea.
+- s20 detail: Xinrou calm "be ordinary, my earnings support family" detail.
+- s21 wide: Qiming ROARING teeth-gritting "cannot be ordinary again" standoff wide.
+- s22 medium: dead-silence stalemate, neither yields medium.
+- s23 close: Qiming inward puzzled close (chairman power vs small designer).
+- s24 OTS: over Qiming back-head → Xinrou; final-question moment.
+- s25 detail: face-to-face name-shout clash detail (Dad!/Su Xinrou!).
+- s26 wide: Xinrou wavering then trembling resolve to confess worries wide.
+- s27 medium: Xinrou "I understand everything" medium.
+- s28 close: Qiming stunned "you understand what" close.
+- s29 OTS: over Qiming back-head → Xinrou "you favor Xiaowen from the heart".
+- s30 detail: Xinrou "only because his condition is bad now" detail.
+- s31 wide: dead-air wide across coffee table; "if he recovers all benefits return to him".
+- s32 medium: Xinrou ground-down-like-Eldest-Sister plea "leave me a living road".
+- s33 close: Qiming face freezes — image in daughter's eyes shock close.
+- s34 OTS: over Qiming back-head → Xinrou; patient promise yours/your children's.
+- s35 detail: Xinrou reddened GLISTEN eyes "don't draw big cakes" detail (NO drops).
+- s36 wide: Xinrou anguished "still your one sentence" charged wide.
+- s37 medium: Qiming "then what do you want!" medium.
+- s38 close: Xinrou firm "send Xiaowen abroad forever" close.
+- s39 OTS: over Xinrou back-head fg → Xinlan instant opposition "impossible".
+- s40 detail: Xinrou demand-security detail (30% DIALOGUE ONLY, no numerals visual).
+- s41 wide: Qiming repeated refusal wide (Tang-family funds bottom line).
+- s42 medium: Xinrou loses control GLISTEN "empty cheque" medium.
+- s43 close: Qiming displeased "distrust me?" close.
+- s44 OTS: over Qiming back-head → Xinrou favoritism-to-sisters rebuttal.
+- s45 detail: Qiming adamant "this time absolutely not" detail.
+- s46 wide: Xinrou fearful refuses guarantees, shaking-head wide GLISTEN.
+- s47 medium: Xinrou trembling "I'm really scared" (largest-shareholder fear) medium.
+- s48 close: Qiming capitulation close "split shares, biggest shareholder" EXPRESSION ONLY.
+- s49 OTS: over Qiming back-head → Xinrou stunned silence.
+- s50 detail: Xinrou hand at own cheek wiping GLISTEN, incredulous "Dad, what did you say?" CLIFFHANGER.
 
 ## BATCH PLAN
-B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries. ≤10 gens/turn incl retries; QA read_file vs map every scene; git add -f; HEAD verify pre-gen; commit+push(-c http.postBuffer=524288000)+ls-remote verify each batch; ask_user each turn end (recommended first).
-Render template: "16:9 WIDESCREEN HORIZONTAL LANDSCAPE manhua, FULL-BLEED, no border/frame/panel/margins" + STRICT ANATOMY counts + NO text surfaces blank + layered-depth blank surfaces + GAP/frozen clauses + bone-dry clause. File prefix `ch194_sNN.jpg` in chapters/194/scenes/.
+B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries if holds. ≤10 gens/turn incl retries; QA read_file vs map every scene; git add -f; HEAD verify pre-gen; commit+push(-c http.postBuffer=524288000)+ls-remote verify each batch; ask_user each turn end (recommended first).
+CH194 COMPLETE chain: PREP d198304 → B1 2f1fae1 → B2 0796a25 → B3 76ccd1c → B4 f887a0d → B5 8b3ff39 → FINAL f776a8a 50/50.
