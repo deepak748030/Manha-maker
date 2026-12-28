@@ -362,3 +362,4 @@
 - 2026-12-22 CH182 PREP: Drive FULL read (50/599s Shuhaige 125415057 "Su Qingxia Taaron Se Gir Gayi!"; site fetch 500, docs-consistent); softened map locked (living room -> press tail/exit -> rest room eruption -> parking car collapse -> GAP hug-swap); refs verified; mkdir chapters/182/scenes; NO images.
 - 2026-12-22 CH182 B1: 8/10 PASS committed (s01-s06,s08,s09); HELD s07 podium-missing + s10 bg-woman drift, fixes B2 head.
 - 2026-12-22 CH182 B2: 9/10 PASS (s07-fix,s11-s18) committed; HELD s10 bg-drift x2, fix2 empty-podium redesign B3 head -> 17/50.
+- 2026-12-22 CH182 B3: 9/10 PASS (s10-fix2,s19,s20,s21,s22,s23,s25,s26,s27) committed; HELD s24 slim-exec white-shirt + sweat marks, fix B4 head -> 26/50.

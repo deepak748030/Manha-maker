@@ -1,20 +1,17 @@
-# CH182 Batch-3 NEXT — 17/50 PASS (s10-fix2 head + s19-s27 eruption)
+# CH182 Batch-4 NEXT — 26/50 PASS (s24-fix head + s28-s35 parking arc)
 
-Committed PASS: s01-s09, s11-s18 (17). HELD: s10 (fix2 queued).
+Committed PASS: s01-s23, s25-s27 (26). HELD: s24 (fix queued B4 head).
 
-## B3 queue (10 gens)
-1. s10-fix2 detail: raised reporter hand PLAIN mic (no logo) + blank notebook, bg = blurred EMPTY plain podium on stage + blank backdrop, ABSOLUTELY NO woman/person on stage bg (empty podium redesign avoids drift), reporter backs midground.
-2. s19 OTS: over Qingxia shoulder/back foreground toward TWO execs (fat lead gesturing own-air company-impact scold + slim exec), rest room blank papers/screen.
-3. s20 detail: Qingxia jaw clenched teeth, ONE hand flat hard on table over COMPLETELY BLANK papers, eruption beginning ("Bas karo" verbal), plain sleeve.
-4. s21 wide: Qingxia standing POINTING own-air at execs money-tree speech, 2 execs fronts recoiling slightly GAP, rest room layered blank screen.
-5. s22 medium: Qingxia terminate-declare close-medium, chin raised, one fist clenched own-air, other hand flat table blank papers.
-6. s23 close: Qingxia court-dare defiance close (see you in court verbal), fearless haggard face, solo, rest room bg blurred.
-7. s24 OTS: over Qingxia shoulder toward 2 execs SHOCKED blank faces (she quits instead of clinging verbal), GAP.
-8. s25 close/detail: fat exec COLD LAUGH taunt, smug cruel smile, one hand dismissive wave own-air (ten-billion figure VERBAL only, NO numerals anywhere visual).
-9. s26 wide: Qingxia SNATCHES PLAIN handbag (no logo) from chair/table, turns toward doorway resolute, execs watching fronts.
-10. s27 medium: Qingxia walking out past execs GAP toward door, handbag gripped own hand, execs turned watching, doorway light edge.
+## B4 queue (10 gens)
+1. s24-fix OTS: over Qingxia shoulder toward 2 execs SHOCKED (she quits verbal), GAP. Slim exec DARK SUIT jacket like s19/s21 (NOT white shirt only), CLEAN SKIN absolutely NO sweat drops/marks on any face. Blank papers/screen.
+2. s28 close: 2 execs knowing smirk to each other (family origin/reputation verbal only), rest room, blank papers.
+3. s29 OTS: execs watching doorway, Qingxia silhouette leaving through doorway GAP, no contact.
+4. s30 wide: underground parking establishing, cool lights, plain cars NO logos, BLANK plates (no text/numerals), plain pillars.
+5. s31 car interior: Qingxia collapsed forehead on steering wheel, hands on wheel, haggard, plain black-white, dark interior, blank dash (no UI/text).
+6. s32 exterior: windshield knock — blurred hand silhouette knocking on windshield glass from outside, Qingxia faint inside, car plain no logo/plate text.
+7. s33 interior: Qingxia freezes head down on wheel (paparazzi fear verbal), still, no motion lines.
+8. s34 interior: lifts head, sees Muyan through windshield glass (Muyan long loose black center-part pearl stud black blazer trousers, outside glass), Qingxia face turning up hopeful.
+9. s35: car door opens, Qingxia rushes out GAP toward Muyan (NO contact yet), parking cool light.
+10. (slot reserved) s36 head if s34/s35 shapes allow in same batch planning, else hold slot for retry.
 
-## B4 head (locked)
-s28 close execs knowing smirk (family origin/reputation verbal); s29 OTS execs watching doorway Qingxia silhouette leaving; s30 wide underground parking establishing cool lights plain cars blank plates; s31 car interior forehead on steering wheel hands wheel; s32 exterior windshield knock hand silhouette glass; s33 interior Qingxia freezes head down (paparazzi fear verbal); s34 lifts head sees Muyan through glass; s35 door opens rushes out GAP toward Muyan.
-
-Locks: ALL BLANK no text/numerals/logos. Bg figures drift lesson: prefer EMPTY bg or backs. Embraces GAP. NO sweat/motion/vibration. Execs max 2 fronts. EXACTLY 2 arms/person.
+Locks: ALL BLANK no text/numerals/logos/UI. Plates blank. Bg figures drift lesson: prefer EMPTY bg or backs. Embraces GAP frozen NO contact (b36-b50 hug-swap). NO sweat/motion/vibration/swoosh lines. Execs max 2 fronts. EXACTLY 2 arms/person. NO same-batch parallel refs (sequential only).

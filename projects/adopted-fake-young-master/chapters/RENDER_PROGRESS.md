@@ -1329,3 +1329,7 @@ HELD (removed, B2 head fixes): s07 podium+mic missing, cropped at blank white ta
 ## CH182 Batch-2 — 9/10 PASS (2026-12-22)
 PASS: s07-fix full podium+plain mic hands podium reporters backs edge; s11 wide exit aisle head-bowed crowd backs; s12 aisle GAP walk hands clasped; s13 profile head-bowed exit glow; s14 OTS reporter shoulder/hand Qingxia aisle; s15 raised plain mic + blank notebook Qingxia doorway silhouette; s16 rest room wide doorway entry + fat exec & slim exec fronts blank papers/screen; s17 fat-exec point own-air scold Qingxia bowed GAP; s18 fat-exec furious scold close clean skin.
 HELD s10-fix v2 (removed): bg podium woman drifted AGAIN (cow-print/pattern dress + reddish wavy hair). Fix2 = NO bg woman at all, blurred EMPTY podium only. Count 17/50.
+
+## CH182 Batch-3 — 9/10 PASS (2026-12-22)
+PASS: s10-fix2 blurred EMPTY podium stage NO bg person reporters backs blank notebook plain mic; s19 OTS Qingxia back to 2 execs company-impact scold blank papers/screen; s20 jaw-clenched eruption hand flat on blank papers; s21 wide money-tree point own-air execs recoiling; s22 terminate-declare medium fist chest; s23 court-dare close fearless; s25 fat-exec cold-laugh taunt NO numerals visual; s26 wide plain-handbag grab toward doorway; s27 exit past execs GAP doorway no contact.
+HELD s24 (removed, B4 head fix): slim exec rendered white-shirt/no jacket (inconsistent vs s19/s21/s26 dark suit) + small sweat marks on face. Fix: dark suit jacket + CLEAN skin NO sweat. Count 26/50.
