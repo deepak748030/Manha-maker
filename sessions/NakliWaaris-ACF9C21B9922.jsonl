@@ -632,3 +632,4 @@
 {"parent": "08967a7729302359ed227753b8a0d26cc8e06f5b", "note": "CH202 CLOSE 48/50 2 PASS; HOLD s46r2+s49r rm'd. Next COMPLETION: s46r2+s49r.", "staged": {}}
 {"parent": "ccd1753e9dc98296b62b4631a3aa38834e2a1039", "note": "CH202 COMPLETION 49/50 s46r2 PASS; HOLD s49r2 rm'd (Wanqing short sleeves). Next LAST RETRY s49r2.", "staged": {}}
 {"parent": "d80d21601d4b53849a0b821c5170bc4fa940c88c", "note": "CH202 COMPLETE 50/50 s49r2 PASS. Next CH203 PREP.", "staged": {}}
+{"parent": "3b3779b248a62392f992174921f4d915d25740bd", "note": "CH203 PREP 0/50 map locked Drive FULL-read. Next B1 s01-s10.", "staged": {}}

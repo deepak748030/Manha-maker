@@ -524,3 +524,4 @@
 - CH202 CLOSE 48/50 (2 PASS; HOLD s46r2/s49r Bainian drift). Next COMPLETION: 2 retries.
 - CH202 COMPLETION 49/50 (s46r2 PASS; HOLD s49r2 sleeves). Next: s49r2 -> COMPLETE.
 - CH202 COMPLETE 50/50 (s49r2 PASS). CH151-202 COMPLETE. Next CH203 PREP.
+- CH203 PREP 0/50 map locked (Drive FULL-read). Next B1 s01-s10.
