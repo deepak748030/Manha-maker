@@ -383,3 +383,4 @@
 - CH185 PREP: Drive FULL read (Narration/BeatSync/preprod; beats json NOT read) + 8novel ?3122310 DIRECT verified; mkdir chapters/185/scenes; GAP map s01-s50 locked in checkpoint. Next B1 s01-s10 pending approval.
 - CH185 B1: 7/10 PASS committed (s01,s02,s03,s05,s06,s09,s10) -> 7/50. Held s04 Muyan trousers/U-sofa, s07 sigh-puff glyph, s08 Bainian black-hair drift + Qingxia earring -> B2 fixes.
 - CH185 B2: 8/10 PASS committed (s04-fix,s07-fix,s08-fix,s13-s17) -> 15/50. Held s11 hands-on-plate GAP fail + s12 vibration marks -> B3 fixes (plate on table hover; NO tremble marks emphatic).
+- CH185 B3: 9/9 PASS committed (s11-fix,s12-fix,s18-s24) -> 24/50. s25 NOT generated (turn limit) -> B4 first + s26-s34.
