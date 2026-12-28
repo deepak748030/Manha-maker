@@ -616,3 +616,4 @@
 {"parent": "2c4d07b7a3f67090bdf820203c7ececb3cc9dcdc", "note": "CH200 CLOSE 50/50 COMPLETE; s47r+s48r PASS. CH200 done, CH151-200 complete.", "staged": {}}
 {"parent": "40eca2f9d05b0928ce4a868db1dbba7c7123c5e6", "note": "CH201 PREP 0/50; Drive FULL-read done, locked map in checkpoint. Next B1 s01-s10.", "staged": {}}
 {"parent": "7862fd174f8f4c28faddede6616ee9361a9335d3", "note": "CH201 B1 6/50 partial PASS s01/s02/s03/s04r/s07/s09; s05/s06/s08 gen-fail + s10r lead B2 with s11-s16.", "staged": {}}
+{"parent": "3f7f86678f35b77f7e0d20ea3a7c54fcf99f609b", "note": "CH201 B2 15/50 9 PASS; HOLD s06r rm'd. Next B3: s06r lead + s17-s25.", "staged": {}}

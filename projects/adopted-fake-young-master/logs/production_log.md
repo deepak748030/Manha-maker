@@ -508,3 +508,4 @@
 - CH200 CLOSE 50/50 COMPLETE (s47r+s48r PASS). CH200 done.
 - CH201 PREP 0/50 (Drive FULL-read; locked map s01-s50 narration order; GAP restages for waist/cheek contacts; scarf s01-s12 only). Next B1 s01-s10.
 - CH201 B1 6/50 partial (6 PASS; s05/s06/s08 gen-fail + s10 black-hair HOLD lead B2). Xinrou dark-brown hair lock added.
+- CH201 B2 15/50 (9 PASS; HOLD s06r pink-cheek/dot). Next B3: s06r + s17-s25.

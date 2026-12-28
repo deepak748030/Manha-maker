@@ -1902,3 +1902,8 @@ PASS: s01, s02, s03, s04r, s07, s09.
 Pending lead B2: s05, s06, s08 (gen failed), s10r (old black-hair rm'd; anchor canon = dark chocolate-brown hair).
 LESSON: 10-gen cap counts ALL attempts across entire user turn incl split retries; failed attempts burn slots. Batch gens in ONE block only.
 Next B2: retries lead + s11-s16.
+
+## CH201 B2 — 15/50 (9_PASS incl retries s05/s08/s10r, 1 HOLD)
+PASS: s05, s08, s10, s11, s12, s13, s14, s15, s16.
+HOLD/rm: s06 (pink cheek wash + white dot under eye).
+Next B3: LEAD s06r + s17-s25.
