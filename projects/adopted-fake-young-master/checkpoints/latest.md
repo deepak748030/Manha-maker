@@ -1,4 +1,4 @@
-# CH193 B1 NEXT — 0/50 (PREP base b543764; CH192 COMPLETE 50/50)
+# CH193 B2 NEXT — 6/50 (B1-partial PASS s04,s05,s06,s07,s08,s09; s01+s02 GEN-FAILED cover-eyes wide/medium; HOLD s03 partial bare shoulder, s10 TEAR DROP on Muyan cheek. B2: retries s01,s02 softer + s03 full-sleeve partial + s10 bone-dry + s11-s16. Then B3 s17-s26, B4 s27-s36, B5 s37-s46, B6 s47-s50)
 Title: "Su Muyan Ne Dil Khola, Su Xun Ne Inkaar Kiya!" 596s, 50 beats. Night bedroom Part B continued — confession/rejection arc, entire chapter in Xun bedroom lamplight.
 
 Drive FULL-read: folder Chapter_193 `1765r1Ay-Q06rORjT5LrKoa7WQi6niD7E`; BeatSync `12VYB6zyTRdowrHZZNbLamvr5GPp5fz2a` (16336B FULL); Narration `1bJCp7t1qlAjJJAOsS_ag3_ZFPDJlJFoS` (7835B FULL); preprod `1QkWDsuqGB6cVf2a6R8z6oqEVX1Iop1te` FULL; beats json `1mWcUosK4slserx0kPu7SYE-q9CiePt5l` NOT read. 8novel `?3122318` VERIFIED 第193章 蘇沐顏表明心意，蘇尋拒絕！ (prev `?3122317`, next `?3122319`).

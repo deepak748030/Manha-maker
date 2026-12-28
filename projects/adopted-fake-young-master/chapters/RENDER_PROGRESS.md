@@ -1609,3 +1609,6 @@ s43-retry Muyan hurt seated bed-edge hands clasped lap modest buttoned. s44-retr
 
 ## CH193 PREP — 0/50
 Title "Su Muyan Ne Dil Khola, Su Xun Ne Inkaar Kiya!" 596s. Drive FULL-read (Narration 7835B, BeatSync 16336B, preprod). 8novel ?3122318 VERIFIED. Map locked in checkpoints/latest.md: A doorway b01-05 (cover-eyes GAP, drape garment GAP) -> B bedside dialogue b06-15 (divorce blurt, thrown garment mid-air GAP) -> C bath argument b16-20 -> D settling under quilt b21-25 (legs GAP, headboard gap+pillow) -> E confession b26-35 (glisten only, tear-wipe hand GAP never touch) -> F break b36-45 (shake-away GAP, head-shake single pose) -> G why b46-50 confession cliffhanger, no Wanqing visual. MODEST nightdress continues. Next B1 s01-s10.
+
+## CH193 B1-partial — 6/50
+PASS: s04 OTS drape garment GAP (her back-view, garment held between hands); s05 seated bed-edge guiding hand GAP partial; s06 wide teasing smile vs stiff stand; s07 unsuitable palms vs sharp cut-in; s08 frozen stiff blank close; s09 OTS back-head -> stiff listening no paper. s01+s02 GEN-FAILED (cover-eyes wide/medium) hold softer retry B2. HOLD s03: Muyan partial edge BARE shoulder (must be full sleeve). HOLD s10: TEAR DROP falling on Muyan partial cheek (bone-dry emphatic retry). Next B2: s01r,s02r,s03r,s10r + s11-s16.
