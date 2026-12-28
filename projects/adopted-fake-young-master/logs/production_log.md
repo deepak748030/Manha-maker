@@ -478,3 +478,4 @@
 - CH197 B2 17/50 (7/10 PASS; HOLD s12 droplet, s14 droplet, s17 embers). Next B3 retries lead + s21-s27.
 - CH197 B3 24/50 (retries recovered; HOLD s22 sleeve, s26 contact/hair). Next B4 retries lead + s27-s33.
 - CH197 B4 33/50 (9/9 PASS). Next B5 s34-s43.
+- CH197 B5 40/50 (7/10 PASS; HOLD s34r s35). Next FINAL retries lead + s43-s50 CLOSE.

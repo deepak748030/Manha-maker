@@ -1765,3 +1765,8 @@ Next B4: LEAD s22r2 + s26r + s27 + s28–s33.
 ## CH197 B4 — 33/50 (9/9 PASS)
 PASS: s22r2, s26r, s27, s28, s29, s30, s31, s32, s33. No holds pending.
 Next B5: s34–s43. FINAL: s44–s50 + retries.
+
+## CH197 B5 — 40/50 (7/10 PASS)
+PASS: s36, s37, s38, s39, s40, s41, s42.
+HOLD/rm: s34r (Wanqing wrong look + glyph), s35 (Xun jacket outfit break).
+Next FINAL: LEAD s34r2 + s35r + s43–s50.
