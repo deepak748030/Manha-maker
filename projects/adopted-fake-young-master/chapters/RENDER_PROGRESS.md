@@ -1942,3 +1942,8 @@ Next B1: s01-s10.
 PASS: s01, s02, s03, s04, s05, s09, s10.
 HOLD/rm: s06 (Xinrou cheek sweat drop), s07 (cheek droplet), s08 (cheek glisten dot) — generator adds anxiety sweat/dots to Xinrou mid-distance faces; retries use back-3/4/full-profile + emphatic NO-drops locks.
 Next B2: LEAD s06r+s07r+s08r + s11-s17.
+
+## CH202 B2 — 16/50 (9 PASS, 1 HOLD)
+PASS: s06r, s07r, s08r, s11, s12, s14, s15, s16, s17.
+HOLD/rm: s13 (wall sconce fixtures spawned in hallway).
+Next B3: LEAD s13r (bare walls emphatic) + s18-s26.
