@@ -1854,3 +1854,6 @@ Next FINAL: LEAD s44r+s45r + s46-s50 (7 images).
 PASS: s44r, s46, s47, s48, s49.
 HOLD/rm: s45r (cheek droplet again), s50 (duplicate Bainian).
 Next CLOSE: s45r2 (profile staging) + s50r (exactly 4 people) -> 50/50.
+
+## CH199 CLOSE — 50/50 COMPLETE
+PASS: s45r2, s50r. CH199 chain: PREP 5ea5aad -> B1 c009b8b -> B2 eb22eea -> B3 1cdb4fc -> B4 eb6e9bc -> B5 67b0ca1 -> FINAL 004015c -> CLOSE. Next: CH200 PREP.
