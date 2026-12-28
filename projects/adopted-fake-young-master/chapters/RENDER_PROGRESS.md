@@ -1820,3 +1820,8 @@ Next FINAL: s48-s50 CLOSE.
 FINAL PASS: s48, s49, s50 (two plain red booklets cliffhanger).
 HOLD/rm: none outstanding.
 Next: CH199 PREP.
+
+## CH199 PREP — 0/50 locked
+Drive FULL-reads done (Narration 9107B, BeatSync 50 beats/691s, preprod); beats json not read. 8novel ?3122324 verified.
+Map follows narration order (BeatSync dining labels ignored early); dinner s44-s50.
+Next B1: s01-s10.

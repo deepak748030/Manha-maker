@@ -598,3 +598,4 @@
 {"parent": "2150964d80af4e940095c06af1477e4896cb94be", "note": "CH198 B5 37/50 8 PASS (s21r2 s30r s32r recovered); HOLD s33r eye-sparkles + s36r wall-switch rm'd. Next B6: retries lead + s40-s47.", "staged": {}}
 {"parent": "69617c8f963ddebaef0ec2af1b69a426c28f51e8", "note": "CH198 B6 47/50 clean 10/10 PASS (s33r s36r recovered); no HOLDs. Next FINAL s48-s50 CLOSE to 50/50.", "staged": {}}
 {"parent": "83b5fc5124f8f1875a4d94a9b11ddd7c98122b8f", "note": "CH198 COMPLETE 50/50 CLOSE. FINAL 3/3 PASS (s48 caught, s49 vacant OTS, s50 red booklets cliffhanger). Next CH199 PREP.", "staged": {}}
+{"parent": "77fa01921935bd430f72d9287458cecf6c6a7122", "note": "CH199 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122324 verified, beats json not read. Map narration-order; dinner s44+. Next B1 s01-s10.", "staged": {}}

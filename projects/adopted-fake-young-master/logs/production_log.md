@@ -490,3 +490,4 @@
 - CH198 B5 37/50 (8/10 PASS; HOLD s33 eye sparkles, s36 wall switch). Next B6 retries lead + s40-s47.
 - CH198 B6 47/50 (10/10 PASS clean; no HOLDs). Next FINAL s48-s50 CLOSE.
 - CH198 COMPLETE 50/50 CLOSE (FINAL s48-s50 PASS; red-booklets cliffhanger). Next CH199 PREP.
+- CH199 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122324 verified, beats json not read. Next B1 s01-s10.
