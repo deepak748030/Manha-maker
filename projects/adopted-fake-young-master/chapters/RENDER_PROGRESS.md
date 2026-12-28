@@ -1666,3 +1666,8 @@ Next B3: s13 retry (no dots under eyes emphatic) + s19-s27 incl Wanqing doorway 
 PASS: s13r firm conviction close, under-eyes dry fixed. s19 OTS cold sideways glance. s20 detail going-to-sleep face turned away calm. s21 wide stillness lying-down pillow-divide, Xun frozen. s23 close lying waiting calm. s24 OTS door opens Wanqing frozen mid-step in blank doorway lamplight bg. s25 detail Wanqing death-pale frozen face modest robe. s26 wide triangle: doorway Wanqing + propped Muyan sleeved + startled Xun, pillow gaps. s27 medium Wanqing pale horrified stammer, partial edges both sides.
 HOLD (removed): s22 single SWEAT DROP on Xun cheek (bone-dry lock, applies to EVERYONE incl leads).
 Next B4: s22 retry emphatic no-sweat + s28-s36 dawn Su house sequence.
+
+## CH194 B4 — 36/50 (10/10 PASS)
+PASS: s22r stunned medium, cheek bone-dry fixed (mole intact). s28 Qiming worried close. s29 OTS Xinlan back-of-head fg, Wen bandaged resting bg. s30 Xinlan gritting-teeth fury detail. s31 Xinrou doorway arrival wide, Xinlan turning, Qiming edge. s32 work-question medium Xinrou vs Qiming profile. s33 Xinrou joyful close eyes-crinkled smile. s34 OTS Xinrou back-of-head fg, Xinlan solemn entrusting bg. s35 shoulder-pat HOVER GAP detail (hand above shoulder, air gap visible). s36 wide must-go: Xinrou turning to door, Xinlan hand raised, Qiming edge.
+NOTE: anchor paths = characters/anchors/<char>/v01/<file>; Xinrou anchor EXISTS (su_xinrou/v01/close.png) — use it.
+Next B5: s37-s46 Part F negotiation + s46 twist opener (10 gens). FINAL after: s47-s50.
