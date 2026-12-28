@@ -558,3 +558,4 @@
 - CH207 B3 28/50 (9 PASS; s26 chew-tint HOLD). Next B4 s26r+s30-s38.
 - CH207 B4 36/50 (8 PASS; s33 sleeves + s36 shoes HOLD). Next FINAL s33r+s36r+s39-s46.
 - CH207 FINAL 46/50 (10 PASS clean sweep). Next CLOSE s47-s50.
+- CH207 CLOSE 50/50 COMPLETE (s47-s50 PASS). Next CH208 PREP.

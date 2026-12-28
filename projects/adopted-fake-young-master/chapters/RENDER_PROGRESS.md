@@ -2126,3 +2126,7 @@ Next FINAL: s33r + s36r + s39-s46.
 ## CH207 FINAL — 46/50 (10 PASS, 0 HOLD)
 PASS: s33r, s36r, s39, s40, s41, s42, s43, s44, s45, s46.
 Next CLOSE: s47-s50.
+
+## CH207 CLOSE — 50/50 COMPLETE (4 PASS, 0 HOLD)
+PASS: s47 (ghar-jamaai chest-palm speech wide), s48 (stunned disbelief FULL PROFILE), s49 (Dragon King jab OTS pointing), s50 (Ye Chen cold sinking detail NO FX).
+CH207 COMPLETE 50/50. Next CH208 PREP.
