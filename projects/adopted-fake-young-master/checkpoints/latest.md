@@ -1,20 +1,20 @@
-# CH182 Batch-5 NEXT — 36/50 PASS (s37-s46 praise/hug-swap comedy, ALL GAP)
+# CH182 FINAL NEXT — 42/50 PASS (4 Bainian hair fixes head + s47-s50)
 
-Committed PASS: s01-s36 except none held (36). s24-fix resolved. No holds entering B5.
+Committed PASS: 42 scenes s01-s38, s41-s44 (s24-fix+s10-fix2 resolved). HELD: s39, s40, s45, s46.
 
-## B5 queue (10 gens) — parking praise arc, embraces ALL GAP frozen NO contact
-1. s37 wide: Xun arrival in parking — spiky black hair, mole left cheek, DARK BROWN HOODIE hood DOWN, black trousers; Qingxia turns toward him, Muyan beside, all with GAP spacing. Plain cars/pillars blank plates bg.
-2. s38 medium: Xun praise — grin, thumbs-up own-air beside own shoulder, looking at Qingxia, GAP, no contact.
-3. s39 medium: Bainian praise excited — HIGH PONYTAIL, amber eyes, beauty mark below left eye, mustard hoodie, dark trousers; animated praise toward Qingxia, GAP.
-4. s40 medium-wide: Bainian OPEN-ARMS expect-hug pose frozen, big hopeful grin, Qingxia a step away GAP not entering arms.
-5. s41 medium: Qingxia PASSES Bainian — walks past him GAP (clear air between bodies), Bainian arms still open frozen stunned behind her.
-6. s42 medium: Qingxia reaches Xun — leans in arms-open own-air toward Xun, GAP before contact, Xun surprised.
-7. s43 medium two-shot: Xun soft smile, both his hands raised own-air in gentle stop/welcome, Qingxia arms-open leaning, GAP mirror, NO contact.
-8. s44 wide: near-hug frozen moment — Qingxia+Xun GAP centre, Muyan proud side, Bainian bg arms lowering stunned, parking layered blank plates.
-9. s45 medium: Bainian foot-stamp fury — ONE foot STATIC raised mid-air frozen stomp pose, furious face, expression ONLY (NO vibration/motion lines, NO speed lines).
-10. s46 close: Bainian fuming shout — mouth open angry, pointing own-air, ponytail/mustard hoodie lock, NO sweat/glyphs.
+## FINAL queue (8 gens)
+1. s39-fix Bainian praise excited: CHESTNUT-AUBURN (BROWN) HIGH PONYTAIL + FULL BANGS exactly like anchor close.png, amber eyes, beauty mark below left eye, MUSTARD hoodie. Absolutely NOT black hair. Animated praise hand own-air, Qingxia GAP.
+2. s40-fix Bainian open-arms expect-hug frozen GAP: same auburn+bangs canon, both arms wide open air, hopeful grin, Qingxia step away GAP hands down.
+3. s45-fix Bainian foot-stamp fury static: same auburn+bangs canon, ONE foot raised frozen mid-air planted other foot, fists clenched sides, furious pout, NO vibration/motion lines, NO signs/plaques on pillars (bare pillars only).
+4. s46-fix Bainian fuming close: same auburn+bangs canon, shout point own-air, amber eyes, beauty mark visible, NO sweat/steam/glyphs.
+5. s47 Muyan proud warm laugh medium, Qingxia beside GAP, parking cool light.
+6. s48 Xun grin + Qingxia relieved smile two-shot GAP (hood DOWN, mole).
+7. s49 Bainian arms-crossed fuming glare aside, auburn ponytail+bangs, static planted feet, mustard hoodie.
+8. s50 FINAL wide: Qingxia at Xun side centre GAP spacing, Muyan other side proud, Bainian fuming apart, parking cool light blank plates plain cars.
 
-## FINAL head (locked) s47-s50
-s47 Muyan proud warm laugh medium (Qingxia beside GAP); s48 Xun grin + Qingxia relieved smile two-shot GAP; s49 Bainian arms-crossed fuming glare side (static foot planted); s50 final wide: Qingxia at Xun side centre, Muyan other side proud, Bainian fuming apart, parking cool light blank plates.
+## Canon corrections locked this turn
+- BAINIAN = CHESTNUT-AUBURN/BROWN high ponytail + FULL BANGS (anchor close.png canon CH127/131/133). NOT black hair. Earlier checkpoint omitted color -> B5 drift x4. ALWAYS state auburn+bangs in prompts.
+- XUN = spiky black hair, mole LEFT cheek, dark brown hoodie HOOD DOWN, black trousers.
+- MUYAN = long loose black CENTER-PART never ponytail, pearl stud, black blazer+trousers. QINGXIA = long straight black hair plain black-white NO pattern.
 
-Locks: ALL BLANK no text/numerals/logos/UI. Plates blank. Hug/comfort = GAP frozen NO contact EVER. NO sweat/motion/vibration/swoosh/star graphs. EXACTLY 2 arms/person. Refs sequential only, never parallel same-batch. Xun hood DOWN always. Bainian ponytail+mustard hoodie+shoes/socks.
+Locks: ALL BLANK no text/numerals/logos/signs/UI. Plates blank, pillars BARE no plaques. Embraces GAP frozen NO contact EVER. NO sweat/motion/vibration/swoosh/glyphs/hearts. EXACTLY 2 arms/person. Refs sequential only never parallel.
