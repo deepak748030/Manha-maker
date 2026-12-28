@@ -1,4 +1,4 @@
-# CH195 FINAL NEXT — 48/50 (B5 10/10 PASS: s39 OTS impossible-Xinlan, s40 30pct-demand detail NO numerals visual, s41 Tang-funds refusal wide, s42 empty-cheque breakdown GLISTEN dry cheeks, s43 distrust close, s44 OTS favoritism rebuttal, s45 adamant detail, s46 fearful-refusal wide, s47 trembling-scared medium, s48 capitulation close EXPRESSION ONLY no documents. Next FINAL: s49 OTS sudden-silence stunned, s50 detail hand-at-own-cheek wiping GLISTEN incredulous cliffhanger = 2 gens. Anchor prefix characters/anchors/.)
+# CH195 COMPLETE 50/50 CLOSE — FINAL PASS: s49 OTS silence (retry dry-skin fixed) + s50 detail own-cheek incredulous cliffhanger GLISTEN-only. Next: CH196 PREP (Drive FULL-reads folder/narration/beatsync, 8novel verify, locked map). Anchor prefix characters/anchors/ — analyze refs before gen.
 
 ## UNIVERSAL LOCKS (all chapters)
 - 16:9 FULL-BLEED single frame, layered depth, blank backgrounds; NO text/letters/numerals/bubbles/SFX/signs/UI/screens/documents/papers ANYWHERE; ALL surfaces BLANK (frames, walls, sofa, windows).

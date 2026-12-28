@@ -1705,3 +1705,7 @@ Next B5: s39-s48 (10 gens). FINAL: s49-s50.
 ## CH195 B5 — 48/50 (10/10 PASS)
 PASS: s39 OTS Xinlan impossible, s40 demand detail (no numerals anywhere), s41 refusal wide, s42 breakdown GLISTEN (cheeks dry), s43 distrust close, s44 rebuttal OTS, s45 adamant detail, s46 fearful wide, s47 trembling medium, s48 capitulation close (no documents).
 Next FINAL: s49-s50 (2 gens) — silence + incredulous cliffhanger.
+
+## CH195 FINAL — 50/50 COMPLETE ✅
+s49 OTS over Qiming → Xinrou stunned silence (v1 HOLD cheek droplet, retry PASS bone-dry). s50 detail own-hand at own cheek, GLISTEN-only, incredulous cliffhanger. CH195 CLOSED 50/50.
+Next: CH196 PREP (Drive reads + 8novel verify + locked map).
