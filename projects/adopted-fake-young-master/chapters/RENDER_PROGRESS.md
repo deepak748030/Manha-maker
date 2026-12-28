@@ -1697,3 +1697,7 @@ Next B3: s15 retry + s20-s28 (10 gens).
 ## CH195 B3 — 28/50 (10/10 PASS)
 PASS: s15r grim detail (no bookshelf/photos, blank frame only), s20 ordinary-people detail, s21 roaring teeth-grit wide, s22 stalemate medium, s23 puzzled close, s24 final-question OTS, s25 name-shout clash detail, s26 resolve wide, s27 understand-everything medium (GLISTEN eyes, dry cheeks), s28 stunned close.
 Next B4: s29-s38 (10 gens) — confession deepens, demands begin.
+
+## CH195 B4 — 38/50 (10/10 PASS)
+PASS: s29 OTS favor-Wen confession, s30 condition-bad detail, s31 dead-air wide, s32 living-road plea, s33 face-freezes close, s34 OTS yours-promise, s35 red-eyes GLISTEN detail (cheeks dry, no drops/dots), s36 one-sentence wide, s37 shout medium, s38 send-abroad firm close.
+Next B5: s39-s48 (10 gens). FINAL: s49-s50.
