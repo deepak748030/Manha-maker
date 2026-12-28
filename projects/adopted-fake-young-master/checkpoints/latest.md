@@ -1,4 +1,4 @@
-# CH197 CLOSE-RETRY NEXT — 48/50 (FINAL PASS: s34r2 entrance wide, s35r Wanqing emerges grey-tee Xun, s43 jaw-tight close, s44 question medium, s45 stammer close, s46 tableau wide, s48 stunned close, s50 confused mopping detail. HOLDs rm: s47 droplet on Muyan cheek, s49 duplicate mop. ONLY s47r + s49r remain for 50/50 CLOSE. Wanqing: low bun + beige modest dress. Anchor prefix characters/anchors/.)
+# CH197 COMPLETE 50/50 CLOSE 5158cef — retries s47r/s49r PASS. Next: CH198 PREP (Drive folder + FULL docs + 8novel verify + locked map). Anchor prefix characters/anchors/.
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos).
