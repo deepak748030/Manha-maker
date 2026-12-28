@@ -527,3 +527,4 @@
 - CH203 PREP 0/50 map locked (Drive FULL-read). Next B1 s01-s10.
 - CH203 B1 10/50 (10 PASS clean sweep). Next B2 s11-s20.
 - CH203 B2 18/50 (8 PASS; HOLD s17r/s18r cheek dots). Next B3: retries lead + s21-s28.
+- CH203 B3 26/50 (8 PASS; HOLD s17r2/s23r wall fixtures). Next B4: retries lead + s29-s36.

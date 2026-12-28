@@ -1994,3 +1994,8 @@ Next B2: s11-s20.
 PASS: s11, s12, s13, s14, s15, s16, s19, s20.
 HOLD/rm: s17 (Xinrou cheek dot), s18 (Muyan cheek dot).
 Next B3: LEAD s17r+s18r + s21-s28.
+
+## CH203 B3 — 26/50 (8 PASS, 2 HOLD)
+PASS: s18r, s21, s22, s24, s25, s26, s27, s28.
+HOLD/rm: s17r (wall lantern), s23 (wall sconces).
+Next B4: LEAD s17r2+s23r + s29-s36.
