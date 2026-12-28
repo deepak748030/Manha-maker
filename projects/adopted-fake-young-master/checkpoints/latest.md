@@ -1,67 +1,65 @@
-# CH199 COMPLETE 50/50 CLOSE (CLOSE 2/2 PASS: s45r2 downcast-profile whisper detail — droplet gone; s50r Xun escape wide — exactly 4 people, no duplicates. CH199 chain: PREP 5ea5aad -> B1 c009b8b 8/50 -> B2 eb22eea 16/50 -> B3 1cdb4fc 26/50 -> B4 eb6e9bc 35/50 -> B5 67b0ca1 43/50 -> FINAL 004015c 48/50 -> CLOSE 50/50. Next: CH200 PREP on approval.)
+# CH200 B1 NEXT — 0/50 (PREP done: Drive FULL reads Narration 7847B, BeatSync 50 beats/591s, preprod 2946B; beats json located NOT read. 8novel ?3122325 verified (prev ?3122324, next ?3122326). Locked map follows NARRATION order — BeatSync segment labels jump early (morning/chores labels appear mid-night-beats). Night bedroom scenes FULLY CLOTHED + strict GAP (no embrace/waist contact staging). Anchor prefix characters/anchors/.)
 
-## CH199 LOCKED MAP s01-s50 (setting: CONTINUES CH198 end in Xun's apartment living room — Wanqing holding TWO PLAIN RED BOOKLETS (blank covers/pages, NO text/emblem), Muyan/Xun on sofa, Bainian with mop+basin. BeatSync segment labels IGNORED where they contradict narration order — dining labels jump early; true order below. Dinner = same apartment dining corner evening from s44.)
-- s01 wide: Wanqing regret staring at booklets in her hands, frozen tableau continues (regret knowing, cruel truth); Muyan calm, Xun rigid, Bainian mopping bg.
-- s02 medium: Wanqing bitter helpless laugh through sorrow, still clutching booklets (own-object).
-- s03 close: realization — big sister opposed not for other reason, she got there FIRST (already secured certificate).
-- s04 OTS: Wanqing gaze to Muyan — would rather sister opposed on other ground, at least hope of persuading someday.
-- s05 detail: torn choice detail — tear face apart advance, or quietly step back; truly doesn't know how. Booklets in lap hands detail.
-- s06 wide: Bainian butts in wanting peek, brushes past Xun's blocking arm (GAP, no touch), eager leaning toward booklets.
-- s07 medium: Bainian sees booklet, smile freezes, regrets intruding (awkward frozen).
-- s08 close: Xun dry teasing close — you insisted seeing, now regret, making it hard for people.
-- s09 OTS: Bainian POV realization OTS — sisters' fight target always Xun; second sister likes Xun; melon-shock (dialogue-level).
-- s10 detail: Bainian awkward laugh detail turning back to work; Wanqing cold voice off-frame asking fifth sister did you already know.
-- s11 wide: Bainian panicked denial fleeing with mop, excuse washing mop (dialogue), sprint frozen mid-run toward doorway/hall.
-- s12 medium: Wanqing watches fleeing back, self-mocking laugh — everyone knew, only me outsider.
-- s13 close: Muyan calm light — not so, only fifth sister and parents knew, you're not last.
-- s14 OTS: Wanqing bitter — what difference, still kept in drum; hoped-for thing unreachable dream, bitter laugh.
-- s15 detail: red-rimmed eyes (GLISTEN eyes only, cheeks dry), stubborn detail — you and I think same, just you got there first, forbidding me compete right?
-- s16 wide: Muyan calm wide — you can think so. Sisters standoff wide sofa.
-- s17 medium: Wanqing — if I say I won't let go, what then?
-- s18 close: Muyan face sinks stern — stop useless struggling; while certificate here never chance; give up!
-- s19 OTS: Wanqing — give up? how can I? Make HIM choose himself!
-- s20 detail: Xun coughs twice detail, fist to own mouth (own-body, NO puff/glyph), tries speak "I think..." — fire on himself.
-- s21 wide: Muyan icy wide — no need choose! I decide for him!
-- s22 medium: Wanqing stiffens — really must be so strong? Not ask his own thoughts?
-- s23 close: Muyan close — no room to ask his wishes; I have right to decide his future.
-- s24 OTS: Wanqing bursts — No you don't have! Because between you two NOTHING happened!
-- s25 detail: Muyan beautiful face goes cold detail — "You said what!"
-- s26 wide: Wanqing accuses wide — can't deceive me, see no man-woman relation between you two.
-- s27 medium: Wanqing — Xiaoxun's daily routine I know perfectly; you never had any intimacy with him.
-- s28 close: Wanqing close — only name identity, never crossed line, not real at all; is this love? It's control desire, just controlling Xiaoxun.
-- s29 OTS: Wanqing — you just want decide for him while he's bewildered, cut our link, can't bear sister competing with you.
-- s30 detail: Wanqing resolute detail — since childhood listened to big sister, this time... will NOT listen again. Fist own knee detail.
-- s31 wide: Muyan explodes wide — "Suessing!" Su Wanqing! Want be other woman? Be despised by people?!
-- s32 medium: Wanqing laugh — heh big sister, you're rattled (composed taunt, slight smug).
-- s33 close: Muyan admits close — Enough! Yes! Fake marriage only to handle marriage pressure! While I don't let go, lifetime impossible for you two!
-- s34 OTS: Wanqing stunned then reignited OTS — thought misheard, confirming, heart-fire relights, mood half gone, lips corner slight upturn — my guess was right.
-- s35 detail: Muyan confident detail — don't get cocky; tell truth because absolute confidence; with me here not even a door.
-- s36 wide: Wanqing wide smirk-laugh — heh, think I care about name/title?
-- s37 medium: Muyan face cold, voice icy medium — what do you mean? Really stubborn to end? We'll see if you even have this chance!
-- s38 close: Qingxia just emerged from her room (doorway), stunned O_O expression close; Muyan cold off-frame — none of your business!! (no glyphs/text)
-- s39 OTS: standoff ends badly OTS — sisters摊牌 confrontation, neither yields; frozen tense wide.
-- s40 detail: Muyan resolved detail — knows Wanqing's stubborn nature, expected; from now never give the pair any chance. Cold determination.
-- s41 wide: Wanqing increasingly dismissive wide — empty name nothing done, no threat at all to her. Sisters wide opposed calculates.
-- s42 medium: Wanqing relieved medium — laid bare now, no need tread carefully; glad big sister didn't drive her away, free chance handed over.
-- s43 close: Muyan calm confident close — purpose only solve problem not turn sisters enemies; confidence Wanqing stirs no storm on her turf.
-- s44 OTS: DINNER same apartment dining corner evening, warm lamplight, whole family silent at table (blank dishes/bowls, NO steam/text); Qingxia quietly leaning to Bainian.
-- s45 detail: Qingxia whispers asking fifth sister what happened, sisters quarrelled? Bainian denying awkward (dialogue only; inner worry staged as anxious chopstick bite own-object).
-- s46 wide: Bainian gnawing chopsticks muttering glares at Xun vowing spoil his fortune, "I'll always watch you"; Qingxia "eat your food". Dinner wide.
-- s47 medium: Xun stunned at familiar line; Qingxia smiling serving chicken leg into his bowl (chopsticks GAP over bowl, no person contact), don't spacing-out fifth will eat it.
-- s48 close: Qingxia snatching last crab from Bainian side into Xun bowl (food transfer GAP, no hand contact), Bainian furious protest close reaction.
-- s49 OTS: Muyan table-slam OTS — hand flat ON table (own-object) frozen, stern demanding Qingxia what doing; Qingxia stunned protest I was serving dishes performing well as told.
-- s50 detail: Xun quietly slips away carrying full bowl+chopsticks toward doorway (own-object), disappearing; Muyan stern angry bg watches — jealous woman's temper terrifying. Chapter end beat.
-
+## CH200 LOCKED MAP s01-s50 (setting: CONTINUES CH199 end — SILENCE after dinner; that night + next day in Xun's apartment. Midnight = Xun's dark bedroom; morning = living room sofa, winter light; s49-50 = empty living room/front door. Wanqing out buying breakfast s17-s38. BeatSync segment labels IGNORED where they contradict narration order.)
+- s01 wide: MIDNIGHT dark bedroom wide — after long inner struggle Xun finally puts BLANK phone down on bedside table, decides to sleep; dim blue-grey night wash, plain bed/quilt, lamp UNLIT, no glow FX/glow orbs.
+- s02 medium: warm figure slipping in — Muyan enters bedroom doorway/bed edge fully clothed in BLACK suit, Xun just drifting; GAP between them, no contact.
+- s03 close: Xun sleepy eyes crack open, reaches OWN hand toward bedside lamp (lamp stays unlit): 'kaun hai?' (dialogue-level).
+- s04 OTS: hand extended toward lamp -> instantly wide awake, sensing something wrong (temperature/contact wrong); Xun sitting bolt upright in bed, GAP to Muyan at bed edge.
+- s05 close: Muyan calm seated at bed edge: awake? stop pretending (dialogue-level); composed face in dim night wash.
+- s06 wide: Xun jerks OWN arm back, full shock: 'Su Muyan? iska phir kya matlab hai?' Both fully clothed, wide GAP across bed.
+- s07 medium: Muyan explains — no meaning, only to stop midnight door-slippers; from now I always stay here, don't be surprised. Calm two-shot bedside GAP.
+- s08 close: Xun truly stunned: 'Kya! hamesha yahan rahegi?' close reaction.
+- s09 OTS: Xun clarifies not refusing, only worries 4th/5th sisters discovering = bad impression... OTS from Muyan shoulder side, Xun pleading sitting up, GAP.
+- s10 medium: Muyan turns away on her side of bed, slowly closing eyes: 'Mana nahi karna hi kaafi hai. So jao, der ho gayi.' Back three-quarter, Xun sitting up other side GAP.
+- s11 wide: Xun helpless inner rant wide — she used to consult me, now my opinion ignored; house eats/uses/spends mine, am I not eldest? why so diminished? what is my existence! Exasperated sitting-up pose, fist/knee own-body only.
+- s12 medium: Xun rebellious resolve — 'Bah! nahi seh raha! dekhta hoon kaun darta hai kisse!' lying turning strongly toward her side, OWN arm raised MID-AIR with GAP (NO waist hug/contact ever).
+- s13 close: darkness — Muyan eyes SNAP open annoyed: 'Imaandaar bano, raat ki baat abhi hisaab nahi kiya!' close.
+- s14 medium: Xun: 'Main sone mein hilna pasand karta hoon, ya to tum apne kamre wapas jao!' medium two-shot GAP.
+- s15 close: Muyan accepts contest: 'mere saath yeh chaal khelo na, to main aakhir tak saath dungi!' calm challenging close.
+- s16 medium: Xun leaning slightly toward her side sniffing fragrance: 'Soongh... aah... asal mein khushbu!' Muyan turning head: 'Xiaoxun tum...' GAP emphatic, NO scent glyphs/puffs.
+- s17 wide: NEXT MORNING — night passed safely (Wanqing never came); dawn bedroom wide, EMPTY rumpled bed, pale winter window light, both already gone. No people.
+- s18 medium: morning incident — Muyan exits Xun room, bumps into Qingxia heading to bathroom by doorway; surprised two-shot GAP.
+- s19 medium: sofa (Wanqing out buying breakfast) — Qingxia finally asks: 'Badi Behen, tum Xiaoxun ke kamre se bahar kyun nikli ho?'
+- s20 medium: Bainian just arrived shocked: 'Kya, Badi Behen gande Su Xun ke kamre mein raat bita rahi thi?'
+- s21 close: Muyan calm excuse close — spilled teacup drinking water, whole bed soaked wet, only changed place to sleep. (No cup/wet-bed props needed; expression only.)
+- s22 close: Qingxia: 'Aah? tum mere paas aa sakti thi? Xiaoxun aakhir ek mard hai na!' worried close.
+- s23 medium: Muyan: you've had many things lately, won't disturb you — then Qingxia suggests Dusri Behen -> Muyan gaze INSTANTLY cold. Medium ends on icy glare, Qingxia frozen.
+- s24 close: Qingxia fishbone-stuck nervous close — doesn't know what happened but sisters quarrelled, really not ok. Hands twisted own lap.
+- s25 medium: Qingxia bright idea: 'tum Paanchvi Behen ko dhoondh sakti ho! sikud kar so jao?' hopeful medium.
+- s26 medium: Muyan flat: 'Maine use dhoondha tha, woh hajra nahi thi!' level stare.
+- s27 close: Bainian stunned points OWN finger at herself: 'Main... hajra nahi hoon kya?' close.
+- s28 OTS: Muyan naming stare OTS — yes, last night I searched you, sleep-talk you refused me onto your bed, forgotten? 'Paanch... behen!!' (dialogue only, NO text)
+- s29 close: Bainian shivers, plaster forced laugh grin: 'Ha ha, main akela sona pasand karti hoon, koi ho to neend nahi aati!' Downcast 3/4 profile droplet-counter staging.
+- s30 medium: Qingxia scolds: 'Su Bainian! bahut matlabi ho! Badi Behen tumhare saath sona chahti hai yeh tumhara saubhagya hai!' scolding medium.
+- s31 medium: Bainian swallows retort ('tum hi matlabi...') forces smile: 'main asal mein matlabi ho gayi thi!' biting-back medium.
+- s32 close: Muyan dismissive close: 'Hmph, asal mein tumhe bekaar dard diya gaya!' cold hmph.
+- s33 wide: Qingxia offers — soon buy quilt-bedding, house has another room, sleep there few days. Wide sofa, winter window pale light, cold room implied (NO breath vapor puffs).
+- s34 close: Muyan shakes head calm: 'Koi baat nahi, Xiaoxun ke wahan guzara kar loon bas theek hai.' slight head-shake still pose.
+- s35 medium: Muyan cool challenge: 'Kaise? samajhti ho woh kuch karega, ya woh mere saath sikudne ke layak nahi hai?' level stare.
+- s36 medium: Qingxia waving OWN hands placating: 'Nahi nahi, bas darti hoon Badi Behen ko araam nahi hoga, jab Badi Behen mana nahi karti to rehne do!' hands waving in own space GAP.
+- s37 medium: Muyan impatient: where is Dusri Behen? breakfast buying so slow? + orders fifth sister (fast runner) go next time. Combined impatient medium, Bainian shrinking bg.
+- s38 close: Bainian cold-heart misery close — inner cold-rain song lament + good things never mine/bad things all mine (expression only, NO rain streaks/glyphs/text).
+- s39 wide: after breakfast, day's 'work' begins — morning dining/living wide, family dispersing to tasks, blank dishes cleared, winter light.
+- s40 wide: Muyan carries her own clothes (armful of BLANK folded clothes) into Xun's bedroom doorway past watching Wanqing in hallway. GAP, no contact.
+- s41 medium: Wanqing watching, angry yet helpless, silently accepts open prevention (arms folded own body, glare).
+- s42 medium: Qingxia newly arrived, gloomy period not yet out, given NO work — seated idle apart while Bainian works blurred bg. Solemn medium.
+- s43 wide: ALL chores on Bainian alone montage wide — SINGLE-mop-head mop + bucket + laundry baskets + broom; dishes/table/windows/laundry props blank; Bainian loaded heroic-suffering pose.
+- s44 medium: Bainian tries slip to doorway with hopeful excuse: 'Badi Behen, bahar ek cup chai peene jaa rahi hoon!' loaded with work tools, hopeful grin (3/4 downcast droplet-counter).
+- s45 OTS: Muyan orders 'Kaam khatm karke jao!' Bainian: 'Lekin itne saare...' Muyan 'Hmm?' Bainian instantly: 'Haan! Pakka kaam poora karungi!!' OTS exchange, Bainian resolve flip.
+- s46 detail: Bainian determined grabs SINGLE mop (one head only, bare grip top) 'Kaam aao!' shoulders-all-chores detail, fist/grip own-object, resolute face.
+- s47 medium: reward beat — Muyan gives ONE PLAIN BLANK banknote (NO numbers/text/emblem, blank paper bill) GAP hand-to-hand no touch; Bainian thanks delighted: 'Shukriya Badi Behen!' + proud earned-money glow (dialogue-level).
+- s48 close: Bainian tucks blank note into OWN pocket, next instant brows furrow patting empty pocket: 'Eh, meri jeb mein paisa kidhar hai?' puzzled close (note now invisible in pocket).
+- s49 wide: everyone dispersed OUT (veg buying, milk-tea buying, songwriter brooding out, one taken away like a thief — all OFF-SCREEN/implied by empty house); Xun ALONE on sofa in rare peace wide, empty silent living room, front door closed. Exactly ONE person in frame.
+- s50 detail: doorbell ruins peace — Xun has just opened front door, an unknown fragrant long-haired woman seen ONLY from BACK crashes toward him through doorway with clear GAP (NO contact, face hidden), Xun face darkens regretting opening door: 'Darwaza hi nahi kholna chahiye tha...' (dialogue-level). Chapter end cliffhanger; NO bell glyphs/symbols.
 ## UNIVERSAL LOCKS
-16:9 FULL-BLEED single frame, NO text anywhere, ALL surfaces/frames/pages/screens/dishes BLANK, NO clock, NO split-panel, NO wall switches/fixtures/marks (plain bare walls). Frozen statues, NO motion blur/ghosting/double-heads/glyphs (NO sound marks, NO ?/! symbols, NO swirl, NO vein marks)/sigh puffs/breath vapor/steam/glow FX (lamplight = warm wall wash only, no flame). Skin COMPLETELY BONE-DRY matte — NO sweat/tear drops/white droplets/white dots/sparkles ON ANYONE; tears = GLISTEN inside eyes ONLY, cheeks bone-dry emphatic (Wanqing red-rimmed = eye glisten only). Exactly 2 arms/2 hands COUNTED per person, five fingers. CONTACT = GAP (own-body/own-object OK: booklets in own hands, mop, basin, folded hands, chopsticks+bowl in own hands, hand flat on table). ONE seamless figure per person — NO torso seam-split artifacts (avoid split-framing prompt language). Layered-depth blank backgrounds (sofa/dining table, plain walls, one EMPTY blank frame, window light; doorway plain). Wet patch dull black/grey only. Red booklets plain blank covers+pages NO gold text/emblem (dialogue-level "certificate" only). Food only as mapped dinner props: blank bowls/plates, generic pieces, NO steam, NO text/labels. Avoid head-shake SWIRL words in prompts (generator adds swirl glyph) — use "head inclined still refusal pose".
-## CHARACTER LOCKS (CORRECTED CH178-180 LOOK — carried from CH198)
+16:9 FULL-BLEED single frame, NO text anywhere, ALL surfaces/frames/pages/screens/dishes/props/banknote BLANK (banknote: NO numbers/text/emblem — plain blank paper bill), NO clock, NO split-panel, NO wall switches/fixtures/marks (plain bare walls; doorbell shown only via opened door, NO bell glyphs/symbols). Frozen statues, NO motion blur/ghosting/double-heads/duplicated people (group scenes: EXACT count locks — CH199 s50 lesson) /glyphs (NO sound marks, NO ?/! symbols, NO swirl, NO vein marks)/sigh puffs/breath vapor (incl. winter cold — NO visible breath)/steam/glow FX (night = dim blue-grey wash, lamp UNLIT; lamplight = warm wall wash only, no flame). Skin COMPLETELY BONE-DRY matte — NO sweat/tear drops/white droplets/white dots/sparkles ON ANYONE; tears = GLISTEN inside eyes ONLY, cheeks bone-dry emphatic. BAINIAN droplet counter: downcast 3/4-profile staging + flawless matte dry-skin wording (CH199 s45r2 fix — frontal flustered faces spawn sweat drops). Exactly 2 arms/2 hands COUNTED per person, five fingers. CONTACT = GAP (own-body/own-object OK: phone in own hand on table, hand to lamp switch, folded arms own body, mop/bucket/baskets, chopstick-bite own mouth, banknote GAP transfer, bowl in own hands). MIDNIGHT BED SCENES: both FULLY CLOTHED always, separate bed sides with wide GAP, Xun's arm raised MID-AIR only — NEVER embrace/waist-hug/contact staging. ONE seamless figure per person — NO torso seam-split artifacts (avoid split-framing prompt language). Layered-depth blank backgrounds (sofa/dining table/bedroom doorway, plain walls, one EMPTY blank frame, winter window light). Wet patch dull black/grey only. Red booklets NOT in CH200 (left at CH199 end; do not carry over). Food only as mapped props: blank bowls/plates, generic pieces, NO steam, NO text.
+
+## CHARACTER LOCKS (CORRECTED CH178-180 LOOK — carried from CH198/199)
 STYLE: crisp black ink outlines, flat cel shading soft gradients, warm brown/cream palette — use chapters/178/scenes/ch178_s01.jpg as STYLE REF image in every prompt (3rd ref slot) + phrase "exactly the manhua art style of the reference image, clean ink outlines, cel shading, warm earthy palette".
 XUN: spiky black hair, mole below LEFT cheek, DARK CHOCOLATE-BROWN drawstring HOODIE (long sleeves, front pocket) + black trousers + dark shoes. NEVER light-grey T-shirt.
-MUYAN: very long straight black hair, BLACK tailored blazer suit + white button shirt + black trousers. NEVER cream-beige dress.
+MUYAN: very long straight pure BLACK hair, BLACK tailored blazer suit + white button shirt + black trousers (worn even at midnight). NEVER cream-beige dress.
 BAINIAN: chestnut HIGH PONYTAIL+bangs, amber eyes, mustard-yellow hoodie + dark cuffed jeans + brown shoes, TEENAGE proportions (tall teen nearly adult height, NEVER small childlike, NEVER barefoot).
-WANQING: neat pure BLACK hair PULLED BACK INTO LOW BUN (NEVER red/auburn/brown), plain beige-cream modest long-sleeve dress FULL sleeves.
-QINGXIA: match anchor su_qingxia/v01/close.png exactly (ref-led; appears s38/s44+).
+WANQING: neat pure BLACK hair PULLED BACK INTO LOW BUN (NEVER red/auburn/brown), plain beige-cream modest long-sleeve dress FULL sleeves. (Appears s41 only in CH200.)
+QINGXIA: match anchor su_qingxia/v01/close.png exactly (ref-led) — renders as long wavy burgundy hair, lavender blazer, white top. (s18-s38, s42, s49-bg absent.)
 Refs prefix characters/anchors/… (su_xun/v01/front.png, su_muyan/v01/close.png, su_bainian/v01/close.png, su_wanqing/v01/close.png, su_qingxia/v01/close.png) + style ref chapters/178/scenes/ch178_s01.jpg. No Mei/Ye Chen anchor — text-locked, NEVER use wrong ref.
-
-## BATCH PLAN
-B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries. ≤10 gens/turn incl retries; QA read_file every scene vs this map before PASS; defective = HOLD rm retry next turn lead.
+Batches: B1 s01-s10 → B2 s11-s20 → B3 s21-s30 → B4 s31-s40 → B5 s41-s50 → FINAL retries. ≤10 gens/turn incl retries; QA read_file every scene vs this map before PASS; defective = HOLD rm retry next turn lead.

@@ -498,3 +498,4 @@
 - CH199 B5 43/50 (8 PASS incl s32r; HOLD s44r brown-hair/3-booklets, s45r droplet). Next FINAL retries + s46-s50.
 - CH199 FINAL 48/50 (5 PASS; HOLD s45r droplet again, s50 duplicate figure). Next CLOSE 2 retries -> 50/50.
 - CH199 CLOSE 50/50 COMPLETE (s45r2+s50r PASS). Next: CH200 PREP on approval.
+- CH200 PREP 0/50 (Drive full-reads; 8novel ?3122325 verified; locked map written). Next B1 s01-s10 on approval.
