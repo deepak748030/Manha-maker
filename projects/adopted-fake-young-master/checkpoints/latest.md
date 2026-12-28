@@ -1,5 +1,5 @@
-# CH189 B4 NEXT — 28/50 (B3 s19-s28 10/10 PASS; base 563ba6b)
-NEXT TURN ORDER (10 gens): B4 s29-s38 map below — broken-whisk brandish GAP, pot-intact stagger, palm-GAP miss, phone pocketing, cold lecture. ALL frozen GAP feet-on-floor; pot intact blank; NO shatter/blood/sweat/text; Xun BLACK trousers emphatic. Then B5 s39-s48, FINAL s49+s50 (2 gens).
+# CH189 B5 NEXT — 36/50 (B4-partial 8 PASS; s34 HOLD tear-drop on Qingxia cheek, s35 HOLD blue-jeans sliver Xun edge; base b9311fa)
+NEXT TURN ORDER (10 gens): 1) s34-FIX emphatic bone-dry cheeks NO tear drop/drops/trails NO sweat Qingxia 2) s35-FIX emphatic BLACK trousers even partial edge (or waist-up crop above hips) 3) B5 s39-s46 map below. ALL frozen GAP; NO blood/sweat/tears-drops/text. Then FINAL batch s47+s48+s49+s50 (4 gens).
 
 Title: "Wushou Ka Ant!" (8novel 第189章 無綬卒！ `?3122314` DIRECT VERIFIED prev ?3122313/next ?3122315; Drive folder `1LJWTvRRjCgDmG83LLqmw5St8dRS9NwkO`; Narration `1J2DZNHT_1nPBQMLKGHWeARla3FmMg4u8` FULL 10374B; BeatSync `1LkHyEgKoYXzzsYWo7dBQZiy8suohA7-M` FULL 19603B b01-b50 773s (b37-b42 shot-types by 5-cycle pattern + narration order); preprod `1lekHijqXuVeQsYQgNB1WYy1jTpXW1-MM` read; beats json `1Fh9bjaj5v6hjyf3xcuTlO5_Rs82_kbsD` NOT read.)
 

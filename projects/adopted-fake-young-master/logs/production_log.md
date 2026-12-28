@@ -416,3 +416,4 @@
 - CH189 B1-partial committed 8/50 (s02/s06 held jeans). Next B2: s02-fix + s06-fix + s11-s18.
 - CH189 B2 committed 18/50. Next B3: s19-s28 (spat, dizzy, phone, broken whisk).
 - CH189 B3 committed 28/50. Next B4: s29-s38 (brandish GAP, pot intact, stagger, phone pocket).
+- CH189 B4-partial committed 36/50 (s34 tear-drop, s35 jeans held). Next B5: fixes + s39-s46.

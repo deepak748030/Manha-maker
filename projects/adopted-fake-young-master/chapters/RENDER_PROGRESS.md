@@ -1525,3 +1525,6 @@ s02-fix BLACK trousers; s06-fix BLACK trousers full-legs; s11 wide palm-GAP bowe
 
 ## CH189 B3 COMPLETE — 10/10 PASS (28/50)
 s19 OTS spat finger GAP + bowed bg; s20 firm-reply detail; s21 wide arguing GAP sofa; s22 silenced defensive palms; s23 dizzy bowed hands-floor dry; s24 OTS commanding finger; s25 low bowed forehead + broken-whisk pieces floor; s26 wide phone-ear blank + bowed; s27 scheming squint; s28 annoyed phone close blank. Next B4: s29-s38.
+
+## CH189 B4-partial — 8 PASS (36/50); s34+s35 HOLD
+s29 OTS brandish broken-handle GAP; s30 stunned close pieces floor; s31 wide stagger feet-floor pot intact phone-ear; s32 palm-GAP miss turned Xun; s33 furious reaching GAP pot corner intact; s36 phone-to-pocket seated-floor elder; s37 cold lecture lying-elder; s38 furious close. HOLD s34 (tear drop Qingxia cheek) + s35 (blue jeans sliver Xun edge) -> fixes next turn (bone-dry cheeks emphatic; BLACK trousers emphatic). Next B5: s34-fix + s35-fix + s39-s46.

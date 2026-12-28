@@ -524,3 +524,4 @@
 {"parent": "f5a672a77f812fcfc799e6aeb6ea7446e72bac97", "note": "CH189 B1-partial 8/50: 8 PASS, s02+s06 HOLD jeans. Next B2: fixes + s11-s18.", "staged": {}}
 {"parent": "cef396d589962bdbc54e41185782a30158365f61", "note": "CH189 B2 done 18/50: fixes+s11-s18 PASS. Next B3: s19-s28.", "staged": {}}
 {"parent": "563ba6bd14dfbcdcfd37b16d01f10b1a06eb734b", "note": "CH189 B3 done 28/50: s19-s28 PASS. Next B4: s29-s38.", "staged": {}}
+{"parent": "b9311fae9df951fa9e6de800c8c2dda0526fc6b6", "note": "CH189 B4-partial 36/50: 8 PASS, s34/s35 HOLD. Next B5: fixes + s39-s46.", "staged": {}}
