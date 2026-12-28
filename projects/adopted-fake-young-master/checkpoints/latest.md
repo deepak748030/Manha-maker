@@ -1,19 +1,22 @@
-# CH182 COMPLETE 50/50 — next: CH183 PREP (approval pending)
+# CH183 Batch-1 NEXT — 0/50 (PREP locked, approval pending)
 
-Latest pushed: CH182 FINAL (see git log). All 50 scenes s01-s50 on disk + committed. No holds.
+Latest pushed: CH183 PREP. 0 scenes. Drive folder Chapter_183 (1NfZ1KCoOlpIJYDuOd_YOEGh2899BRhiI): Narration 1KE53wenNIy4PgSXmlrIiTvmd2uho92j9, BeatSync 1PuATnQHS5eN7Mpvdm0gmz82eIWIbC8ki, preprod 1R4zVc10uQZ1zbyPvOiGecTyFSCovT5UM, beats.json 1xuFN4XBz9uTnyqXrQTReq8JaFKh6cCKZ NOT read. Source 8novel 32404/?3122308 verified direct. Title "Su Muyan: Uska Karz Main Chukaungi!" 50/708s.
 
-## Chapter record
-- CH182 "Su Qingxia Taaron Se Gir Gayi!" | 50 beats / 599s | Shuhaige 125415057 | Drive folder Chapter_182 (19oW7dPoUds1eVCY7s6W3HUOK9xGa3SiZ): Narration 12SQ-JU8TMR88B40DMWuA6Wa6hIYMsJvz, BeatSync 17bEniVcytocOlnb6V_-yvB7YEg0OPB5m, preprod 1GbFD4iGc_wonmJyibr3p6BrOk6HRqIcR, beats.json 1-Gl96Cw6Ozgzv_HHzzUi12J9BUeuMhJ5 NOT read.
-- Arc: living room denial (Wen bandage) -> press hall tail/exit -> rest-room eruption (money-tree/terminate/court-dare, ten-billion verbal only) -> parking collapse + Muyan windshield rescue GAP -> praise/hug-swap comedy ALL GAP no contact -> Bainian auburn-ponytail fury stomp (static, no motion lines).
-- Batches: PREP 8569976; B1 59dae43 8/50; B2 d6afe45 17/50; B3 393b574 26/50; B4 65e4a59 36/50; B5 d6bfef9 42/50; FINAL (this) 50/50.
+## B1 queue (10 gens) — parking tug-of-war SOFTENED GAP
+1. s01 wide: Bainian steps between Qingxia+Xun GAP near-hug pair, arms raised separating gesture own-air furious, NO grabbing anyone/clothes; parking establishing continuation.
+2. s02 medium: Qingxia steps back toward Xun arms half-open GAP (no touch), Bainian exasperated own-air tug gesture, Xun clothes INTACT puzzled.
+3. s03 close: Muyan furious warning, raised palm frozen own-air beside own head, glare toward Bainian.
+4. s04 OTS: over Muyan shoulder Bainian pointing own-air at Qingxia grievance face tear-glisten only.
+5. s05 detail: Muyan commanding hand gesture beckoning own-air + Bainian stubborn crossed-arm pout at edge.
+6. s06 wide: Bainian re-intervening separate-gesture, Muyan striding in scolding, all GAP spacing, Xun centre intact clothes.
+7. s07 medium: Xun one hand to OWN collar in protest expression, Bainian gesturing at him GAP, Qingxia side GAP.
+8. s08 close: Muyan raised hand frozen mid-scold own-air (NO slap contact), Bainian wincing with OWN hand to OWN ear.
+9. s09 OTS: Bainian clutching own ear shouting pain expression, Muyan shoulder/back foreground turning away.
+10. s10 detail: open driver door plain car, Bainian seated alone driver seat pouting arms crossed, Muyan gesture toward car GAP (no shove).
 
-## Canon locks (carry into CH183)
-- BAINIAN = CHESTNUT-AUBURN/BROWN high ponytail + FULL BANGS, amber eyes, beauty mark below left eye, MUSTARD hoodie, dark trousers shoes+socks. NOT black hair (B5 drift lesson x4, fixed FINAL).
-- XUN = spiky black hair, mole LEFT cheek, DARK BROWN HOODIE hood DOWN, black trousers.
-- MUYAN = long loose black CENTER-PART never ponytail, pearl stud, black blazer + black TROUSERS.
-- QINGXIA = plain black-white NO pattern NO makeup, long straight black hair (+ plain handbag in parking arc).
-- WEN (living room arc) = ash-blond messy, BEIGE BLAZER + knotted tie, wheelchair + white cheek bandage. QIMING = silver swept white moustache/goatee charcoal vest. XINLAN = auburn curls pearls pink cardigan. MEI = text-lock only (NO tang_shuyu ref), ABSENT CH182.
-- ALL screens/TV/pages/papers/mic/handbag/plates/pillars COMPLETELY BLANK — no text/numerals/logos/signs/plaques/UI. Figures verbal only. Embraces/comfort = GAP frozen NO contact. NO sweat/motion/vibration/swoosh/glyphs/hearts/steam. Tears only no snot. EXACTLY 2 arms/person. Crowd backs only, execs max 2 fronts. Bg distant figures drift -> prefer EMPTY bg or backs.
+## Later arcs (locked summary)
+b11-b20 night cars: Muyan drives mirror-glance, backseat GAP head-tilt near shoulder (NO lean contact) apology, sleep eyes-closed own seat. b21-b28 entryway wake/complaint + lunge GAP frozen + raised-hand scold own-air. b29-b42 living room sofa tea (plain cup no steam), stay-vote, hovering hands GAP. b43-b50 applause own-air, plain popper + blank confetti on Xun hair, Muyan hovering clean gesture GAP, final debt-payoff plea close clasped own hands.
 
-## Next step
-CH183 PREP on approval: Drive folder Chapter_183 search (FLAT args), FULL read Narration/BeatSync/preprod, Shuhaige verify (direct fetch may 500; Drive headers fallback), refs verify, mkdir chapters/183/scenes, locked softened beat map, commit PREP (no images).
+## Canon locks
+BAINIAN = CHESTNUT-AUBURN BROWN high ponytail + FULL BANGS amber eyes beauty-mark mustard hoodie (NOT black). XUN spiky black mole-left-cheek dark-brown hoodie HOOD DOWN black trousers. MUYAN long loose CENTER-PART black never ponytail pearl stud black blazer+trousers. QINGXIA long straight black plain black-white no pattern no makeup.
+ALL BLANK no text/numerals/logos/signs/plaques/UI; plates/dashboards blank. ALL embraces/contact = GAP frozen NO touch (no grab/tear/slap/ear-twist/shove/carry/lean/pat/hold). NO sweat/motion/vibration/swoosh/glyphs/steam/hearts. Tears glisten only. EXACTLY 2 arms/person. Refs sequential only.
