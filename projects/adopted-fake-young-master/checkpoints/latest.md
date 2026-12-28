@@ -1,28 +1,20 @@
-# CH181 PREP DONE — 0/50 (Batch-1 next: s01-s10 rest room)
+# CH181 Batch-2 NEXT — 8/50 PASS (fixes s04+s10 head, then s11-s18)
 
-Series: NakliWaaris-ACF9C21B9922 | Chapter 181 "Su Wen: Yehi Hai Badnaami!" 50/615s (Shuhaige 125415055)
-Drive folder Chapter_181 16be1LLNhU9qRZx_5l7fsA6E70Ua7niM1: Narration 12yKP5wFVRuglSW0I_ThHrECxT4Vv8K5Y | BeatSync 1q1Mb7NqWDkGJmp6VM8WwOOU_xZGsimK4 | preprod 1NZnk-jVr177KEJjYs1iGQS5QFRL9zrJX (beats.json unread). FULL read done. chapters/181/scenes created, empty.
+Series: NakliWaaris-ACF9C21B9922 | Chapter 181 "Su Wen: Yehi Hai Badnaami!" 50/615s (Shuhaige 125415055). B1 done 8 PASS, HELD s04+s10 (files removed).
 
-## Batch-1 queue s01-s10 (rest room, blank downgrade pages on table)
-- s01 wide Qingxia SOLO seated chair stunned blank pages table, big blank screen glow bg (scheme thought).
-- s02 medium two-shot variant SOLO Qingxia chair stunned (executives thought-only, NO executive visuals).
-- s03 close Qingxia realisation dawning red eyes over blank pages.
-- s04 OTS bitter laugh at own naivety, head back small hollow laugh (frozen expression, NO motion lines).
-- s05 detail Qingxia hand flat on blank page declaring terminate/sue verbal, fist own other hand (pages BLANK).
-- s06 wide rest room Mei ENTERS SHOCKED full grey-bun navy figure + Qingxia seated turns to her (persuasion beat start).
-- s07 two-shot Mei pleading serious-amount verbal + Qingxia listening firm.
-- s08 close Qingxia refuses control impossible, thanks Mei years (quote gratitude), hand own chest.
-- s09 OTS farewell GAP: Qingxia arms spread wide OPEN in own air toward Mei, bodies APART clear gap, NO hug contact.
-- s10 detail Qingxia hand lifting off blank pages resolve, portrait edge, time-to-end-all resolve (star verbal only).
+## B2 queue (10 gens)
+1. s04-fix SOLO front three-quarter medium: Qingxia frozen bitter hollow laugh, eyes squeezed, hand own chest, seated chair, blank pages table, warm rest room blank screen bg. EXACTLY ONE person, NO foreground/back figure at all.
+2. s10-fix detail: hand lifting off COMPLETELY BLANK pages, PLAIN black cardigan sleeve + PLAIN white shirt cuff (ABSOLUTELY NO pattern/floral/print), natural relaxed fingers, partial jaw top edge, warm rest room blank screen blurred bg.
+3. s11 wide press hall: EMPTY stage + blank backdrop + spotlight cones (light only), rows of reporter/fan BACKS foreground seated, camera tripods with COMPLETELY BLANK screens, nobody on stage.
+4. s12 medium: two reporters from BACK-side at press row, blank notebooks raised, waiting headline anticipation (backs/three-quarter backs only, NO front faces crowd).
+5. s13 close: Qingxia STAGE ENTRANCE solo full-upper figure plain black-white dress, composed, bright spotlight glow around her, crowd backs bottom edge blurred.
+6. s14 OTS: over Qingxia shoulder from behind looking DOWN at sea of audience BACKS + blank camera screens, her lost debut-memory expression profile edge.
+7. s15 detail/close: Qingxia signature composed smile at podium microphone (PLAIN mic, NO logo), throwing away distractions, about to speak.
+8. s16 wide stage: Qingxia at podium mic centre, COMPLETELY BLANK backdrop wall behind, audience backs foreground, spotlights.
+9. s17 medium: TWO XiaRi executives FRONT ROW full figures stunned (the only featured fronts), leaning, blank papers in hand, crowd backs around them.
+10. s18 close: one executive suppressed fury at front row (reporters present, cannot erupt), jaw clenched, hands gripping own blank papers on lap.
 
-## Later arcs (locked summary)
-- b11-b15 press hall wide: empty stage + spotlights + reporter/fan BACKS foreground + camera tripods blank screens; Qingxia enters stage solo.
-- b16-b20 stage denial at mic blank backdrop, 2 executives front-row stunned full figures; HQ boss ABSENT (phone order verbal, one exec phone-to-ear ok).
-- b21-b25 commotion: audience backs arms raised blurred (shouts verbal), Qingxia unfazed at mic; executive urgent lean gesture GAP.
-- b26-b30 execs panic + reporter notebook-blank gleam close; legal dare at mic.
-- b31-b35 brother accusation at mic; online storm = blank screens/keyboards typing hands only.
-- b36-b40 living room Xinlan+Qiming before BLANK TV glow, grave faces.
-- b41-b50 Wen wheelchair + FACE BANDAGE rolls in, own-hand bandage touch, denial verbal, parents speechless exchange looks, reputation-silence wide end.
+## B3 head (locked)
+s19 exec phone-to-ear urgent (HQ boss ABSENT visual, order verbal); s20 quiet hall detail (primed microphones row blank, anticipation, NO shouters yet); s21-s25 commotion backs arms raised blurred + Qingxia unfazed at mic; s26-s30 exec panic lean GAP + reporter blank-notebook gleam + legal dare mic close; s31 brother accusation mic; s32-s35 online storm blank screens/keyboards typing hands only; s36-s50 living room blank TV, Wen wheelchair+bandage.
 
-## Locked rules CH181
-ALL screens/TV/pages/phones/backdrop BLANK NO text/numerals/UI. Crowd BACKS/blurred only, no faceless fronts. Hug = GAP. Boss/HQ absent. NO sweat/motion lines. Qingxia black hair plain black-white (rest room no-makeup haggard; stage same plain dress composed). Mei grey-bun navy full-figure clean face. Xinlan auburn pearls pink; Qiming silver moustache charcoal vest; Wen ash-blond beige blazer knotted tie wheelchair + cheek bandage b41+. EXACTLY 2 arms/person, NO same-batch refs.
+Committed PASS: s01,s02,s03,s05,s06,s07,s08,s09. Mei = grey-streaked bun navy blazer FULL figure clean skin text-lock. Qingxia BLACK long hair plain black-white (pattern FORBIDDEN). ALL screens/pages/backdrop BLANK. Crowd BACKS only. NO sweat/motion lines. EXACTLY 2 arms/person.

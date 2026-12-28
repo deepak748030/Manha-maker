@@ -1287,3 +1287,8 @@ Title: "Su Wen: Yehi Hai Badnaami!" | 50 beats / 615s | Shuhaige 125415055 | Dri
 
 ### Hard locks
 ALL screens/TV/phones/pages/notebooks/backdrop COMPLETELY BLANK (NO text/comments/headlines/numerals/logos/banners). Mic no logo. NO sweat drops, NO motion/swoosh/vibration lines, NO steam (no drinks). Points own-air. Wen bandage touch = own hand to own face. Crowd backs only. EXACTLY 2 arms/person, NO faceless faces, NO same-batch refs. Mei TEXT-LOCK full figures only (grey-streaked bun, navy blazer, clean face). Qingxia BLACK long hair plain black-white NO makeup (rest room haggard -> stage composed signature smile). Appendix refs verified: qingxia close, xinlan close, qiming close, wen mirror, STYLE, ch180_s50 continuity.
+
+## CH181 Batch-1 — 8/10 PASS (2026-12-22)
+PASS committed: s01 wide stunned solo chair+blank pages+blank screen; s02 medium stunned hands lap; s03 realisation close red eyes; s05 detail hand-flat-blank-page + fist own-air; s06 Mei shocked doorway entry grey-bun navy FULL figure holding blank files, Qingxia sofa-seated turns; s07 Mei pleading clasped-hands own-air + Qingxia firm seated GAP; s08 refusal-gratitude close hand own chest; s09 farewell GAP Qingxia back-view arms wide own-air, Mei hands raised own-air, NO contact.
+HELD (files removed, regenerate B2 head): s04 foreground blurred second figure appeared (solo lock violate, Mei must not exist before b06) -> fix front three-quarter SOLO frozen bitter laugh, zero foreground figures. s10 sleeve rendered black-white PATTERNED floral (plain lock violate) -> fix plain black cardigan sleeve + plain white cuff, natural relaxed lifting hand.
+Count: 8/50 committed PASS.

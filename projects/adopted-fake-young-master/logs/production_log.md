@@ -353,3 +353,4 @@
 - 2026-12-22 CH180 FINAL: 5/5 PASS -> CH180 COMPLETE 50/50 (s42/s44 bg fixes + s48-s50 closing).
 - 2026-12-22 CH180 full re-audit (user-directed): 49/50 PASS, s33 edge-Mei drift -> solo fix PASS; CH180 verified CLEAN 50/50, cleared for CH181.
 - 2026-12-22 CH181 PREP: Drive FULL read (50/615s Shuhaige 125415055 "Su Wen: Yehi Hai Badnaami!"); softened map locked (rest room -> press hall blank screens/backdrop, hug GAP, crowd backs only, boss absent, Wen wheelchair+bandage living room); refs verified; mkdir chapters/181/scenes; NO images.
+- 2026-12-22 CH181 B1: 8/10 PASS committed (s01,s02,s03,s05,s06,s07,s08,s09); HELD s04 foreground-figure + s10 patterned-sleeve, fixes queued B2 head.
