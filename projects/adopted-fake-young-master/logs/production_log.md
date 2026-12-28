@@ -390,3 +390,4 @@
 - CH185 FINAL: s50 PASS committed -> 50/50 COMPLETE (s35-fix+s41-s49 B6 fad56d1; s50 solo shattered-pane cliffhanger). Next: CH186 PREP.
 - CH185 FINAL committed -> 50/50 COMPLETE.
 - CH186 PREP: Drive FULL + 8novel ?3122311 verified; beat map locked (Wen bandage b21+, all-slaps-GAP, static shards, blank handbag). B1 = s01-s10.
+- CH186 B1: 9/10 PASS committed (s01-s05,s07-s10) -> 9/50. s06 moderation-blocked -> B2 fix softened (no face-directed palm). B2 = s06-fix + s11-s19.
