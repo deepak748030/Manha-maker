@@ -567,3 +567,4 @@
 - CH208 FINAL 46/50 (9 PASS; s39 cheek-pink HOLD). Next CLOSE s39r+s48-s50.
 - CH208 CLOSE 49/50 (3 PASS; s49 cheek-pink HOLD). Next s49r retry.
 - CH208 LAST RETRY 50/50 COMPLETE (s49r PASS). Next CH209 PREP.
+- CH209 PREP 0/50 (Drive FULL-read; manor-gate farce map sanitized-car). Next B1 s01-s10.
