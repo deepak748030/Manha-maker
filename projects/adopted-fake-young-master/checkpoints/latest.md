@@ -1,4 +1,4 @@
-# CH192 B3 NEXT — 16/50 (B2 PASS s01-retry,s07-retry,s08-retry,s11,s12,s13,s14,s15,s16; HOLD s17 Muyan burgundy hair + patterned lampshade — retry first in B3 + s18-s24; then B4 s25-s34, B5 s35-s44, B6 s45-s50)
+# CH192 B4 NEXT — 24/50 (B3 8/8 PASS: s17-retry Wanqing instruct GAP, s18 puffed-cheek sulky no-vein, s19 OTS Qingxia refusal, s20 Xun solo stacking, s21 Muyan+Xun stack+Wanqing doorway, s22 Wanqing scold vs Bainian shrug, s23 Muyan exploding point, s24 OTS pitiful palms. Next B4 s25-s34, B5 s35-s44, B6 s45-s50)
 
 CH192 "Su Muyan Aadhi Raat Ko Aayi!" — 662s, 50 beats. Drive folder `Chapter_192` `1exoc4_AYG02JIV1FKpGYOYMHtkXx2zAh`; BeatSync `1mJoVXRPLPwxq_FlnPr8hZD-SujNUeJCK` (17800B); Narration `1xuTynudSPgPOKROUufmnc94K_MlpvDRs` (8809B); preprod `179radqQx749VlrPZd1-MyqR2f8kAY5Po`; beats json `1--STBsOqgdxT8JsUW-5vvUnMcwhVMzxC` NOT read. 8novel `?3122317` VERIFIED 第192章 蘇沐顏半夜來訪 (prev `?3122316`, next `?3122318`).
 

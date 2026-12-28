@@ -439,3 +439,4 @@
 - CH192 PREP done 0/50 (base f9b46a5). Next B1 s01-s10.
 - CH192 B1-partial 7/50 (s01 blocked, s07 ghost, s08 hair HOLDs). Next B2: retries s01,s07,s08 + s11-s17.
 - CH192 B2 16/50 (9 PASS; s01/s07/s08 retries fixed; s17 burgundy HOLD). Next B3: s17-retry+s18-s24.
+- CH192 B3 24/50 (8/8 PASS incl s17-retry). Next B4 s25-s34.

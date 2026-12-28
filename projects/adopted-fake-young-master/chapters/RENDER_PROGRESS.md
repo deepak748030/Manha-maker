@@ -1594,3 +1594,6 @@ PASS s02 begging GAP broom-low; s03 cold stare+broom floor; s04 OTS retort; s05 
 
 ## CH192 B2 — 16/50
 Retries PASS: s01 broom-upright staff GAP; s07 bowed single-head clasped (ghost fixed); s08 group (Qingxia bare-forehead center-part, Xun black spiky). New PASS: s11 tense wide, s12 Qingxia dismissive GAP, s13 pout chopsticks vs cold Muyan, s14 Wanqing lip-bite clutch lap, s15 OTS palms-gap, s16 finger-point order GAP messy table. HOLD s17: bg Muyan BURGUNDY hair + patterned lamp shade outer frame edge — retry B3 with dark-hair lock + plain shade. Next B3: s17-retry + s18-s24.
+
+## CH192 B3 — 24/50 (8/8 PASS)
+s17-retry: Wanqing pointing GAP instruct, Bainian stunned hover over plain pile, plain lamp. s18 Bainian puffed-cheek sulky crossed arms (no vein/glyph). s19 OTS back-head ponytail fg -> Qingxia bare-forehead center-part refusal crossed arms. s20 Xun solo stacking own dishes resigned. s21 wide Muyan dark-hair + Xun stacking, Wanqing doorway apologetic palm. s22 Wanqing furrowed scold point GAP vs Bainian idle shrug. s23 Muyan exploding point GAP, Bainian flinch edge. s24 OTS Muyan back-head fg -> Bainian pitiful palms up. Next B4 s25-s34.
