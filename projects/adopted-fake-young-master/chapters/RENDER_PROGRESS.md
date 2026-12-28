@@ -1591,3 +1591,6 @@ Title "Su Muyan Aadhi Raat Ko Aayi!" 662s. Drive FULL-read (Narration 8809B, Bea
 
 ## CH192 B1-partial — 7/9 PASS (7/50)
 PASS s02 begging GAP broom-low; s03 cold stare+broom floor; s04 OTS retort; s05 icy glare broom-top GAP; s06 shrink surrender; s09 OTS Wanqing cake-cut; s10 Wanqing puzzled. s01 BLOCKED (broom raised over cowering). HOLD: s07 Bainian nodding MOTION GHOST double-head; s08 Qingxia BANGS bob + Xun light-brown hair. Retries in B2 (s01 broom upright-at-side softer).
+
+## CH192 B2 — 16/50
+Retries PASS: s01 broom-upright staff GAP; s07 bowed single-head clasped (ghost fixed); s08 group (Qingxia bare-forehead center-part, Xun black spiky). New PASS: s11 tense wide, s12 Qingxia dismissive GAP, s13 pout chopsticks vs cold Muyan, s14 Wanqing lip-bite clutch lap, s15 OTS palms-gap, s16 finger-point order GAP messy table. HOLD s17: bg Muyan BURGUNDY hair + patterned lamp shade outer frame edge — retry B3 with dark-hair lock + plain shade. Next B3: s17-retry + s18-s24.
