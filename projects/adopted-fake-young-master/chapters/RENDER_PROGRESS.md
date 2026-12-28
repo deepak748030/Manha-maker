@@ -1507,3 +1507,6 @@ s20 smug concluding close; s21 wide squared-off fist GAP own-shoulder + beard-st
 
 ## CH188 B4-partial COMPLETE — 9 PASS (38/50); s34 moderation-BLOCKED HOLD
 s30 recoil clutch own hands grimace; s31 wide recoil palm GAP; s32 dark-face fist GAP own-shoulder; s33 stern-angry close fist edge; s35 hands-only wide air GAP index-vs-fist; s36 frozen tableau; s37 wide-eye disbelief; s38 impossible-shock close; s39 OTS smug finger GAP. s34 v1 BLOCKED (counted cap) -> fix next turn first slot, softer squared-off wording. Next B5: s34-fix + s40-s48.
+
+## CH188 B5 COMPLETE — 10/10 PASS (48/50)
+s34-fix squared-off fist GAP own-shoulder (softer wording PASS); s40 denial palms-out head-shake; s41 wide fingertip GAP vs lowered fist straining; s42 both-hands bracing crouch; s43 Qiming dumbfounded close; s44 OTS bent elder fg + Xun finger GAP + Qiming edge; s45 gritted whisper thigh-grip; s46 both-knees cheek-clutch head-bowed; s47 wrist-roll speaking + kneeling defiant; s48 face-up defiant shout close. Next FINAL: s49 + s50 (2 gens).
