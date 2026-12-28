@@ -1,65 +1,25 @@
-# CH185 B1 NEXT — PREP complete, 0/50 (s01-s10 dining aftermath + sofa/apple arc)
+# CH185 B2 NEXT — 7/50 PASS (holds s04/s07/s08 -> fixes first)
 
-Drive: folder Chapter_185 `1Hin_ZzRWg8KPCkspZK2sv3RH064KqF8i`; Narration `1g-8EQn5rS2_8fBobE2sYY56F8iYPdxa8`; BeatSync `1DfeJPp-DfvGivwUQyXboPf4nS-gyqhua`; preprod `1RsJL9DNqiYnYo7yTfNIt2VkGl6nX3npV`; beats `1UMEXqc3cCAChlQW5pCWYbHqaDba6o-36` NOT read. 8novel `?3122310` verified 第185章 蘇沐顏深夜突襲， prev ?3122309 / next ?3122311. Title "Su Muyan Ka Aadhi Raat Hamla!" 50/687s.
+Committed PASS: s01,s02,s03,s05,s06,s09,s10 (7). Holds entering B2: s04, s07, s08 (removed from disk).
 
-## GAP beat map (locked)
-ARC-1 dining-aftermath/sofa (B1 s01-s10):
-s01 wide dining just-cleared: WANQING composed-face sweat-excuse, damp STRANDS flat-clinging darkened tips dry NO drops/beads; MUYAN calm watching across PLAIN blank dishes/glasses NO steam.
-s02 medium two-shot: MUYAN calm agree hand own-air; WANQING composed, conversation ends.
-s03 close: WANQING worried premonition brows raised centre glisten NO sweat, hands own lap/table own side.
-s04 wide OTS-ish living-room transition: group settling onto big U-shaped sofa (concave, both wings), evening lamps blank walls.
-s05 detail: FOUR SISTERS clustered (Muyan/Wanqing/Qingxia/Bainian) laughing talking endlessly, hands own laps/cushions, exactly 4.
-s06 wide: exactly 5 — four sisters one side vs XUN alone far-end sofa LYING scrolling PHONE (screen COMPLETELY BLANK glow, NO text/UI/icons), PLAIN grape plate on tea table.
-s07 medium: XUN reaching own-air GAP over now-EMPTY blank plate, sigh, head turned; plate untouched below hand gap.
-s08 close: QINGXIA eager spots scene, apple+knife in Bainian hands — Qingxia hand stops GAP short in own air NOT grabbing; Bainian surprised; knife/apple PLAIN blank.
-s09 OTS over BAINIAN shoulder sg: QINGXIA peeling/cutting apple pieces into PLAIN plate own hands own side; Bainian hand reaching stops GAP short (plate dodged).
-s10 detail: BAINIAN indignant pointing own-air at Qingxia; QINGXIA holding plate up own side calm "not for you" face.
-ARC-2 tussle/resolution (B2 s11-s20):
-s11 wide tussle FROZEN GAP: Qingxia+Bainian hands hovering opposite plate edges NOT touching plate/each other; MUYAN temple-rub exasperated bg.
-s12 medium: BAINIAN pleading hand own chest to Muyan edge; QINGXIA denying head-shake, plate own hands.
-s13 close/medium: plate placed on tea table before XUN, Qingxia hand hovering GAP above plate; XUN freezes surprised accepting strange goodwill.
-s14 OTS over QINGXIA jet-black back-head fg -> BAINIAN stunned fooled blank stare arms slack.
-s15 detail: BAINIAN swallowing complaint pout glisten hands own lap (knows Muyan won't side).
-s16 wide: MUYAN relaxed-brow ORDER hand own-air; plate with Xun; Bainian pout-glare side — exactly 4 visible (Xun edge).
-s17 medium: BAINIAN teary-begging WANQING hands own chest GAP; WANQING listening.
-s18 close: WANQING soothing smile palm raised own-air stop-gesture; BAINIAN melting grin hands own lap.
-s19 OTS over WANQING copper-wavy back-head fg -> BAINIAN smile FROZEN petrified stare (order: cut more for Xun); near-empty plate edge.
-s20 detail night: XUN asleep head on pillow eyes snapping half-open startled; bedroom door ajar dark corridor bg lamp blank.
-ARC-3 midnight corridor (B3 s21-s30):
-s21 wide corridor: Xun bedroom door ajar dim light; distant long-dark-hair figure BACK-VIEW frozen mid-step approaching, NO motion lines, exactly 1 figure + Xun edge in doorway glow.
-s22 medium: XUN doorway frozen worried (fear Wanqing ill), hand gripping own doorframe, gaze to corridor GAP wide.
-s23 close: Xun arm extended stopping SHORT GAP in own air before figure sleeve — NO grab/drag/contact; shocked "who are you" face; figure turned startled profile.
-s24 close: MUYAN in bed (plain dark sleepwear, center-part loose) eyes opening brows knitting cold suspicion, sitting up; night lamp blank.
-s25 medium/wide: MUYAN expressionless walking corridor frozen mid-step toward Xun door, worried prayer face, hands own sides.
-s26 wide: Muyan halted at Xun door hand on handle OWN side listening; door ajar, inside warm lamp + Xun/Qingxia small bg GAP, BLANK papers on desk.
-s27 medium: MUYAN pushing door open hand on door edge, dark face palm clenched own side; inside pair frozen turned shocked.
-s28 close: XUN coaching gesture; QINGXIA holding BLANK papers (absolutely NO text/notes/music notation) own hands protesting apology, hand own chest.
-s29 OTS over MUYAN black back-head fg -> XUN+QINGXIA both turned SHOCKED frozen under yellow desk lamp, papers blank in Qingxia hands.
-s30 detail: XUN impatient, BLANK papers hovering MID-AIR between hands, his hand GAP short NOT touching her hands/papers; Qingxia startled recoiling back.
-ARC-4 apology/refusal (B4 s31-s40):
-s31 wide doorway exactly 3: MUYAN stunned doorway; QINGXIA head-shake deny both hands raised own-air pleading; XUN scowl side.
-s32 medium: QINGXIA earnest apology hands own chest glisten eyes; MUYAN edge confused-softening listening GAP.
-s33 close: QINGXIA tearful-glisten determined face-to-face apology, hand own chest.
-s34 OTS over MUYAN back-head fg -> XUN dismissive wave own-air scoff; QINGXIA extending BLANK papers back hand GAP short NOT touching him.
-s35 detail: BLANK papers mid-air GAP between them; Qingxia firm head-shake refusal; Xun raised-brow edge.
-s36 wide: XUN leaning back at desk arms crossed own chest taunting; QINGXIA clutching blank papers own chest refusing vow face; lamp/desk blank.
-s37 medium: QINGXIA silence bitter helpless smile eyes downcast, papers lowered in own hands.
-s38 close: XUN leaning forward generous open-palm own-air offer grin; QINGXIA surprised up-glance edge.
-s39 OTS over XUN spiky back-head fg -> QINGXIA stunned small + MUYAN awkward embarrassed frozen standing side, GAP all.
-s40 wide NEXT MORNING: Su dining exactly 3 — QIMING (silver swept hair white moustache/goatee charcoal vest) + XINLAN (auburn curls pearls pink cardigan) gloomy elders, WEN (ash-blond beige blazer knotted tie, wheelchair side visible) at breakfast table PLAIN blank bowls NO steam.
-ARC-5 morning elders (B5 s41-s47) + FINAL (s48-s50):
-s41 wide: QIMING burdened speaking gesture own-air work-of-ten; Xinlan+Wen listening gloomy exactly 3.
-s42 medium: WEN magnanimous nod hand own chest/table calm; Qiming turned toward him.
-s43 close: QIMING proud delighted grin pointing own-air at Wen.
-s44 OTS over QIMING silver back-head fg -> XINLAN thoughtful suggesting hand own-air; Wen bg.
-s45 detail: QIMING cold-snort exasperated wave own-air; BLANK breakfast bowls foreground NO steam.
-s46 wide: elders leaning table worried; tall floor-to-ceiling window bg INTACT blank glass; Xinlan hand own cheek sigh.
-s47 medium: QIMING snapping angry fist hovering GAP above table own side (no smash); Xinlan startled wide eyes.
-s48 close FINAL: XINLAN frowning new suspicion brows knitted hand own chin; Qiming edge listening.
-s49 OTS FINAL over XINLAN auburn-curls back-head fg -> QIMING+WEN frozen staring; window BEHIND THEM SHATTERED cracks in glass ONLY (no flying shards/motion), mouths open shock.
-s50 detail FINAL: shattered floor-to-ceiling window crack close-up pane only; trio shocked profiles small bg blurred; cliffhanger END, NO text/sound-effect lettering anywhere.
+## B2 queue (10 gens)
+1. s04-fix wide: group settling on clearly U-SHAPED concave sofa (curved wings toward camera), exactly 4 sisters seated spaced, evening lamps blank frames. EMPHATIC: MUYAN wears full BLACK TROUSERS covering both legs to ankles — absolutely NO skirt, NO shorts, NO bare legs. Qingxia jet-black PLAIN white, Bainian auburn ponytail mustard (NOT black), Wanqing copper-wavy sage.
+2. s07-fix medium: XUN alone far-end sofa reaching GAP over EMPTY plain plate, disappointed sigh expression ONLY — absolutely NO sigh puff, NO breath cloud, NO symbols/glyphs near mouth/anywhere; phone face-down on chest screen blank/hidden.
+3. s08-fix close: QINGXIA eager hand GAP short in own air NOT grabbing; BAINIAN holding plain apple + plain knife own hands surprised. EMPHATIC: Bainian CHESTNUT-AUBURN BROWN high ponytail+bangs absolutely NOT black/grey hair, ONE beauty mark below LEFT eye only; Qingxia ears BARE with absolutely NO earrings/jewelry, hair LONG STRAIGHT JET-BLACK center-part NO bangs.
+4. s11 wide tussle FROZEN GAP: Qingxia+Bainian hands hovering opposite plate edges NOT touching plate/each other; MUYAN temple-rub exasperated bg; tea table PLAIN plate/knife/apple.
+5. s12 medium: BAINIAN pleading hand own chest toward Muyan edge; QINGXIA denying head-shake plate in own hands.
+6. s13 close/medium: plate with cut pieces placed on tea table before XUN, Qingxia hand hovering GAP above plate; XUN freezes surprised (hand own side NOT touching hers).
+7. s14 OTS over QINGXIA jet-black back-head fg (WHITE top shoulders) -> BAINIAN stunned fooled blank stare arms slack own lap.
+8. s15 detail: BAINIAN swallowing complaint pout glisten, hands own lap, knowing Muyan won't side.
+9. s16 wide: MUYAN relaxed-brow ORDER gesture own-air; Qingxia plate delivered own side; Bainian pout-glare; Xun edge with plate — exactly 4-5 per framing, count in prompt exactly.
+10. s17 medium: BAINIAN teary begging WANQING hands own chest GAP wide; Wanqing listening soothing slight.
 
-## Standing locks
-ALL BLANK: phone screen blank-glow NO UI/icons/text; papers/score sheets COMPLETELY BLANK no notation/text; plates/dishes/bowls/glasses/knife/apple/grapes PLAIN blank; cups NO steam emphatic cold-still. CONTACT=GAP (grab/snatch/tussle/drag/stuff papers/push = hands stop SHORT in own air, wide spacing; holding OWN objects ok). NO sweat beads/drops/droplets ANYWHERE — Wanqing damp hair STRANDS only s01/s03 (flat darkened clinging, dry tips). NO vibration/tremble/motion-blur/swoosh/glyphs/vein-marks/hearts. Tears glisten ok NO snot. FG figures = drawn back-of-head ONLY never blank oval; bg exact counts + full faces + wardrobe. EXACTLY 2 arms/person.
-QINGXIA jet-black pitch STRAIGHT long center-part NO bangs emphatic clause + close-ref FIRST, PLAIN SOLID white/black NO blazer. MUYAN center-part never ponytail pearl blazer/white collared (day) / plain dark sleepwear night s24-s25. WANQING chestnut-copper WAVY+bangs sage. BAINIAN auburn ponytail+bangs amber beauty-mark mustard. XUN spiky black mole-left-cheek dark brown hoodie hood DOWN black trousers. QIMING silver swept + white moustache/goatee charcoal vest. XINLAN auburn curls pearls pink cardigan. WEN ash-blond beige blazer knotted tie (wheelchair at table).
-Refs: B1 Wanqing/Muyan/Qingxia/Bainian/Xun-front close + style (Qingxia close FIRST in multi-woman frame); B3/B4 Xun front; B5/FINAL Qiming/Xinlan/Wen close/mirror + style.
+## Remaining arcs (locked, unchanged from PREP map)
+B3: s18 Wanqing soothing palm own-air + Bainian grin; s19 OTS Wanqing copper back-head fg -> Bainian frozen smile petrified; s20 detail Xun asleep->eyes snap open door ajar night; s21 wide corridor door ajar distant back-view figure frozen step; s22 medium Xun doorway worried hand own frame; s23 close Xun grab GAP SHORT shocked; s24 close Muyan bed eyes open cold suspicion (dark sleepwear); s25 Muyan walking corridor frozen step; s26 Muyan at door listening hand own handle, BLANK papers inside bg; s27 Muyan pushing in dark face.
+B4: s28 Xun coaching + Qingxia BLANK papers protest; s29 OTS Muyan back-head -> both shocked lamp; s30 detail blank papers hover GAP between hands; s31 wide doorway 3 stunned/pleading/scowl; s32 Qingxia apology hands own chest; s33 close tearful apology; s34 OTS Muyan fg -> Xun dismissive wave + papers extended GAP; s35 detail blank papers mid-air GAP refusal; s36 wide Xun lean-back crossed arms taunt, Qingxia clutch papers refuse; s37 bitter smile silence; s38 Xun generous open-palm offer; s39 OTS Xun spiky back-head -> Qingxia stunned + Muyan awkward; s40 wide NEXT MORNING exactly 3 Qiming/Xinlan/Wen breakfast gloomy.
+B5: s41 Qiming burdened gesture; s42 Wen magnanimous nod; s43 Qiming proud grin point own-air; s44 OTS Qiming silver back-head -> Xinlan suggesting; s45 detail Qiming snort wave + blank bowls; s46 wide elders worry window INTACT bg; s47 Qiming snap fist GAP above table.
+FINAL: s48 Xinlan suspicion frown hand chin; s49 OTS Xinlan auburn back-head -> trio frozen window SHATTERED cracks pane ONLY no flying shards; s50 detail shattered window pane close + shocked profiles bg cliffhanger NO text.
+
+## Canon locks
+QINGXIA JET-BLACK straight center-part NO bangs emphatic + close FIRST, PLAIN SOLID white/black NO blazer NO EARRINGS/JEWELRY anywhere. MUYAN center-part never ponytail pearl stud ONLY hers, black blazer white collared BLACK TROUSERS full legs (day). WANQING copper WAVY+bangs sage. BAINIAN AUBURN ponytail NOT black emphatic every prompt, ONE beauty mark below left eye, mustard. XUN spiky black mole left cheek dark brown hoodie hood DOWN black trousers.
+ALL BLANK: phone screen blank-glow; papers COMPLETELY blank; dishes/glasses/plates/knife PLAIN; cups NO steam. CONTACT=GAP frozen. NO sweat/drops (damp strands only Wanqing s01/s03 done), NO sigh/breath puffs, NO glyphs/vein/vibration/motion. Tears glisten NO snot. Back-head fg drawn real NEVER oval. EXACTLY 2 arms.
