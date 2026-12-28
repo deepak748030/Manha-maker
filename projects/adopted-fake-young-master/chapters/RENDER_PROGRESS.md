@@ -1486,3 +1486,6 @@ HOLD: s37 (motion swoosh lines at Xun waving hand) — removed; fix next turn: s
 
 ## CH187 B5 COMPLETE — 10/10 PASS (47/50)
 s37-fix PASS (frozen wave, swoosh gone); s39 OTS Qiming back-head->Qingxia chest hand; s40 scornful demand + stunned edge; s41 standoff wide Wen neglected bg; s42 impassioned + recoiling; s43 flat-palm sever (NO knife); s44 WUSHOU entrance grey robe/long white beard/whisk (legacy face ref + text-lock); s45 Qiming delighted + whisk edge; s46 Xun seated sofa back-to-camera Wushou behind whisk; s47 Qiming reporting point + Wushou beard-stroke. NEXT FINAL s48-s50.
+
+## CH187 COMPLETE — FINAL s48-s50 PASS (50/50)
+s48 Wushou beard-stroke knowing smile whisk-at-side close; s49 OTS sofa/Xun back-head -> Wushou hand GAP above shoulder kindly gaze; s50 detail cliffhanger hand GAP beside shoulder + Xun partial turning face + whisk visible. CH187 COMPLETE 50/50. Next: CH188 PREP (Drive Chapter_188 + 8novel ?3122313 expected).
