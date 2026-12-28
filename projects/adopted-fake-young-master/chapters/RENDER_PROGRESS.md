@@ -1534,3 +1534,6 @@ s34-fix bone-dry Qingxia PASS; s39 OTS weak-arm GAP lying elder; s40 finger proc
 
 ## CH189 FINAL — COMPLETE 50/50 (6/6 PASS)
 s35-retry2 hand-only-edge solo stagger PASS (jeans surface eliminated); s46-retry depth-separated knee-bent shoe low-wide PASS; s47 begging clasped pleading waist-up Xun; s48 cold verdict close + cropped shoe top-corner GAP; s49 low OTS terrified face fg + distant knee-bent Xun; s50 still peaceful end eyes-closed + broken whisk pieces floor + Xun finger GAP edge. CH189 COMPLETE 50/50. Next: CH190 PREP (Drive FULL + 8novel ?3122315 verify + map lock).
+
+## CH190 PREP — 0/50 map locked
+Drive FULL: Narration 6547B, BeatSync 15849B b01-b50 507s, preprod read; beats json skipped. 8novel ?3122315 VERIFIED 第190章 被吳家截胡的麻煩 (prev ?3122314/next ?3122316). Two-part chapter: living-room aftermath + six black-clad men stretcher carry-out + Xinlan double-palm GAP freeze, then Wu basement Antai/Tengfei scold + wake-check GAP shock. ALL GAP overrides locked (stretcher-board carry, no blood body dry, Pa/Dhadd never text). New text-locked: Wu Antai, Wu Tengfei, black-clad men (no anchors). Batches: B1 s01-s10 / B2 s11-s20 / B3 s21-s30 / B4 s31-s40 / B5 s41-s48 / FINAL s49+s50.

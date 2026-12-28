@@ -419,3 +419,4 @@
 - CH189 B4-partial committed 36/50 (s34 tear-drop, s35 jeans held). Next B5: fixes + s39-s46.
 - CH189 B5-partial committed 44/50 (s35 jeans held x2, s46 moderation-blocked). Next FINAL batch 6 gens: s46-retry, s35-retry2, s47-s50.
 - CH189 FINAL committed COMPLETE 50/50 (FINAL 6/6 PASS). Next: CH190 PREP.
+- CH190 PREP committed 0/50 (Drive FULL + 8novel ?3122315 verified, GAP map locked). Next B1: s01-s10.
