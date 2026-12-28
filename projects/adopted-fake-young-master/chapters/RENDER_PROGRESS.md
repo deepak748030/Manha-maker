@@ -2117,3 +2117,8 @@ Next B3: s20-s29.
 PASS: s20, s21, s22, s23, s24, s25, s27, s28, s29.
 HOLD/rm: s26 (pink cheek tint).
 Next B4: s26r + s30-s38.
+
+## CH207 B4 — 36/50 (8 PASS, 2 HOLD)
+PASS: s26r, s30, s31, s32, s34, s35, s37, s38.
+HOLD/rm: s33 (bare forearms/short sleeves), s36 (light sneakers).
+Next FINAL: s33r + s36r + s39-s46.
