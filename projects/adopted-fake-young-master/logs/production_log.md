@@ -529,3 +529,4 @@
 - CH203 B2 18/50 (8 PASS; HOLD s17r/s18r cheek dots). Next B3: retries lead + s21-s28.
 - CH203 B3 26/50 (8 PASS; HOLD s17r2/s23r wall fixtures). Next B4: retries lead + s29-s36.
 - CH203 B4 36/50 (10 PASS clean sweep). Next FINAL s37-s46.
+- CH203 FINAL 46/50 (10 PASS clean sweep; alley neighbours + Chocolate). Next CLOSE s47-s50 cliffhanger.

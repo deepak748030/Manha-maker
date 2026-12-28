@@ -2003,3 +2003,7 @@ Next B4: LEAD s17r2+s23r + s29-s36.
 ## CH203 B4 — 36/50 (10 PASS, 0 HOLD)
 PASS: s17r2, s23r, s29, s30, s31, s32, s33, s34, s35, s36.
 Next FINAL: s37-s46.
+
+## CH203 FINAL — 46/50 (10 PASS, 0 HOLD)
+PASS: s37, s38, s39, s40, s41, s42, s43, s44, s45, s46.
+Next CLOSE: s47-s50 (door handle, graceful figure debut, OTS denial, cliffhanger detail).
