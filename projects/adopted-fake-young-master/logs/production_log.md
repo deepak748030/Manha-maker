@@ -467,3 +467,4 @@
 - CH195 B5 48/50 (10/10 PASS s39-s48). Next FINAL: s49-s50 cliffhanger.
 - CH195 FINAL 50/50 COMPLETE CLOSE. s49 retry PASS, s50 PASS. Next CH196 PREP.
 - CH196 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122321 verified, beats json not read. Next B1 s01-s10.
+- CH196 B1 8/50 (8/10 PASS). HOLD s05 sweater-color, s08 scream-close. Next B2 retries first.

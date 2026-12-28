@@ -1714,3 +1714,8 @@ Next: CH196 PREP (Drive reads + 8novel verify + locked map).
 Drive folder 1pqDfpzbo-eStY3jsNBmeWGb_AOzSa-zy; Narration 1WUxbrFsJsKzR_pfgflYS0aXoMCxNVukT FULL 8680B; BeatSync 1zIgi7ZNe8IoCRFiVfkYx1Igon7pwzz1_ FULL 17082B/50 beats/643s (b35+ location text copy-paste wrong — map locked to Narration); preprod 1czKNH9IEJ6uSL6yArDQAkqUngOSGESvn FULL; beats json located not read. 8novel ?3122321 VERIFIED 第196章 蘇馨柔徹底掌控！
 Locked map s01–s50 in checkpoints/latest.md: living-room 40% offer→agreement→husband ultimatum→+10% demand→calm reveal (s01–s35), then Xun home phone/Wu Tengfei + carpet fire + Bainian pleading (s36–s50). NO share papers/numerals/mahjong visuals; GAP contact staged for poke/grab/head-lean.
 Next B1: s01–s10.
+
+## CH196 B1 — 8/50 (8/10 PASS)
+PASS: s01 offer wide, s02 two-shot, s03 resolve close, s04 OTS silence, s06 trio wide, s07 anger medium, s09 agreement OTS, s10 delight detail.
+HOLD+removed: s05 (Xinrou black sweater drift), s08 (Qiming grotesque red scream close-up).
+Next B2: s05 retry (beige sweater emphatic) + s08 retry (restrained scold-instant, no red flush) + s11–s18.
