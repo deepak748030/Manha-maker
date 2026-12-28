@@ -1683,3 +1683,8 @@ CH194 chain: PREP d198304 → B1 2f1fae1 8/50 → B2 0796a25 17/50 → B3 76ccd1
 ## CH195 PREP — 0/50
 Drive FULL-read: Narration 10ov0qtho4N0aRjIs1jw7iTJHAQRaoLYI (7758B), BeatSync 1XLTJ5CWh8sbXrUcLjpxRHm2oTJXJ7zGB (16117B, 50 beats, 585s), preprod 1u4MGa. Folder 16FkAOTWtPgxnevcOQAVu9QxrRdfrM5cD. 8novel ?3122320 VERIFIED (第195章 蘇馨柔的擔憂，蘇啟名的退讓！). mkdir chapters/195/scenes. Locked s01-s50 map + locks in checkpoints/latest.md. Locks this chapter: living-room morning continues CH194; NO numerals (30% dialogue only); NO documents/shares/sketches visuals (expression only); Xinrou tears GLISTEN-only s35/s42/s46/s47/s50; Wen bandaged window bg s06/s09.
 Next B1: s01-s10.
+
+## CH195 B1 — 9/50 (9/10 PASS)
+PASS: s02 anxious medium, s03 earnest close, s04 OTS Xinlan weak, s05 snap detail, s06 wide stubborn Xinlan + Wen window bg, s07 lecture medium, s08 accusing close, s09 shush-glance toward Wen OTS, s10 teeth-grit madman detail.
+HOLD (removed): s01 Xinrou in blazer suit + bun with pearl ornament — wardrobe/hairstyle lock fail. B2 retry emphatic plain sweater + low ponytail.
+Next B2: s01 retry + s11-s19 (10 gens).
