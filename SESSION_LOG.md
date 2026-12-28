@@ -733,3 +733,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 261–270 NOT generated (separate pending phase for 161–270, ask user first).
 - **Git note**: local HEAD aligned to remote `95f034f` at batch start via `git reset --mixed` (working tree untouched). This batch commit adds 261–270 drafts/packs + SESSION_LOG only.
+
+## 271–280 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 271–280**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)): 271=`?3122396`; 272=`?3122397`; 273=`?3122398`; 274=`?3122399` (`_1` + `_2`, split 44); 275=`?3122400`; 276=`?3122401`; 277=`?3122402` (`_1` + `_2`, split 39); 278=`?3122403`; 279=`?3122404`; 280=`?3122405`. Canonical URLs in each draft `source[]` (274/277 carry `split` at page-transition beat, found via marker-phrase search after shortest-pair merge).
+- **Titles**: 271 Xun Ne Billi Ko Bhej Diya!; 272 Mujhe Tera Shukriya Nahi Chahiye!; 273 Tumhara Chehra Kyun Thappad Jhel Raha Hai!; 274 Xiaoxun, Tumhara Bahaana Kaam Nahi Aayega!; 275 Su Xinrou Ke Neeche Haar Gaya!; 276 Qin Xinlan Ne Haar Maan Li!; 277 Ghar Lauta Su Xun Pakda Gaya!; 278 Qin Xinlan, Qin Yue Kya Tumhara Najayaz Beta Hai!; 279 Su Wen Ki Seva Kaam Aayi!; 280 Kya Woh Offline Aakar Mujhse Ladega!
+- **Drafts** `chapters/271…280_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–280** after recreating verifier with cap `ch <= 280`, design non-ASCII check dropped because legacy 203–207 designs fail it — writers still assert ASCII-clean design; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 272 CROSS 193 b7 vs b0 0.70 → b0 reframed; 273 ALL PASS first try; 274 chunk-1 last entry missing closing paren → line patched pre-run, ALL PASS; 275 ALL PASS first try; 276 ALL PASS first try; 277 split-marker search case-sensitive miss (`Paisa` capital) → `.lower()` fix, ALL PASS; 278 heredoc accident (chunk 1 written over `/tmp/gen277.py`, chunk 2 appended to 277 writer) → clean rebuild of `/tmp/gen278.py` (chunk 1 rewritten, chunk-2 tail extracted), beats content spot-checked, ALL PASS (277 draft regenerated identically during the mishap run; its packed files unchanged); 279 ALL PASS first try; 280 chunk-2 heredoc truncated mid-entry by tool limit → file cut back to chunk-1 close, chunk 2 re-appended in two smaller heredocs + separate runner, ALL PASS. Cast notes: proper IDs `su_wen`, `qin_xinlan`, `su_qiming`, `qin_yue` used; Xiaoli, Zhou Meixia, Su Miaomiao, Gu Tianwei, Hui/Juan sisters ride `su_qiming`; cat Chocolate rides `su_xinrou`. cast.json unchanged (43). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **692/993/885/957/953/940/1024/661/607/805**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 271 `1HHEvjaSOS4T2T15mF1RMrKP3Kjg05R4B`
+  - 272 `14eHPRa6-PNpTlB4TZ6pBRXhSYORpA2ol`
+  - 273 `1cb2gqnbM0E9CYgfv-4h5hgKzaugZd8I7`
+  - 274 `1hY1dluuGxGPyvIkaP5065FZNl64fUbmt`
+  - 275 `1N7ZR8EGOTf5G6hv51GvxGuFaKfnuOQJ-`
+  - 276 `1y9Xt2aVF6H9GL8jDM2LQ7_Mw39oziLkW`
+  - 277 `1odEIikpAfxMvqWv_lr-1x6tHOyNXZC7r`
+  - 278 `1oOSiyN4TvQemliZKKylA1HXwqNs0nVpH`
+  - 279 `1kiajlyYZkUdFkyaumefD9WDNC9Xrx4nn`
+  - 280 `1PrPCMO4UsxA0TYpX9GIBIJpVBEK7p_GM`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**. (280's first upload attempt hit Drive rate-limit on all 4 files; retried next turn into the existing folder, all 4 md5-matched.)
+- Images/audio for 271–280 NOT generated (separate pending phase for 161–280, ask user first).
+- **Git note**: local HEAD was reset to branch base `a69e451` at batch start while remote was `18d2aea`; aligned via `git fetch` + `git reset --mixed origin/arena/e636897c-manha-maker` (working tree untouched). This batch commit adds 271–280 drafts/packs + SESSION_LOG only.
