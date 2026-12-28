@@ -1555,3 +1555,6 @@ s27-retry fg-close chest-crop PASS (no trousers surface); s33 scream close PASS;
 
 ## CH190 B6 — 10/10 PASS (48/50)
 s36-retry wide basement mat PASS; s39-retry OTS Antai+mat PASS; s41-retry scolding wide mat PASS; s42 finger-GAP scolding two-shot; s43 apologizing clasped close; s44 OTS placating hands GAP; s45 Tengfei mediating palm GAP; s46 wake-check kneel hand GAP above mat wide PASS; s47 wake-check medium hand GAP PASS; s48 shocked realization close. Mat-wording + style-ref-only unlocked all basement wides. Next FINAL2: s49+s50 (2 gens) -> CH190 COMPLETE.
+
+## CH190 FINAL-partial — s50 PASS (49/50)
+s50 Antai shocked close + Tengfei partial PASS. s49 OTS-grave+mat BLOCKED x2 this turn (held). Next FINAL-retry: s49 only (new attempt) -> CH190 COMPLETE.

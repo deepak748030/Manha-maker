@@ -426,3 +426,4 @@
 - CH190 B4 committed 31/50 (9 PASS; s27 jeans held). Next B5: s27-retry + s33-s41 basement set.
 - CH190 B5-partial committed 38/50 (7 PASS; s36/s39/s41 blocked held). Next B6: mat-wording retries + s42-s48.
 - CH190 B6 committed 48/50 (10/10 PASS). Next FINAL2: s49+s50.
+- CH190 FINAL-partial 49/50: s50 PASS; s49 blocked x2 held. Next FINAL-retry s49 only.

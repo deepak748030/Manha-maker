@@ -1,4 +1,4 @@
-# CH190 FINAL2 NEXT — 48/50 (B6 10/10 PASS incl mat retries; base eaf5860)
+# CH190 FINAL-RETRY NEXT — 49/50 (s50 PASS; s49 blocked x2 this turn; base will be this commit)
 NEXT TURN ORDER (2 gens): 1) s49 OTS low: fg subordinate back-head partial low -> Antai+Tengfei grave watching bg; still elder resting on plain MAT floor mid eyes-closed (refs [style] only, elder TEXT-only mat wording) 2) s50 FINAL detail: Antai shocked close staring wide eyes mouth open expression only; Tengfei alarmed partial edge (refs [style]). ALL frozen GAP; NO blood/sweat/droplets/text. THEN CH190 COMPLETE 50/50 -> CH191 PREP.
 
 Title: "Wu Parivaar Ne Beech Mein Chheen Liya!" (8novel 第190章 被吳家截胡的麻煩 `?3122315` DIRECT VERIFIED prev ?3122314/next ?3122316; Drive folder `1yTF7aLAbcR48kDYC5s9-vDih10n_-I-s`; Narration `1EOnIHjiG6iPYAywtOZp3klL7Rc53Kssc` FULL 6547B; BeatSync `1a5bhbv4NRUaGpn5SxpEpjCYP0tR3KZ-G` FULL 15849B b01-b50 507s; preprod `15e-SZSaoUOhibkFADXkFMDTIjeF681q3` read; beats json `1AwnHazzKSzJVPsHUh9GYyIGAZJ7mXtz5` NOT read.)
