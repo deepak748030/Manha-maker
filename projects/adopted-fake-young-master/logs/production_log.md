@@ -533,3 +533,4 @@
 - CH203 COMPLETE 50/50 (CLOSE 4/4 PASS; graceful-figure cliffhanger landed). Next CH204 PREP.
 - CH204 PREP 0/50 (Drive full-read; locked map in checkpoints/latest.md). Next B1 s01-s10.
 - CH204 B1 10/50 (10 PASS clean sweep; Xinrou reveal look held). Next B2 s11-s20.
+- CH204 B2 20/50 (10 PASS clean sweep; one-bed argument + doorway). Next B3 s21-s30.
