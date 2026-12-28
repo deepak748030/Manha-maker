@@ -1932,3 +1932,8 @@ Next CLOSE: LEAD s41r+s23r4+s43r+s44r + s48-s50 (=7 gens, spare slots for retrie
 PASS: s41r, s23r4, s43r2, s44r2 (spare-slot regens, full side-profile), s48, s49 (exactly FOUR, plain blank bags), s50 (Muyan cliffhanger).
 CH201 COMPLETE 50/50. Xinrou close/portrait cheek-dot lesson: full side-profile or two-shot distance = clean; eye-level 3/4 closes spawn dots/pink.
 Next: CH202 PREP on approval.
+
+## CH202 PREP — 0/50 (2026-12-22)
+Drive FULL-read: narration 1phmTzk_RshCFdqWfJpja9C9pgmbWnAsN (8343B), BeatSync 1hqU5PjAIYixVBWOzkR9EUIlgH-_0MWu4 (16294B, 50b/631s, "Su Xun Gaayab Ho Gaya!"), preprod 1FV-C75j-ryKKQg9RN00CvpyuULkOWaun (2659B); beats json 1q2VPCw4wOzXBiG1XQxD2xJ66bta_3Qen located NOT read. Source 8novel 3122327.
+Canon: evening continuation of CH201 s50. Party=Muyan+Wanqing+Bainian (Qingxia absent this chapter per source). Xun absent throughout. Restages: wrist-grab/shoulder-grab/pull-back = hover GAP; cup-throw = aftermath shards s50. Tears = red-rim glisten-inside-eyes only.
+Next B1: s01-s10.
