@@ -1537,3 +1537,6 @@ s35-retry2 hand-only-edge solo stagger PASS (jeans surface eliminated); s46-retr
 
 ## CH190 PREP — 0/50 map locked
 Drive FULL: Narration 6547B, BeatSync 15849B b01-b50 507s, preprod read; beats json skipped. 8novel ?3122315 VERIFIED 第190章 被吳家截胡的麻煩 (prev ?3122314/next ?3122316). Two-part chapter: living-room aftermath + six black-clad men stretcher carry-out + Xinlan double-palm GAP freeze, then Wu basement Antai/Tengfei scold + wake-check GAP shock. ALL GAP overrides locked (stretcher-board carry, no blood body dry, Pa/Dhadd never text). New text-locked: Wu Antai, Wu Tengfei, black-clad men (no anchors). Batches: B1 s01-s10 / B2 s11-s20 / B3 s21-s30 / B4 s31-s40 / B5 s41-s48 / FINAL s49+s50.
+
+## CH190 B1-partial — 5 PASS (5/50); s02/s04/s06/s09/s10 HOLD
+PASS s01 wide silent tableau laughing Xun black-trousers + still elder whisk floor; s03 Qingxia clasped close; s05 Qiming relief chest detail; s07 relieved/worried two-shot; s08 Qingxia police-worry close. HOLD s02 (blue-grey trouser sliver at Xun partial edge corner); s04+s06+s09 moderation-BLOCKED; s10 declined by filter. NOTE B1 files initially saved with wrong ch189_ prefix inside 190 folder — renamed to ch190_ before commit. Retries next batch with fewer refs (elder text-only / no xun anchor for partials).
