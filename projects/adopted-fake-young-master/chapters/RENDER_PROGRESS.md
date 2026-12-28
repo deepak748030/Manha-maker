@@ -1937,3 +1937,8 @@ Next: CH202 PREP on approval.
 Drive FULL-read: narration 1phmTzk_RshCFdqWfJpja9C9pgmbWnAsN (8343B), BeatSync 1hqU5PjAIYixVBWOzkR9EUIlgH-_0MWu4 (16294B, 50b/631s, "Su Xun Gaayab Ho Gaya!"), preprod 1FV-C75j-ryKKQg9RN00CvpyuULkOWaun (2659B); beats json 1q2VPCw4wOzXBiG1XQxD2xJ66bta_3Qen located NOT read. Source 8novel 3122327.
 Canon: evening continuation of CH201 s50. Party=Muyan+Wanqing+Bainian (Qingxia absent this chapter per source). Xun absent throughout. Restages: wrist-grab/shoulder-grab/pull-back = hover GAP; cup-throw = aftermath shards s50. Tears = red-rim glisten-inside-eyes only.
 Next B1: s01-s10.
+
+## CH202 B1 — 7/50 (7 PASS, 3 HOLD)
+PASS: s01, s02, s03, s04, s05, s09, s10.
+HOLD/rm: s06 (Xinrou cheek sweat drop), s07 (cheek droplet), s08 (cheek glisten dot) — generator adds anxiety sweat/dots to Xinrou mid-distance faces; retries use back-3/4/full-profile + emphatic NO-drops locks.
+Next B2: LEAD s06r+s07r+s08r + s11-s17.

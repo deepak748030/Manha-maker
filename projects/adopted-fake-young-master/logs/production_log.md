@@ -515,3 +515,4 @@
 - CH201 FINAL 43/50 (6 PASS; s41 blocked; HOLD s23r4/s43r/s44r). Next CLOSE: 4 retries lead + s48-s50.
 - CH201 CLOSE 50/50 COMPLETE (7 PASS incl s41r/s23r4/s43r2/s44r2 retries + s48-s50). Next: CH202 PREP on approval.
 - CH202 PREP 0/50 (Drive FULL-read done; locked map s01-s50 in checkpoints/latest.md; evening interrogation, Xun absent, GAP restages). Next B1 s01-s10 on approval.
+- CH202 B1 7/50 (7 PASS; HOLD s06r/s07r/s08r Xinrou sweat/droplet). Next B2: profile retries lead + s11-s17.

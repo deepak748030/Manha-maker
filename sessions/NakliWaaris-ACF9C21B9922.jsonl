@@ -623,3 +623,4 @@
 {"parent": "eb774946c03d47530d9c088348641d86b6e2259c", "note": "CH201 FINAL 43/50 6 PASS; s41 moderation-blocked; HOLD s23r4+s43r+s44r rm'd. Next CLOSE: retries lead + s48-s50.", "staged": {}}
 {"parent": "e60884662d76ce8e5801c7ae973f42e7b9487231", "note": "CH201 CLOSE 50/50 COMPLETE 7 PASS; exactly-four entrance blank bags PASS. Next CH202 PREP on approval.", "staged": {}}
 {"parent": "59adc3a774c7a9e1786e2e12dcf04776e2a9c1af", "note": "CH202 PREP 0/50 Drive FULL-read; locked map written. Next B1 s01-s10.", "staged": {}}
+{"parent": "0999af0f7e6c5bc9267b41e867fe4a9bfc883325", "note": "CH202 B1 7/50 7 PASS; HOLD s06r+s07r+s08r rm'd. Next B2: retries lead + s11-s17.", "staged": {}}
