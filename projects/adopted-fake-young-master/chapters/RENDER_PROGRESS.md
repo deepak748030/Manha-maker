@@ -1483,3 +1483,6 @@ s15-fix PASS (dry skin emphatic, sweat-drop gone); s16-fix PASS (Qingxia GAP sto
 ## CH187 B4 PARTIAL — 9 PASS (37/50), 1 HOLD
 PASS: s29 OTS drawer blank-stack; s30 detail hands one blank sheet + thinking index; s31 hand GAP above drawer; s32 stealth doorway hush; s33 surprised+sheepish 2-shot; s34 OTS helpless forehead-palm; s35 cold-reply + Qiming edge; s36 Xinlan rising shakily kneeling; s38 Qiming pleading palms-together.
 HOLD: s37 (motion swoosh lines at Xun waving hand) — removed; fix next turn: s37-fix (emphatic NO motion lines/swooshes anywhere, hand frozen) + B5 s39-s47. FINAL = s48,s49,s50.
+
+## CH187 B5 COMPLETE — 10/10 PASS (47/50)
+s37-fix PASS (frozen wave, swoosh gone); s39 OTS Qiming back-head->Qingxia chest hand; s40 scornful demand + stunned edge; s41 standoff wide Wen neglected bg; s42 impassioned + recoiling; s43 flat-palm sever (NO knife); s44 WUSHOU entrance grey robe/long white beard/whisk (legacy face ref + text-lock); s45 Qiming delighted + whisk edge; s46 Xun seated sofa back-to-camera Wushou behind whisk; s47 Qiming reporting point + Wushou beard-stroke. NEXT FINAL s48-s50.
