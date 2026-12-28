@@ -1864,3 +1864,8 @@ Drive folder 1S0pNJ6MRIHMRFqvX77Kc98l3KveSYgzy; Narration 1fDkVkMm3iU2mekqdwG8Ga
 ## CH200 B1 — 10/50 (10 PASS, 0 HOLD)
 PASS: s01, s02, s03, s04, s05, s06, s07, s08, s09, s10.
 Next B2: s11-s20.
+
+## CH200 B2 — 17/50 (7 PASS, 3 HOLD)
+PASS: s11, s14, s15, s17, s18, s19, s20.
+HOLD/rm: s12 (duplicate lamp), s13 (eye droplets), s16 (duplicate lamp).
+Next B3: LEAD s12r+s13r+s16r (exactly-one-lamp + 3/4 dry-eye locks) + s21-s27.

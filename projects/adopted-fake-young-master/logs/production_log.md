@@ -500,3 +500,4 @@
 - CH199 CLOSE 50/50 COMPLETE (s45r2+s50r PASS). Next: CH200 PREP on approval.
 - CH200 PREP 0/50 (Drive full-reads; 8novel ?3122325 verified; locked map written). Next B1 s01-s10 on approval.
 - CH200 B1 10/50 (10/10 clean midnight bedroom). Next B2 s11-s20.
+- CH200 B2 17/50 (7 PASS; HOLD s12/s16 dup lamp, s13 droplets). Next B3 retries lead + s21-s27.
