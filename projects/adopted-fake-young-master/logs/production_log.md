@@ -520,3 +520,4 @@
 - CH202 B3 25/50 (9 PASS; HOLD s26r Xinrou scale). Next B4: s26r lead + s27-s35.
 - CH202 B4 32/50 (7 PASS; HOLD s27r/s34r pink, s35r contact). Next B5: retries lead + s36-s42.
 - CH202 B5 38/50 (6 PASS; HOLD s38r-s41r). Next FINAL: retries lead + s43-s48.
+- CH202 FINAL 46/50 (8 PASS; HOLD s43r/s46r). Next CLOSE: s43r+s46r lead + s49+s50.

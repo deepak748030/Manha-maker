@@ -1962,3 +1962,8 @@ Next B5: LEAD s27r+s34r+s35r + s36-s42.
 PASS: s27r, s34r, s35r, s36, s37, s42.
 HOLD/rm: s38 (lamp swirls/shelf), s39 (cheek dot), s40 (cheek dot), s41 (Wanqing specks).
 Next FINAL: LEAD s38r+s39r+s40r+s41r + s43-s48.
+
+## CH202 FINAL — 46/50 (8 PASS, 2 HOLD)
+PASS: s38r, s39r, s40r, s41r, s44, s45, s47, s48.
+HOLD/rm: s43 (cheek dot), s46 (hand contact).
+Next CLOSE: LEAD s43r+s46r + s49+s50.
