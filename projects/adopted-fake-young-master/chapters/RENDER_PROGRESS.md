@@ -1775,3 +1775,8 @@ Next FINAL: LEAD s34r2 + s35r + s43–s50.
 PASS: s34r2, s35r, s43, s44, s45, s46, s48, s50.
 HOLD/rm: s47 (cheek droplet), s49 (duplicate mop).
 Next: s47r + s49r → 50/50 CLOSE.
+
+## CH198 PREP — 0/50
+Drive folder 1MBr0BCkCnXiWZpCxsXQMX1BVwvvd8kG_; Narration 1psoYTfJLVrsq1DHkzQR410CXPYOEjk_W FULL 8274B; BeatSync 1oszFU_HDKiBOU_-b3HybKP643ktNpxj8 FULL 16687B/50 beats/621s; preprod 1iV5AtyyHdGXINjCiNIx8W-RCdxREUyQw FULL; beats json located not read. 8novel ?3122323 VERIFIED 第198章 蘇晚卿索要的證據!
+Locked map s01–s50 in checkpoints/latest.md: tableau continues → Wanqing confession → calm refusal → "other woman" reveal → deduction/hand-hover GAP → evidence demanded → Xun fetches red booklets → ashen cliffhanger. GAP staging hand-hold s32; NO text on red booklets; flashback staged present-tense.
+Next B1: s01–s10.
