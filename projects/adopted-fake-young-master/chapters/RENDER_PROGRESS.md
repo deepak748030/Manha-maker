@@ -2137,3 +2137,8 @@ Drive folder Chapter_208 (1QqDElHDbUPNjZa79pJC3QLpOY8R3qzX7): narration 1iUMlL-R
 ## CH208 B1 — 10/50 (10 PASS, 0 HOLD)
 PASS: s01, s02, s03, s04, s05, s06, s07, s08, s09, s10.
 Next B2: s11-s20.
+
+## CH208 B2 — 19/50 (9 PASS, 1 HOLD)
+PASS: s11, s12, s13, s14, s15, s16, s17, s18, s20.
+HOLD/rm: s19 (duplicate Xinrou figure).
+Next B3: s19r + s21-s29.
