@@ -2112,3 +2112,8 @@ Next B2: s02r + s11-s19.
 ## CH207 B2 — 19/50 (10 PASS, 0 HOLD)
 PASS: s02r, s11, s12, s13, s14, s15, s16, s17, s18, s19.
 Next B3: s20-s29.
+
+## CH207 B3 — 28/50 (9 PASS, 1 HOLD)
+PASS: s20, s21, s22, s23, s24, s25, s27, s28, s29.
+HOLD/rm: s26 (pink cheek tint).
+Next B4: s26r + s30-s38.

@@ -555,3 +555,4 @@
 - CH207 PREP 0/50 (Drive FULL-read; alley+eatery+YeChen map, memory-sanitized). Next B1 s01-s10.
 - CH207 B1 9/50 (9 PASS; s02 dog-paw HOLD). Next B2 s02r+s11-s19.
 - CH207 B2 19/50 (10 PASS clean sweep). Next B3 s20-s29.
+- CH207 B3 28/50 (9 PASS; s26 chew-tint HOLD). Next B4 s26r+s30-s38.
