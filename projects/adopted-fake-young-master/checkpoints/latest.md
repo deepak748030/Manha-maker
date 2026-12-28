@@ -1,17 +1,20 @@
-# CH182 Batch-4 NEXT — 26/50 PASS (s24-fix head + s28-s35 parking arc)
+# CH182 Batch-5 NEXT — 36/50 PASS (s37-s46 praise/hug-swap comedy, ALL GAP)
 
-Committed PASS: s01-s23, s25-s27 (26). HELD: s24 (fix queued B4 head).
+Committed PASS: s01-s36 except none held (36). s24-fix resolved. No holds entering B5.
 
-## B4 queue (10 gens)
-1. s24-fix OTS: over Qingxia shoulder toward 2 execs SHOCKED (she quits verbal), GAP. Slim exec DARK SUIT jacket like s19/s21 (NOT white shirt only), CLEAN SKIN absolutely NO sweat drops/marks on any face. Blank papers/screen.
-2. s28 close: 2 execs knowing smirk to each other (family origin/reputation verbal only), rest room, blank papers.
-3. s29 OTS: execs watching doorway, Qingxia silhouette leaving through doorway GAP, no contact.
-4. s30 wide: underground parking establishing, cool lights, plain cars NO logos, BLANK plates (no text/numerals), plain pillars.
-5. s31 car interior: Qingxia collapsed forehead on steering wheel, hands on wheel, haggard, plain black-white, dark interior, blank dash (no UI/text).
-6. s32 exterior: windshield knock — blurred hand silhouette knocking on windshield glass from outside, Qingxia faint inside, car plain no logo/plate text.
-7. s33 interior: Qingxia freezes head down on wheel (paparazzi fear verbal), still, no motion lines.
-8. s34 interior: lifts head, sees Muyan through windshield glass (Muyan long loose black center-part pearl stud black blazer trousers, outside glass), Qingxia face turning up hopeful.
-9. s35: car door opens, Qingxia rushes out GAP toward Muyan (NO contact yet), parking cool light.
-10. (slot reserved) s36 head if s34/s35 shapes allow in same batch planning, else hold slot for retry.
+## B5 queue (10 gens) — parking praise arc, embraces ALL GAP frozen NO contact
+1. s37 wide: Xun arrival in parking — spiky black hair, mole left cheek, DARK BROWN HOODIE hood DOWN, black trousers; Qingxia turns toward him, Muyan beside, all with GAP spacing. Plain cars/pillars blank plates bg.
+2. s38 medium: Xun praise — grin, thumbs-up own-air beside own shoulder, looking at Qingxia, GAP, no contact.
+3. s39 medium: Bainian praise excited — HIGH PONYTAIL, amber eyes, beauty mark below left eye, mustard hoodie, dark trousers; animated praise toward Qingxia, GAP.
+4. s40 medium-wide: Bainian OPEN-ARMS expect-hug pose frozen, big hopeful grin, Qingxia a step away GAP not entering arms.
+5. s41 medium: Qingxia PASSES Bainian — walks past him GAP (clear air between bodies), Bainian arms still open frozen stunned behind her.
+6. s42 medium: Qingxia reaches Xun — leans in arms-open own-air toward Xun, GAP before contact, Xun surprised.
+7. s43 medium two-shot: Xun soft smile, both his hands raised own-air in gentle stop/welcome, Qingxia arms-open leaning, GAP mirror, NO contact.
+8. s44 wide: near-hug frozen moment — Qingxia+Xun GAP centre, Muyan proud side, Bainian bg arms lowering stunned, parking layered blank plates.
+9. s45 medium: Bainian foot-stamp fury — ONE foot STATIC raised mid-air frozen stomp pose, furious face, expression ONLY (NO vibration/motion lines, NO speed lines).
+10. s46 close: Bainian fuming shout — mouth open angry, pointing own-air, ponytail/mustard hoodie lock, NO sweat/glyphs.
 
-Locks: ALL BLANK no text/numerals/logos/UI. Plates blank. Bg figures drift lesson: prefer EMPTY bg or backs. Embraces GAP frozen NO contact (b36-b50 hug-swap). NO sweat/motion/vibration/swoosh lines. Execs max 2 fronts. EXACTLY 2 arms/person. NO same-batch parallel refs (sequential only).
+## FINAL head (locked) s47-s50
+s47 Muyan proud warm laugh medium (Qingxia beside GAP); s48 Xun grin + Qingxia relieved smile two-shot GAP; s49 Bainian arms-crossed fuming glare side (static foot planted); s50 final wide: Qingxia at Xun side centre, Muyan other side proud, Bainian fuming apart, parking cool light blank plates.
+
+Locks: ALL BLANK no text/numerals/logos/UI. Plates blank. Hug/comfort = GAP frozen NO contact EVER. NO sweat/motion/vibration/swoosh/star graphs. EXACTLY 2 arms/person. Refs sequential only, never parallel same-batch. Xun hood DOWN always. Bainian ponytail+mustard hoodie+shoes/socks.
