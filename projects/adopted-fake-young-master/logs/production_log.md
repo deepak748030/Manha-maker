@@ -470,3 +470,4 @@
 - CH196 B1 8/50 (8/10 PASS). HOLD s05 sweater-color, s08 scream-close. Next B2 retries first.
 - CH196 B2 18/50 (10/10 PASS incl s05r+s08r). Next B3 s19-s28.
 - CH196 B3 27/50 (9/10 PASS). HOLD s23 droplet. Next B4 s23r+s29-s37.
+- CH196 B4 37/50 (10/10 PASS incl s23r). Next B5 s38-s47.

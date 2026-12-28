@@ -1729,3 +1729,8 @@ Next B3: s19–s28 face-flip → deadlock → red-eyes demand.
 PASS: s19 cold-flip OTS, s20 refusal detail, s21 smile-freeze wide, s22 ultimatum medium, s24 shout-logic OTS, s25 shake detail, s26 deadlock wide, s27 anguish medium, s28 red-eyes demand close.
 HOLD+removed: s23 (white droplet under left eye).
 Next B4: s23 retry + s29–s37 (instant-agree OTS → cold-smile detail → turn-away wide → Wen wheelchair medium → Xinlan comfort close → window wipe OTS → calm-reveal detail → Xun phone wide → scoff medium).
+
+## CH196 B4 — 37/50 (10/10 PASS)
+Retry fixed: s23 (clean matte skin).
+PASS: s29 instant-agree OTS, s30 cold-smile detail, s31 turn-away wide, s32 wheelchair exterior, s33 comfort close, s34 window-wipe OTS, s35 calm-reveal detail, s36 Xun phone wide, s37 scoff medium.
+Next B5: s38–s47 (phone arc → fire → basin → poke GAP → Bainian excuse).
