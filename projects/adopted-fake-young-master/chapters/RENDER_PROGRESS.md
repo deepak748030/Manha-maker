@@ -1844,3 +1844,8 @@ Next B4: s27-s36.
 PASS: s27, s28, s29, s30, s31, s33, s34, s35, s36.
 HOLD/rm: s32 (Wanqing wrong look: auburn loose hair + green cardigan).
 Next B5: LEAD s32r (emphatic black bun/beige dress) + s37-s45.
+
+## CH199 B5 — 43/50 (8 PASS, 2 HOLD)
+PASS: s32r, s37, s38, s39, s40, s41, s42, s43.
+HOLD/rm: s44 (Wanqing brown hair + 3 booklets), s45 (Bainian cheek droplet).
+Next FINAL: LEAD s44r+s45r + s46-s50 (7 images).

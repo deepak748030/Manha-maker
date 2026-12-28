@@ -495,3 +495,4 @@
 - CH199 B2 16/50 (8 PASS incl s04r+s07r retries; HOLD s11 double mop head, s12 serene). Next B3 retries lead + s19-s26.
 - CH199 B3 26/50 (10/10 clean incl s11r single mop + s12r laugh). Next B4 s27-s36.
 - CH199 B4 35/50 (9 PASS; HOLD s32 wrong-look Wanqing). Next B5 s32r lead + s37-s45.
+- CH199 B5 43/50 (8 PASS incl s32r; HOLD s44r brown-hair/3-booklets, s45r droplet). Next FINAL retries + s46-s50.
