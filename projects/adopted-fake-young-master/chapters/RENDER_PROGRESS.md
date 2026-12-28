@@ -1907,3 +1907,8 @@ Next B2: retries lead + s11-s16.
 PASS: s05, s08, s10, s11, s12, s13, s14, s15, s16.
 HOLD/rm: s06 (pink cheek wash + white dot under eye).
 Next B3: LEAD s06r + s17-s25.
+
+## CH201 B3 — 23/50 (8 PASS, 2 HOLD)
+PASS: s17, s18, s19, s20, s21, s22, s24, s25.
+HOLD/rm: s06r (cheek dot), s23 (pink wash + dot). Xinrou CLOSE faces spawn pink/dot — retry downcast/sideways staging.
+Next B4: LEAD s06r2+s23r + s26-s33.
