@@ -398,3 +398,4 @@
 - CH186 FINAL: s48,s49,s50-fix PASS committed -> 50/50 COMPLETE (s50 v1 held cheek tear-drops, regen clean). Next: CH187 PREP (8novel ?3122312).
 - CH186 FINAL committed -> 50/50 COMPLETE.
 - CH187 PREP: Drive FULL + 8novel ?3122312 verified; map locked (Wushou NEW whisk/grey robe, Wen bandage continues, Xinlan rise s36, blank drawer papers). B1 = s01-s10.
+- CH187 B1 committed -> 10/50 (s01-s10 PASS first-try). Next B2 s11-s20 (Xinlan floor-still enters).

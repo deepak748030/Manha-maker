@@ -1469,3 +1469,6 @@ s48 dizzy close; s49 OTS competitive grin; s50-fix glisten-only clean cheeks (v1
 
 ## CH187 PREP — 0/50 (beat map locked)
 Title "Wushou Aur Su Xun Aakhri Baar Mile!" Drive folder 1ztfMR5xjLsYaj7lSsm_6ZkgUYoUKGmiS; Narration 1m8-TOSh8dIEszdRu3lL1MMooEhBgZszB FULL; BeatSync 1H9HJ3fuBMf2i2Mjxep0Mw1KYqFqhXTfb FULL b01-b50 575s; preprod read; beats json NOT read. 8novel ?3122312 第187章 DIRECT VERIFIED prev ?3122311 next ?3122313, body matches beat-for-beat. NEW: WUSHOU grey-robe bearded elder + whisk (NO anchor, text-lock; pat=GAP). Wen bandage CONTINUES all chapter. Xinlan floor-still -> rises shakily s36. Drawer papers BLANK lock. Xun sofa back-to-camera s46+. Batches: B1 s01-s10, B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo. Full map in checkpoints/latest.md.
+
+## CH187 B1 COMPLETE — s01-s10 PASS (10/50)
+s01 wide barrage-aftermath 3-person GAP; s02 innocent shrug; s03 Wen scream close; s04 OTS back-head; s05 Qingxia decision bare-forehead blank bag; s06 sleeve-roll wide; s07 defiant crossed-arms + bulging-eyes bg; s08 terrified palms-up; s09 OTS thinking; s10 Q2 index-raised. All QA vs map PASS first-try (bandage, hands, parting, dry skin). Next B2 s11-s20.
