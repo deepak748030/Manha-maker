@@ -1747,3 +1747,7 @@ Next: CH197 PREP.
 Drive folder 1FqG5mpmsLZN5jI7_Z_oYt3fu-MBWuF_0; Narration 1Y4UNjSqmOfQOAia7oDYZo4TOl_iqBUkl FULL 7747B; BeatSync 1yNt-qu7WKrhZ20GfUYjNGKceJAoxy8q0 FULL 16256B/50 beats/595s; preprod 1vtzvL1k3aq3MzYvzcPYPGYz4cdSr3QXi FULL; beats json located not read. 8novel ?3122322 VERIFIED 第197章 顏卿對峙，戳破底線！
 Locked map s01–s50 in checkpoints/latest.md: Bainian bargain→Muyan arrives→fire secret→slap GAP-catch→apology→Wanqing summoned→sisters tableau→wolf reveal cliffhanger. GAP staging for hand-reach/slap-catch/back-check/shoulder-press; Muyan modest home outfit; no lighter-flame/numeral/food visuals.
 Next B1: s01–s10.
+
+## CH197 B1 — 10/50 (10/10 PASS)
+PASS: s01–s10 negotiation arc. GAP hand-reaches held, GLISTEN-only, blank screens/surfaces clean.
+Next B2: s11–s20 Muyan arrival → survey → locked-on.

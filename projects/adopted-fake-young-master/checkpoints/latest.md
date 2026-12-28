@@ -1,4 +1,4 @@
-# CH197 B1 NEXT — 0/50 (PREP locked. Drive folder 1FqG5mpmsLZN5jI7_Z_oYt3fu-MBWuF_0; Narration 1Y4UNjSqmOfQOAia7oDYZo4TOl_iqBUkl FULL 7747B; BeatSync 1yNt-qu7WKrhZ20GfUYjNGKceJAoxy8q0 FULL 16256B 50 beats 595s; preprod 1vtzvL1k3aq3MzYvzcPYPGYz4cdSr3QXi FULL; beats json 1WaCH2xBiRQ6TPRec4DBniNX4tu6z-4Nz located NOT read. 8novel ?3122322 VERIFIED 第197章 顏卿對峙，戳破底線！ prev ?3122324→?3122321 next ?3122323. Anchor prefix characters/anchors/ ONLY.)
+# CH197 B2 NEXT — 10/50 (B1 10/10 PASS: s01 negotiation wide, s02 shy-blurt medium, s03 Xun stunned close, s04 cheeky OTS, s05 clasped detail, s06 dumbfounded wide GAP-reach, s07 satisfied GAP medium, s08 watery pleading close GLISTEN, s09 speechless OTS, s10 hands-rub detail GAP. Next B2: s11 Muyan doorway wide, s12 shove-turn medium, s13 scold close, s14 denial OTS, s15 wet-floor detail, s16 survey wide, s17 terrified medium, s18 grimace close, s19 pleading-glance OTS, s20 locked-eyes detail. Anchor prefix characters/anchors/.)
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos).
