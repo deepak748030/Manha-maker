@@ -1830,3 +1830,8 @@ Next B1: s01-s10.
 PASS: s01, s02, s03, s05, s06, s08, s09, s10.
 HOLD/rm: s07 (droplet mark on Bainian cheek). GEN-FAIL: s04 (style-ref path typo in prompt).
 Next B2: LEAD s04r+s07r + s11-s18.
+
+## CH199 B2 — 16/50 (8 PASS, 2 HOLD)
+PASS: s04r, s07r, s13, s14, s15, s16, s17, s18.
+HOLD/rm: s11 (double-headed mop), s12 (expression too serene, no self-mocking laugh).
+Next B3: LEAD s11r+s12r (never double mop end; clear laugh) + s19-s26.
