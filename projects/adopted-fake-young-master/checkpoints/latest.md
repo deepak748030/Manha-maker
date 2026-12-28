@@ -1,29 +1,20 @@
-# CH182 PREP DONE — 0/50 (Batch-1 next: s01-s10)
+# CH182 Batch-2 NEXT — 8/50 PASS (fixes s07+s10 head, then s11-s18 exit/rest room)
 
-Series: NakliWaaris-ACF9C21B9922 | Chapter 182 "Su Qingxia Taaron Se Gir Gayi!" 50/599s (Shuhaige 125415057)
-Drive folder Chapter_182 19oW7dPoUds1eVCY7s6W3HUOK9xGa3SiZ: Narration 12SQ-JU8TMR88B40DMWuA6Wa6hIYMsJvz | BeatSync 17bEniVcytocOlnb6V_-yvB7YEg0OPB5m | preprod 1GbFD4iGc_wonmJyibr3p6BrOk6HRqIcR (beats.json unread). FULL read done. chapters/182/scenes created, empty.
+Committed PASS: s01,s02,s03,s04,s05,s06,s08,s09. Series NakliWaaris-ACF9C21B9922, CH182 50/599s.
 
-## Batch-1 queue s01-s10
-- s01 wide living room trio: parents sofa backs, Wen wheelchair centre bandage beige, LARGE BLANK TV front, speechless stillness (CH181 s50 continuation).
-- s02 medium: Wen calm well-argued featured + Qiming side profile listening GAP (both hands own laps/armrests).
-- s03 close Qiming cannot distinguish truth, grave confused frown, TV glow edge.
-- s04 OTS Xinlan shoulder/back foreground gesturing own-air worried toward Qiming (effect-on-Xiaowen verbal), Qiming profile, blank TV.
-- s05 detail Qiming hand pressing FIRMLY on sofa armrest (decides watch first) + TV blank glow edge.
-- s06 wide press hall tail: Qingxia small at podium plain mic, reporters BACKS foreground raised hands sharp questions verbal, camera tripods blank, blank backdrop.
-- s07 medium: Qingxia at podium resolute "at least spoke my words" (verbal), reporter backs bottom edge.
-- s08 close Qingxia reaction to why-plagiarized question: jaw firm, eyes glisten downcast, mic plain edge.
-- s09 OTS over raised-hand reporter BACK toward Qingxia at podium mid-distance unanswered.
-- s10 detail: reporter raised hand gripping PLAIN mic (NO logo) + blank notebook edge, Qingxia blurred bg at podium.
+## B2 queue (10 gens)
+1. s07-fix medium: Qingxia at FULL plain podium with PLAIN mic visible complete (podium wood body in frame, mic on stand before her), hands flat on podium top, resolute "spoke my words" face, blank backdrop spotlight, reporter backs bottom edge blurred. NO white void crop.
+2. s10-fix detail: raised reporter hand PLAIN mic (no logo) + blank notebook (fade hand margin), bg podium figure MUST be Qingxia: BLACK long hair plain black-white dress at podium blurred, reporter backs midground.
+3. s11 wide exit: Qingxia HEAD-BOWED walking from stage toward side EXIT doorway aisle, reporters BACKS seated both sides watching, cameras blank tripods, spotlight glow, blank backdrop edge.
+4. s12 medium: Qingxia mid-aisle head-bowed silent walking between two rows of reporter BACKS (clear GAP both sides, no contact), hands clasped low own lap-height.
+5. s13 close: Qingxia profile head-bowed leaving, eyes downcast sorrow, plain dress, blurred hall bg + exit light glow edge.
+6. s14 OTS: over reporter back-shoulder foreground toward Qingxia exiting down aisle mid-distance (moral volleys verbal), backs gesturing own-air.
+7. s15 detail: foreground raised reporter hands with PLAIN mics (no logos) + blank notebooks (blurred backs), Qingxia departing silhouette at lit doorway bg.
+8. s16 wide rest room: Qingxia JUST ENTERED doorway left, TWO executives standing fronts right (lead middle-aged FAT man dark suit + second suit man), table with COMPLETELY BLANK contract papers, rest room sofa/chairs blank screen bg, no breath pause tension.
+9. s17 medium two-shot: lead fat exec scolding gesture own-air toward Qingxia, Qingxia facing him GAP listening head slightly bowed, blank papers table edge.
+10. s18 close: lead fat exec furious scolding face (why not rehearsed verbal), jowly middle-aged, sweatless clean skin, solo close blurred rest room bg.
 
-## Later arcs (locked summary)
-- b11-b15 exit: Qingxia head-bowed aisle walk GAP between reporter backs, flash glow halos only, hurrying steps, sorrow.
-- b16-b20 rest room entry no-breath scold: Qingxia just-entered, 2 execs fronts confronting blank contract papers table.
-- b21-b25 eruption point own-air + terminate fist + execs shocked GAP.
-- b26-b29 fat exec cold laugh taunt (verbal figure), Qingxia grabs plain handbag exits doorway past execs GAP, execs watching.
-- b30-b35 parking car interior steering collapse -> windshield knock silhouette -> lifts head -> Muyan through glass -> door open rush out GAP.
-- b36-b40 Muyan GAP comfort proud hands own-air, Qingxia tearful hand own chest; Xun hoodie praise; Bainian praise.
-- b41-b45 arms-spread GAP group; Bainian open-arms expect hug GAP; Qingxia passes her side.
-- b46-b50 Bainian turned surprise, Qingxia GAP-lean to Xun arms open own-air (Xun arms half-raised own-air), Bainian foot-stamp fury stare, final wide.
+## B3 head (locked)
+s19 OTS Qingxia shoulder to execs company-impact scold; s20 detail Qingxia clenched jaw eruption beginning hand flat table blank papers; s21 wide eruption point own-air money-tree speech; s22 terminate declare medium; s23 close court dare; s24 OTS execs shocked faces; s25 fat exec cold-laugh taunt detail (verbal figure only); s26 wide grab PLAIN handbag exit doorway; s27 two-shot exit past execs GAP; s28 close execs knowing smirk (family/reputation verbal). b30+ parking car arc.
 
-## Locked rules CH182
-ALL screens/pages/mic/handbag/plates BLANK NO text/numerals/UI/logos. Embraces ALL GAP frozen NO contact. Crowd BACKS only. Fat-exec figure verbal only. NO sweat/motion/vibration lines. Qingxia plain black-white BLACK hair; Muyan center-part pearl black suit trousers; Xun brown hoodie hood DOWN; Bainian ponytail mustard hoodie beauty mark; Wen bandage wheelchair b01-05. EXACTLY 2 arms/person, NO same-batch refs.
+Locks: ALL surfaces BLANK no text/numerals/logos. Crowd BACKS only. Embracing/contact GAP. NO sweat/motion lines. Qingxia black hair plain dress. Execs max 2 featured fronts rest room. EXACTLY 2 arms/person.
