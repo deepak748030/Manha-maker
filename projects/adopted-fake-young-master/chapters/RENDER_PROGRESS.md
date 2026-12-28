@@ -1891,3 +1891,8 @@ Next CLOSE: s47r+s48r only.
 ## CH200 CLOSE — 50/50 COMPLETE
 PASS: s47r, s48r. CH200 DONE 50/50.
 Chain: PREP 6bdba65 -> B1 8d3768a 10/50 -> B2 d6bfbf3 17/50 -> B3 b50db98 25/50 -> B4 f85e72e 35/50 -> B5 b0f3cc1 45/50 -> FINAL 2c4d07b 48/50 -> CLOSE 50/50.
+
+## CH201 PREP — 0/50
+Drive FULL-read: narration 1JV-ATdGkaEjmUYBIN6DcoK81kyBInJV6 (7945B), BeatSync 1Z-ydEw0tU8O3ZrQOBqVTa5ejR4Jt5DD3 (16276B, 50 beats/604s), preprod 1YHyvBouh6XT1B4m5GzGwBmyBdTR6FITy (4881B). Folder 1s04myEdOxyWCeeAdlqnDoPAaB4DnG4pQ. Beats json 1LYUp_CEv44txyBpv3dH4ZO7vfLGEQSxE located NOT read. Source 8novel ?3122326 per preprod.
+Locked map s01-s50 (narration order): Xinrou door crash/GAP waist-hover -> bewitching-face guilt -> heaven-life scoff -> scarf-off sofa settle + water -> cheek-GAP promise -> hand-to-face GAP plea -> flame-fanning (Badi Behen/Dusri/Xiaxia) -> instant verbal expulsion declaration -> shopping party returns (Muyan/Qingxia/Bainian blank bags) face-to-face cliffhanger.
+Next B1: s01-s10.

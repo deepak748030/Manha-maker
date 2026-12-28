@@ -506,3 +506,4 @@
 - CH200 B5 45/50 (10/10 clean). Next FINAL s46-s50.
 - CH200 FINAL 48/50 (3 PASS s46/s49/s50; HOLD s47r/s48r blush). Next CLOSE retries only.
 - CH200 CLOSE 50/50 COMPLETE (s47r+s48r PASS). CH200 done.
+- CH201 PREP 0/50 (Drive FULL-read; locked map s01-s50 narration order; GAP restages for waist/cheek contacts; scarf s01-s12 only). Next B1 s01-s10.
