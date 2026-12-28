@@ -1597,3 +1597,6 @@ Retries PASS: s01 broom-upright staff GAP; s07 bowed single-head clasped (ghost 
 
 ## CH192 B3 — 24/50 (8/8 PASS)
 s17-retry: Wanqing pointing GAP instruct, Bainian stunned hover over plain pile, plain lamp. s18 Bainian puffed-cheek sulky crossed arms (no vein/glyph). s19 OTS back-head ponytail fg -> Qingxia bare-forehead center-part refusal crossed arms. s20 Xun solo stacking own dishes resigned. s21 wide Muyan dark-hair + Xun stacking, Wanqing doorway apologetic palm. s22 Wanqing furrowed scold point GAP vs Bainian idle shrug. s23 Muyan exploding point GAP, Bainian flinch edge. s24 OTS Muyan back-head fg -> Bainian pitiful palms up. Next B4 s25-s34.
+
+## CH192 B4 — 34/50 (10/10 PASS)
+s25 Bainian muttering pout fidgets own hoodie strings, Muyan stern edge. s26 wide neat tea table + cushions + folded tofu blanket single pose. s27 Bainian sullen slow eat fg, Muyan+Qingxia calm bg. s28 realization narrowed eyes, chopsticks mid-air GAP. s29 OTS Bainian back-head -> Xun waist-up enjoying unaware. s30 profile teeth-grit glare, fist clenched own lap. s31 wide standoff across full table, Xun baffled chopsticks frozen. s32 defiant chin-up vs Xun blank palms-up (no glyphs). s33 empty night corridor plain doors. s34 Xun sitting up in bed waist-up troubled under dim lamp, no clock. Next B5 s35-s44.
