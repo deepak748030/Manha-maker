@@ -476,3 +476,4 @@
 - CH197 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122322 verified, beats json not read. Next B1 s01-s10.
 - CH197 B1 10/50 (10/10 PASS). Next B2 s11-s20.
 - CH197 B2 17/50 (7/10 PASS; HOLD s12 droplet, s14 droplet, s17 embers). Next B3 retries lead + s21-s27.
+- CH197 B3 24/50 (retries recovered; HOLD s22 sleeve, s26 contact/hair). Next B4 retries lead + s27-s33.

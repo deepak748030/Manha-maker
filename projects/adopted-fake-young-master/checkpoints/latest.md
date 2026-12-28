@@ -1,4 +1,4 @@
-# CH197 B3 NEXT — 17/50 (B1 10/10 PASS; B2 7/10 PASS s11 doorway wide, s13 scold close, s15 wet-floor detail, s16 survey wide, s18 grimace face-rub close, s19 OTS call, s20 locked-eyes detail. HOLDs rm: s12 droplet+contact-ambig, s14 eye droplet, s17 ember-glow floor. B3 LEAD retries s12r s14r s17r then s21-s27. Muyan outfit mainly beige-cream modest long-sleeve in B2 PASS frames — retries specify cream-beige. Anchor prefix characters/anchors/.)
+# CH197 B4 NEXT — 24/50 (B3: retries s12r shove-GAP s14r denial OTS s17r terrified PASS; s21 frozen wide s23 hero close s24 GAP-catch detail s25 forgive OTS PASS. HOLDs rm: s22 sleeve-mid-forearm, s26 hands-press-shoulders + bob hair. s27 awed close deferred. B4 LEAD retries s22r2 s26r + s27 awed close + s28 apology hover + s29 amnesty medium + s30 worry detail. Muyan: cream-beige modest long-sleeve FULL to wrists, long dark hair. Anchor prefix characters/anchors/.)
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos).

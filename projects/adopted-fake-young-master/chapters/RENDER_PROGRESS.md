@@ -1756,3 +1756,8 @@ Next B2: s11–s20 Muyan arrival → survey → locked-on.
 PASS: s11, s13, s15, s16, s18, s19, s20.
 HOLD/rm: s12 (Xun cheek droplet, palm contact ambiguous), s14 (droplet under Bainian eye), s17 (glowing ember spots on floor).
 Next B3: LEAD retries s12r/s14r/s17r + s21–s27.
+
+## CH197 B3 — 24/50 (7 PASS incl 3 retries)
+PASS: s12r, s14r, s17r, s21, s23, s24, s25.
+HOLD/rm: s22r (raised sleeve mid-forearm), s26 (hands press shoulders + short bob hair). s27 deferred (10-gen cap).
+Next B4: LEAD s22r2 + s26r + s27 + s28–s33.
