@@ -1564,3 +1564,6 @@ s49 medium two-shot Antai+Tengfei grave + elder topknot partial bottom (s37-safe
 
 ## CH191 PREP — 0/50
 Title "Aaj Raat Main Tumhara Intezaar Karungi!" 605s. Drive FULL-read (Narration 8089B, BeatSync 17782B, preprod). 8novel ?3122316 VERIFIED. Map locked in checkpoints/latest.md: A entryway stockings-box gag b01-21 → B sofa gaosi-cake+tussle GAP b22-50. Box PLAIN BLANK override; tussle/lean frozen GAP. Next B1 s01-s10.
+
+## CH191 B1-partial — 7/10 PASS (7/50)
+PASS s01 doorway bags GAP; s02 Muyan pile helpless+Xun shrug; s04 OTS blank box found; s05 detail box+nervous Xun; s06 forced grin clasped; s07 explaining palm; s08 Muyan moved cradling box. HOLD: s03 Xun black T-SHIRT not hoodie; s09 blue JEANS legs; s10 Muyan wrong older short-hair face + sweat drop on Xun cheek sliver. Retries in B2.
