@@ -1271,3 +1271,8 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 ### CH180 FINAL — 5/5 PASS (2026-12-22) → CH180 COMPLETE 50/50 🎉
 - PASS s42-fix2 (warm rest room bg fixed, hand-own-chest shock); s44-fix2 (plain blouse no stripes, rejection fist); s48 resolute steps to doorway + Mei watching; s49 doorway backward-glance sleeve-grip; s50 aftermath wide empty chair + blank pages + departing silhouette.
 - CH180 "Su Qingxia Raaste Ke Aakhir Mein!" 50/710s COMPLETE.
+
+### CH180 RE-AUDIT (user-directed full check, 2026-12-22) — 49/50 PASS + s33-fix PASS = 50/50 CLEAN
+- Full re-read of all 50 scenes vs locks (blank screens/pages/phones, hoodie/black-hair/grey-bun locks, no motion/sweat glyphs, GAP handover, tears only). 49 PASS as committed.
+- One defect found: s33 edge Mei young/short-hair drift + sofa seat -> regenerated SOLO redesign (Qingxia chair horror close, Mei absent, warm rest room blank screen) PASS, committed.
+- CH180 now verified clean 50/50. Cleared to proceed to CH181.
