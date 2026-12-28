@@ -1624,3 +1624,9 @@ PASS: s29 OTS over Xun back-head → Muyan sentimental vulnerable confession abo
 HOLD (removed): s27+s28+s31+s32 bare-shoulder skin visible above quilt (modesty lock). s36 bare shoulders/chest prominent + arm-flung gesture missing (hands clutching quilt instead) + Xun hands clasped/merged.
 Retry wording next batch: quilt pulled HIGH fully covering shoulders and chest to collarbone, NO bare shoulder skin anywhere, only head above quilt; s36 arm flung into own air single frozen pose, his two hands separate on own blanket.
 Next B5: retries s27,s28,s31,s32,s36 + new s37-s41 (10 gens).
+
+## CH193 B5-partial — 34/50 (3 PASS, 6 HOLD, 1 gen-fail)
+PASS: s38 close bitter laugh pained rejection, glisten eyes dry cheeks, quilt high. s39 OTS over Muyan back-head → Xun downcast guilty listening, sleepwear tee, pillow gap. s40 detail self-blame fear unease close, hands clutching quilt edge.
+HOLD (removed): s27r small bare-shoulder patch; s28r bare-shoulder patch bottom-left; s31r bare shoulders both sides; s32r XUN SHIRTLESS bare chest (canon fail); s36r arm-flung gesture NOW present + his hands separate, but bare shoulder/chest prominent; s41 small bare-shoulder patch + head-tilt weak. s37 generation FAILED → retry next batch softer/shorter.
+B6 retry v3 wording locks: hair strands FORWARD over shoulders in front of quilt edge covering shoulder line; s36 FULL SLEEVE on flung arm shoulder-to-wrist; s32 Xun grey crew-neck tee emphatic NOT shirtless; s41 clear sideways head-tilt single pose.
+Next B6: retries s27,s28,s31,s32,s36,s41 + s37 retry + new s42,s43,s44 (10 gens). Then FINAL s45-s50 + leftover holds → 50/50 CLOSE.
