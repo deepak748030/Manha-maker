@@ -1878,3 +1878,7 @@ Next B4: LEAD s25r+s27r + s28-s35.
 ## CH200 B4 — 35/50 (10/10 PASS clean)
 PASS: s25r, s27r, s28, s29, s30, s31, s32, s33, s34, s35. No HOLDs.
 Next B5: s36-s45 (placating hands, impatient breakfast order, cold-heart close, work-begins wide, clothes-move wide, Wanqing glare, Qingxia idle, chores montage, tea-escape attempt, OTS order).
+
+## CH200 B5 — 45/50 (10/10 PASS clean)
+PASS: s36, s37, s38, s39, s40, s41, s42, s43, s44, s45. No HOLDs.
+Next FINAL: s46-s50 (5 scenes incl reward + cliffhanger).
