@@ -1,11 +1,15 @@
-# CH186 FINAL NEXT — 47/50 PASS (s48, s49, s50)
+# CH186 COMPLETE 50/50 — next: CH187 PREP
 
-Committed PASS: s01-s47 all (47). No holds.
+CH186 "Hamesha Poochhta Hai Kaho Ya Na Kaho, Toh Poochho Toh Sahi!" COMPLETE 50/50. Commits: PREP fca0408; B1 3a87162 (9/50, s06 blocked); B2 f33efd2 (18/50); B3 70c46cd (27/50, s21 bangs held); B4 89081f4 (37/50); B5 23efe06 (47/50); FINAL s48-s50 (this commit).
 
-## FINAL queue (3 gens)
-1. s48 close: Wen eyes rolling unfocused dizzy, mouth HARD SHUT clamped, bandage thick wraps, hands limp on own armrests, groggy still. 1 person close (+ wheelchair top edge).
-2. s49 OTS over Wen bandaged back-head fg (thick white wraps from behind, beige shoulder) -> Xun competitive grin, palm GAP raised beside OWN shoulder "memory restoration" declaring face. 2.
-3. s50 detail FINAL: Wen crying-complaint close — eyes wet GLISTEN only, cheeks COMPLETELY clean dry NO trails NO drops, mouth open pleading upward; Xun palm edge GAP paused in own air, innocent confused brow-raise ('didn't I ask?') partial edge. NO text/glyphs/SFX. Cliffhanger END.
+## CH187 PREP (next step)
+1. Drive Chapter_187: Narration + BeatSync FULL (+ preprod read; beats json skip). search_files FLAT params; read_file_text staged max_chars if display-truncated (middle b-range may need 2 reads: smaller max returns head only — narration FULL is authoritative).
+2. 8novel verify DIRECT: expected `https://www.8novel.com/read/32404/?3122312` (CH186 was ?3122311, prev ?3122310). Confirm title/body match.
+3. mkdir chapters/187/scenes; locked beat map b01-b50 into this checkpoint (B1-next) + RENDER_PROGRESS PREP section; commit PREP + push + ls-remote verify; ask_user B1 (recommended first).
 
-## Canon locks
-Palms/fists beside Xun OWN shoulder in own air; GAP no contact. WEN WHITE BANDAGE thick wraps END. Tears GLISTEN eyes ONLY s50 (no trails/drops emphatic). NO sweat ANYWHERE emphatic. NO text/SFX-lettering. Qingxia n/a FINAL except none. XUN spiky mole dark-brown hoodie hood DOWN. After FINAL commit: CH186 COMPLETE 50/50; checkpoint -> CH187 PREP next (Drive Chapter_187 + 8novel ?3122312 verify).
+## Universal locks (carry forward — ALL proven)
+ALL text surfaces BLANK; NO text/letters/numerals/bubbles/SFX-lettering/signs/UI anywhere ("Pa" NEVER). Single unified full-bleed 16:9 frame, layered-depth blank-surface backgrounds. Cups/bowls/glasses NO steam emphatic. CONTACT=GAP frozen ALWAYS; moderation-safe framing for any raised palm/fist: beside character's OWN shoulder in own air, halted stop-gesture, NEVER face-directed strike/lunge language in prompts (s06 block lesson). NO faceless fronts (fg REAL back-of-head hair). NO sweat drops/beads ANYWHERE emphatic every prompt. Tears = wet GLISTEN inside eyes ONLY, bone-dry cheeks, NO trails/drops (s50v1 lesson). NO sigh puffs/vibration/motion-blur/speed-lines/vein glyphs/spiral symbols. Exactly 2 arms/2 hands per person, count in QA. Qingxia CENTER-PART BARE forehead NO BANGS emphatic (s21 lesson). Wen bandage: check story continuity at PREP (was ON in CH186 s21→end; keep/remove per CH187 text). ≤10 gens/turn incl FAILED/blocked attempts count; transient fail retry same prompt OK; QA read_file EVERY scene + audit vs locked map before PASS; defective rm -> fix next batch/FINAL (same-turn regen allowed when gens remain). git add -f jpgs; verify HEAD vs ls-remote before gen; session.py record repo-root key-then---note.
+
+## Character locks + anchors
+XUN spiky black + mole left cheek, DARK BROWN HOODIE hood DOWN + black trousers. MUYAN long loose black CENTER-PART NEVER ponytail incl fg back-heads, pearl stud only, blazer+BLACK TROUSERS day / dark sleepwear night. QINGXIA plain SOLID white/black NO blazer/jewelry/pattern, JET-BLACK straight CENTER-PART NO bangs, exactly 2 hands; blank handbag when prompted. BAINIAN chestnut-auburn HIGH PONYTAIL+bangs beauty mark below LEFT eye mustard. WANQING copper wavy+bangs sage. WEN ash-blond beige blazer knotted tie wheelchair (+white head bandage while story says). QIMING silver swept + white moustache/goatee + charcoal vest. XINLAN auburn curls + pearls + pink cardigan. MEI text-lock only NEVER anchor/ref. Wushou=wushou_daoshi no anchor. Gu Qingyu lock chapters/155/scenes/ch155_s33.jpg.
+Anchors (projects/adopted-fake-young-master/characters/anchors/): su_xun/v01/front.png; su_qingxia/v01/close.png; su_muyan/v01/close.png; su_qiming/v01/close.png; qin_xinlan/v01/close.png; su_wen/v01/mirror.png; su_bainian/v01/close.png; su_wanqing/v01/close.png; style_anchor_ch136_s44.jpg.
