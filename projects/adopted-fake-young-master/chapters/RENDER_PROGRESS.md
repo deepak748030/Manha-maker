@@ -1615,3 +1615,6 @@ PASS: s04 OTS drape garment GAP (her back-view, garment held between hands); s05
 
 ## CH193 B2 — 16/50 (10/10 PASS)
 Retries fixed: s01 wide cover-face turned away; s02 laughing hand GAP before his hands; s03 close cover-eyes + full-sleeve modest partial; s10 standing blurt hand-chop, Muyan partial bone-dry. New: s11 wide low-roar confrontation; s12 pleading palms vs offended glare (both seated bed); s13 garment frozen mid-air GAP no blur; s14 OTS finger-point accusations; s15 I-didnt defensive hands-up; s16 wide pointing bath-accusation vs startled. Next B3 s17-s26.
+
+## CH193 B3 — 26/50 (10/10 PASS)
+s17 brow-raised defense gesturing vs Muyan crossed-arms glare. s18 angry snap close + placating GAP hands edge. s19 OTS palms-down calming. s20 solemn listen-oath hands raised, skeptical partial. s21 wide settling: legs dress-covered on bed, his hands GAP beneath ankles, quilt edge gripped. s22 headboard rigid silence, pillow+gap, her head/shoulders above quilt. s23 softening troubled glisten-only (no puff/drops). s24 OTS quilt-edge tug higher, understanding speech. s25 indignant interrupt above quilt, startled partial. s26 wide helpless slumped vs sideways glare. Next B4 s27-s36.
