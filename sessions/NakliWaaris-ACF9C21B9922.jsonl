@@ -627,3 +627,4 @@
 {"parent": "90223988fd5e3c0cfbb29c300975de7721c2dda0", "note": "CH202 B2 16/50 9 PASS; HOLD s13r rm'd (wall sconces). Next B3: s13r lead + s18-s26.", "staged": {}}
 {"parent": "e79eec71537fc692a57ba20485443b0055760d85", "note": "CH202 B3 25/50 9 PASS; HOLD s26r rm'd (Xinrou childlike scale). Next B4: s26r lead + s27-s35.", "staged": {}}
 {"parent": "73d8a593252b9f64f08b151eeb1c953e7eaf35a2", "note": "CH202 B4 32/50 7 PASS; HOLD s27r+s34r+s35r rm'd. Next B5: retries lead + s36-s42.", "staged": {}}
+{"parent": "f9d36e96c5d7b8b3541bbc6fd01eaa8001925396", "note": "CH202 B5 38/50 6 PASS; HOLD s38r-s41r rm'd. Next FINAL: retries lead + s43-s48.", "staged": {}}

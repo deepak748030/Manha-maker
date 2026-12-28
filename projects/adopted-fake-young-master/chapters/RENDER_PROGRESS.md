@@ -1957,3 +1957,8 @@ Next B4: LEAD s26r (adult-scale emphatic) + s27-s35.
 PASS: s26r, s28, s29, s30, s31, s32, s33.
 HOLD/rm: s27 (pink cheek), s34 (pink cheek wash), s35 (shoulder CONTACT — hover GAP failed).
 Next B5: LEAD s27r+s34r+s35r + s36-s42.
+
+## CH202 B5 — 38/50 (6 PASS, 4 HOLD)
+PASS: s27r, s34r, s35r, s36, s37, s42.
+HOLD/rm: s38 (lamp swirls/shelf), s39 (cheek dot), s40 (cheek dot), s41 (Wanqing specks).
+Next FINAL: LEAD s38r+s39r+s40r+s41r + s43-s48.
