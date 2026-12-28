@@ -2043,3 +2043,8 @@ CH204 COMPLETE 50/50. Next CH205 PREP.
 
 ## CH205 PREP — 0/50
 Drive folder Chapter_205 (1H8xx0_w-39YQuKPxKfYx15ZoYhRo44iL): narration 1F9KCsQkO9uofxoIONjK3JVEJCCHldzCX (7640B), BeatSync 1wHqeGX4aX1G8ZeJwqZ-eL_ZcnkNTuFV7 (15492B, 50/589s, Zehreeli Aurat!), preprod 1qdfkzjoakJSt1k3U3ogXHjvBj4GIb0zJ (5715B), beats json 1cNvJAXYEAVjDGPjmNFOFSgdQEvlHC4-C (132363B, located NOT read). Source https://www.8novel.com/read/32404/?3122330. Same-night continuation: allergy-rash discovery, pharmacy run, sanitized ointment GAP farce, obsessive smile cliffhanger. Locked map in checkpoints/latest.md.
+
+## CH205 B1 — 9/50 (9 PASS, 1 BLOCKED)
+PASS: s01, s02, s03, s04, s06, s07, s08, s09, s10.
+BLOCKED: s05 (moderation, not saved) — s05r softened leads B2.
+Next B2: s05r + s11-s19.
