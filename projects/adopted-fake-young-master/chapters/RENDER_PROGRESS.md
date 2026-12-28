@@ -1434,3 +1434,9 @@ HELD: none. FINAL next: s50 solo shattered-pane close-up + trio shocked profiles
 
 ## CH185 FINAL — 1/1 PASS (50/50 COMPLETE)
 s50 solo: shattered pane close-up spiderweb cracks PANE ONLY no flying shards + trio shocked profiles small bottom edge (Qiming silver goatee vest / Xinlan auburn pearls pink / Wen ash-blond beige blazer wheelchair), skin dry, NO text/glyphs. CH185 COMPLETE 50/50.
+
+## CH185 COMPLETE — FINAL s50 1/1 PASS (50/50)
+s50 solo: shattered pane spiderweb cracks PANE ONLY no flying shards + trio shocked profiles small bottom edge, skin dry, no text. CH185 COMPLETE.
+
+## CH186 PREP — 0/50 (beat map locked)
+Title "Hamesha Poochhta Hai Kaho Ya Na Kaho, Toh Poochho Toh Sahi!" Drive folder 1i3DbjArJsP_lVh3_UWnIcYmHWw1_9k99; Narration 1GJFTmSXwh2HHX9XH-2jAIDalWA5-y1w3 FULL; BeatSync 1eOcGkwz3cYlM3MgSSkFLdRg6T3INa8yf FULL b01-b50 660s; preprod read; beats json NOT read. 8novel ?3122311 第186章 DIRECT VERIFIED prev ?3122309-series (?3122310 CH185) next ?3122312, body matches beat-for-beat. New locks: WEN WHITE HEAD BANDAGE b21->end; ALL slaps/push/punch = frozen GAP palms SHORT no contact/no SFX lettering; shards STATIC floor b01-b05; Qingxia BLANK handbag b11-b13; Wen faint slumped still; Xinlan floor lying still side; tears glisten-only b46-b50. Batches: B1 s01-s10, B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo. Full map in checkpoints/latest.md.
