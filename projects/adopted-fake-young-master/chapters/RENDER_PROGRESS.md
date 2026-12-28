@@ -1761,3 +1761,7 @@ Next B3: LEAD retries s12r/s14r/s17r + s21–s27.
 PASS: s12r, s14r, s17r, s21, s23, s24, s25.
 HOLD/rm: s22r (raised sleeve mid-forearm), s26 (hands press shoulders + short bob hair). s27 deferred (10-gen cap).
 Next B4: LEAD s22r2 + s26r + s27 + s28–s33.
+
+## CH197 B4 — 33/50 (9/9 PASS)
+PASS: s22r2, s26r, s27, s28, s29, s30, s31, s32, s33. No holds pending.
+Next B5: s34–s43. FINAL: s44–s50 + retries.

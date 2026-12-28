@@ -1,4 +1,4 @@
-# CH197 B4 NEXT — 24/50 (B3: retries s12r shove-GAP s14r denial OTS s17r terrified PASS; s21 frozen wide s23 hero close s24 GAP-catch detail s25 forgive OTS PASS. HOLDs rm: s22 sleeve-mid-forearm, s26 hands-press-shoulders + bob hair. s27 awed close deferred. B4 LEAD retries s22r2 s26r + s27 awed close + s28 apology hover + s29 amnesty medium + s30 worry detail. Muyan: cream-beige modest long-sleeve FULL to wrists, long dark hair. Anchor prefix characters/anchors/.)
+# CH197 B5 NEXT — 33/50 (B4 9/9 PASS: s22r2 raised-hand GAP full-sleeves, s26r back-check hover-GAP, s27 awed close (softer retry after decline), s28 apology hover, s29 amnesty, s30 worry hands detail, s31 relief close, s32 ordering wide, s33 call-out OTS. NO holds pending. B5: s34-s43. FINAL: s44-s50 + retries. Muyan cream-beige modest FULL sleeves to wrists + long dark hair. Anchor prefix characters/anchors/.)
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos).

@@ -585,3 +585,4 @@
 {"parent": "a1829b020ce818b0d5e324cde7933ddad8e37679", "note": "CH197 B1 10/50 10/10 PASS: s01-s10 bargain negotiation, GAP reaches held. Next B2 s11-s20 Muyan arrival.", "staged": {}}
 {"parent": "4a7ab1c4f6f1474761e71fd5e98c28daba0d5277", "note": "CH197 B2 17/50: 7 PASS, HOLD s12/s14 droplets + s17 embers rm'd. Next B3: retries s12r s14r s17r lead + s21-s27 (slap GAP-catch arc).", "staged": {}}
 {"parent": "a08edde8d374ae0ff9e217c853128586f4e2870c", "note": "CH197 B3 24/50: s12r/s14r/s17r retries PASS + s21/s23/s24/s25 PASS; HOLD s22r sleeve, s26 contact+hair rm'd. Next B4: s22r2 s26r s27 + s28-s33.", "staged": {}}
+{"parent": "f8f9965872da5f4d6509c622d5f78bac28345dbf", "note": "CH197 B4 33/50 9/9 PASS: retries s22r2/s26r fixed + s27-s33 new all PASS. Next B5 s34-s43.", "staged": {}}
