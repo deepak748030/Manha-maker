@@ -2122,3 +2122,7 @@ Next B4: s26r + s30-s38.
 PASS: s26r, s30, s31, s32, s34, s35, s37, s38.
 HOLD/rm: s33 (bare forearms/short sleeves), s36 (light sneakers).
 Next FINAL: s33r + s36r + s39-s46.
+
+## CH207 FINAL — 46/50 (10 PASS, 0 HOLD)
+PASS: s33r, s36r, s39, s40, s41, s42, s43, s44, s45, s46.
+Next CLOSE: s47-s50.
