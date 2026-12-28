@@ -2077,3 +2077,8 @@ Drive folder Chapter_206 (1yk2vlyqOJOlSaVXx3ZQV4VV2xpQCGO12): narration 1fFQcUdR
 PASS: s01, s02, s03, s05, s06, s07, s08, s09.
 HOLD/rm: s04 (Bainian pink cheek blush), s10 (horizontal panel-split line).
 Next B2: s04r + s10r + s11-s18.
+
+## CH206 B2 — 17/50 (9 PASS, 1 HOLD)
+PASS: s04r, s11, s12, s13, s14, s15, s16, s17, s18.
+HOLD/rm: s10r (sofa line slices frame) — s10r2 hands-only leads B3.
+Next B3: s10r2 + s19-s27.
