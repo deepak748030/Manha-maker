@@ -1917,3 +1917,8 @@ Next B4: LEAD s06r2+s23r + s26-s33.
 PASS: s06r2 (downcast retry FIXED), s26, s27, s29, s30, s31, s32.
 HOLD/rm: s23r, s28, s33 — cheek glisten dot under eye on eye-level Xinrou closes (recurring). Downcast profile staging is the proven fix.
 Next B5: LEAD s23r2+s28r+s33r (downcast) + s34-s40. Then FINAL s41-s50.
+
+## CH201 B5 — 37/50 (7 PASS, 3 HOLD)
+PASS: s28r, s33r (downcast retries fixed), s34, s35, s36, s38, s39.
+HOLD/rm: s23r2 (cheek dot 3rd fail — FINAL retry medium side-profile), s37 (pink cheek — profile rant retry), s40 (cheek dot — full side-profile retry).
+Next FINAL: LEAD s23r3+s37r+s40r + s41-s47. Then CLOSE s48-s50.
