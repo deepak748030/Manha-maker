@@ -1549,3 +1549,6 @@ s11-retry EXACTLY SIX calm guards row doorway PASS; s14-retry leader questioning
 
 ## CH190 B4 — 9 PASS (31/50); s27 HOLD
 s19-retry carriers standing-still doorway board PASS; s24 OTS worried pair; s25 realizing detail; s26 Xinlan rising wide; s28 Xinlan shocked close; s29 OTS shrug palms GAP; s30 presenting palms detail; s31 double-palm GAP freeze wide (palms metres from recoil scream) PASS; s32 single-palm GAP medium PASS. HOLD s27 (blue jeans bottom edge — waist-up instruction ignored again, frame extended to hips) -> retry fg-close-chest-crop pattern (s22 success). Next B5: s27-retry + s33-s41 (scream OTS/shrug + basement arrival set).
+
+## CH190 B5-partial — 7 PASS (38/50); s36/s39/s41 HOLD
+s27-retry fg-close chest-crop PASS (no trousers surface); s33 scream close PASS; s34 OTS recoil PASS; s35 shrug palms detail PASS; s37 basement Antai+Tengfei serious + elder partial bottom PASS; s38 pale consternation close PASS; s40 Antai scolding finger GAP PASS. BLOCKED s36/s39/s41 (basement wide scenes with full elder lying + wushou ref) -> retries with elder-on-plain-MAT wording, style-ref only, elder text-only. Next B6: 3 retries + s42-s48, then FINAL2 s49+s50.
