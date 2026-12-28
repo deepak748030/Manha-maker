@@ -1,4 +1,4 @@
-# CH197 FINAL NEXT — 40/50 (B5 PASS: s36 Wanqing calm close, s37 summation wide, s38 mop-return medium, s39 mopping, s40 shoulder-press hover-GAP detail, s41 seated rigid tableau, s42 Bainian confused mumble close. HOLDs rm: s34r (Wanqing navy+bob, switch glyph, Bainian shorts), s35 (Xun beige jacket outfit break). FINAL LEAD retries s34r2 s35r + s43 jaw close + s44-s50 (Wanqing question, wolf cliffhanger, mopping confused detail end). Wanqing lock: neat dark hair pulled back low bun, plain beige modest full-sleeve dress. Xun grey tee ONLY. Anchor prefix characters/anchors/.)
+# CH197 CLOSE-RETRY NEXT — 48/50 (FINAL PASS: s34r2 entrance wide, s35r Wanqing emerges grey-tee Xun, s43 jaw-tight close, s44 question medium, s45 stammer close, s46 tableau wide, s48 stunned close, s50 confused mopping detail. HOLDs rm: s47 droplet on Muyan cheek, s49 duplicate mop. ONLY s47r + s49r remain for 50/50 CLOSE. Wanqing: low bun + beige modest dress. Anchor prefix characters/anchors/.)
 
 ## UNIVERSAL LOCKS (every gen)
 - 16:9 widescreen full-bleed single frame; NO text/letters/numerals/bubbles/SFX/signs/UI anywhere; ALL surfaces blank (empty frames only, NO portrait photos).

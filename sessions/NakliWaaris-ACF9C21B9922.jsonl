@@ -587,3 +587,4 @@
 {"parent": "a08edde8d374ae0ff9e217c853128586f4e2870c", "note": "CH197 B3 24/50: s12r/s14r/s17r retries PASS + s21/s23/s24/s25 PASS; HOLD s22r sleeve, s26 contact+hair rm'd. Next B4: s22r2 s26r s27 + s28-s33.", "staged": {}}
 {"parent": "f8f9965872da5f4d6509c622d5f78bac28345dbf", "note": "CH197 B4 33/50 9/9 PASS: retries s22r2/s26r fixed + s27-s33 new all PASS. Next B5 s34-s43.", "staged": {}}
 {"parent": "e05430c0f788b84c26343a1328dc7239cfd83ca1", "note": "CH197 B5 40/50 7 PASS s36-s42; HOLD s34r/s35 rm'd. Next FINAL: retries lead + s43-s50 close.", "staged": {}}
+{"parent": "168a25231875b04119718afe49c20c2e18946186", "note": "CH197 FINAL 48/50: 8 PASS incl retries s34r2/s35r; HOLD s47 droplet, s49 double-mop rm'd. Next turn s47r+s49r CLOSE 50/50.", "staged": {}}
