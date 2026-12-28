@@ -2096,3 +2096,7 @@ Next FINAL: s35r + s38-s46.
 PASS: s35r, s38, s39, s40, s41, s43, s44, s45, s46.
 HOLD/rm: s42 (wrong Wanqing figure: loose brown hair, star earring, blush).
 Next CLOSE: s42r + s47-s50.
+
+## CH206 CLOSE — 50/50 COMPLETE (5 PASS, 0 HOLD)
+PASS: s42r (Wanqing bun-fixed struggle two-shot), s47 (refusal turn), s48 (urgent-call profile), s49 (rising turnaway OTS messy table), s50 (doorway tears detail rim/glisten only).
+CH206 COMPLETE 50/50. Next CH207 PREP.
