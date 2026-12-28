@@ -1618,3 +1618,9 @@ Retries fixed: s01 wide cover-face turned away; s02 laughing hand GAP before his
 
 ## CH193 B3 — 26/50 (10/10 PASS)
 s17 brow-raised defense gesturing vs Muyan crossed-arms glare. s18 angry snap close + placating GAP hands edge. s19 OTS palms-down calming. s20 solemn listen-oath hands raised, skeptical partial. s21 wide settling: legs dress-covered on bed, his hands GAP beneath ankles, quilt edge gripped. s22 headboard rigid silence, pillow+gap, her head/shoulders above quilt. s23 softening troubled glisten-only (no puff/drops). s24 OTS quilt-edge tug higher, understanding speech. s25 indignant interrupt above quilt, startled partial. s26 wide helpless slumped vs sideways glare. Next B4 s27-s36.
+
+## CH193 B4-partial — 31/50 (5/10 PASS)
+PASS: s29 OTS over Xun back-head → Muyan sentimental vulnerable confession above quilt, hands gripping quilt top. s30 detail craving-answer anxious hopeful close, both hands clutching quilt edge. s33 close Xun long-silence troubled face, Muyan waiting partial profile edge. s34 OTS glisten-only souring heartache, bone-dry cheeks. s35 detail hand raised GAP stopping short before her face NEVER touches, bitter broken smile glistening.
+HOLD (removed): s27+s28+s31+s32 bare-shoulder skin visible above quilt (modesty lock). s36 bare shoulders/chest prominent + arm-flung gesture missing (hands clutching quilt instead) + Xun hands clasped/merged.
+Retry wording next batch: quilt pulled HIGH fully covering shoulders and chest to collarbone, NO bare shoulder skin anywhere, only head above quilt; s36 arm flung into own air single frozen pose, his two hands separate on own blanket.
+Next B5: retries s27,s28,s31,s32,s36 + new s37-s41 (10 gens).

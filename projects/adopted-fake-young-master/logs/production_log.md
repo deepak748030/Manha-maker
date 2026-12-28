@@ -447,3 +447,4 @@
 - CH193 B1-partial 6/50 (s01/s02 failed, s03 shoulder, s10 tear HOLDs). Next B2: 4 retries + s11-s16.
 - CH193 B2 16/50 (10/10 PASS, all retries fixed). Next B3 s17-s26.
 - CH193 B3 26/50 (10/10 PASS). Next B4 s27-s36.
+- CH193 B4-partial 31/50 (5/10 PASS: s29,s30,s33,s34,s35; HOLD s27/s28/s31/s32 bare-shoulder modesty, s36 bare shoulders+missing gesture). Next B5: 5 retries quilt-high-cover wording + s37-s41.
