@@ -615,3 +615,4 @@
 {"parent": "b0f3cc1b7c85e8688b87d78d05955b2c9705ce19", "note": "CH200 FINAL 48/50 3 PASS; HOLD s47r blush + s48r blush/earring rm'd. Next CLOSE: 2 retries only.", "staged": {}}
 {"parent": "2c4d07b7a3f67090bdf820203c7ececb3cc9dcdc", "note": "CH200 CLOSE 50/50 COMPLETE; s47r+s48r PASS. CH200 done, CH151-200 complete.", "staged": {}}
 {"parent": "40eca2f9d05b0928ce4a868db1dbba7c7123c5e6", "note": "CH201 PREP 0/50; Drive FULL-read done, locked map in checkpoint. Next B1 s01-s10.", "staged": {}}
+{"parent": "7862fd174f8f4c28faddede6616ee9361a9335d3", "note": "CH201 B1 6/50 partial PASS s01/s02/s03/s04r/s07/s09; s05/s06/s08 gen-fail + s10r lead B2 with s11-s16.", "staged": {}}

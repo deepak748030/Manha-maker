@@ -1896,3 +1896,9 @@ Chain: PREP 6bdba65 -> B1 8d3768a 10/50 -> B2 d6bfbf3 17/50 -> B3 b50db98 25/50 
 Drive FULL-read: narration 1JV-ATdGkaEjmUYBIN6DcoK81kyBInJV6 (7945B), BeatSync 1Z-ydEw0tU8O3ZrQOBqVTa5ejR4Jt5DD3 (16276B, 50 beats/604s), preprod 1YHyvBouh6XT1B4m5GzGwBmyBdTR6FITy (4881B). Folder 1s04myEdOxyWCeeAdlqnDoPAaB4DnG4pQ. Beats json 1LYUp_CEv44txyBpv3dH4ZO7vfLGEQSxE located NOT read. Source 8novel ?3122326 per preprod.
 Locked map s01-s50 (narration order): Xinrou door crash/GAP waist-hover -> bewitching-face guilt -> heaven-life scoff -> scarf-off sofa settle + water -> cheek-GAP promise -> hand-to-face GAP plea -> flame-fanning (Badi Behen/Dusri/Xiaxia) -> instant verbal expulsion declaration -> shopping party returns (Muyan/Qingxia/Bainian blank bags) face-to-face cliffhanger.
 Next B1: s01-s10.
+
+## CH201 B1 — 6/50 (6 PASS partial, gen-limit hit)
+PASS: s01, s02, s03, s04r, s07, s09.
+Pending lead B2: s05, s06, s08 (gen failed), s10r (old black-hair rm'd; anchor canon = dark chocolate-brown hair).
+LESSON: 10-gen cap counts ALL attempts across entire user turn incl split retries; failed attempts burn slots. Batch gens in ONE block only.
+Next B2: retries lead + s11-s16.
