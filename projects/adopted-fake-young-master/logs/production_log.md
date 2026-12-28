@@ -396,3 +396,5 @@
 - CH186 B4: 10/10 PASS committed (s21-fix + s29-s37) -> 37/50. B5 = s38-s47 (faint/down/interrogation/glisten); FINAL s48-s50.
 - CH186 B5: 10/10 PASS committed (s38-s47 faint/down/interrogation/glisten) -> 47/50. FINAL = s48,s49,s50.
 - CH186 FINAL: s48,s49,s50-fix PASS committed -> 50/50 COMPLETE (s50 v1 held cheek tear-drops, regen clean). Next: CH187 PREP (8novel ?3122312).
+- CH186 FINAL committed -> 50/50 COMPLETE.
+- CH187 PREP: Drive FULL + 8novel ?3122312 verified; map locked (Wushou NEW whisk/grey robe, Wen bandage continues, Xinlan rise s36, blank drawer papers). B1 = s01-s10.

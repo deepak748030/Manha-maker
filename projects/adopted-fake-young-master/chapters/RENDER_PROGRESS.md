@@ -1463,3 +1463,9 @@ No holds. FINAL batch: s48,s49,s50.
 
 ## CH186 FINAL — 3/3 PASS (50/50 COMPLETE)
 s48 (Wen dizzy eyes-rolling mouth clamped bandage); s49 (OTS Wen bandaged back-head -> Xun competitive grin palm GAP own-shoulder); s50-fix (Wen crying-complaint GLISTEN eyes ONLY bone-dry cheeks NO drops/trails after 1st s50 held for cheek tear-drops + regen; Xun innocent confused palm own-shoulder edge). CH186 COMPLETE 50/50.
+
+## CH186 COMPLETE — FINAL s48-s50 PASS (50/50)
+s48 dizzy close; s49 OTS competitive grin; s50-fix glisten-only clean cheeks (v1 held for cheek tear-drops). CH186 COMPLETE.
+
+## CH187 PREP — 0/50 (beat map locked)
+Title "Wushou Aur Su Xun Aakhri Baar Mile!" Drive folder 1ztfMR5xjLsYaj7lSsm_6ZkgUYoUKGmiS; Narration 1m8-TOSh8dIEszdRu3lL1MMooEhBgZszB FULL; BeatSync 1H9HJ3fuBMf2i2Mjxep0Mw1KYqFqhXTfb FULL b01-b50 575s; preprod read; beats json NOT read. 8novel ?3122312 第187章 DIRECT VERIFIED prev ?3122311 next ?3122313, body matches beat-for-beat. NEW: WUSHOU grey-robe bearded elder + whisk (NO anchor, text-lock; pat=GAP). Wen bandage CONTINUES all chapter. Xinlan floor-still -> rises shakily s36. Drawer papers BLANK lock. Xun sofa back-to-camera s46+. Batches: B1 s01-s10, B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo. Full map in checkpoints/latest.md.
