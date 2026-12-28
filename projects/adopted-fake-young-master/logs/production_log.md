@@ -376,3 +376,4 @@
 - 2026-12-22 CH184 PREP: Drive FULL read + 8novel ?3122309 DIRECT verified, title "Su Qingxia Ne Ghar Mein Jagah Paa Li!" 50/546s, GAP map locked, refs verified, scenes dir created.
 - 2026-12-22 CH184 B1: 9/10 PASS (s01-s05,s07-s10 rules/tears arc), s06 held vibration-lines -> 9/50.
 - 2026-12-22 CH184 B2: 8/10 PASS (s06-fix resolved, s11/s13-s18 embrace-protest-doorway), s12+s19 held Qingxia brown-hair drift -> 17/50.
+- 2026-12-22 CH184 B3: 10/10 PASS (s12/s19 jet-black fixes resolved, s20-s27 brag/rule arc) -> 27/50 clean.
