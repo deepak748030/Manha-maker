@@ -1825,3 +1825,8 @@ Next: CH199 PREP.
 Drive FULL-reads done (Narration 9107B, BeatSync 50 beats/691s, preprod); beats json not read. 8novel ?3122324 verified.
 Map follows narration order (BeatSync dining labels ignored early); dinner s44-s50.
 Next B1: s01-s10.
+
+## CH199 B1 — 8/50 (8 PASS, 1 HOLD, 1 gen-fail)
+PASS: s01, s02, s03, s05, s06, s08, s09, s10.
+HOLD/rm: s07 (droplet mark on Bainian cheek). GEN-FAIL: s04 (style-ref path typo in prompt).
+Next B2: LEAD s04r+s07r + s11-s18.

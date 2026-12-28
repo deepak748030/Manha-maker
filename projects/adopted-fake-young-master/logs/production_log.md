@@ -491,3 +491,4 @@
 - CH198 B6 47/50 (10/10 PASS clean; no HOLDs). Next FINAL s48-s50 CLOSE.
 - CH198 COMPLETE 50/50 CLOSE (FINAL s48-s50 PASS; red-booklets cliffhanger). Next CH199 PREP.
 - CH199 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122324 verified, beats json not read. Next B1 s01-s10.
+- CH199 B1 8/50 (8 PASS; HOLD s07 cheek droplet; s04 gen-fail path typo). Next B2 retries lead + s11-s18.

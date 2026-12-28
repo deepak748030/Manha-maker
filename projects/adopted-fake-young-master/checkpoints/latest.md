@@ -1,4 +1,4 @@
-# CH199 B1 NEXT — 0/50 (PREP locked; Drive FULL-reads done, 8novel ?3122324 verified 第199章 互不退讓，各懷心思； beats json not read. B1 s01-s10. Anchor prefix characters/anchors/.)
+# CH199 B2 NEXT — 8/50 (B1 8/10 produced PASS: s01 regret tableau wide, s02 bitter-laugh medium, s03 realization close, s05 torn-choice detail, s06 Bainian peek-past-block wide, s08 Xun dry-tease close, s09 realization OTS, s10 awkward-turn detail. HOLD rm: s07 droplet mark on Bainian cheek. GEN-FAIL absent: s04 style-ref path typo (prompt error). B2 LEAD retries s04r+s07r then s11-s18. Anchor prefix characters/anchors/.)
 
 ## CH199 LOCKED MAP s01-s50 (setting: CONTINUES CH198 end in Xun's apartment living room — Wanqing holding TWO PLAIN RED BOOKLETS (blank covers/pages, NO text/emblem), Muyan/Xun on sofa, Bainian with mop+basin. BeatSync segment labels IGNORED where they contradict narration order — dining labels jump early; true order below. Dinner = same apartment dining corner evening from s44.)
 - s01 wide: Wanqing regret staring at booklets in her hands, frozen tableau continues (regret knowing, cruel truth); Muyan calm, Xun rigid, Bainian mopping bg.
