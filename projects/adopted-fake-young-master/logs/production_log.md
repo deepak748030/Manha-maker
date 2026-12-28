@@ -401,3 +401,4 @@
 - CH187 B1 committed -> 10/50 (s01-s10 PASS first-try). Next B2 s11-s20 (Xinlan floor-still enters).
 - CH187 B2 partial committed 18/50 (s15 sweat-drop HOLD, s16 gesture HOLD). Next: s15-fix+s16-fix+B3 s21-s28.
 - CH187 B3 committed 28/50 (fixes resolved + s21-s28 PASS). Next B4 s29-s38.
+- CH187 B4 partial committed 37/50 (s37 swoosh HOLD). Next: s37-fix + s39-s47 (B5).

@@ -1479,3 +1479,7 @@ HOLD: s15 (Wen cheek sweat-drop visible) + s16 (Qingxia GAP stop-gesture missing
 
 ## CH187 B3 COMPLETE — 10/10 PASS (28/50)
 s15-fix PASS (dry skin emphatic, sweat-drop gone); s16-fix PASS (Qingxia GAP stop-gesture clear, Wen begging, Qiming bg); s21 Qingxia-Qiming + Wen neglected; s22 two-shot profiles; s23 bitter close; s24 OTS Qiming ashamed; s25 resolute goodbye wave; s26 bedroom drawer BLANK papers wide; s27 contemplative blank sheet; s28 grave close blank paper edge. Next B4 s29-s38, B5 s39-s48, FINAL s49-s50.
+
+## CH187 B4 PARTIAL — 9 PASS (37/50), 1 HOLD
+PASS: s29 OTS drawer blank-stack; s30 detail hands one blank sheet + thinking index; s31 hand GAP above drawer; s32 stealth doorway hush; s33 surprised+sheepish 2-shot; s34 OTS helpless forehead-palm; s35 cold-reply + Qiming edge; s36 Xinlan rising shakily kneeling; s38 Qiming pleading palms-together.
+HOLD: s37 (motion swoosh lines at Xun waving hand) — removed; fix next turn: s37-fix (emphatic NO motion lines/swooshes anywhere, hand frozen) + B5 s39-s47. FINAL = s48,s49,s50.

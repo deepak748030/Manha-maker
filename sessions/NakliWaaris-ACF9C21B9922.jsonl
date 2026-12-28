@@ -510,3 +510,4 @@
 {"parent": "151a463b4375da630ac95e6acc3496ffe705faf3", "note": "CH187 B1 done 10/50: s01-s10 PASS first-try. Next B2 s11-s20.", "staged": {}}
 {"parent": "72595e86cc3a4b59fc6c0ae75f1c7dc92d863314", "note": "CH187 B2 partial 18/50: 8 PASS, s15+s16 HOLD (fix next turn). Next: s15-fix, s16-fix, B3 s21-s28.", "staged": {}}
 {"parent": "1a71d7da1a3df2d83ff01934185f5d7171fc45e4", "note": "CH187 B3 done 28/50: s15-fix+s16-fix+s21-s28 PASS. Next B4 s29-s38.", "staged": {}}
+{"parent": "7643bc7a585a4330043d26edff3d8631b8a8fb89", "note": "CH187 B4 partial 37/50: 9 PASS, s37 swoosh HOLD. Next B5: s37-fix + s39-s47 (Wushou entrance s44, sofa s46-47).", "staged": {}}
