@@ -1276,3 +1276,14 @@ B1 queue: s01 wide prone scrolling + Muyan doorway enter; s02 two-shot mistaken-
 - Full re-read of all 50 scenes vs locks (blank screens/pages/phones, hoodie/black-hair/grey-bun locks, no motion/sweat glyphs, GAP handover, tears only). 49 PASS as committed.
 - One defect found: s33 edge Mei young/short-hair drift + sofa seat -> regenerated SOLO redesign (Qingxia chair horror close, Mei absent, warm rest room blank screen) PASS, committed.
 - CH180 now verified clean 50/50. Cleared to proceed to CH181.
+
+## CH181 PREP — locked softened beat map (2026-12-22)
+Title: "Su Wen: Yehi Hai Badnaami!" | 50 beats / 615s | Shuhaige 125415055 | Drive folder Chapter_181 (16be1LLNhU9qRZx_5l7fsA6E70Ua7niM1): Narration 12yKP5wFVRuglSW0I_ThHrECxT4Vv8K5Y (8,257 B), BeatSync 1q1Mb7NqWDkGJmp6VM8WwOOU_xZGsimK4 (17,055 B), preprod 1NZnk-jVr177KEJjYs1iGQS5QFRL9zrJX (7,481 B), beats.json NOT read. FULL read all three.
+
+### Locations / cast
+- b01-b10 REST ROOM (continuation of CH180 end): Qingxia solo stunned b01-b05 (blank downgrade pages on table), Mei full-figure grey-bun navy b06-b10. Hug b09 SOFTENED to frozen open-arms GAP (bodies apart, arms own-air wide, NO embrace contact).
+- b11-b35 JIANGCHENG PRESS HALL + stage: Qingxia plain black-white dress solo at podium mic (blank backdrop). Crowd = blurred BACKS of seated reporters/fans foreground + camera tripods (blank screens), NO front faceless faces, max 2 featured full figures (executives) per scene. Heckler shouts + boss HQ phone order = VERBAL ONLY (boss ABSENT visual; one executive phone-to-ear beat ok). Online storm b32-b35: hands typing blank keyboards / blank phone glow only, NO comment text.
+- b36-b50 SU FAMILY LIVING ROOM: Xinlan (auburn curls pearls pink cardigan) + Qiming (silver hair white moustache charcoal vest) watching COMPLETELY BLANK TV; Wen (ash-blond beige blazer knotted tie, WHEELCHAIR, white FACE BANDAGE on cheek side) rolls in b41+, touches OWN bandage only, parents speechless final.
+
+### Hard locks
+ALL screens/TV/phones/pages/notebooks/backdrop COMPLETELY BLANK (NO text/comments/headlines/numerals/logos/banners). Mic no logo. NO sweat drops, NO motion/swoosh/vibration lines, NO steam (no drinks). Points own-air. Wen bandage touch = own hand to own face. Crowd backs only. EXACTLY 2 arms/person, NO faceless faces, NO same-batch refs. Mei TEXT-LOCK full figures only (grey-streaked bun, navy blazer, clean face). Qingxia BLACK long hair plain black-white NO makeup (rest room haggard -> stage composed signature smile). Appendix refs verified: qingxia close, xinlan close, qiming close, wen mirror, STYLE, ch180_s50 continuity.
