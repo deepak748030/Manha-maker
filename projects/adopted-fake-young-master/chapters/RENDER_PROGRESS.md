@@ -1472,3 +1472,7 @@ Title "Wushou Aur Su Xun Aakhri Baar Mile!" Drive folder 1ztfMR5xjLsYaj7lSsm_6Zk
 
 ## CH187 B1 COMPLETE — s01-s10 PASS (10/50)
 s01 wide barrage-aftermath 3-person GAP; s02 innocent shrug; s03 Wen scream close; s04 OTS back-head; s05 Qingxia decision bare-forehead blank bag; s06 sleeve-roll wide; s07 defiant crossed-arms + bulging-eyes bg; s08 terrified palms-up; s09 OTS thinking; s10 Q2 index-raised. All QA vs map PASS first-try (bandage, hands, parting, dry skin). Next B2 s11-s20.
+
+## CH187 B2 PARTIAL — 8 PASS (18/50), 2 HOLD
+PASS: s11 sneer+Xinlan floor-still; s12 rant+floor fg; s13 smug close; s14 OTS bandaged back-head; s17 Xinlan weak-cry floor; s18 startled-ear close; s19 low-OTS GAP stop-gesture PASS; s20 complex-emotion close.
+HOLD: s15 (Wen cheek sweat-drop visible) + s16 (Qingxia GAP stop-gesture missing, hands clasped at bag) — files removed, regen next turn with emphatic dry-skin + gesture wording. Next turn: s15-fix, s16-fix, B3 s21-s28.

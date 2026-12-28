@@ -1,4 +1,5 @@
-# CH187 B2 NEXT — 10/50 (B1 s01-s10 PASS first-try `151a463` PREP base)
+# CH187 B3 NEXT — 18/50 (B2 partial: s15 HOLD sweat-drop, s16 HOLD gesture-missing; base `72595e8`)
+NEXT TURN ORDER (10 gens): 1) s15-fix (Xun stern demand palm GAP + Wen cringing edge, EMPHATIC no sweat drop anywhere, dry skin clause x2) 2) s16-fix (Wen begging palms-up + Qingxia hand GAP SHORT of Xun forearm explicit + Xun frozen + Qiming bg) 3) B3 s21-s28 map below.
 
 Title: "Wushou Aur Su Xun Aakhri Baar Mile!" (8novel 第187章無綬蘇尋終見面 `?3122312` DIRECT VERIFIED prev ?3122311/next ?3122313; Drive folder `1ztfMR5xjLsYaj7lSsm_6ZkgUYoUKGmiS`; Narration `1m8-TOSh8dIEszdRu3lL1MMooEhBgZszB` FULL 7605B; BeatSync `1H9HJ3fuBMf2i2Mjxep0Mw1KYqFqhXTfb` FULL 17623B b01-b50 575s; preprod `1MajNEPm-iWL3D7-Xvnk9DCK12c3KLLwR` read; beats json `1Cp5iPv6U6gLcamiRbWd-jnCDtMouwfHJ` NOT read.)
 
