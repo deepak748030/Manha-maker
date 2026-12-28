@@ -1298,3 +1298,6 @@ s04-fix SOLO bitter laugh (no foreground figure) PASS; s10-fix plain black sleev
 
 ## CH181 Batch-3 — 10/10 PASS (2026-12-22)
 s19 exec half-risen phone-to-ear blank screen papers blank boss absent PASS; s20 podium mic + steady hands detail PASS; s21 commotion wide crowd backs fists raised Qingxia distant unfazed PASS; s22 hecklers backs-only arms raised blank phone PASS; s23 Qingxia unmoved close raised hands blurred bottom PASS; s24 OTS heckler back fist to stage PASS; s25 exec urgent point own-air GAP blank papers PASS; s26 execs panic wide papers blank falling Qingxia tiny bg PASS; s27 reporter back writing BLANK notebook camera blank PASS; s28 Qingxia resolute haggard close mic PASS. Count 28/50.
+
+## CH181 Batch-4 — 10/10 PASS (2026-12-22)
+s29 legal dare close mic PASS; s30 brother accusation point own-air PASS; s31 stage wide crowd backs quiet stunned PASS; s32 typing hands BLANK keyboard+blank phone PASS; s33 two backs blank monitors PASS; s34 macro fingers blank keyboard PASS; s35 five blank monitors row + 3 backs PASS; s36 living room wide Xinlan pink/Qiming vest sofa backs blank TV PASS; s37 parents two-shot startled+grave PASS; s38 Xinlan alarmed call close hand chest PASS. Count 38/50.

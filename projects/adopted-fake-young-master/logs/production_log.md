@@ -356,3 +356,4 @@
 - 2026-12-22 CH181 B1: 8/10 PASS committed (s01,s02,s03,s05,s06,s07,s08,s09); HELD s04 foreground-figure + s10 patterned-sleeve, fixes queued B2 head.
 - 2026-12-22 CH181 B2: 10/10 PASS (s04-fix,s10-fix,s11-s18) committed -> 18/50.
 - 2026-12-22 CH181 B3: 10/10 PASS (s19-s28) committed -> 28/50.
+- 2026-12-22 CH181 B4: 10/10 PASS (s29-s38) committed -> 38/50.
