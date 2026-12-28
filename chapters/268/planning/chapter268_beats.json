@@ -1,0 +1,1784 @@
+{
+  "chapter": 268,
+  "title": "Beta Theek, Beti Aa Gayi!",
+  "source": [
+    "https://www.8novel.com/read/32404/?3122393_1",
+    "https://www.8novel.com/read/32404/?3122393_2"
+  ],
+  "listing": "https://www.8novel.com/novelbooks/32404/",
+  "design": "Title: Beta Theek, Beti Aa Gayi!\nParents thrown out of Su Shi, threats ignored. Xiaoli warns Rou may cash shares and quit, company loses Su name; Qiming founder fear turns his forty shares into chain. He vows take back all, banks on Qin Yue. Home kitchen: Su Wen crawls floor four days unfed, forgotten bound. Mother-son tearful embrace, bound bed thirst hunger relief story. Farewell cracks her; Qiming phone sparks outside-woman suspicion, private-daughter jab. Cliff: son sane healed joy on one side, Qiming hides face phoning landed daughter; grandma demands fleets of ten Rolls gentle ride!\n",
+  "status": "preproduction",
+  "scene_count": 50,
+  "total_target_sec": 959,
+  "images_generated": 0,
+  "timing": "estimated, no audio",
+  "beats": [
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "\"Tum log mujhe chhod do! Main Su Shi samooh ka malik hoon, tum log mujhe nikaalne ki himmat kaise kar rahe ho!\" \"Be...tameez! Mujhe neeche rakho! Achha achha achha tum log suraksha vyakt...yo, sach mein bahut achhe ho ah! Main tum har ek aadmi ko yaad rakhunga!\"",
+      "narration_hi": "\"Tum log mujhe chhod do! Main Su Shi samooh ka malik hoon, tum log mujhe nikaalne ki himmat kaise kar rahe ho!\" \"Be...tameez! Mujhe neeche rakho! Achha achha achha tum log suraksha vyakt...yo, sach mein bahut achhe ho ah! Main tum har ek aadmi ko yaad rakhunga!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Lobby ejection wide, bosses hurled outside.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "door",
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Lobby ejection wide, bosses hurled outside.; preserve the listed scene geography. establishing wide; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['door', 'floor']. Depict this narration wordlessly through expression and gaze: \"Tum log mujhe chhod do! Main Su Shi samooh ka malik hoon, tum log mujhe nikaalne ki himmat kaise kar rahe ho!\" \"Be...tameez! Mujhe neeche rakho! Achha achha achha tum log suraksha vyakt...yo, sach mein bahut achhe ho ah! Main tum har ek aadmi ko yaad rakhunga!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b01",
+      "scene_id": "ch268_s01",
+      "image_path": "scenes/ch268_s01.jpg",
+      "audio_path": "audio/b01.wav",
+      "start_sec": 0,
+      "end_sec": 19,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou",
+        "qin_xinlan"
+      ],
+      "action": "\"Chhih, yaad rakhna hai to rakhlo, lekin abhi tum dono mujhe chale jaao yahan se!\" Aakhir Su Qiming Qin Xinlan dono ko Su Shi se nikaal diya gaya tha. Dono abhi bhi pehchaan ke bharose yahin ruke rehne chaah rahe the, natija yeh suraksha samooh bhi aadat nahi daala tha, dono ko utha kar baahar fenk diya tha.",
+      "narration_hi": "\"Chhih, yaad rakhna hai to rakhlo, lekin abhi tum dono mujhe chale jaao yahan se!\" Aakhir Su Qiming Qin Xinlan dono ko Su Shi se nikaal diya gaya tha. Dono abhi bhi pehchaan ke bharose yahin ruke rehne chaah rahe the, natija yeh suraksha samooh bhi aadat nahi daala tha, dono ko utha kar baahar fenk diya tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Lobby ejection wide, bosses hurled outside.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "center",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door",
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Lobby ejection wide, bosses hurled outside.; preserve the listed scene geography. medium two-shot; show only su_qiming, su_xinrou, qin_xinlan; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"center\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door', 'floor']. Depict this narration wordlessly through expression and gaze: \"Chhih, yaad rakhna hai to rakhlo, lekin abhi tum dono mujhe chale jaao yahan se!\" Aakhir Su Qiming Qin Xinlan dono ko Su Shi se nikaal diya gaya tha. Dono abhi bhi pehchaan ke bharose yahin ruke rehne chaah rahe the, natija yeh suraksha samooh bhi aadat nahi daala tha, dono ko utha kar baahar fenk diya tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b02",
+      "scene_id": "ch268_s02",
+      "image_path": "scenes/ch268_s02.jpg",
+      "audio_path": "audio/b02.wav",
+      "start_sec": 19,
+      "end_sec": 42,
+      "target_duration_sec": 23
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "Su Qiming ne kab is tarah ki beizzati jheli hai, yeh bad...soorat sirf itne saare karmchaari dekh kar hi nahi, aur bhi bahut saare badi sadak par guzarne wale logon ne dekhi thi, sach mein beizzati had se paar thi!",
+      "narration_hi": "Su Qiming ne kab is tarah ki beizzati jheli hai, yeh bad...soorat sirf itne saare karmchaari dekh kar hi nahi, aur bhi bahut saare badi sadak par guzarne wale logon ne dekhi thi, sach mein beizzati had se paar thi!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Lobby ejection wide, bosses hurled outside.",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door",
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Lobby ejection wide, bosses hurled outside.; preserve the listed scene geography. close reaction; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door', 'floor']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kab is tarah ki beizzati jheli hai, yeh bad...soorat sirf itne saare karmchaari dekh kar hi nahi, aur bhi bahut saare badi sadak par guzarne wale logon ne dekhi thi, sach mein beizzati had se paar thi!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b03",
+      "scene_id": "ch268_s03",
+      "image_path": "scenes/ch268_s03.jpg",
+      "audio_path": "audio/b03.wav",
+      "start_sec": 42,
+      "end_sec": 58,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "\"Intezaar karo, main tum logon ko nahi chhodunga! Jis din main waapas aaunga tum sab bistar lapet kar nikal jaana!\" \"Wang bhai, yeh boodha kaun hai ah? Kaise baat itni sar utha kar kar raha hai?\" \"Mujhe nahi pata ah, main tumse do din pehle hi aaya hoon bas, yeh boodha kahin malik ki pita to nahi hai na?\"",
+      "narration_hi": "\"Intezaar karo, main tum logon ko nahi chhodunga! Jis din main waapas aaunga tum sab bistar lapet kar nikal jaana!\" \"Wang bhai, yeh boodha kaun hai ah? Kaise baat itni sar utha kar kar raha hai?\" \"Mujhe nahi pata ah, main tumse do din pehle hi aaya hoon bas, yeh boodha kahin malik ki pita to nahi hai na?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Lobby ejection wide, bosses hurled outside.",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door",
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Lobby ejection wide, bosses hurled outside.; preserve the listed scene geography. over-the-shoulder; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door', 'floor']. Depict this narration wordlessly through expression and gaze: \"Intezaar karo, main tum logon ko nahi chhodunga! Jis din main waapas aaunga tum sab bistar lapet kar nikal jaana!\" \"Wang bhai, yeh boodha kaun hai ah? Kaise baat itni sar utha kar kar raha hai?\" \"Mujhe nahi pata ah, main tumse do din pehle hi aaya hoon bas, yeh boodha kahin malik ki pita to nahi hai na?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b04",
+      "scene_id": "ch268_s04",
+      "image_path": "scenes/ch268_s04.jpg",
+      "audio_path": "audio/b04.wav",
+      "start_sec": 58,
+      "end_sec": 82,
+      "target_duration_sec": 24
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "\"Sss hona nahi chaahiye na? Agar malik ke pita hote to kaise hamein insaan ko nikaalne ko kehte?\" \"Tum kuchh gande suraksha aakhir meri baat sun rahe ho ya nahi! Asal mein mujhe nazarandaaz karne ki himmat kar rahe ho!\" \"Wang bhai, kaam ke baad ek party karen? Mujhe paas mein ek khaane ki jagah pata hai, wahan ka swaad bilkul jabardast hai!\"",
+      "narration_hi": "\"Sss hona nahi chaahiye na? Agar malik ke pita hote to kaise hamein insaan ko nikaalne ko kehte?\" \"Tum kuchh gande suraksha aakhir meri baat sun rahe ho ya nahi! Asal mein mujhe nazarandaaz karne ki himmat kar rahe ho!\" \"Wang bhai, kaam ke baad ek party karen? Mujhe paas mein ek khaane ki jagah pata hai, wahan ka swaad bilkul jabardast hai!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Lobby ejection wide, bosses hurled outside.",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "door",
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Lobby ejection wide, bosses hurled outside.; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['door', 'floor']. Depict this narration wordlessly through expression and gaze: \"Sss hona nahi chaahiye na? Agar malik ke pita hote to kaise hamein insaan ko nikaalne ko kehte?\" \"Tum kuchh gande suraksha aakhir meri baat sun rahe ho ya nahi! Asal mein mujhe nazarandaaz karne ki himmat kar rahe ho!\" \"Wang bhai, kaam ke baad ek party karen? Mujhe paas mein ek khaane ki jagah pata hai, wahan ka swaad bilkul jabardast hai!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b05",
+      "scene_id": "ch268_s05",
+      "image_path": "scenes/ch268_s05.jpg",
+      "audio_path": "audio/b05.wav",
+      "start_sec": 82,
+      "end_sec": 107,
+      "target_duration_sec": 25
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "\"Tum kuchh log! Bahut bad...tameez hain!!\" Iss samay Su Qiming ka seena tez tez ubhar raha tha, lagbhag gusse se dil ki bimari nikaalne wala tha. Kab ek chhote suraksha bhi use is prakar nazar...andaaz karne ki himmat kar sakte hain?",
+      "narration_hi": "\"Tum kuchh log! Bahut bad...tameez hain!!\" Iss samay Su Qiming ka seena tez tez ubhar raha tha, lagbhag gusse se dil ki bimari nikaalne wala tha. Kab ek chhote suraksha bhi use is prakar nazar...andaaz karne ki himmat kar sakte hain?",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Ignoring guards mid, chatting over shouting.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "lobby"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Ignoring guards mid, chatting over shouting.; preserve the listed scene geography. establishing wide; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['lobby']. Depict this narration wordlessly through expression and gaze: \"Tum kuchh log! Bahut bad...tameez hain!!\" Iss samay Su Qiming ka seena tez tez ubhar raha tha, lagbhag gusse se dil ki bimari nikaalne wala tha. Kab ek chhote suraksha bhi use is prakar nazar...andaaz karne ki himmat kar sakte hain?. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b06",
+      "scene_id": "ch268_s06",
+      "image_path": "scenes/ch268_s06.jpg",
+      "audio_path": "audio/b06.wav",
+      "start_sec": 107,
+      "end_sec": 124,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Woh Su Qiming hain, Jiangcheng ke dus mashhoor vyakti...yon mein se, Su Shi samooh ke malik hain, yeh gande suraksha milna chaahen bhi to mil nahi sakte hain astitva asal mein mujhe is prakar nazarandaaz karne ki himmat kar rahe hain!",
+      "narration_hi": "Woh Su Qiming hain, Jiangcheng ke dus mashhoor vyakti...yon mein se, Su Shi samooh ke malik hain, yeh gande suraksha milna chaahen bhi to mil nahi sakte hain astitva asal mein mujhe is prakar nazarandaaz karne ki himmat kar rahe hain!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Ignoring guards mid, chatting over shouting.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "lobby"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Ignoring guards mid, chatting over shouting.; preserve the listed scene geography. medium two-shot; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['lobby']. Depict this narration wordlessly through expression and gaze: Woh Su Qiming hain, Jiangcheng ke dus mashhoor vyakti...yon mein se, Su Shi samooh ke malik hain, yeh gande suraksha milna chaahen bhi to mil nahi sakte hain astitva asal mein mujhe is prakar nazarandaaz karne ki himmat kar rahe hain!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b07",
+      "scene_id": "ch268_s07",
+      "image_path": "scenes/ch268_s07.jpg",
+      "audio_path": "audio/b07.wav",
+      "start_sec": 124,
+      "end_sec": 141,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "su_xinrou",
+        "su_qiming"
+      ],
+      "action": "Xiaoli paas mein hi chup chaap yeh hungama dekh rahi thi, dekha dono abhi bhi ulajh...na chaah rahe hain, andar nahi rok paayi thi salah di thi, \"Dono ko waapas chale jaana chaahiye, Rou adhyaksha ka rukh pehle se hi saaf hai, jab tak dono imandari se shaanti se uma...r guzaar...ne rahen, Rou adhyaksha tum dono ko kam nahi degi.\"",
+      "narration_hi": "Xiaoli paas mein hi chup chaap yeh hungama dekh rahi thi, dekha dono abhi bhi ulajh...na chaah rahe hain, andar nahi rok paayi thi salah di thi, \"Dono ko waapas chale jaana chaahiye, Rou adhyaksha ka rukh pehle se hi saaf hai, jab tak dono imandari se shaanti se uma...r guzaar...ne rahen, Rou adhyaksha tum dono ko kam nahi degi.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Ignoring guards mid, chatting over shouting.",
+      "positions": {
+        "su_xinrou": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "lobby"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Ignoring guards mid, chatting over shouting.; preserve the listed scene geography. close reaction; show only su_xinrou, su_qiming; positions {\"su_xinrou\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['lobby']. Depict this narration wordlessly through expression and gaze: Xiaoli paas mein hi chup chaap yeh hungama dekh rahi thi, dekha dono abhi bhi ulajh...na chaah rahe hain, andar nahi rok paayi thi salah di thi, \"Dono ko waapas chale jaana chaahiye, Rou adhyaksha ka rukh pehle se hi saaf hai, jab tak dono imandari se shaanti se uma...r guzaar...ne rahen, Rou adhyaksha tum dono ko kam nahi degi.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b08",
+      "scene_id": "ch268_s08",
+      "image_path": "scenes/ch268_s08.jpg",
+      "audio_path": "audio/b08.wav",
+      "start_sec": 141,
+      "end_sec": 165,
+      "target_duration_sec": 24
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Su Qiming turant gusse se bola tha, \"Woh kya cheez hai!\" \"...Teesri.\"",
+      "narration_hi": "Su Qiming turant gusse se bola tha, \"Woh kya cheez hai!\" \"...Teesri.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Ignoring guards mid, chatting over shouting.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "lobby"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Ignoring guards mid, chatting over shouting.; preserve the listed scene geography. over-the-shoulder; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['lobby']. Depict this narration wordlessly through expression and gaze: Su Qiming turant gusse se bola tha, \"Woh kya cheez hai!\" \"...Teesri.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b09",
+      "scene_id": "ch268_s09",
+      "image_path": "scenes/ch268_s09.jpg",
+      "audio_path": "audio/b09.wav",
+      "start_sec": 165,
+      "end_sec": 170,
+      "target_duration_sec": 5
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Su Qiming pal bhar mein chup ho gaya tha, ek haath seena pakde hue, dusre haath se kaanp...te hue Xiaoli ki ore ishaara kiya tha, \"Achha achha achha, ek chhoti si sachiv bhi mere saath is prakar baat karne ki himmat rakhti hai, kya tumhe lagta hai woh pakka jeet gayi hai nahi!\"",
+      "narration_hi": "Su Qiming pal bhar mein chup ho gaya tha, ek haath seena pakde hue, dusre haath se kaanp...te hue Xiaoli ki ore ishaara kiya tha, \"Achha achha achha, ek chhoti si sachiv bhi mere saath is prakar baat karne ki himmat rakhti hai, kya tumhe lagta hai woh pakka jeet gayi hai nahi!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Ignoring guards mid, chatting over shouting.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "lobby"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Ignoring guards mid, chatting over shouting.; preserve the listed scene geography. detail insert; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['lobby']. Depict this narration wordlessly through expression and gaze: Su Qiming pal bhar mein chup ho gaya tha, ek haath seena pakde hue, dusre haath se kaanp...te hue Xiaoli ki ore ishaara kiya tha, \"Achha achha achha, ek chhoti si sachiv bhi mere saath is prakar baat karne ki himmat rakhti hai, kya tumhe lagta hai woh pakka jeet gayi hai nahi!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b10",
+      "scene_id": "ch268_s10",
+      "image_path": "scenes/ch268_s10.jpg",
+      "audio_path": "audio/b10.wav",
+      "start_sec": 170,
+      "end_sec": 191,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "\"Woh bhi dekho, mere paas yahan kul chaalis hissedaari hai, agar woh sach mein nahi jaanti achhaai hai to, main bhi in hissedaariy...on se kuchh karne ki parwaah nahi karunga!\"",
+      "narration_hi": "\"Woh bhi dekho, mere paas yahan kul chaalis hissedaari hai, agar woh sach mein nahi jaanti achhaai hai to, main bhi in hissedaariy...on se kuchh karne ki parwaah nahi karunga!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Secretary warning close, founder face dying.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "desk"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Secretary warning close, founder face dying.; preserve the listed scene geography. establishing wide; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['desk']. Depict this narration wordlessly through expression and gaze: \"Woh bhi dekho, mere paas yahan kul chaalis hissedaari hai, agar woh sach mein nahi jaanti achhaai hai to, main bhi in hissedaariy...on se kuchh karne ki parwaah nahi karunga!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b11",
+      "scene_id": "ch268_s11",
+      "image_path": "scenes/ch268_s11.jpg",
+      "audio_path": "audio/b11.wav",
+      "start_sec": 191,
+      "end_sec": 203,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_xinrou",
+        "su_qiming"
+      ],
+      "action": "Xiaoli ne halke se haste hue sir hilaaya tha, \"Kripya aap aazaadi se kijiye, kya tum logon ko lagta hai Rou adhyaksha ko adhikaar ki bahut parwaah hai? Tum log kya soch rahe ho sirf karo dekhenge, us samay Rou adhyaksha ke haath ki hissedaari ek baar cash mein badal kar phir pad chhod degi, us samay woh halki ho jaayegi, aur us samay Su Shi nahi pakka Su naam rakhegi, kripya dono soch samajh kar faisla len.\"",
+      "narration_hi": "Xiaoli ne halke se haste hue sir hilaaya tha, \"Kripya aap aazaadi se kijiye, kya tum logon ko lagta hai Rou adhyaksha ko adhikaar ki bahut parwaah hai? Tum log kya soch rahe ho sirf karo dekhenge, us samay Rou adhyaksha ke haath ki hissedaari ek baar cash mein badal kar phir pad chhod degi, us samay woh halki ho jaayegi, aur us samay Su Shi nahi pakka Su naam rakhegi, kripya dono soch samajh kar faisla len.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Secretary warning close, founder face dying.",
+      "positions": {
+        "su_xinrou": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "desk"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Secretary warning close, founder face dying.; preserve the listed scene geography. medium two-shot; show only su_xinrou, su_qiming; positions {\"su_xinrou\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['desk']. Depict this narration wordlessly through expression and gaze: Xiaoli ne halke se haste hue sir hilaaya tha, \"Kripya aap aazaadi se kijiye, kya tum logon ko lagta hai Rou adhyaksha ko adhikaar ki bahut parwaah hai? Tum log kya soch rahe ho sirf karo dekhenge, us samay Rou adhyaksha ke haath ki hissedaari ek baar cash mein badal kar phir pad chhod degi, us samay woh halki ho jaayegi, aur us samay Su Shi nahi pakka Su naam rakhegi, kripya dono soch samajh kar faisla len.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b12",
+      "scene_id": "ch268_s12",
+      "image_path": "scenes/ch268_s12.jpg",
+      "audio_path": "audio/b12.wav",
+      "start_sec": 203,
+      "end_sec": 234,
+      "target_duration_sec": 31
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Issi samay, Su Qiming ka chehra lagbhag maut jaisa sun ho gaya tha. Bilkul, abhi ki yeh baatein asal mein use dil mein dar paida kar gayi hain.",
+      "narration_hi": "Issi samay, Su Qiming ka chehra lagbhag maut jaisa sun ho gaya tha. Bilkul, abhi ki yeh baatein asal mein use dil mein dar paida kar gayi hain.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Secretary warning close, founder face dying.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "desk"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Secretary warning close, founder face dying.; preserve the listed scene geography. close reaction; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['desk']. Depict this narration wordlessly through expression and gaze: Issi samay, Su Qiming ka chehra lagbhag maut jaisa sun ho gaya tha. Bilkul, abhi ki yeh baatein asal mein use dil mein dar paida kar gayi hain.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b13",
+      "scene_id": "ch268_s13",
+      "image_path": "scenes/ch268_s13.jpg",
+      "audio_path": "audio/b13.wav",
+      "start_sec": 234,
+      "end_sec": 246,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Su Shi teesri behen ke haath mein hai kam se kam uska waapas lene ki ummeed hai, agar sach mein dusre ke haath mein gir jaati hai, woh uske haath ki woh hissedaariyaan sirf kuchh hissedaariyaan hi hongi! Hissedaari cash mein badal kar paisa kama kar pade chhodne wali baat, teesri behen ke swabhaav ke hisaab se sach mein kar sakti hai!",
+      "narration_hi": "Su Shi teesri behen ke haath mein hai kam se kam uska waapas lene ki ummeed hai, agar sach mein dusre ke haath mein gir jaati hai, woh uske haath ki woh hissedaariyaan sirf kuchh hissedaariyaan hi hongi! Hissedaari cash mein badal kar paisa kama kar pade chhodne wali baat, teesri behen ke swabhaav ke hisaab se sach mein kar sakti hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Secretary warning close, founder face dying.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "desk"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Secretary warning close, founder face dying.; preserve the listed scene geography. over-the-shoulder; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['desk']. Depict this narration wordlessly through expression and gaze: Su Shi teesri behen ke haath mein hai kam se kam uska waapas lene ki ummeed hai, agar sach mein dusre ke haath mein gir jaati hai, woh uske haath ki woh hissedaariyaan sirf kuchh hissedaariyaan hi hongi! Hissedaari cash mein badal kar paisa kama kar pade chhodne wali baat, teesri behen ke swabhaav ke hisaab se sach mein kar sakti hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b14",
+      "scene_id": "ch268_s14",
+      "image_path": "scenes/ch268_s14.jpg",
+      "audio_path": "audio/b14.wav",
+      "start_sec": 246,
+      "end_sec": 271,
+      "target_duration_sec": 25
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Ab achha ho gaya hai, mool roop se woh hissedaari ke bharose dhamkaana chaah raha tha, natija uske haath ki hissedaariyaan ulta uske khud ko rokne wali kunji ban gayi hain. Aakhir agar kaun chhodne mein kasht rakhta hai kahen to, prakriti woh sansthaapak hi chhodne mein kasht rakhega.",
+      "narration_hi": "Ab achha ho gaya hai, mool roop se woh hissedaari ke bharose dhamkaana chaah raha tha, natija uske haath ki hissedaariyaan ulta uske khud ko rokne wali kunji ban gayi hain. Aakhir agar kaun chhodne mein kasht rakhta hai kahen to, prakriti woh sansthaapak hi chhodne mein kasht rakhega.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Secretary warning close, founder face dying.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "desk"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Secretary warning close, founder face dying.; preserve the listed scene geography. detail insert; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['desk']. Depict this narration wordlessly through expression and gaze: Ab achha ho gaya hai, mool roop se woh hissedaari ke bharose dhamkaana chaah raha tha, natija uske haath ki hissedaariyaan ulta uske khud ko rokne wali kunji ban gayi hain. Aakhir agar kaun chhodne mein kasht rakhta hai kahen to, prakriti woh sansthaapak hi chhodne mein kasht rakhega.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b15",
+      "scene_id": "ch268_s15",
+      "image_path": "scenes/ch268_s15.jpg",
+      "audio_path": "audio/b15.wav",
+      "start_sec": 271,
+      "end_sec": 291,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou"
+      ],
+      "action": "Su Qiming ne kadwa hasi di thi, dil mein pachtaava bhara tha, \"Sach mein nahi socha, maine socha nahi tha main Su Qiming ek din apni beti ke haath haarunga, lekin kya tum samajhte ho is prakar hi khatm ho gaya hai? Asambhav!\"",
+      "narration_hi": "Su Qiming ne kadwa hasi di thi, dil mein pachtaava bhara tha, \"Sach mein nahi socha, maine socha nahi tha main Su Qiming ek din apni beti ke haath haarunga, lekin kya tum samajhte ho is prakar hi khatm ho gaya hai? Asambhav!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Building look-back wide, cold smile upward.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks"
+      },
+      "props": [
+        "building"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Building look-back wide, cold smile upward.; preserve the listed scene geography. establishing wide; show only su_qiming, su_xinrou; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks. Props: ['building']. Depict this narration wordlessly through expression and gaze: Su Qiming ne kadwa hasi di thi, dil mein pachtaava bhara tha, \"Sach mein nahi socha, maine socha nahi tha main Su Qiming ek din apni beti ke haath haarunga, lekin kya tum samajhte ho is prakar hi khatm ho gaya hai? Asambhav!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b16",
+      "scene_id": "ch268_s16",
+      "image_path": "scenes/ch268_s16.jpg",
+      "audio_path": "audio/b16.wav",
+      "start_sec": 291,
+      "end_sec": 309,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_xinrou",
+        "qin_xinlan"
+      ],
+      "action": "\"Intezaar karo, jaldi se ek din main apna sab kuchh waapas le lunga!\" Dono aakhir bahut hi gusse se chale gaye the. Un ko Su Xinrou wahan koi fayda nahi mila tha, lekin yeh bilkul khatm mauka nahi tha! Kyunki ek aur bhi tha Qin Yue! Qin Yue ki background gehri aur naapa na jaane wali hai.",
+      "narration_hi": "\"Intezaar karo, jaldi se ek din main apna sab kuchh waapas le lunga!\" Dono aakhir bahut hi gusse se chale gaye the. Un ko Su Xinrou wahan koi fayda nahi mila tha, lekin yeh bilkul khatm mauka nahi tha! Kyunki ek aur bhi tha Qin Yue! Qin Yue ki background gehri aur naapa na jaane wali hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Building look-back wide, cold smile upward.",
+      "positions": {
+        "su_qiming": "left",
+        "su_xinrou": "center",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_xinrou": "registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "building"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Building look-back wide, cold smile upward.; preserve the listed scene geography. medium two-shot; show only su_qiming, su_xinrou, qin_xinlan; positions {\"su_qiming\": \"left\", \"su_xinrou\": \"center\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_xinrou: registry baseline: chestnut low pearl bun, navy blazer, ivory blouse; preserve these locks; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['building']. Depict this narration wordlessly through expression and gaze: \"Intezaar karo, jaldi se ek din main apna sab kuchh waapas le lunga!\" Dono aakhir bahut hi gusse se chale gaye the. Un ko Su Xinrou wahan koi fayda nahi mila tha, lekin yeh bilkul khatm mauka nahi tha! Kyunki ek aur bhi tha Qin Yue! Qin Yue ki background gehri aur naapa na jaane wali hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b17",
+      "scene_id": "ch268_s17",
+      "image_path": "scenes/ch268_s17.jpg",
+      "audio_path": "audio/b17.wav",
+      "start_sec": 309,
+      "end_sec": 332,
+      "target_duration_sec": 23
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_yue",
+        "qin_xinlan"
+      ],
+      "action": "Jab tak use khush kiya jaa sake pakka Su Shi waapas mil sakti hai, yahan tak ki phir dusri Su Shi banaayi jaa sakti hai. Su Qiming ne mudkar us behad parichit bhavan ko dekha tha, thandi hasi di thi, \"Intezaar karo, hiran kis ke haath abhi tak tay nahi hai!\"",
+      "narration_hi": "Jab tak use khush kiya jaa sake pakka Su Shi waapas mil sakti hai, yahan tak ki phir dusri Su Shi banaayi jaa sakti hai. Su Qiming ne mudkar us behad parichit bhavan ko dekha tha, thandi hasi di thi, \"Intezaar karo, hiran kis ke haath abhi tak tay nahi hai!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Building look-back wide, cold smile upward.",
+      "positions": {
+        "su_qiming": "left",
+        "qin_yue": "center",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_yue": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "building"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Building look-back wide, cold smile upward.; preserve the listed scene geography. close reaction; show only su_qiming, qin_yue, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_yue\": \"center\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_yue: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['building']. Depict this narration wordlessly through expression and gaze: Jab tak use khush kiya jaa sake pakka Su Shi waapas mil sakti hai, yahan tak ki phir dusri Su Shi banaayi jaa sakti hai. Su Qiming ne mudkar us behad parichit bhavan ko dekha tha, thandi hasi di thi, \"Intezaar karo, hiran kis ke haath abhi tak tay nahi hai!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b18",
+      "scene_id": "ch268_s18",
+      "image_path": "scenes/ch268_s18.jpg",
+      "audio_path": "audio/b18.wav",
+      "start_sec": 332,
+      "end_sec": 353,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Su ghar mein. Rasoi ke andar, Su Wen farsh par andhere mein reng raha tha, poore chehre par pagal...pan aur kroor rang tha. \"Do boodhe cheez...yon, pehle se hi chaar din mujhe khaane ko nahi de rahe hain, sirf is liye ki main kuchh samay pagal raha tha mujhe is prakar sata rahe hain!\"",
+      "narration_hi": "Su ghar mein. Rasoi ke andar, Su Wen farsh par andhere mein reng raha tha, poore chehre par pagal...pan aur kroor rang tha. \"Do boodhe cheez...yon, pehle se hi chaar din mujhe khaane ko nahi de rahe hain, sirf is liye ki main kuchh samay pagal raha tha mujhe is prakar sata rahe hain!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Building look-back wide, cold smile upward.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "building"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Building look-back wide, cold smile upward.; preserve the listed scene geography. over-the-shoulder; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['building']. Depict this narration wordlessly through expression and gaze: Su ghar mein. Rasoi ke andar, Su Wen farsh par andhere mein reng raha tha, poore chehre par pagal...pan aur kroor rang tha. \"Do boodhe cheez...yon, pehle se hi chaar din mujhe khaane ko nahi de rahe hain, sirf is liye ki main kuchh samay pagal raha tha mujhe is prakar sata rahe hain!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b19",
+      "scene_id": "ch268_s19",
+      "image_path": "scenes/ch268_s19.jpg",
+      "audio_path": "audio/b19.wav",
+      "start_sec": 353,
+      "end_sec": 375,
+      "target_duration_sec": 22
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Intezaar karo, jab main Su Shi le lunga Su ghar ka sab kuchh le lunga, main bhi tum dono boodhon ko bhookh ka swaad chakhne dunga!\" \"Dhadam\" ek awaaz darwaze par tez se band hone ki awaaz aayi thi. Su Wen ki aankhon mein ummeed ki roshni ubhari thi, kamzor shareer ko kheench kar baahar ki ore rengne laga tha. \"Maa mujhe bhookh lagi hai......\"",
+      "narration_hi": "\"Intezaar karo, jab main Su Shi le lunga Su ghar ka sab kuchh le lunga, main bhi tum dono boodhon ko bhookh ka swaad chakhne dunga!\" \"Dhadam\" ek awaaz darwaze par tez se band hone ki awaaz aayi thi. Su Wen ki aankhon mein ummeed ki roshni ubhari thi, kamzor shareer ko kheench kar baahar ki ore rengne laga tha. \"Maa mujhe bhookh lagi hai......\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Building look-back wide, cold smile upward.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "building"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Building look-back wide, cold smile upward.; preserve the listed scene geography. detail insert; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['building']. Depict this narration wordlessly through expression and gaze: \"Intezaar karo, jab main Su Shi le lunga Su ghar ka sab kuchh le lunga, main bhi tum dono boodhon ko bhookh ka swaad chakhne dunga!\" \"Dhadam\" ek awaaz darwaze par tez se band hone ki awaaz aayi thi. Su Wen ki aankhon mein ummeed ki roshni ubhari thi, kamzor shareer ko kheench kar baahar ki ore rengne laga tha. \"Maa mujhe bhookh lagi hai......\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b20",
+      "scene_id": "ch268_s20",
+      "image_path": "scenes/ch268_s20.jpg",
+      "audio_path": "audio/b20.wav",
+      "start_sec": 375,
+      "end_sec": 401,
+      "target_duration_sec": 26
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "Abhi andar aayi Qin Xinlan turant thithak gayi thi, socha galat suna hai, andar nahi rok paayi thi poochha tha, \"Old Su, kya tumne koi harkat suni hai? Mujhe lagta hai khud thoda dimag kharab ho gaya hai.\"",
+      "narration_hi": "Abhi andar aayi Qin Xinlan turant thithak gayi thi, socha galat suna hai, andar nahi rok paayi thi poochha tha, \"Old Su, kya tumne koi harkat suni hai? Mujhe lagta hai khud thoda dimag kharab ho gaya hai.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Kitchen floor crawl dark close, desperate face.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kitchen floor crawl dark close, desperate face.; preserve the listed scene geography. establishing wide; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['floor']. Depict this narration wordlessly through expression and gaze: Abhi andar aayi Qin Xinlan turant thithak gayi thi, socha galat suna hai, andar nahi rok paayi thi poochha tha, \"Old Su, kya tumne koi harkat suni hai? Mujhe lagta hai khud thoda dimag kharab ho gaya hai.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b21",
+      "scene_id": "ch268_s21",
+      "image_path": "scenes/ch268_s21.jpg",
+      "audio_path": "audio/b21.wav",
+      "start_sec": 401,
+      "end_sec": 417,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "\"Kya kya harkat hai? Mat abhi waapas aakar mujhe... vehm...i bankar daraao!\" \"Nahi ah, maine sach mein kuchh awaaz suni hai, lagta hai chhote Wen ki awaaz hai?\" \"Woh abhi bhi upar bandha hua hai, tum yahan kaise uski awaaz sun sakti ho!\"",
+      "narration_hi": "\"Kya kya harkat hai? Mat abhi waapas aakar mujhe... vehm...i bankar daraao!\" \"Nahi ah, maine sach mein kuchh awaaz suni hai, lagta hai chhote Wen ki awaaz hai?\" \"Woh abhi bhi upar bandha hua hai, tum yahan kaise uski awaaz sun sakti ho!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Kitchen floor crawl dark close, desperate face.",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kitchen floor crawl dark close, desperate face.; preserve the listed scene geography. medium two-shot; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['floor']. Depict this narration wordlessly through expression and gaze: \"Kya kya harkat hai? Mat abhi waapas aakar mujhe... vehm...i bankar daraao!\" \"Nahi ah, maine sach mein kuchh awaaz suni hai, lagta hai chhote Wen ki awaaz hai?\" \"Woh abhi bhi upar bandha hua hai, tum yahan kaise uski awaaz sun sakti ho!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b22",
+      "scene_id": "ch268_s22",
+      "image_path": "scenes/ch268_s22.jpg",
+      "audio_path": "audio/b22.wav",
+      "start_sec": 417,
+      "end_sec": 435,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "\"Bandha hua?\" Jaise kya yaad aaya, Qin Xinlan turant chehra badal gayi thi, \"Bura hua hai! Maine woh khaana banaane wali aunty ko soochna ka intezaar karne ko kaha tha, chhote Wen ko bhool gayi thi! Yeh kaise hoga uska matlab woh in kuchh dinon hamesha khaana nahi khaaya hai!\"",
+      "narration_hi": "\"Bandha hua?\" Jaise kya yaad aaya, Qin Xinlan turant chehra badal gayi thi, \"Bura hua hai! Maine woh khaana banaane wali aunty ko soochna ka intezaar karne ko kaha tha, chhote Wen ko bhool gayi thi! Yeh kaise hoga uska matlab woh in kuchh dinon hamesha khaana nahi khaaya hai!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Kitchen floor crawl dark close, desperate face.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kitchen floor crawl dark close, desperate face.; preserve the listed scene geography. close reaction; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['floor']. Depict this narration wordlessly through expression and gaze: \"Bandha hua?\" Jaise kya yaad aaya, Qin Xinlan turant chehra badal gayi thi, \"Bura hua hai! Maine woh khaana banaane wali aunty ko soochna ka intezaar karne ko kaha tha, chhote Wen ko bhool gayi thi! Yeh kaise hoga uska matlab woh in kuchh dinon hamesha khaana nahi khaaya hai!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b23",
+      "scene_id": "ch268_s23",
+      "image_path": "scenes/ch268_s23.jpg",
+      "audio_path": "audio/b23.wav",
+      "start_sec": 435,
+      "end_sec": 455,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Baat khatm hote hi, dono ke kaanon mein kaanp...ti hui pukaar aayi thi, \"Maa ah ah ah ah......\" Awaaz ki ore dekhne par, sirf ek kamzor murjhaaya hua shareer farsh par ragad raha tha. Qin Xinlan ki putli bhookaal aaya tha, \"Beta ah!!\"",
+      "narration_hi": "Baat khatm hote hi, dono ke kaanon mein kaanp...ti hui pukaar aayi thi, \"Maa ah ah ah ah......\" Awaaz ki ore dekhne par, sirf ek kamzor murjhaaya hua shareer farsh par ragad raha tha. Qin Xinlan ki putli bhookaal aaya tha, \"Beta ah!!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Kitchen floor crawl dark close, desperate face.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kitchen floor crawl dark close, desperate face.; preserve the listed scene geography. over-the-shoulder; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['floor']. Depict this narration wordlessly through expression and gaze: Baat khatm hote hi, dono ke kaanon mein kaanp...ti hui pukaar aayi thi, \"Maa ah ah ah ah......\" Awaaz ki ore dekhne par, sirf ek kamzor murjhaaya hua shareer farsh par ragad raha tha. Qin Xinlan ki putli bhookaal aaya tha, \"Beta ah!!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b24",
+      "scene_id": "ch268_s24",
+      "image_path": "scenes/ch268_s24.jpg",
+      "audio_path": "audio/b24.wav",
+      "start_sec": 455,
+      "end_sec": 473,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Maa ah ah in kuchh dinon tum log aakhir kahan gaye the ah? Beta sach mein bahut kasht mein hai ah!\" \"Mujhe pyaas bhi aur thakaan bhi lagi hai, tum logon ne mujhe bistar par bandh kar rakha tha, kya tum log beta ko nahi chaahte ho ab?\"",
+      "narration_hi": "\"Maa ah ah in kuchh dinon tum log aakhir kahan gaye the ah? Beta sach mein bahut kasht mein hai ah!\" \"Mujhe pyaas bhi aur thakaan bhi lagi hai, tum logon ne mujhe bistar par bandh kar rakha tha, kya tum log beta ko nahi chaahte ho ab?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Kitchen floor crawl dark close, desperate face.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "floor"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Kitchen floor crawl dark close, desperate face.; preserve the listed scene geography. detail insert; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['floor']. Depict this narration wordlessly through expression and gaze: \"Maa ah ah in kuchh dinon tum log aakhir kahan gaye the ah? Beta sach mein bahut kasht mein hai ah!\" \"Mujhe pyaas bhi aur thakaan bhi lagi hai, tum logon ne mujhe bistar par bandh kar rakha tha, kya tum log beta ko nahi chaahte ho ab?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b25",
+      "scene_id": "ch268_s25",
+      "image_path": "scenes/ch268_s25.jpg",
+      "audio_path": "audio/b25.wav",
+      "start_sec": 473,
+      "end_sec": 493,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Su Wen ek ore khaana khaate hue apni takleef bata raha tha, woh chehra bechaara woh nazar ki takleef..., Qin Xinlan ko dekh kar aur sunkar dil mein chubhan ho rahi thi. \"Beta dheere khao, yeh pita maa ki galti hai, pita maa ko kaam par baahar jaana pada tha, baad mein pakka achhe se bharpaai karenge tumhari!\"",
+      "narration_hi": "Su Wen ek ore khaana khaate hue apni takleef bata raha tha, woh chehra bechaara woh nazar ki takleef..., Qin Xinlan ko dekh kar aur sunkar dil mein chubhan ho rahi thi. \"Beta dheere khao, yeh pita maa ki galti hai, pita maa ko kaam par baahar jaana pada tha, baad mein pakka achhe se bharpaai karenge tumhari!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Door return tight, double-take listening ears.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Door return tight, double-take listening ears.; preserve the listed scene geography. establishing wide; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door']. Depict this narration wordlessly through expression and gaze: Su Wen ek ore khaana khaate hue apni takleef bata raha tha, woh chehra bechaara woh nazar ki takleef..., Qin Xinlan ko dekh kar aur sunkar dil mein chubhan ho rahi thi. \"Beta dheere khao, yeh pita maa ki galti hai, pita maa ko kaam par baahar jaana pada tha, baad mein pakka achhe se bharpaai karenge tumhari!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b26",
+      "scene_id": "ch268_s26",
+      "image_path": "scenes/ch268_s26.jpg",
+      "audio_path": "audio/b26.wav",
+      "start_sec": 493,
+      "end_sec": 516,
+      "target_duration_sec": 23
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Nahi chaahiye maa, yeh khaana khaane ke baad main Su ghar chhod dunga, waise bhi is ghar mein mere liye rehne ki jagah khaali nahi hai, main phir us gande purane chhote gaon mein waapas jaunga.\"",
+      "narration_hi": "\"Nahi chaahiye maa, yeh khaana khaane ke baad main Su ghar chhod dunga, waise bhi is ghar mein mere liye rehne ki jagah khaali nahi hai, main phir us gande purane chhote gaon mein waapas jaunga.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Door return tight, double-take listening ears.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Door return tight, double-take listening ears.; preserve the listed scene geography. medium two-shot; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door']. Depict this narration wordlessly through expression and gaze: \"Nahi chaahiye maa, yeh khaana khaane ke baad main Su ghar chhod dunga, waise bhi is ghar mein mere liye rehne ki jagah khaali nahi hai, main phir us gande purane chhote gaon mein waapas jaunga.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b27",
+      "scene_id": "ch268_s27",
+      "image_path": "scenes/ch268_s27.jpg",
+      "audio_path": "audio/b27.wav",
+      "start_sec": 516,
+      "end_sec": 531,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Lekin maa, in dinon ka saath rehna main sach mein bahut khush hoon bahut khush hoon, maine kabhi tum logon ko dosh nahi diya hai, tumhe apne maa baap hone par, main is janm mein dil bhara hua hoon!\"",
+      "narration_hi": "\"Lekin maa, in dinon ka saath rehna main sach mein bahut khush hoon bahut khush hoon, maine kabhi tum logon ko dosh nahi diya hai, tumhe apne maa baap hone par, main is janm mein dil bhara hua hoon!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Door return tight, double-take listening ears.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Door return tight, double-take listening ears.; preserve the listed scene geography. close reaction; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door']. Depict this narration wordlessly through expression and gaze: \"Lekin maa, in dinon ka saath rehna main sach mein bahut khush hoon bahut khush hoon, maine kabhi tum logon ko dosh nahi diya hai, tumhe apne maa baap hone par, main is janm mein dil bhara hua hoon!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b28",
+      "scene_id": "ch268_s28",
+      "image_path": "scenes/ch268_s28.jpg",
+      "audio_path": "audio/b28.wav",
+      "start_sec": 531,
+      "end_sec": 547,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Katora chopstick ek patka tha, bada haath munh par ek pochha tha, Su Wen dridh...ta se uth khada hua tha, poore shareer par do shabd likhe hue the, chhodna! \"Pita maa main ja raha hoon, tum logon ke janm ke upkaar ka dhanyavaad, beta na layakh hai koi kshamata nahi hai, sirf agle janm mein chuka paunga!\"",
+      "narration_hi": "Katora chopstick ek patka tha, bada haath munh par ek pochha tha, Su Wen dridh...ta se uth khada hua tha, poore shareer par do shabd likhe hue the, chhodna! \"Pita maa main ja raha hoon, tum logon ke janm ke upkaar ka dhanyavaad, beta na layakh hai koi kshamata nahi hai, sirf agle janm mein chuka paunga!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Door return tight, double-take listening ears.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Door return tight, double-take listening ears.; preserve the listed scene geography. over-the-shoulder; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door']. Depict this narration wordlessly through expression and gaze: Katora chopstick ek patka tha, bada haath munh par ek pochha tha, Su Wen dridh...ta se uth khada hua tha, poore shareer par do shabd likhe hue the, chhodna! \"Pita maa main ja raha hoon, tum logon ke janm ke upkaar ka dhanyavaad, beta na layakh hai koi kshamata nahi hai, sirf agle janm mein chuka paunga!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b29",
+      "scene_id": "ch268_s29",
+      "image_path": "scenes/ch268_s29.jpg",
+      "audio_path": "audio/b29.wav",
+      "start_sec": 547,
+      "end_sec": 570,
+      "target_duration_sec": 23
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Paas mein Su Qiming, \"Ajeeb? Yeh lambe samay baad parichit swaad? Yeh paapi kya achha ho gaya?\" \"Beta tum mat jao, yeh pita maa ki galti hai, pita maa vaada karte hain phir aisa kabhi nahi hoga!\"",
+      "narration_hi": "Paas mein Su Qiming, \"Ajeeb? Yeh lambe samay baad parichit swaad? Yeh paapi kya achha ho gaya?\" \"Beta tum mat jao, yeh pita maa ki galti hai, pita maa vaada karte hain phir aisa kabhi nahi hoga!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Door return tight, double-take listening ears.",
+      "positions": {
+        "su_qiming": "left",
+        "su_wen": "center",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "door"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Door return tight, double-take listening ears.; preserve the listed scene geography. detail insert; show only su_qiming, su_wen, qin_xinlan; positions {\"su_qiming\": \"left\", \"su_wen\": \"center\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['door']. Depict this narration wordlessly through expression and gaze: Paas mein Su Qiming, \"Ajeeb? Yeh lambe samay baad parichit swaad? Yeh paapi kya achha ho gaya?\" \"Beta tum mat jao, yeh pita maa ki galti hai, pita maa vaada karte hain phir aisa kabhi nahi hoga!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b30",
+      "scene_id": "ch268_s30",
+      "image_path": "scenes/ch268_s30.jpg",
+      "audio_path": "audio/b30.wav",
+      "start_sec": 570,
+      "end_sec": 585,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Maa, main dridh irada rakhta hoon, ab tum rok mat lo mujhe!\" \"Nahi! Tum chale jaoge to hum log kaise jeeyenge!\" \"Maa ah ah......\" \"Beta!\" \"Maa ah!\" \"Beta!\"",
+      "narration_hi": "\"Maa, main dridh irada rakhta hoon, ab tum rok mat lo mujhe!\" \"Nahi! Tum chale jaoge to hum log kaise jeeyenge!\" \"Maa ah ah......\" \"Beta!\" \"Maa ah!\" \"Beta!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Embrace reunion wide, mother clutching son.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Embrace reunion wide, mother clutching son.; preserve the listed scene geography. establishing wide; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['arms']. Depict this narration wordlessly through expression and gaze: \"Maa, main dridh irada rakhta hoon, ab tum rok mat lo mujhe!\" \"Nahi! Tum chale jaoge to hum log kaise jeeyenge!\" \"Maa ah ah......\" \"Beta!\" \"Maa ah!\" \"Beta!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b31",
+      "scene_id": "ch268_s31",
+      "image_path": "scenes/ch268_s31.jpg",
+      "audio_path": "audio/b31.wav",
+      "start_sec": 585,
+      "end_sec": 597,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Ek samay mein, dono kas kar gale lag gaye the, dil ko chhune wala maa beta ka gehra pyaar dikhaa rahe the. Su Wen lagatar sisk raha tha, lagatar gala band ho raha tha, Qin Xinlan ki god mein sikud kar takleef saari dikha raha tha.",
+      "narration_hi": "Ek samay mein, dono kas kar gale lag gaye the, dil ko chhune wala maa beta ka gehra pyaar dikhaa rahe the. Su Wen lagatar sisk raha tha, lagatar gala band ho raha tha, Qin Xinlan ki god mein sikud kar takleef saari dikha raha tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Embrace reunion wide, mother clutching son.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Embrace reunion wide, mother clutching son.; preserve the listed scene geography. medium two-shot; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['arms']. Depict this narration wordlessly through expression and gaze: Ek samay mein, dono kas kar gale lag gaye the, dil ko chhune wala maa beta ka gehra pyaar dikhaa rahe the. Su Wen lagatar sisk raha tha, lagatar gala band ho raha tha, Qin Xinlan ki god mein sikud kar takleef saari dikha raha tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b32",
+      "scene_id": "ch268_s32",
+      "image_path": "scenes/ch268_s32.jpg",
+      "audio_path": "audio/b32.wav",
+      "start_sec": 597,
+      "end_sec": 616,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Jitna aisa hua, Qin Xinlan utna zyada apar...aadh mehsoos kar rahi thi, dekha beta is prakar toota hua bechaara hai, use laga apna dil jaise poori tarah tootne wala hai. \"Maa tum jaante ho us samay main kitna nirash tha? Mujhe bistar par bandha gaya tha pyaas aur bhookh lagi thi, yahan tak ki peshaab paakhaana sab jagah hi niptaana pada tha.\"",
+      "narration_hi": "Jitna aisa hua, Qin Xinlan utna zyada apar...aadh mehsoos kar rahi thi, dekha beta is prakar toota hua bechaara hai, use laga apna dil jaise poori tarah tootne wala hai. \"Maa tum jaante ho us samay main kitna nirash tha? Mujhe bistar par bandha gaya tha pyaas aur bhookh lagi thi, yahan tak ki peshaab paakhaana sab jagah hi niptaana pada tha.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Embrace reunion wide, mother clutching son.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Embrace reunion wide, mother clutching son.; preserve the listed scene geography. close reaction; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['arms']. Depict this narration wordlessly through expression and gaze: Jitna aisa hua, Qin Xinlan utna zyada apar...aadh mehsoos kar rahi thi, dekha beta is prakar toota hua bechaara hai, use laga apna dil jaise poori tarah tootne wala hai. \"Maa tum jaante ho us samay main kitna nirash tha? Mujhe bistar par bandha gaya tha pyaas aur bhookh lagi thi, yahan tak ki peshaab paakhaana sab jagah hi niptaana pada tha.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b33",
+      "scene_id": "ch268_s33",
+      "image_path": "scenes/ch268_s33.jpg",
+      "audio_path": "audio/b33.wav",
+      "start_sec": 616,
+      "end_sec": 641,
+      "target_duration_sec": 25
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Lekin main tum logon ko yaad karta hoon ah, main aakhri samay tum logon ko aakhri baar milna chaah raha tha, achha hai woh rassi bahut mazboot nahi thi, mere poori shakti lagakar jad...ne ke beech aakhir khul gaya tha, lekin isme mere poore chaar din lag gaye the\"",
+      "narration_hi": "\"Lekin main tum logon ko yaad karta hoon ah, main aakhri samay tum logon ko aakhri baar milna chaah raha tha, achha hai woh rassi bahut mazboot nahi thi, mere poori shakti lagakar jad...ne ke beech aakhir khul gaya tha, lekin isme mere poore chaar din lag gaye the\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Embrace reunion wide, mother clutching son.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Embrace reunion wide, mother clutching son.; preserve the listed scene geography. over-the-shoulder; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['arms']. Depict this narration wordlessly through expression and gaze: \"Lekin main tum logon ko yaad karta hoon ah, main aakhri samay tum logon ko aakhri baar milna chaah raha tha, achha hai woh rassi bahut mazboot nahi thi, mere poori shakti lagakar jad...ne ke beech aakhir khul gaya tha, lekin isme mere poore chaar din lag gaye the\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b34",
+      "scene_id": "ch268_s34",
+      "image_path": "scenes/ch268_s34.jpg",
+      "audio_path": "audio/b34.wav",
+      "start_sec": 641,
+      "end_sec": 661,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Main insaan phir se aazaad ho gaya hoon, lekin main pehle se hi aadhi taaqat nahi rakhta hoon, to maine upar se ek kadam ek kadam inferiore kar rasoi mein aaya tha, bas kuchh khaane ko paani peena chaah raha tha, lekin main khada bhi nahi ho paa raha tha...\"",
+      "narration_hi": "\"Main insaan phir se aazaad ho gaya hoon, lekin main pehle se hi aadhi taaqat nahi rakhta hoon, to maine upar se ek kadam ek kadam inferiore kar rasoi mein aaya tha, bas kuchh khaane ko paani peena chaah raha tha, lekin main khada bhi nahi ho paa raha tha...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Embrace reunion wide, mother clutching son.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "arms"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Embrace reunion wide, mother clutching son.; preserve the listed scene geography. detail insert; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['arms']. Depict this narration wordlessly through expression and gaze: \"Main insaan phir se aazaad ho gaya hoon, lekin main pehle se hi aadhi taaqat nahi rakhta hoon, to maine upar se ek kadam ek kadam inferiore kar rasoi mein aaya tha, bas kuchh khaane ko paani peena chaah raha tha, lekin main khada bhi nahi ho paa raha tha...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b35",
+      "scene_id": "ch268_s35",
+      "image_path": "scenes/ch268_s35.jpg",
+      "audio_path": "audio/b35.wav",
+      "start_sec": 661,
+      "end_sec": 681,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "\"Us samay main samajh gaya tha, main darta hoon phir pita maa nahi mil paunga!\" \"Lekin kise pata tha, aasmaan kripa hai, main lagbhag nahi chal sakta tha us samay tum log waapas aa gaye ho, aaj chahe main mar bhi jaaun keemat hai!\"",
+      "narration_hi": "\"Us samay main samajh gaya tha, main darta hoon phir pita maa nahi mil paunga!\" \"Lekin kise pata tha, aasmaan kripa hai, main lagbhag nahi chal sakta tha us samay tum log waapas aa gaye ho, aaj chahe main mar bhi jaaun keemat hai!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Farewell speech mid, bowl smashed rising.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Farewell speech mid, bowl smashed rising.; preserve the listed scene geography. establishing wide; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bowl']. Depict this narration wordlessly through expression and gaze: \"Us samay main samajh gaya tha, main darta hoon phir pita maa nahi mil paunga!\" \"Lekin kise pata tha, aasmaan kripa hai, main lagbhag nahi chal sakta tha us samay tum log waapas aa gaye ho, aaj chahe main mar bhi jaaun keemat hai!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b36",
+      "scene_id": "ch268_s36",
+      "image_path": "scenes/ch268_s36.jpg",
+      "audio_path": "audio/b36.wav",
+      "start_sec": 681,
+      "end_sec": 699,
+      "target_duration_sec": 18
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Mool roop se apar...aadh wali Qin Xinlan is baat se aur zyada apar...aadh wali ho gayi thi, aankh ke aansu tez behne lage the. Usne ek pakad kar Su Wen ka haath pakad liya tha, dil mein dukh se kaha tha, \"Beta tum bekaar baatein mat kaho, maa ke rehte maa tumhe kuchh nahi hone degi!\" \"Uuu maa!\" \"Uuu beta!\" \"Maa ah ha ha ah ah ah.......\"",
+      "narration_hi": "Mool roop se apar...aadh wali Qin Xinlan is baat se aur zyada apar...aadh wali ho gayi thi, aankh ke aansu tez behne lage the. Usne ek pakad kar Su Wen ka haath pakad liya tha, dil mein dukh se kaha tha, \"Beta tum bekaar baatein mat kaho, maa ke rehte maa tumhe kuchh nahi hone degi!\" \"Uuu maa!\" \"Uuu beta!\" \"Maa ah ha ha ah ah ah.......\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Farewell speech mid, bowl smashed rising.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Farewell speech mid, bowl smashed rising.; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bowl']. Depict this narration wordlessly through expression and gaze: Mool roop se apar...aadh wali Qin Xinlan is baat se aur zyada apar...aadh wali ho gayi thi, aankh ke aansu tez behne lage the. Usne ek pakad kar Su Wen ka haath pakad liya tha, dil mein dukh se kaha tha, \"Beta tum bekaar baatein mat kaho, maa ke rehte maa tumhe kuchh nahi hone degi!\" \"Uuu maa!\" \"Uuu beta!\" \"Maa ah ha ha ah ah ah.......\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b37",
+      "scene_id": "ch268_s37",
+      "image_path": "scenes/ch268_s37.jpg",
+      "audio_path": "audio/b37.wav",
+      "start_sec": 699,
+      "end_sec": 726,
+      "target_duration_sec": 27
+    },
+    {
+      "cast": [
+        "su_wen",
+        "qin_xinlan"
+      ],
+      "action": "Su Wen ek rona Qin Xinlan ne pehle kabhi nahi wale maa ke pyaar ko jaga diya tha, usne sab galti khud par thop di thi, agar apni laparwaahi nahi hoti, beta ko kaise yeh saza jhelni padti!",
+      "narration_hi": "Su Wen ek rona Qin Xinlan ne pehle kabhi nahi wale maa ke pyaar ko jaga diya tha, usne sab galti khud par thop di thi, agar apni laparwaahi nahi hoti, beta ko kaise yeh saza jhelni padti!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Farewell speech mid, bowl smashed rising.",
+      "positions": {
+        "su_wen": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Farewell speech mid, bowl smashed rising.; preserve the listed scene geography. close reaction; show only su_wen, qin_xinlan; positions {\"su_wen\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bowl']. Depict this narration wordlessly through expression and gaze: Su Wen ek rona Qin Xinlan ne pehle kabhi nahi wale maa ke pyaar ko jaga diya tha, usne sab galti khud par thop di thi, agar apni laparwaahi nahi hoti, beta ko kaise yeh saza jhelni padti!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b38",
+      "scene_id": "ch268_s38",
+      "image_path": "scenes/ch268_s38.jpg",
+      "audio_path": "audio/b38.wav",
+      "start_sec": 726,
+      "end_sec": 742,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen",
+        "su_qiming"
+      ],
+      "action": "Isi waqt, usne behad gussa bhi mehsoos kiya tha. Saaf taur par un maa baap ki galti yon kyun koi vyakti jaise mehsoos nahi kar sakta jaise asal mein wahan phone khelne laga tha! \"Su Qiming! Kya tumhaare paas dil hi nahi hai ah! Kaise abhi bhi phone khelne ka man hai ah!\"",
+      "narration_hi": "Isi waqt, usne behad gussa bhi mehsoos kiya tha. Saaf taur par un maa baap ki galti yon kyun koi vyakti jaise mehsoos nahi kar sakta jaise asal mein wahan phone khelne laga tha! \"Su Qiming! Kya tumhaare paas dil hi nahi hai ah! Kaise abhi bhi phone khelne ka man hai ah!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Farewell speech mid, bowl smashed rising.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "center",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Farewell speech mid, bowl smashed rising.; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan, su_wen, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"center\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['bowl']. Depict this narration wordlessly through expression and gaze: Isi waqt, usne behad gussa bhi mehsoos kiya tha. Saaf taur par un maa baap ki galti yon kyun koi vyakti jaise mehsoos nahi kar sakta jaise asal mein wahan phone khelne laga tha! \"Su Qiming! Kya tumhaare paas dil hi nahi hai ah! Kaise abhi bhi phone khelne ka man hai ah!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b39",
+      "scene_id": "ch268_s39",
+      "image_path": "scenes/ch268_s39.jpg",
+      "audio_path": "audio/b39.wav",
+      "start_sec": 742,
+      "end_sec": 763,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan"
+      ],
+      "action": "Su Qiming dar gaya tha taw par ek laparwaahi phone lagbhag gir gaya tha, usne maa beta gehra pyaar wale dono ki ore dekha tha, na khushi se kaha tha, \"To tum chaah rahi ho main kya karoon? Kya main bhi tum logon ki tarah yahan roun? Sirf rone se kya fayda hai!\"",
+      "narration_hi": "Su Qiming dar gaya tha taw par ek laparwaahi phone lagbhag gir gaya tha, usne maa beta gehra pyaar wale dono ki ore dekha tha, na khushi se kaha tha, \"To tum chaah rahi ho main kya karoon? Kya main bhi tum logon ki tarah yahan roun? Sirf rone se kya fayda hai!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Farewell speech mid, bowl smashed rising.",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "bowl"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Farewell speech mid, bowl smashed rising.; preserve the listed scene geography. detail insert; show only su_qiming, qin_xinlan; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['bowl']. Depict this narration wordlessly through expression and gaze: Su Qiming dar gaya tha taw par ek laparwaahi phone lagbhag gir gaya tha, usne maa beta gehra pyaar wale dono ki ore dekha tha, na khushi se kaha tha, \"To tum chaah rahi ho main kya karoon? Kya main bhi tum logon ki tarah yahan roun? Sirf rone se kya fayda hai!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b40",
+      "scene_id": "ch268_s40",
+      "image_path": "scenes/ch268_s40.jpg",
+      "audio_path": "audio/b40.wav",
+      "start_sec": 763,
+      "end_sec": 784,
+      "target_duration_sec": 21
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming"
+      ],
+      "action": "\"Su Qiming! Kya tumhaare dusri aurat bahar hai!\" Baaj...te hi dusri aurat, yeh ek baat ne Su Qiming ka chehra pal bhar mein badal diya tha. Lekin yeh abhi khatm nahi hua tha, Qin Xinlan ke agle shabd aur bhi bijli ki tarah dham gaya tha.",
+      "narration_hi": "\"Su Qiming! Kya tumhaare dusri aurat bahar hai!\" Baaj...te hi dusri aurat, yeh ek baat ne Su Qiming ka chehra pal bhar mein badal diya tha. Lekin yeh abhi khatm nahi hua tha, Qin Xinlan ke agle shabd aur bhi bijli ki tarah dham gaya tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Healed realization close, sanity dawning eyes.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "faces"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Healed realization close, sanity dawning eyes.; preserve the listed scene geography. establishing wide; show only qin_xinlan, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['faces']. Depict this narration wordlessly through expression and gaze: \"Su Qiming! Kya tumhaare dusri aurat bahar hai!\" Baaj...te hi dusri aurat, yeh ek baat ne Su Qiming ka chehra pal bhar mein badal diya tha. Lekin yeh abhi khatm nahi hua tha, Qin Xinlan ke agle shabd aur bhi bijli ki tarah dham gaya tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b41",
+      "scene_id": "ch268_s41",
+      "image_path": "scenes/ch268_s41.jpg",
+      "audio_path": "audio/b41.wav",
+      "start_sec": 784,
+      "end_sec": 803,
+      "target_duration_sec": 19
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_qiming",
+        "su_wen"
+      ],
+      "action": "\"Tum phone khelne ke alawa phone hi khelte ho! Tumhaare dil mein pakka bhoot hai! Kya kisi lomdi dis ya najaiz beti se baat. kar rahe ho!\" Katak ek Su Qiming ke dil mein ghabrahat ka sanket chamka tha.",
+      "narration_hi": "\"Tum phone khelne ke alawa phone hi khelte ho! Tumhaare dil mein pakka bhoot hai! Kya kisi lomdi dis ya najaiz beti se baat. kar rahe ho!\" Katak ek Su Qiming ke dil mein ghabrahat ka sanket chamka tha.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Healed realization close, sanity dawning eyes.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_qiming": "center",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "faces"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Healed realization close, sanity dawning eyes.; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_qiming, su_wen; positions {\"qin_xinlan\": \"left\", \"su_qiming\": \"center\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['faces']. Depict this narration wordlessly through expression and gaze: \"Tum phone khelne ke alawa phone hi khelte ho! Tumhaare dil mein pakka bhoot hai! Kya kisi lomdi dis ya najaiz beti se baat. kar rahe ho!\" Katak ek Su Qiming ke dil mein ghabrahat ka sanket chamka tha.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b42",
+      "scene_id": "ch268_s42",
+      "image_path": "scenes/ch268_s42.jpg",
+      "audio_path": "audio/b42.wav",
+      "start_sec": 803,
+      "end_sec": 819,
+      "target_duration_sec": 16
+    },
+    {
+      "cast": [
+        "su_qiming",
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Usne nazar waapas li thi, thandi awaaz se kaha tha, \"Tum bekaar bakwaas mat karo, main abhi to sirf doctor se poochh raha tha, kya tumne dekha nahi chhote Wen ab thoda alag hai?\" \"Kya alag hai, abhi bhi wahi pagal hai......\"",
+      "narration_hi": "Usne nazar waapas li thi, thandi awaaz se kaha tha, \"Tum bekaar bakwaas mat karo, main abhi to sirf doctor se poochh raha tha, kya tumne dekha nahi chhote Wen ab thoda alag hai?\" \"Kya alag hai, abhi bhi wahi pagal hai......\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "close reaction",
+      "geography": "Healed realization close, sanity dawning eyes.",
+      "positions": {
+        "su_qiming": "left",
+        "qin_xinlan": "center",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified",
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "faces"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Healed realization close, sanity dawning eyes.; preserve the listed scene geography. close reaction; show only su_qiming, qin_xinlan, su_wen; positions {\"su_qiming\": \"left\", \"qin_xinlan\": \"center\", \"su_wen\": \"right\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified; qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['faces']. Depict this narration wordlessly through expression and gaze: Usne nazar waapas li thi, thandi awaaz se kaha tha, \"Tum bekaar bakwaas mat karo, main abhi to sirf doctor se poochh raha tha, kya tumne dekha nahi chhote Wen ab thoda alag hai?\" \"Kya alag hai, abhi bhi wahi pagal hai......\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b43",
+      "scene_id": "ch268_s43",
+      "image_path": "scenes/ch268_s43.jpg",
+      "audio_path": "audio/b43.wav",
+      "start_sec": 819,
+      "end_sec": 836,
+      "target_duration_sec": 17
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Baat achanak ruk gayi thi, Qin Xinlan ne thithak kar god mein Su Wen ko dekha tha, tabhi ehsaas hua woh kamzor khud sambhal nahi paane wali suraksha ki zaroorat wali beta waapas aaya hai.",
+      "narration_hi": "Baat achanak ruk gayi thi, Qin Xinlan ne thithak kar god mein Su Wen ko dekha tha, tabhi ehsaas hua woh kamzor khud sambhal nahi paane wali suraksha ki zaroorat wali beta waapas aaya hai.",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "over-the-shoulder",
+      "geography": "Healed realization close, sanity dawning eyes.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "faces"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Healed realization close, sanity dawning eyes.; preserve the listed scene geography. over-the-shoulder; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['faces']. Depict this narration wordlessly through expression and gaze: Baat achanak ruk gayi thi, Qin Xinlan ne thithak kar god mein Su Wen ko dekha tha, tabhi ehsaas hua woh kamzor khud sambhal nahi paane wali suraksha ki zaroorat wali beta waapas aaya hai.. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b44",
+      "scene_id": "ch268_s44",
+      "image_path": "scenes/ch268_s44.jpg",
+      "audio_path": "audio/b44.wav",
+      "start_sec": 836,
+      "end_sec": 850,
+      "target_duration_sec": 14
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "\"Beta... beta... tum achhe ho gaye??\" \"Maa, pehle meri galti thi, haalaanki woh mera asli iraada nahi tha, lekin aakhir maine pita maa ko nuksaan pahunchaaya tha, main phir bhi chhod dunga...\" Yeh ehsaas... Sahi swaad hai!",
+      "narration_hi": "\"Beta... beta... tum achhe ho gaye??\" \"Maa, pehle meri galti thi, haalaanki woh mera asli iraada nahi tha, lekin aakhir maine pita maa ko nuksaan pahunchaaya tha, main phir bhi chhod dunga...\" Yeh ehsaas... Sahi swaad hai!",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "detail insert",
+      "geography": "Healed realization close, sanity dawning eyes.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "faces"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Healed realization close, sanity dawning eyes.; preserve the listed scene geography. detail insert; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['faces']. Depict this narration wordlessly through expression and gaze: \"Beta... beta... tum achhe ho gaye??\" \"Maa, pehle meri galti thi, haalaanki woh mera asli iraada nahi tha, lekin aakhir maine pita maa ko nuksaan pahunchaaya tha, main phir bhi chhod dunga...\" Yeh ehsaas... Sahi swaad hai!. No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b45",
+      "scene_id": "ch268_s45",
+      "image_path": "scenes/ch268_s45.jpg",
+      "audio_path": "audio/b45.wav",
+      "start_sec": 850,
+      "end_sec": 865,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen"
+      ],
+      "action": "Qin Xinlan ne zor se Su Wen ko gale laga liya tha, \"Ha ha ha, insaan pagal nahi hai taang bhi langdi nahi hai mera beta achha ho gaya hai, mera beta aakhir achha ho gaya hai!\"",
+      "narration_hi": "Qin Xinlan ne zor se Su Wen ko gale laga liya tha, \"Ha ha ha, insaan pagal nahi hai taang bhi langdi nahi hai mera beta achha ho gaya hai, mera beta aakhir achha ho gaya hai!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "establishing wide",
+      "geography": "Hidden phone corner cliff, half face covered.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hidden phone corner cliff, half face covered.; preserve the listed scene geography. establishing wide; show only qin_xinlan, su_wen; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Qin Xinlan ne zor se Su Wen ko gale laga liya tha, \"Ha ha ha, insaan pagal nahi hai taang bhi langdi nahi hai mera beta achha ho gaya hai, mera beta aakhir achha ho gaya hai!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b46",
+      "scene_id": "ch268_s46",
+      "image_path": "scenes/ch268_s46.jpg",
+      "audio_path": "audio/b46.wav",
+      "start_sec": 865,
+      "end_sec": 880,
+      "target_duration_sec": 15
+    },
+    {
+      "cast": [
+        "qin_xinlan",
+        "su_wen",
+        "su_qiming"
+      ],
+      "action": "Dono yahan utteejna se khushi me aansu baha rahe the. Dusri taraf, Su Qiming shareer ghuma kar aadha chehra dhak kar chup chaap phone kar raha tha. \"Pitaji! Hawaai jahaaz pehle hi utar gaya hai turant hawai jahaz se utarne wala hai! Tum jaldi aakar mujhe lene aaiye!\"",
+      "narration_hi": "Dono yahan utteejna se khushi me aansu baha rahe the. Dusri taraf, Su Qiming shareer ghuma kar aadha chehra dhak kar chup chaap phone kar raha tha. \"Pitaji! Hawaai jahaaz pehle hi utar gaya hai turant hawai jahaz se utarne wala hai! Tum jaldi aakar mujhe lene aaiye!\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_1",
+      "camera": "medium two-shot",
+      "geography": "Hidden phone corner cliff, half face covered.",
+      "positions": {
+        "qin_xinlan": "left",
+        "su_wen": "center",
+        "su_qiming": "right"
+      },
+      "outfits": {
+        "qin_xinlan": "registered/provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_wen": "registered provisional identity only; source wardrobe unspecified; do not invent costume details",
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hidden phone corner cliff, half face covered.; preserve the listed scene geography. medium two-shot; show only qin_xinlan, su_wen, su_qiming; positions {\"qin_xinlan\": \"left\", \"su_wen\": \"center\", \"su_qiming\": \"right\"}. Identity/wardrobe locks: qin_xinlan: registered/provisional identity only; source wardrobe unspecified; do not invent costume details; su_wen: registered provisional identity only; source wardrobe unspecified; do not invent costume details; su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Dono yahan utteejna se khushi me aansu baha rahe the. Dusri taraf, Su Qiming shareer ghuma kar aadha chehra dhak kar chup chaap phone kar raha tha. \"Pitaji! Hawaai jahaaz pehle hi utar gaya hai turant hawai jahaz se utarne wala hai! Tum jaldi aakar mujhe lene aaiye!\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b47",
+      "scene_id": "ch268_s47",
+      "image_path": "scenes/ch268_s47.jpg",
+      "audio_path": "audio/b47.wav",
+      "start_sec": 880,
+      "end_sec": 900,
+      "target_duration_sec": 20
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "Su Qiming chouk gaya tha, \"Itni jaldi? Kya kal hi pahunchna nahi tha kya?\" \"Arey, yeh pitaji ko hairaani dene ke liye hai na! Kya pitaji khush nahi hain?\" \"Ha ha santusht prakriti santusht hai pitaji sirf bahut zyada khush hain......\" \"Mujhe pata tha, to main tumhaara intezaar karungi! Haan, naani tumse kuchh baatein kehna chaah rahi hain...\"",
+      "narration_hi": "Su Qiming chouk gaya tha, \"Itni jaldi? Kya kal hi pahunchna nahi tha kya?\" \"Arey, yeh pitaji ko hairaani dene ke liye hai na! Kya pitaji khush nahi hain?\" \"Ha ha santusht prakriti santusht hai pitaji sirf bahut zyada khush hain......\" \"Mujhe pata tha, to main tumhaara intezaar karungi! Haan, naani tumse kuchh baatein kehna chaah rahi hain...\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_2",
+      "camera": "close reaction",
+      "geography": "Hidden phone corner cliff, half face covered.",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hidden phone corner cliff, half face covered.; preserve the listed scene geography. close reaction; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['phone']. Depict this narration wordlessly through expression and gaze: Su Qiming chouk gaya tha, \"Itni jaldi? Kya kal hi pahunchna nahi tha kya?\" \"Arey, yeh pitaji ko hairaani dene ke liye hai na! Kya pitaji khush nahi hain?\" \"Ha ha santusht prakriti santusht hai pitaji sirf bahut zyada khush hain......\" \"Mujhe pata tha, to main tumhaara intezaar karungi! Haan, naani tumse kuchh baatein kehna chaah rahi hain...\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b48",
+      "scene_id": "ch268_s48",
+      "image_path": "scenes/ch268_s48.jpg",
+      "audio_path": "audio/b48.wav",
+      "start_sec": 900,
+      "end_sec": 923,
+      "target_duration_sec": 23
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "\"Khans khans Qiming ah, hum pahunch gaye hain, main tumhe takleef nahi dungi, lekin tumhe samay milta hai to ek baar aana chaahiye, hum khaana khaakar achhe se milen.\"",
+      "narration_hi": "\"Khans khans Qiming ah, hum pahunch gaye hain, main tumhe takleef nahi dungi, lekin tumhe samay milta hai to ek baar aana chaahiye, hum khaana khaakar achhe se milen.\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_2",
+      "camera": "over-the-shoulder",
+      "geography": "Hidden phone corner cliff, half face covered.",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hidden phone corner cliff, half face covered.; preserve the listed scene geography. over-the-shoulder; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['phone']. Depict this narration wordlessly through expression and gaze: \"Khans khans Qiming ah, hum pahunch gaye hain, main tumhe takleef nahi dungi, lekin tumhe samay milta hai to ek baar aana chaahiye, hum khaana khaakar achhe se milen.\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b49",
+      "scene_id": "ch268_s49",
+      "image_path": "scenes/ch268_s49.jpg",
+      "audio_path": "audio/b49.wav",
+      "start_sec": 923,
+      "end_sec": 935,
+      "target_duration_sec": 12
+    },
+    {
+      "cast": [
+        "su_qiming"
+      ],
+      "action": "\"Main jaanta hoon tum neeche rehna chaahte ho pariwaar ko pata chalne se bacho main bhi samajhti hoon, isliye... tum sirf chaar paanch kafile dhoondh kar mujhe lene aa jao bas.\" \"Haan, ek kafila kam se kam dus Rolls jenis wali honi chaahiye, main haal mein kamar achhi nahi hai zyada hila...na nahi sakti hoon, kya tum samajh sako?\"",
+      "narration_hi": "\"Main jaanta hoon tum neeche rehna chaahte ho pariwaar ko pata chalne se bacho main bhi samajhti hoon, isliye... tum sirf chaar paanch kafile dhoondh kar mujhe lene aa jao bas.\" \"Haan, ek kafila kam se kam dus Rolls jenis wali honi chaahiye, main haal mein kamar achhi nahi hai zyada hila...na nahi sakti hoon, kya tum samajh sako?\"",
+      "source_status": "Hindi adaptation of text on unofficial public-reader page; publisher not independently verified; visual staging inferred",
+      "url": "https://www.8novel.com/read/32404/?3122393_2",
+      "camera": "detail insert",
+      "geography": "Hidden phone corner cliff, half face covered.",
+      "positions": {
+        "su_qiming": "center"
+      },
+      "outfits": {
+        "su_qiming": "registered provisional identity only; exact scene wardrobe beyond registry remains unspecified"
+      },
+      "props": [
+        "phone"
+      ],
+      "motion": [
+        "gentle push toward focal expression",
+        "hold on final syllable"
+      ],
+      "prompt": "16:9 modern urban manhua, precise near-black ink and restrained two-step cel shading. Hidden phone corner cliff, half face covered.; preserve the listed scene geography. detail insert; show only su_qiming; positions {\"su_qiming\": \"center\"}. Identity/wardrobe locks: su_qiming: registered provisional identity only; exact scene wardrobe beyond registry remains unspecified. Props: ['phone']. Depict this narration wordlessly through expression and gaze: \"Main jaanta hoon tum neeche rehna chaahte ho pariwaar ko pata chalne se bacho main bhi samajhti hoon, isliye... tum sirf chaar paanch kafile dhoondh kar mujhe lene aa jao bas.\" \"Haan, ek kafila kam se kam dus Rolls jenis wali honi chaahiye, main haal mein kamar achhi nahi hai zyada hila...na nahi sakti hoon, kya tum samajh sako?\". No readable writing, logos, captions, speech bubbles, extra people, or invented props. Keep injuries and violence non-graphic; no blood or close injury detail. All staging provisional; verify exact character anchors and source continuity before any future rendering.",
+      "beat_id": "b50",
+      "scene_id": "ch268_s50",
+      "image_path": "scenes/ch268_s50.jpg",
+      "audio_path": "audio/b50.wav",
+      "start_sec": 935,
+      "end_sec": 959,
+      "target_duration_sec": 24
+    }
+  ]
+}

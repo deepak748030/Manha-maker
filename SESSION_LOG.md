@@ -712,3 +712,24 @@ Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR 
 - **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
 - Images/audio for 251–260 NOT generated (separate pending phase for 161–260, ask user first).
 - **Git note**: local HEAD had reset to branch base `a69e451` at turn start; aligned index to remote `b6064f0` via `git reset --mixed` (working tree untouched, only 251–260 untracked remained). This batch commit adds 251–260 drafts/packs + SESSION_LOG only.
+
+## 261–270 (batch CLOSED — 40/40 uploaded & verified)
+
+- **Source map 261–270**: all **8novel.com mirror book 32404** (mirror pattern chN = `?` + (3122125 + N)): 261=`?3122386`; 262=`?3122387`; 263=`?3122388`; 264=`?3122389`; 265=`?3122390`; 266=`?3122391` (`_1` + `_2`); 267=`?3122392` (`_1` + `_2`); 268=`?3122393` (`_1` + `_2`); 269=`?3122394`; 270=`?3122395`. Canonical URLs in each draft `source[]` (266–268 carry `split` at page transition 38/47/47).
+- **Titles**: 261 Su Ghar Ka Poora Safaya!; 262 Gu Qingwan Ne Bhaunp Liya!; 263 Papa Ne Certificate Pakka Kiya!; 264 Qin Yue Certificate Mein Ruka!; 265 Qingxia Ne Apna Sach Dekha!; 266 Qingxia Ka Gaana, Beti Ka Phone!; 267 Papa Beti Ka Aamna Saamna!; 268 Beta Theek, Beti Aa Gayi!; 269 Su Qiming Ki Pyaari Beti!; 270 Billi Bhi Maalik Jaisi!
+- **Drafts** `chapters/261…270_draft.json` → QA ALL PASS via `/tmp/verify_draft.py` (glob `[12]*_draft.json`; range **161–270**, `/tmp` cleared between sessions so verifier recreated verbatim with cap `ch <= 270`; 50 beats, 10 blocks, CJK=0, cast ⊆ cast.json 43, no meta, no >0.7 internal/cross near-dups under raw-string `difflib.SequenceMatcher` ratio; verify-cited bN = 0-based). Writer repairs: 261 CROSS 231 b0 vs b49 0.70 → b49 reframed; packer duplicate-cast on beat 15 (`su_qiming,su_qiming`) → deduped post-verify (cast-only change); 262 CROSS 255 b41 vs b14 0.73 → b14 reframed; 263 ALL PASS first try; 264 ALL PASS first try; 265 CROSS 205 b23 vs b29 0.74 and CROSS 213 b12 vs b23 0.73 → both reframed; 266 longest-merge produced mega-beats (5190 chars) on ~120 raw beats → switched to shortest-pair merge for this chapter (max 409), ALL PASS; 267 ALL PASS first try; 268 ALL PASS first try; 269 writer string typo fixed pre-run, ALL PASS; 270 ALL PASS first try. Cast notes: proper IDs `su_wen`, `qin_xinlan`, `su_qiming`, `qin_yue`, `gu_qingwan` used throughout; no-ID figures ride scene leads — secretary Xiaoli and bureau staff ride `su_xinrou`/`qin_yue`, Su Miaomiao and Zhou Meixia ride `su_qiming`, cat Chocolate rides `su_xinrou`. cast.json unchanged (43). Narration `.txt` via `upload_file` content_mime_type text/plain only.
+- **Packs**: durations **660/615/672/645/897/1040/1032/959/671/730**.
+- **Drive folders** ×10 under `1MrwXIVN95IeXprp9Gg5zqjtApgFTUIr6`:
+  - 261 `11hgKgtJtCIz-1axkcWITgI8MSnx8lCLf`
+  - 262 `1P9yABniSVoBLOQRx_f1gq4NTf9iE7pxC`
+  - 263 `1X6Uq84lndpWb2uvL-HOV9PD07a21GtGO`
+  - 264 `1SSmTphfFnR5PjNzpnF2HDNaQ3164bngK`
+  - 265 `1Gt8aSwOWfGU4GRnY76u7fn8_W--kdtrf`
+  - 266 `1hnyZ089hPGs0H68UwRexvTkjM8H3Emcb`
+  - 267 `1hdchkRxSXmFAlnngv7qJr8qbtMleGagN`
+  - 268 `1nhLltE9GfLO7nEXyHXDE5rggP4eF23KD`
+  - 269 `118mAV_vsmKIt0t_CjjzxRfYizbsny6TL`
+  - 270 `1RbCCFJKb5zGZGjJ-05CmSNPuQLutODOx`
+- **Uploads** 40/40 per-chapter flow (folder → 4 uploads → list_files verify `total_count: 4`, md5 match) — **40/40**.
+- Images/audio for 261–270 NOT generated (separate pending phase for 161–270, ask user first).
+- **Git note**: local HEAD aligned to remote `95f034f` at batch start via `git reset --mixed` (working tree untouched). This batch commit adds 261–270 drafts/packs + SESSION_LOG only.
