@@ -2082,3 +2082,7 @@ Next B2: s04r + s10r + s11-s18.
 PASS: s04r, s11, s12, s13, s14, s15, s16, s17, s18.
 HOLD/rm: s10r (sofa line slices frame) — s10r2 hands-only leads B3.
 Next B3: s10r2 + s19-s27.
+
+## CH206 B3 — 27/50 (10 PASS, 0 HOLD)
+PASS: s10r2, s19, s20, s21, s22, s23, s24, s25, s26, s27.
+Next B4: s28-s37.
