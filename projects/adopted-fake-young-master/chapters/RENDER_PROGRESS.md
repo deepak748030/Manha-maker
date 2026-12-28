@@ -1579,3 +1579,6 @@ PASS s27-retry waist-up shrug; s28 Qingxia weary palm; s29 OTS hands-on-hips; s3
 
 ## CH191 B5-partial — 7/10 PASS (38/50)
 PASS s23-retry waist-crop tasting (no trousers surface); s33-retry furious fist + Bainian back-head edge dry; s35-retry jet-black fists GAP; s37 offering GAP; s38 pleading clasped; s39 OTS Muyan entry glare; s40 accusing GAP + defensive palms. HOLD: s31-retry Qingxia BANGS fringe; s36 Qingxia in NAVY HOODIE brown hair (wrong); s41 Muyan BURGUNDY hair + blazer. Retries in B6.
+
+## CH191 B6-partial — 7/8 PASS (45/50)
+PASS s31-retry no-bangs tussle GAP; s36-retry white-top Qingxia + foot GAP knife slab; s41-retry dark-hair Muyan arms-folded; s43 Bainian pout; s44 OTS Qingxia exasperated; s45 hand-hover GAP stomach; s46 Bainian chin-up collar-point GAP. HOLD s42 Muyan BURGUNDY hair + lavender blazer (cast drift). FINAL: s42-retry + s47-s50.

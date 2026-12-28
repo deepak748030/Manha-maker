@@ -434,3 +434,4 @@
 - CH191 B3-partial 25/50 (s23 jewelry, s27 jeans HOLD rm'd). Next B4: retries s23,s27 + s28-s35.
 - CH191 B4-partial 31/50 (s23/s31 jeans, s33 drop, s35 burgundy-hair HOLD rm'd). Next B5: retries s23,s31,s33,s35 + s36-s41.
 - CH191 B5-partial 38/50 (s31 bangs, s36 wrong-outfit, s41 Muyan-hair HOLD rm'd). Next B6: retries s31,s36,s41 + s42-s46.
+- CH191 B6-partial 45/50 (s42 Muyan hair/outfit HOLD rm'd). Next FINAL: s42-retry + s47-s50.
