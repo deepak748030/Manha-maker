@@ -1661,3 +1661,8 @@ Next B2: s03 retry emphatic NO tear drops/dry eye corners + s04 retry sleeved fa
 PASS: s03r scornful mocking laugh close, NO tear drops fixed. s04r OTS sleeved fabric back covering shoulders, sigh-explanation fixed. s11 wide wait-wait panic both palms raised own air GAP vs her slow calm head-shake. s12 medium pressing incredulous vs serene. s14 OTS truly-convinced serious. s15 detail bewildered no-anger wondering. s16 wide wife-or-sister calm question vs caught off-guard. s17 medium either-works sheepish stammer palms open. s18 closenaturally-angry root-cause resolve blazing glisten dry.
 HOLD (removed): s13 tiny white tear-well dots under both eyes on cheek skin (glisten-only lock).
 Next B3: s13 retry (no dots under eyes emphatic) + s19-s27 incl Wanqing doorway arrival sequence s24-s27.
+
+## CH194 B3 — 26/50 (9/10 PASS)
+PASS: s13r firm conviction close, under-eyes dry fixed. s19 OTS cold sideways glance. s20 detail going-to-sleep face turned away calm. s21 wide stillness lying-down pillow-divide, Xun frozen. s23 close lying waiting calm. s24 OTS door opens Wanqing frozen mid-step in blank doorway lamplight bg. s25 detail Wanqing death-pale frozen face modest robe. s26 wide triangle: doorway Wanqing + propped Muyan sleeved + startled Xun, pillow gaps. s27 medium Wanqing pale horrified stammer, partial edges both sides.
+HOLD (removed): s22 single SWEAT DROP on Xun cheek (bone-dry lock, applies to EVERYONE incl leads).
+Next B4: s22 retry emphatic no-sweat + s28-s36 dawn Su house sequence.
