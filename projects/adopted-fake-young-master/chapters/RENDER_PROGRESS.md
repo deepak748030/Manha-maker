@@ -2152,3 +2152,8 @@ Next B4: s27r + s30-s38.
 PASS: s27r, s31, s32, s33, s34, s35, s36, s37, s38.
 HOLD/rm: s30 (pink blush-hatch cheek).
 Next FINAL: s30r + s39-s47.
+
+## CH208 FINAL — 46/50 (9 PASS, 1 HOLD)
+PASS: s30r, s40, s41, s42, s43, s44, s45, s46, s47.
+HOLD/rm: s39 (pink cheek patches fleeing).
+Next CLOSE: s39r + s48-s50.
