@@ -488,3 +488,4 @@
 {"parent": "dbc006b411317e712f817351a37fc327dc765fef", "note": "CH184 B1: 9/10 PASS (s01-s05,s07-s10 rules arc) -> 9/50. Held s06 vibration lines -> B2 fix. Next B2 s06-fix + s11-s19.", "staged": {}}
 {"parent": "456df12c81320735578bb3d51fac5a3567e6c563", "note": "CH184 B2: 8/10 PASS (s06-fix + s11,s13-s18) -> 17/50. Held s12+s19 Qingxia brown-hair drift -> B3 fixes jet-black clause. Next B3: s12-fix+s19-fix+s20-s27.", "staged": {}}
 {"parent": "0e33260987bf06a1b2e844bb85c8db17175e7c7e", "note": "CH184 B3: 10/10 PASS (s12/s19 jet-black resolved + s20-s27) -> 27/50 clean. Next B4 s28-s37 acceptance/clean-order/hallway+Wanqing entry.", "staged": {}}
+{"parent": "ef553836707a0d47e3a2487145b17e625f7330db", "note": "CH184 B4: 10/10 PASS s28-s37 -> 37/50 clean. Next B5 s38-s47 evening/dinner arc (Wanqing surprise + sniff GAP cliffhanger setup).", "staged": {}}

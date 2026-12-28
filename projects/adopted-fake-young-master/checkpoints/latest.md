@@ -1,22 +1,22 @@
-# CH184 Batch-4 NEXT — 27/50 PASS clean (s28-s37 acceptance/clean-order/hallway)
+# CH184 Batch-5 NEXT — 37/50 PASS clean (s38-s47 evening/dinner arc)
 
-Committed PASS: s01-s27 all (27). No holds entering B4.
+Committed PASS: s01-s37 all (37). No holds entering B5.
 
-## B4 queue (10 gens)
-1. s28 close: MUYAN instructing soft-not-hard rule serious concerned, QINGXIA (JET-BLACK straight NOT brown/wavy) listening edge hands lap, GAP, tea cups blank no steam table edge.
-2. s29 OTS: over MUYAN shoulder back-head fg -> QINGXIA wooden foolish nodding understanding hands lap jet-black plain white top.
-3. s30 detail close: MUYAN faint soft smile "accepted" relief gentle expression, pearl centre-part, hands at own sides.
-4. s31 wide: QINGXIA joyfully wiping own tears with tissue (own hand to own face ok) grateful smile, MUYAN ordering behind, PLAIN broom leaning wall blank + tissue box table, no steam cups.
-5. s32 medium: MUYAN face cold ordering clean-room point own-air GAP, QINGXIA wiping tears edge happy, broom plain bg.
-6. s33 close: BAINIAN dismayed "phir main?" puffed shocked face hands own cheeks air auburn.
-7. s34 OTS: over QINGXIA shoulder back-head jet-black fg -> MUYAN broom-threat verbal stern point own-air GAP plain broom bg edge.
-8. s35 detail: BAINIAN pouting wronged drooped shoulders "fine I go" hands limp own sides auburn mustard.
-9. s36 wide hallway: guest-room door blank, BAINIAN fleeing frozen stride down corridor pouting, far bg WANQING (chestnut-copper WAVY hair+bangs, sage loungewear) emerging from her bedroom doorway sleepy evening — exact 2 people spaced.
-10. s37 medium: MUYAN shut-up hurry-clean stern point own-air, BAINIAN cornered edge shrinking hands up own-air innocence, living room blank.
+## B5 queue (10 gens)
+1. s38 close: BAINIAN frightened frozen RUN stride hallway "I go now" — mid-step frozen both feet off ground dynamic leap-step pose, arms pumping own sides, scared pout auburn mustard, blank hallway doors/walls dusky light, NO motion blur/lines.
+2. s39 wide: evening corridor, WANQING (chestnut-copper WAVY hair+bangs, sage loungewear) finally risen standing in her bedroom doorway sleepy slow blink, door blank, dusky hall lamps blank walls.
+3. s40 medium: WANQING walking lost-in-thought toward dining area, gaze distant unfocused unaware of extra person, hands slack own sides, hallway-to-dining transition blank.
+4. s41 wide DINING ROOM: dinner table set PLAIN blank dishes + blank water glasses (no steam/text), WANQING frozen mid-step staring OPEN-MOUTH shocked at seated QINGXIA (JET-BLACK straight plain white top) opposite, MUYAN seated calm at table head — exactly 3 women spaced, chairs blank.
+5. s42 medium two-shot across table: WANQING stunned pointing own-air at Qingxia "when did you come" wide eyes; QINGXIA equally surprised leaning back hands own lap "second sister you home" jet-black.
+6. s43 close: MUYAN recounting today's events calm explanatory hand gesture own-air above table, dishes blank foreground edge, ignoring the staring pair.
+7. s44 OTS: over QINGXIA jet-black back-head shoulder fg -> WANQING across table FLAMING angry brows knitted mouth open protest, hands gripping own chair back own side, dishes blank.
+8. s45 detail close: WANQING worried realisation — brows up wavy copper hair, wet glisten eyes, lips parted shocked-softening as she absorbs press-conference news, absolutely NO screens/phones/text/papers.
+9. s46 wide dining: WANQING questioning leaning across table own hands on own chair, MUYAN leaning in SNIFFING toward Wanqing hair with raised furrowed brows STOPPING a wide GAP away from face/hair (NO contact), damp hair strands on Wanqing ONLY absolutely NO sweat beads/drops, Qingxia watching bg.
+10. s47 medium: WANQING aggrieved outsider protest both hands pressed to own chest own body, wounded teary glisten eyes addressing Muyan across table, dishes blank GAP all.
 
-## Later arcs (locked)
-s38 close Bainian frightened frozen run-stride "I go now"; s39 wide evening corridor Wanqing risen sleepy doorway; s40 medium Wanqing lost-in-thought walking toward dining unaware extra person; s41 wide dining table blank dishes Wanqing frozen stare Qingxia opposite Muyan head; s42 medium mutual surprise across table; s43 close Muyan recounting gesture own-air; s44 OTS Wanqing angry-flame; s45 detail Wanqing worried realisation glisten no screens; s46 wide Wanqing questioning Muyan lean-sniff GAP brows raised wet strands ONLY; s47 medium Wanqing why-not-inform outsider hands own chest; s48 close Muyan calm sleeping-soundly reply; s49 OTS Muyan sniff twice furrowed GAP; s50 detail Wanqing damp messy hair bewildered NO sweat beads Muyan hand hover GAP.
+## FINAL arc remaining (locked)
+s48 close MUYAN calm light reply sleeping-soundly (Wanqing edge listening); s49 OTS Wanqing shoulder copper-wavy back-head fg -> MUYAN leaning sniffing twice brows furrowed GAP wide from hair; s50 detail WANQING damp messy hair strands bewildered wide eyes NO sweat beads, MUYAN hand hovering own-air GAP near hair not touching cliffhanger end.
 
 ## Canon locks
-QINGXIA JET-BLACK pitch-black STRAIGHT long NO bangs (NOT brown/auburn/wavy) emphatic repeat + close-ref FIRST. BAINIAN CHESTNUT-AUBURN ponytail+bangs amber beauty-mark mustard. XUN (done arc) brown hoodie hood DOWN mole spiky black. MUYAN center-part never ponytail pearl blazer+white collared shirt+black trousers. WANQING chestnut-copper WAVY+bangs sage loungewear sleepy s36+.
-ALL BLANK no text/numerals/logos/signs/UI/screens; cups NO steam cold-still; broom/tissue/dishes PLAIN blank. NO faceless fronts. CONTACT=GAP hover frozen (sniff = lean GAP never face contact). NO vibration/tremble/motion/swoosh/glyphs; NO sweat beads (wet hair strands only s46-s50). Tears ok NO snot. EXACTLY 2 arms/person. Sequential refs; verify HEAD first (stale reset if needed).
+QINGXIA JET-BLACK pitch-black STRAIGHT long NO bangs emphatic + close-ref first. WANQING chestnut-copper WAVY+bangs sage loungewear. MUYAN center-part never ponytail pearl blazer white collared shirt black trousers. BAINIAN auburn ponytail+bangs amber beauty-mark mustard (s38 only this batch).
+ALL BLANK no text/numerals/logos/signs/UI/screens/phones; dishes/glasses/bowls PLAIN blank; cups NO steam. NO faceless fronts. CONTACT=GAP (sniff lean stops wide short). NO vibration/tremble/motion-blur/swoosh/glyphs; NO sweat beads/drops anywhere (damp hair STRANDS only s46/s50). Tears glisten ok NO snot. EXACTLY 2 arms/person. Sequential refs; verify HEAD first.
