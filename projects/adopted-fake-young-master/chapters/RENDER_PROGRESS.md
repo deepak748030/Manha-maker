@@ -1522,3 +1522,6 @@ s01 wide kneel head-raised whisk floor; s03 denial close; s04 OTS finger-laugh; 
 
 ## CH189 B2 COMPLETE — 10/10 PASS (18/50)
 s02-fix BLACK trousers; s06-fix BLACK trousers full-legs; s11 wide palm-GAP bowed elder; s12 defiant protest; s13 cold whisper close; s14 OTS terrified; s15 Qingxia hands GAP-short no-grip substring; s16 wide trio lecture; s17 clasped-hands worry; s18 struck changed-face. Next B3: s19-s28.
+
+## CH189 B3 COMPLETE — 10/10 PASS (28/50)
+s19 OTS spat finger GAP + bowed bg; s20 firm-reply detail; s21 wide arguing GAP sofa; s22 silenced defensive palms; s23 dizzy bowed hands-floor dry; s24 OTS commanding finger; s25 low bowed forehead + broken-whisk pieces floor; s26 wide phone-ear blank + bowed; s27 scheming squint; s28 annoyed phone close blank. Next B4: s29-s38.
