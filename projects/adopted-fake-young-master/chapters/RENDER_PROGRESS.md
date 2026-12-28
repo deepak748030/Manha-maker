@@ -1582,3 +1582,6 @@ PASS s23-retry waist-crop tasting (no trousers surface); s33-retry furious fist 
 
 ## CH191 B6-partial — 7/8 PASS (45/50)
 PASS s31-retry no-bangs tussle GAP; s36-retry white-top Qingxia + foot GAP knife slab; s41-retry dark-hair Muyan arms-folded; s43 Bainian pout; s44 OTS Qingxia exasperated; s45 hand-hover GAP stomach; s46 Bainian chin-up collar-point GAP. HOLD s42 Muyan BURGUNDY hair + lavender blazer (cast drift). FINAL: s42-retry + s47-s50.
+
+## CH191 FINAL — 5/5 PASS → CH191 COMPLETE 50/50 ✅
+s42-retry dark-hair Muyan stop; s47 finger-jab GAP; s48 Xun incredulous; s49 lean GAP + Muyan cold face; s50 terrified Bainian twist vs icy Muyan inches GAP. CH191 done. Next: CH192 PREP.
