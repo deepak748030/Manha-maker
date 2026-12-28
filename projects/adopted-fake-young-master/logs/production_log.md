@@ -427,3 +427,4 @@
 - CH190 B5-partial committed 38/50 (7 PASS; s36/s39/s41 blocked held). Next B6: mat-wording retries + s42-s48.
 - CH190 B6 committed 48/50 (10/10 PASS). Next FINAL2: s49+s50.
 - CH190 FINAL-partial 49/50: s50 PASS; s49 blocked x2 held. Next FINAL-retry s49 only.
+- CH190 COMPLETE 50/50 (FINAL s49 PASS after 4 moderation blocks; s37-style partial-bottom framing worked).

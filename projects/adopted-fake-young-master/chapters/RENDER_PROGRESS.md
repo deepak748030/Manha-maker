@@ -1558,3 +1558,6 @@ s36-retry wide basement mat PASS; s39-retry OTS Antai+mat PASS; s41-retry scoldi
 
 ## CH190 FINAL-partial — s50 PASS (49/50)
 s50 Antai shocked close + Tengfei partial PASS. s49 OTS-grave+mat BLOCKED x2 this turn (held). Next FINAL-retry: s49 only (new attempt) -> CH190 COMPLETE.
+
+## CH190 FINAL-RETRY3 — s49 PASS → CH190 COMPLETE 50/50 ✅
+s49 medium two-shot Antai+Tengfei grave + elder topknot partial bottom (s37-safe framing after 4 blocks). CH190 done. Next: CH191 PREP.
