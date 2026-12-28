@@ -2027,3 +2027,8 @@ Next B3: s21-s30.
 ## CH204 B3 — 30/50 (10 PASS, 0 HOLD)
 PASS: s21, s22, s23, s24, s25, s26, s27, s28, s29, s30.
 Next B4: s31-s40.
+
+## CH204 B4 — 39/50 (9 PASS, 1 HOLD)
+PASS: s32, s33, s34, s35, s36, s37, s38, s39, s40.
+HOLD/rm: s31 (pink cheek wash laughing Xinrou) — s31r leads FINAL.
+Next FINAL: s31r + s41-s49.

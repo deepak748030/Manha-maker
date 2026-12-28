@@ -535,3 +535,4 @@
 - CH204 B1 10/50 (10 PASS clean sweep; Xinrou reveal look held). Next B2 s11-s20.
 - CH204 B2 20/50 (10 PASS clean sweep; one-bed argument + doorway). Next B3 s21-s30.
 - CH204 B3 30/50 (10 PASS clean sweep; floor negotiation + GAP separation). Next B4 s31-s40.
+- CH204 B4 39/50 (9 PASS; s31 HOLD pink-cheek rm'd, retry leads FINAL). Next FINAL s31r+s41-s49.
