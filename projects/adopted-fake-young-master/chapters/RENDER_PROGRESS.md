@@ -2147,3 +2147,8 @@ Next B3: s19r + s21-s29.
 PASS: s19r, s21, s22, s23, s24, s25, s26, s28, s29.
 FAILED: s27 (generation failed, not saved) — s27r leads B4.
 Next B4: s27r + s30-s38.
+
+## CH208 B4 — 37/50 (9 PASS, 1 HOLD)
+PASS: s27r, s31, s32, s33, s34, s35, s36, s37, s38.
+HOLD/rm: s30 (pink blush-hatch cheek).
+Next FINAL: s30r + s39-s47.
