@@ -449,3 +449,4 @@
 - CH193 B3 26/50 (10/10 PASS). Next B4 s27-s36.
 - CH193 B4-partial 31/50 (5/10 PASS: s29,s30,s33,s34,s35; HOLD s27/s28/s31/s32 bare-shoulder modesty, s36 bare shoulders+missing gesture). Next B5: 5 retries quilt-high-cover wording + s37-s41.
 - CH193 B5-partial 34/50 (PASS s38,s39,s40; HOLD s27r/s28r/s31r bare-shoulder, s32r Xun shirtless, s36r bare chest, s41 patch; s37 gen-fail). Next B6: v3 retries (hair-forward + full-sleeve arm + Xun tee emphatic) + s37 + s42-s44.
+- CH193 B6 39/50 (PASS s28,s32,s36,s42,s43; HOLD s27,s31,s37,s41,s44 modesty). Winning staging = visible sleeved nightdress top + waist-down quilt. Next B7: s45-s50 + 4 retries.

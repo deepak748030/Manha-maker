@@ -1630,3 +1630,9 @@ PASS: s38 close bitter laugh pained rejection, glisten eyes dry cheeks, quilt hi
 HOLD (removed): s27r small bare-shoulder patch; s28r bare-shoulder patch bottom-left; s31r bare shoulders both sides; s32r XUN SHIRTLESS bare chest (canon fail); s36r arm-flung gesture NOW present + his hands separate, but bare shoulder/chest prominent; s41 small bare-shoulder patch + head-tilt weak. s37 generation FAILED → retry next batch softer/shorter.
 B6 retry v3 wording locks: hair strands FORWARD over shoulders in front of quilt edge covering shoulder line; s36 FULL SLEEVE on flung arm shoulder-to-wrist; s32 Xun grey crew-neck tee emphatic NOT shirtless; s41 clear sideways head-tilt single pose.
 Next B6: retries s27,s28,s31,s32,s36,s41 + s37 retry + new s42,s43,s44 (10 gens). Then FINAL s45-s50 + leftover holds → 50/50 CLOSE.
+
+## CH193 B6 — 39/50 (5/10 PASS)
+PASS: s28v3 close earnest confession hair-forward no bare shoulder. s32v3 cold firm demand vs stricken silent, Xun grey tee fixed. s36v3 fierce shake-away FULL-SLEEVE arm flung own air, his recoiled arm GAP, pillow between. s42 medium palm-outstopped don't-touch GAP sleeved arm vs halted recoiling hand. s43 close Xun bowed guilty, hand settling onto own blanket, single head.
+HOLD (removed): s27v3 bare-shoulder patch behind hair persists; s31v3 bare arms sleeveless leaning; s41v3 sleeveless tube-top look (head-tilt now clear); s37r sleeveless bare shoulders/arms; s44 bare-shoulder patch.
+WINNING STAGING (s36/s42-proven) for ALL remaining Muyan retries: sitting up at headboard in VISIBLE modest nightdress top — round neckline at collarbone, full long sleeves covering shoulders+arms to wrists, fabric clearly drawn — quilt from WAIST down over legs only. Quilt-to-collarbone staging keeps generating bare patches/sleeveless wraps; abandon it for wides/mediums.
+Next B7: s45-s50 new (6) + retries s27,s31,s37,s41 (4) = 10 gens. Then FINAL: s44 retry + leftovers → 50/50 CLOSE.
