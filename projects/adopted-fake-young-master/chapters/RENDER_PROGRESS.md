@@ -1835,3 +1835,7 @@ Next B2: LEAD s04r+s07r + s11-s18.
 PASS: s04r, s07r, s13, s14, s15, s16, s17, s18.
 HOLD/rm: s11 (double-headed mop), s12 (expression too serene, no self-mocking laugh).
 Next B3: LEAD s11r+s12r (never double mop end; clear laugh) + s19-s26.
+
+## CH199 B3 — 26/50 (10 PASS, 0 HOLD)
+PASS: s11r, s12r, s19, s20, s21, s22, s23, s24, s25, s26.
+Next B4: s27-s36.
