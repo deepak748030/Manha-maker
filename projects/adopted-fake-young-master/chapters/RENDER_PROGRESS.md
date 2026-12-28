@@ -2162,3 +2162,7 @@ Next CLOSE: s39r + s48-s50.
 PASS: s39r, s48, s50.
 HOLD/rm: s49 (pink cheek patch).
 Next: s49r final retry.
+
+## CH208 LAST RETRY — 50/50 COMPLETE (1 PASS, 0 HOLD)
+PASS: s49r (plain-profile satisfied one-lakh close).
+CH208 COMPLETE 50/50. Next CH209 PREP.
