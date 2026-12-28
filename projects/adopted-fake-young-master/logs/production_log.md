@@ -531,3 +531,4 @@
 - CH203 B4 36/50 (10 PASS clean sweep). Next FINAL s37-s46.
 - CH203 FINAL 46/50 (10 PASS clean sweep; alley neighbours + Chocolate). Next CLOSE s47-s50 cliffhanger.
 - CH203 COMPLETE 50/50 (CLOSE 4/4 PASS; graceful-figure cliffhanger landed). Next CH204 PREP.
+- CH204 PREP 0/50 (Drive full-read; locked map in checkpoints/latest.md). Next B1 s01-s10.

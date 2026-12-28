@@ -2011,3 +2011,7 @@ Next CLOSE: s47-s50 (door handle, graceful figure debut, OTS denial, cliffhanger
 ## CH203 CLOSE — 50/50 COMPLETE
 PASS: s47, s48 (r2: switch-plate + lamp-glow attempts held), s49, s50.
 CH203 COMPLETE. Next: CH204 PREP.
+
+## CH204 PREP — 0/50
+Title: Dhokha Se Gali Mein Ruke Su Xun! (50 beats, 709s). Reveal: graceful figure = Xinrou.
+Next B1: s01-s10 bedside confrontation.
