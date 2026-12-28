@@ -1874,3 +1874,7 @@ Next B3: LEAD s12r+s13r+s16r (exactly-one-lamp + 3/4 dry-eye locks) + s21-s27.
 PASS: s12r, s13r, s16r (all retries clean), s21, s22, s23, s24, s26.
 HOLD/rm: s25 (star-sparkle earring), s27 (blush cheek discs).
 Next B4: LEAD s25r+s27r + s28-s35.
+
+## CH200 B4 — 35/50 (10/10 PASS clean)
+PASS: s25r, s27r, s28, s29, s30, s31, s32, s33, s34, s35. No HOLDs.
+Next B5: s36-s45 (placating hands, impatient breakfast order, cold-heart close, work-begins wide, clothes-move wide, Wanqing glare, Qingxia idle, chores montage, tea-escape attempt, OTS order).

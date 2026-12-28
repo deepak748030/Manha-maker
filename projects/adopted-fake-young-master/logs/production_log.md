@@ -502,3 +502,4 @@
 - CH200 B1 10/50 (10/10 clean midnight bedroom). Next B2 s11-s20.
 - CH200 B2 17/50 (7 PASS; HOLD s12/s16 dup lamp, s13 droplets). Next B3 retries lead + s21-s27.
 - CH200 B3 25/50 (8 PASS incl 3 retries clean; HOLD s25r sparkle earring, s27r blush discs). Next B4 s28-s35.
+- CH200 B4 35/50 (10/10 clean incl s25r/s27r retries). Next B5 s36-s45.
