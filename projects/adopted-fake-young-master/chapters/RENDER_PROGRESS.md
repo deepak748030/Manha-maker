@@ -1999,3 +1999,7 @@ Next B3: LEAD s17r+s18r + s21-s28.
 PASS: s18r, s21, s22, s24, s25, s26, s27, s28.
 HOLD/rm: s17r (wall lantern), s23 (wall sconces).
 Next B4: LEAD s17r2+s23r + s29-s36.
+
+## CH203 B4 — 36/50 (10 PASS, 0 HOLD)
+PASS: s17r2, s23r, s29, s30, s31, s32, s33, s34, s35, s36.
+Next FINAL: s37-s46.
