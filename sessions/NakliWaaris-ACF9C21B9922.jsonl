@@ -634,3 +634,4 @@
 {"parent": "d80d21601d4b53849a0b821c5170bc4fa940c88c", "note": "CH202 COMPLETE 50/50 s49r2 PASS. Next CH203 PREP.", "staged": {}}
 {"parent": "3b3779b248a62392f992174921f4d915d25740bd", "note": "CH203 PREP 0/50 map locked Drive FULL-read. Next B1 s01-s10.", "staged": {}}
 {"parent": "012d178e1cf85c640c4b7c33c44d2ad696939125", "note": "CH203 B1 10/50 10 PASS clean sweep. Next B2 s11-s20.", "staged": {}}
+{"parent": "6a1f9965f7d5254fec145b93f391495751483829", "note": "CH203 B2 18/50 8 PASS; HOLD s17r+s18r rm'd (3/4 cheek dots). Next B3: retries lead + s21-s28.", "staged": {}}

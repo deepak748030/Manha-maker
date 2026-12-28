@@ -1989,3 +1989,8 @@ Next B1: s01-s10.
 ## CH203 B1 — 10/50 (10 PASS, 0 HOLD)
 PASS: s01-s10 all.
 Next B2: s11-s20.
+
+## CH203 B2 — 18/50 (8 PASS, 2 HOLD)
+PASS: s11, s12, s13, s14, s15, s16, s19, s20.
+HOLD/rm: s17 (Xinrou cheek dot), s18 (Muyan cheek dot).
+Next B3: LEAD s17r+s18r + s21-s28.
