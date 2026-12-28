@@ -471,3 +471,4 @@
 - CH196 B2 18/50 (10/10 PASS incl s05r+s08r). Next B3 s19-s28.
 - CH196 B3 27/50 (9/10 PASS). HOLD s23 droplet. Next B4 s23r+s29-s37.
 - CH196 B4 37/50 (10/10 PASS incl s23r). Next B5 s38-s47.
+- CH196 B5 47/50 (10/10 PASS). Next FINAL s48-s50.
