@@ -1701,3 +1701,7 @@ Next B4: s29-s38 (10 gens) — confession deepens, demands begin.
 ## CH195 B4 — 38/50 (10/10 PASS)
 PASS: s29 OTS favor-Wen confession, s30 condition-bad detail, s31 dead-air wide, s32 living-road plea, s33 face-freezes close, s34 OTS yours-promise, s35 red-eyes GLISTEN detail (cheeks dry, no drops/dots), s36 one-sentence wide, s37 shout medium, s38 send-abroad firm close.
 Next B5: s39-s48 (10 gens). FINAL: s49-s50.
+
+## CH195 B5 — 48/50 (10/10 PASS)
+PASS: s39 OTS Xinlan impossible, s40 demand detail (no numerals anywhere), s41 refusal wide, s42 breakdown GLISTEN (cheeks dry), s43 distrust close, s44 rebuttal OTS, s45 adamant detail, s46 fearful wide, s47 trembling medium, s48 capitulation close (no documents).
+Next FINAL: s49-s50 (2 gens) — silence + incredulous cliffhanger.

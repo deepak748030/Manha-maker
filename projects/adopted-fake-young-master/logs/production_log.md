@@ -464,3 +464,4 @@
 - CH195 B2 18/50 (9/10 PASS, s01r fixed; HOLD s15 portrait-photos bg). Next B3: s15 retry + s20-s28.
 - CH195 B3 28/50 (10/10 PASS, s15r fixed). Next B4: s29-s38 confession + demands.
 - CH195 B4 38/50 (10/10 PASS confession s29-s38). Next B5: s39-s48 demands + capitulation.
+- CH195 B5 48/50 (10/10 PASS s39-s48). Next FINAL: s49-s50 cliffhanger.
