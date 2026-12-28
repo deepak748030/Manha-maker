@@ -1912,3 +1912,8 @@ Next B3: LEAD s06r + s17-s25.
 PASS: s17, s18, s19, s20, s21, s22, s24, s25.
 HOLD/rm: s06r (cheek dot), s23 (pink wash + dot). Xinrou CLOSE faces spawn pink/dot — retry downcast/sideways staging.
 Next B4: LEAD s06r2+s23r + s26-s33.
+
+## CH201 B4 — 30/50 (7 PASS, 3 HOLD)
+PASS: s06r2 (downcast retry FIXED), s26, s27, s29, s30, s31, s32.
+HOLD/rm: s23r, s28, s33 — cheek glisten dot under eye on eye-level Xinrou closes (recurring). Downcast profile staging is the proven fix.
+Next B5: LEAD s23r2+s28r+s33r (downcast) + s34-s40. Then FINAL s41-s50.

@@ -510,3 +510,4 @@
 - CH201 B1 6/50 partial (6 PASS; s05/s06/s08 gen-fail + s10 black-hair HOLD lead B2). Xinrou dark-brown hair lock added.
 - CH201 B2 15/50 (9 PASS; HOLD s06r pink-cheek/dot). Next B3: s06r + s17-s25.
 - CH201 B3 23/50 (8 PASS; HOLD s06r2+s23r cheek-dot/pink). Next B4: retries + s26-s33.
+- CH201 B4 30/50 (7 PASS; s06 fixed by downcast; HOLD s23r2/s28r/s33r cheek-dots). Next B5: downcast retries lead + s34-s40.
