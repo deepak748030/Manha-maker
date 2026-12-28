@@ -531,3 +531,4 @@
 {"parent": "b380513fe3dbc7838e119281f7ccb39c49585c95", "note": "CH190 B1-partial 5/50: 5 PASS, 5 held (blocked/sliver). Next B2: retries + s11-s15.", "staged": {}}
 {"parent": "efcba0a0dbe19c783259ece21a0b2cf17ffed5ad", "note": "CH190 B2 done 13/50: retries+s12/s13/s15 PASS, s11/s14 held. Next B3: retries + s16-s23.", "staged": {}}
 {"parent": "9d50df2952c449d31379391e8eb6457d5eddbd07", "note": "CH190 B3 done 22/50: 9/9 PASS, s19 held. Next B4: s19-retry + s24-s32.", "staged": {}}
+{"parent": "9683f042b099e1612cdc93b40f9e2578baa22e9d", "note": "CH190 B4 done 31/50: 9 PASS, s27 held. Next B5: retry + s33-s41.", "staged": {}}

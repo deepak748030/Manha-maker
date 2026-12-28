@@ -423,3 +423,4 @@
 - CH190 B1-partial committed 5/50 (s02 sliver, s04/s06/s09 blocked, s10 declined held). Next B2: 5 retries softer + s11-s15.
 - CH190 B2 committed 13/50 (8 PASS; s11 blocked, s14 sliver held). Next B3: 2 retries + s16-s23.
 - CH190 B3 committed 22/50 (9/9 PASS; s19 blocked held). Next B4: s19-retry + s24-s32.
+- CH190 B4 committed 31/50 (9 PASS; s27 jeans held). Next B5: s27-retry + s33-s41 basement set.

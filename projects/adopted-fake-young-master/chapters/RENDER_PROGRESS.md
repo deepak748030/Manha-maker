@@ -1546,3 +1546,6 @@ Retries ALL PASS with fewer refs/text-elder: s02-retry back-head Xun partial (no
 
 ## CH190 B3 — 9/9 PASS (22/50); s19 HOLD
 s11-retry EXACTLY SIX calm guards row doorway PASS; s14-retry leader questioning + dual back-head partials PASS; s16 Qiming palm-GAP answer wide; s17 leader warning palm GAP; s18 stretcher board-edge grips close PASS; s20 collar-mic detail hand GAP; s21 emptied room trio whisk pieces floor; s22 worried Qingxia + fg Xun partial crop-chest; s23 suppress-laugh smirk close. s19 moderation-BLOCKED (carriers mid-stride with board) -> retry standing-still-at-doorway wording next batch first slot. Next B4: s19-retry + s24-s32 (Xinlan rises + double-palm GAP freeze).
+
+## CH190 B4 — 9 PASS (31/50); s27 HOLD
+s19-retry carriers standing-still doorway board PASS; s24 OTS worried pair; s25 realizing detail; s26 Xinlan rising wide; s28 Xinlan shocked close; s29 OTS shrug palms GAP; s30 presenting palms detail; s31 double-palm GAP freeze wide (palms metres from recoil scream) PASS; s32 single-palm GAP medium PASS. HOLD s27 (blue jeans bottom edge — waist-up instruction ignored again, frame extended to hips) -> retry fg-close-chest-crop pattern (s22 success). Next B5: s27-retry + s33-s41 (scream OTS/shrug + basement arrival set).
