@@ -482,3 +482,4 @@
 - CH197 FINAL 48/50 (8/10 PASS; HOLD s47 droplet, s49 double-mop). Next: s47r+s49r CLOSE.
 - CH197 COMPLETE 50/50 CLOSE (retries s47r/s49r PASS). Next CH198 PREP.
 - CH198 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122323 verified, beats json not read. Next B1 s01-s10.
+- CH198 B1 9/50 (9/10 PASS; HOLD s06 puff glyph). Next B2 retry lead + s11-s19.
