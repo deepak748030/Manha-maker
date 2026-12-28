@@ -1810,3 +1810,8 @@ Next B5: LEAD s21r2+s30r+s32r + s33-s39.
 PASS: s21r2, s30r, s32r, s34, s35, s37, s38, s39.
 HOLD/rm: s33 (under-eye sparkle dots), s36 (wall-switch plate visible).
 Next B6: LEAD s33r+s36r + s40-s47.
+
+## CH198 B6 — 47/50 (10/10 PASS)
+PASS: s33r, s36r, s40-s47.
+HOLD/rm: none.
+Next FINAL: s48-s50 CLOSE.

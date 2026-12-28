@@ -596,3 +596,4 @@
 {"parent": "94451a50014db06c17896e7f3a33f1ea2122e7bf", "note": "CH198 B3 22/50 6 PASS (s12r s18r recovered, s23 reveal PASS); HOLD s20r/s21r/s22r/s25r rm'd. Next B4: 4 retries lead + s27-s32.", "staged": {}}
 {"parent": "53826de13c42e2043e3c196a0465ce2e67ea0ed1", "note": "CH198 B4 29/50 7 PASS (s20r s22r s25r recovered); HOLD s21r2 swirl + s30r claw-hands + s32r GAP-staging rm'd. Next B5: retries lead + s33-s39.", "staged": {}}
 {"parent": "2150964d80af4e940095c06af1477e4896cb94be", "note": "CH198 B5 37/50 8 PASS (s21r2 s30r s32r recovered); HOLD s33r eye-sparkles + s36r wall-switch rm'd. Next B6: retries lead + s40-s47.", "staged": {}}
+{"parent": "69617c8f963ddebaef0ec2af1b69a426c28f51e8", "note": "CH198 B6 47/50 clean 10/10 PASS (s33r s36r recovered); no HOLDs. Next FINAL s48-s50 CLOSE to 50/50.", "staged": {}}
