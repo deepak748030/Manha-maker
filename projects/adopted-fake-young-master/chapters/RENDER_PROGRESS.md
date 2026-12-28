@@ -1636,3 +1636,8 @@ PASS: s28v3 close earnest confession hair-forward no bare shoulder. s32v3 cold f
 HOLD (removed): s27v3 bare-shoulder patch behind hair persists; s31v3 bare arms sleeveless leaning; s41v3 sleeveless tube-top look (head-tilt now clear); s37r sleeveless bare shoulders/arms; s44 bare-shoulder patch.
 WINNING STAGING (s36/s42-proven) for ALL remaining Muyan retries: sitting up at headboard in VISIBLE modest nightdress top — round neckline at collarbone, full long sleeves covering shoulders+arms to wrists, fabric clearly drawn — quilt from WAIST down over legs only. Quilt-to-collarbone staging keeps generating bare patches/sleeveless wraps; abandon it for wides/mediums.
 Next B7: s45-s50 new (6) + retries s27,s31,s37,s41 (4) = 10 gens. Then FINAL: s44 retry + leftovers → 50/50 CLOSE.
+
+## CH193 B7 — 49/50 (10/10 PASS)
+New climax: s45 detail age-question, her face focus glisten, Xun tilted-head partial at edge single head. s46 wide pretty-enough pleading vs frozen shake-no tilt, pillow gap. s47 medium urgent questions mouth open vs his placating raised hand GAP own air. s48 close demanding-reason pleading-furious glisten dry cheeks. s49 OTS over Xun back-head fg lost-control emotional cry. s50 detail CLIFFHANGER Xun guilty confession mouth open bitter self-cursing, both hands clutching own blanket, alone, NO text/bubbles, NO Wanqing visual.
+Retries (winning staging — visible buttoned sleeved nightdress top, quilt waist-down): s27 crying-out destiny vs head-lowered listening. s31 leaning accusing teasing vs recoiled stiff. s37 bitter one-sided realization hollow smile vs downcast partial. s41 bitter laugh through glisten + single head-tilt shake-NO.
+Only s44 missing. Next FINAL: s44 retry (OTS mocking-laugh, winning staging) → 50/50 CLOSE.
