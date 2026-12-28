@@ -1790,3 +1790,8 @@ Next B2: LEAD s06r + s11–s19.
 PASS: s01-s03, s05, s07-s10.
 HOLD/rm: s04 (Muyan feet bare-merge into black patch), s06 (droplet streaks on Wanqing cheek).
 Next B2: LEAD s04r+s06r + s11-s19.
+
+## CH198 B2 — 16/50 (8/10 PASS)
+PASS: s04r, s06r, s11, s13-s17.
+HOLD/rm: s12 (Bainian barefoot, brown shoes missing), s18 (white dot droplet on Muyan cheek).
+Next B3: LEAD s12r+s18r + s19-s26.

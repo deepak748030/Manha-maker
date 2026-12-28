@@ -484,3 +484,4 @@
 - CH198 PREP 0/50 locked. Drive FULL-reads done, 8novel ?3122323 verified, beats json not read. Next B1 s01-s10.
 - CH198 B1 9/50 (9/10 PASS; HOLD s06 puff glyph). Next B2 retry lead + s11-s19.
 - CH198 B1-REDO 8/50 (8/10 PASS corrected CH178-180 look; HOLD s04 feet-patch, s06 cheek droplets). Next B2 retries lead + s11-s19.
+- CH198 B2 16/50 (8/10 PASS; HOLD s12 barefoot, s18 cheek dot). Next B3 retries lead + s19-s26.
