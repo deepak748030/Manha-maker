@@ -2052,3 +2052,7 @@ Next B2: s05r + s11-s19.
 ## CH205 B2 — 18/50 (9 PASS, 0 HOLD)
 PASS: s05r, s11, s12, s13, s14, s15, s16, s17, s18, s19.
 Next B3: s20-s29.
+
+## CH205 B3 — 29/50 (10 PASS, 0 HOLD) [count corrected from 18/50 header error]
+PASS: s20, s21, s22, s23, s24, s25, s26, s27, s28, s29.
+Next B4: s30-s39 sanitized ointment GAP sequence.

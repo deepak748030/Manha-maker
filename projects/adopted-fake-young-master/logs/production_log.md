@@ -541,3 +541,4 @@
 - CH205 PREP 0/50 (Drive FULL-read; rash + sanitized ointment locks). Next B1 s01-s10.
 - CH205 B1 9/50 (9 PASS; s05 blocked -> softened retry leads B2). Next B2 s05r+s11-s19.
 - CH205 B2 18/50 (9 PASS clean sweep incl s05r). Next B3 s20-s29.
+- CH205 B3 29/50 (10 PASS clean sweep; count corrected 19->29). Next B4 s30-s39.
