@@ -1795,3 +1795,8 @@ Next B2: LEAD s04r+s06r + s11-s19.
 PASS: s04r, s06r, s11, s13-s17.
 HOLD/rm: s12 (Bainian barefoot, brown shoes missing), s18 (white dot droplet on Muyan cheek).
 Next B3: LEAD s12r+s18r + s19-s26.
+
+## CH198 B3 — 22/50 (6/10 PASS)
+PASS: s12r, s18r, s19, s23, s24, s26.
+HOLD/rm: s20 (torso seam-split), s21 (swirl glyph + duplicate basins), s22 (Wanqing red/auburn hair), s25 (torso seam-split).
+Next B4: LEAD s20r+s21r+s22r+s25r + s27-s32.
