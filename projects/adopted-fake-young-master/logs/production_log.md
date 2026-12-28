@@ -371,3 +371,4 @@
 - 2026-12-22 CH183 B2: 8/10 PASS (s01/s02/s06 GAP fixes RESOLVED, s11-s13, s16, s17) committed; HELD s14 faceless-Muyan + s15 Qingxia-pattern -> B3 fixes -> 15/50.
 - 2026-12-22 CH183 B3: 10/10 PASS (s14/s15 fixes resolved, s18-s25) committed -> 25/50 clean.
 - 2026-12-22 CH183 B4: 9/10 PASS (s26-s28 GAP lunge/scold, s30-s35 living-room tea arc), s29 held extra-faceless/green-hoodie -> 34/50.
+- 2026-12-22 CH183 B5: 9/10 PASS (s29-fix entryway-3 resolved, s36-s37/s39-s44 stay-vote+celebration), s38 held Qingxia blazer-wardrobe -> 43/50.
