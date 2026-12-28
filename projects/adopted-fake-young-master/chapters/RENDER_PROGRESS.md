@@ -2103,3 +2103,8 @@ CH206 COMPLETE 50/50. Next CH207 PREP.
 
 ## CH207 PREP — 0/50
 Drive folder Chapter_207 (14UCjxpW6qcO-g3R9chF_Yz3aZ0duF3SV): narration 1loqx8tpNOSewWJs0nz8DNDLeXICmZG2w (9138B), BeatSync 1rVGDYgYRxIZ2HzF-GuFSgssOAvJMID-0 (16361B, 50/678s, Bhaiya Tum Dragon King To Nahi Ho?!), preprod 1FJxT-ePAMVqAgQIlsZ7om8j9dhj1e3VH (8270B), beats json 1w6YNfB5LLto0gHTxudu3BEqd_pNSNQVl (141349B, located NOT read). Source https://www.8novel.com/read/32404/?3122332. Daytime alley+eatery; Ye Chen + owner lady text-locked NO anchors; NO flashback/child-rescue/river drawn; blank shop signs; NO steam. Locked map in checkpoints/latest.md.
+
+## CH207 B1 — 9/50 (9 PASS, 1 HOLD)
+PASS: s01, s03, s04, s05, s06, s07, s08, s09, s10.
+HOLD/rm: s02 (brown dog paw intrudes corner).
+Next B2: s02r + s11-s19.
