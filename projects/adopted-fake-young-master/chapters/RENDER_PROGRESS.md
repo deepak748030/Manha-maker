@@ -1301,3 +1301,7 @@ s19 exec half-risen phone-to-ear blank screen papers blank boss absent PASS; s20
 
 ## CH181 Batch-4 — 10/10 PASS (2026-12-22)
 s29 legal dare close mic PASS; s30 brother accusation point own-air PASS; s31 stage wide crowd backs quiet stunned PASS; s32 typing hands BLANK keyboard+blank phone PASS; s33 two backs blank monitors PASS; s34 macro fingers blank keyboard PASS; s35 five blank monitors row + 3 backs PASS; s36 living room wide Xinlan pink/Qiming vest sofa backs blank TV PASS; s37 parents two-shot startled+grave PASS; s38 Xinlan alarmed call close hand chest PASS. Count 38/50.
+
+## CH181 Batch-5 — 9/10 PASS (2026-12-22)
+PASS: s39 OTS Xinlan pointing own-air Qiming turns to blank TV; s40 Qiming grave close; s41 wide parents backs + Wen wheelchair doorway bandage beige blazer; s42 Wen rolled-in glance; s43 Wen bandaged sigh close; s44 Qiming interrogation frown close; s46 wide trio Wen bandage-touch centre parents sofa blank TV; s47 Wen-Qiming medium explanation GAP; s48 Wen punchline close own-bandage touch.
+HELD s45 (removed, FINAL head fix): raised hand touched nose-side opposite the cheek bandage patch + TV rendered as black BACK panel slab. Fix: fingertips flat ON the white bandage patch same-side, TV FRONT blank glow visible. Count 47/50.

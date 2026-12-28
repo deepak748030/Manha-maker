@@ -357,3 +357,4 @@
 - 2026-12-22 CH181 B2: 10/10 PASS (s04-fix,s10-fix,s11-s18) committed -> 18/50.
 - 2026-12-22 CH181 B3: 10/10 PASS (s19-s28) committed -> 28/50.
 - 2026-12-22 CH181 B4: 10/10 PASS (s29-s38) committed -> 38/50.
+- 2026-12-22 CH181 B5: 9/10 PASS (s39-s44,s46-s48) committed; HELD s45 bandage-touch miss + TV back-panel, fix queued FINAL head -> 47/50.
