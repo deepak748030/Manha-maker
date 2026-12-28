@@ -1603,3 +1603,6 @@ s25 Bainian muttering pout fidgets own hoodie strings, Muyan stern edge. s26 wid
 
 ## CH192 B5-partial — 42/50 (8 PASS)
 s35 Xun resigned eyes-closed pulls own blanket edge. s36 wide door ajar dark gap, Xun startled lamp-off dim. s37 lamp ON surprised gaze to door. s38 Muyan doorway MODEST round-neck buttoned long-sleeve nightdress gentle smile hand on door edge — PERFECT modest lock. s39 OTS Muyan back-head -> Xun frozen stunned. s40 side: Muyan bed-edge profile corner-smile modest, Xun shrunk far side GAP mattress. s41 Xun nervous defensive hands vs Muyan calm questioning. s42 Xun forced grin stunned palms shrugged. s43+s44 FAILED generation (hold, retry softer in B6). Next B6: s43r,s44r,s45-s50.
+
+## CH192 B6 FINAL — 50/50 COMPLETE (8/8 PASS)
+s43-retry Muyan hurt seated bed-edge hands clasped lap modest buttoned. s44-retry OTS Xun back-head -> Muyan expectant querying tilt. s45 Xun pleading wave-off palm GAP, Muyan downcast partial edge. s46 wide bedroom Xun anxious toward door, Muyan opposite edge, wide gap. s47 Muyan calm-firm vs Xun clasped-blanket single frozen nod (no ghost). s48 Muyan secretive soft smile leaning forward bed-edge modest intact. s49 OTS Xun stiff back-head -> Muyan STANDING smoothing own MODEST dress front, 100% intact, calm. s50 Xun eyes-WIDE frozen shock gripping own blanket cliffhanger. CH192 COMPLETE 50/50.

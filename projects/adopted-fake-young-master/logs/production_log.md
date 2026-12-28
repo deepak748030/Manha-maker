@@ -442,3 +442,4 @@
 - CH192 B3 24/50 (8/8 PASS incl s17-retry). Next B4 s25-s34.
 - CH192 B4 34/50 (10/10 PASS, night bedroom Part B opened). Next B5 s35-s44.
 - CH192 B5-partial 42/50 (8 PASS; s43/s44 gen-failed HOLD). Next B6 FINAL: retries+s45-s50.
+- CH192 COMPLETE 50/50 (B6 FINAL 8/8 PASS incl s43/s44 softer retries; MODEST nightdress locks held entire Part B). Next CH193 PREP on approval.
