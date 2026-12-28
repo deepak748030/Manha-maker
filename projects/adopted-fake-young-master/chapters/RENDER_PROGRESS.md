@@ -1588,3 +1588,6 @@ s42-retry dark-hair Muyan stop; s47 finger-jab GAP; s48 Xun incredulous; s49 lea
 
 ## CH192 PREP — 0/50
 Title "Su Muyan Aadhi Raat Ko Aayi!" 662s. Drive FULL-read (Narration 8809B, BeatSync 17800B, preprod). 8novel ?3122317 VERIFIED. Map locked in checkpoints/latest.md: A broom scold+dining+cleaning b01-32 → B night bedroom visit b33-50. Broom GAP; MODEST nightdress override (never V-neck/slip); no clock. Next B1 s01-s10.
+
+## CH192 B1-partial — 7/9 PASS (7/50)
+PASS s02 begging GAP broom-low; s03 cold stare+broom floor; s04 OTS retort; s05 icy glare broom-top GAP; s06 shrink surrender; s09 OTS Wanqing cake-cut; s10 Wanqing puzzled. s01 BLOCKED (broom raised over cowering). HOLD: s07 Bainian nodding MOTION GHOST double-head; s08 Qingxia BANGS bob + Xun light-brown hair. Retries in B2 (s01 broom upright-at-side softer).

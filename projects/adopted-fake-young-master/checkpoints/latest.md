@@ -1,4 +1,4 @@
-# CH192 B1 NEXT — 0/50 (PREP base f9b46a5; CH191 COMPLETE 50/50)
+# CH192 B2 NEXT — 7/50 (B1-partial PASS s02,s03,s04,s05,s06,s09,s10; s01 BLOCKED broom-over-head; HOLD s07 nodding motion-ghost, s08 Qingxia bangs+Xun brown hair — retries first in B2 + s11-s17)
 
 CH192 "Su Muyan Aadhi Raat Ko Aayi!" — 662s, 50 beats. Drive folder `Chapter_192` `1exoc4_AYG02JIV1FKpGYOYMHtkXx2zAh`; BeatSync `1mJoVXRPLPwxq_FlnPr8hZD-SujNUeJCK` (17800B); Narration `1xuTynudSPgPOKROUufmnc94K_MlpvDRs` (8809B); preprod `179radqQx749VlrPZd1-MyqR2f8kAY5Po`; beats json `1--STBsOqgdxT8JsUW-5vvUnMcwhVMzxC` NOT read. 8novel `?3122317` VERIFIED 第192章 蘇沐顏半夜來訪 (prev `?3122316`, next `?3122318`).
 
