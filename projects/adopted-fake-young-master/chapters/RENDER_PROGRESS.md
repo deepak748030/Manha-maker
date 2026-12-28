@@ -2015,3 +2015,7 @@ CH203 COMPLETE. Next: CH204 PREP.
 ## CH204 PREP — 0/50
 Title: Dhokha Se Gali Mein Ruke Su Xun! (50 beats, 709s). Reveal: graceful figure = Xinrou.
 Next B1: s01-s10 bedside confrontation.
+
+## CH204 B1 — 10/50 (10 PASS, 0 HOLD)
+PASS: s01, s02, s03, s04, s05, s06, s07, s08, s09, s10.
+Next B2: s11-s20.
