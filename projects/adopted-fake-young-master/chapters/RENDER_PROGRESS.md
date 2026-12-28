@@ -2108,3 +2108,7 @@ Drive folder Chapter_207 (14UCjxpW6qcO-g3R9chF_Yz3aZ0duF3SV): narration 1loqx8tp
 PASS: s01, s03, s04, s05, s06, s07, s08, s09, s10.
 HOLD/rm: s02 (brown dog paw intrudes corner).
 Next B2: s02r + s11-s19.
+
+## CH207 B2 — 19/50 (10 PASS, 0 HOLD)
+PASS: s02r, s11, s12, s13, s14, s15, s16, s17, s18, s19.
+Next B3: s20-s29.
