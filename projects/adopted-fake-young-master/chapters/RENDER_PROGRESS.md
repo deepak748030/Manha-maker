@@ -2023,3 +2023,7 @@ Next B2: s11-s20.
 ## CH204 B2 — 20/50 (10 PASS, 0 HOLD)
 PASS: s11, s12, s13, s14, s15, s16, s17, s18, s19, s20.
 Next B3: s21-s30.
+
+## CH204 B3 — 30/50 (10 PASS, 0 HOLD)
+PASS: s21, s22, s23, s24, s25, s26, s27, s28, s29, s30.
+Next B4: s31-s40.
