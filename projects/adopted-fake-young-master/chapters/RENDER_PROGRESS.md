@@ -2048,3 +2048,7 @@ Drive folder Chapter_205 (1H8xx0_w-39YQuKPxKfYx15ZoYhRo44iL): narration 1F9KCsQk
 PASS: s01, s02, s03, s04, s06, s07, s08, s09, s10.
 BLOCKED: s05 (moderation, not saved) — s05r softened leads B2.
 Next B2: s05r + s11-s19.
+
+## CH205 B2 — 18/50 (9 PASS, 0 HOLD)
+PASS: s05r, s11, s12, s13, s14, s15, s16, s17, s18, s19.
+Next B3: s20-s29.
