@@ -1325,3 +1325,7 @@ ALL screens/TV/pages/papers/mic/handbag/plates/backdrop COMPLETELY BLANK (NO tex
 ## CH182 Batch-1 — 8/10 PASS (2026-12-22)
 PASS: s01 living trio wide speechless blank TV; s02 Wen calm + Qiming listening GAP; s03 Qiming truth-confusion close; s04 OTS Xinlan worry own-air gesture; s05 Qiming firm hand sofa-arm detail; s06 press tail wide reporters backs raised hands Qingxia podium; s08 Qingxia tearful reaction close mic edge; s09 OTS reporter back blank notebook to podium.
 HELD (removed, B2 head fixes): s07 podium+mic missing, cropped at blank white table void (fix: full podium+mic visible, hands on podium); s10 bg podium figure drifted BROWN-haired woman in light top (fix: bg figure BLACK long hair plain black-white dress Qingxia, blurred). Count 8/50.
+
+## CH182 Batch-2 — 9/10 PASS (2026-12-22)
+PASS: s07-fix full podium+plain mic hands podium reporters backs edge; s11 wide exit aisle head-bowed crowd backs; s12 aisle GAP walk hands clasped; s13 profile head-bowed exit glow; s14 OTS reporter shoulder/hand Qingxia aisle; s15 raised plain mic + blank notebook Qingxia doorway silhouette; s16 rest room wide doorway entry + fat exec & slim exec fronts blank papers/screen; s17 fat-exec point own-air scold Qingxia bowed GAP; s18 fat-exec furious scold close clean skin.
+HELD s10-fix v2 (removed): bg podium woman drifted AGAIN (cow-print/pattern dress + reddish wavy hair). Fix2 = NO bg woman at all, blurred EMPTY podium only. Count 17/50.
