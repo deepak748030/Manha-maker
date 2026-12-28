@@ -1501,3 +1501,6 @@ PASS: s01 wide turning recognition; s02 stunned realization (retry); s03 awed cl
 
 ## CH188 B2 COMPLETE — 10/10 PASS (19/50)
 s10 stunned-again close; s11 beard-stroke argue/seated; s12 indignant lecture index-up; s13 Xun cheeky grin seated; s14 OTS bulging-eye choked; s15 forced-laugh beard-stroke; s16 Xun standing laughing vs wary elder; s17 uncomfortable faltering; s18 deductive index-up close; s19 OTS silent stunned. Next B3: s20 + s21-s29 (fists GAP squared-off + two-finger block begins).
+
+## CH188 B3 COMPLETE — 10/10 PASS (29/50)
+s20 smug concluding close; s21 wide squared-off fist GAP own-shoulder + beard-stroke; s22 laughing lecture palm GAP; s23 laughing proposal fist edge; s24 OTS disdain squint whisk side; s25 casual-warning fist GAP; s26 wide two-finger block wide-air GAP no contact; s27 smug two-finger GAP; s28 smug lecture whisk edge; s29 OTS palm-open GAP. Next B4: s30 recoil clutch own hand + s31-s39 twist/punch/one-finger GAP.
