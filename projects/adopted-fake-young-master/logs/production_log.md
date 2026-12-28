@@ -549,3 +549,4 @@
 - CH206 B1 8/50 (8 PASS; s04 blush + s10 split HOLD/rm). Next B2 s04r+s10r+s11-s18.
 - CH206 B2 17/50 (9 PASS; s10r HOLD sofa-slice). Next B3 s10r2+s19-s27.
 - CH206 B3 27/50 (10 PASS clean sweep). Next B4 s28-s37.
+- CH206 B4 36/50 (9 PASS; s35 knee-crop HOLD). Next FINAL s35r+s38-s46.

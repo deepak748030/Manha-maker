@@ -2086,3 +2086,8 @@ Next B3: s10r2 + s19-s27.
 ## CH206 B3 — 27/50 (10 PASS, 0 HOLD)
 PASS: s10r2, s19, s20, s21, s22, s23, s24, s25, s26, s27.
 Next B4: s28-s37.
+
+## CH206 B4 — 36/50 (9 PASS, 1 HOLD)
+PASS: s28, s29, s30, s31, s32, s33, s34, s36, s37.
+HOLD/rm: s35 (bare-knee crop artifact).
+Next FINAL: s35r + s38-s46.
