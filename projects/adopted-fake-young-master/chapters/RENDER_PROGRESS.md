@@ -1519,3 +1519,6 @@ s49 OTS straight both-knees hands-on-thighs dense shock; s50 low kneeling-profil
 
 ## CH189 B1-partial — 8 PASS (8/50); s02+s06 HOLD
 s01 wide kneel head-raised whisk floor; s03 denial close; s04 OTS finger-laugh; s05 Qiming guarantee; s07 glare-up accusation; s08 palm-GAP recoil dry; s09 kowtow bow hands-floor; s10 humiliated rage fists. HOLD s02 (blue jeans crop) + s06 (Xun blue jeans full legs) -> fixes next turn first slots (BLACK trousers emphatic). Next B2: s02-fix + s06-fix + s11-s18.
+
+## CH189 B2 COMPLETE — 10/10 PASS (18/50)
+s02-fix BLACK trousers; s06-fix BLACK trousers full-legs; s11 wide palm-GAP bowed elder; s12 defiant protest; s13 cold whisper close; s14 OTS terrified; s15 Qingxia hands GAP-short no-grip substring; s16 wide trio lecture; s17 clasped-hands worry; s18 struck changed-face. Next B3: s19-s28.

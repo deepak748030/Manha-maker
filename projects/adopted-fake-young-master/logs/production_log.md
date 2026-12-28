@@ -414,3 +414,4 @@
 - CH188 COMPLETE 50/50 FINAL committed. Next: CH189 PREP (Drive FULL + 8novel verify + map lock).
 - CH189 PREP committed 0/50 (Wushou Ka Ant; GAP/no-blood locks; map in checkpoint). Next B1: s01-s10.
 - CH189 B1-partial committed 8/50 (s02/s06 held jeans). Next B2: s02-fix + s06-fix + s11-s18.
+- CH189 B2 committed 18/50. Next B3: s19-s28 (spat, dizzy, phone, broken whisk).

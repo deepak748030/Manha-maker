@@ -1,5 +1,5 @@
-# CH189 B2 NEXT — 8/50 (B1-partial 8 PASS; s02+s06 HOLD blue-jeans lock violation; base f5a672a)
-NEXT TURN ORDER (10 gens): 1) s02-FIX (emphatic BLACK trousers, never jeans) 2) s06-FIX (emphatic BLACK trousers full legs) 3) B2 s11-s18 map below. ALL violence = frozen GAP statue poses, wide empty air, NEVER contact/strike/slap/smash/grab wording; calm portrait wording. Then B3 s19-s28, B4 s29-s38, B5 s39-s48, FINAL s49+s50 (2 gens).
+# CH189 B3 NEXT — 18/50 (B2 s02-fix+s06-fix+s11-s18 10/10 PASS; base cef396d)
+NEXT TURN ORDER (10 gens): B3 s19-s28 map below — Qiming/Qingxia spat, dizzy bowed elder, phone-to-ear, broken-whisk brandish GAP. ALL frozen GAP; blank phone screen; broken whisk pieces floor static; NO blood/sweat/text. Then B4 s29-s38, B5 s39-s48, FINAL s49+s50 (2 gens).
 
 Title: "Wushou Ka Ant!" (8novel 第189章 無綬卒！ `?3122314` DIRECT VERIFIED prev ?3122313/next ?3122315; Drive folder `1LJWTvRRjCgDmG83LLqmw5St8dRS9NwkO`; Narration `1J2DZNHT_1nPBQMLKGHWeARla3FmMg4u8` FULL 10374B; BeatSync `1LkHyEgKoYXzzsYWo7dBQZiy8suohA7-M` FULL 19603B b01-b50 773s (b37-b42 shot-types by 5-cycle pattern + narration order); preprod `1lekHijqXuVeQsYQgNB1WYy1jTpXW1-MM` read; beats json `1Fh9bjaj5v6hjyf3xcuTlO5_Rs82_kbsD` NOT read.)
 
