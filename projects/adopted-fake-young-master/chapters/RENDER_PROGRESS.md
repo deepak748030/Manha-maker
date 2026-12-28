@@ -2091,3 +2091,8 @@ Next B4: s28-s37.
 PASS: s28, s29, s30, s31, s32, s33, s34, s36, s37.
 HOLD/rm: s35 (bare-knee crop artifact).
 Next FINAL: s35r + s38-s46.
+
+## CH206 FINAL — 45/50 (9 PASS, 1 HOLD)
+PASS: s35r, s38, s39, s40, s41, s43, s44, s45, s46.
+HOLD/rm: s42 (wrong Wanqing figure: loose brown hair, star earring, blush).
+Next CLOSE: s42r + s47-s50.
