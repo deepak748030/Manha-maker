@@ -2157,3 +2157,8 @@ Next FINAL: s30r + s39-s47.
 PASS: s30r, s40, s41, s42, s43, s44, s45, s46, s47.
 HOLD/rm: s39 (pink cheek patches fleeing).
 Next CLOSE: s39r + s48-s50.
+
+## CH208 CLOSE — 49/50 (3 PASS, 1 HOLD)
+PASS: s39r, s48, s50.
+HOLD/rm: s49 (pink cheek patch).
+Next: s49r final retry.

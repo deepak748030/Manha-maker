@@ -565,3 +565,4 @@
 - CH208 B3 28/50 (9 PASS; s27 gen-failed). Next B4 s27r+s30-s38.
 - CH208 B4 37/50 (9 PASS; s30 blush-hatch HOLD). Next FINAL s30r+s39-s47.
 - CH208 FINAL 46/50 (9 PASS; s39 cheek-pink HOLD). Next CLOSE s39r+s48-s50.
+- CH208 CLOSE 49/50 (3 PASS; s49 cheek-pink HOLD). Next s49r retry.
