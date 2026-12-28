@@ -1651,3 +1651,8 @@ Next: CH194 PREP on approval.
 Story: A revelation b01-05 (Wanqing confession aftermath, bitter laugh) → B plan b06-15 ("main Dusri Behen ko door kar dungi", panic, choice-right) → C stance b16-20 (wife-or-sister, root-cause, going to sleep) → D waiting b21-27 (Muyan lies down waiting, door opens, WANQING VISUAL doorway freeze death-pale) → E dawn Su house b28-35 (Qiming worried, bandaged Wen window strategist, Xinlan, Xinrou arrival, Su Shi task) → F negotiation b36-45 (president snatch fear) → G twist b46-50 (Asli Maalik/chairman declaration cliffhanger).
 Locks: CH193 winning staging sleeved buttoned nightdress top + quilt waist-down; Xun tee ALWAYS; Wanqing visual s24-s27 ONLY (anchor); Wen bandaged window; Xinrou TEXT-LOCKED no anchor (mid-20s, hair tied back, plain sweater+trousers); s35 shoulder-pat GAP hover; NO clock/company signs/documents visuals.
 Next B1 s01-s10.
+
+## CH194 B1-partial — 8/50 (8/10 PASS)
+PASS: s01 wide frozen stunned revelation vs confession, pillow gap, sleeved+buttoned Tee. s02 medium hollow joy-or-sorrow unreadable. s05 detail cannot-accept grave face hands flat on own blanket. s06 wide bowed sorry confession vs bitter frozen. s07 medium wooden flat nod promise. s08 close shocked constricted pupils. s09 OTS cold serious oath. s10 detail cold-calm logic vs protesting partial profile.
+HOLD (removed): s03 single TEAR DROP visible at eye corner (glisten-only lock). s04 foreground back-view drew bare shoulders + thin camisole strap (sleeved-back lock).
+Next B2: s03 retry emphatic NO tear drops/dry eye corners + s04 retry sleeved fabric BACK covering shoulders completely + new s11-s18.

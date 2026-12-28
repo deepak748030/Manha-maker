@@ -453,3 +453,4 @@
 - CH193 B7 49/50 (10/10 PASS incl s50 cliffhanger + s27/s31/s37/s41 retries fixed). Next FINAL: s44 retry only → 50/50 CLOSE.
 - CH193 COMPLETE 50/50 FINAL CLOSE (s44 retry PASS). Next CH194 PREP on approval (Drive "Chapter_194", 8novel ?3122319).
 - CH194 PREP done 0/50 (base 9e3dda9 CH193 COMPLETE). Drive folder 1He5G96s; Narration/BeatSync/preprod FULL; 8novel ?3122319 VERIFIED. Next B1 s01-s10.
+- CH194 B1-partial 8/50 (PASS s01,s02,s05-s10; HOLD s03 tear drop, s04 fg bare-strap back). Next B2: 2 retries + s11-s18.
