@@ -391,3 +391,4 @@
 - CH185 FINAL committed -> 50/50 COMPLETE.
 - CH186 PREP: Drive FULL + 8novel ?3122311 verified; beat map locked (Wen bandage b21+, all-slaps-GAP, static shards, blank handbag). B1 = s01-s10.
 - CH186 B1: 9/10 PASS committed (s01-s05,s07-s10) -> 9/50. s06 moderation-blocked -> B2 fix softened (no face-directed palm). B2 = s06-fix + s11-s19.
+- CH186 B2: 9/9 PASS committed (s06-fix softened + s11-s18) -> 18/50. s16 transient-fail retry OK; s19 deferred turn-limit -> B3 first. B3 = s19,s20,s21-s28 (bandage arc).
