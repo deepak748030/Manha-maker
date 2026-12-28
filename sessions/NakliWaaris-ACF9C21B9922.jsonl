@@ -514,3 +514,4 @@
 {"parent": "0bbbe390439792e1fd0ea16acda54c43d0757afd", "note": "CH187 B5 done 47/50: s37-fix+s39-s47 PASS incl Wushou debut. Next FINAL s48-s50.", "staged": {}}
 {"parent": "e7543f58072cb1ff14e57d43fdfb7521d0cc0a42", "note": "CH187 FINAL done 50/50 COMPLETE: s48-s50 PASS. Next CH188 PREP on approval.", "staged": {}}
 {"parent": "a506919cc175ee93ef8fbfb00e6ec77dbf60a54f", "note": "CH188 PREP done: Drive FULL + 8novel ?3122313 verified; combat GAP map locked. Next B1 s01-s10.", "staged": {}}
+{"parent": "aa7e087632c0279c714bed900abdcb9c628fa7d4", "note": "CH188 B1 partial 9/50: s01-s09 PASS (s02 block retry PASS), s10 deferred. Next: s10 + B2 s11-s19.", "staged": {}}

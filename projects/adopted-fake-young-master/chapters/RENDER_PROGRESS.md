@@ -1495,3 +1495,6 @@ s48 dizzy close; s49 OTS competitive grin; s50-fix glisten-only clean cheeks (v1
 
 ## CH188 PREP — 0/50 (beat map locked)
 Title "Su Xun Aur Wushou Ka Aamna-Saamna!" Drive folder 15IHCxKdWuXYwsKQYoLN6V6rT0XDhIygS; Narration 1cXYABqBZvaDcow0ae2bodbR7oozTPdLD FULL 7115B; BeatSync 12KNXAe7VgrHPpngi38Xxm2hw6yUsm0dL FULL b01-b50 546s; preprod read; beats json NOT read. 8novel ?3122313 第188章 DIRECT VERIFIED prev ?3122312 next ?3122314, body matches beat-for-beat. Living-room sofa trio ONLY (Xun seated b01-15 -> standing b16+; Wushou whisk-down; Qiming from b04; NO Wen/Qingxia/Xinlan staged). COMBAT LOCKS: all strikes/blocks/twist/pressure = frozen GAP no contact, no motion blur (override), no crack/Pa/Thud text. Batches: B1 s01-s10, B2 s11-s20, B3 s21-s30, B4 s31-s40, B5 s41-s49, FINAL s50 solo. Full map in checkpoints/latest.md.
+
+## CH188 B1 PARTIAL — 9 PASS (9/50), s10 deferred (10-gen cap; s02 v1 moderation-block, retry PASS)
+PASS: s01 wide turning recognition; s02 stunned realization (retry); s03 awed close; s04 OTS Qiming bewildered; s05 stern palm GAP + whisk; s06 polite-smile wide trio; s07 frozen smile; s08 earnest intro; s09 OTS Xun flat unimpressed. Next: s10 + s11-s19.

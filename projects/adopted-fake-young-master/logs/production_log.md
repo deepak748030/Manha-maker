@@ -406,3 +406,4 @@
 - CH187 FINAL committed -> 50/50 COMPLETE (Wushou debut chapter). Next CH188 PREP on approval.
 - CH187 FINAL committed -> 50/50 COMPLETE.
 - CH188 PREP: Drive FULL + 8novel ?3122313 verified; map locked (living-room trio, ALL combat GAP frozen, no-contact wording). B1 = s01-s10.
+- CH188 B1 partial committed 9/50 (s10 deferred cap). Next: s10 + s11-s19.
