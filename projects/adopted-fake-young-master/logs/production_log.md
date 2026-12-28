@@ -457,3 +457,4 @@
 - CH194 B2 17/50 (9/10 PASS incl s03r/s04r retries fixed; HOLD s13 under-eye dots). Next B3: s13 retry + s19-s27 Wanqing arrival.
 - CH194 B3 26/50 (9/10 PASS incl Wanqing arrival s24-s27; HOLD s22 Xun sweat drop). Next B4: s22 retry + s28-s36 dawn house.
 - CH194 B4 36/50 (10/10 PASS: s22r fixed + dawn Su house s28-s36). Next B5: s37-s46 negotiation; FINAL s47-s50.
+- CH194 B5 46/50 (10/10 PASS negotiation s37-s46). Next FINAL: s47-s50 cliffhanger.

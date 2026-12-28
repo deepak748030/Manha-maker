@@ -1671,3 +1671,7 @@ Next B4: s22 retry emphatic no-sweat + s28-s36 dawn Su house sequence.
 PASS: s22r stunned medium, cheek bone-dry fixed (mole intact). s28 Qiming worried close. s29 OTS Xinlan back-of-head fg, Wen bandaged resting bg. s30 Xinlan gritting-teeth fury detail. s31 Xinrou doorway arrival wide, Xinlan turning, Qiming edge. s32 work-question medium Xinrou vs Qiming profile. s33 Xinrou joyful close eyes-crinkled smile. s34 OTS Xinrou back-of-head fg, Xinlan solemn entrusting bg. s35 shoulder-pat HOVER GAP detail (hand above shoulder, air gap visible). s36 wide must-go: Xinrou turning to door, Xinlan hand raised, Qiming edge.
 NOTE: anchor paths = characters/anchors/<char>/v01/<file>; Xinrou anchor EXISTS (su_xinrou/v01/close.png) — use it.
 Next B5: s37-s46 Part F negotiation + s46 twist opener (10 gens). FINAL after: s47-s50.
+
+## CH194 B5 — 46/50 (10/10 PASS)
+PASS: s37 trapped medium. s38 pleading close. s39 OTS objection. s40 Qiming glance-back, Wen bandaged window bg, Xinrou edge. s41 wide pair fg + Wen window-center bg. s42 folded-own-hands pleading vs earnest appeal. s43 firm declaration close. s44 OTS brows-knit fear. s45 calm reassuring detail + worried edge. s46 think-thrice wide, Qiming sobering.
+Next FINAL: s47-s50 (4 gens) = chairman-twist cliffhanger, expression only.
