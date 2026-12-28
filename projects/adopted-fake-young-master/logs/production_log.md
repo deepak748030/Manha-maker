@@ -560,3 +560,4 @@
 - CH207 FINAL 46/50 (10 PASS clean sweep). Next CLOSE s47-s50.
 - CH207 CLOSE 50/50 COMPLETE (s47-s50 PASS). Next CH208 PREP.
 - CH208 PREP 0/50 (Drive FULL-read; eatery standoff map, blank-cheque lock). Next B1 s01-s10.
+- CH208 B1 10/50 (10 PASS clean sweep). Next B2 s11-s20.
