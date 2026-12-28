@@ -1531,3 +1531,6 @@ s29 OTS brandish broken-handle GAP; s30 stunned close pieces floor; s31 wide sta
 
 ## CH189 B5-partial — 8 PASS (44/50); s35+s46 HOLD
 s34-fix bone-dry Qingxia PASS; s39 OTS weak-arm GAP lying elder; s40 finger proclamation close; s41 wide pity black-trousers + confused elder floor; s42 medium gentle pity + clasped pleading; s43 cold refusal close; s44 OTS begging clasped secret-offer; s45 dismissive brow sideways glance. HOLD s35 (blue-jeans sliver AGAIN despite waist-up crop instruction) -> retry2 hand-only-edge next batch. s46 moderation-BLOCKED (shoe-above-face wording) -> retry softer depth-separated wording. Next FINAL batch (6 gens): s46-retry + s35-retry2 + s47+s48+s49+s50.
+
+## CH189 FINAL — COMPLETE 50/50 (6/6 PASS)
+s35-retry2 hand-only-edge solo stagger PASS (jeans surface eliminated); s46-retry depth-separated knee-bent shoe low-wide PASS; s47 begging clasped pleading waist-up Xun; s48 cold verdict close + cropped shoe top-corner GAP; s49 low OTS terrified face fg + distant knee-bent Xun; s50 still peaceful end eyes-closed + broken whisk pieces floor + Xun finger GAP edge. CH189 COMPLETE 50/50. Next: CH190 PREP (Drive FULL + 8novel ?3122315 verify + map lock).
