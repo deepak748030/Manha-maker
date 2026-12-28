@@ -2040,3 +2040,6 @@ Next CLOSE: s50 cliffhanger.
 ## CH204 CLOSE — 50/50 COMPLETE (1 PASS, 0 HOLD)
 PASS: s50 cliffhanger (crouch hover-GAP freeze, head peeking quilt, cat awake).
 CH204 COMPLETE 50/50. Next CH205 PREP.
+
+## CH205 PREP — 0/50
+Drive folder Chapter_205 (1H8xx0_w-39YQuKPxKfYx15ZoYhRo44iL): narration 1F9KCsQkO9uofxoIONjK3JVEJCCHldzCX (7640B), BeatSync 1wHqeGX4aX1G8ZeJwqZ-eL_ZcnkNTuFV7 (15492B, 50/589s, Zehreeli Aurat!), preprod 1qdfkzjoakJSt1k3U3ogXHjvBj4GIb0zJ (5715B), beats json 1cNvJAXYEAVjDGPjmNFOFSgdQEvlHC4-C (132363B, located NOT read). Source https://www.8novel.com/read/32404/?3122330. Same-night continuation: allergy-rash discovery, pharmacy run, sanitized ointment GAP farce, obsessive smile cliffhanger. Locked map in checkpoints/latest.md.

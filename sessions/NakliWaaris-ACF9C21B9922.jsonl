@@ -646,3 +646,4 @@
 {"parent": "eba61a0f9476cfc723f5d1394ac7bb09271d352f", "note": "CH204 B4 39/50 9 PASS; s31 HOLD pink-cheek rm'd. Next FINAL s31r+s41-s49.", "staged": {}}
 {"parent": "4e05c3bef0b627a813d6aa8b539533a657e950b7", "note": "CH204 FINAL 49/50 10 PASS clean sweep incl s31r. Next CLOSE s50.", "staged": {}}
 {"parent": "8d7881e66c83d51d9c001a035625cfee0ba56da6", "note": "CH204 CLOSE 50/50 COMPLETE s50 PASS. Next CH205 PREP.", "staged": {}}
+{"parent": "f849a3859e82ab1dfea14fbddd901b07b6e588eb", "note": "CH205 PREP 0/50 Drive FULL-read; locked map rash+sanitized ointment. Next B1 s01-s10.", "staged": {}}

@@ -538,3 +538,4 @@
 - CH204 B4 39/50 (9 PASS; s31 HOLD pink-cheek rm'd, retry leads FINAL). Next FINAL s31r+s41-s49.
 - CH204 FINAL 49/50 (10 PASS clean sweep incl s31r retry). Next CLOSE s50.
 - CH204 CLOSE 50/50 COMPLETE (s50 cliffhanger PASS). Next CH205 PREP.
+- CH205 PREP 0/50 (Drive FULL-read; rash + sanitized ointment locks). Next B1 s01-s10.
