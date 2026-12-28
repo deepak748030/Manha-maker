@@ -518,3 +518,4 @@
 - CH202 B1 7/50 (7 PASS; HOLD s06r/s07r/s08r Xinrou sweat/droplet). Next B2: profile retries lead + s11-s17.
 - CH202 B2 16/50 (9 PASS; HOLD s13r sconces). Next B3: s13r lead + s18-s26.
 - CH202 B3 25/50 (9 PASS; HOLD s26r Xinrou scale). Next B4: s26r lead + s27-s35.
+- CH202 B4 32/50 (7 PASS; HOLD s27r/s34r pink, s35r contact). Next B5: retries lead + s36-s42.

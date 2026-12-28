@@ -1952,3 +1952,8 @@ Next B3: LEAD s13r (bare walls emphatic) + s18-s26.
 PASS: s13r, s18, s19, s20, s21, s22, s23, s24, s25.
 HOLD/rm: s26 (Xinrou short/childlike scale).
 Next B4: LEAD s26r (adult-scale emphatic) + s27-s35.
+
+## CH202 B4 — 32/50 (7 PASS, 3 HOLD)
+PASS: s26r, s28, s29, s30, s31, s32, s33.
+HOLD/rm: s27 (pink cheek), s34 (pink cheek wash), s35 (shoulder CONTACT — hover GAP failed).
+Next B5: LEAD s27r+s34r+s35r + s36-s42.
