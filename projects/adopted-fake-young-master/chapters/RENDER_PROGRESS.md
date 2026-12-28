@@ -1709,3 +1709,8 @@ Next FINAL: s49-s50 (2 gens) — silence + incredulous cliffhanger.
 ## CH195 FINAL — 50/50 COMPLETE ✅
 s49 OTS over Qiming → Xinrou stunned silence (v1 HOLD cheek droplet, retry PASS bone-dry). s50 detail own-hand at own cheek, GLISTEN-only, incredulous cliffhanger. CH195 CLOSED 50/50.
 Next: CH196 PREP (Drive reads + 8novel verify + locked map).
+
+## CH196 PREP — 0/50
+Drive folder 1pqDfpzbo-eStY3jsNBmeWGb_AOzSa-zy; Narration 1WUxbrFsJsKzR_pfgflYS0aXoMCxNVukT FULL 8680B; BeatSync 1zIgi7ZNe8IoCRFiVfkYx1Igon7pwzz1_ FULL 17082B/50 beats/643s (b35+ location text copy-paste wrong — map locked to Narration); preprod 1czKNH9IEJ6uSL6yArDQAkqUngOSGESvn FULL; beats json located not read. 8novel ?3122321 VERIFIED 第196章 蘇馨柔徹底掌控！
+Locked map s01–s50 in checkpoints/latest.md: living-room 40% offer→agreement→husband ultimatum→+10% demand→calm reveal (s01–s35), then Xun home phone/Wu Tengfei + carpet fire + Bainian pleading (s36–s50). NO share papers/numerals/mahjong visuals; GAP contact staged for poke/grab/head-lean.
+Next B1: s01–s10.
