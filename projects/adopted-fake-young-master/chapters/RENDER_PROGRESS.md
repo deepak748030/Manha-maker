@@ -1882,3 +1882,8 @@ Next B5: s36-s45 (placating hands, impatient breakfast order, cold-heart close, 
 ## CH200 B5 — 45/50 (10/10 PASS clean)
 PASS: s36, s37, s38, s39, s40, s41, s42, s43, s44, s45. No HOLDs.
 Next FINAL: s46-s50 (5 scenes incl reward + cliffhanger).
+
+## CH200 FINAL — 48/50 (3 PASS, 2 HOLD)
+PASS: s46, s49, s50.
+HOLD/rm: s47 (blush cheek patch), s48 (blush patches + earring hoop).
+Next CLOSE: s47r+s48r only.

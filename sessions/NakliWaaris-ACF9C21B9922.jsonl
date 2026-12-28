@@ -612,3 +612,4 @@
 {"parent": "d6bfbf3064e131929ebb1dc5548938a51f95df81", "note": "CH200 B3 25/50 8 PASS; s12r/s13r/s16r retries clean. HOLD s25r sparkle-earring + s27r blush rm'd. Next B4: retries lead + s28-s35.", "staged": {}}
 {"parent": "b50db98f20eaa7b56e717fcfa24cab99b708d51c", "note": "CH200 B4 35/50 10/10 clean PASS; retries+new all clean, no HOLDs. Next B5 s36-s45.", "staged": {}}
 {"parent": "f85e72e64b122594d231a57f28ba2b4b39f5d6a9", "note": "CH200 B5 45/50 10/10 clean PASS, no HOLDs. Next FINAL s46-s50.", "staged": {}}
+{"parent": "b0f3cc1b7c85e8688b87d78d05955b2c9705ce19", "note": "CH200 FINAL 48/50 3 PASS; HOLD s47r blush + s48r blush/earring rm'd. Next CLOSE: 2 retries only.", "staged": {}}
