@@ -1,4 +1,4 @@
-# CH192 B5 NEXT — 34/50 (B4 10/10 PASS: s25 mutter fidget, s26 neat tidy tofu-blanket, s27 sullen eat + calm bg, s28 realization chopsticks GAP, s29 OTS Xun unaware, s30 teeth-grit glare fist, s31 table standoff, s32 defiant vs blank palms-up no-glyph, s33 night corridor empty, s34 Xun sitting-up troubled. Next B5 s35-s44 MODEST nightdress entry/bed-edge GAP, B6 s45-s50 finale)
+# CH192 B6 NEXT — 42/50 (B5 PASS s35,s36,s37,s38,s39,s40,s41,s42; s38 MODEST nightdress perfect; s43+s44 GEN-FAILED — retry softer first in B6 + s45-s50 = 8 gens FINAL batch)
 
 CH192 "Su Muyan Aadhi Raat Ko Aayi!" — 662s, 50 beats. Drive folder `Chapter_192` `1exoc4_AYG02JIV1FKpGYOYMHtkXx2zAh`; BeatSync `1mJoVXRPLPwxq_FlnPr8hZD-SujNUeJCK` (17800B); Narration `1xuTynudSPgPOKROUufmnc94K_MlpvDRs` (8809B); preprod `179radqQx749VlrPZd1-MyqR2f8kAY5Po`; beats json `1--STBsOqgdxT8JsUW-5vvUnMcwhVMzxC` NOT read. 8novel `?3122317` VERIFIED 第192章 蘇沐顏半夜來訪 (prev `?3122316`, next `?3122318`).
 

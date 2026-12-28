@@ -1600,3 +1600,6 @@ s17-retry: Wanqing pointing GAP instruct, Bainian stunned hover over plain pile,
 
 ## CH192 B4 — 34/50 (10/10 PASS)
 s25 Bainian muttering pout fidgets own hoodie strings, Muyan stern edge. s26 wide neat tea table + cushions + folded tofu blanket single pose. s27 Bainian sullen slow eat fg, Muyan+Qingxia calm bg. s28 realization narrowed eyes, chopsticks mid-air GAP. s29 OTS Bainian back-head -> Xun waist-up enjoying unaware. s30 profile teeth-grit glare, fist clenched own lap. s31 wide standoff across full table, Xun baffled chopsticks frozen. s32 defiant chin-up vs Xun blank palms-up (no glyphs). s33 empty night corridor plain doors. s34 Xun sitting up in bed waist-up troubled under dim lamp, no clock. Next B5 s35-s44.
+
+## CH192 B5-partial — 42/50 (8 PASS)
+s35 Xun resigned eyes-closed pulls own blanket edge. s36 wide door ajar dark gap, Xun startled lamp-off dim. s37 lamp ON surprised gaze to door. s38 Muyan doorway MODEST round-neck buttoned long-sleeve nightdress gentle smile hand on door edge — PERFECT modest lock. s39 OTS Muyan back-head -> Xun frozen stunned. s40 side: Muyan bed-edge profile corner-smile modest, Xun shrunk far side GAP mattress. s41 Xun nervous defensive hands vs Muyan calm questioning. s42 Xun forced grin stunned palms shrugged. s43+s44 FAILED generation (hold, retry softer in B6). Next B6: s43r,s44r,s45-s50.

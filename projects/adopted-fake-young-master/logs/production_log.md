@@ -441,3 +441,4 @@
 - CH192 B2 16/50 (9 PASS; s01/s07/s08 retries fixed; s17 burgundy HOLD). Next B3: s17-retry+s18-s24.
 - CH192 B3 24/50 (8/8 PASS incl s17-retry). Next B4 s25-s34.
 - CH192 B4 34/50 (10/10 PASS, night bedroom Part B opened). Next B5 s35-s44.
+- CH192 B5-partial 42/50 (8 PASS; s43/s44 gen-failed HOLD). Next B6 FINAL: retries+s45-s50.
