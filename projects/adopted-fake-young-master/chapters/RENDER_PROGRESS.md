@@ -2065,3 +2065,7 @@ Next FINAL: s40-s49.
 PASS: s40, s42, s43, s44, s45, s46, s47, s48, s49.
 BLOCKED: s41 (moderation) — s41r softened leads CLOSE.
 Next CLOSE: s41r + s50.
+
+## CH205 CLOSE — 50/50 COMPLETE (2 PASS, 0 HOLD)
+PASS: s41r (softened aftermath wide), s50 (eyes obsession cliffhanger NO FX).
+CH205 COMPLETE 50/50. Next CH206 PREP.

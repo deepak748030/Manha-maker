@@ -544,3 +544,4 @@
 - CH205 B3 29/50 (10 PASS clean sweep; count corrected 19->29). Next B4 s30-s39.
 - CH205 B4 39/50 (10 PASS clean sweep sanitized ointment GAP). Next FINAL s40-s49.
 - CH205 FINAL 48/50 (9 PASS; s41 blocked -> softened retry leads CLOSE). Next CLOSE s41r+s50.
+- CH205 CLOSE 50/50 COMPLETE (s41r+s50 PASS). Next CH206 PREP.
