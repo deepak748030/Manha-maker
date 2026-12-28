@@ -1540,3 +1540,6 @@ Drive FULL: Narration 6547B, BeatSync 15849B b01-b50 507s, preprod read; beats j
 
 ## CH190 B1-partial — 5 PASS (5/50); s02/s04/s06/s09/s10 HOLD
 PASS s01 wide silent tableau laughing Xun black-trousers + still elder whisk floor; s03 Qingxia clasped close; s05 Qiming relief chest detail; s07 relieved/worried two-shot; s08 Qingxia police-worry close. HOLD s02 (blue-grey trouser sliver at Xun partial edge corner); s04+s06+s09 moderation-BLOCKED; s10 declined by filter. NOTE B1 files initially saved with wrong ch189_ prefix inside 190 folder — renamed to ch190_ before commit. Retries next batch with fewer refs (elder text-only / no xun anchor for partials).
+
+## CH190 B2 — 8 PASS (13/50); s11+s14 HOLD
+Retries ALL PASS with fewer refs/text-elder: s02-retry back-head Xun partial (no trousers surface), s04/s09 OTS palm/finger GAP, s06 wide tableau, s10 thoughtful chin close. New: s12 leader+man doorway, s13 scanning close, s15 leader thinking chin. HOLD s11 moderation-BLOCKED (7-person wide group + fallen elder) -> retry calmer guard-row wording style-ref only. HOLD s14 (blue trouser sliver bottom edge Xun front-partial AGAIN) -> retry back-head partial no-anchor. Next B3: s11-retry + s14-retry + s16-s23.

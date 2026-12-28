@@ -529,3 +529,4 @@
 {"parent": "886e18a8839233c87eccc0400c1e15f60db41327", "note": "CH189 COMPLETE 50/50: FINAL 6/6 PASS. Next CH190 PREP.", "staged": {}}
 {"parent": "6563027e2de17482405fcb9d20837986b891a72a", "note": "CH190 PREP done 0/50: Drive FULL + 8novel verified, map locked. Next B1: s01-s10.", "staged": {}}
 {"parent": "b380513fe3dbc7838e119281f7ccb39c49585c95", "note": "CH190 B1-partial 5/50: 5 PASS, 5 held (blocked/sliver). Next B2: retries + s11-s15.", "staged": {}}
+{"parent": "efcba0a0dbe19c783259ece21a0b2cf17ffed5ad", "note": "CH190 B2 done 13/50: retries+s12/s13/s15 PASS, s11/s14 held. Next B3: retries + s16-s23.", "staged": {}}

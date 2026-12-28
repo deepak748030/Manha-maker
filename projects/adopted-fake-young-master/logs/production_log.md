@@ -421,3 +421,4 @@
 - CH189 FINAL committed COMPLETE 50/50 (FINAL 6/6 PASS). Next: CH190 PREP.
 - CH190 PREP committed 0/50 (Drive FULL + 8novel ?3122315 verified, GAP map locked). Next B1: s01-s10.
 - CH190 B1-partial committed 5/50 (s02 sliver, s04/s06/s09 blocked, s10 declined held). Next B2: 5 retries softer + s11-s15.
+- CH190 B2 committed 13/50 (8 PASS; s11 blocked, s14 sliver held). Next B3: 2 retries + s16-s23.
