@@ -387,3 +387,4 @@
 - CH185 B4: 6/10 PASS committed (s25,s26,s27,s29,s30,s31) -> 30/50. Held s28 third-hand arms violation, s32/s33 streaming tears, s34 fg malformed/ponytail-look -> B5 fixes.
 - CH185 B5: 9/10 PASS committed (s28/s32/s33/s34 fixes + s36-s40) -> 39/50. Held s35 Xun sweat-drop -> B6 fix. B6 = s35-fix + s41-s49; FINAL = s50 solo cliffhanger.
 - CH185 B6: 10/10 PASS committed (s35-fix dry-skin + s41-s49 morning elders + shattered pane-only) -> 49/50. FINAL s50 solo next.
+- CH185 FINAL: s50 PASS committed -> 50/50 COMPLETE (s35-fix+s41-s49 B6 fad56d1; s50 solo shattered-pane cliffhanger). Next: CH186 PREP.
