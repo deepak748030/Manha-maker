@@ -1585,3 +1585,6 @@ PASS s31-retry no-bangs tussle GAP; s36-retry white-top Qingxia + foot GAP knife
 
 ## CH191 FINAL — 5/5 PASS → CH191 COMPLETE 50/50 ✅
 s42-retry dark-hair Muyan stop; s47 finger-jab GAP; s48 Xun incredulous; s49 lean GAP + Muyan cold face; s50 terrified Bainian twist vs icy Muyan inches GAP. CH191 done. Next: CH192 PREP.
+
+## CH192 PREP — 0/50
+Title "Su Muyan Aadhi Raat Ko Aayi!" 662s. Drive FULL-read (Narration 8809B, BeatSync 17800B, preprod). 8novel ?3122317 VERIFIED. Map locked in checkpoints/latest.md: A broom scold+dining+cleaning b01-32 → B night bedroom visit b33-50. Broom GAP; MODEST nightdress override (never V-neck/slip); no clock. Next B1 s01-s10.

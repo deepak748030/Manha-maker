@@ -1,72 +1,72 @@
-# CH191 COMPLETE 50/50 — next: CH192 PREP (Drive FULL-read, map lock)
+# CH192 B1 NEXT — 0/50 (PREP base f9b46a5; CH191 COMPLETE 50/50)
 
-CH191 "Aaj Raat Main Tumhara Intezaar Karungi!" — 605s, 50 beats. Drive folder `Chapter_191` `1GqmHYjRkJ9hsg1yxzmqSCaXU4YnjdXOj`; BeatSync `1z_EX1DJe3I2vZXnELtBjPWkQ4ZdSZXx-` (17782B); Narration `16JRfmUXvrWHPX2nmvYOGFRCWRnmGn8ks` (8089B); preprod `124yPWZf4lMxxPJ3oY7bnJWz_gS4PC9O3`; beats json `1NmIas46jyKpybNfloMRQNoWVp1e1DJYH` NOT read. 8novel `?3122316` VERIFIED 第191章 蘇沐顏："今晚我等你！" (prev `?3122315`, next `?3122317`).
+CH192 "Su Muyan Aadhi Raat Ko Aayi!" — 662s, 50 beats. Drive folder `Chapter_192` `1exoc4_AYG02JIV1FKpGYOYMHtkXx2zAh`; BeatSync `1mJoVXRPLPwxq_FlnPr8hZD-SujNUeJCK` (17800B); Narration `1xuTynudSPgPOKROUufmnc94K_MlpvDRs` (8809B); preprod `179radqQx749VlrPZd1-MyqR2f8kAY5Po`; beats json `1--STBsOqgdxT8JsUW-5vvUnMcwhVMzxC` NOT read. 8novel `?3122317` VERIFIED 第192章 蘇沐顏半夜來訪 (prev `?3122316`, next `?3122318`).
 
-TWO parts: **A entryway night b01–b21** (Xun returns laden with bags; Muyan finds blank stockings box; opening/shock/forehead-slap; snatch GAP; Muyan clutches box blushing; "tonight 11pm my room wait" shy line; Xun moral struggle) → **B living-room sofa b22–b50** (giant gaosi cake slab; Qingxia joins; Bainian demands her cake; rank quarrel escalates; sofa tussle FROZEN GAP; Xun cuts cake + foot-near-face joke GAP; Muyan enters stops fight; grudging truce; Bainian tofu/abs lean GAP gag; Muyan icy face finale GAP).
+TWO parts: **A living+dining b01–b32** (Muyan broom scolds Bainian GAP; dinner gather, Wanqing fear; tea-table cleaning pass-down chains to Xun; Bainian cleans fast, tofu-blanket fold; realizes Xun's trap, glares) → **B night bedroom b33–b50** (deep night, Xun hesitates till 11, decides not go; Muyan comes to HIM instead; modest nightdress door scene, bedside talk GAP, "already wearing that set" tease, standing straightens dress, Xun eyes-wide cliffhanger).
 
-## CANON LOCKS CH191
-- Cast: XUN (anchor su_xun/v01/front.png; black hoodie+black trousers NEVER jeans), SU MUYAN eldest sister (anchor `characters/anchors/su_muyan/v01/close.png`, mature graceful), SU QINGXIA (anchor su_qingxia/v01/close.png; PLAIN SOLID white, jet-black straight center-part BARE forehead NO bangs), SU BAINIAN fifth sister (anchor `characters/anchors/su_bainian/v01/close.png`: chestnut HIGH PONYTAIL + bangs, amber eyes, mustard-yellow hoodie, youthful round face).
-- Stockings gag OVERRIDE: box PLAIN COMPLETELY BLANK (NO printed picture/text/letters — overrides BeatSync "printed picture"). Item = folded plain sheer fabric garment piece, modest presentation only, NEVER worn/never on any body, held flat in Muyan's own palms or inside open blank box. Muyan clutching box to own chest = own-object hold OK. Cheeks SLIGHTLY RED blush OK Muyan shy beats only; everyone else bone-dry.
-- Xun forehead-slap = own palm flat frozen on OWN forehead, regret face (self-contact OK). Xun snatch reach = hand frozen STOPPED SHORT, WIDE AIR GAP to box/item, never touches.
-- Gaosi cake: huge rectangular layered slab PLAIN BLANK on tea table, cut pieces static; Xun holds OWN chunk; knife in Xun hand at slab edge, frozen static cut pose. NO steam.
-- Sofa tussle = FROZEN GAP: Qingxia + Bainian on sofa cushions in mid-tussle statue poses, fists/hands frozen in OWN AIR with wide gaps, NOBODY touching/pinning anybody. One foot frozen in air near Xun's face with clear GAP (b36–b37 joke). Bainian collar slightly askew, modest plain clothing fully intact; Xun offer-to-pull hand frozen GAP in own air (b37–b38).
-- Bainian lean gag GAP override: shoulder/head stopped SHORT of Xun, small hand hovering GAP above his stomach, NO contact anywhere (b45–b49). Muyan icy face INCHES from Bainian = close faces with clear GAP, zero touch (b49–b50).
-- Night warm lamp light; layered-depth blank surfaces entryway/living room (blank door, blank wall panels, plain pillars, sofa cushions blank). NO text anywhere.
-- Universal: NO text/bubbles/SFX ("Pa" never text); CONTACT=GAP (own-body/own-object holds OK); exactly 2 arms/2 hands counted; frozen statue poses; NO sweat/tear drops (glisten/blush only per above); NO breath puffs/motion lines.
+## CANON LOCKS CH192
+- Cast anchors: XUN su_xun/v01/front.png (black hoodie; WAIST-UP crops default — jeans sliver = HOLD); MUYAN su_muyan/v01/close.png (LONG DARK black-brown hair, never burgundy/red, simple blouse never lavender blazer); QINGXIA su_qingxia/v01/close.png (jet-black straight CENTER-PART bare forehead NO bangs, plain SOLID white, NO earrings/jewelry); BAINIAN su_bainian/v01/close.png (chestnut high ponytail+bangs, amber eyes, mustard-yellow hoodie); **SU WANQING second sister anchor `characters/anchors/su_wanqing/v01/close.png`** (graceful woman, ref in multi-woman frames FIRST is Qingxia per series rule — actually order: ref the speaking/focal woman first-up-to-3).
+- BROOM GAP: Muyan broom held frozen in OWN hand raised/levelled with WIDE AIR GAP toward Bainian; NEVER contact/threat-touch. b03 broom thrown down = broom lying STATIC on floor. Bainian "black line on head" annoyance OVERRIDE: puffed-cheek expression only, NO vein/glyph marks.
+- ONE-LINE dialogue beats ("hand break" threat etc.) = expression only, NO text. "???" b32 = blank confused stare only, NO glyphs.
+- Cake/dishes: plain blank layered cake slab rectangular; dishes/plates plain blank; tea-table mess = plain blank boxes/bags/cups (NO steam); folded blanket = plain neat tofu-cube folded blanket on sofa.
+- Nightdress OVERRIDE (CRITICAL): Muyan nightwear = MODEST plain long-sleeve nightdress, small round neckline, fully modest, NEVER V-neck, NEVER revealing, NEVER slipping-off; b49 "dress slips" → she STANDS straightening/smoothing her modest nightdress hem with own hands, dress 100% intact; suspense = expressions only. Bedroom: bed+plain blanket, desk lamp warm dim, NO clock/numerals anywhere (blank walls), door plain blank.
+- Bed scenes: Xun SITTING UP in bed framed WAIST-UP above blanket (no legs/trousers surface); Muyan seated on bed EDGE with CLEAR GAP to Xun (he shrinks to far inner side), NOBODY touching anybody anywhere. Lamp-light dim but readable faces.
+- Universal: NO text/bubbles/SFX ("Kich-kich" door never text/sound glyphs); CONTACT=GAP (own-object holds OK: broom in own hand, dishes own hands, door handle own hand); exactly 2 arms/2 hands counted; frozen statues; NO sweat/tear drops (glisten/blush mild ok); NO breath puffs/motion blur. Tussle-type beats b01–b07 frozen GAP.
+- Five-woman+male dining frames: exactly N people per map line, count heads in QA.
 
-## LOCKED MAP s01–s50 (shot cycle wide/medium/close/OTS/detail)
-A ENTRYWAY:
-- s01 wide: small house entryway night, Xun returning laden with many shopping bags both hands gripping bag handles, Muyan reaching taking bags GAP, warm lamp.
-- s02 medium two-shot: Muyan helpless expression holding bags, Xun sheepish shrug palms up own air.
-- s03 close: Xun defiant retort face, one hand counting on own fingers gesture own air.
-- s04 OTS: over Xun shoulder back-head fg → Muyan pulling PLAIN BLANK box from bag holding it up, curious face.
-- s05 detail: Muyan hands holding plain blank box tilting toward Xun, Xun tight nervous face edge.
-- s06 wide: Muyan holding box, Xun forced big smile hands clasped own chest, entryway.
-- s07 medium: Xun explaining smile, one palm raised own air gesture, Muyan listening holding box.
-- s08 close: Muyan moved touched expression, both hands cradling blank box at chest height.
-- s09 OTS: over Muyan shoulder → Xun palm raised halt gesture GAP wide, urgent face, box still closed in her hands.
-- s10 detail: Muyan hands opening plain blank box lid, folded plain fabric garment visible inside, excited face partial top.
-- s11 wide: Muyan spreading folded fabric piece flat in own palms, smile frozen stunned; Xun palm flat on OWN forehead regret (self) mid-stride back.
-- s12 medium: Xun sheepish grin palm-out stop gesture GAP, other hand offering GAP toward box direction; Muyan clutching box to own chest.
-- s13 close: Muyan turned half-sideways protectively clutching blank box to chest, Xun stunned blank stare in own air hands.
-- s14 OTS: over Xun shoulder → Muyan deep-thought face clutching box, eyes down thinking, cheeks neutral.
-- s15 detail: close Muyan thoughtful face + plain box cradled in palms, Xun partial blurred edge stunned.
-- s16 wide: doorway night, Muyan turning away carrying bags pile walking-pose frozen, Xun frozen statue in doorway light, conflicted face.
-- s17 medium: Muyan half-turned back glancing over shoulder asking, Xun nodding freeze head-tilt.
-- s18 close: Xun frantic both-palms-out stop gesture own air, head-shake frozen blur-free, panicked denial face.
-- s19 OTS: over Muyan shoulder back-head fg → Xun baffled questioning face, palms up shrug own air.
-- s20 detail: Muyan hands placing fabric back into plain box, light blush shy downward face, Xun partial stunned edge.
-- s21 wide: entryway, Muyan walking away carrying all bags back-turned, Xun frozen alone in doorway light torn expression, hands limp.
-B LIVING ROOM SOFA:
-- s22 medium: living room sofa, Xun seated on sofa holding own gaosi chunk piece eating, huge blank layered slab on tea table, knife resting slab edge.
-- s23 close: sofa side, Qingxia settling seated beside Xun tasting own small piece, calm content face.
-- s24 OTS: over sofa back → Bainian head popping from doorway gap excited hand raised own air calling.
-- s25 detail: Xun seated pointing ONE finger GAP toward slab on table, calm flat face, Bainian hands-on-waist edge.
-- s26 wide: Bainian standing frozen smile staring at slab incredulous, hands half-raised own air; Xun+Qingxia seated sofa.
-- s27 medium: Bainian stomping-foot frozen pose arms crossed defiant, demanding face; Xun shrug seated.
-- s28 close: Qingxia seated turning head weary scolding face toward Bainian, one palm up own air restraint.
-- s29 OTS: over Bainian shoulder fg ponytail → Qingxia standing half-risen annoyed face hands on own hips.
-- s30 detail: Bainian close smug dismissive chin-up face, one hand flicking gesture own air.
-- s31 wide: sofa tussle FREEZE — Qingxia leaning over sofa arm toward Bainian, Bainian recoiling on cushions, both fists frozen own air WIDE GAPS, Xun seated side cutting cake static knife.
-- s32 medium: tussle freeze closer — Qingxia jabbing finger GAP toward Bainian face direction, Bainian leaning back hands up defensive own air.
-- s33 close: Qingxia furious shouting face close-up, fist frozen own air shoulder height, Bainian partial edge recoiling.
-- s34 OTS: over Qingxia shoulder → Bainian glaring defiant hands raised ready own air, crushed cushion between them.
-- s35 detail: hands/fists of both girls frozen mid-air over sofa cushions WIDE GAPS apart, no contact, Xun knife+slab bg static.
-- s36 wide: full sofa scene — tussle freeze bg, Xun seated fg cutting slab pieces knife frozen static, dry-mild speaking face, one foot frozen in air near his face GAP clear.
-- s37 medium: Xun seated turning toward Bainian, one palm raised offering gesture frozen GAP own air, worried helpful face.
-- s38 close: Bainian urgent pleading face hands clasped own chest, collar slightly askew modest.
-- s39 OTS: over tussle girls shoulder backs fg → MUYAN entering from doorway glaring fury, hand on own hip, other palm up stop GAP.
-- s40 medium: Bainian pointing finger GAP toward Qingxia complaining teary-glisten eyes (NO drops), Qingxia defensive palms up own air.
-- s41 wide: Qingxia explaining earnest face both palms up own air wide, Bainian arms crossed sulky, Muyan standing arms-folded watching stern.
-- s42 medium: Muyan commanding stop palm raised GAP, both girls frozen halted apart on sofa looking at her grudging.
-- s43 close: Bainian muttering pout face looking away, Qingxia glare edge partial.
-- s44 OTS: over Bainian back fg → Qingxia exasperated scolding face hands gesturing own air.
-- s45 detail: Xun standing beside sofa lifting Bainian's small hand... OVERRIDE: Bainian hand frozen hovering GAP above Xun stomach area, his hand raised GAP near it no touch, both faces mild awkward.
-- s46 wide: Bainian chin-up defiant accusing face beside seated Xun, her hand frozen GAP pointing at own collar direction.
-- s47 medium: Bainian finger jabbing gesture GAP toward Xun chest direction, Xun shocked wide-eyes hands up own air.
-- s48 close: Xun incredulous shocked face mouth open, both palms up own air; Bainian smug partial edge.
-- s49 OTS: over Xun shoulder back-head fg → Bainian leaning pose stopped SHORT toward his shoulder GAP, smug sly face, Muyan cold face appearing close beside GAP.
-- s50 detail: Bainian twisting around terrified wide eyes facing MUYAN icy cold face INCHES away GAP zero touch, Xun partial edge frozen.
+## LOCKED MAP s01–s50 (wide/medium/close/OTS/detail cycle per narration order)
+A LIVING+DINING:
+- s01 wide: living room sofa, Muyan standing broom raised frozen GAP high own hand, other hand hip cold fury; Bainian cowering on sofa hands up defensive own air terrified.
+- s02 medium: Bainian begging hands clasped own chest pleading face up at Muyan; Muyan broom tilted GAP scolding, other palm up own air lecturing.
+- s03 close: Muyan cold stare close face hand-on-hip; thrown broom lying static on floor beside sofa in lower frame.
+- s04 OTS: over Muyan shoulder back-head fg → Bainian weak unconvinced retort face, hands half-raised own air.
+- s05 detail: Muyan icy narrow glare close; broom back in her raised hand at frame edge GAP wide; Bainian partial shrink edge.
+- s06 wide: Bainian shrunk curled small on sofa cushions hands up surrender; Muyan standing broom lowered pointing GAP toward floor, cold satisfied.
+- s07 medium: Muyan stern satisfied hand-hip; Bainian fervent nodding freeze head-bowed hands clasped begging.
+- s08 wide-mid: dining area gathering, all sisters+Xun around dining table with plain cake slab center and plain dishes, dinner being set, tense faces.
+- s09 OTS: over Wanqing shoulder fg back-head → Wanqing at table holding knife frozen over plain cake slab mid-cut joining others, tense group bg.
+- s10 detail: Wanqing puzzled close face brows raised questioning at table.
+- s11 wide: FULL dining table 5 people (Muyan cold, Qingxia unhappy, Bainian trembling hands fists own lap, Wanqing puzzled, Xun seated end quiet) tense silence around plain cake+dishes.
+- s12 medium: Qingxia sly smug fan-flames speaking face leaning toward Wanqing, one hand cupped own cheek side (own gesture), others silent.
+- s13 close: Wanqing shocked fear face wide eyes staring toward Muyan direction, hands frozen over cake.
+- s14 OTS: over Muyan shoulder back-head fg → Wanqing nervous downcast uneasy face at table.
+- s15 detail: Wanqing anxious hands twisting own fingers in own lap; calm Muyan partial face edge watching.
+- s16 wide: tea/dining table strewn plain messy dishes+items blank; Muyan ordering pointing finger GAP at clutter stern; Wanqing half-risen startled.
+- s17 medium: Wanqing instructing pointing GAP toward messy table; Bainian staring at pile stunned.
+- s18 close: Bainian puffed-cheek grievance face before messy tea-table pile, arms crossed sulky.
+- s19 OTS: over Bainian shoulder back-head fg → Qingxia flat refusal face arms crossed own chest.
+- s20 detail: Xun alone quietly tidying tea table stacking plain dishes with both own hands, resigned silent face.
+- s21 wide: Muyan returned joining cleaning beside Xun stacking dishes too, questioning look toward doorway; Wanqing returning doorway apologetic palm raised own air.
+- s22 medium: Wanqing brow-furrowed scolding pointing GAP toward Bainian standing idle shrug; Bainian hands empty bewildered.
+- s23 close: Muyan exploding angry finger pointing GAP ordering Bainian to clean here; Bainian flinch partial edge.
+- s24 OTS: over Muyan shoulder back-head fg → Bainian pitiful excuse face both palms up own air.
+- s25 detail: Bainian muttering sideways pout face fidgeting own hoodie sleeves; Muyan stern partial edge.
+- s26 wide: tea table now NEAT clean; Bainian arranging sofa cushions + plain folded tofu-cube blanket on sofa, brisk frozen tidy pose.
+- s27 medium: dining table Bainian seated eating sullen slow chopsticks frozen; others eating calm bg. (BeatSync dining desc)
+- s28 close: Bainian suspicion realization narrowed thinking eyes at table, chopsticks frozen mid-air GAP.
+- s29 OTS: over Bainian shoulder fg → Xun waist-up behind table enjoying eating unaware.
+- s30 detail: Bainian teeth-gritted fierce sideways glare profile toward Xun direction, fist clenched own lap.
+- s31 wide: dining table full, Bainian glaring across plain dishes at Xun; Xun looking up baffled chopsticks frozen GAP.
+- s32 medium: Bainian defiant chin-up declaring stare; Xun blank stunned stare both palms up own air (expression only).
+B NIGHT BEDROOM:
+- s33 wide: darkened corridor at night, row of closed plain blank doors, dim warm lamp spill one end, empty stillness.
+- s34 medium: Xun bedroom sitting up in bed waist-up above plain blanket under dim desk lamp, awake troubled thinking face staring ahead.
+- s35 close: Xun resigned decision face eyes gently closed, one hand pulling own blanket edge settling.
+- s36 wide: bedroom door slightly ajar dark opening gap; Xun sitting up startled in bed, lamp still off, dim readable.
+- s37 medium: Xun switched desk lamp ON sitting up in bed waist-up above blanket, surprised gaze toward door.
+- s38 close: Muyan in doorway MODEST plain long-sleeve round-neck nightdress fully modest, gentle smile stepping just inside lamplight, one hand holding door edge (own object).
+- s39 OTS: over Muyan shoulder back-head fg → Xun frozen stunned sitting up in bed blanket to waist.
+- s40 detail: Muyan seated on bed EDGE side view smiling corner lips; Xun shrunk to far inner side of bed CLEAR GAP across mattress, no touch.
+- s41 medium: Xun nervous asking face in bed hands raised defensive own air; Muyan seated bed edge turned calm questioning toward him.
+- s42 close: Xun forced laugh stunned expression both palms shrugged up in bed above blanket.
+- s43 medium: Muyan hurt complaining expression hands clasped own lap seated at bed edge looking at him.
+- s44 OTS: over Xun shoulder back-head fg in bed → Muyan expectant querying face head tilted at bed edge.
+- s45 detail: Xun pleading wave-off face one palm out GAP own air urging rest; Muyan modest nightdress partial downcast edge.
+- s46 wide: bedroom wide, Xun at far inner bedside anxious glancing fearfully toward door; Muyan seated opposite bed edge, wide clear gap across bed.
+- s47 medium: Muyan calm firm questioning face seated bed edge; Xun insistent nodding freeze head-tilt hands clasped on own blanket.
+- s48 close: Muyan secretive meaningful soft smile leaning slightly forward at bed edge, modest nightdress intact, eyes on Xun.
+- s49 OTS: over Xun shoulder back-head fg in bed → Muyan STANDING beside bed straightening/smoothing her modest nightdress hem with own hands, dress 100% intact modest, calm composed; Xun stiff below.
+- s50 detail: Xun face huge eyes WIDE frozen in lamplight staring, mouth slightly open shock, head+shoulders above blanket only.
 
 ## BATCH PLAN
-B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries as needed. ≤10 gens/turn; QA read_file every scene vs this map; git add -f; HEAD verify before gen.
+B1 s01–s10 → B2 s11–s20 → B3 s21–s30 → B4 s31–s40 → B5 s41–s50 → FINAL retries. ≤10 gens/turn; QA read_file vs map; git add -f; HEAD verify pre-gen.

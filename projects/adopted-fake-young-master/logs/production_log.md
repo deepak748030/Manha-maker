@@ -436,3 +436,4 @@
 - CH191 B5-partial 38/50 (s31 bangs, s36 wrong-outfit, s41 Muyan-hair HOLD rm'd). Next B6: retries s31,s36,s41 + s42-s46.
 - CH191 B6-partial 45/50 (s42 Muyan hair/outfit HOLD rm'd). Next FINAL: s42-retry + s47-s50.
 - CH191 COMPLETE 50/50 (FINAL 5/5 PASS).
+- CH192 PREP done 0/50 (base f9b46a5). Next B1 s01-s10.
