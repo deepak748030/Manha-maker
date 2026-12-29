@@ -812,3 +812,7 @@ Reply: CH209 CLOSE generated 4 + s48r retry; QA: s47 PASS, s48r PASS, s49 PASS, 
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — CH210 PREP shuru karo (Drive fetch + beat lock)
 Reply: CH210 PREP done 0/50. Drive Chapter_210 full-read (folder/narration/BeatSync/preproduction), 50 beats/772s locked with sanitized car-opening GAP locks. Logged in RENDER_PROGRESS + checkpoint. Committed+pushed. Question asked for B1.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B1 generate karo (s01-s10)
+Reply: CH210 B1 generated 10/10, QA 8 PASS 2 HOLD (s02r+s10r lead B2). Through 8/50. Committed+pushed. Question asked.

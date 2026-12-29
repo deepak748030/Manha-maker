@@ -2210,3 +2210,8 @@ LOCKED MAP:
 - s47 Qingwan frost-face close (expression only NO ice FX); s48 threats to brother+father pointing GAP (NO wheelchair drawn); s49 Tianwei pork-excuse sudden laugh toward kitchen (NO dish); s50 father+son flee kitchen doorway escape strides, Qingwan frost bg, Xun amused sofa bg (NO pork/steam).
 LOCKS: evening flat-dusk continues; living room rich (sofa/rug/tea table cups/bookshelf/curtained tall windows flat rose-grey outside, lamps UNLIT, blank paintings); kitchen doorway rich counters/shelves/jars blank. Qingwan apron+spatula ONLY s28-s34 doorway beats, s35+ taupe suit no apron, long loose black hair distinct from Xinrou. Dogs friendly big wolfdogs drawn CH210 (209 mention-only lock superseded by source); cat NO leash indoors. People GAP always; money/card/POS/phone/wheelchair/pork/ice = words/pose only.
 Next B1: s01-s10 (car GAP exterior-camera lesson 17 mandatory).
+
+## CH210 B1 — 8/50 (8 PASS, 2 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s01 (wide half-out shout, attacker arms-down back-view), s03 (curse lean-out, palm hover GAP), s04 (palms-up plead vs far hover), s05 (detail flinch profile, hover GAP behind cheek), s06 (wide aftermath slump + distant laughing back-view), s07 (weak curse glisten), s08 (faint slump eyes-closed intact), s09 (living room return rich, lamps unlit).
+HOLD/rm: s02 (attacker hood shadow shows grinning side-face + arm down no hover + Tengfei hands-on-glass inside look), s10 (spiral swirl FX drawn despite ban + Xun front-to-camera not facing Tianwei).
+Next B2 leads: s02r + s10r + s11-s18 (animals reunion + sofa favors + money freeze).
