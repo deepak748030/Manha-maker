@@ -2261,3 +2261,9 @@ Next B2: s11-s20 (credit counter -> roaring stop -> send-off finish -> Wu car ha
 PASS: s11 (counter-claim thumb), s12 (retort brush-off), s13 (mock-threat point GAP), s14 (Qingwan roaring stop hands-hips center), s15 (hurry-back send palm), s16 (wide Wu car hanging slump discovery, group backs turned).
 MISSING/rm: s17, s18, s19, s20 — generation errors: prompts referenced same-batch ch211_s16.jpg before it existed (parallel race). Lesson 19 added.
 Next B3 leads: s17r + s18r + s19r + s20r + s21-s26 (use PRE-EXISTING refs only: ch209_s44/s50 car + anchors + ch211_s16 now exists from prior turn).
+
+## CH211 B3 — 22/50 (6 PASS, 3 HOLD, 1 MISSING) [session NakliWaaris-AE51CF4F249B]
+PASS: s17r (point-notice car), s18r (hanging slump detail intact), s20r (scared recoil palms), s21 (kneel declare fist-chest), s24 (sync head-shake denial palms-up; tiny shake marks accepted minor), s25 (ask-then-giveup shrug pair).
+HOLD/rm: s22 (hover-check hand TOUCHING Tengfei forehead/hair - GAP failed), s23 (DUPLICATE Tianwei sweater figure left-back + center = 2 elderly), s26 (spiral swirl marks beside Xun head despite head-shake beat).
+MISSING: s19 moderation-blocked (run-to-car prompt) - retry softer: brisk WALK wording, Tengfei "resting head bowed eyes closed".
+Next B4 leads: s19r + s22r + s23r + s26r + s27-s32 (treatment hover beats + slap-comedy GAP start). Use unique-elderly sentence + positive static-pose wording (lesson 18) in ALL retry prompts.

@@ -848,3 +848,7 @@ Reply: CH211 B1 generated 10/10, QA all PASS night farewell lock maintained. Thr
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — B2 generate karo (s11-s20)
 Reply: CH211 B2: s11-s16 generated PASS (6); s17-s20 errored (same-batch reference race, lesson 19). Through 16/50 approved. Committed+pushed. Question asked for B3 retries.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B3 generate karo (s17r-s20r+s21-s26)
+Reply: CH211 B3 generated 9/10 (s19 moderation-blocked), QA 6 PASS 3 HOLD. Through 22/50. Committed+pushed. Question asked for B4 retries.
