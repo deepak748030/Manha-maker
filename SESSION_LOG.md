@@ -437,3 +437,422 @@ Reply: CH103 "Han Mingyu Ka Hosh Ud Gaya" — PLANNING+RENDER+QA+UPLOAD complete
 ### NakliWaaris-B2C576C729EA
 User: Start chapter 104 [folder 1G1Ki9GbccAMwkISHqNo0gx9qtIi8gTVF] + new character add + read ch103 for continuity ... delete ch<100 scene images from workspace ... Continue x N (s30 regen, no-sleep uploads) ... Pr create karke main mai merge kardo
 Reply: CH104 "Tum Mujhe Superman Samajhte Ho?" — PLANNING+RENDER+QA+UPLOAD+PR complete. 50 scenes/231s. Folder 1G1Ki9GbccAMwkISHqNo0gx9qtIi8gTVF; 4 planning md5-verified (532d4d80/d4a7f3b8/a67b3651/f9b51b07), pushed 88e97a9 (rebase). NEW CHARACTER SAVED: lead_officer (Jiangcheng station, navy police uniform silver buttons, BAREHEADED) → cast.json + CHARACTER_BIBLE (before render, per user). WORKSPACE CLEANUP (user request): deleted ALL scene jpgs for chapters 1-99 (901 files), planning kept, ch100-103 untouched, pushed 4cffa7f. REFERENCE: ch103_s50.jpg read for xun continuity + su_xun anchor in every prompt. Blocks: station interview s01-05 (xun+lead_officer) → Han family anger s06-10 (4-person incl han_mother) → CCTV review/injury/force/marriage-claim/story s11-35 (xun+officer+han_father, +han_mother s26-30) → verdict s36-40 → station exit s41-45 (xun+han_father) → exterior s46-50 (xun solo). CCTV/monitors = BLANK no readable text; force = dialogue only, no medical imagery. Rendered 50/50: 93225f4 (s01-10), a2f783b (s11-20), 1413c7e (s21-30), 365b17d (s30 user QA regen + s31-39), 9c4701f (s40-49), a6fedbf (s50 FINAL, 0 dup md5). UPLOAD: NO-SLEEP mode per user (18s gaps dropped) — all 50 uploaded in 13 batches with ZERO rate limits, dedupe first (4 planning, 0 images). Final list_files = 54 exactly (4 planning + ch104_s01-s50.jpg, zero duplicates, total_count 54). CH104 CLOSED. CH85-CH104 ALL CLOSED.
+
+### NakliWaaris-E8F1E0AE5D2E
+User: Chapter 105 start karo [folder 1neXmtQv6qnSimmMyBKcHI3g7QEv1OsdN] ... Continue x N (s18/s19 taxi staging fix; s46-50 line-divided phone-call regen, s50 missing) ... Upload on drive + GitHub push, PR/merge nahi karna
+Reply: CH105 "Didi, Shaun Ko Aakhir Hua Kya?" — PLANNING+RENDER+QA+UPLOAD complete. 50 scenes/225s. Folder 1neXmtQv6qnSimmMyBKcHI3g7QEv1OsdN; 4 planning md5+size verified, pushed 6383410 (planning+session handoff) + this close-out commit; NO PR/merge per user. CRITICAL CANON: remains/ashes claim = deliberate LIE in dialogue only (b47 "Shaun ab nahi raha", b49 xinrou asks for ashes) — NEVER rendered; injuries non-graphic; phone screens blank. Blocks: station corridor s01-05 (xun+lead_officer+han_father), station exterior s06-10 (xun+officer), gate reunion s11-15 (xun L + muyan C + bainian R), taxi s16-25 two blocks "gaadi ka zikr"+"baat ka khulasa" (all three SIDE BY SIDE rear bench per user staging lock), ghar lunch s26-30, Han Mingyu news s31-35, uncanny-strength mazaak s36-40, phone call Xinrou s41-45 (muyan L + xinrou R, 2-panel line-divided, USER APPROVED), phone "adhura sach" s46-50 (muyan+xun table LEFT panel + xinrou RIGHT panel, same line-divide). Refs: ch104_s01/s41/s50 + ch103_s25 continuity + xun/muyan/bainian/xinrou anchors + staging locks ch105_s16.jpg (taxi) / ch105_s43.jpg (phone-call layout). Identity locks: xun ONE mole below anatomical LEFT eye (picture-right), muyan ivory blouse, bainian mustard-yellow hoodie mandatory, xinrou chestnut low pearl bun + navy blazer; lead_officer + han_father text-canon (no anchors). Rendered 50/50; USER QA: s18/s19 v1 REJECTED (taxi not side-by-side) -> s18 v2 ACCEPT, s19 v2 REJECTED -> s19 v3 exact-copy staging ACCEPTED; s46-49 v1 REJECTED (xinrou blur/ghost, no line-divide) + s50 missing -> s46-50 ALL regenerated as line-divided 2-panel tableau with crisp speaker = ACCEPTED. Cast: xun 45, muyan 40, bainian 30, xinrou 10, lead_officer 10, han_father 5; no new characters. UPLOAD: dedupe first (4 planning, 0 images), 50/50 jpgs uploaded — ONE transient file_transfer_failed on s09 (recovered via fresh-copy retry, no duplicate), ZERO rate limits. Final verify = 54 files exactly (4 planning + ch105_s01-s50.jpg each exactly once, total_count 54). CH105 CLOSED. CH85-CH105 ALL CLOSED.
+
+### NakliWaaris-E8F1E0AE5D2E
+User: Chapter 106 [folder 1neaXOo5AAs-JjBEV4B3iFnhPWh4PZekO] ... Continue x N ... "Ok upload on drive all images" ... Then: "Chapter 107 -110" [folders ch107 1JRFHYXlkTumWQEr8uQBfdeU6kgalBOgF, ch108 1Mvla2HCgdpBYy5YoR79hAsIN2EECvg3H, ch109 1Z9jRVBJzVK8HJgMa4uJgLL6pPKURFKTp, ch110 1kMcEu4RdkleBFa8OUyHANttnO1E__qXg] with handoff: friend sends only "continue"; NO QA, NO Drive upload until user returns; 50-50 per chapter; repo characters first; recent-chapter continuity refs
+Reply: CH106 CLOSED (54/54 Drive upload). CH107-110 "NakliWaaris" RENDER ALL COMPLETE — 200/200 images (ch107 50/50, ch108 50/50, ch109 50/50, ch110 50/50), NO QA / NO Drive upload per user; pending user verification + regen orders. CH107 "Han Sahab, Phir Mil Rahe Hain": bedroom Muyan-rona + realistic premium card peshkash (matte deep-navy + gold chip + guilloche + holo sheen, NO readable text — user style lock from ch106 s31 regen) + Gu zikr + apology + morning departure + Gu treatment (gu_tianwei wheelchair locked) + investigation/bar lead (all gang clues off-screen unidentifiable) + hospital night (han_mingyu text-identity, weak non-graphic) + window suspense (Xun silhouette face-hidden). CH108 "Han Mingyu Ka Ant": HARD CONSTRAINT held — fatal assault storyboard-only, ALL impact/death implied off-camera (no choking close-up, no injury, no blood), hospital visitors ONLY han_father (Han Bogue) + han_mother (Madam Han); khidki-dhamki → secretary blame → phone call (maut ki khabar sirf audio) → implied stillness motif (khaali kursi + gira phone) → parents arrive midnight → bedside grief + joined-hands ending. CH109 "Tang Shanhe Ka Su Ghar Dobara Aana": police debrief NON-GRAPHIC (maut sirf spoken news; "dam ghutna" hearsay only) — station alibi chain (Bainian ka khilona, Gu car documented kharabi, crane driver, CCTV takniki antar + bijli gayab) → rihai → Muyan+Bainian wapasi → Tang visit (Tang Shanhe + Tang Chengye only, no unregistered attendees) → Su Wen ilaaj-sawaal + smile-dims close. CH110 "Raaz Ki Jaanch Aur Su Xun Ka Experiment": constraints held — anonymous UNIDENTIFIED night silhouette (no new cast identity, face never visible), NO legible formula (all papers abstract-illegible), no medical advice, no fire detail, su_bainian gated OFF-SCREEN (asleep mention only) per preproduction; Tangs seek Wen → Shuyu (su_xinrou saath) asks "Tang buzurg ka ilaaj?" → bebasi + thanda vida → Xun ka night experiment (kuch din intezar) → "वह मरा नहीं" whisper + mystery open ending. Cast identities locked from anchors (tang_shanhe/chengye/shuyu, su_qiming/wen/xinrou; anchor path rule: all v01/close.png EXCEPT su_xun=v01/front.png). Turn-cap incidents: failed gens consume slots (ch108 s41, ch109 s32/33 path-fix, ch110 s38-41 same-batch ref race — all retried with pre-existing refs). TRACKER: chapters/RENDER_PROGRESS.md fully updated. NO PR/merge per standing rule; push branch only. REMAINING: user QA pass + regen orders (his call); ch106 planning repo-save still deferred (Drive 54/54 is system of record).
+
+### NakliWaaris-E8F1E0AE5D2E
+User: "ADVANCED MANHWA IMAGE GENERATION WORKFLOW" Chapters 111-115 [5 Drive folders] ... explore all 5 sources + repo first ... register NEW characters before rendering ... exactly 50 images per chapter, batches of 10 ... Continue x 4 (ch114 B1-B5)
+Reply: CH111 "Xun, Main Galat Thi!" 50/50 CLOSED | CH112 "Ajay Chikitsa Kala" 50/50 CLOSED (850731c; NEW char LIAO FENGCHUN registered characters/anchors/liao_fengchun) | CH113 50/50 CLOSED (ddf3ec5/b447a64/7f66f1a/5fd9f33/80a58d5/e7a82a8) | CH114 "Achanak Museebat - Wen Khud Ilaaj Karne Aaya" 50/50 CLOSED THIS TURN (edc9d7c/bc22a59/fec4615/df94cb8/9ca6d4c). 200 new stills, zero Drive uploads, zero unrequested regens (per user rules). SOURCE OF STORY: shuhaige.net/362440 pages 125414918/19(+_2)/21(+_2)/23 fetched via internet_fetch because Drive read_file_text truncates the middle of large beats.json and direct curl to googleapis is blocked; ch114 beat map fully reconstructed b01-b50. CONSTRAINTS HELD: no readable text in any render, 16:9 single unified frame (no panel dividers this chapter), no new cast introduced in ch114, black-blood beats rendered as OFF-FRAME REACTIONS ONLY (no blood/gore/death imagery), no raised-hand or threatening gestures (content-moderation lesson from ch113 s33 - use neutral firm-discipline phrasing). RECOVERY EVENTS: ch113 s33 moderation block regenerated once; no other technical failures ch111-114. WORKSPACE SAFETY: every batch committed with `git add -f` scenes + pushed same turn (WIPE #2 lesson - gitignored media does not survive snapshot boundaries). NEXT: "continue" -> CH115 B1 s01-s10 (folder 1DN7IMMJVnIQwB9MYHlnzHiCJ3Ah8tSEj); register any new ch115 characters BEFORE rendering; NO PR/merge ever.
+
+### NakliWaaris-E8F1E0AE5D2E
+User: "ADVANCED MANHWA IMAGE GENERATION WORKFLOW" Chapters 111-115 — 5 Drive source folders, explore sources + repo first, register new characters, exactly 50 images/chapter in batches of 10, save generated images + character references in the repo, technical-failure recovery only, wait for "continue" after every batch ... Continue x N (ch114 B2-B5, ch115 B1-B5)
+Reply: ch114 CLOSED 50/50 (edc9d7c/bc22a59/fec4615/df94cb8/9ca6d4c + tracker 0c6e993) and ch115 "Muyan Ka Haq" CLOSED 50/50 (f1cefac/486d020/8032fdc/dad226f/aad5434/3d74842 + this close-out). FULL RUN COMPLETE: ch111+ch112+ch113+ch114+ch115 = 250/250 stills, all committed with `git add -f` every batch (workspace auto-save proved unreliable for gitignored media), branch arena/0571bd05-manha-maker only, NO PR, NO merge. ch115 story decoded from shuhaige 125414925.html + _2.html (Drive beats middle-truncation workaround; direct curl to googleapis stays blocked). ch115 blocks: Tang gate DUSK s01-s16 (apology, exclusive partnership, Wen's mask slipping + prescription/pharmacy reveal, gloating exit) | Su new-home DAY s17-s40 (banquet alliance news, Xun's "higher they climb" verdict, door-block argument, the date lie, Muyan's possessiveness) | doorway+street/cafe/sedan s41-s50 (Bainian's "lonely wife" teasing, blank-signage lending building, cafe deduction, ignoring the driver into the black sedan = cliffhanger). CONSTRAINTS HELD: no readable text anywhere (folio/pharmacy parcel/laptop screen/building signage all blank-abstract), 16:9 single unified frame no panels, no injuries/gore/death imagery (ch114 black-blood beats off-frame reactions only), no threatening gestures (raised-hand wording is moderation-blocked), Wu Qian + Gao Li + Heihu bang never depicted, no new cast in ch114-115 (Bainian on-screen rule applied: drop yellow-hoodie exclusion tail, restore her canonical mustard hoodie). Refs used for continuity: ch114_s50 (gate dusk), ch115_s29/s30/s39 (hallway staging), ch111_s01/s05 (Su new-home room), anchors per v01/close.png except su_xun=v01/front.png. NO user QA requested, NO Drive upload, NO unrequested regen — technical checks only: per batch 10/10 files saved, sizes 100-240KB, full 50-sequence unbroken, 0 duplicate md5. STATUS: assignment complete, awaiting user's personal review and any regen orders.
+
+### NakliWaaris-E8F1E0AE5D2E
+User: "Chapter 116-120 ye aur karo same" + 5 new Drive folders (116 1TlxTuyoMbcaN5kAjdFzehG5JJ9reWvG3 | 117 1zjsn4S_C156VX5y4p_VkLBzh_COz7OCn | 118 18LENThEOedI2MSUnDi7gqbPQqDRp6Z7e | 119 1CzmD3-yZm0gbpJbuTnl-B9bq905WjwUc | 120 142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO) ... Continue x N (ch116 B1-B5)
+Reply: CH116 "Tumhari Biwi Ko Kuch Ho Jaye, Hai Na?" CLOSED 50/50 (anchors+plan 5ed45f5, B1 b57e20c, B2 809ef93, B3 9a2b96b, B4 690858d, B5 this commit). NEW CHARACTERS REGISTERED BEFORE RENDERING per rule: wu_qian (late-20s lending boss — dark-chestnut LOW CHIGNON + 2 face-framing strands, amber-brown upturned eyes, gold drop earrings, deep-plum silk blouse + tailored charcoal blazer + slim belt) and wu_driver (early-40s — charcoal chauffeur three-piece, peaked cap, white gloves, greying temples; matched to his ch115 s49/s50 look so no design break), each close.png + mirror.png (1376x768, mirror made with PIL flip after `pip install Pillow --break-system-packages`), visually verified and committed. Beats.json schema learned: every beat carries cast/camera/geography/positions/outfits/props + scene_id; ch116 blocking LOCK = su_xun LEFT, wu_qian CENTER, wu_driver RIGHT; camera cycle (n-1)%5 = wide/two-shot/close/OTS/detail, followed exactly for s31-s50. Chapter is ONE continuous location (moving Rolls-Royce cabin; quilted dark leather, pale headrests, chrome, amber key, city bokeh) — that interior string is repeated verbatim in all 50 prompts. SOURCE DECODE: Drive read_file_text truncates beats.json middle, so BeatSync_Summary.md (head b01-b23 + tail b44-b50) + shuhaige 125414926 single page reconstructed b24-b43. SAFETY: the source takedown (chokehold, knockouts) rendered NON-GRAPHIC — no contact between people, no hand on throat, front-seat men "appearing merely asleep and unharmed", unmarked faces, extended prompt tail "no lunge, no attack motion, no contact between people"; zero moderation blocks this chapter. Phone screens = blank glow only, no icons/digits. Gao Li / Hu-ge = VOICE ONLY, never depicted. Drive connector quirk noted: list_files takes FLAT args (no "input" wrapper) while read_file_text needs the wrapper. NEXT: "continue" -> decode ch117 (folder 1zjsn4S_C156VX5y4p_VkLBzh_COz7OCn) + register any new cast, then B1 s01-s10. Still NO PR/merge, NO Drive upload of renders, NO subjective QA.
+
+### NakliWaaris-ACF9C21B9922
+User: "https://drive.google.com/file/d/1x2uKVROCyWtN1i-N3f1g_kC_yKyZk8zO/view?usp=drivesdk - Isme Jo text hai read karke apply karo iss repo mai properly aur try karna tokens aur api request ya limit arena ki km use ho"
+Reply: Drive notes_20261222140901.txt read and applied: resume CH120 from S11, operator rules (no Drive upload of renders, commit+push current branch only no PR/merge, technical checks only, auto-retry only failures, never regenerate accepted scenes). Batch 2 = ch120_s11-s20 generated and verified (1376x768 JPEG, non-blank, no duplicate SHA-256): all at hotel door night; cast su_qiming, qin_xinlan, su_wen all registered, anchors viewed first; mentioned-only Qingxia/Wanqing/other daughters not depicted. S11 wide Qiming dark face; S12 two-shot grumbles daughters; S13 close orders Xinlan to phone 4th daughter; S14 OTS Xinlan tried/off; S15 detail fist furious; S16 wide family pride + phone; S17 two-shot Wen Tang-Su plan; S18 close pleased; S19 OTS angry she refuses; S20 two-shot Xinlan asks Wanqing option. S11 served as set master for S12-S20 (continuity). Minor local pixel retouch on s11 eye-band artifact (backup in scenes/_qa_backup/), zero extra image calls. RENDER_PROGRESS.md BATCH 2 added. CH120 through S20/50; next S21 on "continue". No Drive upload; commit+push current branch only.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH120 batch 3 = S21-S30 from beats b21-b30. 9/10 generated+verified (1376x768 JPEG, non-blank, no dup hashes). S21-S24 = door set (S11 master): rebellious-2nd-daughter order; Xinlan warns 3rd soft/4th impossible; Wen heads to stage while Qiming watches; parents decide to take their stand. S25 = stage transition per beat action "phir drishya - manch" (stale door geography field in beats ignored; cast/action/props say stage) - mic detail with Shanhe speaking. S26-S30 = Diding stage, NEW location; S26 wide is canonical stage master (cream platform, gold draped backdrop, banquet hall per ch119 s48, mic stand, no audience, no text). S27 hard-past speech; S28 healer/benefactor declaration; S30 formal Tang-Su alliance mic detail. tang_shanhe anchors + ch119 s46/s48 inspected before rendering (silver hair, white beard, navy suit, light blue shirt). S29 (OTS Wen->Shanhe) FAILED once and retry was blocked by the 10-image turn limit - PENDING, retry first next turn. Mentioned-only people not depicted. RENDER_PROGRESS.md updated. Next continue: S29 retry first, then S31-S40.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH120 batch 4 = S29 retry + S31-S39, 10/10 image calls used, all generated+verified (1376x768 JPEG, non-blank, no dup hashes). S29 retry succeeded (OTS Wen->Shanhe, bridge-of-companies). S31 wide Wen left beaming / Shanhe right; S32-S33 Wen alone radiant/shining (cast wen-only). S34-S38 Tang father-son whisper beside the stage (NEW sub-area, S36 wide = side-of-stage master): S34 OTS from unaware Wen to whispering pair; S35 Chengye's doubt; S37 fake-risk objection; S38 Shanhe assigns responsibility, Chengye resigned. S39 OTS flattery reception - guests voice-only per cast lists, NOT depicted. tang_chengye anchors viewed first (black hair grey temples, charcoal mandarin-collar tunic; note: S36 prompt had xinlan_front in images slot by mistake but chengye close.png + text held the identity, visually confirmed correct). S01-S39 contiguous. S40 PENDING (turn image limit 10), retry first next turn, then S41-S49. RENDER_PROGRESS.md updated; commit+push current branch only.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH120 batch 5 = S40-S49, 10/10 image calls, all generated+verified (1376x768 JPEG, non-blank, no dup hashes). S40 detail closes the near-stage flattery. S41-S44 below-stage praise block (S41 wide = canonical below-stage master): Wen basking, elated, "this feeling is amazing". S45-S49 face-mark question block: tang_shuyu on screen (anchors viewed: headband, side braid, cream tweed jacket); guests voice-only, not depicted; Shuyu's plate prop owned by her hand. MARKS DECISION recorded in RENDER_PROGRESS: approved panels show Wen clean but beats b47/b50 require marks (title line - driver's family brother hit him) - from S40 onward close-ups carry faint old pale healed marks, non-graphic, no blood/bruise. S01-S49 contiguous. Only S50 remains (title line "bas ek driver ke gharwale bhaiya ne ek baar maar diya tha"); next continue = S50 alone + ch120 close-out (fewer than 10 remain rule). Commit+push current branch only.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH120 S50 GENERATED - chapter close-out. S50 = title-line panel (detail insert): Wen left soft sad with faint healed cheek marks telling the driver's-brother line wordlessly, Shuyu right listening tenderly with her plate. CH120 COMPLETE 50/50: S01-S50 contiguous, all readable nonblank 1376x768 JPEGs, no duplicate SHA-256. Batch done in 6 turns this session (B2 S11-S20, B3 S21-S28+S30, B4 S29+S31-S39, B5 S40-S49, B6 S50) under the 10-image-per-turn cap. No Drive upload; committed+pushed to arena/e64a95c9-manha-maker only, no PR/merge. Next continue: Chapter 121 S01-S10 (Drive folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9) - read beats, register any new cast, inspect anchors first.
+
+### NakliWaaris-ACF9C21B9922
+User: "Chapter 118 ki images drive pe uplaod kardo 25-25 batches mai"
+Reply: CH118 s01-s50 (50 JPEGs, 7.7MB) uploaded to Drive chapter-118 folder 18LENThEOedI2MSUnDi7gqbPQqDRp6Z7e in 25-25 batches via google_drive upload_file (all 50 success, no failures). Verified via list_files: 54 files = 50 images ch118_s01-s50.jpg (contiguous, image/jpeg) + 4 original source files (beats.json, preproduction, BeatSync summary, Hindi narration) untouched. NOTE: operator explicitly overrode the work-order note rule "never upload generated images to Drive" for this request - direct user instruction wins. Destination folder link: https://drive.google.com/drive/folders/18LENThEOedI2MSUnDi7gqbPQqDRp6Z7e. No repo file changes except this log; session ledger updated.
+
+### NakliWaaris-ACF9C21B9922
+User: "119 bhi krdo upload"
+Reply: CH119 s01-s50 (50 JPEGs, 7.3MB) uploaded to Drive chapter-119 folder 1CzmD3-yZm0gbpJbuTnl-B9bq905WjwUc in 25-25 batches via upload_file, 50/50 success, zero failures. Verified via list_files: 54 files = 50 images ch119_s01-s50.jpg (contiguous, image/jpeg) + 4 original source files untouched. Same operator override of the no-Drive-upload note rule as ch118. Folder: https://drive.google.com/drive/folders/1CzmD3-yZm0gbpJbuTnl-B9bq905WjwUc.
+
+### NakliWaaris-ACF9C21B9922
+User: "120 bhi krdo upload" + "Retry failed"
+Reply: CH120 s01-s50 (50 JPEGs, 8.5MB) uploaded to Drive chapter-120 folder 142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO, 50/50 success. Merge upload rate-limit hit mid-way (S30-S36 block) - retried after cooldowns with paced 6-8 file bursts, all succeeded. Verified via list_files: 54 files = 50 images ch120_s01-s50.jpg (contiguous, image/jpeg) + 4 original source files untouched. Folder: https://drive.google.com/drive/folders/142XF8s95m_AIYzOzgJnvfhU_0ZXzyIeO
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue" (Chapter 121 S01-S10)
+Reply: CH121 batch 1 = S01-S10 generated (10/10 files, 1376x768 JPEG, QA pass). Beats+preproduction downloaded from Drive folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9; title "Vemn Ka Jhooth Pakda Gaya, Chehra Phat!". Note: local git history had rewound to base 0d4c813 between turns - realigned via fetch+reset to origin/a1e8ef1 (no work lost). S03/S04/S09 marked CONSTRAINT-RETRY pending (extra-people/mic-prop violations) - regenerate first next continue.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue, 9 and 4 mai same clothes ke 2 chracter dikh rahe hai fix and continue"
+Reply: S04+S09 regenerated single-person (duplicate-clothed pair fixed per user report; S09 needed 2 passes - first lost the face). S03 kept as-is (user did not flag its soft background crowd; beat stages "bheed"). S11-S17 generated (7 new). QA 9/9 pass 1376x768. CH121 through S17/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue next 10, QA na karo mai manually dekh lunga"
+Reply: S18-S27 generated (10/10 files); per operator instruction agent QA skipped - manual review by operator. S28-S37 follow in same turn. CH121 through S27/50.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue next 10, QA na karo mai manually dekh lunga"
+Reply: S28-S37 generated (10/10, s30 path-typo fixed by move). Agent QA skipped per operator. CH121 through S37/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: S38-S47 generated (10/10) incl. climax "chehra phat" fall block, strictly non-graphic. CH121 through S47/50. Next: S48-S50 chapter close-out. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue" (CH121 S48-S50 + close)
+Reply: S48-S50 generated; CH121 COMPLETE 50/50. Major reveal: beats name "Shauun" = registered character su_xun (cast.json: Su Xun / शॉन) - first on-screen appearance S49-S50, identity per anchor (spiky black hair, left-eye mole, dark hoodie). Beat's "khoon" overridden to non-graphic per template hard rule. S48 one retry (snapshot wiped ref crops). CH121 done; next ch122 on continue.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload all in 25-25 batches on drive and then start new chapter" + "Continue"
+Reply: CH121 s01-s50 (50 JPEGs) uploaded to Drive chapter-121 folder 1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9 in 25-25 batches (paced bursts after Merge rate-limit at ~26-29/window; zero permanent failures). Verified list_files: 54 files = 50 images contiguous + 4 source files intact. Folder: https://drive.google.com/drive/folders/1EEkQ7p0v8nDxfMlBr3fzXmlYqIc4qCz9. Chapter 122 start follows in same turn.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue" (CH122 start)
+Reply: CH122 "Tang Buddhe..." batch 1 = S01-S10 generated (10/10, agent QA skipped per standing instruction). Violence chapter rendered strictly non-graphic. Cast su_qiming + qin_xinlan anchors inspected + crops rebuilt. Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 batch 2 = S11-S19 (9/10; S14 first attempt content-moderation blocked, softened retry passed). S20 pending first next continue. Through S19/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 batch 3 = S20 retry + S21-S29 (10/10). Through S29/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 batch 4 = S30-S39 (10/10). gu_tianwei first appearance (registered, anchors inspected). Through S39/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 batch 5 = S40-S49 (10/10). gu_qingwan first appearance (registered). Title moment S48 (minimal blood-speck override). Through S49/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue and upload on drive 25-25 batches chapter 122"
+Reply: S50 generated → CH122 COMPLETE 50/50. Drive upload batch 1 (s01-s25) started. Commits + push done.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH122 Drive upload verified COMPLETE — 54 files (50 scenes + 4 sources) in folder 1gWpDX8Hm0SwsSahEwNe5A5de4XPD3x6c. CH122 fully done (render 50/50 + upload). Next: CH123.
+
+### NakliWaaris-ACF9C21B9922
+User: "Start chapters 123"
+Reply: CH123 batch 1 = S01-S10 (10/10). Accidental ch122_s01 dup upload trashed. Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH123 batch 2 = S11-S20 (10/10). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH123 batch 3 = S21-S30 (10/10). Through S30/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH123 batch 4 = S31-S40 (10/10). Hospital OT location established. Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH123 batch 5 = S41-S50 (10/10). CHAPTER 123 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue and upload on drive" + "Continue"
+Reply: CH123 upload verified 50/50 (sources pre-existing = 54 total). CH124 batch 1 = S01-S10. Through S10/50 (ch124). Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 2 = S11-S20 (10/10). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 3 = S21-S29 (9/10; s25 moderation retry passed). S30 pending first next continue. Through S29/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue, 26 mai 3 hands dikh rahe hai retry kro fix"
+Reply: S26 regenerated with 2-hand fix (user-directed overwrite). S30 retried (2 moderation blocks, soft wording passed). S31-S37 done. S38 pending first next continue. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 5 = S38-S46 (s41 moderation retry passed). S47 pending first next continue. Through S46/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH124 batch 6 = S47-S50 (4/4). CHAPTER 124 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload on drive in batch"
+Reply: CH124 upload verified 54/54 (50 scenes + 4 sources). CH124 fully done. Next: CH125.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 1 = S01-S10 (ward aftermath, Xun entrance arc). Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 2 = S11-S20 (Gu family arc). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 3 = S21-S30 (Xun parchi demolition arc). Through S30/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 4 = S31-S40 (Hook-Soul Needle reveal). Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH125 batch 5 = S41-S50 (4/4... 10/10). CHAPTER 125 COMPLETE 50/50. Committed + pushed. Awaiting upload instruction.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue and upload on drive"
+Reply: CH125 upload verified 54/54 (50+4). CH126 batch 1 = S01-S10 (new location: Su drawing room, shaam; parents fight arc). Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 2 = S11-S20 (mystery-man arc + su_xinrou registered entry). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 3 = S21-S30 (sisters arc: wanqing/qingxia registered entries). Through S30/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 4 = S31-S40 (sisters clash + bankruptcy warning). Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH126 batch 5 = S41-S50. CHAPTER 126 COMPLETE 50/50 (title scream finale). Committed + pushed. Awaiting upload instruction.
+
+### NakliWaaris-ACF9C21B9922
+User: "Last image regenerate border hta do Upload on drive"
+Reply: ch126_s50 regenerated borderless (user fix). CH126 upload verified 54/54 (rate-limit at s34, resumed). CH126 fully done. Next: CH127.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH127 "Wanqing Ka Nimantran" batch 1 = S01-S10 (TV-room chaos). Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH127 batch 2 = S11-S20 (move-name terror, Qingxia tears, Wanqing memory). Through S20/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue, aur ye fix karo character face and body according to scene sahi angle and direction me dekhna chahiye na ki only saamne"
+Reply: Direction fix applied from CH127 batch 3 (poses/gaze angled per scene). S21-S30 done. Through S30/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH127 batch 4 = S31-S40 (direction-fix maintained). Through S40/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue ,last image regenerate"
+Reply: ch127_s40 regenerated (borderless+direction). CH127 batch 5 = S41-S49 (new chars su_bainian/su_muyan; morning courtyard). S50 pending first next continue. FLAGGED: bainian cast.json restriction vs beats conflict - operator review.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: S50 generated -> CH127 COMPLETE (50/50). Upload pending user ask. Bainian restriction verdict still awaited.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload kardo ye chapter on drive"
+Reply: CH127 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 127 fully delivered.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: CH128 batch 1 = S01-S10 (Bainian-Muyan morning interrogation). Through S10/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue ,3,9,5, regenerate karo fix karo"
+Reply: s03/s05/s09 regenerated (borderless+identity fix); S11-S17 generated. CH128 through S17/50. Committed + pushed.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue ,last image regenerate krdo, aur ye bhi fix karo jyadatar images mai ik chacter hi kyo dikhta hai fix karo jaise do ya jitne bhi log baat kar rahe hai to wo bhi dikhne chahiye agr jb jarurt pade tb hi ik character dikhao and unwanted background blur bhi na karo agr need hai tabhi karna"
+Reply: s17 regenerated (two-shot). S18-S26 with NEW RULES (multi-person mandatory, no unwanted blur). CH128 through S26/50.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue , last image regenerate"
+Reply: s26 regenerated. S27-S30 (xun on-screen per beats; front.png anchor path fix). S31-S35 pending first next continue (5 cap slots lost to path errors).
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue,s26 again Regenerate  sahi se fix karo chracter and failed retry krna"
+Reply: s26 regenerated with explicit identity block; S31-S35 failed-retries done; S36-S39 generated. CH128 through S39/50. s40 pending first.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue,s26 again fix chracter chracter distorted hai isme"
+Reply: s26 regenerated (medium shot + anatomy guards). S40-S48 generated (stranger + Dian temple arc). CH128 through S48/50. s49-s50 pending first.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue"
+Reply: S49-S50 generated -> CH128 COMPLETE (50/50). Upload pending user ask.
+
+### NakliWaaris-ACF9C21B9922
+User: "Drive pe upload krdo"
+Reply: CH128 uploaded 50 scenes in 7 bursts; list_files 54/54 verified. Chapter 128 fully delivered.
+
+### NakliWaaris-ACF9C21B9922
+User: "Continue , ab ye aur add karo hamesha abse image generate ho jaaye GitHub pe push ho jaaye sb ho jaaye to instead of stop ki jahan question puchha karo next 10 generate kare yes and no 2 option rahenge and niche likhne ka option bhi rahega aisa hi hoga always stop ki jagah hamesha question puchhna hai strictly"
+Reply: NEW RULE logged (always ask "Next 10 generate karein?" Y/N + free-text instead of stopping). CH129 batch 1 = S01-S10. Through S10/50. Committed + pushed. Then asked the question.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH129 batch 2 = S11-S20 (dusty temple hall, Vemn=wen mentioned-only). Through S20/50. Committed + pushed. Asked next-batch question.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "S06,and yes"
+Reply: s06 regenerated (anatomy fix). S21-S29 (godown arc — su_wen on-screen). CH129 through S29/50. s30 pending first. Asked question.
+
+### NakliWaaris-ACF9C21B9922
+User: "S06,s24 regenerate kro and 6 mai hand e dikh rahe hai and 24 mai jo 2 character dikh rahe hai same hair and body clothes lag rahe hai 2 same kaise hai fix karo and yes aage generate karo and all images prorly sahi se blend karo scene and background scene ke hisaab se kyoki abhi aisa lag raha scene and chacter alag alag ho / Question bhi bhejte rehna aage se same"
+Reply: NEW BLEND RULE logged. s06 (hand fix) + s24 (dup-char fix) regenerated. S30-S37 generated (andhera-bol-pada twist). Through S37/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: S38-S47 generated (godown deal + Tang wedding-tyrant arc, liu_zhichuang created). Through S47/50. s48-s50 pending first. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "40,44,47 regenerate and  yes"
+Reply: s40/s44/s47 regenerated (fixes). S48-S50 generated -> CH129 COMPLETE (50/50). Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: "Upload kardo derive pe aur jo mota chracter aaya hai usko character mai add kar dena repo mai upload mai agr rate limit aa jaaye to questionnpuch lena continue karna hai yes or no"
+Reply: liu_zhichuang registered in cast.json. CH129 upload started. Rate-limit -> ask yes/no.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Upload kardo derive pe aur jo mota chracter aaya hai usko character mai add kar dena repo mai upload mai agr rate limit aa jaaye to question puch lena continue karna hai yes or no"
+Reply: liu_zhichuang registered (cast.json + originals). CH129 uploaded 50/50, verified 54/54, zero rate limits. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — CH130 start karo"
+Reply: CH130 batch 1 = S01-S10 generated (red Xiuhe wedding arc). Through S10/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Haa and 1-10 tk saari images check karo, 1st image mai jo character hai repo mai dekho fir match karo I think mustache nhi thi saari images verify karo and continue karo"
+Reply: Chengye anchor verified CLEAN-SHAVEN — s01+s10 regenerated (no moustache). All other S01-S10 chars match anchors. S11-S18 generated (toast/disownment). S19-S20 pending first. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Haa and more character ke clothes bar bar change nhi hone chahiye ye bhi yaad rakhna kisi ke bhi"
+Reply: WARDROBE CONTINUITY rule logged + active. S19-S27 generated (disownment bomb + shaadi-patra twist); s28 pending-first (tool fail + cap). Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH130 b4 = S28-S37 (begging arc). Through S37/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH130 b5 = S38-S47 (drag-off + gossip + Shauun scene; tang_liye + liu_father registered). Through S47/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Haa and new chracter ko always register ka diya karo and also ye saare chapter complete ke baad upload karna uske baad mujhse new chapter ki drive link maangna mai de dunga ye series abhi continue chalegi rate limit ps always question puchhna continue karna hai ya nhi"
+Reply: S48-S50 generated -> CH130 + SERIES 121-130 RENDER COMPLETE (500/500). Rules locked (register always, upload-then-ask-for-new-link, rate-limit question). Upload starting.
+
+### NakliWaaris-ACF9C21B9922
+CH130 uploaded 50/50 + verified 54/54 (zero rate limits). SERIES 121-130 FULLY DELIVERED (500 scenes). Asked user for new chapter Drive link.
+
+### NakliWaaris-ACF9C21B9922
+User: new chapter links CH131-135 + rules reaffirmed (continuity, register-always, repo-char-check, push-always, end-question always)
+Reply: CH131 b1 = S01-S10 (Xun x Muyan night arc). Through S10/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "4 regenerate and haa"
+Reply: s04 regenerated + S11-S19 generated (jealousy + Bainian eruption). S20 pending-first. Through S19/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH131 b3 = S20-S27 (slapstick fight). s28+s29 pending (moderation+cap). Through S27/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: CH131 b4 = S28-S33+S35-S37 (mountains arc started). s34 pending (moderation+cap). Through S37/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user custom) "Last ki 2 images mai background dekho fix kro and haaa"
+Reply: s36+s37 shadow-fix regens done (natural cast shadows). s38-s41 galat content (parse miss) — overwrite pending. s42-s44 real beats (qiming+xinlan wait arc). s34 pending. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: (ask_user) "Haan — generate karo"
+Reply: s34 done (4th try), s38-s41 real overwrite, S45-S49 (dog twist!). S50 pending-first. Through S49/50. Question asked.
+
+### NakliWaaris-ACF9C21B9922
+User: "Ye btaao saari images check karo is chapter se match hai sahi ye bhi dekhna mc and uski sisters room mai the mgr next scene mai wo mountain mai kaise pahuch jaate sahi sarri images dekho remains generate and verify karo sahi se then haa bala kaam kro"
+Reply: Narration audit = b01-b40 ROOM night, b41+ mountains. s36+s37 regen as room (teleport fixed). S50 dog cliffhanger done. CH131 COMPLETE 50/50. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: "continue next images generate start karo background wall plane hai girls dress/face same, 1 image me jyada character, angle sahi, CH209 start refs 177/179/180, master prompt (tate.pdf Drive link) permanent save, har chapter baad read+apply, question always ask_user options+input"
+Reply: Master prompt saved (MASTER_SYSTEM_PROMPT.md + lessons 13-16). CH209 B1=s01-s10 generated (10/10), QA 8 PASS 2 HOLD (s04 drift, s08 glow). Next B2 leads s04r+s08r+s11-s18. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B2 generate karo (s04r+s08r+s11-s18)
+Reply: CH209 B2 = s04r+s08r+s11-s18 generated 10/10, QA all PASS. Through 18/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B3 generate karo (s19-s28)
+Reply: CH209 B3 generated 10/10, QA 8 PASS 2 HOLD (s26/s27 cat color). Through 26/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B4 generate karo (s26r+s27r+s29-s36)
+Reply: CH209 B4 generated 10/10, QA all PASS (cat B&W fixed). Through 36/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — FINAL generate karo (s37-s46)
+Reply: CH209 FINAL generated 10/10, QA all PASS. Through 46/50. Committed+pushed. Question asked for CLOSE s47-s50.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — CLOSE generate karo (s47-s50) + checkpoint
+Reply: CH209 CLOSE generated 4 + s48r retry; QA: s47 PASS, s48r PASS, s49 PASS, s50 PASS. CH209 COMPLETE 50/50. 50-image checkpoint saved. Committed+pushed. Question asked for CH210.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — CH210 PREP shuru karo (Drive fetch + beat lock)
+Reply: CH210 PREP done 0/50. Drive Chapter_210 full-read (folder/narration/BeatSync/preproduction), 50 beats/772s locked with sanitized car-opening GAP locks. Logged in RENDER_PROGRESS + checkpoint. Committed+pushed. Question asked for B1.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B1 generate karo (s01-s10)
+Reply: CH210 B1 generated 10/10, QA 8 PASS 2 HOLD (s02r+s10r lead B2). Through 8/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B2 generate karo (s02r+s10r+s11-s18)
+Reply: CH210 B2 generated 10 outputs (s16 first attempt ref-path error, regen success), QA all PASS. Through 18/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B3 generate karo (s19-s28)
+Reply: CH210 B3 generated 10/10, QA 9 PASS 1 HOLD (s20 duplicate Tianwei). Through 27/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B4 generate karo (s20r+s29-s37)
+Reply: CH210 B4 generated 10/10, QA all PASS. Through 37/50. Committed+pushed. Question asked for FINAL.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — FINAL generate karo (s38-s46)
+Reply: CH210 FINAL generated 9/9, QA all PASS. Through 46/50. Committed+pushed. Question asked for CLOSE s47-s50.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — CLOSE generate karo (s47-s50) + checkpoint
+Reply: CH210 CLOSE generated 4/4, QA all PASS. CH210 COMPLETE 50/50. 50-image checkpoint saved. Committed+pushed. Question asked for CH211.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — CH211 PREP shuru karo (Drive fetch + beat lock)
+Reply: CH211 PREP done 0/50. Drive Chapter_211 full-read, 50 beats/540s locked with night + sanitized rescue-farce locks. Logged. Committed+pushed. Question asked for B1.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B1 generate karo (s01-s10)
+Reply: CH211 B1 generated 10/10, QA all PASS night farewell lock maintained. Through 10/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B2 generate karo (s11-s20)
+Reply: CH211 B2: s11-s16 generated PASS (6); s17-s20 errored (same-batch reference race, lesson 19). Through 16/50 approved. Committed+pushed. Question asked for B3 retries.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B3 generate karo (s17r-s20r+s21-s26)
+Reply: CH211 B3 generated 9/10 (s19 moderation-blocked), QA 6 PASS 3 HOLD. Through 22/50. Committed+pushed. Question asked for B4 retries.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B4 generate karo (4 retry + s27-s32)
+Reply: CH211 B4 generated 10/10, QA 9 PASS 1 HOLD (s32 duplicate car). Through 31/50. Committed+pushed. Question asked.
