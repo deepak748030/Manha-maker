@@ -21,3 +21,12 @@ CH209 B3 DONE: PASS s19-s25,s28 (8); HOLD s26 (orange cat) + s27 (cat-in-arms) -
 CH209 B4 DONE: s26r+s27r+s29-s36 ALL PASS (10/10). Total 36/50. NEXT FINAL s37-s46, then CLOSE s47-s50 + 50-image checkpoint.
 
 CH209 FINAL DONE: s37-s46 ALL PASS. Total 46/50. NEXT CLOSE s47-s50 (4 gens) then 50-image checkpoint + complete.
+
+--- 50-IMAGE CHECKPOINT (CH209 COMPLETE) session NakliWaaris-AE51CF4F249B ---
+Verified: chapters/209/scenes/ch209_s01.jpg..ch209_s50.jpg all 50 present sequential, no missing.
+Counts: approved 50/50, HOLD 0, manual-review 0. Gen calls 55 (retries s04r, s08r, s26r, s27r, s48r all fixed PASS).
+Source: Drive CH209 folder (narration + BeatSync 50 beats + preproduction full-read in PREP).
+Last scene: s50 cliffhanger back-view attacker frame-grip intact glass.
+New/continued locks: Wu Tengfei text-lock (charcoal blazer, white open-collar NO tie, NO anchor yet - create anchor when stable ref chosen); Chocolate fat B&W tuxedo cat ground/leash only; gate flat dusk no glow/no plaques; car plain no plate/logo/glow.
+Lesson 17 added (exterior-camera GAP for window beats).
+Unfinished: none for CH209. NEXT: CH210 PREP on user approval (fetch live Drive, lock beats, read master prompt + lessons first).

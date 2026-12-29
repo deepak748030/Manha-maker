@@ -2192,3 +2192,7 @@ Next FINAL: s37-s46 (fury profile -> 100-billion beg -> money-not-interest -> ca
 ## CH209 FINAL — 46/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s37 (full profile fury), s38 (100-billion beg pose only), s39 (money-not-interest appraising; minor leash line to Qingwan bg), s40 (cat-inside excuse pointing, cat running), s41 (chase frozen strides), s42 (left-behind baffled), s43 (humiliation close glisten only), s44 (walk-to-plain-car), s45 (car-seat calming), s46 (firm resolve profile).
 Next CLOSE: s47-s50 cliffhanger sanitized (hand at intact window -> pulled GAP frame-grip -> dizzy profile -> attacker back-view fist frame) + 50-image checkpoint.
+
+## CH209 COMPLETE — 50/50 PASS [session NakliWaaris-AE51CF4F249B]
+CLOSE PASS: s47 (hand hover GAP outside rear pane), s48r (exterior-camera door-frame grip, interior v1 HOLD hands-inside fixed), s49 (dizzy squint+forehead, no FX), s50 (attacker back-view hood, fist low, frame grip, intact glass).
+Totals: 50 approved, 0 HOLD/manual-review. Gen calls 55 (5 retries: s04, s08, s26, s27, s48). Files verified ch209_s01-s50 sequential present.

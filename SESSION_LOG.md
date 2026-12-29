@@ -804,3 +804,7 @@ Reply: CH209 B4 generated 10/10, QA all PASS (cat B&W fixed). Through 36/50. Com
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — FINAL generate karo (s37-s46)
 Reply: CH209 FINAL generated 10/10, QA all PASS. Through 46/50. Committed+pushed. Question asked for CLOSE s47-s50.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — CLOSE generate karo (s47-s50) + checkpoint
+Reply: CH209 CLOSE generated 4 + s48r retry; QA: s47 PASS, s48r PASS, s49 PASS, s50 PASS. CH209 COMPLETE 50/50. 50-image checkpoint saved. Committed+pushed. Question asked for CH210.
