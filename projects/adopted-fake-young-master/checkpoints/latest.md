@@ -35,3 +35,5 @@ Unfinished: none for CH209. NEXT: CH210 PREP on user approval (fetch live Drive,
 CH210 "Su Xun Ke Card Mein Aakhir Kitna Paisa Hai!" PREP 0/50 complete. Drive folder 1I-FEGuB19h2ekS-ZLZ7Nh8DkIbz1J7cf full-read (narration/BeatSync/preproduction); beats.json located only. 50 beats/772s locked map in RENDER_PROGRESS.md CH210 PREP entry. Key locks: sanitized car opening exterior-camera GAP (window open lowered intact, attacker back-view faceless hoodie, hover hand NEVER contact, NO broken glass/rubbing), faint s08 intact slump, living-room money comedy (all amounts/card words only), dogs Laifu grey + Wangcai black-brown friendly wolfdogs drawn, cat no-leash indoors, Qingwan apron s28-s34 only, pork/wheelchair/ice words-only, lamps unlit flat dusk interior. Refs explicit (arena_refs.py broken on ch148). Wu Tengfei text-lock, no anchor. NEXT B1 s01-s10 on approval.
 
 CH210 B1 DONE: PASS s01,s03-s09 (8); HOLD s02 (hood face/no-hover) + s10 (spiral FX/front angle) -> s02r/s10r lead B2 with s11-s18. Total 8/50.
+
+CH210 B2 DONE: s02r+s10r+s11-s18 ALL PASS (10/10). Total 18/50. NEXT B3 s19-s28.

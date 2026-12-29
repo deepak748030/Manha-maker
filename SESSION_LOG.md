@@ -816,3 +816,7 @@ Reply: CH210 PREP done 0/50. Drive Chapter_210 full-read (folder/narration/BeatS
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — B1 generate karo (s01-s10)
 Reply: CH210 B1 generated 10/10, QA 8 PASS 2 HOLD (s02r+s10r lead B2). Through 8/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B2 generate karo (s02r+s10r+s11-s18)
+Reply: CH210 B2 generated 10 outputs (s16 first attempt ref-path error, regen success), QA all PASS. Through 18/50. Committed+pushed. Question asked.

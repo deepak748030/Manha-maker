@@ -2215,3 +2215,7 @@ Next B1: s01-s10 (car GAP exterior-camera lesson 17 mandatory).
 PASS: s01 (wide half-out shout, attacker arms-down back-view), s03 (curse lean-out, palm hover GAP), s04 (palms-up plead vs far hover), s05 (detail flinch profile, hover GAP behind cheek), s06 (wide aftermath slump + distant laughing back-view), s07 (weak curse glisten), s08 (faint slump eyes-closed intact), s09 (living room return rich, lamps unlit).
 HOLD/rm: s02 (attacker hood shadow shows grinning side-face + arm down no hover + Tengfei hands-on-glass inside look), s10 (spiral swirl FX drawn despite ban + Xun front-to-camera not facing Tianwei).
 Next B2 leads: s02r + s10r + s11-s18 (animals reunion + sofa favors + money freeze).
+
+## CH210 B2 — 18/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s02r (hood pure back no face, hover GAP, lean-out clear), s10r (strict profile, plain temple finger NO swirl), s11 (animals reunion floor: fat B&W cat + grey wolfdog Laifu + black-brown Wangcai), s12 (stroking cat/dog, favor opener), s13 (Tianwei furrow finger close), s14 (three-favors counting), s15 (ten-yi lean palms-up, no cash), s16 (freeze reaction), s17 (empty-hand chop gesture NO knife), s18 (sharp stare to Pingsheng palms-up).
+Next B3: s19-s28 (distrust protest -> fetch-sister orders -> storm-out hallway -> Xun wonder reflection -> Qingwan kitchen-doorway apron summon).
