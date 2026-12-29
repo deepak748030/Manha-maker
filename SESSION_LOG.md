@@ -788,3 +788,7 @@ Reply: Narration audit = b01-b40 ROOM night, b41+ mountains. s36+s37 regen as ro
 ### NakliWaaris-AE51CF4F249B
 User: "continue next images generate start karo background wall plane hai girls dress/face same, 1 image me jyada character, angle sahi, CH209 start refs 177/179/180, master prompt (tate.pdf Drive link) permanent save, har chapter baad read+apply, question always ask_user options+input"
 Reply: Master prompt saved (MASTER_SYSTEM_PROMPT.md + lessons 13-16). CH209 B1=s01-s10 generated (10/10), QA 8 PASS 2 HOLD (s04 drift, s08 glow). Next B2 leads s04r+s08r+s11-s18. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B2 generate karo (s04r+s08r+s11-s18)
+Reply: CH209 B2 = s04r+s08r+s11-s18 generated 10/10, QA all PASS. Through 18/50. Committed+pushed. Question asked.

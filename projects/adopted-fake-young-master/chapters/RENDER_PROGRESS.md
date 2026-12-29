@@ -2175,3 +2175,7 @@ PASS: s01, s02, s03, s05, s06, s07, s09, s10.
 HOLD/rm: s04 (location drift to living-room + floating handbag), s08 (doorway interior lamp-glow violates flat-dusk lock).
 Next B2 leads: s04r + s08r + s11-s18.
 New rules applied: rich detailed backgrounds (no plain walls, still no text/plaques/lamp-glow at gate except s08 defect), max story characters per frame, body==head==gaze direction, refs CH177_s01/CH179_s25/CH180_s01 inspected. Xinrou (chestnut pearl bun/navy blazer) vs Qingwan (long loose black hair/taupe suit) distinct in s08. Tengfei text-locked consistent s06-s10, no anchor yet.
+
+## CH209 B2 — 18/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s04r (eatery fixed, handbag grounded), s08r (flat dusk no glow fixed), s11, s12, s13, s14, s15, s16, s17 (whisper GAP tight but no contact), s18.
+Next B3: s19-s28 (father-beg -> cannot-contact -> apology -> ignore-freeze -> Chocolate cat leash -> face-flip run GAP-handshake -> free-time two-shot -> Pingsheng sigh -> book-flip accusation -> wink close).
