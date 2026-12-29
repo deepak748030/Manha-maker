@@ -2184,3 +2184,7 @@ Next B3: s19-s28 (father-beg -> cannot-contact -> apology -> ignore-freeze -> Ch
 PASS: s19, s20, s21, s22, s23 (fat B&W cat leash detail), s24 (face-flip run, handshake GAP clear no contact), s25, s28.
 HOLD/rm: s26 (cat orange tabby + Xun back-view), s27 (Xun holding orange cat in arms instead of leash; Tengfei tie drift).
 Next B4 leads: s26r + s27r + s29-s36.
+
+## CH209 B4 — 36/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s26r (B&W cat fixed), s27r (cat ground/no-tie fixed), s29, s30, s31, s32, s33 (Qingwan entry long black hair taupe suit distinct), s34, s35, s36.
+Next FINAL: s37-s46 (fury profile -> 100-billion beg -> money-not-interest -> cat-inside excuse -> chase -> left-behind -> humiliation -> walk-to-car -> car-seat calm -> resolve profile).
