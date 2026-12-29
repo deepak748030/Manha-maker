@@ -19,3 +19,5 @@ CH209 B2 DONE: s04r+s08r FIXED PASS, s11-s18 PASS (10/10). Total 18/50. NEXT B3 
 CH209 B3 DONE: PASS s19-s25,s28 (8); HOLD s26 (orange cat) + s27 (cat-in-arms) -> s26r/s27r lead B4 with s29-s36. Total 26/50.
 
 CH209 B4 DONE: s26r+s27r+s29-s36 ALL PASS (10/10). Total 36/50. NEXT FINAL s37-s46, then CLOSE s47-s50 + 50-image checkpoint.
+
+CH209 FINAL DONE: s37-s46 ALL PASS. Total 46/50. NEXT CLOSE s47-s50 (4 gens) then 50-image checkpoint + complete.

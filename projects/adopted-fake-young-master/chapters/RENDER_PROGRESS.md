@@ -2188,3 +2188,7 @@ Next B4 leads: s26r + s27r + s29-s36.
 ## CH209 B4 — 36/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s26r (B&W cat fixed), s27r (cat ground/no-tie fixed), s29, s30, s31, s32, s33 (Qingwan entry long black hair taupe suit distinct), s34, s35, s36.
 Next FINAL: s37-s46 (fury profile -> 100-billion beg -> money-not-interest -> cat-inside excuse -> chase -> left-behind -> humiliation -> walk-to-car -> car-seat calm -> resolve profile).
+
+## CH209 FINAL — 46/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s37 (full profile fury), s38 (100-billion beg pose only), s39 (money-not-interest appraising; minor leash line to Qingwan bg), s40 (cat-inside excuse pointing, cat running), s41 (chase frozen strides), s42 (left-behind baffled), s43 (humiliation close glisten only), s44 (walk-to-plain-car), s45 (car-seat calming), s46 (firm resolve profile).
+Next CLOSE: s47-s50 cliffhanger sanitized (hand at intact window -> pulled GAP frame-grip -> dizzy profile -> attacker back-view fist frame) + 50-image checkpoint.
