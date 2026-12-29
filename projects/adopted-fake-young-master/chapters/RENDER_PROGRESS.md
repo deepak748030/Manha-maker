@@ -2228,3 +2228,7 @@ Next B4 leads: s20r + s29-s37 (wrong-card question -> skim accusation -> denial 
 ## CH210 B4 — 37/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s20r (single elderly fixed), s29 (wrong-card question apron), s30 (freeze close), s31 (explanation wide), s32 (skim accusation hands-hips), s33 (denial palms + crossed arms + brow-pinch sigh), s34 (warning finger vs casual shrug, last apron beat), s35 (grave reveal stop-palm no apron no numbers), s36 (stunned close absorption), s37 (bank-concern finger gesture no props).
 Next FINAL: s38-s46 (admit never-checked -> misunderstanding apology -> enlightenment laugh -> softened explain -> agrees detached -> missed-point counting -> dark face -> dowry whisper -> enlightenment grin).
+
+## CH210 FINAL — 46/50 (9 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s38 (sheepish admission + freeze), s39 (pressed-palms apology), s40 (enlightenment laugh thigh-slap), s41 (softened clasped-hands explain), s42 (agreeing palm-up nod), s43 (missed-point counting fingers), s44 (dark-face profile fist-knee), s45 (dowry whisper GAP heads no contact + Qingwan suspicious bg), s46 (got-it finger grin + hardening glare bg).
+Next CLOSE: s47-s50 (frost face close -> threats pointing NO wheelchair -> pork-excuse sudden turn NO dish -> father-son flee kitchen doorway) + 50-image checkpoint.
