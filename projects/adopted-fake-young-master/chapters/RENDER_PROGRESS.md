@@ -2256,3 +2256,8 @@ Next B1: s01-s10 (night farewell + bickering close).
 ## CH211 B1 — 10/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s01 (night farewell wide, lanterns unlit dark), s02 (slow-go wave + chest promise), s03 (decline no-need palm), s04 (Qingwan pickup offer), s05 (both-palms decline detail), s06 (fg mutter pair GAP heads + bg departing pair), s07 (iron-flower mutter profile hand-cup), s08 (wooden nod deadpan), s09 (big-step sweep toward mansion), s10 (thumb-to-chest credit claim).
 Next B2: s11-s20 (credit counter -> roaring stop -> send-off finish -> Wu car hanging discovery -> Xun run concern).
+
+## CH211 B2 (PARTIAL) — 16/50 (6 PASS, 4 MISSING ref-race) [session NakliWaaris-AE51CF4F249B]
+PASS: s11 (counter-claim thumb), s12 (retort brush-off), s13 (mock-threat point GAP), s14 (Qingwan roaring stop hands-hips center), s15 (hurry-back send palm), s16 (wide Wu car hanging slump discovery, group backs turned).
+MISSING/rm: s17, s18, s19, s20 — generation errors: prompts referenced same-batch ch211_s16.jpg before it existed (parallel race). Lesson 19 added.
+Next B3 leads: s17r + s18r + s19r + s20r + s21-s26 (use PRE-EXISTING refs only: ch209_s44/s50 car + anchors + ch211_s16 now exists from prior turn).

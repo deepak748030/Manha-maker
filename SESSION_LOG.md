@@ -844,3 +844,7 @@ Reply: CH211 PREP done 0/50. Drive Chapter_211 full-read, 50 beats/540s locked w
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — B1 generate karo (s01-s10)
 Reply: CH211 B1 generated 10/10, QA all PASS night farewell lock maintained. Through 10/50. Committed+pushed. Question asked.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B2 generate karo (s11-s20)
+Reply: CH211 B2: s11-s16 generated PASS (6); s17-s20 errored (same-batch reference race, lesson 19). Through 16/50 approved. Committed+pushed. Question asked for B3 retries.
