@@ -30,3 +30,6 @@ Last scene: s50 cliffhanger back-view attacker frame-grip intact glass.
 New/continued locks: Wu Tengfei text-lock (charcoal blazer, white open-collar NO tie, NO anchor yet - create anchor when stable ref chosen); Chocolate fat B&W tuxedo cat ground/leash only; gate flat dusk no glow/no plaques; car plain no plate/logo/glow.
 Lesson 17 added (exterior-camera GAP for window beats).
 Unfinished: none for CH209. NEXT: CH210 PREP on user approval (fetch live Drive, lock beats, read master prompt + lessons first).
+
+--- CH210 PREP DONE session NakliWaaris-AE51CF4F249B ---
+CH210 "Su Xun Ke Card Mein Aakhir Kitna Paisa Hai!" PREP 0/50 complete. Drive folder 1I-FEGuB19h2ekS-ZLZ7Nh8DkIbz1J7cf full-read (narration/BeatSync/preproduction); beats.json located only. 50 beats/772s locked map in RENDER_PROGRESS.md CH210 PREP entry. Key locks: sanitized car opening exterior-camera GAP (window open lowered intact, attacker back-view faceless hoodie, hover hand NEVER contact, NO broken glass/rubbing), faint s08 intact slump, living-room money comedy (all amounts/card words only), dogs Laifu grey + Wangcai black-brown friendly wolfdogs drawn, cat no-leash indoors, Qingwan apron s28-s34 only, pork/wheelchair/ice words-only, lamps unlit flat dusk interior. Refs explicit (arena_refs.py broken on ch148). Wu Tengfei text-lock, no anchor. NEXT B1 s01-s10 on approval.
