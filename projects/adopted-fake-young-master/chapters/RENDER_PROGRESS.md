@@ -2169,3 +2169,9 @@ CH208 COMPLETE 50/50. Next CH209 PREP.
 
 ## CH209 PREP — 0/50
 Drive folder Chapter_209 (1PkZeS2LsfXlaS9Jvs-FtgEZFsmSQcQ8J): narration 1_a9YSUfB2gf4UBe-TJcCFuoLR_dtNAYD (8839B), BeatSync 18bMKau_Jbw54MuMqAdkwGy9kLqkXIk8i (16479B, 50/668s, Phir Se Mulaqat Wu Tengfei Se!), preprod 1ajIX3xUVSLQKubyRiotEsEaxNlqtKyUD (8681B), beats json 16sy9uPY2RyL_xZFYnQR-t9S2xPMBqvvG (136162B, located NOT read). Source https://www.8novel.com/read/32404/?3122334. Gu/Wu cast text-locked; sunset flat dusk; car-grab sanitized GAP intact glass. Locked map in checkpoints/latest.md.
+
+## CH209 B1 — 8/50 (8 PASS, 2 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s01, s02, s03, s05, s06, s07, s09, s10.
+HOLD/rm: s04 (location drift to living-room + floating handbag), s08 (doorway interior lamp-glow violates flat-dusk lock).
+Next B2 leads: s04r + s08r + s11-s18.
+New rules applied: rich detailed backgrounds (no plain walls, still no text/plaques/lamp-glow at gate except s08 defect), max story characters per frame, body==head==gaze direction, refs CH177_s01/CH179_s25/CH180_s01 inspected. Xinrou (chestnut pearl bun/navy blazer) vs Qingwan (long loose black hair/taupe suit) distinct in s08. Tengfei text-locked consistent s06-s10, no anchor yet.
