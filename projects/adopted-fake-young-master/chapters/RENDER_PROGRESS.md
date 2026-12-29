@@ -2232,3 +2232,7 @@ Next FINAL: s38-s46 (admit never-checked -> misunderstanding apology -> enlighte
 ## CH210 FINAL — 46/50 (9 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s38 (sheepish admission + freeze), s39 (pressed-palms apology), s40 (enlightenment laugh thigh-slap), s41 (softened clasped-hands explain), s42 (agreeing palm-up nod), s43 (missed-point counting fingers), s44 (dark-face profile fist-knee), s45 (dowry whisper GAP heads no contact + Qingwan suspicious bg), s46 (got-it finger grin + hardening glare bg).
 Next CLOSE: s47-s50 (frost face close -> threats pointing NO wheelchair -> pork-excuse sudden turn NO dish -> father-son flee kitchen doorway) + 50-image checkpoint.
+
+## CH210 COMPLETE — 50/50 PASS [session NakliWaaris-AE51CF4F249B]
+CLOSE PASS: s47 (frost-expression close, no ice FX, bg whisper pair), s48 (threat pointing GAP, NO wheelchair), s49 (pork-excuse sudden rise twist thumb-to-kitchen, NO dish), s50 (father-son flee kitchen doorway strides, Qingwan frost arms-crossed, Xun amused).
+Totals: 50 approved, 0 HOLD/manual-review. Successful gens 53 (retries s02r, s10r, s20r fixed; +1 ref-path error call s16 no output). Files verified ch210_s01-s50 sequential present.

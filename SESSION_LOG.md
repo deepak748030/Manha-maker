@@ -832,3 +832,7 @@ Reply: CH210 B4 generated 10/10, QA all PASS. Through 37/50. Committed+pushed. Q
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — FINAL generate karo (s38-s46)
 Reply: CH210 FINAL generated 9/9, QA all PASS. Through 46/50. Committed+pushed. Question asked for CLOSE s47-s50.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — CLOSE generate karo (s47-s50) + checkpoint
+Reply: CH210 CLOSE generated 4/4, QA all PASS. CH210 COMPLETE 50/50. 50-image checkpoint saved. Committed+pushed. Question asked for CH211.

@@ -43,3 +43,12 @@ CH210 B3 DONE: PASS s19,s21-s28 (9); HOLD s20 duplicate Tianwei -> s20r leads B4
 CH210 B4 DONE: s20r+s29-s37 ALL PASS (10/10). Total 37/50. NEXT FINAL s38-s46 (9), then CLOSE s47-s50 + checkpoint.
 
 CH210 FINAL DONE: s38-s46 ALL PASS. Total 46/50. NEXT CLOSE s47-s50 (4 gens) then 50-image checkpoint + complete.
+
+--- 50-IMAGE CHECKPOINT (CH210 COMPLETE) session NakliWaaris-AE51CF4F249B ---
+Verified: chapters/210/scenes/ch210_s01.jpg..ch210_s50.jpg all 50 present sequential, no missing.
+Counts: approved 50/50, HOLD 0, manual-review 0. Successful gens 53 (retries s02r hood-face, s10r spiral-FX, s20r duplicate-elderly all fixed PASS; 1 ref-path error call).
+Source: Drive Chapter_210 folder 1I-FEGuB19h2ekS-ZLZ7Nh8DkIbz1J7cf (narration + BeatSync 50 beats/772s + preproduction full-read in PREP; beats.json located only).
+Last scene: s50 father-son flee kitchen doorway, Qingwan frost arms-crossed, Xun amused seated.
+New locks: dogs Laifu pale-grey wolfdog + Wangcai black-brown wolfdog friendly (drawn, tails wagging); Chocolate no-leash indoors; Qingwan apron+spatula s28-s34 doorway only; money/card/wheelchair/pork/ice words-pose only; living room lamps unlit flat dusk; car GAP exterior-camera (window open lowered intact, attacker faceless hoodie back-view).
+Lesson 18 added (unique-elderly sentence; positive static-pose FX bans).
+Unfinished: none for CH210. NEXT: CH211 PREP on user approval (fetch live Drive, lock beats, read master prompt + lessons first). arena_refs.py still broken (ch148 beats missing) - use explicit refs.
