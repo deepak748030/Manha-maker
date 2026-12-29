@@ -13,3 +13,4 @@
 {"parent": "c80b8db1540edca12ffe375b196aa9fe6c1b612d", "note": "CH210 FINAL s38-s46 all PASS; through 46/50; CLOSE s47-s50 next", "staged": {}}
 {"parent": "097c964c63fecf6fcf03910e2dd2c6e6635ca439", "note": "CH210 COMPLETE 50/50 CLOSE s47-s50 PASS; 50-image checkpoint saved; CH211 next on approval", "staged": {}}
 {"parent": "b42fe6c818635f3073bb3d344c723b5f3fcace61", "note": "CH211 PREP 0/50 locked full Drive read; night farewell + sanitized rescue map; B1 s01-s10 next on approval", "staged": {}}
+{"parent": "82b3fe8c58560c822e8e024cae5ca43adfe7882b", "note": "CH211 B1 s01-s10 all PASS night locks; through 10/50; B2 s11-s20 next", "staged": {}}

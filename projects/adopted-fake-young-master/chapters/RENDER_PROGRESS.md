@@ -2252,3 +2252,7 @@ LOCKED MAP:
 - s46-s50 refusal cliffhanger two-shot car door night: Tengfei own-fist clench vow (words only), Xun palm raised STOP GAP refusing father-help, Tengfei pleading clasped own hands slumped seat, final helpless look-up detail.
 LOCKS: night flat dark wash, ALL lanterns/lamps/windows/headlights/dash UNLIT dark, no glow anywhere; car plain no plate/logo/text intact glass/open-lowered pane; medical = hover-check GAP + plain keychain prop ONLY (no needle ops, no hair grab, no slap contact, no wounds); threats/slaps words-pose GAP; people GAP always; Qingwan taupe suit NO apron CH211; dogs/cat off-frame unless beat (cat may sit gate bg s01 only optional - keep OUT to avoid count risk, mention only if natural).
 Next B1: s01-s10 (night farewell + bickering close).
+
+## CH211 B1 — 10/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s01 (night farewell wide, lanterns unlit dark), s02 (slow-go wave + chest promise), s03 (decline no-need palm), s04 (Qingwan pickup offer), s05 (both-palms decline detail), s06 (fg mutter pair GAP heads + bg departing pair), s07 (iron-flower mutter profile hand-cup), s08 (wooden nod deadpan), s09 (big-step sweep toward mansion), s10 (thumb-to-chest credit claim).
+Next B2: s11-s20 (credit counter -> roaring stop -> send-off finish -> Wu car hanging discovery -> Xun run concern).

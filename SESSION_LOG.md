@@ -840,3 +840,7 @@ Reply: CH210 CLOSE generated 4/4, QA all PASS. CH210 COMPLETE 50/50. 50-image ch
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — CH211 PREP shuru karo (Drive fetch + beat lock)
 Reply: CH211 PREP done 0/50. Drive Chapter_211 full-read, 50 beats/540s locked with night + sanitized rescue-farce locks. Logged. Committed+pushed. Question asked for B1.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B1 generate karo (s01-s10)
+Reply: CH211 B1 generated 10/10, QA all PASS night farewell lock maintained. Through 10/50. Committed+pushed. Question asked.

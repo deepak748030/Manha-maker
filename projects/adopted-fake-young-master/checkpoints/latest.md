@@ -55,3 +55,5 @@ Unfinished: none for CH210. NEXT: CH211 PREP on user approval (fetch live Drive,
 
 --- CH211 PREP DONE session NakliWaaris-AE51CF4F249B ---
 CH211 "Bade Nek Insaan Su Xun!" PREP 0/50 complete. Drive folder 1U8HzBQoB7yn19r_bfBiYDU-j6gWZbPv- full-read (narration/BeatSync/preproduction); beats.json located only. 50 beats/540s locked map in RENDER_PROGRESS.md CH211 PREP entry. Key locks: NIGHT flat dark blue-grey, all lanterns/lamps/windows/headlights/dash UNLIT no glow; sanitized rescue farce (hover-check GAP, plain keychain prop only NO needle/hair-grab/slap contact/blood, Tengfei hanging slump intact window open lowered); slap comedy hover-GAP forehead; Qingwan no apron; threats words-only. Refs explicit. NEXT B1 s01-s10 on approval.
+
+CH211 B1 DONE: s01-s10 ALL PASS (10/10). Total 10/50. NEXT B2 s11-s20.
