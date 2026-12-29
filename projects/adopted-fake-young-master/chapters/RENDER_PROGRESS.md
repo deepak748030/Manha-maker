@@ -2224,3 +2224,7 @@ Next B3: s19-s28 (distrust protest -> fetch-sister orders -> storm-out hallway -
 PASS: s19 (protest chest-point + head-scratch), s21 (mutter close), s22 (insist palms-press), s23 (fetch order wave to doorway), s24 (wounded chest-hand), s25 (stern finger vs deflated son), s26 (storm-out doorway strides), s27 (Xun wonder chin-ponder + cat), s28 (Qingwan apron+spatula kitchen doorway entry, distinct long black hair).
 HOLD/rm: s20 (DUPLICATE Tianwei: partial sweater figure center + full Tianwei right = 2 elderly faces, 4 total).
 Next B4 leads: s20r + s29-s37 (wrong-card question -> skim accusation -> denial -> hundred-yi reveal -> stunned close -> bank concern).
+
+## CH210 B4 — 37/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s20r (single elderly fixed), s29 (wrong-card question apron), s30 (freeze close), s31 (explanation wide), s32 (skim accusation hands-hips), s33 (denial palms + crossed arms + brow-pinch sigh), s34 (warning finger vs casual shrug, last apron beat), s35 (grave reveal stop-palm no apron no numbers), s36 (stunned close absorption), s37 (bank-concern finger gesture no props).
+Next FINAL: s38-s46 (admit never-checked -> misunderstanding apology -> enlightenment laugh -> softened explain -> agrees detached -> missed-point counting -> dark face -> dowry whisper -> enlightenment grin).

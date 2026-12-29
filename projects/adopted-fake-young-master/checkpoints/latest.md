@@ -39,3 +39,5 @@ CH210 B1 DONE: PASS s01,s03-s09 (8); HOLD s02 (hood face/no-hover) + s10 (spiral
 CH210 B2 DONE: s02r+s10r+s11-s18 ALL PASS (10/10). Total 18/50. NEXT B3 s19-s28.
 
 CH210 B3 DONE: PASS s19,s21-s28 (9); HOLD s20 duplicate Tianwei -> s20r leads B4 with s29-s37. Total 27/50.
+
+CH210 B4 DONE: s20r+s29-s37 ALL PASS (10/10). Total 37/50. NEXT FINAL s38-s46 (9), then CLOSE s47-s50 + checkpoint.
