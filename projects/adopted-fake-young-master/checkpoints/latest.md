@@ -15,3 +15,5 @@ Note 2026-12-29 (session NakliWaaris-AE51CF4F249B, continuing ACF9 prep): Master
 CH209 B1 DONE 2026-12-29 (session NakliWaaris-AE51CF4F249B): PASS s01,s02,s03,s05,s06,s07,s09,s10 (8/50). HOLD s04 (living-room drift+floating handbag -> s04r) + s08 (doorway glow -> s08r). NEXT B2: s04r+s08r+s11-s18. Rich-bg/max-char/angle rules active per MASTER_SYSTEM_PROMPT.md.
 
 CH209 B2 DONE: s04r+s08r FIXED PASS, s11-s18 PASS (10/10). Total 18/50. NEXT B3 s19-s28. Rich-bg/max-char/angle rules maintained; gate flat dusk no glow in all B2 shots.
+
+CH209 B3 DONE: PASS s19-s25,s28 (8); HOLD s26 (orange cat) + s27 (cat-in-arms) -> s26r/s27r lead B4 with s29-s36. Total 26/50.

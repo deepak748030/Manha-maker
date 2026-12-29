@@ -2179,3 +2179,8 @@ New rules applied: rich detailed backgrounds (no plain walls, still no text/plaq
 ## CH209 B2 — 18/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s04r (eatery fixed, handbag grounded), s08r (flat dusk no glow fixed), s11, s12, s13, s14, s15, s16, s17 (whisper GAP tight but no contact), s18.
 Next B3: s19-s28 (father-beg -> cannot-contact -> apology -> ignore-freeze -> Chocolate cat leash -> face-flip run GAP-handshake -> free-time two-shot -> Pingsheng sigh -> book-flip accusation -> wink close).
+
+## CH209 B3 — 26/50 (8 PASS, 2 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s19, s20, s21, s22, s23 (fat B&W cat leash detail), s24 (face-flip run, handshake GAP clear no contact), s25, s28.
+HOLD/rm: s26 (cat orange tabby + Xun back-view), s27 (Xun holding orange cat in arms instead of leash; Tengfei tie drift).
+Next B4 leads: s26r + s27r + s29-s36.
