@@ -2219,3 +2219,8 @@ Next B2 leads: s02r + s10r + s11-s18 (animals reunion + sofa favors + money free
 ## CH210 B2 — 18/50 (10 PASS, 0 HOLD) [session NakliWaaris-AE51CF4F249B]
 PASS: s02r (hood pure back no face, hover GAP, lean-out clear), s10r (strict profile, plain temple finger NO swirl), s11 (animals reunion floor: fat B&W cat + grey wolfdog Laifu + black-brown Wangcai), s12 (stroking cat/dog, favor opener), s13 (Tianwei furrow finger close), s14 (three-favors counting), s15 (ten-yi lean palms-up, no cash), s16 (freeze reaction), s17 (empty-hand chop gesture NO knife), s18 (sharp stare to Pingsheng palms-up).
 Next B3: s19-s28 (distrust protest -> fetch-sister orders -> storm-out hallway -> Xun wonder reflection -> Qingwan kitchen-doorway apron summon).
+
+## CH210 B3 — 27/50 (9 PASS, 1 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s19 (protest chest-point + head-scratch), s21 (mutter close), s22 (insist palms-press), s23 (fetch order wave to doorway), s24 (wounded chest-hand), s25 (stern finger vs deflated son), s26 (storm-out doorway strides), s27 (Xun wonder chin-ponder + cat), s28 (Qingwan apron+spatula kitchen doorway entry, distinct long black hair).
+HOLD/rm: s20 (DUPLICATE Tianwei: partial sweater figure center + full Tianwei right = 2 elderly faces, 4 total).
+Next B4 leads: s20r + s29-s37 (wrong-card question -> skim accusation -> denial -> hundred-yi reveal -> stunned close -> bank concern).
