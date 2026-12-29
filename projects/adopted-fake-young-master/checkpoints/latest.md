@@ -61,3 +61,5 @@ CH211 B1 DONE: s01-s10 ALL PASS (10/10). Total 10/50. NEXT B2 s11-s20.
 CH211 B2 PARTIAL: PASS s11-s16 (6); MISSING s17-s20 ref-race errors (lesson 19). Total 16/50. NEXT B3: s17r+s18r+s19r+s20r+s21-s26 with pre-existing refs only.
 
 CH211 B3 DONE: PASS s17r,s18r,s20r,s21,s24,s25 (6); HOLD s22 contact + s23 duplicate + s26 swirls; MISSING s19 moderation. Total 22/50. NEXT B4: s19r+s22r+s23r+s26r+s27-s32.
+
+CH211 B4 DONE: PASS s19r,s22r,s23r,s26r,s27-s31 (9); HOLD s32 duplicate-car -> s32r leads B5 with s33-s41. Total 31/50.

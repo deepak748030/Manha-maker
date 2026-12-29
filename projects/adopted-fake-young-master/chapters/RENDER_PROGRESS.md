@@ -2267,3 +2267,8 @@ PASS: s17r (point-notice car), s18r (hanging slump detail intact), s20r (scared 
 HOLD/rm: s22 (hover-check hand TOUCHING Tengfei forehead/hair - GAP failed), s23 (DUPLICATE Tianwei sweater figure left-back + center = 2 elderly), s26 (spiral swirl marks beside Xun head despite head-shake beat).
 MISSING: s19 moderation-blocked (run-to-car prompt) - retry softer: brisk WALK wording, Tengfei "resting head bowed eyes closed".
 Next B4 leads: s19r + s22r + s23r + s26r + s27-s32 (treatment hover beats + slap-comedy GAP start). Use unique-elderly sentence + positive static-pose wording (lesson 18) in ALL retry prompts.
+
+## CH211 B4 — 31/50 (9 PASS, 1 HOLD) [session NakliWaaris-AE51CF4F249B]
+PASS: s19r (brisk-walk softer wording, moderation cleared), s22r (hover GAP band clear above hair), s23r (single elderly fixed), s26r (static tilt no swirls; tiny breath puff minor accepted), s27 (ambulance sigh), s28 (keychain idea point), s29 (plain keychain prop normal keys, passenger door open), s30 (tap-hover GAP cheek + keychain down), s31 (improper-question gesture).
+HOLD/rm: s32 (DUPLICATE CAR: partial silver car left with Xun + dark car right with Tengfei = two vehicles in one frame).
+Next B5 leads: s32r (ONE car only sentence) + s33-s41 (face-credit bickering -> Qingwan roar -> revival hum -> reaction faces -> awakening begin).

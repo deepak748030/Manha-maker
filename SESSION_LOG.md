@@ -852,3 +852,7 @@ Reply: CH211 B2: s11-s16 generated PASS (6); s17-s20 errored (same-batch referen
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — B3 generate karo (s17r-s20r+s21-s26)
 Reply: CH211 B3 generated 9/10 (s19 moderation-blocked), QA 6 PASS 3 HOLD. Through 22/50. Committed+pushed. Question asked for B4 retries.
+
+### NakliWaaris-AE51CF4F249B
+User: (ask_user) Haan — B4 generate karo (4 retry + s27-s32)
+Reply: CH211 B4 generated 10/10, QA 9 PASS 1 HOLD (s32 duplicate car). Through 31/50. Committed+pushed. Question asked.

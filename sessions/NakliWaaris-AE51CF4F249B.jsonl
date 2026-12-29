@@ -16,3 +16,4 @@
 {"parent": "82b3fe8c58560c822e8e024cae5ca43adfe7882b", "note": "CH211 B1 s01-s10 all PASS night locks; through 10/50; B2 s11-s20 next", "staged": {}}
 {"parent": "29bf52a088b36fae39c5c4a7bb4e8f6ccf3884a2", "note": "CH211 B2 partial 6 PASS s11-s16; s17-s20 missing ref-race lesson19; B3 retries lead", "staged": {}}
 {"parent": "8f3d5c7144ab3f35b516d4408e289a72e628d84e", "note": "CH211 B3 6 PASS 3 HOLD 1 missing moderation; through 22/50; B4 s19r+s22r+s23r+s26r lead", "staged": {}}
+{"parent": "951811e620b24980236ea0f85cf0facda39954cf", "note": "CH211 B4 9 PASS 1 HOLD s32r duplicate-car leads B5; through 31/50", "staged": {}}
