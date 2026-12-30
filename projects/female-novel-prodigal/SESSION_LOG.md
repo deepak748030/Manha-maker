@@ -40,3 +40,12 @@ User ne agla step `ch11_20` chuna. Ch011-Ch020 sab QQ full-text se bane, har cha
 - Ch020 `Patni Ne Khud Saj Dhaj Kar Pati Se Poochha!` 376s folder 1mdUOpdNt3q8WHR2SJDmCCeHVrrXTS8vF
 Cast addition is batch me: shop_keeper, shop_footman, brocade_guest, zhao_yuanyue, wang_shiyu (total 24 IDs). houfu_servant isi chapter ke gate/servant scenes me use hua.
 Next (user se poochh kar): Ch21-30 batch, ya Ch1-20 review/images/audio, ya old project resume.
+
+## Ch021-024 CLOSED, Ch025 PAYWALLED STOP (2026-12-21)
+User ne `ch21_30` batch chuna. QQ se Ch21-24 full (2134/2046/2587/2026 chars) mile, sab 50 beats verify ALL PASS, pack, Drive 4/4:
+- Ch021 "Pehli Baar Paas Aaye, Naye Jode Ka Pyaar!" 661s folder 1vm6qwdHEfZIZ8RUhdTg87FL4_1Hu0Ws7
+- Ch022 "Sharm Ke Nishaan Chhupaye, Ek Thaap Se Cousin Dara!" 637s folder 16lxKEZNSJmRsMr1P74JNSCfJVVNiUBUe
+- Ch023 "Patni Ko Dikhaya Khaas Tohfa!" 804s folder 10rQYHNCnH4BjY-3JSoB7Plm8W_oBDiPU
+- Ch024 "Nashay Mein Patni, Sirf Pyaar Ki Zid!" 603s folder 16iKtRhGVZqd6zxeGMYcJdtPQfGauJKFW
+Cast: zuixian_keeper joda gaya (total 25 IDs). Ch21-24 ke antaranga drishya sirf sanket/upma se likhe gaye, spasht vivaran nahi.
+STOP: QQ par Ch25-30 sab paywall-truncated (sirf pehle ~150-300 akshar preview, "login/subscribe" cut). Mirror search bhi khaali. Niyam ke anusar invent nahi kiya gaya; user se TXT/EPUB/mirror manga jaa raha hai. Ch25 preview jahan ruka: bade ghar ki mez par Shen Yan ne sharaab chakhkar kaha "svaad asal mein aam nahi hai", Shen Yiming ne 10 bottle pehle se book kar rakhne ki baat kahi.
