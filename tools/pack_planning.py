@@ -1,6 +1,8 @@
 """Pack a researched draft JSON into the four chapter planning files under chapters/<n>/planning/.
 
-Run from repo root: python tools/pack_planning.py chapters/<n>_draft.json
+Run from repo root: python tools/pack_planning.py chapters/<n>_draft.json [project_id]
+Default project is adopted-fake-young-master (legacy chapters/<n>/planning output).
+New-project example: python tools/pack_planning.py projects/female-novel-prodigal/chapters/<NNN>_draft.json female-novel-prodigal
 Draft schema: chapter, title, source[], listing, design, split (optional beats on source[0]),
 wardrobe{} (extra id->lock strings), blocks[10]{geography,props}, beats[50]{cast,hi,pos?}.
 Never pads or truncates: exactly 50 beats required. No Chinese script in any output.
@@ -23,6 +25,27 @@ PROMPT_HEAD = ('16:9 modern urban manhua, precise near-black ink and restrained 
                'No readable writing, logos, captions, speech bubbles, extra people, or invented props. '
                'Keep injuries and violence non-graphic; no blood or close injury detail. '
                'All staging provisional; verify exact character anchors and source continuity before any future rendering.')
+
+PROJECTS = {
+    'adopted-fake-young-master': {
+        'cast_file': ROOT / 'projects/adopted-fake-young-master/characters/cast.json',
+        'prompt_head': PROMPT_HEAD,
+        'out_root': ROOT / 'chapters',
+        'source_status': SOURCE_STATUS,
+    },
+    'female-novel-prodigal': {
+        'cast_file': ROOT / 'projects/female-novel-prodigal/characters/cast.json',
+        'prompt_head': ('16:9 ancient Chinese historical manhua, precise near-black ink and restrained two-step cel shading. '
+                        '{geo}; preserve the listed scene geography. {cam}; show only {cast}; positions {pos}. '
+                        'Identity/wardrobe locks: {locks}. Props: {props}. '
+                        'Depict this narration wordlessly through expression and gaze: {hi}. '
+                        'No readable writing, logos, captions, speech bubbles, extra people, or invented props. '
+                        'Keep injuries and violence non-graphic; no blood or close injury detail. '
+                        'All staging provisional; verify exact character anchors and source continuity before any future rendering.'),
+        'out_root': ROOT / 'projects/female-novel-prodigal/chapters',
+        'source_status': 'Hindi adaptation of text on QQ Reading public reader page (book 54298969); publisher not independently verified; visual staging inferred',
+    },
+}
 
 WARDROBE = {
     'su_xun': 'registered baseline: young adult, tousled black hair, black hoodie, dark trousers; retain exact approved identity; do not add accessories',
@@ -80,14 +103,18 @@ def auto_positions(cast):
 
 
 def main():
-    if len(sys.argv) != 2:
+    if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
+    project_id = sys.argv[2] if len(sys.argv) == 3 else 'adopted-fake-young-master'
+    cfg = PROJECTS.get(project_id)
+    if cfg is None:
+        sys.exit(f'Unknown project: {project_id}; known: {sorted(PROJECTS)}')
     draft = json.loads(Path(sys.argv[1]).read_text())
     n = draft['chapter']
     beats_raw = draft['beats']
     if len(beats_raw) != 50 or len(draft['blocks']) != 10:
         sys.exit(f'Chapter {n}: need exactly 50 beats and 10 blocks, got {len(beats_raw)} and {len(draft["blocks"])}')
-    cast = json.loads(CAST_FILE.read_text())['cast']
+    cast = json.loads(cfg['cast_file'].read_text())['cast']
     split = draft.get('split', len(beats_raw) if len(draft['source']) == 1 else 0)
     wardrobe = dict(WARDROBE)
     wardrobe.update(draft.get('wardrobe', {}))
@@ -115,7 +142,7 @@ def main():
         if len(outfits) != len(cast_i):
             sys.exit(f'Chapter {n} beat {i}: wardrobe missing for {[c for c in cast_i if c not in wardrobe]}')
         camera = CAMERAS[(i - 1) % 5]
-        prompt = PROMPT_HEAD.format(
+        prompt = cfg['prompt_head'].format(
             geo=block['geography'], cam=camera, cast=', '.join(cast_i),
             pos=json.dumps(positions, ensure_ascii=False),
             locks='; '.join(f'{c}: {outfits[c]}' for c in cast_i),
@@ -124,7 +151,7 @@ def main():
         if not isinstance(duration, int) or duration <= 0:
             sys.exit(f'Chapter {n} beat {i}: bad duration')
         beat = {'cast': cast_i, 'action': hi, 'narration_hi': hi,
-                'source_status': SOURCE_STATUS, 'url': url, 'camera': camera,
+                'source_status': cfg['source_status'], 'url': url, 'camera': camera,
                 'geography': block['geography'], 'positions': positions, 'outfits': outfits,
                 'props': block['props'], 'motion': list(MOTION), 'prompt': prompt,
                 'beat_id': 'b' + key, 'scene_id': scene, 'image_path': f'scenes/{scene}.jpg',
@@ -140,7 +167,7 @@ def main():
     texts.append('\n\n'.join(b['narration_hi'] for b in beats))
     texts.append('\n\n'.join([f'# {n} · {meta["title"]}', f'{len(beats)} stills · {elapsed}s estimated, no audio',
                               *meta['source'], meta['listing'], *sections]))
-    folder = ROOT / 'chapters' / str(n) / 'planning'
+    folder = cfg['out_root'] / str(n) / 'planning'
     if folder.exists():
         sys.exit(f'Existing chapter protected: {folder}; audit instead of overwriting')
     folder.mkdir(parents=True)

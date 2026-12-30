@@ -1,0 +1,5 @@
+# Story (verified from QQ listing synopsis + chapters 1-2)
+
+Shen Yizhao, a modern man, wakes transmigrated into a female-frequency novel as the notorious wasteful prodigal second son of Pingnan Marquis Manor's weakened second house. On his wedding night, his promised bride Lin Yueru climbs into his cousin Shen Yiming's bed. The elder house tries to settle it by marrying both Lin sisters to Yiming. Yizhao slaps back, flips the table, wins dignity, activates the Prodigal Counterattack System (task: cause a scene, protect dignity; reward: Equivalent Exchange ability), and public shame forces the swap: reborn Lin Qingyao, legitimate daughter who died poisoned in her previous life after lifting the elder house with her business talent, chooses to marry Yizhao instead.
+
+Leads: Shen Yizhao x Lin Qingyao (transmigrator husband + reborn wife, mutual identity misread). Authority later: distilled liquor, perfume, snacks, medicine, firearms, military industry vs court and northern mo cavalry; complete in 227 chapters per QQ listing.
