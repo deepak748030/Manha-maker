@@ -96,6 +96,54 @@
    "relation": "classmate guest invited by elder-house heir Shen Yiming",
    "look": "Young adult guest; source wardrobe unspecified; do not invent costume details",
    "status": "provisional"
+  },
+  "lin_shangshu": {
+   "name": "Lin Shangshu",
+   "relation": "Minister Lin, father of Lin Qingyao and Lin Yueru, Shen Yizhao father-in-law",
+   "look": "Adult older official; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "lin_auntie": {
+   "name": "Lin Auntie",
+   "relation": "Lin household stepmother wife, birth mother of Lin Yueru",
+   "look": "Adult woman; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "lin_steward": {
+   "name": "Lin Steward",
+   "relation": "Lin household steward at the gate",
+   "look": "Adult household steward; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "shop_keeper": {
+   "name": "Chenqi Xuan Shopkeeper",
+   "relation": "shopkeeper of the famous cosmetics shop Chenqi Xuan",
+   "look": "Adult shopkeeper; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "shop_footman": {
+   "name": "Chenqi Xuan Footman",
+   "relation": "young footman at the cosmetics shop door",
+   "look": "Young shop servant; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "brocade_guest": {
+   "name": "Brocade Guest",
+   "relation": "young brocade-robed onlooker who mocks the hero in the cosmetics shop",
+   "look": "Young adult guest in fine clothes; source wardrobe unspecified beyond fine dress; do not invent further costume details",
+   "status": "provisional"
+  },
+  "zhao_yuanyue": {
+   "name": "Zhao Yuanyue",
+   "relation": "Princess Yongle, younger sister of Zhao Yuanjin, childhood follower of the hero",
+   "look": "Young teen princess per source (goose-yellow dress per source); do not invent further costume details",
+   "status": "provisional"
+  },
+  "wang_shiyu": {
+   "name": "Wang Shiyu",
+   "relation": "Vice revenue minister daughter, famous capital talented lady",
+   "look": "Young adult talented lady per source (pale-purple dress per source); do not invent further costume details",
+   "status": "provisional"
   }
  }
 }

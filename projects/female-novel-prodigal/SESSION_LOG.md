@@ -25,3 +25,18 @@ Sab chapters: QQ full text padhkar draft -> verify ALL PASS -> pack -> Drive Cha
 - Ch010 "Abhi Kha Rahe Ho? Maarne Aaye Hain!" pack 375s. Folder 1BqO2Wu-c06uwypFKqKU3WCgErsflA063. Story: shaam pichhle aangan rone ki awaaz, Xiaotao sooji gaal anda-aakar paanch ungliyaan nishaan lip phati, dawa lagti Qingyao, Yiming thappad ka ikbaal (Furong kek pehle bade ghar ke liye; behes par thappad), thandi hansi "mujhse darr/naukaron par badla, seema aazma rahe, kal tumhaara chehra", mukhya hall me Yiming saathi mehmaan Li Shi dawat, darwaza laat, sammaan se peesh machhli (Jiangnan shad) chetavni nazarandaaz, laal sandal mez ulta soup/chhidkaav, mutthi hilaakar "abhi bhi kha rahe ho? maarne aaye hain!" cliff.
 Batch note: Ch6-10 drafts fresh QQ fetch (8/9/10) + purane summaries se banaye; Ch8 me ek mistranslate line verify se pehle fix. Purana NakliWaaris project pause hai; uske 281-282 local untracked hi reh gaye (Drive-closed), is commit me shamil nahi.
 Next (user se poochh kar): Ch11-20 batch ya pehle Ch1-10 review/images/audio, ya old project resume — user decision pending.
+
+## Ch011-020 BATCH CLOSED (2026-12-21)
+User ne agla step `ch11_20` chuna. Ch011-Ch020 sab QQ full-text se bane, har chapter: 50 beats / 10 blocks, verify ALL PASS, pack, Drive folder `Chapter_0NN` parent folder ke andar, 4 files md5-match, list-verify total_count 4.
+- Ch011 `Shen Yizhao Ne Haath Uthaya, Bade Ghar Wale Phir Mare Gaye!` 593s folder 1vImQEFotg3J7OmXhVpOEjyIeM73SL6CB
+- Ch012 `Sabke Saamne Sasur Ka Jhooth Pakad Liya!` 614s folder 1UK1k-tFopcvLch99zNLecal5ezlD01Dh
+- Ch013 `Maarna Hai To Tithi Kyun Chunein? Ghar Uda Dena Hai!` 604s folder 1u6E8ni7cEbYHF_MJNN65214-ayDado71
+- Ch014 `Patni Ke Liye Sasur Se Maa Ka Dahej Wapas Maanga!` 620s folder 1sQk1vGIZLhIEbdGSxhAtadaZki-TMBmX
+- Ch015 `Achanak Mili Badi Daulat!` 579s folder 1vLcSb2MTClWkm1KMUyQtTbtpPWigUC4j
+- Ch016 `Chor Se Bhi Bacho, Rishteedaaron Se Bhi!` 553s folder 1QBpiW7icjtDQLh57edx0Gg9Vjfzs_KmL
+- Ch017 `System Ne Dikhawa Karne Ko Kaha!` 589s folder 1iLB1AZm53DhJEyQtMy9tOTCXXE8QJBur
+- Ch018 `Yeh Aawara Aasan Nahi Hai!` 595s folder 1ygC7nk9EwBCZ_JTr1XVKVvu0z7xrMtsV
+- Ch019 `Nakli Dusri Shahebzaadi Ka Pakda Jaana!` 609s folder 1MoYXp-Z94vgzoL5xsHp1qSKPXWAnz4dV
+- Ch020 `Patni Ne Khud Saj Dhaj Kar Pati Se Poochha!` 376s folder 1mdUOpdNt3q8WHR2SJDmCCeHVrrXTS8vF
+Cast addition is batch me: shop_keeper, shop_footman, brocade_guest, zhao_yuanyue, wang_shiyu (total 24 IDs). houfu_servant isi chapter ke gate/servant scenes me use hua.
+Next (user se poochh kar): Ch21-30 batch, ya Ch1-20 review/images/audio, ya old project resume.
