@@ -16,7 +16,8 @@
 12. OTS + front-ref anchor = DUPLICATE FIGURE TRAP (CH145 s19 v1+v2 both failed same way): prompting "over-his-shoulder, back of head foreground" with a FRONT anchor makes the model render BOTH the foreground head AND a full second figure of the same character at the target. Fix: REDESIGN the shot as a front-side medium (single figure, placating hand toward door) — never retry OTS wording. (Also: kick-toward-face wording gets filter-blocked even as slapstick — soften to door-gust/starburst framing with no contact verbs.)
 
 ## Permanent Master Rules — tate.pdf (Drive 1cGvwQqY-9Raovpof7MFNSvo7aZu18jbQ) + User fixes 2026-12-29
-- Master prompt file: `MASTER_SYSTEM_PROMPT.md` (tate.pdf V1.0 full-read). RE-READ it + this section at EVERY chapter checkpoint (every 50 images) and apply — never start a chapter without it.
+- Master prompt file: `MASTER_SYSTEM_PROMPT.md` (tate.pdf V1.0 full-read). RE-READ it + this section at EVERY chapter start, EVERY 4-CHAPTER CHECKPOINT, and every 50-image checkpoint; apply — never start a chapter or batch without it.
+- Four-chapter memory rule (user 2026-12-30): after every 4 chapters, re-read the master prompt and apply all permanent rules; CH177/CH179/CH180 remain the standing style/angle/background references.
 - Image generation ONLY. No audio/video/narration. User uploads to Drive manually; GitHub push after every batch/chapter.
 - Before EVERY batch: inspect actual anchor images of every visible character (face/hair/skin/body/outfit) + previous approved chapters (user refs: CH177, CH179, CH180) — not names/descriptions alone.
 | 13 | PLAIN WALL background (user complaint 2026-12-29: "background wall bahut plane si lag rahi hai") | RICH detailed environment every frame: furniture, windows+curtains, shelves, plants, pillars, hedges, driveway, stone texture — blank/no-text only, never empty flat wall | Every prompt names 4+ background elements |

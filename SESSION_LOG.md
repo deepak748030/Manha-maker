@@ -856,3 +856,7 @@ Reply: CH211 B3 generated 9/10 (s19 moderation-blocked), QA 6 PASS 3 HOLD. Throu
 ### NakliWaaris-AE51CF4F249B
 User: (ask_user) Haan — B4 generate karo (4 retry + s27-s32)
 Reply: CH211 B4 generated 10/10, QA 9 PASS 1 HOLD (s32 duplicate car). Through 31/50. Committed+pushed. Question asked.
+
+### NakliWaaris-2D10377ED6BA
+User: "continue next images generate start karo; background wall plane si lag rahi hai, girls' dresses/faces same lag rahe hain, zyada characters aur sahi angles chahiye; chapter 209 start karo with refs 177/179/180; tate.pdf master prompt permanent save karo, har 4 chapters ke baad read+apply karo; har batch ke baad ask_user options + input box do"
+Reply: Session started. tate.pdf full-read; MASTER_SYSTEM_PROMPT.md and lessons.md updated with the permanent four-chapter re-read/apply rule and standing CH177/179/180 references. Actual state verified: CH209 and CH210 checkpoints record 50/50 complete; CH211 has 32 scene files, latest QA 31/50 with s32 duplicate-car HOLD. Inspected CH177_s01, CH179_s25, CH180_s01 and CH211_s32. No images generated, overwritten, uploaded, or deleted. Asked user to choose actual pending CH211 continuation versus CH209 review/restart.
