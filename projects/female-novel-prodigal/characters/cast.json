@@ -1,65 +1,101 @@
 {
-  "basis": "New project, separate from adopted-fake-young-master. Source QQ Reading book 54298969, chapters 1-2 read in full. All identities provisional until user approves reference anchors. Unnamed household attendants use generic attendant ids.",
-  "cast": {
-    "shen_yizhao": {
-      "name": "Shen Yizhao",
-      "relation": "MC, second son of Pingnan Marquis second house, transmigrated prodigal",
-      "look": "Young adult noble son; source wardrobe unspecified beyond wedding-day mention; do not invent costume details",
-      "status": "provisional"
-    },
-    "lin_qingyao": {
-      "name": "Lin Qingyao",
-      "relation": "Heroine, legitimate daughter of Minister Lin family, reborn bride",
-      "look": "Young adult; source wardrobe unspecified beyond wedding dress and red veil mention; do not invent costume details",
-      "status": "provisional"
-    },
-    "lin_yueru": {
-      "name": "Lin Yueru",
-      "relation": "Concubine-born Lin daughter, scheming sister, Yizhao's promised bride turned Yiming's woman",
-      "look": "Young adult; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "shen_yiming": {
-      "name": "Shen Yiming",
-      "relation": "Cousin, elder-house son and heir, main rival",
-      "look": "Young adult; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "liu_shi": {
-      "name": "Liu Shi",
-      "relation": "Second-house madam, Shen Yizhao's mother",
-      "look": "Adult woman; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "li_shi": {
-      "name": "Li Shi",
-      "relation": "Elder-house madam, Shen Yiming's mother",
-      "look": "Adult woman; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "shen_old_madam": {
-      "name": "Shen Old Madam",
-      "relation": "Marquis household matriarch grandmother",
-      "look": "Elderly woman with cane per source; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "shen_yan": {
-      "name": "Shen Yan",
-      "relation": "Eldest master of elder house, Shen Yiming's father",
-      "look": "Middle-aged man; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "shen_maid": {
-      "name": "Houfu Maid",
-      "relation": "Generic unnamed household maidservant",
-      "look": "Young adult attendant; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    },
-    "houfu_servant": {
-      "name": "Houfu Servant",
-      "relation": "Generic unnamed household male servant",
-      "look": "Adult attendant; source wardrobe unspecified; do not invent costume details",
-      "status": "provisional"
-    }
+ "basis": "New project, separate from adopted-fake-young-master. Source QQ Reading book 54298969, chapters 1-2 read in full. All identities provisional until user approves reference anchors. Unnamed household attendants use generic attendant ids.",
+ "cast": {
+  "shen_yizhao": {
+   "name": "Shen Yizhao",
+   "relation": "MC, second son of Pingnan Marquis second house, transmigrated prodigal",
+   "look": "Young adult noble son; source wardrobe unspecified beyond wedding-day mention; do not invent costume details",
+   "status": "provisional"
+  },
+  "lin_qingyao": {
+   "name": "Lin Qingyao",
+   "relation": "Heroine, legitimate daughter of Minister Lin family, reborn bride",
+   "look": "Young adult; source wardrobe unspecified beyond wedding dress and red veil mention; do not invent costume details",
+   "status": "provisional"
+  },
+  "lin_yueru": {
+   "name": "Lin Yueru",
+   "relation": "Concubine-born Lin daughter, scheming sister, Yizhao's promised bride turned Yiming's woman",
+   "look": "Young adult; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "shen_yiming": {
+   "name": "Shen Yiming",
+   "relation": "Cousin, elder-house son and heir, main rival",
+   "look": "Young adult; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "liu_shi": {
+   "name": "Liu Shi",
+   "relation": "Second-house madam, Shen Yizhao's mother",
+   "look": "Adult woman; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "li_shi": {
+   "name": "Li Shi",
+   "relation": "Elder-house madam, Shen Yiming's mother",
+   "look": "Adult woman; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "shen_old_madam": {
+   "name": "Shen Old Madam",
+   "relation": "Marquis household matriarch grandmother",
+   "look": "Elderly woman with cane per source; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "shen_yan": {
+   "name": "Shen Yan",
+   "relation": "Eldest master of elder house, Shen Yiming's father",
+   "look": "Middle-aged man; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "shen_maid": {
+   "name": "Houfu Maid",
+   "relation": "Generic unnamed household maidservant",
+   "look": "Young adult attendant; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "houfu_servant": {
+   "name": "Houfu Servant",
+   "relation": "Generic unnamed household male servant",
+   "look": "Adult attendant; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "li_mammy": {
+   "name": "Li Mammy",
+   "relation": "Elder servant woman attending the matriarch",
+   "look": "Elderly attendant; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "xiao_tao": {
+   "name": "Xiao Tao",
+   "relation": "Lin Qingyao's personal maid",
+   "look": "Young adult attendant; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "xiao_jingyu": {
+   "name": "Xiao Jingyu",
+   "relation": "General Xiao family third son, Shen Yizhao's sworn brother",
+   "look": "Young adult; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "zhao_yuanjin": {
+   "name": "Zhao Yuanjin",
+   "relation": "Prince Jin heir, Shen Yizhao's sworn brother",
+   "look": "Young adult; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "chen_zian": {
+   "name": "Chen Zian",
+   "relation": "War Ministry vice-minister nephew, pursuer of Lin Qingyao",
+   "look": "Young adult; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
+  },
+  "zhang_classmate": {
+   "name": "Zhang Classmate",
+   "relation": "classmate guest invited by elder-house heir Shen Yiming",
+   "look": "Young adult guest; source wardrobe unspecified; do not invent costume details",
+   "status": "provisional"
   }
+ }
 }
