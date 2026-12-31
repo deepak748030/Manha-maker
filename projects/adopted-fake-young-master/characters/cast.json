@@ -318,6 +318,16 @@
       "status": "SET LOCK (text)",
       "description": "clean bright hospital ward - simple metal-framed hospital bed with white sheets and pillow, small bedside table, IV stand, tall window with pale daylight; at NIGHT (s49-s50): dim moonlight through the window, quiet blue tones. Su Wen wears his ANCHOR SUIT even in the hospital bed (user lock - suit ALWAYS).",
       "notes": "NOT the Su villa, NOT a home room."
+    },
+    "wu_tengfei": {
+      "name": "Wu Tengfei",
+      "relation": "Young master of the Wu family; waits devoutly at the Gu manor gate to beg a meeting with Su Xun; called 'Xiao Fei' by Gu Tianwei; spoiled by thousands yet humiliated by a cat in CH209",
+      "status": "registered CH209",
+      "anchors": {
+        "v01/close.png": "49d32bd0fa063629117b211c51bd589eab510502ca122baf25e4eea25eab8bc0",
+        "v01/mirror.png": "adfed2c79c19e9c3a58b6c429f40a6df2854788938bc845bb86419efb4dd38af"
+      },
+      "look": "CH209 registration lock: young adult around 24, handsome youthful face, clean sharp jawline, dark-brown almond eyes with a sincere devout expression, neat short black hair with light volume; refined modern dark navy young-master casual suit, tailored navy jacket over light ivory shirt, dark trousers; no logos or text. Registered 2026-12-31 from CH209 registration design assets only."
     }
   },
   "chapter63_keys": {
