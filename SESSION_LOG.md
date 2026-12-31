@@ -51,3 +51,22 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - HEAD: CH211 COMPLETE + DELIVERED (50/50 images, all passed, ZIP on Drive `1irsrb8SyA-P0BwRcdPut6pKQnWZCtAGa`).
 - Chapter scene images (3,032 JPGs: chapters 151–211) removed from GitHub per user instruction; character anchor images (48 + wu_tengfei v01 close/mirror) remain.
 - No pending generation. **Next action: start CH212 when authorized.**
+
+## CH212 — "Su Muyan Ke Sapne Mein Su Xun!" — COMPLETE + DELIVERED (2026-12-31)
+
+- **Status: COMPLETE 50/50 — ALL PASSED + DELIVERED**
+- **ZIP on Google Drive**: `Chapter_212_50_scene_images.zip`
+  - Drive ID: `1KL1mGBdrVhT3ZYi-CAWTgmdH-abtGL7K`
+  - Folder: `1ZCU6k3VVjVkpxHhoNaJw0YY1Uod5j06n` (Chapter_212)
+  - Size: 10,626,901 B (50 JPG files, 1376×768)
+- **Batches**:
+  - B01 (s01–s10): 10/10 passed — s01+s04 passed on retry (fresh framing)
+  - B02 (s11–s20): 10/10 passed — s13/s16/s17/s18/s19/s20 retry1, s17/s19 retry2 v3 (unified spatial logic: car+door+gate one coherent frame)
+  - B03 (s21–s30): 10/10 passed — s26 retry (SMALL tiny puppy size fix)
+  - B04 (s31–s40): 10/10 passed first time
+  - B05 (s41–s50): 10/10 passed first time
+- **Cast**: su_xun, wu_tengfei, gu_tianwei, gu_pingsheng, gu_qingwan + **Chocolate (small brown dog, new — registered in cast.json)**
+- **Blocks**: s01–s05 car-window refusal duel (exterior); s06–s10 illness list (interior); s11–s15 Tianwei praise; s16–s20 grudge reveal (thigh-slap aftermath); s21–s25 stunned Tengfei; s26–s30 Chocolate pouncing; s31–s35 adoption pat-head; s36–s40 gate taxi goodbye; s41–s45 dark bedroom; s46–s50 dream cliffhanger
+- **Key lessons applied**: LwYs 8; car hard rules; lesson 7 (no impact); own spatial logic (gate+car unified); SMALL puppy size logic
+- **Artifacts**: `arena_tests/ch212_fresh/` (gitignored) — ledgers, progress, checkpoint, prompts, delivery ZIP
+- **NEXT CHAPTER**: CH213 — awaiting user directive
