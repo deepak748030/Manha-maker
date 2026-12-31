@@ -22,15 +22,15 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - CH210 delivery is final. Do not re-upload, regenerate, or retry CH210.
 - CH209/CH208/CH207 are historical; do not re-upload.
 
-## CH211 state (current working chapter)
+## CH211 (Bade Nek Insaan Su Xun!) — COMPLETE + DELIVERED ✅
 
-- Drive Chapter_211 folder read; 50 beats, 540s locked with night + sanitized rescue-farce locks.
-- B1: 10/10 generated, QA all PASS (night farewell lock maintained). 10/50 approved.
-- B2: s11–s16 PASS (6); s17–s20 errored (same-batch reference race, lesson 19). 16/50 approved.
-- B3: 9/10 generated (s19 moderation-blocked); QA 6 PASS 3 HOLD. 22/50 approved.
-- B4: 10/10 generated; QA 9 PASS 1 HOLD (s32 duplicate car). **31/50 approved.**
-- Next: s32 retry (s32r duplicate car fix) leads Batch 05, then continue CH211 through 50/50.
-- CH211 scene files exist for s01–s32 on the working tree; chapter scene images are removed from GitHub per standing policy, kept locally only for review.
+- **50/50 scene images generated + verified (1376×768, unique SHA-256), all 50 passed user review.**
+- Batches: B1 s01–s10 (10 pass), B2 s11–s20 (10 pass), B3 s21–s30 (10 pass after car-interior orientation fix), B4 s31–s40 (10 pass), B5 s41–s50 (10 pass).
+- Key corrections applied: rich backgrounds (LwYs 8), clean faces/dresses, more characters per image, correct face/body angles; car-interior spatial logic — upright seated figures, no driving/steering, no sheets, glass pane line (lesson 20).
+- Retry highlights: B3 car images regenerated with explicit seating map + no-steering clause; s25 16:9 landscape fix; s28 passed on 3rd framing variant.
+- **Delivered: `Chapter_211_50_scene_images.zip` → Drive ID `1irsrb8SyA-P0BwRcdPut6pKQnWZCtAGa`** (Chapter_211 folder `1U8HzBQoB7yn19r_bfBiYDU-j6gWZbPv-`, 11.6 MB).
+- CH211 scene files kept locally in `arena_tests/ch211_fresh/` (gitignored); chapter scene images removed from GitHub per standing policy.
+- **NEXT CHAPTER = CH212**
 
 ## Key learnings (permanent)
 
@@ -48,6 +48,6 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 
 ## Current state summary
 
-- HEAD: CH211 B4 complete, 31/50 review (9 PASS, s32 HOLD duplicate car; s32r leads B5).
-- Chapter scene images (3,032 JPGs: chapters 151–211) removed from GitHub per user instruction; character anchor images (44 + wu_tengfei v01 close/mirror) remain.
-- No pending generation. **Next action: start CH211 (s32 retry → B5) when authorized.**
+- HEAD: CH211 COMPLETE + DELIVERED (50/50 images, all passed, ZIP on Drive `1irsrb8SyA-P0BwRcdPut6pKQnWZCtAGa`).
+- Chapter scene images (3,032 JPGs: chapters 151–211) removed from GitHub per user instruction; character anchor images (48 + wu_tengfei v01 close/mirror) remain.
+- No pending generation. **Next action: start CH212 when authorized.**
