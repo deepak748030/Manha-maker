@@ -20,7 +20,7 @@
       }
     },
     "bao_ge": {
-      "name": "Bao Ge (豹哥)",
+      "name": "Bao Ge (\u8c79\u54e5)",
       "relation": "Leader of the crew that enters the Chapter 119 tavern",
       "look": "Stern adult East Asian man, early forties in the production design; angular clean-shaven face, deep-set dark eyes, straight strong brows, short side-parted black hair, warm medium complexion, lean broad shoulders, long charcoal coat over a black stand-collar shirt, no accessories.",
       "status": "provisional",
@@ -29,7 +29,7 @@
       }
     },
     "su_xun": {
-      "name": "Su Xun · शॉन",
+      "name": "Su Xun \u00b7 \u0936\u0949\u0928",
       "relation": "MC, adopted into Su family",
       "look": "Young adult, tousled jet-black hair, ONE solid all-black hoodie (pure black everywhere, NEVER brown, NEVER two-tone) with white drawstrings, dark trousers",
       "status": "approved",
@@ -124,7 +124,7 @@
     "gu_qingwan": {
       "name": "Gu Qingwan",
       "relation": "ally, not a sister",
-      "look": "Ch136 lock (home daily): soft oval face, long dark straight hair loose, tailored taupe trouser suit and structured ivory collar (Ch63 corrected station look — NOT the visit bun/blazer look); 'Wan' is Tianwei's pet name for her",
+      "look": "Ch136 lock (home daily): soft oval face, long dark straight hair loose, tailored taupe trouser suit and structured ivory collar (Ch63 corrected station look \u2014 NOT the visit bun/blazer look); 'Wan' is Tianwei's pet name for her",
       "status": "user-mapped",
       "reference_scope": "Visit look: dark low bun, cream blazer, teal blouse. For station wardrobe and hair use corrected Ch63 S11/S12.",
       "anchors": {
@@ -138,12 +138,12 @@
       "status": "approved (ch104 first appearance; save and reuse)",
       "anchors": {},
       "look": "Registry baseline: middle-aged man, neat short hair, NAVY BLUE POLICE UNIFORM with silver buttons and shoulder boards, BAREHEADED (no cap), clean-shaven, composed professional bearing.",
-      "chapter": "104 (Tum Mujhe Superman Samajhte Ho?) — first appearance b01-b40",
+      "chapter": "104 (Tum Mujhe Superman Samajhte Ho?) \u2014 first appearance b01-b40",
       "identity": "Middle-aged man, neat short hair, navy police uniform with silver buttons/shoulder boards, bareheaded, clean-shaven. Wardrobe LOCK: navy uniform, no cap. Text identity canonical until anchor exists."
     },
     "gu_tianwei": {
       "name": "Gu Tianwei",
-      "relation": "Wheelchair elder treated by Xun; Qingwan’s father",
+      "relation": "Wheelchair elder treated by Xun; Qingwan\u2019s father",
       "status": "user-mapped",
       "anchors": {
         "v01/close.png": "2d3478f0925135894bdc16b438b9cef2c0497b21f3653d9be4bb68236ca8d231",
@@ -153,7 +153,7 @@
     },
     "gu_pingsheng": {
       "name": "Gu Pingsheng",
-      "relation": "Qingwan’s brother; thanks Xun for treating their father",
+      "relation": "Qingwan\u2019s brother; thanks Xun for treating their father",
       "status": "user-mapped",
       "anchors": {
         "v01/close.png": "bd45f890f99906e26f825b9cdc5633da76bfe9cb1833f9b4fd343d76254d9282",
@@ -180,10 +180,10 @@
       }
     },
     "tang_chengye": {
-      "name": "Tang Chengye (Tang family SECOND son / 唐承业)",
+      "name": "Tang Chengye (Tang family SECOND son / \u5510\u627f\u4e1a)",
       "role": "Capable burdened second son of Tang Shanhe; Shuyu's father; master's interlocutor at the villa (CH135 b22-b50)",
       "look": "BASE FACE = tang_chengye/v01/close.png anchor (clean-shaven, sharp angular face, grey-green eyes, swept-back black hair greying at temples). VILLA LOOK (CH135): slightly MORE grey at the temples than brother Liye, faint tired lines, weary dignified burdened expression, slate blue-grey casual Mandarin-collar home jacket",
-      "notes": "SOURCE CLARIFICATION (ch135): Chengye and Tang Liye (youngest brother LI) are TWO DIFFERENT PEOPLE — brothers. Earlier session note 'tang_liye = tang_chengye same person' was WRONG vs novel, BUT delivered continuity is preserved as: LIYE (gate, CH134+CH135 b01-b18) = anchor face + charcoal jacket w/ white piping + arrogant cruel smirk; CHENGYE (villa, CH135 b22-b50) = same anchor base + villa look above. Brothers strongly resemble but differ in grey level, attire, expression, aura. They NEVER share a frame in CH135. Off-screen mentions never depicted: Tang Shanhe (ill father), brother JIAN, daughter Tang SHUYU."
+      "notes": "SOURCE CLARIFICATION (ch135): Chengye and Tang Liye (youngest brother LI) are TWO DIFFERENT PEOPLE \u2014 brothers. Earlier session note 'tang_liye = tang_chengye same person' was WRONG vs novel, BUT delivered continuity is preserved as: LIYE (gate, CH134+CH135 b01-b18) = anchor face + charcoal jacket w/ white piping + arrogant cruel smirk; CHENGYE (villa, CH135 b22-b50) = same anchor base + villa look above. Brothers strongly resemble but differ in grey level, attire, expression, aura. They NEVER share a frame in CH135. Off-screen mentions never depicted: Tang Shanhe (ill father), brother JIAN, daughter Tang SHUYU."
     },
     "su_security": {
       "name": "Villa security",
@@ -193,7 +193,7 @@
       "anchors": {
         "v01/close.png": "2ed785d3b5b15dfcb7c4c15b4f9770efb0bd55a1d050328edccb70468bfa6ce8"
       },
-      "chapter": "83 (Teen Suitcase Aur Aath Guard) — b11 eight guards block entry; b39-b44 spokesman reports Shaun defeated all eight"
+      "chapter": "83 (Teen Suitcase Aur Aath Guard) \u2014 b11 eight guards block entry; b39-b44 spokesman reports Shaun defeated all eight"
     },
     "han_father": {
       "name": "Han Bogue (Chairman Han)",
@@ -201,8 +201,8 @@
       "status": "approved (user ch84: save and reuse in future scenes)",
       "anchors": {},
       "look": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build; dark navy suit + gold tie. Stern wealthy chairman bearing.",
-      "chapter": "84 (Hamari Beti Bhaag Gayi) — first appearance b31/b40/b44/b45",
-      "identity": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build, warm skin never grey. Wardrobe LOCK: dark navy suit + gold tie. Stern wealthy chairman face. Name revealed ch96 s34: HAN BOGUE (हान बोगे), chairman of the neighbouring-city HAN GROUP; young rival mocks it as \"Mr Hamburger\". No anchor yet — text identity is canonical."
+      "chapter": "84 (Hamari Beti Bhaag Gayi) \u2014 first appearance b31/b40/b44/b45",
+      "identity": "Late 50s, grey-streaked swept-back hair, thick brows, heavy-set imposing build, warm skin never grey. Wardrobe LOCK: dark navy suit + gold tie. Stern wealthy chairman face. Name revealed ch96 s34: HAN BOGUE (\u0939\u093e\u0928 \u092c\u094b\u0917\u0947), chairman of the neighbouring-city HAN GROUP; young rival mocks it as \"Mr Hamburger\". No anchor yet \u2014 text identity is canonical."
     },
     "han_mother": {
       "name": "Madam Han",
@@ -210,8 +210,8 @@
       "status": "approved (user ch84: save and reuse in future scenes)",
       "anchors": {},
       "look": "Late 50s, black hair in elegant bun, pearl earrings; plum/wine silk blouse + gold jewellery. Refined rich-madam poise.",
-      "chapter": "84 — first appearance b31/b40",
-      "identity": "Late 50s, black hair in elegant bun, pearl earrings, refined features, warm skin never grey. Wardrobe LOCK: plum/wine silk blouse + gold jewellery. Rich-madam poise. No anchor yet — text identity is canonical."
+      "chapter": "84 \u2014 first appearance b31/b40",
+      "identity": "Late 50s, black hair in elegant bun, pearl earrings, refined features, warm skin never grey. Wardrobe LOCK: plum/wine silk blouse + gold jewellery. Rich-madam poise. No anchor yet \u2014 text identity is canonical."
     },
     "han_mingyu": {
       "name": "Han Mingyu",
@@ -219,14 +219,14 @@
       "status": "approved (user ch84: save and reuse in future scenes)",
       "anchors": {},
       "look": "Late 20s, sharp jawline, neat side-parted black hair; charcoal designer suit + white shirt (no tie), polished confident suitor. Face: warm peach skin, never grey.",
-      "chapter": "84 — first appearance b32; b34-b36 gifts star necklace to Xinlan",
-      "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet — text identity is canonical."
+      "chapter": "84 \u2014 first appearance b32; b34-b36 gifts star necklace to Xinlan",
+      "identity": "Late 20s, sharp jawline, neat side-parted black hair, polished handsome, warm skin never grey. Wardrobe LOCK: charcoal designer suit + white shirt, NO tie. Charming confident suitor smile. No anchor yet \u2014 text identity is canonical."
     },
     "tang_xingjun": {
       "name": "Tang Xingjun",
       "relation": "Tang Shanhe grandson, third branch; the arrogant neighbour boy at Muyan-Bainian rented flat",
       "status": "locked",
-      "look": "young man early 20s, glossy jet-black hair slicked back with gel — hair is ALWAYS pure jet-black, NEVER blond, NEVER yellow-toned, NEVER light brown or bleached, narrow sly eyes, pointed chin, smug arrogant face; white polo shirt with thin navy stripe on collar, slim gold chain, black jeans; entitled rich-kid posture",
+      "look": "young man early 20s, glossy jet-black hair slicked back with gel \u2014 hair is ALWAYS pure jet-black, NEVER blond, NEVER yellow-toned, NEVER light brown or bleached, narrow sly eyes, pointed chin, smug arrogant face; white polo shirt with thin navy stripe on collar, slim gold chain, black jeans; entitled rich-kid posture",
       "anchors": {}
     },
     "pursuit_leader": {
@@ -235,7 +235,7 @@
       "status": "approved (ch99 first appearance; save and reuse)",
       "anchors": {},
       "look": "Mid-30s, stocky bulldog build, short-cropped black hair, heavy stubble, scar-tough hard face; BLACK LEATHER JACKET over charcoal tee, black jeans. Cold ruthless gang boss bearing.",
-      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+      "chapter": "99 (Ek Pal Mein) \u2014 first appearance b01-b50",
       "identity": "Mid-30s stocky man, short-cropped black hair, heavy stubble, hard bulldog face. Wardrobe LOCK: black leather jacket + charcoal tee. Text identity canonical until anchor exists."
     },
     "pursuit_aide": {
@@ -244,7 +244,7 @@
       "status": "approved (ch99 first appearance; save and reuse)",
       "anchors": {},
       "look": "Mid-20s, lanky thin build, messy light-brown unkempt hair, weasel-nervous face; NAVY BLUE WINDBREAKER over white tee, dark trousers. Anxious twitchy underling bearing.",
-      "chapter": "99 (Ek Pal Mein) — first appearance b01-b50",
+      "chapter": "99 (Ek Pal Mein) \u2014 first appearance b01-b50",
       "identity": "Mid-20s lanky man, messy light-brown hair, nervous weasel face. Wardrobe LOCK: navy blue windbreaker + white tee. Text identity canonical until anchor exists."
     },
     "liu_zhichuang": {
@@ -256,15 +256,15 @@
       "anchors": {}
     },
     "wushou_daoshi": {
-      "name": "Wushou Daoshi (拂尘道人)",
+      "name": "Wushou Daoshi (\u62c2\u5c18\u9053\u4eba)",
       "relation": "Itinerant Daoist master; shifu figure to Su Xun/Su Wen; ch132 first appearance, ch133-134 alongside Qiming+Xinlan",
-      "look": "Elderly East Asian Daoist master; grey-white hair in a high topknot, long full white beard and long white moustache, very bushy white eyebrows, stern expressive weathered face; dark grey hanfu robe with white sash belt; ALWAYS carries a white horsehair fly-whisk (拂尘)",
-      "props": "white horsehair fly-whisk (拂尘)",
+      "look": "Elderly East Asian Daoist master; grey-white hair in a high topknot, long full white beard and long white moustache, very bushy white eyebrows, stern expressive weathered face; dark grey hanfu robe with white sash belt; ALWAYS carries a white horsehair fly-whisk (\u62c2\u5c18)",
+      "props": "white horsehair fly-whisk (\u62c2\u5c18)",
       "status": "locked (canon render ch132_s09.jpg; CH133 s01-s22 approved)"
     },
     "tang_liye": {
       "name": "Tang Liye (narration name, ch134)",
-      "relation": "Tang Shanhe's son; gatekeeper at Tang estate door ('Buzurg MERE papa hain!'); SAME PERSON as tang_chengye (ch134 narration name variant) — face = tang_chengye anchor",
+      "relation": "Tang Shanhe's son; gatekeeper at Tang estate door ('Buzurg MERE papa hain!'); SAME PERSON as tang_chengye (ch134 narration name variant) \u2014 face = tang_chengye anchor",
       "look": "Stern middle-aged East Asian man; swept-back black hair greying at temples, sharp angular face, grey-green eyes, CLEAN-SHAVEN, hard arrogant scowl; dark charcoal Mandarin-collar jacket with white piping (Tang family style)",
       "anchors": {
         "v01/close.png": "c81520dbb4c9d9de914969188e0df3275ee7c2207523dfcc0897c1199aa39775",
@@ -282,19 +282,19 @@
       "name": "Tang Estate Servants (generic staff)",
       "role": "Tang household gardeners/servants, background characters (CH135 b19-b22)",
       "look": "plain grey-blue servant tunics and trousers, simple cloth shoes, caps or tied hair, ordinary middle-aged men and women, respectful wary expressions",
-      "notes": "CH135 registration per standing rule 'new character aaye to register'. Generic background cast — no single anchor needed."
+      "notes": "CH135 registration per standing rule 'new character aaye to register'. Generic background cast \u2014 no single anchor needed."
     },
     "gu_yongnian": {
       "name": "Gu Yongnian",
       "role": "Gu Tianwei's son (Pingsheng's younger brother), Haibo's father; returns home in CH136 Part 2 (b36+)",
       "look": "healthy middle-aged man around 50, short neat black hair with slight grey at temples, broad honest face, warm easy smile; homecoming outfit = navy-blue casual jacket over white shirt, dark trousers (CH136 lock)",
-      "status": "CH136 registration per standing rule; no anchor yet — described in prompts"
+      "status": "CH136 registration per standing rule; no anchor yet \u2014 described in prompts"
     },
     "gu_haibo": {
       "name": "Gu Haibo",
-      "role": "Yongnian's son, Tianwei's grandson ('dada'), Pingsheng's 'bada bhatija'; recognizes Xun on sight — CH136 cliffhanger (b48-50); has sister Gu Chingyu (OFF-SCREEN mention, never depict)",
+      "role": "Yongnian's son, Tianwei's grandson ('dada'), Pingsheng's 'bada bhatija'; recognizes Xun on sight \u2014 CH136 cliffhanger (b48-50); has sister Gu Chingyu (OFF-SCREEN mention, never depict)",
       "look": "young adult around 20, lively bright eyes, short trendy black hair swept up, youthful round-ish cheerful face, slight dimple when grinning; homecoming outfit = light beige bomber jacket over white tee, jeans (CH136 lock)",
-      "status": "CH136 registration per standing rule; no anchor yet — described in prompts"
+      "status": "CH136 registration per standing rule; no anchor yet \u2014 described in prompts"
     },
     "hospital_nurse": {
       "name": "Hospital Nurse (Su Wen's ward)",
@@ -328,6 +328,14 @@
         "v01/mirror.png": "adfed2c79c19e9c3a58b6c429f40a6df2854788938bc845bb86419efb4dd38af"
       },
       "look": "CH209 registration lock: young adult around 24, handsome youthful face, clean sharp jawline, dark-brown almond eyes with a sincere devout expression, neat short black hair with light volume; refined modern dark navy young-master casual suit, tailored navy jacket over light ivory shirt, dark trousers; no logos or text. Registered 2026-12-31 from CH209 registration design assets only."
+    },
+    "chocolate": {
+      "name": "Chocolate",
+      "relation": "Su Xun's pet dog; adopted by Gu Qingwan in CH212",
+      "look": "Small brown dog, fluffy short brown fur, big round expressive eyes, pink tongue often out, short legs, wagging tail, no accessories, no clothes",
+      "status": "registered",
+      "anchors": {},
+      "note": "No anchor image; consistent visual description applied in every prompt. First appears CH212 s26."
     }
   },
   "chapter63_keys": {
