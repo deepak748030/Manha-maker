@@ -70,3 +70,9 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - **Key lessons applied**: LwYs 8; car hard rules; lesson 7 (no impact); own spatial logic (gate+car unified); SMALL puppy size logic
 - **Artifacts**: `arena_tests/ch212_fresh/` (gitignored) — ledgers, progress, checkpoint, prompts, delivery ZIP
 - **NEXT CHAPTER**: CH213 — awaiting user directive
+## CH213 COMPLETE + DELIVERED (2026-12-31)
+- Chapter: **213 — "Su Muyan Ka Sachcha Jawaab!"** (50 scenes, 736s, cast: su_xun + su_muyan)
+- 50/50 images generated, verified 1376x768, unique SHA 50/50; B1-B5 all `..._COMPLETE_ALL_10_PASSED_FINAL`
+- Verdict chain (quiz, option-select): B1 pass_b2 -> B2 pass_b3 -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
+- ZIP: `Chapter_213_50_scene_images.zip` Drive ID `1myvfVuHXwhPSUPWL1Hd7SR0HO5ddDPXH` (7,232,363 B, 50 files), folder `1k1Vy0_XrX821y7nIPBaAOvxdXoqxp4xV`
+- Checkpoint: `arena_tests/ch213_fresh/checkpoints/ch213_50.json`
