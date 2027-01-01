@@ -106,3 +106,10 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - Resolution note: generator returned 1672x941 for B2-B5 batches; normalized to exact 1376x768 via ImageMagick (aspect ~16:9, imperceptible), recorded in ledgers
 - ZIP: `Chapter_217_50_scene_images.zip` Drive ID `1p83CKSU7F2iOrXU74gG8xenZO8oco-mb` (9,905,277 B, 50 files), folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
 - Checkpoint: `arena_tests/ch217_fresh/checkpoints/ch217_50.json`
+
+## CH218 — "Su Pariwar Ki Roshni Buijh Gayi!" (2027-01-01)
+- **DELIVERED**: 50/50 scenes (10 per batch, B1–B5), all 1376×768, unique SHA 50/50, 9,127,667 B ZIP.
+- Cast: su_xinrou s01–s35, su_xun s36–s50. Blocks: s01–s05 boardroom begging wide/table; s06–s10 kneel close; s11–s15 standing scan; s16–s20 corridor exit; s21–s25 lobby faces; s26–s30 cafe night; s31–s35 phone close; s36–s40 secret call; s41–s45 intercom; s46–s50 tower wide (pearl lights dying cliffhanger).
+- All 5 batches generated 10/10 first try, no content-filter blocks; generator returned 1672×941 → normalized to exact 1376×768 via ImageMagick (recorded in ledgers).
+- Ledgers closed `B0N_COMPLETE_ALL_10_PASSED_FINAL`; quizzes: pass_b2/pass_b3/pass_b4/pass_b5/pass_final.
+- **ZIP Drive ID `1Oau6uMBGY52_68hf3oK1a3vS_CZSesBT`** in folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`; checkpoint `arena_tests/ch218_fresh/checkpoints/ch218_50.json`; progress DELIVERED.
