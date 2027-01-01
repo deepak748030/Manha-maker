@@ -76,3 +76,10 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - Verdict chain (quiz, option-select): B1 pass_b2 -> B2 pass_b3 -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
 - ZIP: `Chapter_213_50_scene_images.zip` Drive ID `1myvfVuHXwhPSUPWL1Hd7SR0HO5ddDPXH` (7,232,363 B, 50 files), folder `1k1Vy0_XrX821y7nIPBaAOvxdXoqxp4xV`
 - Checkpoint: `arena_tests/ch213_fresh/checkpoints/ch213_50.json`
+
+## CH214 COMPLETE + DELIVERED (2026-12-31)
+- Chapter: **214 — "Muyan Ko Kaabu Mein Kar Liya!"** (50 scenes, 562s, cast: su_xun, su_muyan, su_bainian, su_wanqing)
+- 50/50 images generated, verified 1376x768, unique SHA 50/50; B1-B5 all `..._COMPLETE_ALL_10_PASSED_FINAL`
+- Verdict chain (quiz, option-select): B1 pass_b2 -> B2 pass_b3 -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
+- ZIP: `Chapter_214_50_scene_images.zip` Drive ID `1QPJQYsi3Kx-saRopY34tXh9VpJp2AZAv` (9,822,473 B, 50 files), folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
+- Checkpoint: `arena_tests/ch214_fresh/checkpoints/ch214_50.json`
