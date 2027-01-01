@@ -98,3 +98,11 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - Verdict chain (quiz, option-select): B1 pass_b2 (s01/s02 retried after content moderation + per-turn limit) -> B2 pass_b3 -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
 - ZIP: `Chapter_216_50_scene_images.zip` Drive ID `1QUKG1xkrvkvPxZ1OYQ-S7p7JF6A5Nxde` (10,563,154 B, 50 files), folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
 - Checkpoint: `arena_tests/ch216_fresh/checkpoints/ch216_50.json`
+
+## CH217 COMPLETE + DELIVERED (2026-12-31)
+- Chapter: **217 — "Boardroom Mein Su Xinrou Ka Hamla!"** (50 scenes, 567s, cast: su_xinrou only; 4 unnamed shareholders rendered as generic distinct background listeners per lesson 15)
+- 50/50 images generated, verified 1376x768, unique SHA 50/50; B1-B5 all `..._COMPLETE_ALL_10_PASSED_FINAL`
+- Verdict chain (quiz, option-select): B1 pass_b2 -> B2 pass_b3 (s12 transient retry + s14 size fix via ImageMagick normalize) -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
+- Resolution note: generator returned 1672x941 for B2-B5 batches; normalized to exact 1376x768 via ImageMagick (aspect ~16:9, imperceptible), recorded in ledgers
+- ZIP: `Chapter_217_50_scene_images.zip` Drive ID `1p83CKSU7F2iOrXU74gG8xenZO8oco-mb` (9,905,277 B, 50 files), folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
+- Checkpoint: `arena_tests/ch217_fresh/checkpoints/ch217_50.json`
