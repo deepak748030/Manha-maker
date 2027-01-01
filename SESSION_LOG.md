@@ -120,3 +120,12 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - All 5 batches generated 10/10 first try, no content-filter blocks; generator returned 1672×941 → normalized to exact 1376×768 via ImageMagick (recorded in ledgers).
 - Ledgers closed `B0N_COMPLETE_ALL_10_PASSED_FINAL`; quizzes: pass_b2/pass_b3/pass_b4/pass_b5/pass_final.
 - **ZIP Drive ID `1zyZjHLVPmfIg7hz9_BrMKDgDK9emCE2G`** in folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`; checkpoint `arena_tests/ch219_fresh/checkpoints/ch219_50.json`; progress DELIVERED.
+
+## CH220 — "Khoon Ki Ulti, Bheed Ka Gussa!" (2027-01-01)
+- **DELIVERED**: 50/50 scenes (10 per batch, B1–B5), all 1376×768, unique SHA 50/50, 11,411,587 B ZIP.
+- Cast: su_xun all 50 scenes; manager (Zhu Dahai), nephew (Zhu Geliang), gossipers and crowd rendered as unregistered generic secondary figures.
+- Blocks: s01–s05 crowd wide manager shout; s06–s10 darting insult close pointing nose; s11–s15 strike chorus wide fists; s16–s20 recognition freeze manager face; s21–s25 intern appeal wide arms crying; s26–s30 whisper gossip close faces; s31–s35 nephew charge mid mushroom head; s36–s40 missed punch freeze millimeters; s41–s45 flying spin wide meters; s46–s50 blood red print crowd surge cliffhanger.
+- Retry notes: s37 re-generated after a save miss; s38 blocked twice by content moderation on the punch-freeze framing, succeeded with a de-escalated tense-freeze-standoff framing (recorded in ledger).
+- Generator returned 1672×941 → normalized to exact 1376×768 via ImageMagick (recorded in ledgers).
+- Ledgers closed `B0N_COMPLETE_ALL_10_PASSED_FINAL`; quizzes: pass_b2/pass_b3/pass_b4/pass_b5/pass_final.
+- **ZIP Drive ID `1zCzy5GPBae4qKHyA3Cvg_MIChLyR5hqy`** in folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`; checkpoint `arena_tests/ch220_fresh/checkpoints/ch220_50.json`; progress DELIVERED.
