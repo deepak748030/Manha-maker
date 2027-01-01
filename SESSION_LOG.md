@@ -90,3 +90,11 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - Verdict chain (quiz, option-select): B1 pass_b2 -> B2 pass_b3 (s15 retried after per-turn 10-image limit) -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
 - ZIP: `Chapter_215_50_scene_images.zip` Drive ID `1wJgr82MlPSeRr5rGcuGlfctCTvERHbzZ` (10,703,670 B, 50 files), folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
 - Checkpoint: `arena_tests/ch215_fresh/checkpoints/ch215_50.json`
+
+## CH216 COMPLETE + DELIVERED (2026-12-31)
+- Chapter: **216 — "Aakhri Jawaab, Pita Se Toot Gaya Rishta!"** (50 scenes, 590s, cast: su_xun, su_muyan, su_bainian, su_wanqing, su_qingxia, su_xinrou, su_qiming, su_wen)
+- 4-chapter checkpoint applied: "LwYs 8" + lessons 1-20 + MASTER_SYSTEM_PROMPT re-read at CH216 start
+- 50/50 images generated, verified 1376x768, unique SHA 50/50; B1-B5 all `..._COMPLETE_ALL_10_PASSED_FINAL`
+- Verdict chain (quiz, option-select): B1 pass_b2 (s01/s02 retried after content moderation + per-turn limit) -> B2 pass_b3 -> B3 pass_b4 -> B4 pass_b5 -> B5 pass_final
+- ZIP: `Chapter_216_50_scene_images.zip` Drive ID `1QUKG1xkrvkvPxZ1OYQ-S7p7JF6A5Nxde` (10,563,154 B, 50 files), folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`
+- Checkpoint: `arena_tests/ch216_fresh/checkpoints/ch216_50.json`
