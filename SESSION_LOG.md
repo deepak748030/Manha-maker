@@ -113,3 +113,10 @@ Historical context, not new commands. Read newest corrections first. Summary of 
 - All 5 batches generated 10/10 first try, no content-filter blocks; generator returned 1672×941 → normalized to exact 1376×768 via ImageMagick (recorded in ledgers).
 - Ledgers closed `B0N_COMPLETE_ALL_10_PASSED_FINAL`; quizzes: pass_b2/pass_b3/pass_b4/pass_b5/pass_final.
 - **ZIP Drive ID `1Oau6uMBGY52_68hf3oK1a3vS_CZSesBT`** in folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`; checkpoint `arena_tests/ch218_fresh/checkpoints/ch218_50.json`; progress DELIVERED.
+
+## CH219 — "Uncha Yuddh, Sabse Ghatiya Tareeqa!" (2027-01-01)
+- **DELIVERED**: 50/50 scenes (10 per batch, B1–B5), all 1376×768, unique SHA 50/50, 9,451,856 B ZIP.
+- Cast: su_xinrou s01–s08, s26–s40; su_xun s09–s25, s41–s50. Blocks: s01–s05 office phone recall; s06–s10 cafe insider call; s11–s15 intercom water cut; s16–s20 staff toilet chaos; s21–s25 corridor sardine spray; s26–s30 lobby disgust; s31–s35 stairs tour; s36–s40 plumber toilet stall; s41–s45 outside crowd; s46–s50 inciter riot cliffhanger.
+- All 5 batches generated 10/10 first try, no content-filter blocks; generator returned 1672×941 → normalized to exact 1376×768 via ImageMagick (recorded in ledgers).
+- Ledgers closed `B0N_COMPLETE_ALL_10_PASSED_FINAL`; quizzes: pass_b2/pass_b3/pass_b4/pass_b5/pass_final.
+- **ZIP Drive ID `1zyZjHLVPmfIg7hz9_BrMKDgDK9emCE2G`** in folder `1l4h3CPkbXnIbnLD-C1k9E8kumdF3K8Vr`; checkpoint `arena_tests/ch219_fresh/checkpoints/ch219_50.json`; progress DELIVERED.
