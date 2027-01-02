@@ -137,3 +137,12 @@ Q15. Chapter 203 mein Su Xun ne billi ko haath mein lekar kya kaha?
 - Tu bahut mota ho gaya
 - Maafi maang
 Sahi jawab: Purane dost, itne saal baad mile
+- Q15 answer (user): "Purane dost, itne saal baad mile" — SAHI.
+
+## Session quiz Q16 (asked)
+Q16. Chapter 204 mein Su Xun ne Xinrou ko kis baat par tok diya?
+- Wo purani yaadein dobara dikha kar dukh de rahi hai
+- Wo khana nahi bana rahi
+- Wo billi ka dhyan nahi rakhti
+- Wo kaam par late hai
+Sahi jawab: Wo purani yaadein dobara dikha kar dukh de rahi hai
