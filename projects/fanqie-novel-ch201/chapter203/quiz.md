@@ -210,3 +210,12 @@ Q23. Chapter 203 mein galli ke log Su Xun se sabse zyada kya poochte hain?
 - Wo kaun si bus leta hai
 - Uska ghar kahan hai
 Sahi jawab: Wo itne saal kahan tha
+- Q23 answer (user): "Wo itne saal kahan tha" — SAHI.
+
+## Session quiz Q24 (asked)
+Q24. Chapter 203 mein Su Xun ne billi ke liye bowl mein kya daala?
+- Billi ka khana (cat food)
+- Doodh
+- Paani ki bottle
+- Machli ka tin
+Sahi jawab: Billi ka khana (cat food)
