@@ -110,3 +110,12 @@ Q12. Chapter 203 mein Su Xun billi ko galli mein ghumane le jaane ke liye kis ch
 - Gaadi
 - Cycle
 Sahi jawab: Patta (leash)
+- Q12 answer (user): "Patta (leash)" — SAHI.
+
+## Session quiz Q13 (asked)
+Q13. Chapter 203 mein Su Xun ne khidki kholi to kya mehsoos hua?
+- Hawa ka jhonka aur shaam ki roshni
+- Barish ki boonden
+- Tez garmi
+- Andhera
+Sahi jawab: Hawa ka jhonka aur shaam ki roshni
