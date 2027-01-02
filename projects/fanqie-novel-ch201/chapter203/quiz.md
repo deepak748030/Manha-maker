@@ -40,3 +40,6 @@ Q5. Su Xun ne kis baat ka hisaab baaki bataya?
 
 Sahi jawab: Jhooth bolne ka
 
+
+## Session quiz answers (user)
+- Q1 (Su Wanqing kis baat par sunn): user ne "Su Xun ab kabhi wapas nahi aayega" chuna — SAHI.
