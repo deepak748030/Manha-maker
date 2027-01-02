@@ -260,3 +260,12 @@ Sahi jawab: Sir ragda (rub kiya)
 ## CORRECTION NOTE
 - Q18, Q19, Q20, Q21, Q22, Q23(?), Q27 ke sawal Chapter 204 ke the aur maine bina text padhe banaye the. Inke "SAHI" jawab verify nahi hue hain. Inhe Chapter 203 text se verify karna ya Chapter 204 text padh kar hi dubara poochna hai. Ch203 quiz sirf Ch203 text se hona chahiye.
 - Q21 user ne pehle custom reply diya tha; baad mein dobara poocha gaya.
+- Q29 answer (user): "Su Xun gege" — SAHI (text verified: 蘇尋哥哥).
+
+## Session quiz Q30 (asked, Ch203 text se)
+Q30. Ghar ka darwaza khulne par kaisi awaaz aayi?
+- Kadak-kadak (creaking) awaaz, lambi si tail wali
+- Ghanti ki awaaz
+- Koi awaaz nahi
+- Tez seeti ki awaaz
+Sahi jawab: Kadak-kadak (creaking) awaaz, lambi si tail wali
