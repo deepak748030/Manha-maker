@@ -246,3 +246,12 @@ Q27. Chapter 204 mein Su Xinrou ne Muyan ke baare mein Su Xun se kya kaha?
 - Muyan ne ghar se nikal diya
 - Muyan beemar hai
 Sahi jawab: Muyan ne kaha ki tum kuch din bahar ghoomo
+- Q27 answer (user): "Muyan ne kaha ki tum kuch din bahar ghoomo" — SAHI.
+
+## Session quiz Q28 (asked)
+Q28. Chapter 203 mein billi ne Su Xun ke haath par kya kiya?
+- Sir ragda (rub kiya)
+- Kaata
+- Jhapta maara
+- So gayi
+Sahi jawab: Sir ragda (rub kiya)
