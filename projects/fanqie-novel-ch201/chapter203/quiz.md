@@ -269,3 +269,12 @@ Q30. Ghar ka darwaza khulne par kaisi awaaz aayi?
 - Koi awaaz nahi
 - Tez seeti ki awaaz
 Sahi jawab: Kadak-kadak (creaking) awaaz, lambi si tail wali
+- Q30 answer (user): "Kadak-kadak (creaking) awaaz, lambi si tail wali" — SAHI (text verified: 木門嘎吱作響).
+
+## Session quiz Q31 (asked, Ch203 text se)
+Q31. Ant mein Su Xun ne us yuvati se kya kaha?
+- Tum ne mujhe bahut bure tarike se dhoka diya, hisaab abhi baaki hai
+- Tum kal subah chali jao
+- Main tumhe pehchanta nahi hoon
+- Billi ko le jao
+Sahi jawab: Tum ne mujhe bahut bure tarike se dhoka diya, hisaab abhi baaki hai
