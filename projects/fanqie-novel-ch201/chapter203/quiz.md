@@ -74,3 +74,12 @@ Q8. Chapter 204 mein Su Xinrou ne apna phone kyun nahi diya / kya bataya?
 - Phone Bainian ke paas hai
 - Phone bech diya
 Sahi jawab: Phone ki battery khatam hai
+- Q8 answer (user): "Phone ki battery khatam hai" — SAHI.
+
+## Session quiz Q9 (asked)
+Q9. Chapter 204 ke ant mein Su Xun light on karke kya dekhta hai?
+- Xinrou kambal mein chhipi hui thi
+- Billi bahar bhaag gayi thi
+- Bainian kamre mein thi
+- Kamra khaali tha
+Sahi jawab: Xinrou kambal mein chhipi hui thi
