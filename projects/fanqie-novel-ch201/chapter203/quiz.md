@@ -164,3 +164,12 @@ Q18. Chapter 204 mein Su Xun ne apna doosra phone kab kharida tha?
 - Pehla phone chori hua tha
 - Uske paas kabhi doosra phone nahi tha
 Sahi jawab: Jab wo Su family se nikla tha
+- Q18 answer (user): "Jab wo Su family se nikla tha" — SAHI.
+
+## Session quiz Q19 (asked)
+Q19. Chapter 204 mein billi ko naye maalik ko kaun wapas karne wali thi?
+- Su Xinrou (kuch din baad)
+- Su Bainian
+- Chacha Wang
+- Su Muyan
+Sahi jawab: Su Xinrou (kuch din baad)
