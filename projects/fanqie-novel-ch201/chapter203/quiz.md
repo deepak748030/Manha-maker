@@ -83,3 +83,12 @@ Q9. Chapter 204 ke ant mein Su Xun light on karke kya dekhta hai?
 - Bainian kamre mein thi
 - Kamra khaali tha
 Sahi jawab: Xinrou kambal mein chhipi hui thi
+- Q9 answer (user): "Xinrou kambal mein chhipi hui thi" — SAHI.
+
+## Session quiz Q10 (asked)
+Q10. Chapter 204 mein Xun ko jab jaane ka mann tha, Xinrou ne usse kis cheez ke liye rok liya?
+- Billi ke saath kuch din aur rehne ke liye
+- Paise dene ke liye
+- Khana khane ke liye
+- Gaadi mein le jaane ke liye
+Sahi jawab: Billi ke saath kuch din aur rehne ke liye
