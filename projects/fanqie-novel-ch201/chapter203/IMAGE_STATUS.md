@@ -1,15 +1,16 @@
 # Chapter 203 — Image status (16:9 landscape only)
 
-Source: 8novel ch203 (id 3122328). Beats: 50. Scene N == Beat N.
+Source: 8novel ch203 (id 3122328), ch204 (3122329) read for identity. Beats: 50. Scene N == Beat N.
 
-## Character references
-- Repo anchors used: su_xun/v01/front.png, su_muyan/v01/close.png, su_wanqing/v01/close.png, su_xinrou/v01/close.png, su_bainian/v01/close.png.
-- Unnamed young woman + cat Chocolate: NO GitHub anchor. Fixed text-based reference generated: refs/unnamed_woman_and_chocolate_ref.png (also in Drive).
-- Drive folder "Chapter 203 - Character Anchors" id 1kaknkEUhNuZ1320M3c3evzjsRHmaXzFt holds ANCHOR_* and REF_* copies.
+## Identity (verified from chapter text)
+- The unnamed woman in ch203 is **Su Xinrou (蘇馨柔)**, third adoptive sister. Ch204 names her: she tricked Xun into coming to check on the cat "Chocolate" (Xun's former pet), then stayed in his rented room.
+- Face/outfit: repo anchor `characters/anchors/su_xinrou/v01/close.png` (chestnut low pearl bun, ivory blouse, navy blazer). Outfit locked to anchor.
+- Cat Chocolate: black-and-white, plump; no separate anchor, described from text.
+- Earlier "unnamed woman" reference was WRONG and has been removed.
 
 ## Status
-- Files present: 40 of 50.
-- Scene 001–031: generated in earlier turns; NOT yet verified against anchors — known drift (e.g. Scene 033 cat colour, Scene 034 style). Needs regeneration.
-- Scene 032–040: regenerated with fixed reference (032–036 done; 037–040 regenerated this turn).
-- Scene 041–050: NOT generated yet.
+- Files present: 41 of 50.
+- Scene 032–041: regenerated with Su Xinrou anchor (this turn).
+- Scene 001–031: generated earlier; NOT yet verified against anchors. Needs regen pass.
+- Scene 042–050: NOT generated yet.
 - Visual QA: pending.
