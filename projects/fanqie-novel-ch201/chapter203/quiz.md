@@ -255,3 +255,8 @@ Q28. Chapter 203 mein billi ne Su Xun ke haath par kya kiya?
 - Jhapta maara
 - So gayi
 Sahi jawab: Sir ragda (rub kiya)
+- Q28 answer (user): "Sir ragda (rub kiya)" — SAHI (text verified: billi ne haath par sir rub kiya).
+
+## CORRECTION NOTE
+- Q18, Q19, Q20, Q21, Q22, Q23(?), Q27 ke sawal Chapter 204 ke the aur maine bina text padhe banaye the. Inke "SAHI" jawab verify nahi hue hain. Inhe Chapter 203 text se verify karna ya Chapter 204 text padh kar hi dubara poochna hai. Ch203 quiz sirf Ch203 text se hona chahiye.
+- Q21 user ne pehle custom reply diya tha; baad mein dobara poocha gaya.
