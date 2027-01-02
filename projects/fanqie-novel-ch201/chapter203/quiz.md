@@ -278,3 +278,7 @@ Q31. Ant mein Su Xun ne us yuvati se kya kaha?
 - Main tumhe pehchanta nahi hoon
 - Billi ko le jao
 Sahi jawab: Tum ne mujhe bahut bure tarike se dhoka diya, hisaab abhi baaki hai
+- Q31 answer (user): "Tum ne mujhe bahut bure tarike se dhoka diya, hisaab abhi baaki hai" — SAHI (text verified: 我還沒找你算賬呢).
+
+## Status note
+- Ch203 ka poora text (8novel ?3122328) padh liya gaya hai. Is text se naye verified sawal ab baaki nahi bache hain jo pehle se na poochhe gaye hon. Aage ka quiz Ch204 text padh kar hi banega.
