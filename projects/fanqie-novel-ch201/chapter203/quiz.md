@@ -119,3 +119,12 @@ Q13. Chapter 203 mein Su Xun ne khidki kholi to kya mehsoos hua?
 - Tez garmi
 - Andhera
 Sahi jawab: Hawa ka jhonka aur shaam ki roshni
+- Q13 answer (user): "Hawa ka jhonka aur shaam ki roshni" — SAHI.
+
+## Session quiz Q14 (asked)
+Q14. Chapter 203 mein jo buzurg ab nahi rahe, unka naam kya tha?
+- Chacha Zhou (周叔)
+- Chacha Wang (王大爷)
+- Aunty Li (李嬸)
+- Chacha Jiang
+Sahi jawab: Chacha Zhou (周叔)
