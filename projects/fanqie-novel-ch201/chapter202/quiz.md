@@ -46,3 +46,4 @@ Sahi jawab: Wo shayad kabhi wapas nahi aayega
 - Q2 (Su Muyan ne gusse mein kya fenka): user ne "Paani ka glass" chuna — SAHI.
 - Q3 (Su Xinrou ke mutabik Su Xun ne kya bulwaya): user ne "Ek vaakya" chuna — SAHI.
 - Q4 (beech-bachav kaun karti hai): user ne "Su Wanqing" chuna — SAHI.
+- Q5 (Su Muyan ke mutabik Su Xun ke baare mein): user ne "Wo shayad kabhi wapas nahi aayega" chuna — SAHI.
