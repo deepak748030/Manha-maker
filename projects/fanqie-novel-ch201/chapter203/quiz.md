@@ -1,0 +1,42 @@
+# Chapter 203 — Quiz (session end/chapter end, select + input box)
+
+Q1. Chapter 203 mein Su Wanqing kis baat par sunn ho gayi?
+- Su Xun ab kabhi wapas nahi aayega
+- Su Xinrou ki shaadi
+- Su Muyan ki bimari
+- Gaadi ka accident
+
+Sahi jawab: Su Xun ab kabhi wapas nahi aayega
+
+Q2. Su Xun ki billi ka naam kya hai?
+- Chocolate
+- Snow
+- Mochi
+- Tiger
+
+Sahi jawab: Chocolate
+
+Q3. Ghar par billi ke paas kaun tha?
+- Ek anjaan yuvati
+- Su Muyan
+- Su Bainian
+- Chacha Wang
+
+Sahi jawab: Ek anjaan yuvati
+
+Q4. Su Xun ne yuvati ko kya kaha?
+- Tum iski mummy nahi ho
+- Tum sundar ho
+- Tum kal aana
+- Tum mera dost ho
+
+Sahi jawab: Tum iski mummy nahi ho
+
+Q5. Su Xun ne kis baat ka hisaab baaki bataya?
+- Jhooth bolne ka
+- Paise ka
+- Gaadi ka
+- Khane ka
+
+Sahi jawab: Jhooth bolne ka
+
