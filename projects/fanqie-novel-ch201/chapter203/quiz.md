@@ -219,3 +219,12 @@ Q24. Chapter 203 mein Su Xun ne billi ke liye bowl mein kya daala?
 - Paani ki bottle
 - Machli ka tin
 Sahi jawab: Billi ka khana (cat food)
+- Q24 answer (user): "Billi ka khana (cat food)" — SAHI.
+
+## Session quiz Q25 (asked)
+Q25. Chapter 203 mein Su Xun ne khidki kholi to khidki ke bahar ka mausam kaisa tha?
+- Shaam ki dhoop aur hawa
+- Baarish ho rahi thi
+- Andheri raat thi
+- Barf gir rahi thi
+Sahi jawab: Shaam ki dhoop aur hawa
