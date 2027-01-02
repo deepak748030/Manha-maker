@@ -146,3 +146,12 @@ Q16. Chapter 204 mein Su Xun ne Xinrou ko kis baat par tok diya?
 - Wo billi ka dhyan nahi rakhti
 - Wo kaam par late hai
 Sahi jawab: Wo purani yaadein dobara dikha kar dukh de rahi hai
+- Q16 answer (user): "Wo purani yaadein dobara dikha kar dukh de rahi hai" — SAHI.
+
+## Session quiz Q17 (asked)
+Q17. Chapter 203 mein Su Xun ne yuvati se kya sawal kiya?
+- Tum ko billi ke baal se allergy hai, phir koi reaction kyon nahi?
+- Tum ne billi ko kyon khilaya?
+- Tum ko bukhar kyon hai?
+- Tum kab aayi?
+Sahi jawab: Tum ko billi ke baal se allergy hai, phir koi reaction kyon nahi?
