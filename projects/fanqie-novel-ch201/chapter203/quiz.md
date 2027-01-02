@@ -128,3 +128,12 @@ Q14. Chapter 203 mein jo buzurg ab nahi rahe, unka naam kya tha?
 - Aunty Li (李嬸)
 - Chacha Jiang
 Sahi jawab: Chacha Zhou (周叔)
+- Q14 answer (user): "Chacha Zhou (周叔)" — SAHI.
+
+## Session quiz Q15 (asked)
+Q15. Chapter 203 mein Su Xun ne billi ko haath mein lekar kya kaha?
+- Purane dost, itne saal baad mile
+- Chal ghar chalte hain
+- Tu bahut mota ho gaya
+- Maafi maang
+Sahi jawab: Purane dost, itne saal baad mile
