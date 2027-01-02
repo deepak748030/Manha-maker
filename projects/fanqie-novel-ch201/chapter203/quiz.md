@@ -45,3 +45,4 @@ Sahi jawab: Jhooth bolne ka
 - Q1 (Su Wanqing kis baat par sunn): user ne "Su Xun ab kabhi wapas nahi aayega" chuna — SAHI.
 - Q2 (Su Xun ki billi ka naam): user ne "Chocolate" chuna — SAHI.
 - Q3 (ghar par billi ke paas kaun): user ne "Ek anjaan yuvati" chuna — SAHI.
+- Q4 (Su Xun ne yuvati ko kya kaha): user ne "Tum iski mummy nahi ho" chuna — SAHI.
