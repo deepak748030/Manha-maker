@@ -228,3 +228,12 @@ Q25. Chapter 203 mein Su Xun ne khidki kholi to khidki ke bahar ka mausam kaisa 
 - Andheri raat thi
 - Barf gir rahi thi
 Sahi jawab: Shaam ki dhoop aur hawa
+- Q25 answer (user): "Shaam ki dhoop aur hawa" — SAHI.
+
+## Session quiz Q26 (asked)
+Q26. Chapter 203 ke ant mein Su Xun aur billi kis jagah se ghar wapas aate hain?
+- Galli (alley) se
+- Bazaar se
+- Park se
+- Station se
+Sahi jawab: Galli (alley) se
