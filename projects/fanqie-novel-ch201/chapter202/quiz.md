@@ -40,3 +40,6 @@ Q5. Su Muyan ke mutabik Su Xun ke baare mein kya ho sakta hai?
 
 Sahi jawab: Wo shayad kabhi wapas nahi aayega
 
+
+## Session quiz answers (user)
+- Q1 (Su Xun ka phone kahan pada tha): user ne "Sofe par" chuna — SAHI.
