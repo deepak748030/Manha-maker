@@ -192,3 +192,12 @@ Q21. Chapter 204 mein Su Xun ne raat ko Xinrou ko kis cheez ke baare mein dhamki
 - Usne phone kahan chhupaya tha
 Sahi jawab: Wo raat ko kya kar rahi thi
 - Q21 user custom reply: "are quiz mein maine images limit reset ke liye bola tha, pehle ke jaisa" (option select nahi hua; Q21 abhi pending).
+- Q21 answer (user, dobara poochne par): "Wo raat ko kya kar rahi thi" — SAHI.
+
+## Session quiz Q22 (asked)
+Q22. Chapter 204 mein Su Xun Xinrou se kis baat par gussa hota hai?
+- Uske purane dukh par namak chhidakna
+- Billi kho gayi
+- Khana thanda tha
+- Kiraya nahi diya
+Sahi jawab: Uske purane dukh par namak chhidakna
