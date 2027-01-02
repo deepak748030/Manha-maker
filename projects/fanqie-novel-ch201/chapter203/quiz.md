@@ -201,3 +201,12 @@ Q22. Chapter 204 mein Su Xun Xinrou se kis baat par gussa hota hai?
 - Khana thanda tha
 - Kiraya nahi diya
 Sahi jawab: Uske purane dukh par namak chhidakna
+- Q22 answer (user): "Uske purane dukh par namak chhidakna" — SAHI.
+
+## Session quiz Q23 (asked)
+Q23. Chapter 203 mein galli ke log Su Xun se sabse zyada kya poochte hain?
+- Wo itne saal kahan tha
+- Uska naam kya hai
+- Wo kaun si bus leta hai
+- Uska ghar kahan hai
+Sahi jawab: Wo itne saal kahan tha
