@@ -57,3 +57,11 @@ Q6. Chapter 204 mein Su Xinrou ne Su Xun ko kis bahane se bulaya tha?
 - Ghar ki chabi lene aana hai
 Sahi jawab: Billi Chocolate ki tabiyat kharab hai (jhooth)
 - Q6 answer (user): "Billi Chocolate ki tabiyat kharab hai (jhooth)" — SAHI.
+
+## Session quiz Q7 (asked, user se answer pending)
+Q7. Chapter 204 mein Su Xun raat ko kis baat par shak karta hai?
+- Raat ko chhupkar kuch kar rahi hai
+- Kitchen mein khana bana rahi hai
+- Billi ko bahar chhod rahi hai
+- Phone chala rahi hai
+Sahi jawab: Raat ko chhupkar kuch kar rahi hai
