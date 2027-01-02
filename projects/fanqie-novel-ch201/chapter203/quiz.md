@@ -191,3 +191,4 @@ Q21. Chapter 204 mein Su Xun ne raat ko Xinrou ko kis cheez ke baare mein dhamki
 - Usne paise kahan rakhe the
 - Usne phone kahan chhupaya tha
 Sahi jawab: Wo raat ko kya kar rahi thi
+- Q21 user custom reply: "are quiz mein maine images limit reset ke liye bola tha, pehle ke jaisa" (option select nahi hua; Q21 abhi pending).

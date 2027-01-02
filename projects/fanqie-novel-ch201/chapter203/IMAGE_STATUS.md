@@ -17,3 +17,5 @@ Source: 8novel ch203 (id 3122328), ch204 (3122329) read for identity. Beats: 50.
 - Visual QA: pending.
 
 - Scene 038: re-generated to fix 3:2 output; now 1376x768 (16:9).
+
+- Scene 001–010: regenerated with repo anchors (Muyan, Wanqing, Bainian, Xinrou). Visual QA pending.
