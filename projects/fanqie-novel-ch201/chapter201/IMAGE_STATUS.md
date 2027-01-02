@@ -2,8 +2,8 @@
 
 Format lock (user): all images 16:9 landscape. Vertical images archived in images/rejected_vertical/.
 Visual QA: NOT yet done for any image. Files exist, ratio verified ~1.78.
-Outfits locked to repo anchors (user: do not change outfits on own): Su Xun black hoodie; Su Xinrou chestnut low pearl bun, ivory blouse, navy blazer; Su Muyan per close.png anchor.
-Image calls cap: 10 per turn. Failed/aborted calls are re-checked on disk.
+Outfits locked to repo anchors (user: do not change outfits on own).
+Image calls cap: 10 per turn.
 
 | Scene | Beat | Status | Note |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Image calls cap: 10 per turn. Failed/aborted calls are re-checked on disk.
 | 046 | B46 | 16:9 file present (visual QA pending) |  |
 | 047 | B47 | 16:9 file present (visual QA pending) |  |
 | 048 | B48 | 16:9 file present (visual QA pending) |  |
-| 049 | B49 | Not started |  |
-| 050 | B50 | Not started |  |
+| 049 | B49 | 16:9 file present (visual QA pending) |  |
+| 050 | B50 | 16:9 file present (visual QA pending) |  |
 
-Totals: 48 of 50 present in 16:9. Remaining not started: 2 (Scene 049–050).
+Totals: 50 of 50 present in 16:9. Remaining: 0.
