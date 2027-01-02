@@ -182,3 +182,12 @@ Q20. Chapter 203 mein Su Xun ke kamre mein billi kis jagah meow kar rahi thi, ja
 - Khidki par
 - Tokri mein
 Sahi jawab: Darwaze ke paas
+- Q20 answer (user): "Darwaze ke paas" — SAHI.
+
+## Session quiz Q21 (asked)
+Q21. Chapter 204 mein Su Xun ne raat ko Xinrou ko kis cheez ke baare mein dhamki di ki wo "sach bata de"?
+- Wo raat ko kya kar rahi thi
+- Usne billi kab churayi thi
+- Usne paise kahan rakhe the
+- Usne phone kahan chhupaya tha
+Sahi jawab: Wo raat ko kya kar rahi thi
