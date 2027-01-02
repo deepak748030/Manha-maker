@@ -46,3 +46,4 @@ Sahi jawab: Jhooth bolne ka
 - Q2 (Su Xun ki billi ka naam): user ne "Chocolate" chuna — SAHI.
 - Q3 (ghar par billi ke paas kaun): user ne "Ek anjaan yuvati" chuna — SAHI.
 - Q4 (Su Xun ne yuvati ko kya kaha): user ne "Tum iski mummy nahi ho" chuna — SAHI.
+- Q5 (Su Xun ne kis baat ka hisaab baaki bataya): pehle "Khane ka" record hua tha — GALAT. Text: "तुमने मुझसे बुरी तरह झूठ बोला था, वो हिसाब अभी बाकी है" — SAHI jawab: "Jhooth bolne ka".
