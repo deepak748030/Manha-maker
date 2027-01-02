@@ -47,3 +47,12 @@ Sahi jawab: Jhooth bolne ka
 - Q3 (ghar par billi ke paas kaun): user ne "Ek anjaan yuvati" chuna — SAHI.
 - Q4 (Su Xun ne yuvati ko kya kaha): user ne "Tum iski mummy nahi ho" chuna — SAHI.
 - Q5 (Su Xun ne kis baat ka hisaab baaki bataya): pehle "Khane ka" record hua tha — GALAT. Text: "तुमने मुझसे बुरी तरह झूठ बोला था, वो हिसाब अभी बाकी है" — SAHI jawab: "Jhooth bolne ka".
+- CORRECTION Q3: ghar par billi ke paas wali yuvati "anjaan" nahi, Su Xinrou (蘇馨柔) hai (ch204 text se confirm). User ne "Ek anjaan yuvati" chuna tha; uska sahi naam Su Xinrou hai.
+
+## Session-end quiz (Q6, asked after regen work)
+Q6. Chapter 204 mein Su Xinrou ne Su Xun ko kis bahane se bulaya tha?
+- Billi Chocolate ki tabiyat kharab hai (jhooth)
+- Paise wapas dene hain
+- Shaadi ka invitation hai
+- Ghar ki chabi lene aana hai
+Sahi jawab: Billi Chocolate ki tabiyat kharab hai (jhooth)
