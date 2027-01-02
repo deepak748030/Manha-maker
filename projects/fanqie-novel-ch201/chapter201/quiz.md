@@ -42,3 +42,10 @@ Q5. Chapter ke end mein darwaze par kaun pehle dikhta hai?
 
 Sahi jawab: Su Muyan
 
+
+## Quiz answers (user responses)
+- Q1 (Su Xinrou kisko saath chalne kehti): user ne custom jawab diya; agent ne khud check kiya: Su Xun.
+- Q2: Poori Su company.
+- Q3 (Su Xun kis baat par gussa): bed par wo cheez rakhne par (user ne 'a' choose kiya; sahi).
+- Q4 (elaan vaakya): 'Main Su Xinrou, Su Xun ko Su parivaar se nikalne ka elaan karti hoon' (user ne 'a' choose kiya; sahi).
+- Q5 (darwaze par sabse pehle kaun): Su Muyan (user ne khud pata karne ko kaha; agent ka jawab Su Muyan).

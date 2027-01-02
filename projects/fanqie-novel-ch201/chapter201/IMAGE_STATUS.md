@@ -2,7 +2,8 @@
 
 Format lock (user): all images 16:9 landscape. Vertical images archived in images/rejected_vertical/.
 Visual QA: NOT yet done for any image. Files exist, ratio verified ~1.78.
-Image calls cap: 10 per turn. Aborted/failed calls are checked on disk before counting.
+Outfits locked to repo anchors: Su Xun black hoodie; Su Xinrou chestnut low pearl bun, ivory blouse, navy blazer; Su Muyan per close.png anchor. User rule: do not change outfits on own.
+Image calls cap: 10 per turn. Failed/aborted calls are re-checked on disk.
 
 | Scene | Beat | Status | Note |
 |---|---|---|---|
@@ -33,17 +34,17 @@ Image calls cap: 10 per turn. Aborted/failed calls are checked on disk before co
 | 025 | B25 | 16:9 file present (visual QA pending) |  |
 | 026 | B26 | 16:9 file present (visual QA pending) |  |
 | 027 | B27 | 16:9 file present (visual QA pending) |  |
-| 028 | B28 | FAILED - retry pending | Tool error 'Image generation failed' (attempt 1). Retry next turn. |
+| 028 | B28 | 16:9 file present (visual QA pending) | Retry after tool error succeeded. Visual QA pending. |
 | 029 | B29 | 16:9 file present (visual QA pending) |  |
-| 030 | B30 | Not started |  |
-| 031 | B31 | Not started |  |
-| 032 | B32 | Not started |  |
-| 033 | B33 | Not started |  |
-| 034 | B34 | Not started |  |
-| 035 | B35 | Not started |  |
-| 036 | B36 | Not started |  |
-| 037 | B37 | Not started |  |
-| 038 | B38 | Not started |  |
+| 030 | B30 | 16:9 file present (visual QA pending) |  |
+| 031 | B31 | 16:9 file present (visual QA pending) |  |
+| 032 | B32 | 16:9 file present (visual QA pending) |  |
+| 033 | B33 | 16:9 file present (visual QA pending) |  |
+| 034 | B34 | 16:9 file present (visual QA pending) |  |
+| 035 | B35 | 16:9 file present (visual QA pending) | Background extras only; check no face drift. |
+| 036 | B36 | 16:9 file present (visual QA pending) |  |
+| 037 | B37 | 16:9 file present (visual QA pending) |  |
+| 038 | B38 | 16:9 file present (visual QA pending) |  |
 | 039 | B39 | Not started |  |
 | 040 | B40 | Not started |  |
 | 041 | B41 | Not started |  |
@@ -57,4 +58,4 @@ Image calls cap: 10 per turn. Aborted/failed calls are checked on disk before co
 | 049 | B49 | Not started |  |
 | 050 | B50 | Not started |  |
 
-Totals: 28 of 50 present in 16:9. Failed: 1 (028). Remaining not started: 22.
+Totals: 38 of 50 present in 16:9. Remaining not started: 12.
