@@ -173,3 +173,12 @@ Q19. Chapter 204 mein billi ko naye maalik ko kaun wapas karne wali thi?
 - Chacha Wang
 - Su Muyan
 Sahi jawab: Su Xinrou (kuch din baad)
+- Q19 answer (user): "Su Xinrou (kuch din baad)" — SAHI.
+
+## Session quiz Q20 (asked)
+Q20. Chapter 203 mein Su Xun ke kamre mein billi kis jagah meow kar rahi thi, jab Xun khana dene wala tha?
+- Darwaze ke paas
+- Bed ke neeche
+- Khidki par
+- Tokri mein
+Sahi jawab: Darwaze ke paas
