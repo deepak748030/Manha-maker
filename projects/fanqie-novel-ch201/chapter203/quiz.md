@@ -155,3 +155,12 @@ Q17. Chapter 203 mein Su Xun ne yuvati se kya sawal kiya?
 - Tum ko bukhar kyon hai?
 - Tum kab aayi?
 Sahi jawab: Tum ko billi ke baal se allergy hai, phir koi reaction kyon nahi?
+- Q17 answer (user): "Tum ko billi ke baal se allergy hai, phir koi reaction kyon nahi?" — SAHI.
+
+## Session quiz Q18 (asked)
+Q18. Chapter 204 mein Su Xun ne apna doosra phone kab kharida tha?
+- Jab wo Su family se nikla tha
+- Bainian ne diya tha
+- Pehla phone chori hua tha
+- Uske paas kabhi doosra phone nahi tha
+Sahi jawab: Jab wo Su family se nikla tha
