@@ -59,3 +59,10 @@ Image calls cap: 10 per turn.
 | 050 | B50 | 16:9 file present (visual QA pending) |  |
 
 Totals: 50 of 50 present in 16:9. Remaining: 0.
+
+## Drive upload (done)
+Folder: Chapter 201 (1noS-qEbHKkgh9au4zJt61MmsrkimxSKu), parent Fanqie Novel - Chapter 201 Onward (16rBq7oWIzvudtsf4nZL2UVK1h7tBmHZn)
+- Chapter_201_part1_docs.zip — id 1_Nk3g8ADpJqv38NWRhsu4STo-PpDYpNt
+- Chapter_201_part2_images_001-025.zip — id 1UhEqsmeQqvRSI5MuhZz74hoWqkK7x8WU
+- Chapter_201_part3_images_026-050.zip — id 1N9yelyvKDWf_owQHMogjyOjj1stCUlRH
+(Split because Drive upload limit is 100 MB per file; local zips deleted after upload.)
