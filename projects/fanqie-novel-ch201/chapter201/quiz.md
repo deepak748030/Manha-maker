@@ -53,3 +53,6 @@ Sahi jawab: Su Muyan
 - Q5 (darwaze par sabse pehle kaun): Su Muyan (user ne 'a' choose kiya; sahi).
 
 **Quiz status: all 5 answered.**
+
+## Chapter-end quiz (permanent rule applied)
+- Q1 re-ask (Su Xinrou kisko saath chalne kehti): user ne Su Muyan chuna (GALAT). Sahi: Su Xun. Text: "小尋，跟我走吧" (Xiao Xun, mere saath chalo). Verified from 8novel Ch201 text.
