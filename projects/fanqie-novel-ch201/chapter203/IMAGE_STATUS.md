@@ -12,5 +12,6 @@ Source: 8novel ch203 (id 3122328), ch204 (3122329) read for identity. Beats: 50.
 - Files present: 41 of 50.
 - Scene 032–041: regenerated with Su Xinrou anchor (this turn).
 - Scene 001–031: generated earlier; NOT yet verified against anchors. Needs regen pass.
-- Scene 042–050: NOT generated yet.
+- Scene 042–050: generated (anchor-checked only by prompt, no visual QA yet).
+- Scene 042–050: generated this turn (042–050 sequence, anchors used for people scenes). Not yet verified against anchors.
 - Visual QA: pending.
