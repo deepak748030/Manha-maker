@@ -92,3 +92,12 @@ Q10. Chapter 204 mein Xun ko jab jaane ka mann tha, Xinrou ne usse kis cheez ke 
 - Khana khane ke liye
 - Gaadi mein le jaane ke liye
 Sahi jawab: Billi ke saath kuch din aur rehne ke liye
+- Q10 answer (user): "Billi ke saath kuch din aur rehne ke liye" — SAHI.
+
+## Session quiz Q11 (asked)
+Q11. Chapter 204 ke hisaab se Xun jis galli wale kamre mein rehne laga, wo flat kisne kiraye par liya tha?
+- Su Xinrou
+- Su Muyan
+- Chacha Wang
+- Su Bainian
+Sahi jawab: Su Xinrou
