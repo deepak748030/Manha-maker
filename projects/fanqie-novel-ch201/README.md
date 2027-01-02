@@ -17,3 +17,10 @@ Drive project folder (new, created by Arena): https://drive.google.com/drive/fol
 
 ## Character references
 Characters come from the repo's existing character references (`projects/adopted-fake-young-master/characters/`) as instructed. Exact Chapter 201 cast still needs to be mapped from the full text.
+
+## Template update
+- Template folder `1l6vbYLaRx174dB5BM7rImLoit7qbBoQj` (the ID the user sent in the latest message; the earlier `...BoQjIsko` ID returned 404) is now readable, read-only. It is the "Mr. He Called Off His Engagement Banquet" manhwa project.
+- Template structure: `00_START_HERE.md`, `01_SYSTEM_PROMPT/` (MASTER_SYSTEM_PROMPT_V2_HINDI.md, QUICK_START_PROMPT.txt), `02_CHARACTERS/` (character_repository.md, CHARxxx folders), `03_CHAPTERS/Chapter_001..050/` (00_source_summary_HINDI.md, 01_beat_sync.md/.csv, 01_beat_sync_45.md, 02_image_prompts.md, 03_dialogue_list_HINDI.md, images), `04_LOGS/` (project_state.md, production_log.md, lessons.md, checkpoints/, inspection/), `05_SOURCE_LINKS/`.
+- Key template rules: 45 scenes per chapter, light pastel palette, no text inside images, Roman Hindi files, image prompts in English, max 10 images per turn, max 2 retries per image then MANUAL_REVIEW, checkpoint every 50 images, ask_user with input box at session end.
+- Template is NOT copied. The Fanqie Chapter 201 project needs its own cast, story and files.
+- Open: the template's character folders are for a different novel. The user said characters should come from GitHub, but this repo's character references belong to the separate adopted-fake-young-master series, so they don't match this novel. Needs confirmation.
