@@ -65,3 +65,12 @@ Q7. Chapter 204 mein Su Xun raat ko kis baat par shak karta hai?
 - Billi ko bahar chhod rahi hai
 - Phone chala rahi hai
 Sahi jawab: Raat ko chhupkar kuch kar rahi hai
+- Q7 answer (user): "Raat ko chhupkar kuch kar rahi hai" — SAHI.
+
+## Session quiz Q8 (asked)
+Q8. Chapter 204 mein Su Xinrou ne apna phone kyun nahi diya / kya bataya?
+- Phone ki battery khatam hai
+- Phone chori ho gaya
+- Phone Bainian ke paas hai
+- Phone bech diya
+Sahi jawab: Phone ki battery khatam hai
