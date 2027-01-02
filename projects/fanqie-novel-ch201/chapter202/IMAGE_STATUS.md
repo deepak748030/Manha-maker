@@ -2,4 +2,4 @@
 
 Source: 8novel ch202 (id 3122327), full text read. Beats: 50 (164 sec). Outfits locked to repo anchors.
 Visual QA: not yet done.
-Present now: 30 of 50 (Scene 001–030, all 16:9). Remaining: Scene 031–050 (next turns, 10 per turn cap).
+Present now: 40 of 50 (Scene 001–040, all 16:9). Remaining: Scene 041–050 (next turn, 10 per turn cap).
