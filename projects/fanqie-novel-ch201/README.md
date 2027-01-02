@@ -24,3 +24,10 @@ Characters come from the repo's existing character references (`projects/adopted
 - Key template rules: 45 scenes per chapter, light pastel palette, no text inside images, Roman Hindi files, image prompts in English, max 10 images per turn, max 2 retries per image then MANUAL_REVIEW, checkpoint every 50 images, ask_user with input box at session end.
 - Template is NOT copied. The Fanqie Chapter 201 project needs its own cast, story and files.
 - Open: the template's character folders are for a different novel. The user said characters should come from GitHub, but this repo's character references belong to the separate adopted-fake-young-master series, so they don't match this novel. Needs confirmation.
+
+## Research update (Chapter 201)
+- Fanqie reader page returns only a partial Chapter 201 (about 10 lines, heavy character loss). A `?preview=1` variant returns the same text.
+- Chapter list confirmed via search (Fanqie author page, 8novel.com, m.shuhaige.net, hanshuge.com). Chapter 201 title: 第201章 苏馨柔的扇风点火. No mirror gave a full-text URL for this chapter. m.shuhaige.net returned HTTP 500 and hanshuge.com failed.
+- The novel is the same one as the existing repo series `projects/adopted-fake-young-master` (Chinese title 穿成养子假少, shuhaige source book 362440). That series already has Drive folders and character anchors for chapters up to 100+. Continuing from 201 there may be the right place, but it would need the user's decision because repo rules say single series only.
+- Novel has 654 chapters (Fanqie). 50 images per chapter, as the user asked. Per-turn limit is 10 images, so one chapter needs about 5 turns.
+- Status: no beats, narration, images or quiz created yet. Waiting on full text or a decision on which series to use.
