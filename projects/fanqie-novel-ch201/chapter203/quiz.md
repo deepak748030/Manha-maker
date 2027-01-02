@@ -237,3 +237,12 @@ Q26. Chapter 203 ke ant mein Su Xun aur billi kis jagah se ghar wapas aate hain?
 - Park se
 - Station se
 Sahi jawab: Galli (alley) se
+- Q26 answer (user): "Galli (alley) se" — SAHI.
+
+## Session quiz Q27 (asked)
+Q27. Chapter 204 mein Su Xinrou ne Muyan ke baare mein Su Xun se kya kaha?
+- Muyan ne kaha ki tum kuch din bahar ghoomo
+- Muyan ne kaha ki wapas aao
+- Muyan ne ghar se nikal diya
+- Muyan beemar hai
+Sahi jawab: Muyan ne kaha ki tum kuch din bahar ghoomo
