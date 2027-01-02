@@ -101,3 +101,12 @@ Q11. Chapter 204 ke hisaab se Xun jis galli wale kamre mein rehne laga, wo flat 
 - Chacha Wang
 - Su Bainian
 Sahi jawab: Su Xinrou
+- Q11 answer (user): "Su Xinrou" — SAHI.
+
+## Session quiz Q12 (asked)
+Q12. Chapter 203 mein Su Xun billi ko galli mein ghumane le jaane ke liye kis cheez se bandhta hai?
+- Patta (leash)
+- Tokri (basket)
+- Gaadi
+- Cycle
+Sahi jawab: Patta (leash)
