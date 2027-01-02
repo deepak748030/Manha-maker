@@ -43,3 +43,4 @@ Sahi jawab: Wo shayad kabhi wapas nahi aayega
 
 ## Session quiz answers (user)
 - Q1 (Su Xun ka phone kahan pada tha): user ne "Sofe par" chuna — SAHI.
+- Q2 (Su Muyan ne gusse mein kya fenka): user ne "Paani ka glass" chuna — SAHI.
